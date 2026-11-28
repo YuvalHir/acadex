@@ -24,6 +24,8 @@ export const DEFAULT_ADAPTIVE_STATE: AdaptiveState = {
   correctStreak: 0,
   missStreak: 0,
   comboCount: 0,
+  bestCombo: 0,
+  xp: 0,
   preferredMood: 'sharp',
 };
 
@@ -108,7 +110,10 @@ export function loadAdaptiveState(): AdaptiveState {
     return {
       ...DEFAULT_ADAPTIVE_STATE,
       ...parsed,
-      userLevel: Math.min(10, Math.max(1, Number(parsed.userLevel ?? DEFAULT_ADAPTIVE_STATE.userLevel))),
+      userLevel: Math.min(
+        10,
+        Math.max(1, Number(parsed.userLevel ?? DEFAULT_ADAPTIVE_STATE.userLevel))
+      ),
     };
   } catch {
     return { ...DEFAULT_ADAPTIVE_STATE };

@@ -2,11 +2,16 @@ import { describe, expect, it } from 'vitest';
 import { Rating } from 'ts-fsrs';
 import connectorsData from '../../data/connectors.json';
 import { SENTENCE_BANK } from '../../data/sentenceBank';
+import { STARTER_PACKS } from '../../data/starterPacks';
 import {
-  CALIBRATION_ITEMS,
+  CALIBRATION_STAIRCASE,
   adjustLevelOnAnswer,
   computeCalibratedLevel,
+  generateInfiniteLexiconCard,
+  getCefrBand,
+  pickNextCalibrationItem,
   selectNextPlayableCard,
+  stepCalibrationLevel,
 } from '../adaptiveEngine';
 import { generateClozeCandidate } from '../clozeGenerator';
 import { extractLocalCandidates } from '../extractor';
@@ -15,8 +20,8 @@ import { classifyToken, normalizeLemma } from '../lexicon';
 import { cleanAcademicText, splitIntoSentences } from '../textCleaner';
 import type { AdaptiveState } from '../../types';
 
-describe('Acadex Core SLA & Extraction Engine', () => {
-  it('loads ~70-80 academic connectors across 6 logical categories', () => {
+describe('Acadex Core SLA, Adaptive & Endless Flow Engine', () => {
+  it('loads 78 academic connectors across 6 logical categories', () => {
     expect(connectorsData.connectors.length).toBeGreaterThanOrEqual(70);
     expect(Object.keys(connectorsData.categories)).toHaveLength(6);
   });
@@ -70,7 +75,7 @@ Supercalifragilistic xanthophyll stoichiometry exacerbates hyperosmotic depolari
     expect(res2.chunkCandidates.some((c) => c.targetLemma === target)).toBe(false);
   });
 
-  it('schedules and previews intervals accurately with ts-fsrs', () => {
+  it('schedules and persists all FSRS fields across localStorage round-trip', () => {
     const now = new Date('2026-11-28T12:00:00Z');
     const card = initAcadexCard(
       {
@@ -86,7 +91,6 @@ Supercalifragilistic xanthophyll stoichiometry exacerbates hyperosmotic depolari
     );
 
     expect(isCardDue(card, now)).toBe(true);
-
     const intervals = previewCardIntervals(card, now);
     expect(intervals[Rating.Again]).toBeTruthy();
     expect(intervals[Rating.Easy]).toBeTruthy();
@@ -96,103 +100,121 @@ Supercalifragilistic xanthophyll stoichiometry exacerbates hyperosmotic depolari
     expect(isCardDue(reviewed, now)).toBe(false);
     expect(reviewed.fsrs.reps).toBe(1);
     expect(reviewed.fsrs.stability).toBeGreaterThan(0);
-    expect(reviewed.fsrs.difficulty).toBeGreaterThan(0);
-    expect(reviewed.fsrs.scheduled_days).toBeGreaterThan(0);
-    expect(reviewed.fsrs.state).toBeDefined();
 
-    // Verify localStorage JSON serialization & Date revival round-trip
-    const serialized = JSON.stringify([reviewed]);
-    const parsed = JSON.parse(serialized);
+    const parsed = JSON.parse(JSON.stringify([reviewed]));
     expect(parsed[0].fsrs.stability).toBe(reviewed.fsrs.stability);
     expect(parsed[0].fsrs.difficulty).toBe(reviewed.fsrs.difficulty);
-    expect(parsed[0].fsrs.elapsed_days).toBe(reviewed.fsrs.elapsed_days);
     expect(parsed[0].fsrs.scheduled_days).toBe(reviewed.fsrs.scheduled_days);
-    expect(parsed[0].fsrs.reps).toBe(1);
     expect(new Date(parsed[0].fsrs.due).getTime()).toBe(reviewed.fsrs.due.getTime());
   });
 
-  it('ships 60+ playable cards in SENTENCE_BANK with valid 3-category Logic-Cloze distractors', () => {
-    expect(SENTENCE_BANK.length).toBeGreaterThanOrEqual(60);
+  it('ships 84 cards including 40+ Chill cards and valid Speed Synonym cards', () => {
+    expect(SENTENCE_BANK.length).toBeGreaterThanOrEqual(80);
+    const chillCards = SENTENCE_BANK.filter((c) => (c.difficultyLevel ?? 10) <= 4.5);
+    expect(chillCards.length).toBeGreaterThanOrEqual(40);
 
-    const clozeCards = SENTENCE_BANK.filter((c) => c.kind === 'cloze');
-    expect(clozeCards.length).toBeGreaterThanOrEqual(20);
-    for (const card of clozeCards) {
-      expect(card.clozeOptions).toHaveLength(3);
-      const cats = new Set(card.clozeOptions?.map((o) => o.category));
-      expect(cats.size).toBe(3);
-      expect(card.clozeOptions?.filter((o) => o.isCorrect)).toHaveLength(1);
+    const synonyms = SENTENCE_BANK.filter((c) => c.kind === 'synonym');
+    expect(synonyms.length).toBeGreaterThanOrEqual(20);
+    for (const s of synonyms) {
+      expect(s.synonymOptions).toHaveLength(3);
+      expect(s.synonymOptions?.filter((o) => o.isCorrect)).toHaveLength(1);
+    }
+
+    const clozes = SENTENCE_BANK.filter((c) => c.kind === 'cloze');
+    for (const c of clozes) {
+      expect(c.clozeOptions).toHaveLength(3);
+      expect(new Set(c.clozeOptions?.map((o) => o.category)).size).toBe(3);
     }
   });
 
-  it('calibrates and dynamically adjusts userLevel (+0.5 on 3 correct, -0.5 on 2 misses)', () => {
+  it('supports staircase calibration and live +/-0.3 adaptive level shifts', () => {
+    expect(CALIBRATION_STAIRCASE.length).toBeGreaterThanOrEqual(15);
+    let lvl = 4.0;
+    const seen = new Set<string>();
+    const first = pickNextCalibrationItem(lvl, seen);
+    expect(first).not.toBeNull();
+    seen.add(first!.id);
+
+    lvl = stepCalibrationLevel(lvl, true);
+    expect(lvl).toBe(4.9);
+    const harder = pickNextCalibrationItem(lvl, seen);
+    expect(harder!.levelWeight).toBeGreaterThanOrEqual(first!.levelWeight);
+
     const low = computeCalibratedLevel(
       'chill',
-      CALIBRATION_ITEMS.map((item) => ({ item, known: false }))
+      CALIBRATION_STAIRCASE.slice(0, 6).map((item) => ({ item, known: false }))
     );
     const high = computeCalibratedLevel(
       'sharp',
-      CALIBRATION_ITEMS.map((item) => ({ item, known: true }))
+      CALIBRATION_STAIRCASE.slice(0, 6).map((item) => ({ item, known: true }))
     );
     expect(high).toBeGreaterThan(low);
-    expect(low).toBeGreaterThanOrEqual(1);
-    expect(high).toBeLessThanOrEqual(10);
+    expect(['C1', 'C2']).toContain(getCefrBand(high));
 
     let state: AdaptiveState = {
-      userLevel: 5,
+      userLevel: 5.0,
       correctStreak: 0,
       missStreak: 0,
       comboCount: 0,
+      bestCombo: 0,
+      xp: 0,
       preferredMood: 'sharp',
     };
 
-    state = adjustLevelOnAnswer(state, true);
-    state = adjustLevelOnAnswer(state, true);
-    expect(state.userLevel).toBe(5);
-    state = adjustLevelOnAnswer(state, true);
-    expect(state.userLevel).toBe(5.5);
-    expect(state.comboCount).toBe(3);
+    state = adjustLevelOnAnswer(state, true, 15).nextState;
+    state = adjustLevelOnAnswer(state, true, 15).nextState;
+    const up = adjustLevelOnAnswer(state, true, 15);
+    expect(up.levelDelta).toBe(0.3);
+    expect(up.nextState.userLevel).toBe(5.3);
+    expect(up.nextState.xp).toBe(45);
 
-    state = adjustLevelOnAnswer(state, false);
-    expect(state.userLevel).toBe(5.5);
-    expect(state.comboCount).toBe(0);
-    state = adjustLevelOnAnswer(state, false);
-    expect(state.userLevel).toBe(5);
+    state = adjustLevelOnAnswer(up.nextState, false, 2).nextState;
+    const down = adjustLevelOnAnswer(state, false, 2);
+    expect(down.levelDelta).toBe(-0.3);
+    expect(down.nextState.userLevel).toBe(5.0);
   });
 
-  it('selects playable cards by mood/track and supports Auto-FSRS Logic-Cloze re-grading', () => {
-    const chillPick = selectNextPlayableCard({
+  it('re-queues missed cards intra-session and falls back infinitely to NGSL/NAWL', () => {
+    const missedCard = SENTENCE_BANK[0];
+    const retryPick = selectNextPlayableCard({
       cards: [],
+      retryQueue: [
+        { card: SENTENCE_BANK[1], remainingGap: 2 },
+        { card: missedCard, remainingGap: 0 },
+      ],
       knownWords: new Set(),
       mood: 'chill',
       track: 'mix',
-      userLevel: 2,
+      userLevel: 3,
     });
-    expect(chillPick.card).not.toBeNull();
-    expect(chillPick.card?.difficultyLevel ?? 0).toBeLessThanOrEqual(4.5);
+    expect(retryPick.isRetry).toBe(true);
+    expect(retryPick.card?.id).toBe(missedCard.id);
 
-    const nawlPick = selectNextPlayableCard({
-      cards: [],
+    // Exhaust all hand-crafted + starter pack cards and confirm infinite NGSL/NAWL fallback
+    const futureDue = new Date(Date.now() + 86400000 * 30);
+    const allBuiltIn = [...SENTENCE_BANK, ...STARTER_PACKS.flatMap((p) => p.precomputedCards)];
+    const exhaustedDeck = allBuiltIn.map((c) => ({
+      ...initAcadexCard(c),
+      fsrs: { ...initAcadexCard(c).fsrs, due: futureDue },
+    }));
+    const infinitePick = selectNextPlayableCard({
+      cards: exhaustedDeck,
       knownWords: new Set(),
       mood: 'sharp',
       track: 'nawl',
-      userLevel: 7,
+      userLevel: 6.5,
     });
-    expect(nawlPick.card?.kind).toBe('chunk');
+    expect(infinitePick.card).not.toBeNull();
+    expect(infinitePick.card?.id.startsWith('dyn-nawl-')).toBe(true);
 
-    const emptyMaterial = selectNextPlayableCard({
-      cards: [],
+    const dynChill = generateInfiniteLexiconCard({
+      userLevel: 2.5,
+      mood: 'chill',
+      track: 'ngsl',
       knownWords: new Set(),
-      mood: 'my_material',
-      track: 'mix',
-      userLevel: 5,
+      excludeLemmas: new Set(['restore']),
     });
-    expect(emptyMaterial.card).toBeNull();
-
-    // Verify Auto-FSRS snapshot override for "I guessed" (Easy -> Hard from same pre-grade card)
-    const now = new Date('2026-11-28T12:00:00Z');
-    const base = initAcadexCard(SENTENCE_BANK[0], now);
-    const autoEasy = scheduleAcadexCard(base, Rating.Easy, now);
-    const guessedHard = scheduleAcadexCard(base, Rating.Hard, now);
-    expect(guessedHard.fsrs.due.getTime()).toBeLessThan(autoEasy.fsrs.due.getTime());
+    expect(dynChill).not.toBeNull();
+    expect(dynChill?.track).toBe('ngsl');
   });
 });

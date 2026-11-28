@@ -1,6 +1,6 @@
 import type { Card as FSRSCard } from 'ts-fsrs';
 
-export type CardKind = 'chunk' | 'cloze';
+export type CardKind = 'chunk' | 'cloze' | 'synonym';
 
 export type ConnectorCategoryId =
   | 'contrast'
@@ -29,6 +29,11 @@ export interface ClozeOption {
   isCorrect: boolean;
 }
 
+export interface SynonymOption {
+  text: string;
+  isCorrect: boolean;
+}
+
 export type PlayMood = 'chill' | 'sharp' | 'my_material';
 export type PlayTrack = 'mix' | 'ngsl' | 'nawl' | 'connectors';
 export type ThemeMode = 'auto' | 'light' | 'dark';
@@ -37,7 +42,7 @@ export interface AcademicCardContent {
   id: string;
   kind: CardKind;
   sentence: string;
-  /** For 'chunk': the highlighted word/phrase; for 'cloze': the masked connector */
+  /** For 'chunk'/'synonym': highlighted word/phrase; for 'cloze': masked connector */
   targetChunk: string;
   /** Normalized lemma/key used for deduplication and known_words filtering */
   targetLemma: string;
@@ -45,7 +50,7 @@ export interface AcademicCardContent {
   l2Rephrase: string;
   /** Domain-accurate L1 (Hebrew by default) contextual translation */
   l1Translation: string;
-  /** Source label e.g. "NGSL Band 3", "NAWL", "Aerospace & Physics", or "PDF Upload" */
+  /** Source label e.g. "Chill · Everyday", "NAWL · Physics", or "PDF Upload" */
   sourceTag?: string;
   /** Difficulty tier 1-10 for adaptive leveling */
   difficultyLevel?: number;
@@ -57,6 +62,8 @@ export interface AcademicCardContent {
   clozeSentence?: string;
   clozeCategory?: ConnectorCategoryId;
   clozeOptions?: ClozeOption[];
+  /** Speed Synonym-specific fields */
+  synonymOptions?: SynonymOption[];
 }
 
 export interface AcadexCard extends AcademicCardContent {
@@ -90,6 +97,8 @@ export interface AdaptiveState {
   correctStreak: number;
   missStreak: number;
   comboCount: number;
+  bestCombo: number;
+  xp: number;
   preferredMood: PlayMood;
 }
 

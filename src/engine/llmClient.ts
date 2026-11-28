@@ -1,10 +1,25 @@
-import type { AcadexSettings, CandidateCard } from '../types';
+import type {
+  AcademicCardContent,
+  AcadexSettings,
+  CandidateCard,
+  PlayMood,
+} from '../types';
 
 interface LLMEnrichmentItem {
   id: string;
   targetChunk: string;
   l2Rephrase: string;
   l1Translation: string;
+}
+
+interface GeneratedSentenceItem {
+  sentence: string;
+  targetChunk: string;
+  targetLemma: string;
+  l2Rephrase: string;
+  l1Translation: string;
+  distractors?: string[];
+  kind?: 'chunk' | 'synonym';
 }
 
 function stripMarkdownFences(raw: string): string {
@@ -18,7 +33,6 @@ function parseJsonPayload(raw: string): unknown {
   try {
     return JSON.parse(cleaned);
   } catch {
-    // Attempt to extract the first JSON array or object block
     const startArr = cleaned.indexOf('[');
     const endArr = cleaned.lastIndexOf(']');
     if (startArr !== -1 && endArr > startArr) {
@@ -44,7 +58,7 @@ function buildEnrichmentPrompt(candidates: CandidateCard[], targetL1: string): s
 Given these pre-filtered i+1 academic sentences, identify the single highest-utility academic word or multi-word lexical chunk in each sentence (avoiding rare proper nouns or formulas) and produce:
 1. "targetChunk": exact substring from the sentence (1 to 4 words, e.g. "tractable approximation", "yields", "accounts for", "alleviate bottlenecks").
 2. "l2Rephrase": clear, natural plain-English (B1/B2) contextual explanation of what the targetChunk means in this sentence. Keep the user thinking in English.
-3. "l1Translation": accurate, domain-aware ${targetL1} translation of targetChunk in this technical context (e.g. "yield" in materials science = "מאמץ כניעה", in chemistry = "נצילות").
+3. "l1Translation": accurate, domain-aware ${targetL1} translation of targetChunk in this technical context.
 
 Return strictly a JSON array of objects with keys: "id", "targetChunk", "l2Rephrase", "l1Translation".
 
@@ -64,7 +78,7 @@ async function callGemini(prompt: string, settings: AcadexSettings): Promise<str
     body: JSON.stringify({
       contents: [{ parts: [{ text: prompt }] }],
       generationConfig: {
-        temperature: 0.2,
+        temperature: 0.3,
         responseMimeType: 'application/json',
       },
     }),
@@ -95,7 +109,7 @@ async function callOpenAICompatible(prompt: string, settings: AcadexSettings): P
     },
     body: JSON.stringify({
       model,
-      temperature: 0.2,
+      temperature: 0.3,
       messages: [
         {
           role: 'system',
@@ -157,6 +171,80 @@ export async function enrichCandidatesWithLLM(
       enriched: true,
     };
   });
+}
+
+/**
+ * Generates 10 fresh custom sentences tailored to userLevel and Mood when BYOK API key is configured.
+ */
+export async function generateFreshSentencesWithLLM(params: {
+  userLevel: number;
+  mood: PlayMood;
+  knownWords: Set<string>;
+  settings: AcadexSettings;
+}): Promise<AcademicCardContent[]> {
+  const { userLevel, mood, knownWords, settings } = params;
+  if (!settings.apiKey.trim()) {
+    throw new Error('Configure a BYOK API key in Settings first.');
+  }
+
+  const skipSample = [...knownWords].slice(0, 40).join(', ');
+  const styleDesc =
+    mood === 'chill'
+      ? 'crisp, witty, 9-14 word everyday fluency sentences about travel, food, tech, habits, or psychology (NGSL Band 2-3 vocabulary)'
+      : 'sharp, readable 12-20 word academic/scientific sentences (NAWL / technical vocabulary across physics, biology, CS, economics)';
+
+  const prompt = `Generate 10 fresh English learning cards for an intermediate-to-advanced learner at difficulty level ${userLevel}/10.
+Style: ${styleDesc}.
+Avoid these already-known words as target words: [${skipSample}].
+
+Return strictly a JSON array of 10 objects, alternating "kind": "chunk" and "kind": "synonym":
+- "sentence": natural English sentence containing targetChunk verbatim
+- "targetChunk": 1-3 word target phrase from sentence
+- "targetLemma": lowercase base lemma
+- "l2Rephrase": concise plain-English meaning (4-10 words)
+- "l1Translation": accurate ${settings.targetL1 || 'Hebrew'} translation
+- "kind": "chunk" or "synonym"
+- "distractors": (required for "synonym") array of 2 plausible but incorrect plain-English short meanings`;
+
+  const raw =
+    settings.provider === 'gemini'
+      ? await callGemini(prompt, settings)
+      : await callOpenAICompatible(prompt, settings);
+
+  const parsed = parseJsonPayload(raw);
+  const items: GeneratedSentenceItem[] = Array.isArray(parsed)
+    ? parsed
+    : Array.isArray((parsed as { cards?: GeneratedSentenceItem[] })?.cards)
+      ? (parsed as { cards: GeneratedSentenceItem[] }).cards
+      : [];
+
+  const stamp = Date.now().toString(36);
+  return items
+    .filter((i) => i && i.sentence && i.targetChunk && i.l2Rephrase)
+    .slice(0, 10)
+    .map((item, idx) => {
+      const isSynonym =
+        item.kind === 'synonym' && Array.isArray(item.distractors) && item.distractors.length >= 2;
+      return {
+        id: `ai-${stamp}-${idx}`,
+        kind: isSynonym ? 'synonym' : 'chunk',
+        track: mood === 'chill' ? 'ngsl' : 'nawl',
+        difficultyLevel: userLevel,
+        sourceTag: mood === 'chill' ? 'AI Fresh · Chill' : 'AI Fresh · Sharp',
+        sentence: item.sentence.trim(),
+        targetChunk: item.targetChunk.trim(),
+        targetLemma: (item.targetLemma || item.targetChunk).toLowerCase().trim(),
+        l2Rephrase: item.l2Rephrase.trim(),
+        l1Translation: (item.l1Translation || '').trim(),
+        synonymOptions: isSynonym
+          ? [
+              { text: item.l2Rephrase.trim(), isCorrect: true },
+              { text: item.distractors![0].trim(), isCorrect: false },
+              { text: item.distractors![1].trim(), isCorrect: false },
+            ].sort(() => (idx % 2 === 0 ? 1 : -1))
+          : undefined,
+      };
+    });
 }
 
 export async function testLLMConnection(

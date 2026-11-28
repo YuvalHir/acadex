@@ -5,7 +5,7 @@ import { IngestView } from './components/IngestView';
 import { OnboardingView } from './components/OnboardingView';
 import { PlayView } from './components/PlayView';
 import { SettingsView } from './components/SettingsView';
-import { adjustLevelOnAnswer } from './engine/adaptiveEngine';
+import { adjustLevelOnAnswer, getCefrBand } from './engine/adaptiveEngine';
 import { runHybridExtraction, type ExtractionStats } from './engine/extractor';
 import { initAcadexCard, scheduleAcadexCard } from './engine/fsrsService';
 import {
@@ -46,6 +46,7 @@ export function App() {
   const [settings, setSettings] = useState<AcadexSettings>(() => loadSettings());
   const [adaptive, setAdaptive] = useState<AdaptiveState>(() => loadAdaptiveState());
   const [stats, setStats] = useState<ReviewStats>(() => loadReviewStats());
+  const [levelShiftToast, setLevelShiftToast] = useState<string | null>(null);
 
   const [triageQueue, setTriageQueue] = useState<CandidateCard[]>([]);
   const [extractionStats, setExtractionStats] = useState<ExtractionStats | null>(null);
@@ -114,9 +115,10 @@ export function App() {
       cardContent: AcademicCardContent;
       grade: Grade;
       wasCorrect: boolean;
+      xpGain?: number;
       overrideExistingCardId?: string;
     }): AcadexCard => {
-      const { cardContent, grade, wasCorrect, overrideExistingCardId } = params;
+      const { cardContent, grade, wasCorrect, xpGain = 0, overrideExistingCardId } = params;
       let savedCard!: AcadexCard;
 
       setCards((prev) => {
@@ -140,9 +142,18 @@ export function App() {
       if (!overrideExistingCardId) {
         setStats(recordReviewCompletion());
         setAdaptive((prev) => {
-          const next = adjustLevelOnAnswer(prev, wasCorrect);
-          saveAdaptiveState(next);
-          return next;
+          const { nextState, levelDelta } = adjustLevelOnAnswer(prev, wasCorrect, xpGain);
+          saveAdaptiveState(nextState);
+          if (levelDelta !== 0) {
+            const cefr = getCefrBand(nextState.userLevel);
+            const label =
+              levelDelta > 0
+                ? `Level Up · ${nextState.userLevel.toFixed(1)} (${cefr})`
+                : `Level · ${nextState.userLevel.toFixed(1)} (${cefr})`;
+            setLevelShiftToast(label);
+            window.setTimeout(() => setLevelShiftToast(null), 2400);
+          }
+          return nextState;
         });
       }
 
@@ -257,6 +268,7 @@ export function App() {
       clozeSentence: candidate.clozeSentence,
       clozeCategory: candidate.clozeCategory,
       clozeOptions: candidate.clozeOptions,
+      synonymOptions: candidate.synonymOptions,
     });
 
     setCards((prev) => {
@@ -331,11 +343,25 @@ export function App() {
     { id: 'settings', label: 'Settings', icon: Settings },
   ];
 
+  const isLockedPlayViewport = onboarded && activeTab === 'play';
+
   return (
-    <div className="min-h-dvh bg-[var(--bg-canvas)] text-[var(--text-primary)]">
-      <main className="pt-safe mx-auto max-w-2xl px-4 pb-28">
-        <div className="mb-4 flex items-center justify-between pt-2">
-          <div className="flex items-center gap-2.5">
+    <div
+      className={
+        isLockedPlayViewport
+          ? 'flex h-dvh flex-col overflow-hidden bg-[var(--bg-canvas)] text-[var(--text-primary)]'
+          : 'min-h-dvh bg-[var(--bg-canvas)] text-[var(--text-primary)]'
+      }
+    >
+      <main
+        className={
+          isLockedPlayViewport
+            ? 'pt-safe mx-auto flex min-h-0 w-full max-w-2xl flex-1 flex-col px-4 pb-[calc(5.25rem+env(safe-area-inset-bottom))]'
+            : 'pt-safe mx-auto max-w-2xl px-4 pb-28'
+        }
+      >
+        <div className="mb-2.5 flex shrink-0 items-center justify-between pt-1">
+          <div className="flex items-center gap-2">
             <div className="editorial-surface flex h-6 w-6 items-center justify-center rounded-md text-[11px] font-semibold text-[var(--text-primary)]">
               A<span className="text-[var(--accent)]">.</span>
             </div>
@@ -357,8 +383,10 @@ export function App() {
                 cards={cards}
                 knownWords={knownWords}
                 adaptive={adaptive}
+                settings={settings}
                 stats={stats}
                 dailySprintTarget={settings.dailyGoal}
+                levelShiftToast={levelShiftToast}
                 onChangeMood={handleChangeMood}
                 onRecordAnswer={handleRecordAnswer}
                 onGoToIngest={() => setActiveTab('ingest')}

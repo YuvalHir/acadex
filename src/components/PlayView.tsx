@@ -1,40 +1,52 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import {
   ArrowRight,
   Check,
   Flame,
+  Loader2,
+  RotateCcw,
   Sparkles,
   Upload,
   Volume2,
   X,
 } from 'lucide-react';
 import { Rating, type Grade } from 'ts-fsrs';
-import { selectNextPlayableCard } from '../engine/adaptiveEngine';
-import { previewCardIntervals } from '../engine/fsrsService';
+import {
+  getCefrBand,
+  selectNextPlayableCard,
+  type RetryQueueItem,
+} from '../engine/adaptiveEngine';
 import { CONNECTOR_CATEGORIES } from '../engine/lexicon';
+import { generateFreshSentencesWithLLM } from '../engine/llmClient';
 import { useSpeechSynthesis } from '../engine/ttsService';
 import type { ReviewStats } from '../storage/acadexStorage';
 import type {
   AcademicCardContent,
   AcadexCard,
+  AcadexSettings,
   AdaptiveState,
+  CardKind,
   ClozeOption,
   PlayMood,
   PlayTrack,
+  SynonymOption,
 } from '../types';
 
 interface PlayViewProps {
   cards: AcadexCard[];
   knownWords: Set<string>;
   adaptive: AdaptiveState;
+  settings: AcadexSettings;
   stats: ReviewStats;
   dailySprintTarget: number;
+  levelShiftToast: string | null;
   onChangeMood: (mood: PlayMood) => void;
   onRecordAnswer: (params: {
     cardContent: AcademicCardContent;
     grade: Grade;
     wasCorrect: boolean;
+    xpGain?: number;
     overrideExistingCardId?: string;
   }) => AcadexCard;
   onGoToIngest: () => void;
@@ -120,89 +132,128 @@ export function PlayView({
   cards,
   knownWords,
   adaptive,
+  settings,
   stats,
   dailySprintTarget,
+  levelShiftToast,
   onChangeMood,
   onRecordAnswer,
   onGoToIngest,
 }: PlayViewProps) {
   const [track, setTrack] = useState<PlayTrack>('mix');
   const [recentIds, setRecentIds] = useState<string[]>([]);
-  const [lastKind, setLastKind] = useState<'chunk' | 'cloze' | null>(null);
-  const [sprintDoneDismissed, setSprintDoneDismissed] = useState(false);
+  const [lastKind, setLastKind] = useState<CardKind | null>(null);
+  const [retryQueue, setRetryQueue] = useState<RetryQueueItem[]>([]);
+  const [seedOffset, setSeedOffset] = useState(0);
+  const [extraGeneratedCards, setExtraGeneratedCards] = useState<AcademicCardContent[]>([]);
+  const [isGeneratingAi, setIsGeneratingAi] = useState(false);
+  const [aiGenError, setAiGenError] = useState<string | null>(null);
+
+  // Sprint milestone tracking (every 10 cards)
+  const sprintTarget = dailySprintTarget || SPRINT_DEFAULT;
+  const [sprintAnswered, setSprintAnswered] = useState(0);
+  const [sprintCorrect, setSprintCorrect] = useState(0);
+  const [sprintStartLevel, setSprintStartLevel] = useState(adaptive.userLevel);
+  const [showSprintMilestone, setShowSprintMilestone] = useState(false);
 
   // Per-card interaction state
-  const [revealStage, setRevealStage] = useState<0 | 1 | 2>(0);
+  const [revealStep, setRevealStep] = useState<0 | 1 | 2>(0);
   const [clozeResult, setClozeResult] = useState<{
     option: ClozeOption | null;
     notSure: boolean;
-    gradeApplied: Grade;
     preGradeSnapshot: AcadexCard | null;
     guessedFlagged: boolean;
   } | null>(null);
+  const [synonymResult, setSynonymResult] = useState<{
+    option: SynonymOption | null;
+    notSure: boolean;
+  } | null>(null);
 
   const shownAtRef = useRef<number>(performance.now());
+  const autoAdvanceTimerRef = useRef<number | null>(null);
   const { isSpeaking, showIosHint, speak, stop } = useSpeechSynthesis();
 
-  const sprintTarget = dailySprintTarget || SPRINT_DEFAULT;
-  const sprintCelebrationVisible =
-    stats.reviewedToday > 0 &&
-    stats.reviewedToday % sprintTarget === 0 &&
-    !sprintDoneDismissed;
-
-  // Lock current card until user advances via Next / rating button
   const [activeSelection, setActiveSelection] = useState<{
     card: AcademicCardContent | AcadexCard | null;
     isFromDeck: boolean;
+    isRetry: boolean;
   }>(() =>
     selectNextPlayableCard({
       cards,
+      extraGeneratedCards: [],
+      retryQueue: [],
       knownWords,
       mood: adaptive.preferredMood,
       track,
       userLevel: adaptive.userLevel,
       lastKind: null,
       recentIds: [],
+      seedOffset: 0,
     })
   );
 
-  const pickNextCard = (
-    nextMood: PlayMood = adaptive.preferredMood,
-    nextTrack: PlayTrack = track,
-    updatedRecent: string[] = recentIds,
-    prevKind: 'chunk' | 'cloze' | null = lastKind
-  ) => {
+  useEffect(() => {
+    return () => {
+      if (autoAdvanceTimerRef.current) window.clearTimeout(autoAdvanceTimerRef.current);
+    };
+  }, []);
+
+  const pickNextCard = (params: {
+    nextMood?: PlayMood;
+    nextTrack?: PlayTrack;
+    updatedRecent?: string[];
+    prevKind?: CardKind | null;
+    nextRetryQueue?: RetryQueueItem[];
+    nextSeedOffset?: number;
+    nextExtraCards?: AcademicCardContent[];
+  }) => {
+    if (autoAdvanceTimerRef.current) {
+      window.clearTimeout(autoAdvanceTimerRef.current);
+      autoAdvanceTimerRef.current = null;
+    }
     stop();
-    setRevealStage(0);
+    setRevealStep(0);
     setClozeResult(null);
+    setSynonymResult(null);
     shownAtRef.current = performance.now();
+
+    const nextMood = params.nextMood ?? adaptive.preferredMood;
+    const nextTrack = params.nextTrack ?? track;
+    const updatedRecent = params.updatedRecent ?? recentIds;
+    const prevKind = params.prevKind !== undefined ? params.prevKind : lastKind;
+    const nextRetry = params.nextRetryQueue ?? retryQueue;
+    const nextSeed = params.nextSeedOffset ?? seedOffset;
+    const nextExtra = params.nextExtraCards ?? extraGeneratedCards;
 
     const picked = selectNextPlayableCard({
       cards,
+      extraGeneratedCards: nextExtra,
+      retryQueue: nextRetry,
       knownWords,
       mood: nextMood,
       track: nextTrack,
       userLevel: adaptive.userLevel,
       lastKind: prevKind,
       recentIds: updatedRecent,
+      seedOffset: nextSeed,
     });
     setActiveSelection(picked);
   };
 
-  // Re-pick when switching mood or track
   const handleMoodSwitch = (mood: PlayMood) => {
     onChangeMood(mood);
     setRecentIds([]);
-    pickNextCard(mood, track, [], null);
+    setShowSprintMilestone(false);
+    pickNextCard({ nextMood: mood, updatedRecent: [], prevKind: null });
   };
 
   const handleTrackSwitch = (nextTrack: PlayTrack) => {
     setTrack(nextTrack);
     setRecentIds([]);
-    pickNextCard(adaptive.preferredMood, nextTrack, [], null);
+    setShowSprintMilestone(false);
+    pickNextCard({ nextTrack, updatedRecent: [], prevKind: null });
   };
 
-  // Refresh if active card was cleared (e.g. after ingesting My Material)
   useEffect(() => {
     if (!activeSelection.card && adaptive.preferredMood === 'my_material') {
       const check = selectNextPlayableCard({
@@ -218,19 +269,45 @@ export function PlayView({
 
   const currentCard = activeSelection.card;
 
-  const chunkIntervals = useMemo(() => {
-    if (!currentCard || currentCard.kind !== 'chunk') return null;
-    if ('fsrs' in currentCard) {
-      return previewCardIntervals(currentCard);
-    }
-    return null;
-  }, [currentCard]);
+  const updateQueuesAndAdvance = (card: AcademicCardContent, wasCorrect: boolean) => {
+    // Decrement existing retry gaps, remove current card if it was a retry, and re-queue if missed
+    let nextQueue: RetryQueueItem[] = retryQueue
+      .filter((r) => r.card.id !== card.id)
+      .map((r) => ({ ...r, remainingGap: r.remainingGap - 1 }));
 
-  const advanceAfterCard = (card: AcademicCardContent) => {
+    if (!wasCorrect) {
+      nextQueue = [...nextQueue, { card, remainingGap: 3 }];
+    }
+    setRetryQueue(nextQueue);
+
+    const nextAnswered = sprintAnswered + 1;
+    const nextCorrect = sprintCorrect + (wasCorrect ? 1 : 0);
+    setSprintAnswered(nextAnswered);
+    setSprintCorrect(nextCorrect);
+
     const nextRecent = [...recentIds.slice(-14), card.id];
+    const nextSeed = seedOffset + 1;
     setRecentIds(nextRecent);
     setLastKind(card.kind);
-    pickNextCard(adaptive.preferredMood, track, nextRecent, card.kind);
+    setSeedOffset(nextSeed);
+
+    if (nextAnswered >= sprintTarget) {
+      setShowSprintMilestone(true);
+      pickNextCard({
+        updatedRecent: nextRecent,
+        prevKind: card.kind,
+        nextRetryQueue: nextQueue,
+        nextSeedOffset: nextSeed,
+      });
+      return;
+    }
+
+    pickNextCard({
+      updatedRecent: nextRecent,
+      prevKind: card.kind,
+      nextRetryQueue: nextQueue,
+      nextSeedOffset: nextSeed,
+    });
   };
 
   const handleClozeAnswer = (option: ClozeOption | null, notSure = false) => {
@@ -248,14 +325,20 @@ export function PlayView({
       cardContent: currentCard,
       grade,
       wasCorrect: isCorrect,
+      xpGain: isCorrect ? 15 + (adaptive.comboCount >= 2 ? 5 : 0) : 2,
     });
 
-    setSprintDoneDismissed(false);
-    setActiveSelection({ card: saved, isFromDeck: true });
+    if (!isCorrect) {
+      setRetryQueue((prev) => {
+        const filtered = prev.filter((r) => r.card.id !== currentCard.id);
+        return [...filtered, { card: currentCard, remainingGap: 3 }];
+      });
+    }
+
+    setActiveSelection((prev) => ({ ...prev, card: saved, isFromDeck: true }));
     setClozeResult({
       option,
       notSure,
-      gradeApplied: grade,
       preGradeSnapshot: snapshot,
       guessedFlagged: false,
     });
@@ -263,46 +346,117 @@ export function PlayView({
 
   const handleFlagGuessed = () => {
     if (!currentCard || !clozeResult || clozeResult.guessedFlagged) return;
-    // Override FSRS grade to Rating.Hard from pre-answer snapshot if available
     onRecordAnswer({
       cardContent: clozeResult.preGradeSnapshot ?? currentCard,
       grade: Rating.Hard,
       wasCorrect: false,
+      xpGain: 0,
       overrideExistingCardId: currentCard.id,
     });
-    setClozeResult({ ...clozeResult, gradeApplied: Rating.Hard, guessedFlagged: true });
+    setClozeResult({ ...clozeResult, guessedFlagged: true });
   };
 
-  const handleChunkGrade = (grade: Grade, wasCorrect: boolean) => {
+  const handleSynonymAnswer = (option: SynonymOption | null, notSure = false) => {
+    if (!currentCard || synonymResult) return;
+    const elapsedMs = performance.now() - shownAtRef.current;
+    const isCorrect = Boolean(option?.isCorrect) && !notSure;
+    const grade: Grade = isCorrect
+      ? elapsedMs < 4000
+        ? Rating.Easy
+        : Rating.Good
+      : Rating.Again;
+
+    const saved = onRecordAnswer({
+      cardContent: currentCard,
+      grade,
+      wasCorrect: isCorrect,
+      xpGain: isCorrect ? 15 + (adaptive.comboCount >= 2 ? 5 : 0) : 2,
+    });
+
+    setActiveSelection((prev) => ({ ...prev, card: saved, isFromDeck: true }));
+    setSynonymResult({ option, notSure });
+
+    if (isCorrect) {
+      autoAdvanceTimerRef.current = window.setTimeout(() => {
+        updateQueuesAndAdvance(saved, true);
+      }, 650);
+    }
+  };
+
+  const handleChunkKnowInstant = () => {
     if (!currentCard) return;
-    setSprintDoneDismissed(false);
-    onRecordAnswer({
+    const saved = onRecordAnswer({
+      cardContent: currentCard,
+      grade: Rating.Easy,
+      wasCorrect: true,
+      xpGain: 10 + (adaptive.comboCount >= 2 ? 5 : 0),
+    });
+    updateQueuesAndAdvance(saved, true);
+  };
+
+  const handleChunkPostReveal = (stillLearning: boolean) => {
+    if (!currentCard) return;
+    const grade = stillLearning ? Rating.Again : Rating.Hard;
+    const wasCorrect = !stillLearning;
+    const saved = onRecordAnswer({
       cardContent: currentCard,
       grade,
       wasCorrect,
+      xpGain: wasCorrect ? 10 : 3,
     });
-    advanceAfterCard(currentCard);
+    updateQueuesAndAdvance(saved, wasCorrect);
   };
 
-  // Keyboard shortcuts for desktop ergonomics
+  const handleGenerateAiFresh = async () => {
+    setIsGeneratingAi(true);
+    setAiGenError(null);
+    try {
+      const fresh = await generateFreshSentencesWithLLM({
+        userLevel: adaptive.userLevel,
+        mood: adaptive.preferredMood,
+        knownWords,
+        settings,
+      });
+      if (fresh.length > 0) {
+        const merged = [...fresh, ...extraGeneratedCards];
+        setExtraGeneratedCards(merged);
+        pickNextCard({ nextExtraCards: merged });
+      }
+    } catch (err) {
+      setAiGenError(err instanceof Error ? err.message : 'AI generation failed.');
+    } finally {
+      setIsGeneratingAi(false);
+    }
+  };
+
+  // Keyboard shortcuts on desktop
   useEffect(() => {
-    if (!currentCard || sprintCelebrationVisible) return;
+    if (!currentCard || showSprintMilestone) return;
 
     const onKeyDown = (e: KeyboardEvent) => {
       const target = e.target as HTMLElement | null;
       if (target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA')) return;
 
-      if (e.code === 'Space' && currentCard.kind === 'chunk') {
+      if (currentCard.kind === 'chunk') {
+        if (e.code === 'Space') {
+          e.preventDefault();
+          if (revealStep < 2) setRevealStep((prev) => (prev + 1) as 0 | 1 | 2);
+        } else if (e.key === 'Enter' && revealStep === 0) {
+          e.preventDefault();
+          handleChunkKnowInstant();
+        } else if (revealStep >= 1 && e.key === '1') {
+          e.preventDefault();
+          handleChunkPostReveal(true);
+        } else if (revealStep >= 1 && e.key === '2') {
+          e.preventDefault();
+          handleChunkPostReveal(false);
+        }
+      } else if (currentCard.kind === 'cloze' && clozeResult && e.key === 'Enter') {
         e.preventDefault();
-        setRevealStage((prev) => (prev < 2 ? ((prev + 1) as 0 | 1 | 2) : prev));
-      } else if (e.key === 'Enter' && currentCard.kind === 'cloze' && clozeResult) {
+        updateQueuesAndAdvance(currentCard, Boolean(clozeResult.option?.isCorrect));
+      } else if (currentCard.kind === 'synonym' && synonymResult && e.key === 'Enter') {
         e.preventDefault();
-        advanceAfterCard(currentCard);
-      } else if (currentCard.kind === 'chunk' && revealStage >= 1) {
-        if (e.key === '1') handleChunkGrade(Rating.Again, false);
-        else if (e.key === '2') handleChunkGrade(Rating.Hard, true);
-        else if (e.key === '3')
-          handleChunkGrade(revealStage >= 2 ? Rating.Good : Rating.Easy, true);
+        updateQueuesAndAdvance(currentCard, Boolean(synonymResult.option?.isCorrect));
       }
     };
 
@@ -310,15 +464,17 @@ export function PlayView({
     return () => window.removeEventListener('keydown', onKeyDown);
   });
 
-  const sprintStep = stats.reviewedToday % sprintTarget;
-  const sprintDisplay = sprintCelebrationVisible ? sprintTarget : sprintStep;
-  const sprintPct = Math.round((sprintDisplay / sprintTarget) * 100);
+  const sprintPct = Math.min(100, Math.round((sprintAnswered / sprintTarget) * 100));
+  const cefr = getCefrBand(adaptive.userLevel);
+  const accuracyPct =
+    sprintAnswered > 0 ? Math.round((sprintCorrect / sprintAnswered) * 100) : 100;
+  const hasApiKey = Boolean(settings.apiKey.trim());
 
   return (
-    <div className="flex min-h-[calc(100dvh-9.5rem)] flex-col justify-between gap-4">
-      {/* Mood Selector + Track Filter + Daily Sprint */}
-      <div className="space-y-3">
-        {/* 3-Pill Mood Selector */}
+    <div className="relative flex min-h-0 flex-1 flex-col justify-between gap-2.5 overflow-hidden">
+      {/* Compact Top Control Bar (shrink-0) */}
+      <div className="shrink-0 space-y-2">
+        {/* Mood Pills */}
         <div className="editorial-surface grid grid-cols-3 gap-1 rounded-xl p-1">
           {(
             [
@@ -333,7 +489,7 @@ export function PlayView({
                 key={m.id}
                 type="button"
                 onClick={() => handleMoodSwitch(m.id)}
-                className="rounded-lg px-2 py-2 text-xs font-medium transition active:scale-[0.97]"
+                className="rounded-lg px-2 py-1.5 text-xs font-medium transition active:scale-[0.97]"
                 style={
                   active
                     ? {
@@ -349,15 +505,15 @@ export function PlayView({
           })}
         </div>
 
-        {/* Direct Track Pills (Mix / NGSL / NAWL / Connectors) */}
+        {/* Track Filter + Live Level + XP/Combo */}
         <div className="flex items-center justify-between gap-2">
-          <div className="flex flex-wrap items-center gap-1.5">
+          <div className="flex items-center gap-1 overflow-x-auto">
             {(
               [
                 { id: 'mix', label: 'Mix' },
                 { id: 'ngsl', label: 'NGSL' },
                 { id: 'nawl', label: 'NAWL' },
-                { id: 'connectors', label: 'Connectors' },
+                { id: 'connectors', label: 'Conn' },
               ] as const
             ).map((t) => {
               const active = track === t.id;
@@ -366,7 +522,7 @@ export function PlayView({
                   key={t.id}
                   type="button"
                   onClick={() => handleTrackSwitch(t.id)}
-                  className="rounded-lg border px-2.5 py-1 text-[11px] font-medium transition active:scale-[0.97]"
+                  className="shrink-0 rounded-lg border px-2 py-0.5 text-[11px] font-medium transition active:scale-[0.97]"
                   style={
                     active
                       ? {
@@ -384,40 +540,53 @@ export function PlayView({
                 </button>
               );
             })}
-          </div>
 
-          <span className="font-mono-tabular shrink-0 text-[11px] text-[var(--text-muted)]">
-            Lv {adaptive.userLevel.toFixed(1).replace(/\.0$/, '')}
-          </span>
-        </div>
-
-        {/* Daily Sprint Bar & Combo Flame */}
-        <div className="space-y-1.5">
-          <div className="flex items-center justify-between text-xs">
-            <div className="font-mono-tabular flex items-center gap-2 text-[var(--text-muted)]">
-              <span>
-                Sprint {sprintDisplay}/{sprintTarget}
-              </span>
-              {stats.streakDays > 0 && (
-                <>
-                  <span className="opacity-30">·</span>
-                  <span>{stats.streakDays}d</span>
-                </>
-              )}
-            </div>
-
-            {adaptive.comboCount >= 3 && (
-              <motion.div
-                initial={{ scale: 0.85, opacity: 0 }}
-                animate={{ scale: 1, opacity: 1 }}
-                className="font-mono-tabular inline-flex items-center gap-1 text-xs font-semibold text-[var(--accent)]"
+            {hasApiKey && adaptive.preferredMood !== 'my_material' && (
+              <button
+                type="button"
+                disabled={isGeneratingAi}
+                onClick={handleGenerateAiFresh}
+                className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-[var(--accent-border)] bg-[var(--accent-tint)] px-2 py-0.5 text-[11px] font-medium text-[var(--accent)] active:scale-[0.97] disabled:opacity-50"
               >
-                <Flame className="h-3.5 w-3.5" />
-                <span>{adaptive.comboCount}x</span>
-              </motion.div>
+                {isGeneratingAi ? (
+                  <Loader2 className="h-3 w-3 animate-spin" />
+                ) : (
+                  <Sparkles className="h-3 w-3" />
+                )}
+                <span>AI +10</span>
+              </button>
             )}
           </div>
 
+          <div className="font-mono-tabular flex shrink-0 items-center gap-2 text-[11px]">
+            {adaptive.comboCount >= 3 && (
+              <motion.span
+                initial={{ scale: 0.8 }}
+                animate={{ scale: 1 }}
+                className="inline-flex items-center gap-0.5 font-semibold text-[var(--accent)]"
+              >
+                <Flame className="h-3 w-3" />
+                {adaptive.comboCount}x
+              </motion.span>
+            )}
+            <span className="text-[var(--text-muted)]">{adaptive.xp} XP</span>
+            <span className="rounded-md border border-[var(--border-hairline)] px-1.5 py-0.5 font-medium text-[var(--text-primary)]">
+              Lv {adaptive.userLevel.toFixed(1)} · {cefr}
+            </span>
+          </div>
+        </div>
+
+        {/* Thin Sprint Bar */}
+        <div className="space-y-1">
+          <div className="font-mono-tabular flex items-center justify-between text-[10px] text-[var(--text-muted)]">
+            <span>
+              Sprint {sprintAnswered}/{sprintTarget}
+              {stats.streakDays > 0 ? ` · ${stats.streakDays}d` : ''}
+            </span>
+            {retryQueue.length > 0 && (
+              <span className="text-[var(--accent)]">{retryQueue.length} retry queued</span>
+            )}
+          </div>
           <div
             className="h-[2px] w-full overflow-hidden rounded-full"
             style={{ backgroundColor: 'var(--border-hairline)' }}
@@ -430,32 +599,78 @@ export function PlayView({
         </div>
       </div>
 
-      {/* Sprint Celebration or Empty My Material or Active Card */}
-      {sprintCelebrationVisible ? (
+      {/* Live Level Shift Toast */}
+      <AnimatePresence>
+        {levelShiftToast && (
+          <motion.div
+            initial={{ opacity: 0, y: -8 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -8 }}
+            className="font-mono-tabular pointer-events-none absolute top-20 left-1/2 z-20 -translate-x-1/2 rounded-full border border-[var(--accent-border)] bg-[var(--bg-surface)] px-3 py-1 text-[11px] font-semibold text-[var(--accent)]"
+          >
+            {levelShiftToast}
+          </motion.div>
+        )}
+      </AnimatePresence>
+
+      {aiGenError && (
+        <div className="shrink-0 rounded-lg border border-[#F43F5E]/30 bg-[#F43F5E]/10 px-3 py-1.5 text-xs text-[var(--danger)]">
+          {aiGenError}
+        </div>
+      )}
+
+      {/* Middle Area: Sprint Milestone OR Empty My Material OR Active Card */}
+      {showSprintMilestone ? (
         <motion.div
-          initial={{ opacity: 0, scale: 0.97 }}
+          initial={{ opacity: 0, scale: 0.96 }}
           animate={{ opacity: 1, scale: 1 }}
-          className="editorial-surface my-auto flex flex-col items-center rounded-2xl p-7 text-center"
+          className="editorial-surface my-auto flex flex-col items-center rounded-2xl p-6 text-center"
         >
-          <div className="editorial-inset mb-4 flex h-12 w-12 items-center justify-center rounded-xl text-[var(--accent)]">
-            <Sparkles className="h-6 w-6" />
+          <div className="editorial-inset mb-3 flex h-11 w-11 items-center justify-center rounded-xl text-[var(--accent)]">
+            <Sparkles className="h-5 w-5" />
           </div>
           <h2 className="font-editorial text-2xl font-medium text-[var(--text-primary)]">
             Sprint Complete
           </h2>
-          <p className="mt-2 max-w-xs text-sm leading-relaxed text-[var(--text-muted)]">
-            You finished {sprintTarget} cards today at Level{' '}
-            <span className="font-mono-tabular text-[var(--text-primary)]">
-              {adaptive.userLevel.toFixed(1).replace(/\.0$/, '')}
-            </span>
-            . Stop here cleanly or keep playing endlessly.
-          </p>
+
+          <div className="font-mono-tabular mt-4 grid w-full max-w-xs grid-cols-2 gap-2 text-left text-xs">
+            <div className="editorial-inset rounded-xl p-3">
+              <div className="text-[10px] uppercase text-[var(--text-muted)]">Accuracy</div>
+              <div className="mt-0.5 text-base font-semibold text-[var(--success)]">
+                {accuracyPct}%
+              </div>
+            </div>
+            <div className="editorial-inset rounded-xl p-3">
+              <div className="text-[10px] uppercase text-[var(--text-muted)]">Best Combo</div>
+              <div className="mt-0.5 text-base font-semibold text-[var(--accent)]">
+                {adaptive.bestCombo}x
+              </div>
+            </div>
+            <div className="editorial-inset rounded-xl p-3">
+              <div className="text-[10px] uppercase text-[var(--text-muted)]">Level</div>
+              <div className="mt-0.5 text-sm font-semibold text-[var(--text-primary)]">
+                {sprintStartLevel.toFixed(1)} → {adaptive.userLevel.toFixed(1)}
+              </div>
+            </div>
+            <div className="editorial-inset rounded-xl p-3">
+              <div className="text-[10px] uppercase text-[var(--text-muted)]">Retry Queue</div>
+              <div className="mt-0.5 text-sm font-semibold text-[var(--text-primary)]">
+                {retryQueue.length} cards
+              </div>
+            </div>
+          </div>
+
           <button
             type="button"
-            onClick={() => setSprintDoneDismissed(true)}
-            className="mt-6 inline-flex items-center gap-2 rounded-xl bg-[var(--accent)] px-6 py-3 text-sm font-semibold text-[var(--accent-contrast)] transition active:scale-[0.97]"
+            onClick={() => {
+              setSprintAnswered(0);
+              setSprintCorrect(0);
+              setSprintStartLevel(adaptive.userLevel);
+              setShowSprintMilestone(false);
+            }}
+            className="mt-5 inline-flex w-full max-w-xs items-center justify-center gap-2 rounded-xl bg-[var(--accent)] px-5 py-3 text-sm font-semibold text-[var(--accent-contrast)] transition active:scale-[0.97]"
           >
-            <span>Keep Playing</span>
+            <span>Keep Flowing (+{sprintTarget})</span>
             <ArrowRight className="h-4 w-4" />
           </button>
         </motion.div>
@@ -463,331 +678,384 @@ export function PlayView({
         <motion.div
           initial={{ opacity: 0, y: 8 }}
           animate={{ opacity: 1, y: 0 }}
-          className="editorial-surface my-auto flex flex-col items-center rounded-2xl p-7 text-center"
+          className="editorial-surface my-auto flex flex-col items-center rounded-2xl p-6 text-center"
         >
-          <div className="editorial-inset mb-4 flex h-11 w-11 items-center justify-center rounded-xl text-[var(--accent)]">
+          <div className="editorial-inset mb-3 flex h-11 w-11 items-center justify-center rounded-xl text-[var(--accent)]">
             <Upload className="h-5 w-5" />
           </div>
-          <h2 className="text-lg font-medium text-[var(--text-primary)]">
+          <h2 className="text-base font-medium text-[var(--text-primary)]">
             No Uploaded Material Yet
           </h2>
-          <p className="mt-1.5 max-w-sm text-sm text-[var(--text-muted)]">
-            Paste an academic paper or upload a PDF in Ingest to mine your own{' '}
-            <span className="font-mono-tabular">i+1</span> cards, or switch back to Chill / Sharp.
+          <p className="mt-1.5 max-w-xs text-xs leading-relaxed text-[var(--text-muted)]">
+            Upload a PDF or paste academic prose in Ingest to build your personal feed, or switch
+            to Chill / Sharp.
           </p>
           <button
             type="button"
             onClick={onGoToIngest}
-            className="mt-5 inline-flex items-center gap-2 rounded-xl bg-[var(--accent)] px-5 py-2.5 text-sm font-semibold text-[var(--accent-contrast)] transition active:scale-[0.97]"
+            className="mt-4 inline-flex items-center gap-2 rounded-xl bg-[var(--accent)] px-4 py-2.5 text-xs font-semibold text-[var(--accent-contrast)] transition active:scale-[0.97]"
           >
             <span>Upload PDF or Paste Text</span>
-            <ArrowRight className="h-4 w-4" />
+            <ArrowRight className="h-3.5 w-3.5" />
           </button>
         </motion.div>
       ) : (
-        <div className="flex flex-1 flex-col justify-between gap-4">
-          <AnimatePresence mode="wait">
-            <motion.article
-              key={currentCard.id}
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -10 }}
-              transition={{ type: 'spring', stiffness: 360, damping: 30 }}
-              className="editorial-surface flex flex-1 flex-col justify-between rounded-2xl p-6 sm:p-7"
-            >
-              <div>
-                <div className="mb-5 flex items-center justify-between gap-2">
-                  <div className="flex items-center gap-2 text-[11px] font-medium uppercase tracking-widest">
-                    <span className="text-[var(--accent)]">
-                      {currentCard.kind === 'cloze' ? 'Logic-Cloze' : 'Chunk'}
-                    </span>
-                    {currentCard.sourceTag && (
-                      <>
-                        <span className="opacity-25">·</span>
-                        <span className="truncate text-[var(--text-muted)]">
-                          {currentCard.sourceTag}
+        <>
+          {/* Middle Scroll-Safe Card Container (flex-1 min-h-0) */}
+          <div className="flex min-h-0 flex-1 flex-col justify-center overflow-y-auto">
+            <AnimatePresence mode="wait">
+              <motion.article
+                key={currentCard.id + (activeSelection.isRetry ? '-retry' : '')}
+                initial={{ opacity: 0, x: 14 }}
+                animate={{ opacity: 1, x: 0 }}
+                exit={{ opacity: 0, x: -14 }}
+                transition={{ type: 'spring', stiffness: 380, damping: 30 }}
+                className="editorial-surface flex max-h-full flex-col justify-between overflow-y-auto rounded-2xl p-4 sm:p-6"
+              >
+                <div>
+                  <div className="mb-3 flex items-center justify-between gap-2">
+                    <div className="flex min-w-0 items-center gap-2 text-[10px] font-medium uppercase tracking-widest">
+                      {activeSelection.isRetry && (
+                        <span className="inline-flex items-center gap-1 rounded border border-[var(--accent-border)] bg-[var(--accent-tint)] px-1.5 py-0.5 text-[10px] font-semibold text-[var(--accent)]">
+                          <RotateCcw className="h-2.5 w-2.5" />
+                          Retry
                         </span>
-                      </>
-                    )}
+                      )}
+                      <span className="text-[var(--accent)]">
+                        {currentCard.kind === 'cloze'
+                          ? 'Logic-Cloze'
+                          : currentCard.kind === 'synonym'
+                            ? 'Speed Synonym'
+                            : 'Context Chunk'}
+                      </span>
+                      {currentCard.sourceTag && (
+                        <>
+                          <span className="opacity-25">·</span>
+                          <span className="truncate text-[var(--text-muted)]">
+                            {currentCard.sourceTag}
+                          </span>
+                        </>
+                      )}
+                    </div>
+
+                    <button
+                      type="button"
+                      onClick={() => speak(currentCard.sentence)}
+                      aria-label="Listen to sentence"
+                      className={`shrink-0 rounded-lg border p-1.5 transition active:scale-[0.97] ${
+                        isSpeaking
+                          ? 'animate-pulse border-[var(--accent-border)] bg-[var(--accent-tint)] text-[var(--accent)]'
+                          : 'editorial-inset text-[var(--text-muted)] hover:text-[var(--text-primary)]'
+                      }`}
+                    >
+                      <Volume2 className="h-4 w-4" />
+                    </button>
                   </div>
 
-                  <button
-                    type="button"
-                    onClick={() => speak(currentCard.sentence)}
-                    aria-label="Listen to sentence"
-                    className={`rounded-lg border p-2 transition active:scale-[0.97] ${
-                      isSpeaking
-                        ? 'animate-pulse border-[var(--accent-border)] bg-[var(--accent-tint)] text-[var(--accent)]'
-                        : 'editorial-inset text-[var(--text-muted)] hover:text-[var(--text-primary)]'
-                    }`}
-                  >
-                    <Volume2 className="h-4 w-4" />
-                  </button>
+                  {showIosHint && (
+                    <div className="mb-2 rounded-lg border border-[var(--accent-border)] bg-[var(--accent-tint)] px-2.5 py-1 text-[11px] text-[var(--accent)]">
+                      No sound? Check your iPhone silent switch.
+                    </div>
+                  )}
+
+                  <p className="font-editorial text-[18px] leading-[1.52] text-[var(--text-primary)] sm:text-[20px]">
+                    {currentCard.kind === 'cloze' && currentCard.clozeSentence
+                      ? renderClozeSentence(
+                          currentCard.clozeSentence,
+                          clozeResult,
+                          currentCard.targetChunk
+                        )
+                      : renderHighlightedSentence(currentCard.sentence, currentCard.targetChunk)}
+                  </p>
                 </div>
 
-                {showIosHint && (
-                  <div className="mb-3 rounded-lg border border-[var(--accent-border)] bg-[var(--accent-tint)] px-3 py-1.5 text-[11px] text-[var(--accent)]">
-                    No sound? Check your iPhone silent switch.
-                  </div>
-                )}
-
-                <p className="font-editorial text-[20px] leading-[1.6] text-[var(--text-primary)] sm:text-[21px]">
-                  {currentCard.kind === 'cloze' && currentCard.clozeSentence
-                    ? renderClozeSentence(
-                        currentCard.clozeSentence,
-                        clozeResult,
-                        currentCard.targetChunk
-                      )
-                    : renderHighlightedSentence(currentCard.sentence, currentCard.targetChunk)}
-                </p>
-              </div>
-
-              {/* Card Body Controls */}
-              <div className="mt-7 space-y-3">
-                {currentCard.kind === 'chunk' ? (
-                  <>
-                    <AnimatePresence>
-                      {revealStage >= 1 && (
-                        <motion.div
-                          key={`${currentCard.id}-l2`}
-                          initial={{ opacity: 0, y: 6 }}
-                          animate={{ opacity: 1, y: 0 }}
-                          exit={{ opacity: 0, y: -4 }}
-                          transition={{ type: 'spring', stiffness: 360, damping: 28 }}
-                        >
-                          <div className="editorial-inset rounded-xl p-4">
-                            <div className="mb-1 text-[10px] font-semibold uppercase tracking-widest text-[var(--text-muted)]">
-                              Plain-English Rephrase (L2)
+                {/* Mechanic-Specific Middle Content */}
+                <div className="mt-4 space-y-2">
+                  {currentCard.kind === 'chunk' && (
+                    <>
+                      <AnimatePresence>
+                        {revealStep >= 1 && (
+                          <motion.div
+                            key={`${currentCard.id}-l2`}
+                            initial={{ opacity: 0, y: 4 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            transition={{ duration: 0.16 }}
+                            className="editorial-inset rounded-xl p-3"
+                          >
+                            <div className="mb-0.5 flex items-center justify-between gap-2">
+                              <span className="text-[10px] font-semibold uppercase tracking-widest text-[var(--text-muted)]">
+                                Plain English (L2)
+                              </span>
+                              {revealStep === 1 && (
+                                <button
+                                  type="button"
+                                  onClick={() => setRevealStep(2)}
+                                  className="text-[11px] font-medium text-[var(--accent)] underline decoration-[var(--accent-border)] underline-offset-2"
+                                >
+                                  Need Hebrew?
+                                </button>
+                              )}
                             </div>
-                            <p className="text-sm leading-relaxed text-[var(--text-primary)]">
+                            <p className="text-xs leading-relaxed text-[var(--text-primary)] sm:text-sm">
                               <span className="font-medium text-[var(--accent)]">
                                 {currentCard.targetChunk}:{' '}
                               </span>
                               {currentCard.l2Rephrase}
                             </p>
-                          </div>
-                        </motion.div>
-                      )}
-                    </AnimatePresence>
+                          </motion.div>
+                        )}
+                      </AnimatePresence>
 
-                    <AnimatePresence>
-                      {revealStage >= 2 && (
-                        <motion.div
-                          key={`${currentCard.id}-l1`}
-                          initial={{ opacity: 0, y: 6 }}
-                          animate={{ opacity: 1, y: 0 }}
-                          exit={{ opacity: 0, y: -4 }}
-                          transition={{ type: 'spring', stiffness: 360, damping: 28 }}
-                        >
-                          <div
+                      <AnimatePresence>
+                        {revealStep >= 2 && (
+                          <motion.div
+                            key={`${currentCard.id}-l1`}
+                            initial={{ opacity: 0, y: 4 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            transition={{ duration: 0.16 }}
                             dir="rtl"
-                            className="rounded-xl border border-[#10B981]/30 bg-[#10B981]/[0.07] p-4 text-right"
+                            className="rounded-xl border border-[#10B981]/30 bg-[#10B981]/[0.07] px-3 py-2.5 text-right"
                           >
-                            <div
-                              dir="ltr"
-                              className="mb-1 text-[10px] font-semibold uppercase tracking-widest text-[var(--success)]"
-                            >
-                              Contextual Translation (L1)
-                            </div>
-                            <p className="text-base font-medium leading-relaxed text-[var(--text-primary)]">
+                            <p className="text-sm font-medium text-[var(--text-primary)]">
                               {currentCard.l1Translation}
                             </p>
-                          </div>
-                        </motion.div>
-                      )}
-                    </AnimatePresence>
-
-                    {revealStage < 2 && (
-                      <button
-                        type="button"
-                        onClick={() =>
-                          setRevealStage((s) => (s < 2 ? ((s + 1) as 0 | 1 | 2) : s))
-                        }
-                        className="editorial-inset flex w-full items-center justify-center rounded-xl px-4 py-3 text-sm font-medium text-[var(--text-primary)] transition hover:border-[var(--accent-border)] active:scale-[0.97]"
-                      >
-                        {revealStage === 0
-                          ? 'Tap for Plain-English Rephrase (L2)'
-                          : 'Still unclear? Tap for Hebrew (L1)'}
-                      </button>
-                    )}
-                  </>
-                ) : (
-                  <>
-                    {/* Logic-Cloze: 3 options + 4th "Not sure" button */}
-                    <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
-                      {(currentCard.clozeOptions ?? []).map((opt) => {
-                        const isChosen = clozeResult?.option?.phrase === opt.phrase;
-                        let styleObj: React.CSSProperties = {
-                          borderColor: 'var(--border-hairline)',
-                          backgroundColor: 'var(--bg-inset)',
-                          color: 'var(--text-primary)',
-                        };
-
-                        if (clozeResult) {
-                          if (opt.isCorrect) {
-                            styleObj = {
-                              borderColor: 'var(--success)',
-                              backgroundColor: 'rgba(16, 185, 129, 0.12)',
-                              color: 'var(--success)',
-                            };
-                          } else if (isChosen) {
-                            styleObj = {
-                              borderColor: 'var(--danger)',
-                              backgroundColor: 'rgba(244, 63, 94, 0.12)',
-                              color: 'var(--danger)',
-                            };
-                          } else {
-                            styleObj = {
-                              borderColor: 'var(--border-hairline)',
-                              backgroundColor: 'var(--bg-inset)',
-                              color: 'var(--text-muted)',
-                              opacity: 0.45,
-                            };
-                          }
-                        }
-
-                        return (
-                          <button
-                            key={opt.phrase}
-                            type="button"
-                            disabled={clozeResult !== null}
-                            onClick={() => handleClozeAnswer(opt, false)}
-                            style={styleObj}
-                            className="flex min-h-12 items-center justify-between rounded-xl border px-3.5 py-2.5 text-sm font-medium transition active:scale-[0.97]"
-                          >
-                            <span>{opt.phrase}</span>
-                            {clozeResult && opt.isCorrect && <Check className="h-4 w-4" />}
-                            {clozeResult && isChosen && !opt.isCorrect && (
-                              <X className="h-4 w-4" />
-                            )}
-                          </button>
-                        );
-                      })}
-                    </div>
-
-                    {!clozeResult && (
-                      <button
-                        type="button"
-                        onClick={() => handleClozeAnswer(null, true)}
-                        className="w-full py-1.5 text-center text-xs font-medium text-[var(--text-muted)] transition hover:text-[var(--text-primary)]"
-                      >
-                        Not sure
-                      </button>
-                    )}
-
-                    <AnimatePresence>
-                      {clozeResult && currentCard.clozeCategory && (
-                        <motion.div
-                          key={`${currentCard.id}-cloze-exp`}
-                          initial={{ opacity: 0, y: 6 }}
-                          animate={{ opacity: 1, y: 0 }}
-                          transition={{ type: 'spring', stiffness: 360, damping: 28 }}
-                        >
-                          <div className="editorial-inset space-y-1.5 rounded-xl p-4">
-                            <div className="flex items-center justify-between gap-2">
-                              <span className="text-[11px] font-semibold uppercase tracking-wider text-[var(--accent)]">
-                                {CONNECTOR_CATEGORIES[currentCard.clozeCategory].label}
-                              </span>
-                              <span dir="rtl" className="text-sm font-medium text-[var(--success)]">
-                                {currentCard.l1Translation}
-                              </span>
-                            </div>
-                            <p className="text-xs leading-relaxed text-[var(--text-muted)]">
-                              {CONNECTOR_CATEGORIES[currentCard.clozeCategory].explanation}
-                            </p>
-                          </div>
-                        </motion.div>
-                      )}
-                    </AnimatePresence>
-                  </>
-                )}
-              </div>
-            </motion.article>
-          </AnimatePresence>
-
-          {/* Streamlined Bottom Action Bar */}
-          <div className="shrink-0">
-            {currentCard.kind === 'cloze' ? (
-              clozeResult && (
-                <div className="flex items-center gap-2.5">
-                  {clozeResult.option?.isCorrect && (
-                    <button
-                      type="button"
-                      disabled={clozeResult.guessedFlagged}
-                      onClick={handleFlagGuessed}
-                      className="editorial-surface rounded-xl px-3.5 py-3.5 text-xs font-medium text-[var(--text-muted)] transition hover:text-[var(--text-primary)] active:scale-[0.97] disabled:opacity-50"
-                    >
-                      {clozeResult.guessedFlagged ? 'Marked Hard' : 'I guessed'}
-                    </button>
+                          </motion.div>
+                        )}
+                      </AnimatePresence>
+                    </>
                   )}
 
+                  {currentCard.kind === 'cloze' && (
+                    <>
+                      <div className="grid grid-cols-1 gap-1.5 sm:grid-cols-3">
+                        {(currentCard.clozeOptions ?? []).map((opt) => {
+                          const isChosen = clozeResult?.option?.phrase === opt.phrase;
+                          let styleObj: React.CSSProperties = {
+                            borderColor: 'var(--border-hairline)',
+                            backgroundColor: 'var(--bg-inset)',
+                            color: 'var(--text-primary)',
+                          };
+                          if (clozeResult) {
+                            if (opt.isCorrect) {
+                              styleObj = {
+                                borderColor: 'var(--success)',
+                                backgroundColor: 'rgba(16, 185, 129, 0.12)',
+                                color: 'var(--success)',
+                              };
+                            } else if (isChosen) {
+                              styleObj = {
+                                borderColor: 'var(--danger)',
+                                backgroundColor: 'rgba(244, 63, 94, 0.12)',
+                                color: 'var(--danger)',
+                              };
+                            } else {
+                              styleObj = {
+                                borderColor: 'var(--border-hairline)',
+                                backgroundColor: 'var(--bg-inset)',
+                                color: 'var(--text-muted)',
+                                opacity: 0.45,
+                              };
+                            }
+                          }
+                          return (
+                            <button
+                              key={opt.phrase}
+                              type="button"
+                              disabled={clozeResult !== null}
+                              onClick={() => handleClozeAnswer(opt, false)}
+                              style={styleObj}
+                              className="flex min-h-10 items-center justify-between rounded-xl border px-3 py-2 text-xs font-medium transition active:scale-[0.97] sm:text-sm"
+                            >
+                              <span>{opt.phrase}</span>
+                              {clozeResult && opt.isCorrect && <Check className="h-3.5 w-3.5" />}
+                              {clozeResult && isChosen && !opt.isCorrect && (
+                                <X className="h-3.5 w-3.5" />
+                              )}
+                            </button>
+                          );
+                        })}
+                      </div>
+
+                      {!clozeResult && (
+                        <button
+                          type="button"
+                          onClick={() => handleClozeAnswer(null, true)}
+                          className="w-full py-1 text-center text-xs font-medium text-[var(--text-muted)] hover:text-[var(--text-primary)]"
+                        >
+                          Not sure
+                        </button>
+                      )}
+
+                      {clozeResult && currentCard.clozeCategory && (
+                        <motion.div
+                          initial={{ opacity: 0, y: 4 }}
+                          animate={{ opacity: 1, y: 0 }}
+                          className="editorial-inset rounded-xl p-3"
+                        >
+                          <div className="flex items-center justify-between gap-2">
+                            <span className="text-[10px] font-semibold uppercase tracking-wider text-[var(--accent)]">
+                              {CONNECTOR_CATEGORIES[currentCard.clozeCategory].label}
+                            </span>
+                            <span dir="rtl" className="text-xs font-medium text-[var(--success)]">
+                              {currentCard.l1Translation}
+                            </span>
+                          </div>
+                          <p className="mt-1 text-xs leading-snug text-[var(--text-muted)]">
+                            {CONNECTOR_CATEGORIES[currentCard.clozeCategory].explanation}
+                          </p>
+                        </motion.div>
+                      )}
+                    </>
+                  )}
+
+                  {currentCard.kind === 'synonym' && (
+                    <>
+                      <div className="grid grid-cols-1 gap-1.5">
+                        {(currentCard.synonymOptions ?? []).map((opt) => {
+                          const isChosen = synonymResult?.option?.text === opt.text;
+                          let styleObj: React.CSSProperties = {
+                            borderColor: 'var(--border-hairline)',
+                            backgroundColor: 'var(--bg-inset)',
+                            color: 'var(--text-primary)',
+                          };
+                          if (synonymResult) {
+                            if (opt.isCorrect) {
+                              styleObj = {
+                                borderColor: 'var(--success)',
+                                backgroundColor: 'rgba(16, 185, 129, 0.12)',
+                                color: 'var(--success)',
+                              };
+                            } else if (isChosen) {
+                              styleObj = {
+                                borderColor: 'var(--danger)',
+                                backgroundColor: 'rgba(244, 63, 94, 0.12)',
+                                color: 'var(--danger)',
+                              };
+                            } else {
+                              styleObj = {
+                                borderColor: 'var(--border-hairline)',
+                                backgroundColor: 'var(--bg-inset)',
+                                color: 'var(--text-muted)',
+                                opacity: 0.45,
+                              };
+                            }
+                          }
+                          return (
+                            <button
+                              key={opt.text}
+                              type="button"
+                              disabled={synonymResult !== null}
+                              onClick={() => handleSynonymAnswer(opt, false)}
+                              style={styleObj}
+                              className="flex min-h-10 items-center justify-between rounded-xl border px-3.5 py-2 text-left text-xs font-medium transition active:scale-[0.97] sm:text-sm"
+                            >
+                              <span>{opt.text}</span>
+                              {synonymResult && opt.isCorrect && (
+                                <Check className="h-3.5 w-3.5 shrink-0" />
+                              )}
+                              {synonymResult && isChosen && !opt.isCorrect && (
+                                <X className="h-3.5 w-3.5 shrink-0" />
+                              )}
+                            </button>
+                          );
+                        })}
+                      </div>
+
+                      {!synonymResult && (
+                        <button
+                          type="button"
+                          onClick={() => handleSynonymAnswer(null, true)}
+                          className="w-full py-1 text-center text-xs font-medium text-[var(--text-muted)] hover:text-[var(--text-primary)]"
+                        >
+                          Not sure
+                        </button>
+                      )}
+                    </>
+                  )}
+                </div>
+              </motion.article>
+            </AnimatePresence>
+          </div>
+
+          {/* Locked Bottom Thumb Action Zone (shrink-0) */}
+          <div className="shrink-0 pt-0.5">
+            {currentCard.kind === 'chunk' &&
+              (revealStep === 0 ? (
+                <div className="grid grid-cols-2 gap-2.5">
                   <button
                     type="button"
-                    onClick={() => advanceAfterCard(currentCard)}
-                    className="flex min-h-13 flex-1 items-center justify-center gap-2 rounded-xl bg-[var(--accent)] px-5 py-3 text-sm font-semibold text-[var(--accent-contrast)] transition active:scale-[0.97]"
+                    onClick={() => setRevealStep(1)}
+                    className="editorial-surface flex min-h-12 items-center justify-center rounded-xl px-3 py-2.5 text-xs font-medium text-[var(--text-primary)] transition hover:border-[var(--accent-border)] active:scale-[0.97] sm:text-sm"
                   >
-                    <span>Next</span>
-                    <ArrowRight className="h-4 w-4" />
+                    Hint (Plain English)
+                  </button>
+                  <button
+                    type="button"
+                    onClick={handleChunkKnowInstant}
+                    className="flex min-h-12 items-center justify-center gap-1.5 rounded-xl bg-[var(--accent)] px-3 py-2.5 text-xs font-semibold text-[var(--accent-contrast)] transition active:scale-[0.97] sm:text-sm"
+                  >
+                    <Check className="h-4 w-4" />
+                    <span>I know this</span>
                   </button>
                 </div>
-              )
-            ) : (
-              <div
-                className={`grid grid-cols-3 gap-2 transition-opacity duration-200 ${
-                  revealStage >= 1 ? 'opacity-100' : 'pointer-events-none opacity-35'
-                }`}
-              >
-                <button
-                  type="button"
-                  disabled={revealStage < 1}
-                  onClick={() => handleChunkGrade(Rating.Again, false)}
-                  className="editorial-surface flex min-h-14 flex-col items-center justify-center rounded-xl px-2 py-2 text-center transition hover:border-[var(--danger)] active:scale-[0.97]"
-                >
-                  <span className="text-xs font-medium text-[var(--text-primary)]">
+              ) : (
+                <div className="grid grid-cols-2 gap-2.5">
+                  <button
+                    type="button"
+                    onClick={() => handleChunkPostReveal(true)}
+                    className="editorial-surface flex min-h-12 items-center justify-center rounded-xl px-3 py-2.5 text-xs font-medium text-[var(--text-primary)] transition hover:border-[var(--danger)] active:scale-[0.97] sm:text-sm"
+                  >
                     Still learning
-                  </span>
-                  <span className="font-mono-tabular mt-0.5 text-[10px] text-[var(--text-muted)]">
-                    {chunkIntervals ? chunkIntervals[Rating.Again] : '1m'}
-                  </span>
-                </button>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => handleChunkPostReveal(false)}
+                    className="flex min-h-12 items-center justify-center rounded-xl bg-[var(--accent)] px-3 py-2.5 text-xs font-semibold text-[var(--accent-contrast)] transition active:scale-[0.97] sm:text-sm"
+                  >
+                    Got it
+                  </button>
+                </div>
+              ))}
 
+            {currentCard.kind === 'cloze' && clozeResult && (
+              <div className="flex items-center gap-2">
+                {clozeResult.option?.isCorrect && (
+                  <button
+                    type="button"
+                    disabled={clozeResult.guessedFlagged}
+                    onClick={handleFlagGuessed}
+                    className="editorial-surface min-h-12 rounded-xl px-3.5 py-2.5 text-xs font-medium text-[var(--text-muted)] transition hover:text-[var(--text-primary)] active:scale-[0.97] disabled:opacity-50"
+                  >
+                    {clozeResult.guessedFlagged ? 'Marked Hard' : 'I guessed'}
+                  </button>
+                )}
                 <button
                   type="button"
-                  disabled={revealStage < 1}
-                  onClick={() => handleChunkGrade(Rating.Hard, true)}
-                  className="editorial-surface flex min-h-14 flex-col items-center justify-center rounded-xl px-2 py-2 text-center transition hover:border-[var(--accent-border)] active:scale-[0.97]"
-                >
-                  <span className="text-xs font-medium text-[var(--text-primary)]">
-                    Got it (hint)
-                  </span>
-                  <span className="font-mono-tabular mt-0.5 text-[10px] text-[var(--text-muted)]">
-                    {chunkIntervals ? chunkIntervals[Rating.Hard] : '5m'}
-                  </span>
-                </button>
-
-                <button
-                  type="button"
-                  disabled={revealStage < 1}
                   onClick={() =>
-                    handleChunkGrade(revealStage >= 2 ? Rating.Good : Rating.Easy, true)
+                    updateQueuesAndAdvance(currentCard, Boolean(clozeResult.option?.isCorrect))
                   }
-                  className="flex min-h-14 flex-col items-center justify-center rounded-xl bg-[var(--accent)] px-2 py-2 text-center transition active:scale-[0.97]"
+                  className="flex min-h-12 flex-1 items-center justify-center gap-2 rounded-xl bg-[var(--accent)] px-4 py-2.5 text-sm font-semibold text-[var(--accent-contrast)] transition active:scale-[0.97]"
                 >
-                  <span className="text-xs font-semibold text-[var(--accent-contrast)]">
-                    Easy / Natural
-                  </span>
-                  <span className="font-mono-tabular mt-0.5 text-[10px] text-[var(--accent-contrast)]/80">
-                    {chunkIntervals
-                      ? chunkIntervals[revealStage >= 2 ? Rating.Good : Rating.Easy]
-                      : revealStage >= 2
-                        ? '10m'
-                        : '4d'}
-                  </span>
+                  <span>Next</span>
+                  <ArrowRight className="h-4 w-4" />
                 </button>
               </div>
             )}
+
+            {currentCard.kind === 'synonym' && synonymResult && (
+              <button
+                type="button"
+                onClick={() =>
+                  updateQueuesAndAdvance(currentCard, Boolean(synonymResult.option?.isCorrect))
+                }
+                className="flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-[var(--accent)] px-4 py-2.5 text-sm font-semibold text-[var(--accent-contrast)] transition active:scale-[0.97]"
+              >
+                <span>Next</span>
+                <ArrowRight className="h-4 w-4" />
+              </button>
+            )}
           </div>
-        </div>
+        </>
       )}
     </div>
   );
