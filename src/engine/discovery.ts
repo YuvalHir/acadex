@@ -1,5 +1,6 @@
 import { DISCOVERY_CARDS } from '../data/discoveryCards';
-import type { AcademicCardContent, GameMode, PlayMood } from '../types';
+import { initAcadexCard } from './fsrsService';
+import type { AcadexCard, AcademicCardContent, GameMode, PlayMood } from '../types';
 
 /**
  * Phase 6.5: weighted-random "Discovery" card flow.
@@ -71,6 +72,16 @@ export function pickDiscoveryCard(
   const remaining = DISCOVERY_CARDS.filter((c) => !usedIds.has(c.id) && !(isSeen && isSeen(c)));
   if (remaining.length === 0) return null;
   return remaining[Math.floor(rand() * remaining.length) % remaining.length];
+}
+
+/**
+ * Discovery "Practice": adds exactly one reviewable FSRS card (idempotent).
+ * Discovery "Skip" never calls this, so nothing is saved.
+ * Returns the same array reference when the card is already in the deck.
+ */
+export function addDiscoveryToDeck(cards: AcadexCard[], content: AcademicCardContent): AcadexCard[] {
+  if (cards.some((c) => c.id === content.id)) return cards;
+  return [...cards, initAcadexCard(content)];
 }
 
 /** Advances the flow counters after a card is served. */

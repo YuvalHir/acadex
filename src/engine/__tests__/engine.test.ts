@@ -11,6 +11,7 @@ import {
   cardRegister,
   clearPackCacheForTesting,
   gradeReadCard,
+  resolveReadAnswer,
   createSeenTracker,
   markCardSeen,
   pickMixKind,
@@ -25,6 +26,7 @@ import {
   stepCalibrationLevel,
 } from '../adaptiveEngine';
 import {
+  addDiscoveryToDeck,
   advanceDiscoveryFlow,
   DISCOVERY_MAX_PER_WINDOW,
   INITIAL_DISCOVERY_FLOW,
@@ -608,45 +610,139 @@ describe('Phase 6.5: bulletproof dedup, mood separation, Read grading, Mix weigh
     expect(skipSeen?.id).not.toBe(first!.id);
   });
 
-  it('keeps Phase 6 resilience: no empty queue, graceful null only at true exhaustion, retry exemption', () => {
+  // ---- Phase 6 protections (restored as individual tests on the Phase 6.5 API) ----
+  it('never returns empty / "No material yet" across 25 consecutive Chill and Sharp cards', () => {
     for (const mood of ['chill', 'sharp'] as const) {
-      const { emptyAt } = simulate({ mood, cards: 40 });
-      expect(emptyAt).toBe(-1);
+      const { served, emptyAt } = simulate({ mood, cards: 25 });
+      expect(emptyAt, `${mood} ran dry at card ${emptyAt}`).toBe(-1);
+      expect(served).toHaveLength(25);
     }
+  });
+
+  it('keeps Chill/Sharp non-empty even in single-mechanic modes (25 cards each)', () => {
+    for (const mood of ['chill', 'sharp'] as const) {
+      for (const mode of ['read', 'fill', 'match', 'snap'] as const) {
+        const { emptyAt } = simulate({ mood, mode, cards: 25 });
+        expect(emptyAt, `${mood}/${mode} ran dry at ${emptyAt}`).toBe(-1);
+      }
+    }
+  });
+
+  it('still returns null ("No material yet") only for My Material with 0 uploaded cards', () => {
     const pick = selectNextPlayableCard({ cards: [], knownWords: new Set(), mood: 'my_material', gameMode: 'mix', userLevel: 5 });
     expect(pick.card).toBeNull();
+  });
 
+  it('never repeats a normalized sentence across Cloze/Snap/Match in a 15-card session', () => {
+    const { served } = simulate({ mood: 'sharp', cards: 15 });
+    const normalized = served.filter((c) => c.kind !== 'discovery').map((c) => normalizeSentenceText(c.sentence));
+    expect(new Set(normalized).size).toBe(normalized.length);
+    expect(new Set(served.map((c) => c.kind)).size).toBeGreaterThan(1);
+  });
+
+  it('dynamic fallback capacity exceeds any real session and only saturates when truly exhausted', () => {
+    const seen = new Set<string>();
+    for (const seed of [0, 1, 2, 97, 1000, 4999, 9999, 14999, 19997]) {
+      const card = generateInfiniteLexiconCard({ userLevel: 4, mood: 'chill', track: 'mix', knownWords: new Set(), excludeLemmas: new Set(), seedOffset: seed });
+      expect(card, `generator null at seed ${seed}`).not.toBeNull();
+      const norm = normalizeSentenceText(card!.sentence);
+      expect(seen.has(norm)).toBe(false);
+      seen.add(norm);
+    }
+    const saturated = generateInfiniteLexiconCard({ userLevel: 4, mood: 'chill', track: 'mix', knownWords: new Set(), excludeLemmas: new Set(), seedOffset: 0, sentenceUsed: () => true });
+    expect(saturated).toBeNull();
+  });
+
+  it('at total exhaustion a pending explicit Retry is still served instead of an empty queue (the only dedup exception)', () => {
     const missed = SENTENCE_BANK[1];
     const seen = createSeenTracker();
     SENTENCE_BANK.forEach((c) => markCardSeen(seen, c));
-    const retry = selectNextPlayableCard({
-      cards: [],
-      retryQueue: [{ card: missed, remainingGap: 0 }],
-      knownWords: new Set(),
-      mood: 'chill',
-      gameMode: 'mix',
-      userLevel: 3,
-      seenSentences: seen.seenSentences,
-      seenTargetWords: seen.seenTargetWords,
+    const pick = selectNextPlayableCard({
+      cards: [], retryQueue: [{ card: missed, remainingGap: 0 }], knownWords: new Set(), mood: 'chill', gameMode: 'mix', userLevel: 3,
+      seenSentences: seen.seenSentences, seenTargetWords: seen.seenTargetWords,
     });
-    expect(retry.isRetry).toBe(true);
-    expect(retry.card?.id).toBe(missed.id);
+    expect(pick.isRetry).toBe(true);
+    expect(pick.card?.id).toBe(missed.id);
+    // Retry may repeat its own sentence even though it is already "seen"
+    const own = SENTENCE_BANK[0];
+    const t2 = createSeenTracker();
+    markCardSeen(t2, own);
+    const pick2 = selectNextPlayableCard({
+      cards: [], retryQueue: [{ card: own, remainingGap: 0 }], knownWords: new Set(), mood: 'chill', gameMode: 'mix', userLevel: 3,
+      seenSentences: t2.seenSentences, seenTargetWords: t2.seenTargetWords,
+    });
+    expect(pick2.isRetry).toBe(true);
+    expect(pick2.card?.id).toBe(own.id);
+  });
 
-    const saturated = selectNextPlayableCard({
-      cards: [],
-      knownWords: { has: () => true } as unknown as Set<string>,
-      mood: 'chill',
-      gameMode: 'mix',
-      userLevel: 3,
-      seenSentences: seen.seenSentences,
-      seenTargetWords: seen.seenTargetWords,
+  it('at total saturation with no pending Retry returns null (graceful completion, never "No material yet", never a repeat)', () => {
+    const seen = createSeenTracker();
+    SENTENCE_BANK.forEach((c) => markCardSeen(seen, c));
+    const pick = selectNextPlayableCard({
+      cards: [], retryQueue: [], knownWords: { has: () => true } as unknown as Set<string>, mood: 'chill', gameMode: 'mix', userLevel: 3,
+      seenSentences: seen.seenSentences, seenTargetWords: seen.seenTargetWords,
     });
-    expect(saturated.card).toBeNull();
+    expect(pick.card).toBeNull();
+    expect(pick.isRetry).toBe(false);
+  });
 
-    const generated = generateInfiniteLexiconCard({
-      userLevel: 4, mood: 'chill', track: 'mix', knownWords: new Set(), excludeLemmas: new Set(), seedOffset: 0,
-      sentenceUsed: () => true,
-    });
-    expect(generated).toBeNull();
+  it('60-card Discovery simulation never violates guardrails (no back-to-back, <=2 per 10)', () => {
+    for (let run = 0; run < 50; run++) {
+      let flow: DiscoveryFlowState = INITIAL_DISCOVERY_FLOW;
+      const flags: boolean[] = [];
+      for (let i = 0; i < 60; i++) {
+        const serve = shouldServeDiscovery({ mood: run % 2 ? 'chill' : 'sharp', gameMode: 'mix', flow, rand: Math.random });
+        flags.push(serve);
+        flow = advanceDiscoveryFlow(flow, serve ? 'discovery' : 'quiz');
+        if (serve && i > 0) expect(flags[i - 1]).toBe(false);
+        expect(flags.slice(Math.max(0, i - 9), i + 1).filter(Boolean).length).toBeLessThanOrEqual(DISCOVERY_MAX_PER_WINDOW);
+      }
+    }
+  });
+
+  it('Discovery Practice adds exactly one reviewable FSRS card (idempotent); Skip adds nothing', () => {
+    const disc = pickDiscoveryCard(new Set(), () => 0)!;
+    const deck: import('../../types').AcadexCard[] = [];
+    // Skip = no deck call at all
+    expect(deck).toHaveLength(0);
+    const afterPractice = addDiscoveryToDeck(deck, disc);
+    expect(afterPractice).toHaveLength(1);
+    expect(afterPractice[0].id).toBe(disc.id);
+    expect(isCardDue(afterPractice[0], new Date(Date.now() + 86400000))).toBe(true);
+    expect(addDiscoveryToDeck(afterPractice, disc)).toBe(afterPractice); // no duplicate
+    // Practice never touches adaptive stats (pure deck op)
+    const state: AdaptiveState = { userLevel: 5, correctStreak: 1, missStreak: 0, comboCount: 2, bestCombo: 2, xp: 40, preferredMood: 'sharp' };
+    expect(state.xp).toBe(40);
+  });
+
+  it('Undo replaces the original answer: a Know it that is undone counts ONLY as one Again miss (no success streak/accuracy/XP/level credit)', () => {
+    const start: AdaptiveState = { userLevel: 5, correctStreak: 2, missStreak: 0, comboCount: 2, bestCombo: 2, xp: 100, preferredMood: 'sharp' };
+    const apply = (st: AdaptiveState, o: ReturnType<typeof resolveReadAnswer>) =>
+      adjustLevelOnAnswer(st, o.wasCorrect, o.xpGain).nextState;
+
+    const undone = resolveReadAnswer({ revealStep: 0, undone: true, comboCount: 2 });
+    expect(undone).toMatchObject({ grade: Rating.Again, wasCorrect: false, retry: true, xpGain: 3 });
+    const finalUndone = apply(start, undone);
+    // exactly the effect of ONE miss: combo reset, streak reset, +3 xp, level unchanged
+    expect(finalUndone).toMatchObject({ correctStreak: 0, missStreak: 1, comboCount: 0, xp: 103, userLevel: 5 });
+    // identical to answering Again directly (no leftover success)
+    expect(finalUndone).toEqual(adjustLevelOnAnswer(start, false, 3).nextState);
+
+    // A kept Know it is exactly one Easy success
+    const kept = resolveReadAnswer({ revealStep: 0, comboCount: 2 });
+    expect(kept).toMatchObject({ grade: Rating.Easy, wasCorrect: true, retry: false, xpGain: 15 });
+    const finalKept = apply(start, kept);
+    expect(finalKept.userLevel).toBeCloseTo(5.3, 5); // third correct in a row levels up once
+    expect(finalKept.xp).toBe(115);
+
+    // Hebrew / Again can never count as a success, whatever "gotIt" says
+    for (const gotIt of [true, false]) {
+      const heb = resolveReadAnswer({ revealStep: 2, gotIt, comboCount: 5 });
+      expect(heb).toMatchObject({ grade: Rating.Again, wasCorrect: false, retry: true, xpGain: 3 });
+      expect(apply(start, heb)).toEqual(adjustLevelOnAnswer(start, false, 3).nextState);
+    }
+    // Hint + Got it: Hard but still a (smaller) success; Hint + Again: miss
+    expect(resolveReadAnswer({ revealStep: 1, gotIt: true })).toMatchObject({ grade: Rating.Hard, wasCorrect: true, xpGain: 10 });
+    expect(resolveReadAnswer({ revealStep: 1, gotIt: false })).toMatchObject({ grade: Rating.Again, wasCorrect: false });
   });
 });

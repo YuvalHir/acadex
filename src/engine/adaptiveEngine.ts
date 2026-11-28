@@ -879,6 +879,22 @@ export function advanceRetryQueue(
 }
 
 /**
+ * The ONE final answer effect for a Read card (grade, success flag for
+ * streak/accuracy/level, XP, retry). Know it is only committed after the 3s
+ * Undo window, so an undone answer never also counts as a success.
+ */
+export function resolveReadAnswer(params: {
+  revealStep: 0 | 1 | 2;
+  gotIt?: boolean;
+  undone?: boolean;
+  comboCount?: number;
+}): { grade: Grade; wasCorrect: boolean; retry: boolean; xpGain: number } {
+  const base = gradeReadCard(params);
+  const xpGain = base.retry ? 3 : params.revealStep === 0 ? 10 + ((params.comboCount ?? 0) >= 2 ? 5 : 0) : 10;
+  return { ...base, xpGain };
+}
+
+/**
  * FSRS grade for a Read (Context Chunk) card by how much help was needed:
  * - no hint + Know it (not undone): Easy
  * - Hint (Plain English) + Got it: Hard

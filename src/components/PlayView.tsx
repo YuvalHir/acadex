@@ -16,7 +16,7 @@ import { Rating, type Grade } from 'ts-fsrs';
 import {
   advanceRetryQueue,
   createSeenTracker,
-  gradeReadCard,
+  resolveReadAnswer,
   isCardSeen,
   loadLevelPack,
   markCardSeen,
@@ -24,7 +24,6 @@ import {
   type RetryQueueItem,
   type SeenTracker,
 } from '../engine/adaptiveEngine';
-import { initAcadexCard } from '../engine/fsrsService';
 import {
   advanceDiscoveryFlow,
   INITIAL_DISCOVERY_FLOW,
@@ -275,8 +274,7 @@ export function PlayView({
   // Per-card state
   const [revealStep, setRevealStep] = useState<0 | 1 | 2>(0);
   const [chunkKnow, setChunkKnow] = useState<{
-    saved: AcadexCard;
-    snapshot: AcadexCard | null;
+    original: AcademicCardContent;
     undone: boolean;
   } | null>(null);
   const [clozeResult, setClozeResult] = useState<{
@@ -670,46 +668,59 @@ export function PlayView({
     advanceAfterDiscovery(currentCard);
   };
 
-  /** Read + "Know it" (no hint): Easy now, flash the answer 3s with an Undo option. */
+  /**
+   * Read + "Know it" (no hint): flash the answer for 3s with an Undo option.
+   * NOTHING is recorded yet: the single final answer effect (Easy, or Again if
+   * undone) is committed once, when the flash ends / Next is tapped / the
+   * session is closed. An undone answer therefore never also counts as success.
+   */
   const handleChunkKnowInstant = () => {
     if (!currentCard || chunkKnow) return;
     playSuccessChime(settings.soundEnabled, adaptive.comboCount + 1);
-    const snapshot = 'fsrs' in currentCard ? currentCard : null;
-    const original = currentCard;
-    const saved = onRecordAnswer({
-      cardContent: currentCard,
-      grade: Rating.Easy,
-      wasCorrect: true,
-      xpGain: 10 + (adaptive.comboCount >= 2 ? 5 : 0),
-    });
-    setActiveSelection((prev) => ({ ...prev, card: saved, isFromDeck: true }));
-    setChunkKnow({
-      saved,
-      snapshot: snapshot ?? initAcadexCard(original),
-      undone: false,
-    });
-    scheduleAutoAdvance(saved, KNOW_FLASH_MS);
+    setChunkKnow({ original: currentCard as AcademicCardContent, undone: false });
+    clearAutoAdvance();
+    autoAdvanceTimerRef.current = window.setTimeout(() => finalizeRef.current(true), KNOW_FLASH_MS);
   };
 
-  /** "Actually, I didn't": cancel the timer, override Easy with Again, retry 3-4 cards later. */
+  /** "Actually, I didn't": cancel the timer; the final effect becomes Again + Retry. */
   const handleChunkUndo = () => {
     if (!chunkKnow || chunkKnow.undone) return;
     clearAutoAdvance();
     playMissThud(settings.soundEnabled);
-    onRecordAnswer({
-      cardContent: chunkKnow.snapshot ?? chunkKnow.saved,
-      grade: Rating.Again,
-      wasCorrect: false,
-      xpGain: 0,
-      overrideExistingCardId: chunkKnow.saved.id,
-    });
     setChunkKnow({ ...chunkKnow, undone: true });
   };
+
+  /** Commits the one final Read "Know it" answer; optionally advances. */
+  const finalizeChunkKnow = (advance: boolean) => {
+    if (!chunkKnow) return;
+    clearAutoAdvance();
+    const outcome = resolveReadAnswer({
+      revealStep: 0,
+      undone: chunkKnow.undone,
+      comboCount: adaptive.comboCount,
+    });
+    const saved = onRecordAnswer({
+      cardContent: chunkKnow.original,
+      grade: outcome.grade,
+      wasCorrect: outcome.wasCorrect,
+      xpGain: outcome.xpGain,
+    });
+    if (advance) {
+      advanceAfterCard(saved, outcome.wasCorrect);
+    } else {
+      setChunkKnow(null);
+      setSessionAnswered((n) => n + 1);
+      setSessionCorrect((n) => n + (outcome.wasCorrect ? 1 : 0));
+      setSessionWords((prev) => [...prev, saved.targetLemma]);
+    }
+  };
+  const finalizeRef = useRef<(advance: boolean) => void>(() => {});
+  finalizeRef.current = finalizeChunkKnow;
 
   const handleChunkKnowNext = () => {
     if (!chunkKnow || !currentCard) return;
     playTapTick(settings.soundEnabled);
-    advanceAfterCard(chunkKnow.saved, !chunkKnow.undone);
+    finalizeChunkKnow(true);
   };
 
   /**
@@ -718,7 +729,11 @@ export function PlayView({
    */
   const handleChunkPostReveal = (again: boolean) => {
     if (!currentCard) return;
-    const outcome = gradeReadCard({ revealStep, gotIt: !again });
+    const outcome = resolveReadAnswer({
+      revealStep,
+      gotIt: !again,
+      comboCount: adaptive.comboCount,
+    });
     if (outcome.retry) playMissThud(settings.soundEnabled);
     else playTapTick(settings.soundEnabled);
 
@@ -726,7 +741,7 @@ export function PlayView({
       cardContent: currentCard,
       grade: outcome.grade,
       wasCorrect: outcome.wasCorrect,
-      xpGain: outcome.retry ? 3 : 10,
+      xpGain: outcome.xpGain,
     });
     advanceAfterCard(saved, !outcome.retry);
   };
@@ -735,6 +750,12 @@ export function PlayView({
     playTapTick(settings.soundEnabled);
     clearAutoAdvance();
     stop();
+    if (chunkKnow) {
+      // Commit the pending Know it (or undone) answer exactly once before leaving
+      finalizeChunkKnow(false);
+      setShowSummary(true);
+      return;
+    }
     if (sessionAnswered === 0) {
       onExit();
       return;

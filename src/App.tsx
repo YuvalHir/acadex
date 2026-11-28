@@ -7,6 +7,7 @@ import { OnboardingView } from './components/OnboardingView';
 import { PlayView } from './components/PlayView';
 import { SettingsView } from './components/SettingsView';
 import { adjustLevelOnAnswer, getCefrBand } from './engine/adaptiveEngine';
+import { addDiscoveryToDeck } from './engine/discovery';
 import { runHybridExtraction, type ExtractionStats } from './engine/extractor';
 import { initAcadexCard, scheduleAcadexCard } from './engine/fsrsService';
 import {
@@ -185,9 +186,8 @@ export function App() {
   // Discovery "Save" adds the insight to the FSRS deck without touching quiz stats
   const handleSaveDiscovery = useCallback((cardContent: AcademicCardContent) => {
     setCards((prev) => {
-      if (prev.some((c) => c.id === cardContent.id)) return prev;
-      const next = [...prev, initAcadexCard(cardContent)];
-      saveCards(next);
+      const next = addDiscoveryToDeck(prev, cardContent);
+      if (next !== prev) saveCards(next);
       return next;
     });
   }, []);
