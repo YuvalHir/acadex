@@ -66,7 +66,7 @@ export function TriageView({
   }
 
   return (
-    <div className="flex min-h-[calc(100dvh-5.5rem)] flex-col justify-between gap-4">
+    <div className="flex min-h-[calc(100dvh-9rem)] flex-col justify-between gap-4">
       {/* Triage Header & Extraction Summary */}
       <div className="space-y-2">
         <div className="flex items-center justify-between">
@@ -175,7 +175,7 @@ export function TriageView({
       </article>
 
       {/* Bottom Thumb Zone Controls */}
-      <div className="sticky bottom-[4.5rem] z-10 grid grid-cols-2 gap-3">
+      <div className="shrink-0 grid grid-cols-2 gap-3 pt-1">
         <button
           type="button"
           onClick={() => onMarkKnown(current)}

@@ -143,7 +143,7 @@ export function ReviewView({
   const progressPct = Math.min(100, Math.round((stats.reviewedToday / Math.max(1, dailyGoal)) * 100));
 
   return (
-    <div className="flex min-h-[calc(100dvh-5.5rem)] flex-col justify-between gap-4">
+    <div className="flex min-h-[calc(100dvh-9rem)] flex-col justify-between gap-4">
       {/* Top Progress Header */}
       <header className="glass-card rounded-2xl px-4 py-3">
         <div className="flex items-center justify-between gap-3">
@@ -396,7 +396,7 @@ export function ReviewView({
           </article>
 
           {/* Bottom Thumb Zone: FSRS Rating Buttons */}
-          <div className="sticky bottom-[4.5rem] z-10">
+          <div className="shrink-0 pt-1">
             <div
               className={`grid grid-cols-4 gap-2 transition-opacity duration-200 ${
                 isAnswerReady ? 'opacity-100' : 'pointer-events-none opacity-40'
