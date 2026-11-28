@@ -1,0 +1,2001 @@
+[
+  {
+    "lemma": "lab",
+    "level": 8,
+    "chillSentence": "The science students spent all afternoon conducting experiments inside the dark lab.",
+    "sharpSentence": "Researchers in the molecular biology lab successfully sequenced the novel viral genome yesterday.",
+    "l2Rephrase": "A room for scientific research",
+    "synonymDistractors": [
+      "factory floor",
+      "storage warehouse"
+    ],
+    "l1Hebrew": "מעבדה"
+  },
+  {
+    "lemma": "lateral",
+    "level": 8,
+    "chillSentence": "He made a quick lateral move to dodge the defender on the field.",
+    "sharpSentence": "The engineering team analyzed the lateral forces acting on the bridge during high winds.",
+    "l1Hebrew": "צידי",
+    "l2Rephrase": "Moving sideways or toward the side",
+    "synonymDistractors": [
+      "moving upward",
+      "direct ascent"
+    ]
+  },
+  {
+    "lemma": "layout",
+    "level": 8,
+    "chillSentence": "She changed the furniture layout in her bedroom to create more open space.",
+    "sharpSentence": "The graphic designer finalized the magazine layout before sending it to the print shop.",
+    "l1Hebrew": "פריסה",
+    "l2Rephrase": "The arrangement of items or space",
+    "synonymDistractors": [
+      "color scheme",
+      "font style"
+    ]
+  },
+  {
+    "lemma": "leaf",
+    "level": 8,
+    "chillSentence": "A single red leaf drifted slowly down from the tall autumn tree.",
+    "sharpSentence": "Chloroplasts within the plant leaf absorb solar energy to drive the photosynthetic process.",
+    "l1Hebrew": "עלם",
+    "l2Rephrase": "Flat green part of a plant",
+    "synonymDistractors": [
+      "tree root",
+      "stem bark"
+    ]
+  },
+  {
+    "lemma": "lecturer",
+    "level": 8,
+    "chillSentence": "The guest lecturer explained complex economic theories with surprising clarity and humor.",
+    "sharpSentence": "Senior university lecturers are often expected to balance heavy teaching loads with active research.",
+    "l1Hebrew": "מרצה",
+    "l2Rephrase": "Someone who teaches at a college",
+    "synonymDistractors": [
+      "student advisor",
+      "library clerk"
+    ]
+  },
+  {
+    "lemma": "legend",
+    "level": 8,
+    "chillSentence": "Local villagers still share the ancient legend about the monster in the lake.",
+    "sharpSentence": "The map legend provides crucial scaling information and symbols necessary for geological interpretation.",
+    "l1Hebrew": "אגדה",
+    "l2Rephrase": "Old story or map key",
+    "synonymDistractors": [
+      "historical fact",
+      "scientific proof"
+    ]
+  },
+  {
+    "lemma": "legitimate",
+    "level": 8,
+    "chillSentence": "She had a legitimate reason for missing the morning team meeting.",
+    "sharpSentence": "The defense attorney argued that the police search lacked legitimate constitutional authority.",
+    "l1Hebrew": "לגיטימי",
+    "l2Rephrase": "Valid, legal, or justifiable",
+    "synonymDistractors": [
+      "illegal action",
+      "fake copy"
+    ]
+  },
+  {
+    "lemma": "leisure",
+    "level": 8,
+    "chillSentence": "He enjoys reading mystery novels during his leisure time on the weekend.",
+    "sharpSentence": "Sociologists study how modern work patterns influence the distribution of daily leisure hours.",
+    "l1Hebrew": "פנאי",
+    "l2Rephrase": "Free time for relaxation",
+    "synonymDistractors": [
+      "work shift",
+      "busy schedule"
+    ]
+  },
+  {
+    "lemma": "lever",
+    "level": 8,
+    "chillSentence": "He pulled the heavy metal lever to open the old garage door.",
+    "sharpSentence": "Simple machines like the lever allow individuals to multiply mechanical force efficiently.",
+    "l1Hebrew": "מנוף",
+    "l2Rephrase": "A bar used to lift things",
+    "synonymDistractors": [
+      "spring coil",
+      "rotating wheel"
+    ]
+  },
+  {
+    "lemma": "lexical",
+    "level": 8,
+    "chillSentence": "Learning new words helps expand your lexical range when speaking a language.",
+    "sharpSentence": "Linguists analyze the lexical structure of a language to understand semantic relationships.",
+    "l1Hebrew": "לקסיקלי",
+    "l2Rephrase": "Relating to words or vocabulary",
+    "synonymDistractors": [
+      "grammatical rule",
+      "sound system"
+    ]
+  },
+  {
+    "lemma": "liable",
+    "level": 8,
+    "currentLevel": 8,
+    "chillSentence": "Drivers are legally liable for any damage caused during accidents.",
+    "sharpSentence": "Directors can be held personally liable for severe financial breaches within the corporation.",
+    "l2Rephrase": "legally responsible for something",
+    "synonymDistractors": [
+      "likely to happen",
+      "completely exempt"
+    ],
+    "l1Hebrew": "אחראי משפטית"
+  },
+  {
+    "lemma": "lifestyle",
+    "level": 8,
+    "currentLevel": 8,
+    "chillSentence": "A healthy lifestyle includes regular exercise and a balanced diet daily.",
+    "sharpSentence": "Epidemiological studies often correlate a sedentary lifestyle with increased cardiovascular mortality rates.",
+    "l2Rephrase": "the way a person lives",
+    "synonymDistractors": [
+      "life expectancy",
+      "living space"
+    ],
+    "l1Hebrew": "אורח חיים"
+  },
+  {
+    "lemma": "lifetime",
+    "level": 8,
+    "currentLevel": 8,
+    "chillSentence": "Visiting Japan has been my biggest dream for a lifetime.",
+    "sharpSentence": "Carbon fiber composites maintain their structural integrity throughout the operational lifetime of the aircraft.",
+    "l2Rephrase": "the duration of a life",
+    "synonymDistractors": [
+      "living standard",
+      "late period"
+    ],
+    "l1Hebrew": "משך חיים"
+  },
+  {
+    "lemma": "likelihood",
+    "level": 8,
+    "currentLevel": 8,
+    "chillSentence": "There is a high likelihood of rain later this afternoon.",
+    "sharpSentence": "Statistical models calculate the likelihood of system failure under extreme temperature fluctuations.",
+    "l2Rephrase": "the chance of something happening",
+    "synonymDistractors": [
+      "lack of proof",
+      "light intensity"
+    ],
+    "l1Hebrew": "הסתברות"
+  },
+  {
+    "lemma": "likewise",
+    "level": 8,
+    "currentLevel": 8,
+    "chillSentence": "I ordered the pasta, and my friend decided to get likewise.",
+    "sharpSentence": "Node A transmits data packets, and node B processes them in a likewise manner.",
+    "l2Rephrase": "in the same way",
+    "synonymDistractors": [
+      "likely to occur",
+      "unlike this"
+    ],
+    "l1Hebrew": "באופן דומה"
+  },
+  {
+    "lemma": "limb",
+    "level": 8,
+    "currentLevel": 8,
+    "chillSentence": "The heavy snow broke a large tree limb in the yard.",
+    "sharpSentence": "Prosthetic technology has advanced significantly to restore full mobility to a missing human limb.",
+    "l2Rephrase": "an arm or leg",
+    "synonymDistractors": [
+      "leaf stem",
+      "main trunk"
+    ],
+    "l1Hebrew": "גפה"
+  },
+  {
+    "lemma": "linear",
+    "level": 8,
+    "currentLevel": 8,
+    "chillSentence": "The museum tour followed a simple linear path through history.",
+    "sharpSentence": "The experiment demonstrated a clear linear relationship between voltage and current in the circuit.",
+    "l2Rephrase": "arranged in a straight line",
+    "synonymDistractors": [
+      "curved shape",
+      "random order"
+    ],
+    "l1Hebrew": "לינארי"
+  },
+  {
+    "lemma": "linguistic",
+    "level": 8,
+    "currentLevel": 8,
+    "chillSentence": "Learning another language helps us understand different linguistic traditions better.",
+    "sharpSentence": "Cognitive scientists analyze linguistic structures to understand how the human brain processes grammar.",
+    "l2Rephrase": "relating to language study",
+    "synonymDistractors": [
+      "logical thinking",
+      "linear motion"
+    ],
+    "l1Hebrew": "בלשני"
+  },
+  {
+    "lemma": "linguistics",
+    "level": 8,
+    "currentLevel": 8,
+    "chillSentence": "My sister studies modern linguistics at the local university campus.",
+    "sharpSentence": "Modern linguistics incorporates computational methods to analyze large corpora of spoken text.",
+    "l2Rephrase": "the scientific study of language",
+    "synonymDistractors": [
+      "foreign travel",
+      "speech therapy"
+    ],
+    "l1Hebrew": "בלשנות"
+  },
+  {
+    "lemma": "liter",
+    "level": 8,
+    "currentLevel": 8,
+    "chillSentence": "Please buy one liter of cold milk from the store.",
+    "sharpSentence": "The chemical reaction produced exactly two and a half liters of pure oxygen gas.",
+    "l2Rephrase": "a metric unit of volume",
+    "synonymDistractors": [
+      "measuring scale",
+      "literary work"
+    ],
+    "l1Hebrew": "ליטר"
+  },
+  {
+    "lemma": "liver",
+    "level": 8,
+    "chillSentence": "Eating healthy food helps keep your liver clean and strong.",
+    "sharpSentence": "The liver plays a vital role in metabolizing drugs and filtering toxins from human blood.",
+    "l2Rephrase": "Internal organ that filters toxins",
+    "synonymDistractors": [
+      "Digestive enzyme producer",
+      "Blood pumping center"
+    ],
+    "l1Hebrew": "כבד"
+  },
+  {
+    "lemma": "locally",
+    "level": 8,
+    "chillSentence": "We buy fresh vegetables locally from farmers every single weekend.",
+    "sharpSentence": "The software is designed to run locally on user devices without requiring cloud connectivity.",
+    "l2Rephrase": "In the immediate area",
+    "synonymDistractors": [
+      "Globally distributed",
+      "Remotely accessed"
+    ],
+    "l1Hebrew": "בشורה מקומית"
+  },
+  {
+    "lemma": "locus",
+    "level": 8,
+    "chillSentence": "This old theater became the locus of community protests last night.",
+    "sharpSentence": "Researchers identified the specific chromosomal locus associated with the genetic mutation.",
+    "l2Rephrase": "A particular place or central point",
+    "synonymDistractors": [
+      "Temporary boundary",
+      "Random scatter point"
+    ],
+    "l1Hebrew": "מוקד"
+  },
+  {
+    "lemma": "logical",
+    "level": 8,
+    "chillSentence": "Taking an umbrella when it looks cloudy is a logical choice.",
+    "sharpSentence": "The investigation followed a strict logical framework to deduce the root cause of failure.",
+    "l2Rephrase": "Making sense based on reason",
+    "synonymDistractors": [
+      "Emotionally driven",
+      "Randomly generated"
+    ],
+    "l1Hebrew": "הגיוני"
+  },
+  {
+    "lemma": "longitudinal",
+    "level": 8,
+    "chillSentence": "The long wooden table has a distinct longitudinal grain pattern.",
+    "sharpSentence": "A longitudinal study tracked patient health outcomes over a period of twenty years.",
+    "l2Rephrase": "Over time or lengthwise",
+    "synonymDistractors": [
+      "Cross sectional",
+      "Short duration"
+    ],
+    "l1Hebrew": "אורכי"
+  },
+  {
+    "lemma": "loop",
+    "level": 8,
+    "chillSentence": "She tied her shoelaces by making a small loop first.",
+    "sharpSentence": "The programming script uses a conditional while loop to repeat the automated validation process.",
+    "l2Rephrase": "A circular shape or repeated cycle",
+    "synonymDistractors": [
+      "Straight line",
+      "Broken fragment"
+    ],
+    "l1Hebrew": "לולאה"
+  },
+  {
+    "lemma": "lump",
+    "level": 8,
+    "chillSentence": "He dropped one sweet sugar lump into his hot morning tea.",
+    "sharpSentence": "Geologists discovered a dense mineral lump embedded deep within the metamorphic rock formation.",
+    "l2Rephrase": "A small solid mass",
+    "synonymDistractors": [
+      "Smooth liquid",
+      "Fine powder"
+    ],
+    "l1Hebrew": "גוש"
+  },
+  {
+    "lemma": "lung",
+    "level": 8,
+    "chillSentence": "Fresh mountain air fills your lung capacity with clean oxygen daily.",
+    "sharpSentence": "Pneumonia causes severe inflammation within the lung tissue, severely impairing gas exchange processes.",
+    "l2Rephrase": "Breathing organ in the chest",
+    "synonymDistractors": [
+      "Heart chamber",
+      "Muscle fiber"
+    ],
+    "l1Hebrew": "ריאה"
+  },
+  {
+    "lemma": "machinery",
+    "level": 8,
+    "chillSentence": "Heavy farm machinery rumbled across the valley during the harvest.",
+    "sharpSentence": "Cellular machinery translates messenger RNA into functional proteins essential for organism survival.",
+    "l2Rephrase": "Complex machines working together",
+    "synonymDistractors": [
+      "Simple tool",
+      "Handicraft item"
+    ],
+    "l1Hebrew": "מכונות"
+  },
+  {
+    "lemma": "magnetic",
+    "level": 8,
+    "chillSentence": "We stuck colorful magnetic letters to the refrigerator door for practice.",
+    "sharpSentence": "Earth possesses a strong magnetic field that protects the atmosphere from solar winds.",
+    "l2Rephrase": "Attracting metal or having magnetism",
+    "synonymDistractors": [
+      "Electrical resistant",
+      "Thermal insulated"
+    ],
+    "l1Hebrew": "מגנטי"
+  },
+  {
+    "lemma": "magnitude",
+    "level": 8,
+    "current_level": 8,
+    "chillSentence": "The earthquake had a massive magnitude that shook the entire town.",
+    "sharpSentence": "Scientists measured the magnitude of the stellar explosion using advanced telescopes and sensors.",
+    "l2Rephrase": "great size or importance",
+    "synonymDistractors": [
+      "sudden movement",
+      "bright color"
+    ],
+    "l1Hebrew": "גּוֹדֶל, חֲשִׁיבוּת"
+  },
+  {
+    "lemma": "mall",
+    "level": 8,
+    "current_level": 8,
+    "chillSentence": "We spent the entire afternoon walking around the crowded shopping mall.",
+    "sharpSentence": "Urban planners designed the new indoor mall to improve local commercial retail traffic.",
+    "l2Rephrase": "large indoor shopping center",
+    "synonymDistractors": [
+      "open park",
+      "office building"
+    ],
+    "l1Hebrew": "קַנְיוֹן"
+  },
+  {
+    "lemma": "manipulate",
+    "level": 8,
+    "current_level": 8,
+    "chillSentence": "He tried to manipulate his friends into paying for his lunch.",
+    "sharpSentence": "Researchers used specialized robotic arms to manipulate delicate molecular structures in the lab.",
+    "l2Rephrase": "control or influence skillfully",
+    "synonymDistractors": [
+      "destroy quickly",
+      "observe passively"
+    ],
+    "l1Hebrew": "תִּפְעֵל, הִפְעִיל מְנִיפּוּלַצְיָה"
+  },
+  {
+    "lemma": "manipulation",
+    "level": 8,
+    "current_level": 8,
+    "chillSentence": "Her subtle emotional manipulation made everyone feel sorry for her.",
+    "sharpSentence": "Gene manipulation allows researchers to study hereditary diseases with unprecedented precision.",
+    "l2Rephrase": "clever control or handling",
+    "synonymDistractors": [
+      "random accident",
+      "honest agreement"
+    ],
+    "l1Hebrew": "מְנִיפּוּלַצְיָה, תִּפְעוּל"
+  },
+  {
+    "lemma": "manual",
+    "level": 8,
+    "current_level": 8,
+    "chillSentence": "Building the wooden bookshelf required a lot of hard manual labor.",
+    "sharpSentence": "The device features a manual override switch for safety during system failures.",
+    "l2Rephrase": "done by hand or physical effort",
+    "synonymDistractors": [
+      "fully automated",
+      "digital screen"
+    ],
+    "l1Hebrew": "יָדָנִי, מִדְרִיךְ"
+  },
+  {
+    "lemma": "manuscript",
+    "level": 8,
+    "current_level": 8,
+    "chillSentence": "She kept the old handwritten manuscript hidden inside her wooden desk drawer.",
+    "sharpSentence": "Historians analyzed the ancient medieval manuscript to understand early scientific discoveries.",
+    "l2Rephrase": "original unpublished written document",
+    "synonymDistractors": [
+      "printed novel",
+      "official stamp"
+    ],
+    "l1Hebrew": "כְּתַב-יָד"
+  },
+  {
+    "lemma": "marble",
+    "level": 8,
+    "current_level": 8,
+    "chillSentence": "The grand hotel lobby featured a shiny white marble floor.",
+    "sharpSentence": "Geologists study marble formation under extreme metamorphic heat and pressure underground.",
+    "l2Rephrase": "hard polished limestone rock",
+    "synonymDistractors": [
+      "soft plastic",
+      "raw wood"
+    ],
+    "l1Hebrew": "שַׁיִשׁ"
+  },
+  {
+    "lemma": "marginal",
+    "level": 8,
+    "current_level": 8,
+    "chillSentence": "There was only a marginal improvement in her final test score.",
+    "sharpSentence": "The company reported marginal profits despite launching several new marketing campaigns this quarter.",
+    "l2Rephrase": "very small or minor",
+    "synonymDistractors": [
+      "extremely large",
+      "completely certain"
+    ],
+    "l1Hebrew": "שׁוּלִי, גְּבוּלִי"
+  },
+  {
+    "lemma": "marker",
+    "level": 8,
+    "current_level": 8,
+    "chillSentence": "He used a black permanent marker to label his moving boxes.",
+    "sharpSentence": "Biological markers in the blood help doctors diagnose diseases at an early stage.",
+    "l2Rephrase": "pen or identifying sign",
+    "synonymDistractors": [
+      "blank paper",
+      "eraser tool"
+    ],
+    "l1Hebrew": "לְהַבְלִיט, מַרְקֵר, סִמְנָה"
+  },
+  {
+    "lemma": "marrow",
+    "level": 8,
+    "current_level": 8,
+    "chillSentence": "The roasted bone marrow was served with toasted bread and salt.",
+    "sharpSentence": "Stem cell research often focuses on bone marrow because of its regenerative properties.",
+    "l2Rephrase": "soft tissue inside bones",
+    "synonymDistractors": [
+      "outer shell",
+      "muscle fiber"
+    ],
+    "l1Hebrew": "מוֹחַ הָעֶצֶם"
+  },
+  {
+    "lemma": "maternal",
+    "level": 8,
+    "chillSentence": "The stray cat showed a very strong maternal instinct today.",
+    "sharpSentence": "Researchers study maternal behavior to understand early bonding patterns in infant mammals.",
+    "l2Rephrase": "relating to a mother",
+    "synonymDistractors": [
+      "paternal",
+      "fraternal"
+    ],
+    "l1Hebrew": "אמהי"
+  },
+  {
+    "lemma": "mathematical",
+    "level": 8,
+    "chillSentence": "He used some clever mathematical tricks to solve the puzzle.",
+    "sharpSentence": "The physicist developed a complex mathematical model to predict quantum particle behavior.",
+    "l2Rephrase": "relating to math",
+    "synonymDistractors": [
+      "grammatical",
+      "metaphorical"
+    ],
+    "l1Hebrew": "מתמטי"
+  },
+  {
+    "lemma": "matrix",
+    "level": 8,
+    "chillSentence": "Numbers were arranged in a neat matrix on the screen.",
+    "sharpSentence": "Proteins are embedded within the extracellular matrix to provide structural support for tissues.",
+    "l2Rephrase": "a rectangular grid of data",
+    "synonymDistractors": [
+      "maximum",
+      "monarch"
+    ],
+    "l1Hebrew": "מטריצה"
+  },
+  {
+    "lemma": "maximize",
+    "level": 8,
+    "chillSentence": "Try to maximize your study time before the big exam.",
+    "sharpSentence": "Engineers optimize system performance to maximize energy efficiency under heavy computational loads.",
+    "l2Rephrase": "make as large as possible",
+    "synonymDistractors": [
+      "minimize",
+      "mobilize"
+    ],
+    "l1Hebrew": "למקסם"
+  },
+  {
+    "lemma": "meaningful",
+    "level": 8,
+    "chillSentence": "We had a very meaningful conversation about our future plans.",
+    "sharpSentence": "The clinical trial failed to produce statistically meaningful results regarding drug efficacy.",
+    "l2Rephrase": "having serious purpose or value",
+    "synonymDistractors": [
+      "masterful",
+      "merciful"
+    ],
+    "l1Hebrew": "בעל משמעות"
+  },
+  {
+    "lemma": "mechanic",
+    "level": 8,
+    "chillSentence": "Our trusted local mechanic fixed the broken car engine quickly.",
+    "sharpSentence": "A quantum mechanic analyzes microscopic phenomena using probabilistic wave equations.",
+    "l2Rephrase": "person who repairs machines",
+    "synonymDistractors": [
+      "monarch",
+      "medic"
+    ],
+    "l1Hebrew": "מכונאי"
+  },
+  {
+    "lemma": "mechanical",
+    "level": 8,
+    "chillSentence": "The old clock stopped working due to a mechanical failure.",
+    "sharpSentence": "Mechanical stress applied to the alloy causes micro-fractures over extended periods.",
+    "l2Rephrase": "operated by machine parts",
+    "synonymDistractors": [
+      "medicinal",
+      "magical"
+    ],
+    "l1Hebrew": "מכני"
+  },
+  {
+    "lemma": "media",
+    "level": 8,
+    "chillSentence": "Social media platforms change how people communicate every single day.",
+    "sharpSentence": "Bacterial growth media must contain essential nutrients to support rapid colony expansion.",
+    "l2Rephrase": "mass communication channels",
+    "synonymDistractors": [
+      "medals",
+      "methods"
+    ],
+    "l1Hebrew": "מדיה"
+  },
+  {
+    "lemma": "mediate",
+    "level": 8,
+    "chillSentence": "She tried to mediate the argument between her two friends.",
+    "sharpSentence": "Certain proteins mediate signal transduction pathways across the cellular phospholipid bilayer.",
+    "l2Rephrase": "bring about a settlement",
+    "synonymDistractors": [
+      "meditate",
+      "moderate"
+    ],
+    "l1Hebrew": "תווך"
+  },
+  {
+    "lemma": "membrane",
+    "level": 8,
+    "chillSentence": "A thin rubber membrane kept the water out of the watch.",
+    "sharpSentence": "The semipermeable plasma membrane regulates the selective transport of ions into the cell.",
+    "l2Rephrase": "a thin pliable sheet of tissue",
+    "synonymDistractors": [
+      "member",
+      "memory"
+    ],
+    "l1Hebrew": "ממברנה"
+  },
+  {
+    "lemma": "memorize",
+    "level": 8,
+    "chillSentence": "I tried to memorize all the phone numbers on the fridge.",
+    "sharpSentence": "Actors must memorize vast scripts before the theatrical production begins its official run.",
+    "l2Rephrase": "commit to memory",
+    "synonymDistractors": [
+      "forget quickly",
+      "invent details"
+    ],
+    "l1Hebrew": "לשנן"
+  },
+  {
+    "lemma": "mentor",
+    "level": 8,
+    "chillSentence": "My older sister agreed to mentor me through my final exams.",
+    "sharpSentence": "Senior engineers mentor junior developers to foster best practices within the software team.",
+    "l2Rephrase": "guide someone professionally",
+    "synonymDistractors": [
+      "criticize harshly",
+      "employ someone"
+    ],
+    "l1Hebrew": "חונך"
+  },
+  {
+    "lemma": "mercury",
+    "level": 8,
+    "chillSentence": "Old thermometers contain silver mercury inside their narrow glass tubes.",
+    "sharpSentence": "Mercury is the smallest and innermost planet orbiting our solar system's star.",
+    "l2Rephrase": "heavy toxic metal",
+    "synonymDistractors": [
+      "solid stone",
+      "liquid oxygen"
+    ],
+    "l1Hebrew": "כספית"
+  },
+  {
+    "lemma": "merge",
+    "level": 8,
+    "chillSentence": "The two small coffee shops decided to merge last summer.",
+    "sharpSentence": "Developers use git commands to merge separate code branches into the main repository.",
+    "l2Rephrase": "combine into one",
+    "synonymDistractors": [
+      "split apart",
+      "delete completely"
+    ],
+    "l1Hebrew": "להתמזג"
+  },
+  {
+    "lemma": "messenger",
+    "level": 8,
+    "chillSentence": "A quick messenger dropped off the urgent package at noon.",
+    "sharpSentence": "Cellular signaling pathways act as a biochemical messenger network controlling cell growth.",
+    "l2Rephrase": "person delivering a message",
+    "synonymDistractors": [
+      "secret receiver",
+      "authoritative writer"
+    ],
+    "l1Hebrew": "שליח"
+  },
+  {
+    "lemma": "metabolism",
+    "level": 8,
+    "chillSentence": "Eating healthy food and exercising can boost your daily metabolism.",
+    "sharpSentence": "Cellular respiration and chemical digestion comprise the complex metabolic processes known as metabolism.",
+    "l2Rephrase": "body energy processing rate",
+    "synonymDistractors": [
+      "muscle mass",
+      "oxygen intake"
+    ],
+    "l1Hebrew": "חילוף חומרים"
+  },
+  {
+    "lemma": "metaphor",
+    "level": 8,
+    "chillSentence": "Calling the classroom a zoo was a funny metaphor.",
+    "sharpSentence": "Poets use an extended metaphor to draw deep parallels throughout the entire literary work.",
+    "l2Rephrase": "figurative comparison",
+    "synonymDistractors": [
+      "literal definition",
+      "exact measurement"
+    ],
+    "l1Hebrew": "מטאפורה"
+  },
+  {
+    "lemma": "methodology",
+    "level": 8,
+    "chillSentence": "Our teacher explained the new methodology for solving complex equations.",
+    "sharpSentence": "The academic paper details the research methodology used to gather quantitative experimental data.",
+    "l2Rephrase": "system of methods",
+    "synonymDistractors": [
+      "random guessing",
+      "simple conclusion"
+    ],
+    "l1Hebrew": "מתודולוגיה"
+  },
+  {
+    "lemma": "micro",
+    "level": 8,
+    "chillSentence": "She bought a micro bag that barely fits her keys.",
+    "sharpSentence": "Micro fractures in the aerospace alloy compromised the structural integrity of the wing.",
+    "l2Rephrase": "extremely small scale",
+    "synonymDistractors": [
+      "very massive",
+      "average medium"
+    ],
+    "l1Hebrew": "מיקרו"
+  },
+  {
+    "lemma": "mid",
+    "level": 8,
+    "chillSentence": "We met up for coffee in the mid afternoon hours.",
+    "sharpSentence": "The mid tier servers handled standard web traffic before the heavy load spike.",
+    "l2Rephrase": "middle position or period",
+    "synonymDistractors": [
+      "extreme end",
+      "starting point"
+    ],
+    "l1Hebrew": "אמצע"
+  },
+  {
+    "lemma": "migrate",
+    "level": 8,
+    "chillSentence": "Many birds migrate south for the warm winter months.",
+    "sharpSentence": "Some animal populations migrate across vast continents to find abundant seasonal food sources.",
+    "l2Rephrase": "to move to another place",
+    "synonymDistractors": [
+      "to sleep deeply",
+      "to grow rapidly"
+    ],
+    "l1Hebrew": "להגר"
+  },
+  {
+    "lemma": "migration",
+    "level": 8,
+    "chillSentence": "The annual migration of butterflies brings many tourists to town.",
+    "sharpSentence": "Cellular migration plays a critical role in embryonic development and tissue repair.",
+    "l2Rephrase": "moving from one region to another",
+    "synonymDistractors": [
+      "sudden population crash",
+      "random genetic mutation"
+    ],
+    "l1Hebrew": "הגירה"
+  },
+  {
+    "lemma": "millimeter",
+    "level": 8,
+    "chillSentence": "The carpenter measured every piece down to the last millimeter.",
+    "sharpSentence": "Precision engineering requires tolerances of less than a single millimeter.",
+    "l2Rephrase": "one thousandth of a meter",
+    "synonymDistractors": [
+      "a heavy metal",
+      "a tiny sound"
+    ],
+    "l1Hebrew": "מילימטר"
+  },
+  {
+    "lemma": "mineral",
+    "level": 8,
+    "chillSentence": "Drinking enough water and getting every essential mineral keeps you healthy.",
+    "sharpSentence": "Each mineral crystal exhibits a distinct atomic structure and unique physical properties.",
+    "l2Rephrase": "natural solid inorganic substance",
+    "synonymDistractors": [
+      "liquid fuel source",
+      "synthetic plastic material"
+    ],
+    "l1Hebrew": "מינרל"
+  },
+  {
+    "lemma": "minimal",
+    "level": 8,
+    "chillSentence": "The damage to the car was minimal after the crash.",
+    "sharpSentence": "Researchers achieved successful results while maintaining a minimal operational budget.",
+    "l2Rephrase": "as small as possible",
+    "synonymDistractors": [
+      "extremely large",
+      "completely hidden"
+    ],
+    "l1Hebrew": "מינימלי"
+  },
+  {
+    "lemma": "minimize",
+    "level": 8,
+    "chillSentence": "Always wear sunscreen to minimize your risk of skin damage.",
+    "sharpSentence": "Engineers designed the new cooling system to minimize thermal energy loss.",
+    "l2Rephrase": "to reduce to the lowest amount",
+    "synonymDistractors": [
+      "to expand quickly",
+      "to ignore completely"
+    ],
+    "l1Hebrew": "למזער"
+  },
+  {
+    "lemma": "minus",
+    "level": 8,
+    "chillSentence": "Ten minus four leaves you with six.",
+    "sharpSentence": "The daytime temperature dropped to minus five degrees during the storm.",
+    "l2Rephrase": "reduced by subtraction",
+    "synonymDistractors": [
+      "multiplied by",
+      "divided among"
+    ],
+    "l1Hebrew": "מינוס"
+  },
+  {
+    "lemma": "missile",
+    "level": 8,
+    "chillSentence": "The stray golf ball flew like a missile across the lawn.",
+    "sharpSentence": "Modern defense systems can intercept an incoming missile traveling at supersonic speeds.",
+    "l2Rephrase": "a guided self-propelled weapon",
+    "synonymDistractors": [
+      "a flying insect",
+      "an automated drone"
+    ],
+    "l1Hebrew": "טיל"
+  },
+  {
+    "lemma": "mobility",
+    "level": 8,
+    "chillSentence": "Regular stretching improves your overall flexibility and daily mobility.",
+    "sharpSentence": "Public transportation networks enhance urban mobility for residents across the metropolitan area.",
+    "l2Rephrase": "ability to move freely",
+    "synonymDistractors": [
+      "financial stability",
+      "mental alertness"
+    ],
+    "l1Hebrew": "ניידות"
+  },
+  {
+    "lemma": "modification",
+    "level": 8,
+    "chillSentence": "The recipe needs a small modification to taste much better.",
+    "sharpSentence": "Genetic modification of crops can increase resistance to severe droughts and pests.",
+    "l2Rephrase": "a small change or alteration",
+    "synonymDistractors": [
+      "complete destruction",
+      "original creation"
+    ],
+    "l1Hebrew": "שינוי"
+  },
+  {
+    "lemma": "mole",
+    "level": 8,
+    "chillSentence": "A tiny furry mole dug a long tunnel in the garden.",
+    "sharpSentence": "Scientists use the mole as a fundamental unit to measure chemical substance amounts.",
+    "l2Rephrase": "small burrowing mammal or chemical unit",
+    "synonymDistractors": [
+      "skin blemish",
+      "secret agent"
+    ],
+    "l1Hebrew": "חפרפרת / מול"
+  },
+  {
+    "lemma": "molecular",
+    "level": 8,
+    "chill": null,
+    "chillSentence": "The science teacher explained the molecular structure using plastic ball models.",
+    "sharpSentence": "Advanced molecular imaging techniques allow researchers to visualize cellular processes in real time.",
+    "l2Rephrase": "relating to molecules or tiny structures",
+    "synonymDistractors": [
+      "atomic weight",
+      "cellular energy"
+    ],
+    "l1Hebrew": "מולקולרי"
+  },
+  {
+    "lemma": "molecule",
+    "level": 8,
+    "chill": null,
+    "chillSentence": "A single water molecule consists of two hydrogen atoms and oxygen.",
+    "sharpSentence": "Every water molecule is formed through covalent bonding between hydrogen and oxygen atoms.",
+    "l2Rephrase": "smallest unit of a chemical compound",
+    "synonymDistractors": [
+      "subatomic particle",
+      "ionic charge"
+    ],
+    "l1Hebrew": "מולקולה"
+  },
+  {
+    "lemma": "momentum",
+    "level": 8,
+    "chill": null,
+    "chillSentence": "Our basketball team gained momentum during the final quarter of the game.",
+    "sharpSentence": "The rolling cart accumulated significant momentum as it traveled down the inclined plane.",
+    "l2Rephrase": "strength or force gained by motion",
+    "synonymDistractors": [
+      "potential energy",
+      "friction force"
+    ],
+    "l1Hebrew": "מוֹמֶנְטוּם / תנופה"
+  },
+  {
+    "lemma": "monetary",
+    "level": 8,
+    "chill": null,
+    "chillSentence": "The old coin collection has great monetary value to collectors today.",
+    "sharpSentence": "Central banks utilize various monetary policies to control inflation and stabilize currency markets.",
+    "l2Rephrase": "relating to money or currency",
+    "synonymDistractors": [
+      "fiscal policy",
+      "banking asset"
+    ],
+    "l1Hebrew": "מוניטרי / כספי"
+  },
+  {
+    "lemma": "monkey",
+    "level": 8,
+    "chill": null,
+    "chillSentence": "A playful monkey swung quickly through the trees at the zoo.",
+    "sharpSentence": "Researchers observed the wild monkey using a stick to extract insects from bark.",
+    "l2Rephrase": "small to medium-sized primate",
+    "synonymDistractors": [
+      "tree rodent",
+      "forest marsupial"
+    ],
+    "l1Hebrew": "קוף"
+  },
+  {
+    "lemma": "monopoly",
+    "level": 8,
+    "chill": null,
+    "chillSentence": "She bought all the railroads on the board during our monopoly game.",
+    "sharpSentence": "Anti-trust laws are designed to prevent any single corporation from establishing a harmful market monopoly.",
+    "l2Rephrase": "exclusive control of a trade or market",
+    "synonymDistractors": [
+      "corporate merger",
+      "market competition"
+    ],
+    "l1Hebrew": "מונופול"
+  },
+  {
+    "lemma": "morality",
+    "level": 8,
+    "chill": null,
+    "chillSentence": "The story makes us question the morality of stealing for survival.",
+    "sharpSentence": "Philosophers often debate whether human morality stems from evolutionary biology or cultural conditioning.",
+    "l2Rephrase": "principles concerning right and wrong",
+    "synonymDistractors": [
+      "legal system",
+      "social status"
+    ],
+    "l1Hebrew": "מוסר"
+  },
+  {
+    "lemma": "morphological",
+    "level": 8,
+    "chill": null,
+    "chillSentence": "The teacher pointed out the morphological differences between the two plant leaves.",
+    "sharpSentence": "Biologists analyzed the morphological adaptations of desert beetles to understand their water retention mechanisms.",
+    "l2Rephrase": "relating to form and structure",
+    "synonymDistractors": [
+      "genetic code",
+      "behavioral pattern"
+    ],
+    "l1Hebrew": "מורפולוגי / מבני"
+  },
+  {
+    "lemma": "morphology",
+    "level": 8,
+    "chill": null,
+    "chillSentence": "We studied word morphology in linguistics class to learn how prefixes work.",
+    "sharpSentence": "The study of insect morphology reveals how external physical structures evolve to match environmental niches.",
+    "l2Rephrase": "study of forms and structures",
+    "synonymDistractors": [
+      "syntax rules",
+      "phonetic sounds"
+    ],
+    "l1Hebrew": "מורפולוגיה / תצורת המילים"
+  },
+  {
+    "lemma": "mortality",
+    "level": 8,
+    "qecStatus": "ready",
+    "chillSentence": "Advancements in modern medicine have greatly reduced infant mortality rates globally.",
+    "sharpSentence": "Demographic studies analyze mortality trends to predict future healthcare demands and economic shifts.",
+    "l2Rephrase": "The rate of death in populations",
+    "synonymDistractors": [
+      "Immortal status",
+      "Moral decay"
+    ],
+    "l1Hebrew": "תמותה"
+  },
+  {
+    "lemma": "motif",
+    "level": 8,
+    "qecStatus": "ready",
+    "chillSentence": "The living room rug featured a repeating geometric motif in blue.",
+    "sharpSentence": "Literary critics often trace the recurring water motif through the author's early novels.",
+    "l2Rephrase": "A recurring theme or design pattern",
+    "synonymDistractors": [
+      "Physical movement",
+      "Hidden motive"
+    ],
+    "l1Hebrew": "מוטיב"
+  },
+  {
+    "lemma": "motive",
+    "level": 8,
+    "qecStatus": "ready",
+    "chillSentence": "Detectives struggled to find a clear motive for the strange burglary.",
+    "sharpSentence": "Researchers investigated the underlying psychological motive driving consumer brand loyalty in social media.",
+    "l2Rephrase": "Reason for doing something",
+    "synonymDistractors": [
+      "Moving part",
+      "Emotional state"
+    ],
+    "l1Hebrew": "מניע"
+  },
+  {
+    "lemma": "multi",
+    "level": 8,
+    "qecStatus": "ready",
+    "chillSentence": "She bought a multi-pack of colorful notebooks for the school year.",
+    "sharpSentence": "The multi-tier architecture ensures high availability and load balancing across all servers.",
+    "l2Rephrase": "Consisting of many parts",
+    "synonymDistractors": [
+      "Single unit",
+      "Half empty"
+    ],
+    "l1Hebrew": "רב"
+  },
+  {
+    "lemma": "multinational",
+    "level": 8,
+    "qecStatus": "ready",
+    "chillSentence": "He secured a job working as an analyst for a large multinational.",
+    "sharpSentence": "The multinational corporation faced complex regulatory challenges across different international tax jurisdictions.",
+    "l2Rephrase": "Operating in multiple countries",
+    "synonymDistractors": [
+      "National park",
+      "Local business"
+    ],
+    "l1Hebrew": "רב-לאומי"
+  },
+  {
+    "lemma": "multiply",
+    "level": 8,
+    "qecStatus": "ready",
+    "chillSentence": "Children learn to multiply numbers before moving on to basic division.",
+    "sharpSentence": "Under optimal nutrient conditions, bacteria populations can multiply exponentially within hours.",
+    "l2Rephrase": "Increase greatly or do math multiplication",
+    "synonymDistractors": [
+      "Divide evenly",
+      "Subtract parts"
+    ],
+    "l1Hebrew": "להכפיל"
+  },
+  {
+    "lemma": "mutation",
+    "level": 8,
+    "qecStatus": "ready",
+    "chillSentence": "A sudden genetic mutation caused the plant to grow unusual purple leaves.",
+    "sharpSentence": "Viral mutation rates complicate the rapid development of effective annual vaccines.",
+    "l2Rephrase": "A change in genetic structure",
+    "synonymDistractors": [
+      "Cell division",
+      "Stable structure"
+    ],
+    "l1Hebrew": "מוטציה"
+  },
+  {
+    "lemma": "myth",
+    "level": 8,
+    "qecStatus": "ready",
+    "chillSentence": "It is a common myth that sharks can never stop swimming.",
+    "sharpSentence": "Anthropologists study how ancient cultures use myth to explain natural meteorological phenomena.",
+    "l2Rephrase": "A widely held false belief",
+    "synonymDistractors": [
+      "Proven fact",
+      "Historical record"
+    ],
+    "l1Hebrew": "מיתוס"
+  },
+  {
+    "lemma": "naked",
+    "level": 8,
+    "qecStatus": "ready",
+    "chillSentence": "You can see many distant stars with the naked eye tonight.",
+    "sharpSentence": "The exposed electrical wires posed a serious safety hazard without proper insulation.",
+    "l2Rephrase": "Uncovered or without clothing",
+    "synonymDistractors": [
+      "Fully clothed",
+      "Well hidden"
+    ],
+    "l1Hebrew": "עירום"
+  },
+  {
+    "lemma": "namely",
+    "level": 8,
+    "qecStatus": "ready",
+    "chillSentence": "Only one person helped me move, namely my brother.",
+    "sharpSentence": "The laboratory achieved its primary objective, namely identifying the unknown protein sequence.",
+    "l2Rephrase": "That is to say specifically",
+    "synonymDistractors": [
+      "Usually without",
+      "Almost never"
+    ],
+    "l1Hebrew": "דהיינו"
+  },
+  {
+    "lemma": "nasty",
+    "level": 8,
+    "chillSentence": "The stray dog gave a nasty growl when I walked by.",
+    "sharpSentence": "The laboratory equipment was contaminated with a nasty pathogen requiring immediate containment procedures.",
+    "l2Rephrase": "Very unpleasant or harmful.",
+    "synonymDistractors": [
+      "clever",
+      "tidy"
+    ],
+    "l1Hebrew": "מגעיל"
+  },
+  {
+    "lemma": "nationalism",
+    "level": 8,
+    "chillSentence": "Rising nationalism often changes political alliances across the continent.",
+    "sharpSentence": "Extreme nationalism can destabilize regional diplomacy and hinder international economic cooperation.",
+    "l2Rephrase": "Strong pride in one's country.",
+    "synonymDistractors": [
+      "globalism",
+      "patronage"
+    ],
+    "l1Hebrew": "לאומנות"
+  },
+  {
+    "lemma": "neat",
+    "level": 8,
+    "chillSentence": "She keeps her desk very neat and organized every day.",
+    "sharpSentence": "The researcher found a neat solution to optimize the complex database query.",
+    "l2Rephrase": "Clean, orderly, or clever.",
+    "synonymDistractors": [
+      "messy",
+      "loud"
+    ],
+    "l1Hebrew": "מסודר"
+  },
+  {
+    "lemma": "necessity",
+    "level": 8,
+    "chillSentence": "Warm clothing is an absolute necessity during the winter months.",
+    "sharpSentence": "Water is a biological necessity for all known forms of cellular life.",
+    "l2Rephrase": "Something that is required.",
+    "synonymDistractors": [
+      "luxury",
+      "option"
+    ],
+    "l1Hebrew": "הכרх"
+  },
+  {
+    "lemma": "neo",
+    "level": 8,
+    "chillSentence": "That cinema downtown specializes in screening classic neo noir films.",
+    "sharpSentence": "The neo conservative economic policies shifted taxation burdens toward middle-class households.",
+    "l2Rephrase": "New or revived form.",
+    "synonymDistractors": [
+      "ancient",
+      "foreign"
+    ],
+    "l1Hebrew": "נאו"
+  },
+  {
+    "lemma": "nest",
+    "level": 8,
+    "chillSentence": "The small bluebird built a cozy nest in the oak tree.",
+    "sharpSentence": "Biologists monitor the bird nest temperature to understand incubation behaviors under climate stress.",
+    "l2Rephrase": "Bird's home or snug shelter.",
+    "synonymDistractors": [
+      "flight",
+      "feather"
+    ],
+    "l1Hebrew": "קן"
+  },
+  {
+    "lemma": "neural",
+    "level": 8,
+    "chillSentence": "Headaches can sometimes result from pinched neural pathways in the neck.",
+    "sharpSentence": "Advanced neural networks simulate human cognitive processes using layered computational nodes.",
+    "l2Rephrase": "Relating to nerves or the brain.",
+    "synonymDistractors": [
+      "muscular",
+      "digital"
+    ],
+    "l1Hebrew": "עצבי"
+  },
+  {
+    "lemma": "neuron",
+    "level": 8,
+    "chillSentence": "Each neuron transmits electrical signals throughout our complex nervous system.",
+    "sharpSentence": "A single damaged neuron can disrupt signal transmission across the cerebral cortex.",
+    "l2Rephrase": "A nerve cell.",
+    "synonymDistractors": [
+      "nucleus",
+      "artery"
+    ],
+    "l1Hebrew": "נוירון"
+  },
+  {
+    "lemma": "neutral",
+    "level": 8,
+    "chillSentence": "Switzerland remained neutral during many major European military conflicts.",
+    "sharpSentence": "A neutral chemical solution has a pH level of exactly seven.",
+    "l2Rephrase": "Not taking sides or balanced.",
+    "synonymDistractors": [
+      "biased",
+      "acidic"
+    ],
+    "l1Hebrew": "ניטרלי"
+  },
+  {
+    "lemma": "nicely",
+    "level": 8,
+    "chillSentence": "The new curtains match the living room sofa quite nicely.",
+    "sharpSentence": "The experimental data aligned nicely with the theoretical physics predictions.",
+    "l2Rephrase": "In a pleasing or good way.",
+    "synonymDistractors": [
+      "badly",
+      "harshly"
+    ],
+    "l1Hebrew": "יפה"
+  },
+  {
+    "lemma": "niche",
+    "level": 8,
+    "chillSentence": "She finally found a cozy niche for her antique books.",
+    "sharpSentence": "Each organism occupies a specific ecological niche within its local habitat structure.",
+    "l2Rephrase": "A specialized segment or comfortable position.",
+    "synonymDistractors": [
+      "wide open space",
+      "crowded market"
+    ],
+    "l1Hebrew": "נישה"
+  },
+  {
+    "lemma": "nitrogen",
+    "level": 8,
+    "chillSentence": "Liquid nitrogen makes the science experiment freeze things super fast.",
+    "sharpSentence": "Nitrogen gas constitutes the majority of Earth's atmosphere by total volume.",
+    "l2Rephrase": "A colorless, odorless atmospheric gas.",
+    "synonymDistractors": [
+      "heavy metal",
+      "liquid oxygen"
+    ],
+    "l1Hebrew": "חנקן"
+  },
+  {
+    "lemma": "noble",
+    "level": 8,
+    "chillSentence": "Saving the stray cat was a truly noble and kind act.",
+    "sharpSentence": "Helium is classified as a noble gas due to its chemical inertness.",
+    "l2Rephrase": "Having high moral principles or unreactive chemistry.",
+    "synonymDistractors": [
+      "morally corrupt",
+      "highly reactive"
+    ],
+    "l1Hebrew": "אציל"
+  },
+  {
+    "lemma": "node",
+    "level": 8,
+    "chillSentence": "Every single computer on the network functions as a data node.",
+    "sharpSentence": "Data packets route efficiently through each operational network node.",
+    "l2Rephrase": "A connection point in a network.",
+    "synonymDistractors": [
+      "terminal edge",
+      "power source"
+    ],
+    "l1Hebrew": "צומת"
+  },
+  {
+    "lemma": "noisy",
+    "level": 8,
+    "chillSentence": "The downtown street got way too noisy during morning rush hour.",
+    "sharpSentence": "The sensor data proved too noisy for reliable machine learning training.",
+    "l2Rephrase": "Making too much sound or interference.",
+    "synonymDistractors": [
+      "completely silent",
+      "perfectly smooth"
+    ],
+    "l1Hebrew": "רועש"
+  },
+  {
+    "lemma": "nominal",
+    "level": 8,
+    "chillSentence": "We paid a nominal fee to enter the community art gallery.",
+    "sharpSentence": "System diagnostics confirmed that all flight parameters remained nominal during launch.",
+    "l2Rephrase": "Very small amount or functioning normally.",
+    "synonymDistractors": [
+      "extremely expensive",
+      "critically flawed"
+    ],
+    "l1Hebrew": "שמי, סמלי"
+  },
+  {
+    "lemma": "non",
+    "level": 8,
+    "chillSentence": "He follows a strict non-dairy diet for his health.",
+    "sharpSentence": "Non-compliance with safety regulations results in immediate laboratory suspension.",
+    "l2Rephrase": "Prefix indicating negation or absence.",
+    "synonymDistractors": [
+      "fully active",
+      "completely positive"
+    ],
+    "l1Hebrew": "לא-"
+  },
+  {
+    "lemma": "nonetheless",
+    "level": 8,
+    "chillSentence": "The hike was difficult, but we reached the summit nonetheless.",
+    "sharpSentence": "The sample size was small; nonetheless, the statistical significance remained high.",
+    "l2Rephrase": "In spite of that; however.",
+    "synonymDistractors": [
+      "consequently",
+      "furthermore"
+    ],
+    "l1Hebrew": "אף על פי כן"
+  },
+  {
+    "lemma": "nonlinear",
+    "level": 8,
+    "chillSentence": "Video games often feature nonlinear storylines where choices really matter.",
+    "sharpSentence": "Complex climate models rely heavily on nonlinear differential equations to simulate warming.",
+    "l2Rephrase": "Not developing in a straight line.",
+    "synonymDistractors": [
+      "strictly linear",
+      "completely stagnant"
+    ],
+    "l1Hebrew": "לא לינארי"
+  },
+  {
+    "lemma": "norm",
+    "level": 8,
+    "chillSentence": "Working from home has become the new norm for office employees.",
+    "sharpSentence": "Researchers compare individual survey responses against the established cultural norm.",
+    "l2Rephrase": "A standard pattern or expected behavior.",
+    "synonymDistractors": [
+      "rare anomaly",
+      "radical departure"
+    ],
+    "l1Hebrew": "נורמה"
+  },
+  {
+    "lemma": "notation",
+    "level": 8,
+    "levelInt": 8,
+    "chillSentence": "She wrote the musical notation on the blank white page.",
+    "sharpSentence": "Mathematical notation allows scientists to express complex quantitative relationships with absolute precision.",
+    "l2Rephrase": "A system of written symbols.",
+    "synonymDistractors": [
+      "A hidden message",
+      "A vocal performance"
+    ],
+    "l1Hebrew": "סימון / תיווי"
+  },
+  {
+    "lemma": "novice",
+    "level": 8,
+    "levelInt": 8,
+    "chillSentence": "The novice gamer struggled to beat the first difficult level.",
+    "sharpSentence": "Even a novice researcher can quickly master this basic laboratory microscopy technique.",
+    "l2Rephrase": "A beginner with little experience.",
+    "synonymDistractors": [
+      "A certified expert",
+      "A silent witness"
+    ],
+    "l1Hebrew": "מתחיל / טירון"
+  },
+  {
+    "lemma": "nucleus",
+    "level": 8,
+    "levelInt": 8,
+    "chillSentence": "Every plant cell contains a tiny nucleus at its center.",
+    "sharpSentence": "Protons and neutrons are tightly bound together within the atomic nucleus.",
+    "l2Rephrase": "The central core of something.",
+    "synonymDistractors": [
+      "An outer boundary",
+      "A loose cluster"
+    ],
+    "l1Hebrew": "גרעין"
+  },
+  {
+    "lemma": "null",
+    "level": 8,
+    "levelInt": 8,
+    "chillSentence": "The ticket became completely null after the concert was cancelled.",
+    "sharpSentence": "The experiment yielded a null result, showing no correlation between the variables.",
+    "l2Rephrase": "Having no legal force or value.",
+    "synonymDistractors": [
+      "Highly positive",
+      "Extremely complex"
+    ],
+    "l1Hebrew": "בטל / אפסי"
+  },
+  {
+    "lemma": "numerical",
+    "level": 8,
+    "levelInt": 8,
+    "chillSentence": "Please arrange the files in numerical order by their ID.",
+    "sharpSentence": "Computer simulations require immense numerical processing power to model climate change accurately.",
+    "l2Rephrase": "Relating to or expressed as numbers.",
+    "synonymDistractors": [
+      "Alphabetical order",
+      "Abstract art"
+    ],
+    "l1Hebrew": "מספרי"
+  },
+  {
+    "lemma": "nutrient",
+    "level": 8,
+    "levelInt": 8,
+    "chillSentence": "Fresh vegetables provide every essential nutrient your body needs daily.",
+    "sharpSentence": "Phytoplankton absorb dissolved carbon dioxide and every vital nutrient from ocean currents.",
+    "l2Rephrase": "A substance that provides nourishment.",
+    "synonymDistractors": [
+      "A toxic chemical",
+      "An artificial flavor"
+    ],
+    "l1Hebrew": "רכיב תזונתי / חומר מזון"
+  },
+  {
+    "lemma": "objection",
+    "level": 8,
+    "levelInt": 8,
+    "chillSentence": "He raised no objection when we suggested ordering extra pizza.",
+    "sharpSentence": "The defense attorney immediately raised an objection regarding the admissibility of the evidence.",
+    "l2Rephrase": "An expression or feeling of disapproval.",
+    "synonymDistractors": [
+      "A warm agreement",
+      "A quiet confession"
+    ],
+    "l1Hebrew": "התנגדות"
+  },
+  {
+    "lemma": "obscure",
+    "level": 8,
+    "levelInt": 8,
+    "chillSentence": "Heavy fog began to obscure the distant mountain peaks entirely.",
+    "sharpSentence": "Researchers tried to decipher the obscure manuscript found inside the ancient vault.",
+    "l2Rephrase": "Not clearly seen or easily understood.",
+    "synonymDistractors": [
+      "Brightly illuminated",
+      "Widely popular"
+    ],
+    "l1Hebrew": "מעורפל / אלמוני"
+  },
+  {
+    "lemma": "observer",
+    "level": 8,
+    "levelInt": 8,
+    "chillSentence": "A casual observer would never notice the tiny scratch there.",
+    "sharpSentence": "The impartial observer monitored the election process to ensure complete democratic fairness.",
+    "l2Rephrase": "Someone who watches or notices something.",
+    "synonymDistractors": [
+      "An active participant",
+      "A loud critic"
+    ],
+    "l1Hebrew": "צופה / משקיף"
+  },
+  {
+    "lemma": "obtain",
+    "level": 8,
+    "levelInt": 8,
+    "chillSentence": "You must obtain a permit before building a backyard deck.",
+    "sharpSentence": "Scientists can reliably obtain pure samples through advanced chemical centrifugation methods.",
+    "l2Rephrase": "To get or acquire something.",
+    "synonymDistractors": [
+      "To give away",
+      "To destroy completely"
+    ],
+    "l1Hebrew": "להשיג"
+  },
+  {
+    "lemma": "occupation",
+    "level": 8,
+    "lemmaLanguage": "en",
+    "chillSentence": "My favorite occupation on weekends is painting landscapes in the park.",
+    "sharpSentence": "Choosing a satisfying career occupation requires careful self-reflection and professional guidance.",
+    "l2Rephrase": "A person's job or profession.",
+    "synonymDistractors": [
+      "free time hobby",
+      "temporary living space"
+    ],
+    "l1Hebrew": "מִקְצוֹעַ"
+  },
+  {
+    "lemma": "occurrence",
+    "level": 8,
+    "lemmaLanguage": "en",
+    "chillSentence": "Rainstorms in this dry desert valley are a rare occurrence.",
+    "sharpSentence": "The sudden seismic occurrence triggered widespread alarms throughout the coastal research station.",
+    "l2Rephrase": "An event that happens.",
+    "synonymDistractors": [
+      "hidden danger",
+      "future plan"
+    ],
+    "l1Hebrew": "הִתְרַחֲשׁוּת"
+  },
+  {
+    "lemma": "offspring",
+    "level": 8,
+    "lemmaLanguage": "en",
+    "chillSentence": "The mother bear protected her tiny offspring from the curious wolves.",
+    "sharpSentence": "Genetic traits are successfully transmitted from parent organisms to their developing offspring.",
+    "l2Rephrase": "Children or young animals.",
+    "synonymDistractors": [
+      "distant ancestors",
+      "older relatives"
+    ],
+    "l1Hebrew": "צֶאֱצָאִים"
+  },
+  {
+    "lemma": "onset",
+    "level": 8,
+    "lemmaLanguage": "en",
+    "chillSentence": "We packed our picnic baskets quickly at the onset of rain.",
+    "sharpSentence": "Early diagnosis is crucial for slowing the rapid onset of neurodegenerative diseases.",
+    "l2Rephrase": "The beginning of something.",
+    "synonymDistractors": [
+      "final conclusion",
+      "middle phase"
+    ],
+    "l1Hebrew": "הַתְחָלָה"
+  },
+  {
+    "lemma": "onwards",
+    "level": 8,
+    "lemmaLanguage": "en",
+    "chillSentence": "From that sunny afternoon onwards, the two stray cats became best friends.",
+    "sharpSentence": "Data collection will proceed continuously from this fiscal quarter onwards.",
+    "l2Rephrase": "Moving forward in time or direction.",
+    "synonymDistractors": [
+      "looking backward",
+      "stopping completely"
+    ],
+    "l1Hebrew": "וְהָלְאָה"
+  },
+  {
+    "lemma": "optical",
+    "level": 8,
+    "lemmaLanguage": "en",
+    "chillSentence": "That cool optical illusion made the straight lines look totally crooked.",
+    "sharpSentence": "Advanced optical sensors are utilized to detect microscopic surface fractures in aerospace materials.",
+    "l2Rephrase": "Relating to vision or light.",
+    "synonymDistractors": [
+      "auditory sound",
+      "digital storage"
+    ],
+    "l1Hebrew": "אוֹפְּטִי"
+  },
+  {
+    "lemma": "optimal",
+    "level": 8,
+    "lemmaLanguage": "en",
+    "chillSentence": "Eating healthy food gives your body optimal energy for daily sports.",
+    "sharpSentence": "Engineers adjusted the engine parameters to achieve optimal fuel efficiency during testing.",
+    "l2Rephrase": "Best or most favorable.",
+    "synonymDistractors": [
+      "barely acceptable",
+      "completely flawed"
+    ],
+    "l1Hebrew": "אוֹפְּטִימָלִי"
+  },
+  {
+    "lemma": "optimum",
+    "level": 8,
+    "lemmaLanguage": "en",
+    "chillSentence": "Finding the optimum balance between study and rest keeps stress away.",
+    "sharpSentence": "Greenhouse temperatures must be maintained at an optimum level for rapid plant growth.",
+    "l2Rephrase": "The best possible condition or amount.",
+    "synonymDistractors": [
+      "maximum limit",
+      "minimum requirement"
+    ],
+    "l1Hebrew": "מֵיטָב"
+  },
+  {
+    "lemma": "oral",
+    "level": 8,
+    "lemmaLanguage": "en",
+    "chillSentence": "My dentist told me that good oral hygiene prevents painful cavities.",
+    "sharpSentence": "The scientific committee requested an oral presentation summarizing the preliminary research findings.",
+    "l2Rephrase": "Relating to the mouth or spoken.",
+    "synonymDistractors": [
+      "written text",
+      "visual art"
+    ],
+    "l1Hebrew": "אוֹרָלִי"
+  },
+  {
+    "lemma": "organ",
+    "level": 8,
+    "lemmaLanguage": "en",
+    "chillSentence": "The human heart is a vital organ that pumps blood continuously.",
+    "sharpSentence": "Medical researchers successfully transplanted the healthy donor organ into the grateful patient.",
+    "l2Rephrase": "A body part with a specific function.",
+    "synonymDistractors": [
+      "skeletal bone",
+      "muscle tissue"
+    ],
+    "l1Hebrew": "אֵבֶר"
+  },
+  {
+    "lemma": "organism",
+    "level": 8,
+    "chillSentence": "Every living organism needs water and food to survive daily.",
+    "sharpSentence": "Each single-celled organism adapts rapidly to extreme environmental changes in the lab.",
+    "l2Rephrase": "an individual living biological entity",
+    "synonymDistractors": [
+      "chemical structure",
+      "rock formation"
+    ],
+    "l1Hebrew": "אוֹרְגַּנִיזְם"
+  },
+  {
+    "lemma": "orient",
+    "level": 8,
+    "chillSentence": "Use the map to orient yourself before hiking the trail.",
+    "sharpSentence": "Researchers must orient the microscopic lens carefully to capture the cellular details.",
+    "l2Rephrase": "to find direction or position",
+    "synonymDistractors": [
+      "to confuse",
+      "to obscure"
+    ],
+    "l1Hebrew": "לְהַכְוִין"
+  },
+  {
+    "lemma": "orientation",
+    "level": 8,
+    "chillSentence": "New students attended the campus orientation session on Monday morning.",
+    "sharpSentence": "The spatial orientation of molecules determines their biochemical reactivity and binding affinity.",
+    "l2Rephrase": "positioning or introductory training",
+    "synonymDistractors": [
+      "random motion",
+      "final conclusion"
+    ],
+    "l1Hebrew": "אוֹרִיֶנְטַצְיָה"
+  },
+  {
+    "lemma": "oscillation",
+    "level": 8,
+    "chillSentence": "The fan showed a slow oscillation from left to right.",
+    "sharpSentence": "The frequency of voltage oscillation directly affects the overall stability of the circuit.",
+    "l2Rephrase": "regular back and forth movement",
+    "synonymDistractors": [
+      "constant standstill",
+      "linear progression"
+    ],
+    "l1Hebrew": "תְּנוּדָה"
+  },
+  {
+    "lemma": "outer",
+    "level": 8,
+    "chillSentence": "She wore an outer jacket to block the cold wind.",
+    "sharpSentence": "The outer membrane protects the inner structures from external enzymatic degradation.",
+    "l2Rephrase": "situated on the outside",
+    "synonymDistractors": [
+      "deeply hidden",
+      "centrally located"
+    ],
+    "l1Hebrew": "חִיצוֹנִי"
+  },
+  {
+    "lemma": "outlet",
+    "level": 8,
+    "chillSentence": "Plug your phone charger into the wall outlet near you.",
+    "sharpSentence": "The drainage outlet prevents excess water accumulation during heavy rainfall events.",
+    "l2Rephrase": "a vent or electrical socket",
+    "synonymDistractors": [
+      "storage vault",
+      "closed barrier"
+    ],
+    "l1Hebrew": "שֶׁקַע"
+  },
+  {
+    "lemma": "overhead",
+    "level": 8,
+    "chillSentence": "Bright stars shone in the clear night sky overhead.",
+    "sharpSentence": "High operational overhead costs limited the startup company's investment in research.",
+    "l2Rephrase": "above head height or general expenses",
+    "synonymDistractors": [
+      "buried underground",
+      "personal savings"
+    ],
+    "l1Hebrew": "מֵעַל הָרֹאשׁ"
+  },
+  {
+    "lemma": "overlap",
+    "level": 8,
+    "chillSentence": "Their vacation schedules overlap during the first week of July.",
+    "sharpSentence": "The spectral lines overlap, making precise identification of the chemical element difficult.",
+    "l2Rephrase": "to cover partly the same area",
+    "synonymDistractors": [
+      "to remain separate",
+      "to pull apart"
+    ],
+    "l1Hebrew": "חֲפִיפָה"
+  },
+  {
+    "lemma": "overview",
+    "level": 8,
+    "chillSentence": "The teacher gave a quick overview of the upcoming project.",
+    "sharpSentence": "This literature review provides a comprehensive overview of recent advances in renewable energy.",
+    "l2Rephrase": "a general summary of something",
+    "synonymDistractors": [
+      "detailed proof",
+      "hidden secret"
+    ],
+    "l1Hebrew": "סְקִירָה כְּלָלִית"
+  },
+  {
+    "lemma": "oxidize",
+    "level": 8,
+    "chillSentence": "Cut apples will quickly oxidize and turn brown in air.",
+    "sharpSentence": "Metals tend to oxidize rapidly when exposed to moisture and oxygen over time.",
+    "l2Rephrase": "to combine with oxygen",
+    "synonymDistractors": [
+      "to freeze solid",
+      "to dissolve cleanly"
+    ],
+    "l1Hebrew": "לְחַמְצֵן"
+  },
+  {
+    "lemma": "oxygen",
+    "level": 8,
+    "levelInteger": 8,
+    "chillSentence": "Scuba divers carry tanks filled with oxygen to breathe underwater.",
+    "sharpSentence": "Aerobic cellular respiration requires a continuous supply of oxygen to generate metabolic energy.",
+    "l2Rephrase": "Life-giving gas needed for breathing.",
+    "synonymDistractors": [
+      "Carbon dioxide",
+      "Nitrogen vapor"
+    ],
+    "l1Hebrew": "חמצן"
+  },
+  {
+    "lemma": "painful",
+    "level": 8,
+    "levelInteger": 8,
+    "chillSentence": "Stubbing my toe on the coffee table was very painful.",
+    "sharpSentence": "Patients often experience painful inflammation following invasive orthopedic surgical procedures.",
+    "l2Rephrase": "Causing physical or emotional hurt.",
+    "synonymDistractors": [
+      "Tireless",
+      "Joyful"
+    ],
+    "l1Hebrew": "כואב"
+  },
+  {
+    "lemma": "par",
+    "level": 8,
+    "levelInteger": 8,
+    "chillSentence": "My golf score today was right on par with usual.",
+    "sharpSentence": "Employee salaries should remain on par with current market inflation rates.",
+    "l2Rephrase": "Equal to a standard level.",
+    "synonymDistractors": [
+      "Superior",
+      "Deficit"
+    ],
+    "l1Hebrew": "רמה ממוצעת"
+  },
+  {
+    "lemma": "paradigm",
+    "level": 8,
+    "levelInteger": 8,
+    "chillSentence": "Smartphones created a total paradigm shift in modern communication.",
+    "sharpSentence": "Quantum computing represents a fundamental paradigm shift in theoretical computer science.",
+    "l2Rephrase": "A standard model or pattern.",
+    "synonymDistractors": [
+      "Paradox",
+      "Parallel"
+    ],
+    "l1Hebrew": "פרדיגמה"
+  },
+  {
+    "lemma": "paradox",
+    "level": 8,
+    "levelInteger": 8,
+    "chillSentence": "Spending money to save money feels like a strange paradox.",
+    "sharpSentence": "The grandfather paradox complicates theories regarding the physics of time travel.",
+    "l2Rephrase": "A self-contradictory statement or situation.",
+    "synonymDistractors": [
+      "Parallel",
+      "Paragraph"
+    ],
+    "l1Hebrew": "פרדוקס"
+  },
+  {
+    "lemma": "parameter",
+    "level": 8,
+    "levelInteger": 8,
+    "chillSentence": "We must stay within the budget parameter for this project.",
+    "sharpSentence": "The algorithm adjusts its output based on each specific input parameter.",
+    "l2Rephrase": "A defining boundary or limit.",
+    "synonymDistractors": [
+      "Perimeter",
+      "Promoter"
+    ],
+    "l1Hebrew": "פרמטר"
+  },
+  {
+    "lemma": "parcel",
+    "level": 8,
+    "levelInteger": 8,
+    "chillSentence": "The delivery driver left a heavy parcel on my porch.",
+    "sharpSentence": "Developers divided the large agricultural parcel into multiple residential zoning lots.",
+    "l2Rephrase": "A wrapped package or plot of land.",
+    "synonymDistractors": [
+      "Particle",
+      "Pardner"
+    ],
+    "l1Hebrew": "חבילה"
+  },
+  {
+    "lemma": "pardon",
+    "level": 8,
+    "levelInteger": 8,
+    "chillSentence": "Pardon me, could you please repeat that question again?",
+    "sharpSentence": "The governor granted an official pardon to the wrongfully convicted inmate.",
+    "l2Rephrase": "Forgiveness for an offense.",
+    "synonymDistractors": [
+      "Punishment",
+      "Parole"
+    ],
+    "l1Hebrew": "חנינה"
+  },
+  {
+    "lemma": "parental",
+    "level": 8,
+    "levelInteger": 8,
+    "chillSentence": "Teenagers often seek independence away from strict parental control.",
+    "sharpSentence": "Early childhood development heavily relies on responsive parental guidance and support.",
+    "l2Rephrase": "Relating to parents.",
+    "synonymDistractors": [
+      "Fraternal",
+      "Patternal"
+    ],
+    "l1Hebrew": "הורי"
+  },
+  {
+    "lemma": "parenthesis",
+    "level": 8,
+    "levelInteger": 8,
+    "chillSentence": "She added a quick joke inside a parenthesis.",
+    "sharpSentence": "Authors use a parenthesis to insert supplementary explanatory text within a sentence.",
+    "l2Rephrase": "A curved mark used in writing.",
+    "synonymDistractors": [
+      "Paragraph",
+      "Perimeter"
+    ],
+    "l1Hebrew": "סוגריים"
+  },
+  {
+    "lemma": "partial",
+    "level": 8,
+    "partOfSpeech": "adjective",
+    "chillSentence": "She only gave a partial answer to my direct question.",
+    "sharpSentence": "The researchers found a partial correlation between the two variables in the dataset.",
+    "l2Rephrase": "not complete or only existing in part",
+    "synonymDistractors": [
+      "completely broken",
+      "entirely finished"
+    ],
+    "l1Hebrew": "חלקי"
+  },
+  {
+    "lemma": "partially",
+    "level": 8,
+    "partOfSpeech": "adverb",
+    "chillSentence": "The window was left partially open during the heavy rain.",
+    "sharpSentence": "The ancient manuscript was only partially deciphered due to missing fragments.",
+    "l2Rephrase": "not totally, to some degree only",
+    "synonymDistractors": [
+      "completely done",
+      "never attempted"
+    ],
+    "l1Hebrew": "באופן חלקי"
+  },
+  {
+    "lemma": "particle",
+    "level": 8,
+    "partOfSpeech": "noun",
+    "chillSentence": "A tiny dust particle landed directly on my phone screen.",
+    "sharpSentence": "Physicists accelerated a subatomic particle to near the speed of light.",
+    "l2Rephrase": "an extremely small piece of matter",
+    "synonymDistractors": [
+      "huge wave",
+      "solid block"
+    ],
+    "l1Hebrew": "חלקיק"
+  },
+  {
+    "lemma": "partition",
+    "level": 8,
+    "partOfSpeech": "noun",
+    "chillSentence": "They built a wooden partition to separate the shared office.",
+    "sharpSentence": "The hard drive was divided into a logical partition for backup storage.",
+    "l2Rephrase": "a wall dividing a space into sections",
+    "synonymDistractors": [
+      "wide open field",
+      "empty hallway"
+    ],
+    "l1Hebrew": "מחיצה"
+  },
+  {
+    "lemma": "pathway",
+    "level": 8,
+    "partOfSpeech": "noun",
+    "chillSentence": "A narrow gravel pathway led us through the quiet garden.",
+    "sharpSentence": "The biochemical pathway regulates cellular energy production during intense exercise.",
+    "l2Rephrase": "a track or series of actions",
+    "synonymDistractors": [
+      "dead end",
+      "random jump"
+    ],
+    "l1Hebrew": "מסלול"
+  },
+  {
+    "lemma": "peasant",
+    "level": 8,
+    "partOfSpeech": "noun",
+    "chillSentence": "The old story described a poor peasant working the land.",
+    "sharpSentence": "Medieval economic systems heavily relied on peasant labor to sustain agricultural production.",
+    "l2Rephrase": "a poor small-scale farmer historically",
+    "synonymDistractors": [
+      "wealthy merchant",
+      "royal king"
+    ],
+    "l1Hebrew": "איכר"
+  },
+  {
+    "lemma": "periodic",
+    "level": 8,
+    "partOfSpeech": "adjective",
+    "chillSentence": "We schedule periodic check-ins to ensure everything runs smoothly.",
+    "sharpSentence": "The experiment required periodic measurements taken every two hours.",
+    "l2Rephrase": "occurring at regular intervals of time",
+    "synonymDistractors": [
+      "completely random",
+      "happening once"
+    ],
+    "l1Hebrew": "מחזורי"
+  },
+  {
+    "lemma": "peripheral",
+    "level": 8,
+    "partOfSpeech": "adjective",
+    "chillSentence": "I saw a flash of light in my peripheral vision.",
+    "sharpSentence": "The printer is classified as a peripheral device connected to the workstation.",
+    "l2Rephrase": "on the outer edge or minor",
+    "synonymDistractors": [
+      "central core",
+      "main focus"
+    ],
+    "l1Hebrew": "היקפי"
+  },
+  {
+    "lemma": "pest",
+    "level": 8,
+    "partOfSpeech": "noun",
+    "chillSentence": "A small garden pest began eating the leaves off my tomatoes.",
+    "sharpSentence": "Agronomists study how each agricultural pest adapts to biological controls.",
+    "l2Rephrase": "a destructive insect or small animal",
+    "synonymDistractors": [
+      "helpful pet",
+      "useful plant"
+    ],
+    "l1Hebrew": "מזיק"
+  },
+  {
+    "lemma": "pesticide",
+    "level": 8,
+    "partOfSpeech": "noun",
+    "chillSentence": "The farmer sprayed a safe pesticide across the crop fields.",
+    "sharpSentence": "Excessive pesticide runoff can severely damage nearby aquatic ecosystems.",
+    "l2Rephrase": "chemical used to kill harmful insects",
+    "synonymDistractors": [
+      "plant fertilizer",
+      "water purifier"
+    ],
+    "l1Hebrew": "חומר הדברה"
+  }
+]

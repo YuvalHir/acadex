@@ -1,0 +1,1954 @@
+[
+  {
+    "lemma": "epidemiology",
+    "level": 7,
+    "chillSentence": "She decided to study epidemiology to understand how illnesses spread.",
+    "sharpSentence": "Modern epidemiology combines statistical analysis and field research to track disease transmission.",
+    "l2Rephrase": "study of disease spread",
+    "synonymDistractors": [
+      "skin condition study",
+      "hospital management"
+    ],
+    "l1Hebrew": "אפידמיולוגיה"
+  },
+  {
+    "lemma": "equality",
+    "level": 7,
+    "chillSentence": "Our school fights hard for equality among all the students.",
+    "sharpSentence": "Mathematical equality forms the foundational basis for solving complex algebraic equations accurately.",
+    "l2Rephrase": "The state of being completely equal.",
+    "synonymDistractors": [
+      "unfair advantage",
+      "speed limit"
+    ],
+    "l1Hebrew": "שִׁוְיוֹן"
+  },
+  {
+    "lemma": "equilibrium",
+    "level": 7,
+    "chillSentence": "The tightrope walker struggled to maintain her physical equilibrium.",
+    "sharpSentence": "Chemical equilibrium is reached when the forward and reverse reaction rates become identical.",
+    "l2Rephrase": "A state of stable balance.",
+    "synonymDistractors": [
+      "sudden drop",
+      "rapid motion"
+    ],
+    "l1Hebrew": "שְׁוֵה-מִשְׁקָל"
+  },
+  {
+    "lemma": "equivalence",
+    "level": 7,
+    "chillSentence": "She checked the equivalence of both translation options before choosing.",
+    "sharpSentence": "Logical equivalence ensures that two statements share identical truth values in every context.",
+    "l2Rephrase": "The quality of being equal.",
+    "synonymDistractors": [
+      "total difference",
+      "minor change"
+    ],
+    "l1Hebrew": "שְׁקִילוּת"
+  },
+  {
+    "lemma": "erase",
+    "level": 7,
+    "chillSentence": "Please erase the incorrect math problem from the whiteboard now.",
+    "sharpSentence": "Disk formatting protocols completely erase all existing data sectors from the magnetic storage.",
+    "l2Rephrase": "To rub or wipe away.",
+    "synonymDistractors": [
+      "to write down",
+      "to print out"
+    ],
+    "l1Hebrew": "לִמְחוֹק"
+  },
+  {
+    "lemma": "essence",
+    "level": 7,
+    "chillSentence": "The true essence of friendship is loyalty during hard times.",
+    "sharpSentence": "Water extraction captures the aromatic essence of the plant for medical research.",
+    "l2Rephrase": "The core nature of something.",
+    "synonymDistractors": [
+      "outer layer",
+      "random detail"
+    ],
+    "l1Hebrew": "מַהוּת"
+  },
+  {
+    "lemma": "essentially",
+    "level": 7,
+    "chillSentence": "He was essentially saying that we need to start over.",
+    "sharpSentence": "The updated software update is essentially designed to patch critical security vulnerabilities.",
+    "l2Rephrase": "Basically or primarily by nature.",
+    "synonymDistractors": [
+      "accidentally",
+      "completely wrong"
+    ],
+    "l1Hebrew": "בְּעִיקָר"
+  },
+  {
+    "lemma": "estimation",
+    "level": 7,
+    "chillSentence": "In my estimation, this movie will win several major awards.",
+    "sharpSentence": "Parameter estimation algorithms provide reliable statistical approximations based on incomplete sample data.",
+    "l2Rephrase": "A rough calculation or opinion.",
+    "synonymDistractors": [
+      "exact measurement",
+      "proven fact"
+    ],
+    "l1Hebrew": "הַעֲרָכָה"
+  },
+  {
+    "lemma": "ethical",
+    "level": 7,
+    "chillSentence": "Doctors must follow strict ethical rules to protect patient privacy always.",
+    "sharpSentence": "Conducting ethical research on human subjects requires informed consent and institutional review board approval.",
+    "l2Rephrase": "Morally correct and good.",
+    "synonymDistractors": [
+      "legally binding",
+      "financially smart"
+    ],
+    "l1Hebrew": "אֶתִי"
+  },
+  {
+    "lemma": "ethics",
+    "level": 7,
+    "chillSentence": "Business ethics teaching helps young entrepreneurs make responsible corporate choices.",
+    "sharpSentence": "Modern bioethics evaluates the moral implications of genetic engineering and artificial intelligence technologies.",
+    "l2Rephrase": "Moral principles governing behavior.",
+    "synonymDistractors": [
+      "market trends",
+      "legal loopholes"
+    ],
+    "l1Hebrew": "אֶתִיקָה"
+  },
+  {
+    "lemma": "evident",
+    "level": 7,
+    "chillSentence": "Her disappointment was clearly evident when she saw her low test grade.",
+    "sharpSentence": "The correlation between rising temperatures and glacial melting is statistically evident across all regions.",
+    "l2Rephrase": "Plain or obvious to see.",
+    "synonymDistractors": [
+      "hidden away",
+      "hard to believe"
+    ],
+    "l1Hebrew": "בָּרוּר"
+  },
+  {
+    "lemma": "evolutionary",
+    "level": 7,
+    "chillSentence": "Scientists study evolutionary changes in animals over millions of years.",
+    "sharpSentence": "The evolutionary framework helps biologists understand how complex adaptive traits emerge in diverse populations.",
+    "l2Rephrase": "Relating to gradual biological development over time",
+    "synonymDistractors": [
+      "sudden or revolutionary",
+      "static and unchanging"
+    ],
+    "l1Hebrew": "אבולוציוני"
+  },
+  {
+    "lemma": "ex",
+    "level": 7,
+    "chillSentence": "My ex still comes over to help feed the cat.",
+    "sharpSentence": "During the panel discussion, the ex director shared insights regarding institutional restructuring and governance.",
+    "l2Rephrase": "A former romantic partner or past title",
+    "synonymDistractors": [
+      "a current spouse",
+      "an unknown stranger"
+    ],
+    "l1Hebrew": "אקס (בן/בת זוג לשעבר)"
+  },
+  {
+    "lemma": "execute",
+    "level": 7,
+    "chillSentence": "You need to execute the game plan carefully to win.",
+    "sharpSentence": "The processor must fetch, decode, and execute instructions efficiently within strict latency parameters.",
+    "l2Rephrase": "To carry out or perform a task",
+    "synonymDistractors": [
+      "to cancel completely",
+      "to plan an idea"
+    ],
+    "l1Hebrew": "לבצע"
+  },
+  {
+    "lemma": "execution",
+    "level": 7,
+    "chillSentence": "The design was great, but the execution felt rushed.",
+    "sharpSentence": "Flawless execution of the automated script ensures zero data loss during nightly database backups.",
+    "l2Rephrase": "The act of performing or carrying out",
+    "synonymDistractors": [
+      "initial brainstorming",
+      "accidental failure"
+    ],
+    "l1Hebrew": "ביצוע"
+  },
+  {
+    "lemma": "exit",
+    "level": 7,
+    "chillSentence": "Look for the green sign to find the exit door.",
+    "sharpSentence": "Investors look for a profitable exit strategy before committing capital to early-stage technology startups.",
+    "l2Rephrase": "A way out or leaving a place",
+    "synonymDistractors": [
+      "an entrance gate",
+      "a central lobby"
+    ],
+    "l1Hebrew": "יציאה"
+  },
+  {
+    "lemma": "expertise",
+    "level": 7,
+    "chillSentence": "She has a lot of expertise in fixing old computers.",
+    "sharpSentence": "External consultants brought specialized cybersecurity expertise to strengthen the corporate network architecture.",
+    "l2Rephrase": "Specialized skill or deep knowledge",
+    "synonymDistractors": [
+      "general ignorance",
+      "basic curiosity"
+    ],
+    "l1Hebrew": "מומחיות"
+  },
+  {
+    "lemma": "explicit",
+    "level": 7,
+    "chillSentence": "Mom gave explicit instructions not to eat the cake.",
+    "sharpSentence": "The research paper provides explicit guidelines for replicating the chemical synthesis in a laboratory.",
+    "l2Rephrase": "Stated clearly and leaving no doubt",
+    "synonymDistractors": [
+      "vague and hidden",
+      "implied indirectly"
+    ],
+    "l1Hebrew": "מפורש"
+  },
+  {
+    "lemma": "explicitly",
+    "level": 7,
+    "chillSentence": "He was told explicitly not to touch the wet paint.",
+    "sharpSentence": "The contract explicitly prohibits sharing proprietary algorithms with unauthorized third-party vendors.",
+    "l2Rephrase": "In a very clear and direct manner",
+    "synonymDistractors": [
+      "secretly and quietly",
+      "vaguely and broadly"
+    ],
+    "l1Hebrew": "בפירוש"
+  },
+  {
+    "lemma": "exploit",
+    "level": 7,
+    "chillSentence": "Hackers always try to exploit weaknesses in outdated software.",
+    "sharpSentence": "Researchers must identify and patch security vulnerabilities before malicious actors exploit the system architecture.",
+    "l2Rephrase": "To make use of or take advantage",
+    "synonymDistractors": [
+      "to protect safely",
+      "to ignore completely"
+    ],
+    "l1Hebrew": "לנצל"
+  },
+  {
+    "lemma": "exponential",
+    "level": 7,
+    "chillSentence": "My plant showed exponential growth after I started watering it.",
+    "sharpSentence": "The viral spread of information across social networks follows an exponential growth curve.",
+    "l2Rephrase": "Becoming faster and larger at a rapid rate",
+    "synonymDistractors": [
+      "linear and steady",
+      "slow and declining"
+    ],
+    "l1Hebrew": "אקספוננציאלי"
+  },
+  {
+    "lemma": "fabric",
+    "level": 7,
+    "chillSentence": "She bought soft blue fabric to make a new dress.",
+    "sharpSentence": "The social fabric of the city changed rapidly during the massive industrial revolution.",
+    "l2Rephrase": "cloth material or underlying structure",
+    "synonymDistractors": [
+      "metal tool",
+      "plastic container"
+    ],
+    "l1Hebrew": "בד / מَעֲרֶכֶת"
+  },
+  {
+    "lemma": "facet",
+    "level": 7,
+    "chillSentence": "Every facet of the party was planned very carefully.",
+    "sharpSentence": "Researchers must analyze every facet of the data before publishing their final conclusions.",
+    "l2Rephrase": "one side or aspect of something",
+    "synonymDistractors": [
+      "small corner",
+      "heavy weight"
+    ],
+    "l1Hebrew": "הֶבֵּט / פָּה"
+  },
+  {
+    "lemma": "facilitate",
+    "level": 7,
+    "chillSentence": "This new software will facilitate online communication for our team.",
+    "sharpSentence": "Catalysts facilitate chemical reactions by significantly lowering the required activation energy.",
+    "l2Rephrase": "make an action easier",
+    "synonymDistractors": [
+      "block progress",
+      "slow down"
+    ],
+    "l1Hebrew": "לְהָקֵל / לְסַיֵּעַ"
+  },
+  {
+    "lemma": "factorial",
+    "level": 7,
+    "chillSentence": "The math teacher explained how to calculate the factorial number.",
+    "sharpSentence": "In combinatorics, the factorial of a positive integer grows at an extremely rapid rate.",
+    "l2Rephrase": "math product of integers down to one",
+    "synonymDistractors": [
+      "factory worker",
+      "fractional part"
+    ],
+    "l1Hebrew": "עֲצֶרֶת"
+  },
+  {
+    "lemma": "faculty",
+    "level": 7,
+    "chillSentence": "All university faculty members attended the important annual meeting today.",
+    "sharpSentence": "Human cognitive faculty allows for complex abstract reasoning and language acquisition.",
+    "l2Rephrase": "teaching staff or mental ability",
+    "synonymDistractors": [
+      "building entrance",
+      "financial debt"
+    ],
+    "l1Hebrew": "סְגֻלָּה / סגל הוראה"
+  },
+  {
+    "lemma": "fatigue",
+    "level": 7,
+    "chillSentence": "Extreme fatigue made it hard for her to stay awake.",
+    "sharpSentence": "Prolonged physical exertion without adequate rest inevitably leads to severe muscle fatigue.",
+    "l2Rephrase": "extreme tiredness or weariness",
+    "synonymDistractors": [
+      "fast energy",
+      "strong focus"
+    ],
+    "l1Hebrew": "עֲיֵפוּת"
+  },
+  {
+    "lemma": "feedback",
+    "level": 7,
+    "chillSentence": "Students gave positive feedback about the new class activities.",
+    "sharpSentence": "Constructive feedback from peer reviewers is essential for improving academic manuscripts.",
+    "l2Rephrase": "opinions or comments on performance",
+    "synonymDistractors": [
+      "future plan",
+      "food supply"
+    ],
+    "l1Hebrew": "מְשׁוֹב (פִּידְבָּק)"
+  },
+  {
+    "lemma": "fertility",
+    "level": 7,
+    "chillSentence": "The rich soil ensures high fertility for growing vegetables.",
+    "sharpSentence": "Agricultural scientists study soil fertility to maximize crop yields globally.",
+    "l2Rephrase": "ability to produce crops or offspring",
+    "synonymDistractors": [
+      "fragile state",
+      "futile effort"
+    ],
+    "l1Hebrew": "פּוֹרִיּוּת"
+  },
+  {
+    "lemma": "fetal",
+    "level": 7,
+    "chillSentence": "The doctor monitored the fetal heartbeat during the ultrasound.",
+    "sharpSentence": "Certain toxins can cross the placenta and disrupt normal fetal development.",
+    "l2Rephrase": "relating to an unborn baby",
+    "synonymDistractors": [
+      "fatal injury",
+      "final stage"
+    ],
+    "l1Hebrew": "עֻבָּרִי"
+  },
+  {
+    "lemma": "fever",
+    "level": 7,
+    "chillSentence": "He had a high fever and stayed in bed all day.",
+    "sharpSentence": "A persistent high fever often indicates an underlying bacterial or viral infection.",
+    "l2Rephrase": "abnormally high body temperature",
+    "synonymDistractors": [
+      "frozen state",
+      "fast pulse"
+    ],
+    "l1Hebrew": "חֹם (קָדַחַת)"
+  },
+  {
+    "lemma": "fiber",
+    "level": 7,
+    "chillSentence": "Eating enough dietary fiber every morning helps your digestion stay healthy.",
+    "sharpSentence": "Optical fiber cables transmit massive amounts of data across global telecommunication networks every second.",
+    "l2Rephrase": "thin thread-like material or structure",
+    "synonymDistractors": [
+      "synthetic plastic coating",
+      "liquid cooling agent"
+    ],
+    "l1Hebrew": "סיב"
+  },
+  {
+    "lemma": "fin",
+    "level": 7,
+    "chillSentence": "The young shark moved its dorsal fin quickly through the shallow water.",
+    "sharpSentence": "Aerodynamic fins attached to the rocket stabilize its trajectory during atmospheric ascent.",
+    "l2Rephrase": "thin appendage used for steering",
+    "synonymDistractors": [
+      "internal skeletal joint",
+      "protective outer shell"
+    ],
+    "l1Hebrew": "סנפיר"
+  },
+  {
+    "lemma": "finite",
+    "level": 7,
+    "chillSentence": "We only have a finite amount of time to finish this project.",
+    "sharpSentence": "The algorithm operates on a finite set of discrete states to calculate the final result.",
+    "l2Rephrase": "having limits or bounds",
+    "synonymDistractors": [
+      "infinitely repeating cycle",
+      "completely random value"
+    ],
+    "l1Hebrew": "סופי"
+  },
+  {
+    "lemma": "flesh",
+    "level": 7,
+    "chillSentence": "The sharp thorn pricked the soft flesh of her thumb.",
+    "sharpSentence": "Comparative anatomy examines the differences in muscle flesh and bone structures across various mammal species.",
+    "l2Rephrase": "soft tissue of the body",
+    "synonymDistractors": [
+      "outer skeletal frame",
+      "neural pathway system"
+    ],
+    "l1Hebrew": "בשר"
+  },
+  {
+    "lemma": "flexibility",
+    "level": 7,
+    "chillSentence": "Doing daily yoga stretches will greatly improve your overall bodily flexibility.",
+    "sharpSentence": "Material flexibility allows the polymer to withstand severe mechanical stress without permanent structural deformation.",
+    "l2Rephrase": "ability to bend easily",
+    "synonymDistractors": [
+      "rigid structural strength",
+      "heavy mass density"
+    ],
+    "l1Hebrew": "גמישות"
+  },
+  {
+    "lemma": "flip",
+    "level": 7,
+    "chillSentence": "Please flip the heavy pancake over so the other side cooks evenly.",
+    "sharpSentence": "An internal accelerometer detects whenever users flip their mobile devices to silence incoming calls.",
+    "l2Rephrase": "turn upside down quickly",
+    "synonymDistractors": [
+      "slide sideways slowly",
+      "rotate continuously clockwise"
+    ],
+    "l1Hebrew": "להפוך"
+  },
+  {
+    "lemma": "fluid",
+    "level": 7,
+    "chillSentence": "Make sure you drink plenty of cold fluid after your intense workout.",
+    "sharpSentence": "Hydraulic systems use pressurized fluid to transmit force efficiently throughout heavy industrial machinery.",
+    "l2Rephrase": "substance that flows freely",
+    "synonymDistractors": [
+      "dense solid block",
+      "compressed dry gas"
+    ],
+    "l1Hebrew": "נוזל"
+  },
+  {
+    "lemma": "flux",
+    "level": 7,
+    "chillSentence": "Our travel plans are currently in flux because the weather is unpredictable.",
+    "sharpSentence": "Magnetic flux passing through the wire loop induces an electric current according to Faraday's law.",
+    "l2Rephrase": "continuous state of change",
+    "synonymDistractors": [
+      "stable equilibrium state",
+      "complete structural freeze"
+    ],
+    "l1Hebrew": "שצף / שטף"
+  },
+  {
+    "lemma": "footnote",
+    "level": 7,
+    "chillSentence": "You can read the translator's interesting note at the bottom footnote on page ten.",
+    "sharpSentence": "Academic researchers use a footnote to provide supplementary bibliographic citations and methodological clarifications.",
+    "l2Rephrase": "explanatory note at page bottom",
+    "synonymDistractors": [
+      "main chapter title",
+      "introductory summary paragraph"
+    ],
+    "l1Hebrew": "הערת שוליים"
+  },
+  {
+    "lemma": "formally",
+    "level": 7,
+    "chillSentence": "The company invited all employees to dress formally for the annual dinner.",
+    "sharpSentence": "The committee will formally review the research proposal before granting final institutional clearance.",
+    "l2Rephrase": "in an official manner",
+    "synonymDistractors": [
+      "informally over coffee",
+      "completely in secret"
+    ],
+    "l1Hebrew": "באופן רשמי"
+  },
+  {
+    "lemma": "formulation",
+    "level": 7,
+    "chillSentence": "The new recipe requires a careful formulation of spices.",
+    "sharpSentence": "Researchers developed a novel vaccine formulation to improve thermal stability during transport.",
+    "l2Rephrase": "The exact way something is made.",
+    "synonymDistractors": [
+      "Random mixture",
+      "Broken pieces"
+    ],
+    "l1Hebrew": "ניסוח / פורמולציה"
+  },
+  {
+    "lemma": "forum",
+    "level": 7,
+    "chillSentence": "We joined an online forum to discuss our favorite books.",
+    "sharpSentence": "The academic forum provided researchers a platform to debate recent technological breakthroughs.",
+    "l2Rephrase": "A meeting place for discussion.",
+    "synonymDistractors": [
+      "Private office",
+      "Silent library"
+    ],
+    "l1Hebrew": "פורום / במה לדיון"
+  },
+  {
+    "lemma": "fossil",
+    "level": 7,
+    "chillSentence": "The children found a tiny fossil on the beach.",
+    "sharpSentence": "Paleontologists analyzed the dinosaur fossil to determine its exact geological age.",
+    "l2Rephrase": "Remains of ancient life in rock.",
+    "synonymDistractors": [
+      "Modern plastic",
+      "Fresh bone"
+    ],
+    "l1Hebrew": "מאובן"
+  },
+  {
+    "lemma": "founds",
+    "level": 7,
+    "chillSentence": "She builds and founds successful startups every few years.",
+    "sharpSentence": "The wealthy philanthropist securely founds a new research center for renewable energy.",
+    "l2Rephrase": "Establishes or starts an organization.",
+    "synonymDistractors": [
+      "Loses money",
+      "Destroys cities"
+    ],
+    "l1Hebrew": "מקים / מייסד"
+  },
+  {
+    "lemma": "fraction",
+    "level": 7,
+    "chillSentence": "Only a fraction of the students finished the test.",
+    "sharpSentence": "The purified protein represents only a small fraction of the total cellular extract.",
+    "l2Rephrase": "A small part of something.",
+    "synonymDistractors": [
+      "The total amount",
+      "A heavy weight"
+    ],
+    "l1Hebrew": "שבר / חלק קטן"
+  },
+  {
+    "lemma": "fracture",
+    "level": 7,
+    "chillSentence": "He wore a cast because of a wrist fracture.",
+    "sharpSentence": "High mechanical stress can cause a microscopic fracture in the aircraft wing.",
+    "l2Rephrase": "A crack or broken bone.",
+    "synonymDistractors": [
+      "Smooth surface",
+      "Flexible bend"
+    ],
+    "l1Hebrew": "שבר / סדק"
+  },
+  {
+    "lemma": "freely",
+    "level": 7,
+    "chillSentence": "Fresh air flows freely through the open window.",
+    "sharpSentence": "Data circulates freely across the network without requiring any encryption keys.",
+    "l2Rephrase": "Without restriction or limit.",
+    "synonymDistractors": [
+      "Very slowly",
+      "With difficulty"
+    ],
+    "l1Hebrew": "בחופשיות"
+  },
+  {
+    "lemma": "friction",
+    "level": 7,
+    "chillSentence": "Rubbing your hands together creates warmth from friction.",
+    "sharpSentence": "Lubricants are applied to mechanical gears to minimize energy loss from friction.",
+    "l2Rephrase": "Resistance when surfaces rub together.",
+    "synonymDistractors": [
+      "Smooth glide",
+      "Magnetic pull"
+    ],
+    "l1Hebrew": "חיכוך"
+  },
+  {
+    "lemma": "fringe",
+    "level": 7,
+    "chillSentence": "She wore a lovely jacket with a fringe.",
+    "sharpSentence": "Advanced quantum computing remains on the fringe of mainstream computer science.",
+    "l2Rephrase": "The outer edge or border.",
+    "synonymDistractors": [
+      "The exact center",
+      "A deep inside"
+    ],
+    "l1Hebrew": "שוליים"
+  },
+  {
+    "lemma": "fundamentally",
+    "level": 7,
+    "chillSentence": "My brother and I are fundamentally different people.",
+    "sharpSentence": "The new software update fundamentally changes how the operating system handles security.",
+    "l2Rephrase": "In a basic and important way.",
+    "synonymDistractors": [
+      "Barely noticeably",
+      "Incorrectly always"
+    ],
+    "l1Hebrew": "באופן יסודי"
+  },
+  {
+    "lemma": "fungus",
+    "level": 7,
+    "chillSentence": "A small fungus started growing on the old wooden fence.",
+    "sharpSentence": "Researchers study how certain types of fungus can break down plastic waste efficiently.",
+    "l2Rephrase": "A spore-producing organism like a mushroom or mold",
+    "synonymDistractors": [
+      "poisonous plant",
+      "toxic bacteria"
+    ],
+    "l1Hebrew": "פטריה"
+  },
+  {
+    "lemma": "fusion",
+    "level": 7,
+    "chillSentence": "Their new restaurant is a fusion of Mexican and Italian food.",
+    "sharpSentence": "Nuclear fusion reactions power the sun and offer potential for clean energy on Earth.",
+    "l2Rephrase": "The process of joining things together",
+    "synonymDistractors": [
+      "nuclear split",
+      "chemical division"
+    ],
+    "l1Hebrew": "היתוך"
+  },
+  {
+    "lemma": "gauge",
+    "level": 7,
+    "chillSentence": "Check the fuel gauge before we drive across the desert.",
+    "sharpSentence": "Engineers use sensitive instruments to gauge temperature changes in the laboratory experiment.",
+    "l2Rephrase": "An instrument to measure an amount",
+    "synonymDistractors": [
+      "speed limit",
+      "weight scale"
+    ],
+    "l1Hebrew": "מד"
+  },
+  {
+    "lemma": "generalization",
+    "level": 7,
+    "chillSentence": "Making a broad generalization about all teenagers is usually unfair.",
+    "sharpSentence": "Scientific models require careful validation to prevent hasty generalization from limited empirical data.",
+    "l2Rephrase": "A broad statement based on few facts",
+    "synonymDistractors": [
+      "detailed analysis",
+      "exact measurement"
+    ],
+    "l1Hebrew": "הכנלה"
+  },
+  {
+    "lemma": "generalize",
+    "level": 7,
+    "chillSentence": "It is unwise to generalize about people from one bad experience.",
+    "sharpSentence": "Researchers try not to generalize findings from a small sample to the entire population.",
+    "l2Rephrase": "To apply a rule more broadly",
+    "synonymDistractors": [
+      "narrow down",
+      "specify details"
+    ],
+    "l1Hebrew": "הכליל"
+  },
+  {
+    "lemma": "genetically",
+    "level": 7,
+    "chillSentence": "Identical twins are genetically very similar, but they have different personalities.",
+    "sharpSentence": "Scientists modified the crops genetically to resist severe droughts and destructive pests.",
+    "l2Rephrase": "Relating to genes and heredity",
+    "synonymDistractors": [
+      "environmentally",
+      "physically trained"
+    ],
+    "l1Hebrew": "גנטית"
+  },
+  {
+    "lemma": "genetics",
+    "level": 7,
+    "chillSentence": "She decided to study genetics because she loves biology and DNA.",
+    "sharpSentence": "Recent advancements in genetics allow doctors to understand hereditary diseases much better.",
+    "l2Rephrase": "The study of heredity and genes",
+    "synonymDistractors": [
+      "ancient history",
+      "computer coding"
+    ],
+    "l1Hebrew": "גנטיקה"
+  },
+  {
+    "lemma": "ghost",
+    "level": 7,
+    "chillSentence": "The children told scary stories about a friendly ghost living upstairs.",
+    "sharpSentence": "Radio signals sometimes bounce off the atmosphere, creating a ghost image on the screen.",
+    "l2Rephrase": "The spirit of a dead person",
+    "synonymDistractors": [
+      "living shadow",
+      "optical illusion"
+    ],
+    "l1Hebrew": "רוח רפאים"
+  },
+  {
+    "lemma": "globalization",
+    "level": 7,
+    "chillSentence": "Globalization has made it easy to buy products from around the world.",
+    "sharpSentence": "Economic globalization increases international trade and cultural exchange among developing nations.",
+    "l2Rephrase": "Worldwide integration of economies and cultures",
+    "synonymDistractors": [
+      "national isolation",
+      "local manufacturing"
+    ],
+    "l1Hebrew": "גלוֹבָּלִיזַצְיָה"
+  },
+  {
+    "lemma": "goat",
+    "level": 7,
+    "chillSentence": "A cute little goat jumped around happily on the green hill.",
+    "sharpSentence": "The domestic goat was one of the earliest animals to be farmed by humans.",
+    "l2Rephrase": "A horned farm animal related to sheep",
+    "synonymDistractors": [
+      "wild deer",
+      "small horse"
+    ],
+    "l1Hebrew": "עז"
+  },
+  {
+    "lemma": "goodness",
+    "level": 7,
+    "chillSentence": "We all appreciated the surprising goodness of her homemade pie.",
+    "sharpSentence": "Researchers measured the statistical goodness of fit for the regression model.",
+    "l2Rephrase": "quality of being morally good",
+    "synonymDistractors": [
+      "large quantity",
+      "fast speed"
+    ],
+    "l1Hebrew": "טוב לב / איכות"
+  },
+  {
+    "lemma": "goods",
+    "level": 7,
+    "chillSentence": "The local store delivers heavy grocery goods right to your door.",
+    "sharpSentence": "International trade agreements regulate the movement of manufactured goods across global borders.",
+    "l2Rephrase": "physical items for sale",
+    "synonymDistractors": [
+      "bad services",
+      "moral actions"
+    ],
+    "l1Hebrew": "סחורה / מוצרים"
+  },
+  {
+    "lemma": "gradient",
+    "level": 7,
+    "chillSentence": "Hiking up the steep grassy gradient left us completely breathless.",
+    "sharpSentence": "The temperature gradient across the boundary layer affects heat transfer efficiency.",
+    "l2Rephrase": "rate of physical change",
+    "synonymDistractors": [
+      "flat surface",
+      "sharp corner"
+    ],
+    "l1Hebrew": "מדרג / שיפוע"
+  },
+  {
+    "lemma": "gram",
+    "level": 7,
+    "chillSentence": "Add just one single gram of salt to the boiling water.",
+    "sharpSentence": "Each serving contains precisely five hundred milligrams, which equals half a gram.",
+    "l2Rephrase": "metric unit of weight",
+    "synonymDistractors": [
+      "long sentence",
+      "family elder"
+    ],
+    "l1Hebrew": "גרם"
+  },
+  {
+    "lemma": "grammatical",
+    "level": 7,
+    "chillSentence": "She quickly corrected a minor grammatical error in my email text.",
+    "sharpSentence": "Language acquisition models analyze how children master complex grammatical structures.",
+    "l2Rephrase": "following rules of language",
+    "synonymDistractors": [
+      "visually appealing",
+      "historically accurate"
+    ],
+    "l1Hebrew": "דקדוקי"
+  },
+  {
+    "lemma": "graph",
+    "level": 7,
+    "chillSentence": "Draw a simple bar graph to show your weekly savings.",
+    "sharpSentence": "The computer scientist implemented a directed graph algorithm to map the network.",
+    "l2Rephrase": "visual chart of data",
+    "synonymDistractors": [
+      "written paragraph",
+      "heavy photograph"
+    ],
+    "l1Hebrew": "גרף / תרשים"
+  },
+  {
+    "lemma": "grasp",
+    "level": 7,
+    "chillSentence": "He tried to grasp the slippery rope before falling down.",
+    "sharpSentence": "Students often struggle to grasp advanced quantum mechanics concepts initially.",
+    "l2Rephrase": "understand or hold firmly",
+    "synonymDistractors": [
+      "let go",
+      "breathe heavily"
+    ],
+    "l1Hebrew": "אחיזה / הבנה"
+  },
+  {
+    "lemma": "gravity",
+    "level": 7,
+    "chillSentence": "Earth's gravity pulls every dropped object toward the ground.",
+    "sharpSentence": "Einstein's theory of general relativity describes gravity as spacetime curvature.",
+    "l2Rephrase": "force pulling objects down",
+    "synonymDistractors": [
+      "extreme joy",
+      "light weight"
+    ],
+    "l1Hebrew": "כוח כבידה / רצינות"
+  },
+  {
+    "lemma": "grid",
+    "level": 7,
+    "chillSentence": "Draw your drawing on a square grid to keep proportions.",
+    "sharpSentence": "Electrical power grid stability depends on balancing supply and demand continuously.",
+    "l2Rephrase": "network of crossing lines",
+    "synonymDistractors": [
+      "open field",
+      "solid wall"
+    ],
+    "l1Hebrew": "רשת / טבלה"
+  },
+  {
+    "lemma": "gross",
+    "level": 7,
+    "chillSentence": "Finding a bug inside my fresh salad was totally gross.",
+    "sharpSentence": "The company reported a substantial increase in gross annual revenue.",
+    "l2Rephrase": "disgusting or total amount",
+    "synonymDistractors": [
+      "very clean",
+      "net profit"
+    ],
+    "l1Hebrew": "מגעיל / ברוטו"
+  },
+  {
+    "lemma": "gut",
+    "level": 7,
+    "levelInt": 7,
+    "chillSentence": "Eating too much spicy food always upsets my sensitive gut.",
+    "sharpSentence": "Researchers discovered a strong biochemical link between the human gut microbiome and brain function.",
+    "l2Rephrase": "the stomach or digestive tract",
+    "synonymDistractors": [
+      "brave intuition",
+      "outer surface"
+    ],
+    "l1Hebrew": "מערכת עיכול / מעי"
+  },
+  {
+    "lemma": "habitat",
+    "level": 7,
+    "levelInt": 7,
+    "chillSentence": "Deforestation destroys the natural habitat of many local birds.",
+    "sharpSentence": "Rapid urban expansion fragments the fragile habitat required for endangered amphibian species.",
+    "l2Rephrase": "natural home of an organism",
+    "synonymDistractors": [
+      "hidden shelter",
+      "migration route"
+    ],
+    "l1Hebrew": "בית גידול"
+  },
+  {
+    "lemma": "halfway",
+    "level": 7,
+    "levelInt": 7,
+    "chillSentence": "We stopped for lunch when we were halfway to the lake.",
+    "sharpSentence": "The rover paused to transmit data after completing halfway of its planned traverse.",
+    "l2Rephrase": "at the middle point",
+    "synonymDistractors": [
+      "almost finished",
+      "partially blind"
+    ],
+    "l1Hebrew": "בחצי הדרך"
+  },
+  {
+    "lemma": "handout",
+    "level": 7,
+    "levelInt": 7,
+    "chillSentence": "The professor gave everyone a helpful grammar handout before the quiz.",
+    "sharpSentence": "Students gathered around the podium to retrieve the weekly laboratory protocol handout.",
+    "l2Rephrase": "printed information sheet distributed",
+    "synonymDistractors": [
+      "charity donation",
+      "manual labor"
+    ],
+    "l1Hebrew": "דף עזר / חלוקת נדבה"
+  },
+  {
+    "lemma": "harvest",
+    "level": 7,
+    "levelInt": 7,
+    "chillSentence": "Farmers work long hours to harvest the ripe corn before winter.",
+    "sharpSentence": "Advanced agricultural sensors determine the optimal time to harvest seasonal crops efficiently.",
+    "l2Rephrase": "gathering ripe crops",
+    "synonymDistractors": [
+      "planting seeds",
+      "storing water"
+    ],
+    "l1Hebrew": "קציר / אסיף"
+  },
+  {
+    "lemma": "hawk",
+    "level": 7,
+    "levelInt": 7,
+    "chillSentence": "A large hawk soared gracefully above the tall pine trees.",
+    "sharpSentence": "Ornithologists tracked the migratory patterns of the red-tailed hawk using satellite telemetry.",
+    "l2Rephrase": "a predatory bird",
+    "synonymDistractors": [
+      "fast runner",
+      "night owl"
+    ],
+    "l1Hebrew": "בז (עוף דורס)"
+  },
+  {
+    "lemma": "headquarter",
+    "level": 7,
+    "levelInt": 7,
+    "chillSentence": "The tech company decided to headquarter its main division in Berlin.",
+    "sharpSentence": "Multinational corporations frequently choose to headquarter their primary administrative operations in major financial capitals.",
+    "l2Rephrase": "station the main office",
+    "synonymDistractors": [
+      "lead a team",
+      "manage finances"
+    ],
+    "l1Hebrew": "לקבוע מטה ראשי"
+  },
+  {
+    "lemma": "hedge",
+    "level": 7,
+    "levelInt": 7,
+    "chillSentence": "My father spends every Saturday morning trimming the green garden hedge.",
+    "sharpSentence": "Financial institutions utilize complex derivatives to hedge against potential currency market fluctuations.",
+    "l2Rephrase": "a row of bushes or protective limit",
+    "synonymDistractors": [
+      "wooden fence",
+      "open meadow"
+    ],
+    "l1Hebrew": "גדר חי / גידור סיכונים"
+  },
+  {
+    "lemma": "helix",
+    "level": 7,
+    "levelInt": 7,
+    "chillSentence": "The decorative metal staircase curled upward in a neat helix.",
+    "sharpSentence": "X-ray crystallography revealed that DNA molecules possess a distinctive double helix structure.",
+    "l2Rephrase": "a spiral shape",
+    "synonymDistractors": [
+      "straight line",
+      "closed circle"
+    ],
+    "l1Hebrew": "סליל"
+  },
+  {
+    "lemma": "hepatitis",
+    "level": 7,
+    "levelInt": 7,
+    "chillSentence": "Getting vaccinated is a great way to prevent dangerous hepatitis infections.",
+    "sharpSentence": "Clinical trials evaluated novel antiviral treatments designed to suppress chronic hepatitis virus replication.",
+    "l2Rephrase": "inflammation of the liver",
+    "synonymDistractors": [
+      "kidney disease",
+      "lung infection"
+    ],
+    "l1Hebrew": "צהבת (דלקת כבד)"
+  },
+  {
+    "lemma": "herbicide",
+    "level": 7,
+    "chillSentence": "The farmer sprayed a strong herbicide to kill the unwanted weeds.",
+    "sharpSentence": "Agricultural researchers study how selective herbicide application affects crop yield and soil microbiome diversity.",
+    "l2Rephrase": "Chemical used to kill unwanted plants",
+    "synonymDistractors": [
+      "Plant fertilizer",
+      "Insect repellent"
+    ],
+    "l1Hebrew": "קוטל עשבים"
+  },
+  {
+    "lemma": "hierarchy",
+    "level": 7,
+    "chillSentence": "The company has a clear hierarchy for reporting any workplace issues.",
+    "sharpSentence": "Sociologists analyze how dominance hierarchy structures influence resource distribution and cooperation in primate groups.",
+    "l2Rephrase": "System of ranking by status",
+    "synonymDistractors": [
+      "Random network",
+      "Equal partnership"
+    ],
+    "l1Hebrew": "היררכיה"
+  },
+  {
+    "lemma": "hip",
+    "level": 7,
+    "chillSentence": "She hurt her hip while trying out a new dance move.",
+    "sharpSentence": "Biomechanic sensors measured the joint torque acting on the hip during high-impact running.",
+    "l2Rephrase": "Joint connecting leg to torso",
+    "synonymDistractors": [
+      "Shoulder blade",
+      "Knee cap"
+    ],
+    "l1Hebrew": "מפרק הירך"
+  },
+  {
+    "lemma": "historically",
+    "level": 7,
+    "chillSentence": "Historically, people relied on letters to communicate across long distances.",
+    "sharpSentence": "Historically marginalized communities often face systemic barriers within modern urban planning initiatives.",
+    "l2Rephrase": "In terms of past events",
+    "synonymDistractors": [
+      "Currently now",
+      "Future predictions"
+    ],
+    "l1Hebrew": "במבט היסטורי"
+  },
+  {
+    "lemma": "homework",
+    "level": 7,
+    "chillSentence": "I always finish my math homework before watching any television shows.",
+    "sharpSentence": "Educational psychologists debate whether excessive homework correlates with improved standardized test performance.",
+    "l2Rephrase": "School assignments done at home",
+    "synonymDistractors": [
+      "Classroom lecture",
+      "Exam revision"
+    ],
+    "l1Hebrew": "שיעורי בית"
+  },
+  {
+    "lemma": "horizon",
+    "level": 7,
+    "chillSentence": "We watched the bright orange sun slowly sink below the horizon.",
+    "sharpSentence": "Astronomers calculated the distance to the visible horizon considering atmospheric refraction and planetary curvature.",
+    "l2Rephrase": "Line where earth meets sky",
+    "synonymDistractors": [
+      "Zenith point",
+      "Atmospheric layer"
+    ],
+    "l1Hebrew": "אופק"
+  },
+  {
+    "lemma": "horizontal",
+    "level": 7,
+    "chillSentence": "Draw a straight horizontal line across the middle of the paper.",
+    "sharpSentence": "The architectural blueprints required precise horizontal alignment to ensure structural integrity against seismic loads.",
+    "l2Rephrase": "Parallel to the ground",
+    "synonymDistractors": [
+      "Vertical slope",
+      "Diagonal angle"
+    ],
+    "l1Hebrew": "אופקי"
+  },
+  {
+    "lemma": "hormone",
+    "level": 7,
+    "chillSentence": "Exercise helps release a hormone that improves your overall mood instantly.",
+    "sharpSentence": "Endocrinologists investigate how peptide hormone receptors regulate cellular metabolism and signal transduction pathways.",
+    "l2Rephrase": "Chemical messenger in the body",
+    "synonymDistractors": [
+      "Blood platelet",
+      "Digestive enzyme"
+    ],
+    "l1Hebrew": "הורמון"
+  },
+  {
+    "lemma": "hydrogen",
+    "level": 7,
+    "chillSentence": "Water is made from two atoms of hydrogen and one of oxygen.",
+    "sharpSentence": "Clean energy researchers develop fuel cells that generate electricity using pure hydrogen and oxygen gas.",
+    "l2Rephrase": "Lightweight chemical element gas",
+    "synonymDistractors": [
+      "Carbon dioxide",
+      "Nitrogen atom"
+    ],
+    "l1Hebrew": "מימן"
+  },
+  {
+    "lemma": "identical",
+    "level": 7,
+    "chillSentence": "The twins wore identical blue jackets to the birthday party today.",
+    "sharpSentence": "Forensic scientists confirmed that the DNA profiles recovered from the crime scene were identical.",
+    "l2Rephrase": "Exactly the same in every way",
+    "synonymDistractors": [
+      "Somewhat similar",
+      "Entirely different"
+    ],
+    "l1Hebrew": "זהה"
+  },
+  {
+    "lemma": "identification",
+    "level": 7,
+    "span": "identification",
+    "chillSentence": "Please show your identification before entering the secure building.",
+    "sharpSentence": "Accurate species identification relies heavily on genetic sequencing rather than morphology.",
+    "l2Rephrase": "proving who someone or something is",
+    "synonymDistractors": [
+      "fabrication",
+      "exaggeration"
+    ],
+    "l1Hebrew": "זיהוי"
+  },
+  {
+    "lemma": "ideology",
+    "level": 7,
+    "span": "ideology",
+    "chillSentence": "Their political ideology shapes how they view economic equality today.",
+    "sharpSentence": "The dominant political ideology restricted policy reform during the financial crisis.",
+    "l2Rephrase": "a system of political beliefs",
+    "synonymDistractors": [
+      "technology",
+      "geography"
+    ],
+    "l1Hebrew": "אידאולוגיה"
+  },
+  {
+    "lemma": "illusion",
+    "level": 7,
+    "span": "illusion",
+    "chillSentence": "The stage magician created a clever illusion with floating mirrors.",
+    "sharpSentence": "Optical sensory data can sometimes generate a persistent illusion of motion.",
+    "l2Rephrase": "something false that seems real",
+    "synonymDistractors": [
+      "evidence",
+      "solution"
+    ],
+    "l1Hebrew": "אשליה"
+  },
+  {
+    "lemma": "immune",
+    "level": 7,
+    "span": "immune",
+    "chillSentence": "Most children are immune to this common seasonal cold virus.",
+    "sharpSentence": "The modified T-cells render the patient immune to specific antigens.",
+    "l2Rephrase": "protected against a specific disease",
+    "synonymDistractors": [
+      "vulnerable",
+      "conscious"
+    ],
+    "l1Hebrew": "חיסוני"
+  },
+  {
+    "lemma": "impact",
+    "level": 7,
+    "span": "impact",
+    "chillSentence": "The new tax policy will impact small business owners significantly.",
+    "sharpSentence": "Climate change exerts a measurable impact on marine biodiversity globally.",
+    "l2Rephrase": "a strong effect or influence",
+    "synonymDistractors": [
+      "remedy",
+      "outline"
+    ],
+    "l1Hebrew": "השפעה"
+  },
+  {
+    "lemma": "implicit",
+    "level": 7,
+    "span": "implicit",
+    "chillSentence": "There was an implicit agreement that everyone would share chores.",
+    "sharpSentence": "The algorithm contains implicit biases derived from its training data.",
+    "l2Rephrase": "suggested without being directly stated",
+    "synonymDistractors": [
+      "explicit",
+      "literal"
+    ],
+    "l1Hebrew": "משתמע"
+  },
+  {
+    "lemma": "importantly",
+    "level": 7,
+    "span": "importantly",
+    "chillSentence": "We need food, water, and, most importantly, a safe shelter.",
+    "sharpSentence": "More importantly, the experimental controls ruled out potential confounding variables.",
+    "l2Rephrase": "in a significant manner",
+    "synonymDistractors": [
+      "randomly",
+      "briefly"
+    ],
+    "l1Hebrew": "באופן חשוב"
+  },
+  {
+    "lemma": "impulse",
+    "level": 7,
+    "span": "impulse",
+    "chillSentence": "She fought the sudden impulse to buy the expensive shoes.",
+    "sharpSentence": "A neurological impulse travels rapidly along the axon to the synapse.",
+    "l2Rephrase": "a sudden urge to act",
+    "synonymDistractors": [
+      "hesitation",
+      "planning"
+    ],
+    "l1Hebrew": "דחף"
+  },
+  {
+    "lemma": "incidence",
+    "level": 7,
+    "span": "incidence",
+    "chillSentence": "The town noted a higher incidence of flu cases this winter.",
+    "sharpSentence": "Epidemiologists tracked a rising incidence of antibiotic-resistant bacterial infections.",
+    "l2Rephrase": "the frequency of occurrence",
+    "synonymDistractors": [
+      "accident",
+      "residence"
+    ],
+    "l1Hebrew": "שכיחות"
+  },
+  {
+    "lemma": "incline",
+    "level": 7,
+    "span": "incline",
+    "chillSentence": "The hiking trail becomes a steep incline near the summit.",
+    "sharpSentence": "Gravity will cause the loose boulder to roll down the incline.",
+    "l2Rephrase": "a slope or slanted surface",
+    "synonymDistractors": [
+      "valley",
+      "plateau"
+    ],
+    "l1Hebrew": "מדרון"
+  },
+  {
+    "lemma": "inclusion",
+    "level": 7,
+    "chillSentence": "Their strong focus on inclusion makes everyone feel very welcome.",
+    "sharpSentence": "The new policy ensures the inclusion of diverse perspectives within all research panels.",
+    "l2Rephrase": "making sure everyone is included",
+    "synonymDistractors": [
+      "physical restriction",
+      "sudden exit"
+    ],
+    "l1Hebrew": "הכלה"
+  },
+  {
+    "lemma": "incredible",
+    "level": 7,
+    "chillSentence": "We had an incredible view of the sunset from our balcony.",
+    "sharpSentence": "The researchers made an incredible discovery regarding deep-sea hydrothermal vent ecosystems.",
+    "l2Rephrase": "hard to believe or amazing",
+    "synonymDistractors": [
+      "slightly annoying",
+      "completely ordinary"
+    ],
+    "l1Hebrew": "לא ייאמן"
+  },
+  {
+    "lemma": "incredibly",
+    "level": 7,
+    "chillSentence": "It was incredibly cold outside during our evening walk today.",
+    "sharpSentence": "The algorithm performed incredibly well on complex natural language processing tasks.",
+    "l2Rephrase": "to a very high degree",
+    "synonymDistractors": [
+      "barely noticeably",
+      "incorrectly measured"
+    ],
+    "l1Hebrew": "באופן לא ייאמן"
+  },
+  {
+    "lemma": "incumbent",
+    "level": 7,
+    "chillSentence": "The incumbent mayor won the election after a very close race.",
+    "sharpSentence": "It is incumbent upon researchers to maintain high standards of data integrity.",
+    "l2Rephrase": "currently holding office or duty",
+    "synonymDistractors": [
+      "recently defeated",
+      "fictional character"
+    ],
+    "l1Hebrew": "מכהן / מוטל על"
+  },
+  {
+    "lemma": "independently",
+    "level": 7,
+    "chillSentence": "Both scientists worked independently to solve the tricky math problem.",
+    "sharpSentence": "The software modules operate independently to prevent cascading system failures during runtime.",
+    "l2Rephrase": "without outside help or control",
+    "synonymDistractors": [
+      "under strict supervision",
+      "simultaneously coordinated"
+    ],
+    "l1Hebrew": "באופן עצמאי"
+  },
+  {
+    "lemma": "indicator",
+    "level": 7,
+    "chillSentence": "A sudden drop in temperature is a reliable indicator of rain.",
+    "sharpSentence": "Chemical dyes serve as a pH indicator in various laboratory titration experiments.",
+    "l2Rephrase": "a sign showing a condition",
+    "synonymDistractors": [
+      "main controller",
+      "storage device"
+    ],
+    "l1Hebrew": "מחוון"
+  },
+  {
+    "lemma": "indifference",
+    "level": 7,
+    "chillSentence": "Her total indifference to the movie surprised the rest of us.",
+    "sharpSentence": "Public indifference toward energy conservation poses a significant challenge for climate policy.",
+    "l2Rephrase": "lack of interest or concern",
+    "synonymDistractors": [
+      "intense anger",
+      "careful attention"
+    ],
+    "l1Hebrew": "אדישות"
+  },
+  {
+    "lemma": "indigenous",
+    "level": 7,
+    "chillSentence": "They learned about the indigenous plants growing in the local forest.",
+    "sharpSentence": "Indigenous populations possess vital ecological knowledge regarding sustainable land management practices.",
+    "l2Rephrase": "native to a specific region",
+    "synonymDistractors": [
+      "recently imported",
+      "artificially bred"
+    ],
+    "l1Hebrew": "ילידי"
+  },
+  {
+    "lemma": "indirect",
+    "level": 7,
+    "chillSentence": "We took an indirect route to avoid the heavy highway traffic.",
+    "sharpSentence": "The experiment measured the indirect effects of carbon emissions on local soil chemistry.",
+    "l2Rephrase": "not straight or immediate",
+    "synonymDistractors": [
+      "fully direct",
+      "completely unrelated"
+    ],
+    "l1Hebrew": "עקיף"
+  },
+  {
+    "lemma": "individually",
+    "level": 7,
+    "chillSentence": "Please wrap each fragile gift individually before putting it away.",
+    "sharpSentence": "Participants were evaluated individually to ensure unbiased psychological test results.",
+    "l2Rephrase": "separately, one by one",
+    "synonymDistractors": [
+      "as a group",
+      "at random intervals"
+    ],
+    "l1Hebrew": "פרטנית"
+  },
+  {
+    "lemma": "induce",
+    "level": 7,
+    "chillSentence": "The loud noise might induce a sudden headache today.",
+    "sharpSentence": "Certain chemical compounds can induce cellular mutations during the replication phase of DNA.",
+    "l2Rephrase": "to cause something to happen",
+    "synonymDistractors": [
+      "prevent an action",
+      "reduce the size"
+    ],
+    "l1Hebrew": "לגרום, לשרות"
+  },
+  {
+    "lemma": "induction",
+    "level": 7,
+    "chillSentence": "Her induction into the club happened on a rainy Tuesday.",
+    "sharpSentence": "Electromagnetic induction generates an electrical current through a changing magnetic field.",
+    "l2Rephrase": "the process of being formally introduced",
+    "synonymDistractors": [
+      "immediate exit",
+      "complete rejection"
+    ],
+    "l1Hebrew": "הששרה, קבלה לתפקיד"
+  },
+  {
+    "lemma": "industrialization",
+    "level": 7,
+    "chillSentence": "Rapid industrialization changed the quiet rural valley forever.",
+    "sharpSentence": "The rapid industrialization of the region drastically increased urban carbon emissions.",
+    "l2Rephrase": "growth of factories and manufacturing",
+    "synonymDistractors": [
+      "agricultural decline",
+      "rural preservation"
+    ],
+    "l1Hebrew": "תיעוש"
+  },
+  {
+    "lemma": "industrialize",
+    "level": 7,
+    "chillSentence": "The small nation plans to industrialize its farming sector soon.",
+    "sharpSentence": "Developing nations often struggle to industrialize without damaging local ecosystems.",
+    "l2Rephrase": "to develop large-scale manufacturing",
+    "synonymDistractors": [
+      "return to farming",
+      "close all factories"
+    ],
+    "l1Hebrew": "לתעש"
+  },
+  {
+    "lemma": "inequality",
+    "level": 7,
+    "chillSentence": "Income inequality remains a major issue in many modern cities.",
+    "sharpSentence": "Economic inequality often correlates with reduced access to quality healthcare and education.",
+    "l2Rephrase": "lack of equality or fairness",
+    "synonymDistractors": [
+      "perfect balance",
+      "identical results"
+    ],
+    "l1Hebrew": "אי-שוויון"
+  },
+  {
+    "lemma": "inevitably",
+    "level": 7,
+    "chillSentence": "Working late hours will inevitably make you feel quite tired.",
+    "sharpSentence": "Unchecked global temperature rises will inevitably lead to rising sea levels.",
+    "l2Rephrase": "certain to happen eventually",
+    "synonymDistractors": [
+      "perhaps sometimes",
+      "rarely occurring"
+    ],
+    "l1Hebrew": "באופן בלתי נמנע"
+  },
+  {
+    "lemma": "infect",
+    "level": 7,
+    "chillSentence": "A bad virus can easily infect your home computer system.",
+    "sharpSentence": "Pathogens can rapidly infect host cells by bypassing the immune system defense.",
+    "l2Rephrase": "to pass a disease or virus",
+    "synonymDistractors": [
+      "heal a wound",
+      "clean completely"
+    ],
+    "l1Hebrew": "להدביק"
+  },
+  {
+    "lemma": "infectious",
+    "level": 7,
+    "chillSentence": "Her joyful laughter was so infectious that everyone started smiling.",
+    "sharpSentence": "The patient was placed in isolation due to the highly infectious nature of the pathogen.",
+    "l2Rephrase": "easily spread to others",
+    "synonymDistractors": [
+      "totally harmless",
+      "preventing sickness"
+    ],
+    "l1Hebrew": "מדבק"
+  },
+  {
+    "lemma": "inference",
+    "level": 7,
+    "chillSentence": "We made a safe inference based on the muddy shoes.",
+    "sharpSentence": "The scientific conclusion relied on a logical inference drawn from experimental data.",
+    "l2Rephrase": "a conclusion based on evidence",
+    "synonymDistractors": [
+      "direct observation",
+      "random guess"
+    ],
+    "l1Hebrew": "היסק, מסקנה"
+  },
+  {
+    "lemma": "inferior",
+    "level": 7,
+    "chillSentence": "That cheap plastic toy felt quite inferior to the wooden one.",
+    "sharpSentence": "The newly discovered alloy displayed superior tensile strength compared to inferior metals.",
+    "l2Rephrase": "lower in quality or rank",
+    "synonymDistractors": [
+      "higher status",
+      "better quality"
+    ],
+    "l1Hebrew": "נחות"
+  },
+  {
+    "lemma": "infinite",
+    "level": 7,
+    "chillSentence": "The night sky felt like it had an infinite number of glowing stars.",
+    "sharpSentence": "Mathematicians study sets that contain an infinite number of elements without any final boundary.",
+    "l2Rephrase": "limitless or endless in extent",
+    "synonymDistractors": [
+      "extremely massive",
+      "rapidly changing"
+    ],
+    "l1Hebrew": "אינסופי"
+  },
+  {
+    "lemma": "infinity",
+    "level": 7,
+    "chillSentence": "Looking into the deep mirrors created a sense of endless infinity.",
+    "sharpSentence": "Cosmologists debate whether the physical universe stretches out toward true infinity.",
+    "l2Rephrase": "endless or limitless space or time",
+    "synonymDistractors": [
+      "complete darkness",
+      "maximum density"
+    ],
+    "l1Hebrew": "אינסוף"
+  },
+  {
+    "lemma": "influential",
+    "level": 7,
+    "chillSentence": "She is a very influential teacher who inspires all her local students.",
+    "sharpSentence": "That influential research paper completely changed modern approaches to artificial intelligence.",
+    "l2Rephrase": "having great power to affect things",
+    "synonymDistractors": [
+      "widely debated",
+      "heavily funded"
+    ],
+    "l1Hebrew": "משפיע"
+  },
+  {
+    "lemma": "informal",
+    "level": 7,
+    "chillSentence": "We wore casual clothes because the Friday evening party was quite informal.",
+    "sharpSentence": "The committee held an informal discussion before drafting the official policy proposal.",
+    "l2Rephrase": "relaxed and not strictly official",
+    "synonymDistractors": [
+      "badly organized",
+      "secretly planned"
+    ],
+    "l1Hebrew": "לא רשמי"
+  },
+  {
+    "lemma": "inhibit",
+    "level": 7,
+    "chillSentence": "Cold weather can sometimes inhibit plant growth in your backyard garden.",
+    "sharpSentence": "Certain enzyme blockers can successfully inhibit the replication of viral pathogens.",
+    "l2Rephrase": "to hinder, restrain, or prevent",
+    "synonymDistractors": [
+      "slowly digest",
+      "completely destroy"
+    ],
+    "l1Hebrew": "לבלום"
+  },
+  {
+    "lemma": "inhibition",
+    "level": 7,
+    "chillSentence": "Dancing without any inhibition made her feel completely free and happy.",
+    "sharpSentence": "Neurological testing measured the loss of cognitive inhibition in patients with brain trauma.",
+    "l2Rephrase": "a feeling that makes one self-conscious",
+    "synonymDistractors": [
+      "mental fatigue",
+      "sudden blockage"
+    ],
+    "l1Hebrew": "עכבה"
+  },
+  {
+    "lemma": "initiate",
+    "level": 7,
+    "chillSentence": "The school will initiate a new recycling program starting next Monday morning.",
+    "sharpSentence": "Scientists use specialized triggers to initiate the chemical reaction inside the test tube.",
+    "l2Rephrase": "to cause a process to begin",
+    "synonymDistractors": [
+      "carefully study",
+      "suddenly delay"
+    ],
+    "l1Hebrew": "להתחיל"
+  },
+  {
+    "lemma": "initiation",
+    "level": 7,
+    "chillSentence": "The club members planned a fun initiation ceremony for all new applicants.",
+    "sharpSentence": "Successful initiation of the software update requires a stable internet connection throughout.",
+    "l2Rephrase": "the action of beginning something",
+    "synonymDistractors": [
+      "formal approval",
+      "final testing"
+    ],
+    "l1Hebrew": "התחלה"
+  },
+  {
+    "lemma": "inject",
+    "level": 7,
+    "chillSentence": "The nurse tried to inject the medicine gently to avoid any pain.",
+    "sharpSentence": "Engineers designed a precision pump to inject fuel directly into the combustion chamber.",
+    "l2Rephrase": "to drive liquid into something",
+    "synonymDistractors": [
+      "rapidly absorb",
+      "carefully filter"
+    ],
+    "l1Hebrew": "להזריק"
+  },
+  {
+    "lemma": "injection",
+    "level": 7,
+    "chillSentence": "Getting a routine medical injection over with quickly is always a relief.",
+    "sharpSentence": "A high-pressure polymer injection strengthens the structural integrity of the composite material.",
+    "l2Rephrase": "the act of inserting liquid",
+    "synonymDistractors": [
+      "surgical removal",
+      "chemical mixture"
+    ],
+    "l1Hebrew": "הזרקה"
+  },
+  {
+    "lemma": "innate",
+    "level": 7,
+    "chillSentence": "Some puppies have an innate ability to catch balls easily.",
+    "sharpSentence": "Evolutionary biologists study whether certain behavioral traits are innate or acquired through environmental exposure.",
+    "l2Rephrase": "existing from birth naturally",
+    "synonymDistractors": [
+      "carefully learned",
+      "temporarily borrowed"
+    ],
+    "l1Hebrew": "מולד"
+  },
+  {
+    "lemma": "insect",
+    "level": 7,
+    "chillSentence": "A tiny insect landed gently on my cold soda can.",
+    "sharpSentence": "Entomologists classify any organism with three distinct body segments as an insect.",
+    "l2Rephrase": "small six-legged creature with wings",
+    "synonymDistractors": [
+      "large mammal",
+      "reptilian species"
+    ],
+    "l1Hebrew": "חרק"
+  },
+  {
+    "lemma": "insert",
+    "level": 7,
+    "chillSentence": "Please insert your house key into the front door lock.",
+    "sharpSentence": "Users must securely insert the external storage drive before executing the software update.",
+    "l2Rephrase": "put something inside something else",
+    "synonymDistractors": [
+      "pull outward",
+      "throw away"
+    ],
+    "l1Hebrew": "להכניס"
+  },
+  {
+    "lemma": "instability",
+    "level": 7,
+    "chillSentence": "The old wooden chair showed some instability when he sat.",
+    "sharpSentence": "Atmospheric instability often triggers severe thunderstorms during the late afternoon hours.",
+    "l2Rephrase": "lack of firmness or balance",
+    "synonymDistractors": [
+      "total safety",
+      "fixed structure"
+    ],
+    "l1Hebrew": "חוסר יציבות"
+  },
+  {
+    "lemma": "instinct",
+    "level": 7,
+    "chillSentence": "My survival instinct told me to run away very fast.",
+    "sharpSentence": "Migrating birds rely on internal navigational instinct rather than visual landmarks to cross continents.",
+    "l2Rephrase": "natural urge without conscious thought",
+    "synonymDistractors": [
+      "logical choice",
+      "taught lesson"
+    ],
+    "l1Hebrew": "אינסטינקט"
+  },
+  {
+    "lemma": "integral",
+    "level": 7,
+    "chillSentence": "Good teamwork is an integral part of winning a game.",
+    "sharpSentence": "Mathematics is considered an integral component of modern engineering and computer science curricula.",
+    "l2Rephrase": "essential and completely necessary part",
+    "synonymDistractors": [
+      "optional extra",
+      "minor detail"
+    ],
+    "l1Hebrew": "אינטגרלי"
+  },
+  {
+    "lemma": "integration",
+    "level": 7,
+    "chillSentence": "The smooth integration of both schedules made our week easier.",
+    "sharpSentence": "The seamless integration of renewable energy sources stabilizes the national power grid infrastructure.",
+    "l2Rephrase": "combining things to work together",
+    "synonymDistractors": [
+      "complete separation",
+      "random division"
+    ],
+    "l1Hebrew": "אינטגרציה"
+  },
+  {
+    "lemma": "intensity",
+    "level": 7,
+    "chillSentence": "The summer sun had an intense heat that burned us.",
+    "sharpSentence": "Seismologists measure the ground motion intensity to assess potential structural damage after earthquakes.",
+    "l2Rephrase": "strength or extreme degree",
+    "synonymDistractors": [
+      "mild softness",
+      "slow speed"
+    ],
+    "l1Hebrew": "עוצמה"
+  },
+  {
+    "lemma": "intensive",
+    "level": 7,
+    "chillSentence": "She took an intensive cooking class to learn fast skills.",
+    "sharpSentence": "Agricultural researchers promote sustainable practices to reduce chemical use in intensive farming.",
+    "l2Rephrase": "concentrated effort in a short time",
+    "synonymDistractors": [
+      "casual hobby",
+      "lazy routine"
+    ],
+    "l1Hebrew": "אינטנסיבי"
+  },
+  {
+    "lemma": "interact",
+    "level": 7,
+    "chillSentence": "Friendly dogs love to interact with people at the park.",
+    "sharpSentence": "Pharmacologists must analyze how different molecular compounds interact within the human bloodstream.",
+    "l2Rephrase": "act together and affect each other",
+    "synonymDistractors": [
+      "ignore completely",
+      "stand alone"
+    ],
+    "l1Hebrew": "לפעול הדדית"
+  },
+  {
+    "lemma": "interestingly",
+    "level": 7,
+    "chillSentence": "Interestingly, she left the party without saying goodbye to anyone.",
+    "sharpSentence": "Interestingly, the chemical reaction accelerated significantly when exposed to ultraviolet light.",
+    "l2Rephrase": "Curiously, attracting attention or surprise.",
+    "synonymDistractors": [
+      "Boringly",
+      "Predictably"
+    ],
+    "l1Hebrew": "מעניין ש"
+  },
+  {
+    "lemma": "interface",
+    "level": 7,
+    "chillSentence": "The new software has a very clean and simple interface.",
+    "sharpSentence": "The user interface connects human input directly to complex computational neural networks.",
+    "l2Rephrase": "A point where systems meet.",
+    "synonymDistractors": [
+      "Keyboard",
+      "Monitor"
+    ],
+    "l1Hebrew": "ממשק"
+  },
+  {
+    "lemma": "interfere",
+    "level": 7,
+    "chillSentence": "Please do not interfere while I am cooking dinner tonight.",
+    "sharpSentence": "External electromagnetic radiation can interfere with sensitive scientific measuring equipment.",
+    "l2Rephrase": "To get in the way.",
+    "synonymDistractors": [
+      "Assist",
+      "Observe"
+    ],
+    "l1Hebrew": "להתערב"
+  },
+  {
+    "lemma": "intermediate",
+    "level": 7,
+    "chillSentence": "He is taking an intermediate Spanish class to improve fluency.",
+    "sharpSentence": "The algorithm produces an intermediate file before generating the final output.",
+    "l2Rephrase": "Coming between two points.",
+    "synonymDistractors": [
+      "Beginner",
+      "Advanced"
+    ],
+    "l1Hebrew": "בינוני"
+  },
+  {
+    "lemma": "interrupt",
+    "level": 7,
+    "chillSentence": "Try not to interrupt your teacher when she is talking.",
+    "sharpSentence": "A sudden power surge can interrupt the ongoing data processing sequence.",
+    "l2Rephrase": "To stop an action temporarily.",
+    "synonymDistractors": [
+      "Continue",
+      "Begin"
+    ],
+    "l1Hebrew": "להפריע"
+  },
+  {
+    "lemma": "interval",
+    "level": 7,
+    "chillSentence": "There is a short fifteen-minute interval during the theatre play.",
+    "sharpSentence": "Measurements were recorded at a fixed time interval of ten seconds.",
+    "l2Rephrase": "A space between events.",
+    "synonymDistractors": [
+      "Duration",
+      "Moment"
+    ],
+    "l1Hebrew": "מרווח"
+  },
+  {
+    "lemma": "intervene",
+    "level": 7,
+    "chillSentence": "The teacher had to intervene when the kids started fighting.",
+    "sharpSentence": "Diplomats tried to intervene before the political conflict escalated into violence.",
+    "l2Rephrase": "To step in to help.",
+    "synonymDistractors": [
+      "Ignore",
+      "Watch"
+    ],
+    "l1Hebrew": "להתערב"
+  },
+  {
+    "lemma": "interviewer",
+    "level": 7,
+    "chillSentence": "The interviewer asked me some difficult questions about my past.",
+    "sharpSentence": "The lead researcher acted as the primary interviewer for the psychological study.",
+    "l2Rephrase": "Person asking questions.",
+    "synonymDistractors": [
+      "Candidate",
+      "Speaker"
+    ],
+    "l1Hebrew": "מראיין"
+  },
+  {
+    "lemma": "invade",
+    "level": 7,
+    "chillSentence": "Ants always try to invade our kitchen during the summer.",
+    "sharpSentence": "Pathogens can invade healthy host cells and disrupt normal biological functions.",
+    "l2Rephrase": "To enter by force.",
+    "synonymDistractors": [
+      "Protect",
+      "Escape"
+    ],
+    "l1Hebrew": "לפלוש"
+  },
+  {
+    "lemma": "invasion",
+    "level": 7,
+    "chillSentence": "Reading my diary is a total invasion of my privacy.",
+    "sharpSentence": "The viral invasion triggered a massive immune response within the organism.",
+    "l2Rephrase": "An unwanted entrance.",
+    "synonymDistractors": [
+      "Defense",
+      "Retreat"
+    ],
+    "l1Hebrew": "פלישה"
+  },
+  {
+    "lemma": "inversion",
+    "level": 7,
+    "chillSentence": "The sudden inversion of the canoe startled the swimming ducks.",
+    "sharpSentence": "Meteorologists studied the thermal inversion trapping smog over the industrial city.",
+    "l2Rephrase": "A complete reversal of normal position.",
+    "synonymDistractors": [
+      "Gradual expansion",
+      "Linear progression"
+    ],
+    "l1Hebrew": "היפוך"
+  },
+  {
+    "lemma": "invert",
+    "level": 7,
+    "chillSentence": "Please invert the hourglass to start the board game timer.",
+    "sharpSentence": "Engineers designed the circuit to invert the incoming digital signal successfully.",
+    "l2Rephrase": "Turn upside down or reverse order.",
+    "synonymDistractors": [
+      "Stretch outward",
+      "Compress tightly"
+    ],
+    "l1Hebrew": "להפוך"
+  },
+  {
+    "lemma": "ion",
+    "level": 7,
+    "chillSentence": "Lightning creates a charged ion in the stormy night air.",
+    "sharpSentence": "Each sodium ion crosses the cellular membrane through specific protein channels.",
+    "l2Rephrase": "An electrically charged atom or molecule.",
+    "synonymDistractors": [
+      "Neutral particle",
+      "Atomic nucleus"
+    ],
+    "l1Hebrew": "יון"
+  },
+  {
+    "lemma": "irrelevant",
+    "level": 7,
+    "chillSentence": "His long story about cats was totally irrelevant to our meeting.",
+    "sharpSentence": "The committee dismissed the preliminary data as statistically irrelevant to the hypothesis.",
+    "l2Rephrase": "Not connected to the current topic.",
+    "synonymDistractors": [
+      "Highly accurate",
+      "Deeply confusing"
+    ],
+    "l1Hebrew": "לא רלוונטי"
+  },
+  {
+    "lemma": "irrigation",
+    "level": 7,
+    "chillSentence": "The farmers set up new irrigation pipes for their tomatoes.",
+    "sharpSentence": "Advanced drip irrigation systems significantly reduce water waste in arid agricultural regions.",
+    "l2Rephrase": "Watering land using pipes or channels.",
+    "synonymDistractors": [
+      "Soil erosion",
+      "Crop harvesting"
+    ],
+    "l1Hebrew": "השקיה"
+  },
+  {
+    "lemma": "jazz",
+    "level": 7,
+    "chillSentence": "We listened to smooth jazz while eating dinner last night.",
+    "sharpSentence": "Improvisation remains the defining characteristic of traditional American jazz performance.",
+    "l2Rephrase": "A genre of improvised music.",
+    "synonymDistractors": [
+      "Classical opera",
+      "Choral melody"
+    ],
+    "l1Hebrew": "ג'אז"
+  },
+  {
+    "lemma": "junior",
+    "level": 7,
+    "chillSentence": "My younger brother is a junior player on the team.",
+    "sharpSentence": "She joined the corporate firm as a junior analyst specializing in marketing.",
+    "l2Rephrase": "Lower in rank or younger age.",
+    "synonymDistractors": [
+      "Senior executive",
+      "Independent expert"
+    ],
+    "l1Hebrew": "זُעיר / זוטר"
+  },
+  {
+    "lemma": "justification",
+    "level": 7,
+    "chillSentence": "She provided a clear justification for missing the morning class.",
+    "sharpSentence": "The researchers lacked sufficient empirical justification for their bold scientific claims.",
+    "l2Rephrase": "A good reason for an action.",
+    "synonymDistractors": [
+      "Vague assumption",
+      "Severe penalty"
+    ],
+    "l1Hebrew": "הצדקה"
+  },
+  {
+    "lemma": "kidney",
+    "level": 7,
+    "chillSentence": "Drinking plenty of water everyday helps keep your kidney healthy.",
+    "sharpSentence": "Each human kidney contains millions of nephrons filtering waste from the blood.",
+    "l2Rephrase": "An organ that filters blood.",
+    "synonymDistractors": [
+      "Digestive stomach",
+      "Breathing lung"
+    ],
+    "l1Hebrew": "כליה"
+  },
+  {
+    "lemma": "kilometer",
+    "level": 7,
+    "chillSentence": "We walked one extra kilometer to find an open cafe.",
+    "sharpSentence": "The marathon route spans exactly forty-two point one nine five kilometer distances.",
+    "l2Rephrase": "A unit of one thousand meters.",
+    "synonymDistractors": [
+      "Square meter",
+      "Metric ton"
+    ],
+    "l1Hebrew": "קילומטר"
+  }
+]
