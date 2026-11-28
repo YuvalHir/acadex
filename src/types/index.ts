@@ -29,6 +29,10 @@ export interface ClozeOption {
   isCorrect: boolean;
 }
 
+export type PlayMood = 'chill' | 'sharp' | 'my_material';
+export type PlayTrack = 'mix' | 'ngsl' | 'nawl' | 'connectors';
+export type ThemeMode = 'auto' | 'light' | 'dark';
+
 export interface AcademicCardContent {
   id: string;
   kind: CardKind;
@@ -41,8 +45,14 @@ export interface AcademicCardContent {
   l2Rephrase: string;
   /** Domain-accurate L1 (Hebrew by default) contextual translation */
   l1Translation: string;
-  /** Source label e.g. "Aerospace & Physics" or "Pasted Text" */
+  /** Source label e.g. "NGSL Band 3", "NAWL", "Aerospace & Physics", or "PDF Upload" */
   sourceTag?: string;
+  /** Difficulty tier 1-10 for adaptive leveling */
+  difficultyLevel?: number;
+  /** Pedagogical track */
+  track?: Exclude<PlayTrack, 'mix'>;
+  /** Whether this card originated from user-uploaded/pasted material */
+  isUserMaterial?: boolean;
   /** Cloze-specific fields */
   clozeSentence?: string;
   clozeCategory?: ConnectorCategoryId;
@@ -72,6 +82,15 @@ export interface AcadexSettings {
   openaiBaseUrl: string;
   targetL1: string;
   dailyGoal: number;
+  theme: ThemeMode;
+}
+
+export interface AdaptiveState {
+  userLevel: number; // 1.0 to 10.0
+  correctStreak: number;
+  missStreak: number;
+  comboCount: number;
+  preferredMood: PlayMood;
 }
 
 export interface StarterPack {
@@ -89,4 +108,5 @@ export interface ExportPayload {
   cards: AcadexCard[];
   knownWords: string[];
   settings: AcadexSettings;
+  adaptive?: AdaptiveState;
 }

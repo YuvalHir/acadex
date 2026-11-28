@@ -1,34 +1,50 @@
-import { useCallback, useMemo, useState } from 'react';
-import { BookOpen, FilePlus2, Layers, Settings } from 'lucide-react';
+import { useCallback, useEffect, useState } from 'react';
+import { FilePlus2, Play, Settings } from 'lucide-react';
 import type { Grade } from 'ts-fsrs';
 import { IngestView } from './components/IngestView';
-import { ReviewView } from './components/ReviewView';
+import { OnboardingView } from './components/OnboardingView';
+import { PlayView } from './components/PlayView';
 import { SettingsView } from './components/SettingsView';
-import { TriageView } from './components/TriageView';
+import { adjustLevelOnAnswer } from './engine/adaptiveEngine';
 import { runHybridExtraction, type ExtractionStats } from './engine/extractor';
-import { initAcadexCard, isCardDue, scheduleAcadexCard } from './engine/fsrsService';
+import { initAcadexCard, scheduleAcadexCard } from './engine/fsrsService';
 import {
   clearAllAcadexData,
+  DEFAULT_ADAPTIVE_STATE,
   DEFAULT_SETTINGS,
+  loadAdaptiveState,
   loadCards,
   loadKnownWords,
+  loadOnboarded,
   loadReviewStats,
   loadSettings,
   recordReviewCompletion,
+  saveAdaptiveState,
   saveCards,
   saveKnownWords,
+  saveOnboarded,
   saveSettings,
   type ReviewStats,
 } from './storage/acadexStorage';
-import type { AcadexCard, AcadexSettings, CandidateCard, StarterPack } from './types';
+import type {
+  AcademicCardContent,
+  AcadexCard,
+  AcadexSettings,
+  AdaptiveState,
+  CandidateCard,
+  PlayMood,
+  StarterPack,
+} from './types';
 
-type TabId = 'review' | 'ingest' | 'triage' | 'settings';
+type TabId = 'play' | 'ingest' | 'settings';
 
 export function App() {
-  const [activeTab, setActiveTab] = useState<TabId>('review');
+  const [onboarded, setOnboarded] = useState<boolean>(() => loadOnboarded());
+  const [activeTab, setActiveTab] = useState<TabId>('play');
   const [cards, setCards] = useState<AcadexCard[]>(() => loadCards());
   const [knownWords, setKnownWords] = useState<Set<string>>(() => loadKnownWords());
   const [settings, setSettings] = useState<AcadexSettings>(() => loadSettings());
+  const [adaptive, setAdaptive] = useState<AdaptiveState>(() => loadAdaptiveState());
   const [stats, setStats] = useState<ReviewStats>(() => loadReviewStats());
 
   const [triageQueue, setTriageQueue] = useState<CandidateCard[]>([]);
@@ -36,20 +52,111 @@ export function App() {
   const [isExtracting, setIsExtracting] = useState(false);
   const [extractError, setExtractError] = useState<string | null>(null);
 
-  const dueCards = useMemo(() => {
-    const now = new Date();
-    return cards
-      .filter((c) => isCardDue(c, now))
-      .sort((a, b) => a.fsrs.due.getTime() - b.fsrs.due.getTime());
-  }, [cards]);
+  // Sync Auto | Light | Dark theme with <html> class and iOS <meta name="theme-color">
+  useEffect(() => {
+    const media = window.matchMedia('(prefers-color-scheme: dark)');
 
-  const handleRateCard = useCallback((cardId: string, grade: Grade) => {
-    setCards((prev) => {
-      const updated = prev.map((c) => (c.id === cardId ? scheduleAcadexCard(c, grade) : c));
-      saveCards(updated);
-      return updated;
+    const applyResolvedTheme = () => {
+      const resolvedDark =
+        settings.theme === 'dark' || (settings.theme === 'auto' && media.matches);
+      const root = document.documentElement;
+      root.classList.toggle('dark', resolvedDark);
+      root.classList.toggle('light', !resolvedDark);
+
+      const meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) {
+        meta.setAttribute('content', resolvedDark ? '#09090B' : '#FAF9F6');
+      }
+    };
+
+    applyResolvedTheme();
+    if (settings.theme === 'auto') {
+      media.addEventListener('change', applyResolvedTheme);
+      return () => media.removeEventListener('change', applyResolvedTheme);
+    }
+  }, [settings.theme]);
+
+  const handleCompleteOnboarding = useCallback(
+    (result: {
+      mood: PlayMood;
+      calibratedLevel: number;
+      knownLemmas: string[];
+      goToIngest?: boolean;
+    }) => {
+      if (result.knownLemmas.length > 0) {
+        setKnownWords((prev) => {
+          const next = new Set(prev);
+          for (const w of result.knownLemmas) next.add(w);
+          saveKnownWords(next);
+          return next;
+        });
+      }
+
+      const nextAdaptive: AdaptiveState = {
+        ...adaptive,
+        userLevel: result.calibratedLevel,
+        preferredMood: result.mood,
+        correctStreak: 0,
+        missStreak: 0,
+        comboCount: 0,
+      };
+      setAdaptive(nextAdaptive);
+      saveAdaptiveState(nextAdaptive);
+      setOnboarded(true);
+      saveOnboarded(true);
+      setActiveTab(result.goToIngest ? 'ingest' : 'play');
+    },
+    [adaptive]
+  );
+
+  const handleRecordAnswer = useCallback(
+    (params: {
+      cardContent: AcademicCardContent;
+      grade: Grade;
+      wasCorrect: boolean;
+      overrideExistingCardId?: string;
+    }): AcadexCard => {
+      const { cardContent, grade, wasCorrect, overrideExistingCardId } = params;
+      let savedCard!: AcadexCard;
+
+      setCards((prev) => {
+        const existingIdx = prev.findIndex((c) => c.id === cardContent.id);
+        const baseCard =
+          existingIdx !== -1
+            ? overrideExistingCardId && 'fsrs' in cardContent
+              ? (cardContent as AcadexCard)
+              : prev[existingIdx]
+            : initAcadexCard(cardContent);
+
+        savedCard = scheduleAcadexCard(baseCard, grade);
+        const next =
+          existingIdx !== -1
+            ? prev.map((c, idx) => (idx === existingIdx ? savedCard : c))
+            : [...prev, savedCard];
+        saveCards(next);
+        return next;
+      });
+
+      if (!overrideExistingCardId) {
+        setStats(recordReviewCompletion());
+        setAdaptive((prev) => {
+          const next = adjustLevelOnAnswer(prev, wasCorrect);
+          saveAdaptiveState(next);
+          return next;
+        });
+      }
+
+      return savedCard;
+    },
+    []
+  );
+
+  const handleChangeMood = useCallback((mood: PlayMood) => {
+    setAdaptive((prev) => {
+      const next = { ...prev, preferredMood: mood };
+      saveAdaptiveState(next);
+      return next;
     });
-    setStats(recordReviewCompletion());
   }, []);
 
   const handleExtractText = useCallback(
@@ -73,9 +180,14 @@ export function App() {
           return;
         }
 
-        setTriageQueue(result.candidates);
+        setTriageQueue(
+          result.candidates.map((c) => ({
+            ...c,
+            isUserMaterial: true,
+            difficultyLevel: c.kind === 'cloze' ? 7 : 7.5,
+          }))
+        );
         setExtractionStats(result.stats);
-        setActiveTab('triage');
       } catch (err) {
         setExtractError(err instanceof Error ? err.message : 'Extraction failed.');
       } finally {
@@ -92,13 +204,16 @@ export function App() {
         .filter((c) => !existingIds.has(c.id) && !knownWords.has(c.targetLemma.toLowerCase()))
         .map((c) => ({
           ...c,
+          isUserMaterial: true,
+          difficultyLevel: c.kind === 'cloze' ? 7 : 8,
           enriched: true,
           score: 100,
           detectedTokens: [c.targetLemma],
         }));
 
       if (candidates.length === 0) {
-        setActiveTab('review');
+        handleChangeMood('my_material');
+        setActiveTab('play');
         return;
       }
 
@@ -111,9 +226,8 @@ export function App() {
         filteredTooDense: 0,
         llmEnriched: true,
       });
-      setActiveTab('triage');
     },
-    [cards, knownWords]
+    [cards, knownWords, handleChangeMood]
   );
 
   const handleMarkKnown = useCallback((candidate: CandidateCard) => {
@@ -137,6 +251,9 @@ export function App() {
       l2Rephrase: candidate.l2Rephrase,
       l1Translation: candidate.l1Translation,
       sourceTag: candidate.sourceTag,
+      isUserMaterial: true,
+      difficultyLevel: candidate.difficultyLevel ?? 7,
+      track: candidate.kind === 'cloze' ? 'connectors' : 'nawl',
       clozeSentence: candidate.clozeSentence,
       clozeCategory: candidate.clozeCategory,
       clozeOptions: candidate.clozeOptions,
@@ -166,13 +283,22 @@ export function App() {
   }, []);
 
   const handleImportAll = useCallback(
-    (data: { cards: AcadexCard[]; knownWords: Set<string>; settings: AcadexSettings }) => {
+    (data: {
+      cards: AcadexCard[];
+      knownWords: Set<string>;
+      settings: AcadexSettings;
+      adaptive?: AdaptiveState;
+    }) => {
       setCards(data.cards);
       setKnownWords(data.knownWords);
       setSettings(data.settings);
       saveCards(data.cards);
       saveKnownWords(data.knownWords);
       saveSettings(data.settings);
+      if (data.adaptive) {
+        setAdaptive(data.adaptive);
+        saveAdaptiveState(data.adaptive);
+      }
     },
     []
   );
@@ -182,120 +308,145 @@ export function App() {
     setCards([]);
     setKnownWords(new Set());
     setSettings({ ...DEFAULT_SETTINGS });
+    setAdaptive({ ...DEFAULT_ADAPTIVE_STATE });
     setStats(loadReviewStats());
     setTriageQueue([]);
     setExtractionStats(null);
+    setOnboarded(false);
   }, []);
 
   const navItems: Array<{
     id: TabId;
     label: string;
-    icon: typeof BookOpen;
+    icon: typeof Play;
     badge?: number;
   }> = [
-    { id: 'review', label: 'Review', icon: BookOpen, badge: dueCards.length },
-    { id: 'ingest', label: 'Ingest', icon: FilePlus2 },
-    ...(triageQueue.length > 0
-      ? [{ id: 'triage' as TabId, label: 'Triage', icon: Layers, badge: triageQueue.length }]
-      : []),
+    { id: 'play', label: 'Play', icon: Play },
+    {
+      id: 'ingest',
+      label: 'Ingest',
+      icon: FilePlus2,
+      badge: triageQueue.length > 0 ? triageQueue.length : undefined,
+    },
     { id: 'settings', label: 'Settings', icon: Settings },
   ];
 
   return (
-    <div className="min-h-dvh bg-[#09090B] text-[#F4F4F5]">
+    <div className="min-h-dvh bg-[var(--bg-canvas)] text-[var(--text-primary)]">
       <main className="pt-safe mx-auto max-w-2xl px-4 pb-28">
-        {/* Minimal Obsidian Top Bar */}
         <div className="mb-4 flex items-center justify-between pt-2">
           <div className="flex items-center gap-2.5">
-            <div className="flex h-6 w-6 items-center justify-center rounded-md border border-white/10 bg-[#121215] text-[11px] font-semibold text-[#F4F4F5]">
-              A<span className="text-[#F59E0B]">.</span>
+            <div className="editorial-surface flex h-6 w-6 items-center justify-center rounded-md text-[11px] font-semibold text-[var(--text-primary)]">
+              A<span className="text-[var(--accent)]">.</span>
             </div>
-            <span className="text-sm font-medium tracking-tight text-[#F4F4F5]">Acadex</span>
+            <span className="text-sm font-medium tracking-tight text-[var(--text-primary)]">
+              Acadex
+            </span>
           </div>
-          <span className="font-mono-tabular text-[11px] text-[#8E8E93]">
-            {cards.length} deck
+          <span className="font-mono-tabular text-[11px] text-[var(--text-muted)]">
+            {cards.length} tracked
           </span>
         </div>
 
-        {activeTab === 'review' && (
-          <ReviewView
-            dueCards={dueCards}
-            totalCards={cards.length}
-            dailyGoal={settings.dailyGoal}
-            stats={stats}
-            onRateCard={handleRateCard}
-            onLoadStarterPack={handleLoadStarterPack}
-            onGoToIngest={() => setActiveTab('ingest')}
-          />
-        )}
+        {!onboarded ? (
+          <OnboardingView onComplete={handleCompleteOnboarding} />
+        ) : (
+          <>
+            {activeTab === 'play' && (
+              <PlayView
+                cards={cards}
+                knownWords={knownWords}
+                adaptive={adaptive}
+                stats={stats}
+                dailySprintTarget={settings.dailyGoal}
+                onChangeMood={handleChangeMood}
+                onRecordAnswer={handleRecordAnswer}
+                onGoToIngest={() => setActiveTab('ingest')}
+              />
+            )}
 
-        {activeTab === 'ingest' && (
-          <IngestView
-            settings={settings}
-            isExtracting={isExtracting}
-            errorMsg={extractError}
-            onExtractText={handleExtractText}
-            onLoadStarterPack={handleLoadStarterPack}
-            onOpenSettings={() => setActiveTab('settings')}
-          />
-        )}
+            {activeTab === 'ingest' && (
+              <IngestView
+                settings={settings}
+                isExtracting={isExtracting}
+                errorMsg={extractError}
+                triageQueue={triageQueue}
+                triageStats={extractionStats}
+                onExtractText={handleExtractText}
+                onLoadStarterPack={handleLoadStarterPack}
+                onMarkKnown={handleMarkKnown}
+                onAddToDeck={handleAddToDeck}
+                onSkipTriage={handleSkipTriage}
+                onClearTriage={() => {
+                  setTriageQueue([]);
+                  setExtractionStats(null);
+                }}
+                onFinishToPlay={() => {
+                  handleChangeMood('my_material');
+                  setActiveTab('play');
+                }}
+                onOpenSettings={() => setActiveTab('settings')}
+              />
+            )}
 
-        {activeTab === 'triage' && (
-          <TriageView
-            candidates={triageQueue}
-            stats={extractionStats}
-            onMarkKnown={handleMarkKnown}
-            onAddToDeck={handleAddToDeck}
-            onSkip={handleSkipTriage}
-            onFinish={() => setActiveTab('review')}
-          />
-        )}
-
-        {activeTab === 'settings' && (
-          <SettingsView
-            settings={settings}
-            cards={cards}
-            knownWords={knownWords}
-            onUpdateSettings={handleUpdateSettings}
-            onUpdateKnownWords={handleUpdateKnownWords}
-            onImportAll={handleImportAll}
-            onResetAll={handleResetAll}
-          />
+            {activeTab === 'settings' && (
+              <SettingsView
+                settings={settings}
+                adaptive={adaptive}
+                cards={cards}
+                knownWords={knownWords}
+                onUpdateSettings={handleUpdateSettings}
+                onUpdateKnownWords={handleUpdateKnownWords}
+                onRecalibrate={() => {
+                  saveOnboarded(false);
+                  setOnboarded(false);
+                }}
+                onImportAll={handleImportAll}
+                onResetAll={handleResetAll}
+              />
+            )}
+          </>
         )}
       </main>
 
-      {/* Floating Glassmorphic Bottom Tab Bar */}
-      <nav
-        aria-label="Primary navigation"
-        className="fixed bottom-[max(0.75rem,env(safe-area-inset-bottom))] left-1/2 z-30 w-[calc(100%-2rem)] max-w-md -translate-x-1/2 rounded-2xl border border-white/10 bg-[#121215]/80 px-2 py-1.5 backdrop-blur-xl"
-      >
-        <div className="flex items-center justify-around">
-          {navItems.map((item) => {
-            const Icon = item.icon;
-            const isActive = activeTab === item.id;
-            return (
-              <button
-                key={item.id}
-                type="button"
-                onClick={() => setActiveTab(item.id)}
-                className={`relative flex min-w-16 flex-col items-center gap-1 rounded-xl px-3 py-1.5 text-[11px] font-medium transition active:scale-[0.97] ${
-                  isActive ? 'text-[#F59E0B]' : 'text-[#8E8E93] hover:text-[#F4F4F5]'
-                }`}
-              >
-                <div className="relative">
-                  <Icon className="h-[18px] w-[18px]" />
-                  {typeof item.badge === 'number' && item.badge > 0 && (
-                    <span className="font-mono-tabular absolute -top-1.5 -right-2.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-[#F59E0B] px-1 text-[10px] font-semibold text-[#09090B]">
-                      {item.badge}
-                    </span>
-                  )}
-                </div>
-                <span>{item.label}</span>
-              </button>
-            );
-          })}
-        </div>
-      </nav>
+      {onboarded && (
+        <nav
+          aria-label="Primary navigation"
+          className="editorial-nav fixed bottom-[max(0.75rem,env(safe-area-inset-bottom))] left-1/2 z-30 w-[calc(100%-2rem)] max-w-sm -translate-x-1/2 rounded-2xl px-2 py-1.5"
+        >
+          <div className="flex items-center justify-around">
+            {navItems.map((item) => {
+              const Icon = item.icon;
+              const isActive = activeTab === item.id;
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  onClick={() => setActiveTab(item.id)}
+                  className="relative flex min-w-16 flex-col items-center gap-1 rounded-xl px-4 py-1.5 text-[11px] font-medium transition active:scale-[0.97]"
+                  style={{ color: isActive ? 'var(--accent)' : 'var(--text-muted)' }}
+                >
+                  <div className="relative">
+                    <Icon className="h-[18px] w-[18px]" />
+                    {typeof item.badge === 'number' && item.badge > 0 && (
+                      <span
+                        className="font-mono-tabular absolute -top-1.5 -right-2.5 flex h-4 min-w-4 items-center justify-center rounded-full px-1 text-[10px] font-semibold"
+                        style={{
+                          backgroundColor: 'var(--accent)',
+                          color: 'var(--accent-contrast)',
+                        }}
+                      >
+                        {item.badge}
+                      </span>
+                    )}
+                  </div>
+                  <span>{item.label}</span>
+                </button>
+              );
+            })}
+          </div>
+        </nav>
+      )}
     </div>
   );
 }

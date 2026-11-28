@@ -1,10 +1,12 @@
-import type { AcadexCard, AcadexSettings, ExportPayload } from '../types';
+import type { AcadexCard, AcadexSettings, AdaptiveState, ExportPayload } from '../types';
 
 export const STORAGE_KEYS = {
   CARDS: 'acadex_cards',
   KNOWN_WORDS: 'acadex_known_words',
   SETTINGS: 'acadex_settings',
   STREAK: 'acadex_review_stats',
+  ONBOARDED: 'acadex_onboarded',
+  ADAPTIVE: 'acadex_adaptive_state',
 } as const;
 
 export const DEFAULT_SETTINGS: AcadexSettings = {
@@ -13,7 +15,16 @@ export const DEFAULT_SETTINGS: AcadexSettings = {
   modelId: 'gemini-2.5-flash',
   openaiBaseUrl: 'https://api.openai.com/v1',
   targetL1: 'Hebrew',
-  dailyGoal: 15,
+  dailyGoal: 10,
+  theme: 'auto',
+};
+
+export const DEFAULT_ADAPTIVE_STATE: AdaptiveState = {
+  userLevel: 4.5,
+  correctStreak: 0,
+  missStreak: 0,
+  comboCount: 0,
+  preferredMood: 'sharp',
 };
 
 export interface ReviewStats {
@@ -80,6 +91,34 @@ export function saveSettings(settings: AcadexSettings): void {
   localStorage.setItem(STORAGE_KEYS.SETTINGS, JSON.stringify(settings));
 }
 
+export function loadOnboarded(): boolean {
+  return localStorage.getItem(STORAGE_KEYS.ONBOARDED) === 'true';
+}
+
+export function saveOnboarded(value: boolean): void {
+  if (value) localStorage.setItem(STORAGE_KEYS.ONBOARDED, 'true');
+  else localStorage.removeItem(STORAGE_KEYS.ONBOARDED);
+}
+
+export function loadAdaptiveState(): AdaptiveState {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEYS.ADAPTIVE);
+    if (!raw) return { ...DEFAULT_ADAPTIVE_STATE };
+    const parsed = JSON.parse(raw);
+    return {
+      ...DEFAULT_ADAPTIVE_STATE,
+      ...parsed,
+      userLevel: Math.min(10, Math.max(1, Number(parsed.userLevel ?? DEFAULT_ADAPTIVE_STATE.userLevel))),
+    };
+  } catch {
+    return { ...DEFAULT_ADAPTIVE_STATE };
+  }
+}
+
+export function saveAdaptiveState(state: AdaptiveState): void {
+  localStorage.setItem(STORAGE_KEYS.ADAPTIVE, JSON.stringify(state));
+}
+
 function todayKey(now = new Date()): string {
   return now.toISOString().slice(0, 10);
 }
@@ -120,7 +159,8 @@ export function recordReviewCompletion(now = new Date()): ReviewStats {
 export function buildExportPayload(
   cards: AcadexCard[],
   knownWords: Set<string>,
-  settings: AcadexSettings
+  settings: AcadexSettings,
+  adaptive?: AdaptiveState
 ): ExportPayload {
   return {
     version: 1,
@@ -128,6 +168,7 @@ export function buildExportPayload(
     cards,
     knownWords: [...knownWords].sort(),
     settings,
+    adaptive,
   };
 }
 
@@ -135,6 +176,7 @@ export function parseImportPayload(jsonText: string): {
   cards: AcadexCard[];
   knownWords: Set<string>;
   settings: AcadexSettings;
+  adaptive?: AdaptiveState;
 } {
   const data = JSON.parse(jsonText) as Partial<ExportPayload>;
   if (!data || !Array.isArray(data.cards) || !Array.isArray(data.knownWords)) {
@@ -144,6 +186,7 @@ export function parseImportPayload(jsonText: string): {
     cards: data.cards.map(reviveCard),
     knownWords: new Set(data.knownWords.map((w) => String(w).toLowerCase())),
     settings: { ...DEFAULT_SETTINGS, ...(data.settings ?? {}) },
+    adaptive: data.adaptive ? { ...DEFAULT_ADAPTIVE_STATE, ...data.adaptive } : undefined,
   };
 }
 
@@ -152,4 +195,6 @@ export function clearAllAcadexData(): void {
   localStorage.removeItem(STORAGE_KEYS.KNOWN_WORDS);
   localStorage.removeItem(STORAGE_KEYS.SETTINGS);
   localStorage.removeItem(STORAGE_KEYS.STREAK);
+  localStorage.removeItem(STORAGE_KEYS.ONBOARDED);
+  localStorage.removeItem(STORAGE_KEYS.ADAPTIVE);
 }

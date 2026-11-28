@@ -2,16 +2,49 @@
 
 @layer base {
   :root {
+    --bg-canvas: #09090B;
+    --bg-surface: #121215;
+    --bg-inset: #09090B;
+    --bg-nav: rgba(18, 18, 21, 0.82);
+    --border-hairline: rgba(255, 255, 255, 0.08);
+    --border-strong: rgba(255, 255, 255, 0.12);
+    --text-primary: #F4F4F5;
+    --text-muted: #8E8E93;
+    --accent: #F59E0B;
+    --accent-contrast: #09090B;
+    --accent-tint: rgba(245, 158, 11, 0.12);
+    --accent-border: rgba(245, 158, 11, 0.45);
+    --success: #10B981;
+    --danger: #F43F5E;
     color-scheme: dark;
+  }
+
+  html.light {
+    --bg-canvas: #FAF9F6;
+    --bg-surface: #FFFFFF;
+    --bg-inset: #F4F3EF;
+    --bg-nav: rgba(255, 255, 255, 0.85);
+    --border-hairline: rgba(24, 24, 27, 0.08);
+    --border-strong: rgba(24, 24, 27, 0.14);
+    --text-primary: #18181B;
+    --text-muted: #71717A;
+    --accent: #D97706;
+    --accent-contrast: #FFFFFF;
+    --accent-tint: rgba(217, 119, 6, 0.12);
+    --accent-border: rgba(217, 119, 6, 0.42);
+    --success: #059669;
+    --danger: #E11D48;
+    color-scheme: light;
   }
 
   html,
   body {
-    background-color: #09090B;
-    color: #F4F4F5;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     overscroll-behavior-y: contain;
     -webkit-tap-highlight-color: transparent;
+    transition: background-color 180ms ease, color 180ms ease;
   }
 }
 
@@ -32,11 +65,19 @@
   padding-top: max(0.75rem, env(safe-area-inset-top));
 }
 
-.obsidian-surface {
-  background-color: #121215;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+.editorial-surface {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
 }
 
-.obsidian-hairline {
-  border-color: rgba(255, 255, 255, 0.08);
+.editorial-inset {
+  background-color: var(--bg-inset);
+  border: 1px solid var(--border-hairline);
+}
+
+.editorial-nav {
+  background-color: var(--bg-nav);
+  border: 1px solid var(--border-strong);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
 }

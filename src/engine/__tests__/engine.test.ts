@@ -1,11 +1,19 @@
 import { describe, expect, it } from 'vitest';
 import { Rating } from 'ts-fsrs';
 import connectorsData from '../../data/connectors.json';
+import { SENTENCE_BANK } from '../../data/sentenceBank';
+import {
+  CALIBRATION_ITEMS,
+  adjustLevelOnAnswer,
+  computeCalibratedLevel,
+  selectNextPlayableCard,
+} from '../adaptiveEngine';
 import { generateClozeCandidate } from '../clozeGenerator';
 import { extractLocalCandidates } from '../extractor';
 import { initAcadexCard, isCardDue, previewCardIntervals, scheduleAcadexCard } from '../fsrsService';
 import { classifyToken, normalizeLemma } from '../lexicon';
 import { cleanAcademicText, splitIntoSentences } from '../textCleaner';
+import type { AdaptiveState } from '../../types';
 
 describe('Acadex Core SLA & Extraction Engine', () => {
   it('loads ~70-80 academic connectors across 6 logical categories', () => {
@@ -101,5 +109,90 @@ Supercalifragilistic xanthophyll stoichiometry exacerbates hyperosmotic depolari
     expect(parsed[0].fsrs.scheduled_days).toBe(reviewed.fsrs.scheduled_days);
     expect(parsed[0].fsrs.reps).toBe(1);
     expect(new Date(parsed[0].fsrs.due).getTime()).toBe(reviewed.fsrs.due.getTime());
+  });
+
+  it('ships 60+ playable cards in SENTENCE_BANK with valid 3-category Logic-Cloze distractors', () => {
+    expect(SENTENCE_BANK.length).toBeGreaterThanOrEqual(60);
+
+    const clozeCards = SENTENCE_BANK.filter((c) => c.kind === 'cloze');
+    expect(clozeCards.length).toBeGreaterThanOrEqual(20);
+    for (const card of clozeCards) {
+      expect(card.clozeOptions).toHaveLength(3);
+      const cats = new Set(card.clozeOptions?.map((o) => o.category));
+      expect(cats.size).toBe(3);
+      expect(card.clozeOptions?.filter((o) => o.isCorrect)).toHaveLength(1);
+    }
+  });
+
+  it('calibrates and dynamically adjusts userLevel (+0.5 on 3 correct, -0.5 on 2 misses)', () => {
+    const low = computeCalibratedLevel(
+      'chill',
+      CALIBRATION_ITEMS.map((item) => ({ item, known: false }))
+    );
+    const high = computeCalibratedLevel(
+      'sharp',
+      CALIBRATION_ITEMS.map((item) => ({ item, known: true }))
+    );
+    expect(high).toBeGreaterThan(low);
+    expect(low).toBeGreaterThanOrEqual(1);
+    expect(high).toBeLessThanOrEqual(10);
+
+    let state: AdaptiveState = {
+      userLevel: 5,
+      correctStreak: 0,
+      missStreak: 0,
+      comboCount: 0,
+      preferredMood: 'sharp',
+    };
+
+    state = adjustLevelOnAnswer(state, true);
+    state = adjustLevelOnAnswer(state, true);
+    expect(state.userLevel).toBe(5);
+    state = adjustLevelOnAnswer(state, true);
+    expect(state.userLevel).toBe(5.5);
+    expect(state.comboCount).toBe(3);
+
+    state = adjustLevelOnAnswer(state, false);
+    expect(state.userLevel).toBe(5.5);
+    expect(state.comboCount).toBe(0);
+    state = adjustLevelOnAnswer(state, false);
+    expect(state.userLevel).toBe(5);
+  });
+
+  it('selects playable cards by mood/track and supports Auto-FSRS Logic-Cloze re-grading', () => {
+    const chillPick = selectNextPlayableCard({
+      cards: [],
+      knownWords: new Set(),
+      mood: 'chill',
+      track: 'mix',
+      userLevel: 2,
+    });
+    expect(chillPick.card).not.toBeNull();
+    expect(chillPick.card?.difficultyLevel ?? 0).toBeLessThanOrEqual(4.5);
+
+    const nawlPick = selectNextPlayableCard({
+      cards: [],
+      knownWords: new Set(),
+      mood: 'sharp',
+      track: 'nawl',
+      userLevel: 7,
+    });
+    expect(nawlPick.card?.kind).toBe('chunk');
+
+    const emptyMaterial = selectNextPlayableCard({
+      cards: [],
+      knownWords: new Set(),
+      mood: 'my_material',
+      track: 'mix',
+      userLevel: 5,
+    });
+    expect(emptyMaterial.card).toBeNull();
+
+    // Verify Auto-FSRS snapshot override for "I guessed" (Easy -> Hard from same pre-grade card)
+    const now = new Date('2026-11-28T12:00:00Z');
+    const base = initAcadexCard(SENTENCE_BANK[0], now);
+    const autoEasy = scheduleAcadexCard(base, Rating.Easy, now);
+    const guessedHard = scheduleAcadexCard(base, Rating.Hard, now);
+    expect(guessedHard.fsrs.due.getTime()).toBeLessThan(autoEasy.fsrs.due.getTime());
   });
 });
