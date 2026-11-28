@@ -2,6 +2,7 @@ import nawlRaw from '../data/nawl.json';
 import ngslRaw from '../data/ngsl.json';
 import { SENTENCE_BANK } from '../data/sentenceBank';
 import { STARTER_PACKS } from '../data/starterPacks';
+import { Rating, type Grade } from 'ts-fsrs';
 import { isCardDue } from './fsrsService';
 import type {
   AcademicCardContent,
@@ -486,7 +487,9 @@ export function generateInfiniteLexiconCard(params: {
     if (knownWords.has(lower) || excludeLemmas.has(lower)) return false;
     if (track === 'ngsl' && entry.track !== 'ngsl') return false;
     if (track === 'nawl' && entry.track !== 'nawl') return false;
-    if (mood === 'chill' && entry.track !== 'ngsl') return false;
+    // Strict register separation: Chill = everyday NGSL Band 2-3, Sharp = NAWL only.
+    if (mood === 'chill' && (entry.track !== 'ngsl' || entry.level < 2)) return false;
+    if (mood === 'sharp' && entry.track !== 'nawl') return false;
     return true;
   });
 
@@ -527,18 +530,81 @@ export function generateInfiniteLexiconCard(params: {
   return null;
 }
 
+/** Normalizes a sentence for strict intra-session cross-mechanic deduplication. */
+export function normalizeSentenceText(sentence: string): string {
+  return sentence
+    .toLowerCase()
+    .replace(/[^a-z0-9\s]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/** Normalized target word/lemma key used for session-wide target-word dedup. */
+export function normalizeTargetWord(card: { targetLemma?: string; targetChunk?: string }): string {
+  return normalizeSentenceText(card.targetLemma || card.targetChunk || '');
+}
+
+/** Session-wide tracker of every sentence and target word already served. */
+export interface SeenTracker {
+  seenSentences: Set<string>;
+  seenTargetWords: Set<string>;
+}
+
+export function createSeenTracker(): SeenTracker {
+  return { seenSentences: new Set(), seenTargetWords: new Set() };
+}
+
+export function markCardSeen(
+  tracker: SeenTracker,
+  card: { sentence: string; targetLemma?: string; targetChunk?: string }
+): void {
+  tracker.seenSentences.add(normalizeSentenceText(card.sentence));
+  const word = normalizeTargetWord(card);
+  if (word) tracker.seenTargetWords.add(word);
+}
+
+export function isCardSeen(
+  tracker: SeenTracker,
+  card: { sentence: string; targetLemma?: string; targetChunk?: string }
+): boolean {
+  if (tracker.seenSentences.has(normalizeSentenceText(card.sentence))) return true;
+  const word = normalizeTargetWord(card);
+  return word !== '' && tracker.seenTargetWords.has(word);
+}
+
+/**
+ * Register of a card: Chill (everyday, NGSL Band 2-3 style) vs Sharp (academic,
+ * NAWL, formal connectors, science/engineering). Discovery and user material are
+ * register-neutral.
+ */
+export function cardRegister(item: {
+  kind: string;
+  sourceTag?: string;
+  difficultyLevel?: number;
+  isUserMaterial?: boolean;
+}): 'chill' | 'sharp' | 'neutral' {
+  if (item.kind === 'discovery' || item.isUserMaterial) return 'neutral';
+  const tag = item.sourceTag ?? '';
+  if (/^(Chill|Everyday|Band\s*\d)/i.test(tag)) return 'chill';
+  if (tag) return 'sharp';
+  return (item.difficultyLevel ?? 5) <= 4.5 ? 'chill' : 'sharp';
+}
+
 function matchesMoodAndMode(
-  item: { difficultyLevel?: number; track?: string; kind: string; isUserMaterial?: boolean },
+  item: {
+    difficultyLevel?: number;
+    track?: string;
+    kind: string;
+    sourceTag?: string;
+    isUserMaterial?: boolean;
+  },
   mood: PlayMood,
-  gameMode: GameMode,
-  expandedLevelWindow = false
+  gameMode: GameMode
 ): boolean {
   if (mood === 'my_material' && !item.isUserMaterial) return false;
-  // Chill normally caps at 4.5; the expanded window (+2 levels) only kicks in
-  // when the strict pool is exhausted so Chill/Sharp never run dry.
-  const chillCeiling = expandedLevelWindow ? 6.5 : 4.5;
-  if (mood === 'chill' && (item.difficultyLevel ?? 5) > chillCeiling && !item.isUserMaterial)
-    return false;
+  // Strict Chill/Sharp separation: no level-window leak in either direction.
+  if (mood === 'chill' && cardRegister(item) !== 'chill') return false;
+  if (mood === 'sharp' && cardRegister(item) !== 'sharp') return false;
 
   if (gameMode === 'read') return item.kind === 'chunk';
   if (gameMode === 'fill') return item.kind === 'cloze';
@@ -560,11 +626,36 @@ function distanceFromTargetLevel(
   return Math.abs(lvl - target);
 }
 
-function getNextMixKind(lastKind: CardKind | null): CardKind {
-  if (lastKind === 'chunk') return 'cloze';
-  if (lastKind === 'cloze') return 'synonym';
-  if (lastKind === 'synonym') return 'snap';
-  return 'chunk';
+/**
+ * Mix quiz-kind weights among non-Discovery cards (Discovery is ~13% on top, so
+ * overall: Match+Read ~55%, Fill ~16.5%, Snap ~15.5%, Discovery ~13%).
+ */
+export const MIX_KIND_WEIGHTS: Array<{
+  kind: 'chunk' | 'synonym' | 'cloze' | 'snap';
+  weight: number;
+}> = [
+  { kind: 'chunk', weight: 0.32 },
+  { kind: 'synonym', weight: 0.31 },
+  { kind: 'cloze', weight: 0.19 },
+  { kind: 'snap', weight: 0.18 },
+];
+
+/** Weighted-random Mix mechanic; never the same mechanic three times in a row. */
+export function pickMixKind(
+  rand: () => number = Math.random,
+  recentKinds: CardKind[] = []
+): CardKind {
+  const last = recentKinds[recentKinds.length - 1];
+  const prev = recentKinds[recentKinds.length - 2];
+  const blocked = last && last === prev ? last : null;
+  const options = MIX_KIND_WEIGHTS.filter((o) => o.kind !== blocked);
+  const total = options.reduce((sum, o) => sum + o.weight, 0);
+  let roll = rand() * total;
+  for (const o of options) {
+    roll -= o.weight;
+    if (roll < 0) return o.kind;
+  }
+  return options[options.length - 1].kind;
 }
 
 function toSnapCard(base: AcademicCardContent): AcademicCardContent {
@@ -573,15 +664,6 @@ function toSnapCard(base: AcademicCardContent): AcademicCardContent {
     id: base.id.startsWith('snap-') ? base.id : `snap-${base.id}`,
     kind: 'snap',
   };
-}
-
-/** Normalizes a sentence for strict intra-session cross-mechanic deduplication. */
-export function normalizeSentenceText(sentence: string): string {
-  return sentence
-    .toLowerCase()
-    .replace(/[^\p{L}\p{N} ]+/gu, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
 }
 
 function sentenceWordCount(sentence: string): number {
@@ -595,10 +677,13 @@ export interface RetryQueueItem {
 
 /**
  * Selects the next playable card supporting Mix | Read | Fill | Match | Snap:
- * 1. Intra-session Retry queue when remainingGap <= 0.
- * 2. Due FSRS review cards matching active mood & mode.
+ * 1. Intra-session Retry queue when remainingGap <= 0 (the only dedup exception).
+ * 2. Due FSRS review cards matching mood & mode (never a sentence/word already seen).
  * 3. Unseen hand-crafted, lazy-loaded offline pack, & AI-generated sentences.
  * 4. Infinite NGSL/NAWL dataset fallback.
+ *
+ * EVERY non-retry candidate must pass the session-wide `seenSentences` /
+ * `seenTargetWords` check, whatever source it comes from.
  */
 export function selectNextPlayableCard(params: {
   cards: AcadexCard[];
@@ -609,10 +694,15 @@ export function selectNextPlayableCard(params: {
   gameMode: GameMode;
   userLevel: number;
   lastKind?: CardKind | null;
+  /** Recent quiz kinds (oldest first) used by the weighted Mix chooser. */
+  recentKinds?: CardKind[];
   recentIds?: string[];
   seedOffset?: number;
-  /** Normalized sentences already served this session (strict cross-mechanic dedup). */
-  usedSentences?: Set<string>;
+  /** Normalized sentences already served this session. */
+  seenSentences?: Set<string>;
+  /** Normalized target words already served this session. */
+  seenTargetWords?: Set<string>;
+  rand?: () => number;
   now?: Date;
 }): {
   card: AcademicCardContent | AcadexCard | null;
@@ -628,13 +718,16 @@ export function selectNextPlayableCard(params: {
     gameMode,
     userLevel,
     lastKind = null,
+    recentKinds,
     recentIds = [],
     seedOffset = 0,
-    usedSentences,
+    seenSentences,
+    seenTargetWords,
+    rand = Math.random,
     now = new Date(),
   } = params;
 
-  // 1. Intra-session Retry queue (explicit Retry cards are exempt from sentence dedup)
+  // 1. Intra-session Retry queue (explicit Retry cards are exempt from dedup)
   const dueRetry = retryQueue.find((r) => r.remainingGap <= 0);
   if (dueRetry) {
     return { card: dueRetry.card, isFromDeck: true, isRetry: true };
@@ -642,29 +735,32 @@ export function selectNextPlayableCard(params: {
 
   const recentSet = new Set(recentIds);
   const deckById = new Map(cards.map((c) => [c.id, c]));
-  const desiredMixKind = gameMode === 'mix' ? getNextMixKind(lastKind) : null;
-  const isNewSentence = (item: AcademicCardContent) =>
-    !usedSentences || !usedSentences.has(normalizeSentenceText(item.sentence));
+  const desiredMixKind =
+    gameMode === 'mix' ? pickMixKind(rand, recentKinds ?? (lastKind ? [lastKind] : [])) : null;
 
-  // 2. Due FSRS cards matching mood & mode (scheduled reviews repeat by design)
+  const isNewSentence = (item: { sentence: string }) =>
+    !seenSentences || !seenSentences.has(normalizeSentenceText(item.sentence));
+  const isNewWord = (item: { targetLemma?: string; targetChunk?: string }) => {
+    if (!seenTargetWords) return true;
+    const word = normalizeTargetWord(item);
+    return word === '' || !seenTargetWords.has(word);
+  };
+  const isFresh = (item: AcademicCardContent) => isNewSentence(item) && isNewWord(item);
+
+  // 2. Due FSRS cards matching mood & mode (still never repeating this session's sentences/words)
   const dueDeckCards = cards
     .filter((c) => isCardDue(c, now))
     .filter((c) => !recentSet.has(c.id))
     .filter((c) => matchesMoodAndMode(c, mood, gameMode))
-    .sort((a, b) => {
-      if (desiredMixKind) {
-        const aHit = a.kind === desiredMixKind ? -1 : 0;
-        const bHit = b.kind === desiredMixKind ? -1 : 0;
-        if (aHit !== bHit) return aHit - bHit;
-      }
-      return a.fsrs.due.getTime() - b.fsrs.due.getTime();
-    });
+    .filter((c) => isFresh(c))
+    .filter((c) => !desiredMixKind || c.kind === desiredMixKind)
+    .sort((a, b) => a.fsrs.due.getTime() - b.fsrs.due.getTime());
 
   if (dueDeckCards.length > 0 && gameMode !== 'snap' && desiredMixKind !== 'snap') {
     return { card: dueDeckCards[0], isFromDeck: true, isRetry: false };
   }
 
-  // User uploaded material mode — the ONLY mode allowed to run dry
+  // User uploaded material mode: the ONLY mode allowed to run dry
   if (mood === 'my_material') {
     const userCards = cards
       .filter((c) => c.isUserMaterial && !recentSet.has(c.id))
@@ -681,7 +777,11 @@ export function selectNextPlayableCard(params: {
 
     const anyUser = cards.filter((c) => c.isUserMaterial);
     if (anyUser.length > 0 && gameMode === 'snap') {
-      return { card: toSnapCard(anyUser[seedOffset % anyUser.length]), isFromDeck: true, isRetry: false };
+      return {
+        card: toSnapCard(anyUser[seedOffset % anyUser.length]),
+        isFromDeck: true,
+        isRetry: false,
+      };
     }
     return { card: null, isFromDeck: false, isRetry: false };
   }
@@ -691,57 +791,53 @@ export function selectNextPlayableCard(params: {
   // Chill opens with the easiest, shortest, most conversational cards first so
   // the first cards of a session feel effortless; Sharp stays level-targeted.
   const candidateScore = (item: AcademicCardContent): number => {
-    const mixBonus = desiredMixKind && item.kind === desiredMixKind ? -2.0 : 0;
     if (mood === 'chill') {
-      return (item.difficultyLevel ?? 5) * 10 + sentenceWordCount(item.sentence) * 0.1 + mixBonus;
+      return (item.difficultyLevel ?? 5) * 10 + sentenceWordCount(item.sentence) * 0.1;
     }
-    return distanceFromTargetLevel(item, userLevel, mood) + mixBonus;
+    return distanceFromTargetLevel(item, userLevel, mood);
   };
 
-  // Handle Snap directly (or Snap turn inside Mix) by picking a clean >=6-word sentence
-  const pickSnapCard = (expanded: boolean): AcademicCardContent | null => {
+  const pickSnapCard = (): AcademicCardContent | null => {
     const snapPool = pool
       .filter((item) => !knownWords.has(item.targetLemma.toLowerCase()))
       .filter((item) => !recentSet.has(`snap-${item.id}`) && !recentSet.has(item.id))
-      .filter((item) => isNewSentence(item))
-      .filter((item) =>
-        mood === 'chill' ? (item.difficultyLevel ?? 5) <= (expanded ? 6.5 : 4.5) : true
-      )
+      .filter((item) => isFresh(item))
+      .filter((item) => matchesMoodAndMode(item, mood, 'snap'))
       .filter((item) => sentenceWordCount(item.sentence) >= 6)
       .sort((a, b) => candidateScore(a) - candidateScore(b));
     return snapPool.length > 0 ? toSnapCard(snapPool[0]) : null;
   };
 
   if (gameMode === 'snap' || desiredMixKind === 'snap') {
-    const snapCard = pickSnapCard(false) ?? pickSnapCard(true);
+    const snapCard = pickSnapCard();
     if (snapCard) {
       return { card: snapCard, isFromDeck: false, isRetry: false };
     }
   }
 
-  // 3. Unseen hand-crafted, lazy-loaded pack, and AI sentences (strict level window)
-  const findUnseen = (expanded: boolean): AcademicCardContent | null => {
+  // 3. Unseen hand-crafted, lazy-loaded pack, and AI sentences
+  const findUnseen = (kindFilter: CardKind | null): AcademicCardContent | null => {
     const unseenCandidates = pool
       .filter((item) => !deckById.has(item.id))
       .filter((item) => !knownWords.has(item.targetLemma.toLowerCase()))
       .filter((item) => !recentSet.has(item.id))
-      .filter((item) => isNewSentence(item))
-      .filter((item) => matchesMoodAndMode(item, mood, gameMode, expanded))
+      .filter((item) => isFresh(item))
+      .filter((item) => matchesMoodAndMode(item, mood, gameMode))
+      .filter((item) => !kindFilter || kindFilter === 'snap' || item.kind === kindFilter)
       .sort((a, b) => candidateScore(a) - candidateScore(b));
     return unseenCandidates.length > 0 ? unseenCandidates[0] : null;
   };
 
-  const unseen = findUnseen(false) ?? findUnseen(true); // +/-2 level fallback window
+  const unseen = (desiredMixKind ? findUnseen(desiredMixKind) : null) ?? findUnseen(null);
   if (unseen) {
     return { card: unseen, isFromDeck: false, isRetry: false };
   }
 
-  // 4. Infinite NGSL/NAWL fallback (every mode in Chill/Sharp, snap-wrapped when
-  // needed). Deck lemmas are excluded; built-in pool lemmas stay eligible because
-  // the generator's template sentences are unique per (lemma, template) and the
-  // used-sentence predicate keeps per-session uniqueness.
+  // 4. Infinite NGSL/NAWL fallback (snap-wrapped when needed). Excludes every
+  // deck lemma AND every target word already served this session.
   {
     const excludeLemmas = new Set<string>(cards.map((c) => c.targetLemma.toLowerCase()));
+    if (seenTargetWords) for (const w of seenTargetWords) excludeLemmas.add(w);
     const dynamicCard = generateInfiniteLexiconCard({
       userLevel,
       mood,
@@ -750,7 +846,7 @@ export function selectNextPlayableCard(params: {
       excludeLemmas,
       seedOffset,
       sentenceUsed: (sentence) =>
-        !!usedSentences && usedSentences.has(normalizeSentenceText(sentence)),
+        !!seenSentences && seenSentences.has(normalizeSentenceText(sentence)),
     });
     if (dynamicCard) {
       const wrapped =
@@ -759,39 +855,45 @@ export function selectNextPlayableCard(params: {
     }
   }
 
-  // 5. Final fallbacks: recycle least-recent matching cards (never "No material yet" here)
-  const recycle = (expanded: boolean, ignoreRecents: boolean): AcademicCardContent | AcadexCard | null => {
-    const fallbackPool = pool
-      .filter((item) => !knownWords.has(item.targetLemma.toLowerCase()))
-      .filter((item) => matchesMoodAndMode(item, mood, gameMode, expanded))
-      .filter((item) => isNewSentence(item))
-      .filter((item) => ignoreRecents || !recentSet.has(item.id))
-      .sort((a, b) => candidateScore(a) - candidateScore(b));
-    if (fallbackPool.length === 0) return null;
-    const chosen = fallbackPool[0];
-    const existing = deckById.get(chosen.id);
-    return existing ?? chosen;
-  };
-
-  const recycled =
-    recycle(false, false) ?? recycle(false, true) ?? recycle(true, false) ?? recycle(true, true);
-  if (recycled) {
-    return { card: recycled, isFromDeck: 'fsrs' in recycled, isRetry: false };
-  }
-
-  // Absolute last resort: still bound by per-session sentence uniqueness. We never
-  // reset or bypass usedSentences to avoid an empty queue; if literally every
-  // sentence was served this session, an empty state is more honest than a repeat.
-  const anyMatch = pool
-    .filter((item) => matchesMoodAndMode(item, mood, gameMode, true))
-    .filter((item) => isNewSentence(item));
-  if (anyMatch.length > 0) {
-    return {
-      card: anyMatch[seedOffset % anyMatch.length],
-      isFromDeck: false,
-      isRetry: false,
-    };
-  }
-
+  // 5. Honest end of content: never recycle a sentence or target word from this
+  // session. Null makes PlayView show the graceful completion screen.
   return { card: null, isFromDeck: false, isRetry: false };
+}
+
+/** Intra-session Retry returns a missed card after this many other cards. */
+export const RETRY_GAP = 3;
+
+/**
+ * Ticks the Retry queue after a card is answered (every queued card gets one
+ * card closer) and queues the answered card for Retry when it was missed.
+ */
+export function advanceRetryQueue(
+  queue: RetryQueueItem[],
+  answered: AcademicCardContent,
+  shouldRetry: boolean
+): RetryQueueItem[] {
+  const ticked = queue
+    .filter((r) => r.card.id !== answered.id)
+    .map((r) => ({ ...r, remainingGap: r.remainingGap - 1 }));
+  return shouldRetry ? [...ticked, { card: answered, remainingGap: RETRY_GAP }] : ticked;
+}
+
+/**
+ * FSRS grade for a Read (Context Chunk) card by how much help was needed:
+ * - no hint + Know it (not undone): Easy
+ * - Hint (Plain English) + Got it: Hard
+ * - Hebrew revealed: ALWAYS Again + Retry, whatever button is pressed after
+ * - "Actually, I didn't" undo, or explicit Again: Again + Retry
+ */
+export function gradeReadCard(params: {
+  revealStep: 0 | 1 | 2;
+  gotIt?: boolean;
+  undone?: boolean;
+}): { grade: Grade; wasCorrect: boolean; retry: boolean } {
+  const { revealStep, gotIt = false, undone = false } = params;
+  if (undone || revealStep === 2 || (revealStep === 1 && !gotIt)) {
+    return { grade: Rating.Again, wasCorrect: false, retry: true };
+  }
+  if (revealStep === 1) return { grade: Rating.Hard, wasCorrect: true, retry: false };
+  return { grade: Rating.Easy, wasCorrect: true, retry: false };
 }

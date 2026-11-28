@@ -485,7 +485,7 @@ export function App() {
       {/* Focus Session overlay: hides the bottom nav and all hub chrome */}
       {onboarded && session && (
         <div className="fixed inset-0 z-40 flex h-dvh flex-col overflow-hidden bg-[var(--bg-canvas)] text-[var(--text-primary)]">
-          <main className="pt-safe mx-auto flex min-h-0 w-full max-w-2xl flex-1 flex-col px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
+          <main className="mx-auto flex min-h-0 w-full max-w-2xl flex-1 flex-col px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
             <PlayView
               cards={cards}
               knownWords={knownWords}
