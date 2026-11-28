@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import {
   ArrowRight,
@@ -9,16 +9,29 @@ import {
   Sparkles,
   Upload,
   Volume2,
+  VolumeX,
   X,
 } from 'lucide-react';
 import { Rating, type Grade } from 'ts-fsrs';
+import { pickSprintMicroStory } from '../data/microStories';
 import {
   getCefrBand,
+  loadLevelPack,
   selectNextPlayableCard,
   type RetryQueueItem,
 } from '../engine/adaptiveEngine';
+import { buildChunkSnapPuzzle, isChunkSnapCorrect } from '../engine/chunkSnap';
 import { CONNECTOR_CATEGORIES } from '../engine/lexicon';
-import { generateFreshSentencesWithLLM } from '../engine/llmClient';
+import {
+  generateFreshSentencesWithLLM,
+  generateSprintStoryWithLLM,
+} from '../engine/llmClient';
+import {
+  playMissThud,
+  playSprintComplete,
+  playSuccessChime,
+  playTapTick,
+} from '../engine/soundService';
 import { useSpeechSynthesis } from '../engine/ttsService';
 import type { ReviewStats } from '../storage/acadexStorage';
 import type {
@@ -28,8 +41,9 @@ import type {
   AdaptiveState,
   CardKind,
   ClozeOption,
+  GameMode,
+  MicroStory,
   PlayMood,
-  PlayTrack,
   SynonymOption,
 } from '../types';
 
@@ -42,6 +56,7 @@ interface PlayViewProps {
   dailySprintTarget: number;
   levelShiftToast: string | null;
   onChangeMood: (mood: PlayMood) => void;
+  onToggleSound: () => void;
   onRecordAnswer: (params: {
     cardContent: AcademicCardContent;
     grade: Grade;
@@ -53,6 +68,7 @@ interface PlayViewProps {
 }
 
 const SPRINT_DEFAULT = 10;
+const AUTO_ADVANCE_MS = 2500;
 
 function renderHighlightedSentence(sentence: string, targetChunk: string) {
   if (!targetChunk) return <span>{sentence}</span>;
@@ -77,6 +93,39 @@ function renderHighlightedSentence(sentence: string, targetChunk: string) {
         {match}
       </mark>
       {after}
+    </>
+  );
+}
+
+function renderStorySentence(sentence: string, highlightWords: string[]) {
+  if (highlightWords.length === 0) return <span>{sentence}</span>;
+  const escaped = highlightWords
+    .map((w) => w.trim())
+    .filter(Boolean)
+    .map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+  if (escaped.length === 0) return <span>{sentence}</span>;
+
+  const regex = new RegExp(`\\b(${escaped.join('|')}[a-z]*)\\b`, 'gi');
+  const parts = sentence.split(regex);
+  return (
+    <>
+      {parts.map((part, i) => {
+        const isMatch = i % 2 === 1;
+        if (!isMatch) return <span key={i}>{part}</span>;
+        return (
+          <mark
+            key={i}
+            style={{
+              backgroundColor: 'var(--accent-tint)',
+              color: 'var(--accent)',
+              borderBottom: '1px solid var(--accent-border)',
+            }}
+            className="rounded-sm px-0.5 font-medium"
+          >
+            {part}
+          </mark>
+        );
+      })}
     </>
   );
 }
@@ -128,6 +177,18 @@ function renderClozeSentence(
   );
 }
 
+function getKindBadgeLabel(kind: CardKind): string {
+  if (kind === 'cloze') return 'Fill';
+  if (kind === 'synonym') return 'Match';
+  if (kind === 'snap') return 'Snap';
+  return 'Read';
+}
+
+function cleanSourceTag(tag?: string): string {
+  if (!tag) return '';
+  return tag.replace(/^(?:NAWL|NGSL(?:\s+Band\s+\d+)?)\s*·\s*/i, '').trim();
+}
+
 export function PlayView({
   cards,
   knownWords,
@@ -137,10 +198,11 @@ export function PlayView({
   dailySprintTarget,
   levelShiftToast,
   onChangeMood,
+  onToggleSound,
   onRecordAnswer,
   onGoToIngest,
 }: PlayViewProps) {
-  const [track, setTrack] = useState<PlayTrack>('mix');
+  const [gameMode, setGameMode] = useState<GameMode>('mix');
   const [recentIds, setRecentIds] = useState<string[]>([]);
   const [lastKind, setLastKind] = useState<CardKind | null>(null);
   const [retryQueue, setRetryQueue] = useState<RetryQueueItem[]>([]);
@@ -149,24 +211,38 @@ export function PlayView({
   const [isGeneratingAi, setIsGeneratingAi] = useState(false);
   const [aiGenError, setAiGenError] = useState<string | null>(null);
 
-  // Sprint milestone tracking (every 10 cards)
+  // Sprint tracking + 3-Sentence Payoff
   const sprintTarget = dailySprintTarget || SPRINT_DEFAULT;
   const [sprintAnswered, setSprintAnswered] = useState(0);
   const [sprintCorrect, setSprintCorrect] = useState(0);
   const [sprintStartLevel, setSprintStartLevel] = useState(adaptive.userLevel);
+  const [sprintWords, setSprintWords] = useState<string[]>([]);
   const [showSprintMilestone, setShowSprintMilestone] = useState(false);
+  const [sprintStory, setSprintStory] = useState<MicroStory | null>(null);
+  const [isLoadingStory, setIsLoadingStory] = useState(false);
 
-  // Per-card interaction state
+  // Per-card state
   const [revealStep, setRevealStep] = useState<0 | 1 | 2>(0);
   const [clozeResult, setClozeResult] = useState<{
     option: ClozeOption | null;
     notSure: boolean;
     preGradeSnapshot: AcadexCard | null;
     guessedFlagged: boolean;
+    autoAdvanceActive: boolean;
   } | null>(null);
   const [synonymResult, setSynonymResult] = useState<{
     option: SynonymOption | null;
     notSure: boolean;
+    preGradeSnapshot: AcadexCard | null;
+    guessedFlagged: boolean;
+    autoAdvanceActive: boolean;
+  } | null>(null);
+  const [snapPlacedIds, setSnapPlacedIds] = useState<number[]>([]);
+  const [snapResult, setSnapResult] = useState<{
+    isCorrect: boolean;
+    preGradeSnapshot: AcadexCard | null;
+    guessedFlagged: boolean;
+    autoAdvanceActive: boolean;
   } | null>(null);
 
   const shownAtRef = useRef<number>(performance.now());
@@ -184,7 +260,7 @@ export function PlayView({
       retryQueue: [],
       knownWords,
       mood: adaptive.preferredMood,
-      track,
+      gameMode: 'mix',
       userLevel: adaptive.userLevel,
       lastKind: null,
       recentIds: [],
@@ -192,33 +268,46 @@ export function PlayView({
     })
   );
 
+  // Lazy-load offline level pack for current level & adjacent level
+  useEffect(() => {
+    const lvl = Math.round(adaptive.userLevel);
+    loadLevelPack(lvl);
+    if (lvl > 1) loadLevelPack(lvl - 1);
+  }, [adaptive.userLevel]);
+
   useEffect(() => {
     return () => {
       if (autoAdvanceTimerRef.current) window.clearTimeout(autoAdvanceTimerRef.current);
     };
   }, []);
 
+  const clearAutoAdvance = () => {
+    if (autoAdvanceTimerRef.current) {
+      window.clearTimeout(autoAdvanceTimerRef.current);
+      autoAdvanceTimerRef.current = null;
+    }
+  };
+
   const pickNextCard = (params: {
     nextMood?: PlayMood;
-    nextTrack?: PlayTrack;
+    nextMode?: GameMode;
     updatedRecent?: string[];
     prevKind?: CardKind | null;
     nextRetryQueue?: RetryQueueItem[];
     nextSeedOffset?: number;
     nextExtraCards?: AcademicCardContent[];
   }) => {
-    if (autoAdvanceTimerRef.current) {
-      window.clearTimeout(autoAdvanceTimerRef.current);
-      autoAdvanceTimerRef.current = null;
-    }
+    clearAutoAdvance();
     stop();
     setRevealStep(0);
     setClozeResult(null);
     setSynonymResult(null);
+    setSnapPlacedIds([]);
+    setSnapResult(null);
     shownAtRef.current = performance.now();
 
     const nextMood = params.nextMood ?? adaptive.preferredMood;
-    const nextTrack = params.nextTrack ?? track;
+    const nextMode = params.nextMode ?? gameMode;
     const updatedRecent = params.updatedRecent ?? recentIds;
     const prevKind = params.prevKind !== undefined ? params.prevKind : lastKind;
     const nextRetry = params.nextRetryQueue ?? retryQueue;
@@ -231,7 +320,7 @@ export function PlayView({
       retryQueue: nextRetry,
       knownWords,
       mood: nextMood,
-      track: nextTrack,
+      gameMode: nextMode,
       userLevel: adaptive.userLevel,
       lastKind: prevKind,
       recentIds: updatedRecent,
@@ -241,17 +330,18 @@ export function PlayView({
   };
 
   const handleMoodSwitch = (mood: PlayMood) => {
+    playTapTick(settings.soundEnabled);
     onChangeMood(mood);
     setRecentIds([]);
     setShowSprintMilestone(false);
     pickNextCard({ nextMood: mood, updatedRecent: [], prevKind: null });
   };
 
-  const handleTrackSwitch = (nextTrack: PlayTrack) => {
-    setTrack(nextTrack);
-    setRecentIds([]);
+  const handleModeSwitch = (nextMode: GameMode) => {
+    playTapTick(settings.soundEnabled);
+    setGameMode(nextMode);
     setShowSprintMilestone(false);
-    pickNextCard({ nextTrack, updatedRecent: [], prevKind: null });
+    pickNextCard({ nextMode, prevKind: null });
   };
 
   useEffect(() => {
@@ -260,30 +350,62 @@ export function PlayView({
         cards,
         knownWords,
         mood: 'my_material',
-        track,
+        gameMode,
         userLevel: adaptive.userLevel,
       });
       if (check.card) setActiveSelection(check);
     }
-  }, [cards, adaptive.preferredMood, adaptive.userLevel, track, knownWords, activeSelection.card]);
+  }, [cards, adaptive.preferredMood, adaptive.userLevel, gameMode, knownWords, activeSelection.card]);
 
   const currentCard = activeSelection.card;
 
-  const updateQueuesAndAdvance = (card: AcademicCardContent, wasCorrect: boolean) => {
-    // Decrement existing retry gaps, remove current card if it was a retry, and re-queue if missed
+  const snapPuzzle = useMemo(() => {
+    if (!currentCard || currentCard.kind !== 'snap') return null;
+    return buildChunkSnapPuzzle(currentCard.sentence);
+  }, [currentCard]);
+
+  const triggerSprintStory = (wordsUsed: string[]) => {
+    const fallback = pickSprintMicroStory(wordsUsed, adaptive.userLevel);
+    setSprintStory(fallback);
+
+    if (settings.apiKey.trim() && wordsUsed.length > 0) {
+      setIsLoadingStory(true);
+      generateSprintStoryWithLLM({
+        practicedWords: wordsUsed,
+        userLevel: adaptive.userLevel,
+        settings,
+      })
+        .then((aiStory) => {
+          if (aiStory) setSprintStory(aiStory);
+        })
+        .catch(() => {})
+        .finally(() => setIsLoadingStory(false));
+    }
+  };
+
+  const advanceAfterCard = (
+    card: AcademicCardContent,
+    wasCorrect: boolean,
+    guessedOverride = false
+  ) => {
+    clearAutoAdvance();
+
+    const shouldRetry = !wasCorrect || guessedOverride;
     let nextQueue: RetryQueueItem[] = retryQueue
       .filter((r) => r.card.id !== card.id)
       .map((r) => ({ ...r, remainingGap: r.remainingGap - 1 }));
 
-    if (!wasCorrect) {
+    if (shouldRetry) {
       nextQueue = [...nextQueue, { card, remainingGap: 3 }];
     }
     setRetryQueue(nextQueue);
 
     const nextAnswered = sprintAnswered + 1;
     const nextCorrect = sprintCorrect + (wasCorrect ? 1 : 0);
+    const nextWords = [...sprintWords, card.targetLemma];
     setSprintAnswered(nextAnswered);
     setSprintCorrect(nextCorrect);
+    setSprintWords(nextWords);
 
     const nextRecent = [...recentIds.slice(-14), card.id];
     const nextSeed = seedOffset + 1;
@@ -292,7 +414,9 @@ export function PlayView({
     setSeedOffset(nextSeed);
 
     if (nextAnswered >= sprintTarget) {
+      playSprintComplete(settings.soundEnabled);
       setShowSprintMilestone(true);
+      triggerSprintStory(nextWords);
       pickNextCard({
         updatedRecent: nextRecent,
         prevKind: card.kind,
@@ -310,6 +434,13 @@ export function PlayView({
     });
   };
 
+  const scheduleAutoAdvance = (card: AcademicCardContent) => {
+    clearAutoAdvance();
+    autoAdvanceTimerRef.current = window.setTimeout(() => {
+      advanceAfterCard(card, true, false);
+    }, AUTO_ADVANCE_MS);
+  };
+
   const handleClozeAnswer = (option: ClozeOption | null, notSure = false) => {
     if (!currentCard || clozeResult) return;
     const elapsedMs = performance.now() - shownAtRef.current;
@@ -320,6 +451,9 @@ export function PlayView({
         : Rating.Good
       : Rating.Again;
 
+    if (isCorrect) playSuccessChime(settings.soundEnabled, adaptive.comboCount + 1);
+    else playMissThud(settings.soundEnabled);
+
     const snapshot = 'fsrs' in currentCard ? currentCard : null;
     const saved = onRecordAnswer({
       cardContent: currentCard,
@@ -328,32 +462,16 @@ export function PlayView({
       xpGain: isCorrect ? 15 + (adaptive.comboCount >= 2 ? 5 : 0) : 2,
     });
 
-    if (!isCorrect) {
-      setRetryQueue((prev) => {
-        const filtered = prev.filter((r) => r.card.id !== currentCard.id);
-        return [...filtered, { card: currentCard, remainingGap: 3 }];
-      });
-    }
-
     setActiveSelection((prev) => ({ ...prev, card: saved, isFromDeck: true }));
     setClozeResult({
       option,
       notSure,
       preGradeSnapshot: snapshot,
       guessedFlagged: false,
+      autoAdvanceActive: isCorrect,
     });
-  };
 
-  const handleFlagGuessed = () => {
-    if (!currentCard || !clozeResult || clozeResult.guessedFlagged) return;
-    onRecordAnswer({
-      cardContent: clozeResult.preGradeSnapshot ?? currentCard,
-      grade: Rating.Hard,
-      wasCorrect: false,
-      xpGain: 0,
-      overrideExistingCardId: currentCard.id,
-    });
-    setClozeResult({ ...clozeResult, guessedFlagged: true });
+    if (isCorrect) scheduleAutoAdvance(saved);
   };
 
   const handleSynonymAnswer = (option: SynonymOption | null, notSure = false) => {
@@ -366,6 +484,10 @@ export function PlayView({
         : Rating.Good
       : Rating.Again;
 
+    if (isCorrect) playSuccessChime(settings.soundEnabled, adaptive.comboCount + 1);
+    else playMissThud(settings.soundEnabled);
+
+    const snapshot = 'fsrs' in currentCard ? currentCard : null;
     const saved = onRecordAnswer({
       cardContent: currentCard,
       grade,
@@ -374,37 +496,124 @@ export function PlayView({
     });
 
     setActiveSelection((prev) => ({ ...prev, card: saved, isFromDeck: true }));
-    setSynonymResult({ option, notSure });
+    setSynonymResult({
+      option,
+      notSure,
+      preGradeSnapshot: snapshot,
+      guessedFlagged: false,
+      autoAdvanceActive: isCorrect,
+    });
 
-    if (isCorrect) {
-      autoAdvanceTimerRef.current = window.setTimeout(() => {
-        updateQueuesAndAdvance(saved, true);
-      }, 650);
+    if (isCorrect) scheduleAutoAdvance(saved);
+  };
+
+  const handleSnapTapOption = (optionId: number) => {
+    if (!currentCard || !snapPuzzle || snapResult) return;
+    if (snapPlacedIds.includes(optionId)) return;
+
+    playTapTick(settings.soundEnabled);
+    const nextPlaced = [...snapPlacedIds, optionId];
+    setSnapPlacedIds(nextPlaced);
+
+    if (nextPlaced.length === snapPuzzle.orderedChunks.length) {
+      const elapsedMs = performance.now() - shownAtRef.current;
+      const isCorrect = isChunkSnapCorrect(nextPlaced, snapPuzzle.orderedChunks);
+      const grade: Grade = isCorrect
+        ? elapsedMs < 6000
+          ? Rating.Easy
+          : Rating.Good
+        : Rating.Again;
+
+      if (isCorrect) playSuccessChime(settings.soundEnabled, adaptive.comboCount + 1);
+      else playMissThud(settings.soundEnabled);
+
+      const snapshot = 'fsrs' in currentCard ? currentCard : null;
+      const saved = onRecordAnswer({
+        cardContent: currentCard,
+        grade,
+        wasCorrect: isCorrect,
+        xpGain: isCorrect ? 20 + (adaptive.comboCount >= 2 ? 5 : 0) : 3,
+      });
+
+      setActiveSelection((prev) => ({ ...prev, card: saved, isFromDeck: true }));
+      setSnapResult({
+        isCorrect,
+        preGradeSnapshot: snapshot,
+        guessedFlagged: false,
+        autoAdvanceActive: isCorrect,
+      });
+
+      if (isCorrect) scheduleAutoAdvance(saved);
+    }
+  };
+
+  const handleSnapRemoveSlot = (slotIdx: number) => {
+    if (snapResult) return;
+    playTapTick(settings.soundEnabled);
+    setSnapPlacedIds((prev) => prev.filter((_, i) => i !== slotIdx));
+  };
+
+  const handleFlagGuessed = (kind: 'cloze' | 'synonym' | 'snap') => {
+    if (!currentCard) return;
+    clearAutoAdvance();
+    playTapTick(settings.soundEnabled);
+
+    const snapshot =
+      kind === 'cloze'
+        ? clozeResult?.preGradeSnapshot
+        : kind === 'synonym'
+          ? synonymResult?.preGradeSnapshot
+          : snapResult?.preGradeSnapshot;
+
+    onRecordAnswer({
+      cardContent: snapshot ?? currentCard,
+      grade: Rating.Hard,
+      wasCorrect: false,
+      xpGain: 0,
+      overrideExistingCardId: currentCard.id,
+    });
+
+    // Also queue card for retry later in this session
+    setRetryQueue((prev) => {
+      if (prev.some((r) => r.card.id === currentCard.id)) return prev;
+      return [...prev, { card: currentCard, remainingGap: 3 }];
+    });
+
+    if (kind === 'cloze' && clozeResult) {
+      setClozeResult({ ...clozeResult, guessedFlagged: true, autoAdvanceActive: false });
+    } else if (kind === 'synonym' && synonymResult) {
+      setSynonymResult({ ...synonymResult, guessedFlagged: true, autoAdvanceActive: false });
+    } else if (kind === 'snap' && snapResult) {
+      setSnapResult({ ...snapResult, guessedFlagged: true, autoAdvanceActive: false });
     }
   };
 
   const handleChunkKnowInstant = () => {
     if (!currentCard) return;
+    playSuccessChime(settings.soundEnabled, adaptive.comboCount + 1);
     const saved = onRecordAnswer({
       cardContent: currentCard,
       grade: Rating.Easy,
       wasCorrect: true,
       xpGain: 10 + (adaptive.comboCount >= 2 ? 5 : 0),
     });
-    updateQueuesAndAdvance(saved, true);
+    advanceAfterCard(saved, true);
   };
 
-  const handleChunkPostReveal = (stillLearning: boolean) => {
+  const handleChunkPostReveal = (again: boolean) => {
     if (!currentCard) return;
-    const grade = stillLearning ? Rating.Again : Rating.Hard;
-    const wasCorrect = !stillLearning;
+    if (again) playMissThud(settings.soundEnabled);
+    else playTapTick(settings.soundEnabled);
+
+    const grade = again ? Rating.Again : Rating.Hard;
+    const wasCorrect = !again;
     const saved = onRecordAnswer({
       cardContent: currentCard,
       grade,
       wasCorrect,
       xpGain: wasCorrect ? 10 : 3,
     });
-    updateQueuesAndAdvance(saved, wasCorrect);
+    advanceAfterCard(saved, wasCorrect);
   };
 
   const handleGenerateAiFresh = async () => {
@@ -423,13 +632,12 @@ export function PlayView({
         pickNextCard({ nextExtraCards: merged });
       }
     } catch (err) {
-      setAiGenError(err instanceof Error ? err.message : 'AI generation failed.');
+      setAiGenError(err instanceof Error ? err.message : 'Generation failed.');
     } finally {
       setIsGeneratingAi(false);
     }
   };
 
-  // Keyboard shortcuts on desktop
   useEffect(() => {
     if (!currentCard || showSprintMilestone) return;
 
@@ -453,10 +661,21 @@ export function PlayView({
         }
       } else if (currentCard.kind === 'cloze' && clozeResult && e.key === 'Enter') {
         e.preventDefault();
-        updateQueuesAndAdvance(currentCard, Boolean(clozeResult.option?.isCorrect));
+        advanceAfterCard(
+          currentCard,
+          Boolean(clozeResult.option?.isCorrect),
+          clozeResult.guessedFlagged
+        );
       } else if (currentCard.kind === 'synonym' && synonymResult && e.key === 'Enter') {
         e.preventDefault();
-        updateQueuesAndAdvance(currentCard, Boolean(synonymResult.option?.isCorrect));
+        advanceAfterCard(
+          currentCard,
+          Boolean(synonymResult.option?.isCorrect),
+          synonymResult.guessedFlagged
+        );
+      } else if (currentCard.kind === 'snap' && snapResult && e.key === 'Enter') {
+        e.preventDefault();
+        advanceAfterCard(currentCard, snapResult.isCorrect, snapResult.guessedFlagged);
       }
     };
 
@@ -470,58 +689,113 @@ export function PlayView({
     sprintAnswered > 0 ? Math.round((sprintCorrect / sprintAnswered) * 100) : 100;
   const hasApiKey = Boolean(settings.apiKey.trim());
 
+  const renderAutoAdvanceActionBar = (params: {
+    kind: 'cloze' | 'synonym' | 'snap';
+    isCorrect: boolean;
+    guessedFlagged: boolean;
+    autoAdvanceActive: boolean;
+    card: AcademicCardContent;
+  }) => (
+    <div className="flex items-center gap-2">
+      {params.isCorrect && (
+        <button
+          type="button"
+          disabled={params.guessedFlagged}
+          onClick={() => handleFlagGuessed(params.kind)}
+          className="editorial-surface min-h-12 shrink-0 rounded-xl px-3.5 py-2.5 text-xs font-medium text-[var(--text-muted)] transition hover:text-[var(--text-primary)] active:scale-[0.97] disabled:opacity-50"
+        >
+          {params.guessedFlagged ? 'Saved Hard' : 'I guessed'}
+        </button>
+      )}
+      <button
+        type="button"
+        onClick={() => advanceAfterCard(params.card, params.isCorrect, params.guessedFlagged)}
+        className="relative flex min-h-12 flex-1 items-center justify-center gap-2 overflow-hidden rounded-xl bg-[var(--accent)] px-4 py-2.5 text-sm font-semibold text-[var(--accent-contrast)] transition active:scale-[0.97]"
+      >
+        {params.autoAdvanceActive && (
+          <motion.span
+            key={`${params.card.id}-timer`}
+            initial={{ scaleX: 0 }}
+            animate={{ scaleX: 1 }}
+            transition={{ duration: AUTO_ADVANCE_MS / 1000, ease: 'linear' }}
+            style={{ originX: 0 }}
+            className="pointer-events-none absolute inset-0 bg-black/15"
+          />
+        )}
+        <span className="relative z-10">Next</span>
+        <ArrowRight className="relative z-10 h-4 w-4" />
+      </button>
+    </div>
+  );
+
   return (
-    <div className="relative flex min-h-0 flex-1 flex-col justify-between gap-2.5 overflow-hidden">
-      {/* Compact Top Control Bar (shrink-0) */}
-      <div className="shrink-0 space-y-2">
-        {/* Mood Pills */}
-        <div className="editorial-surface grid grid-cols-3 gap-1 rounded-xl p-1">
-          {(
-            [
-              { id: 'chill', label: 'Chill' },
-              { id: 'sharp', label: 'Sharp' },
-              { id: 'my_material', label: 'My Material' },
-            ] as const
-          ).map((m) => {
-            const active = adaptive.preferredMood === m.id;
-            return (
-              <button
-                key={m.id}
-                type="button"
-                onClick={() => handleMoodSwitch(m.id)}
-                className="rounded-lg px-2 py-1.5 text-xs font-medium transition active:scale-[0.97]"
-                style={
-                  active
-                    ? {
-                        backgroundColor: 'var(--accent)',
-                        color: 'var(--accent-contrast)',
-                      }
-                    : { color: 'var(--text-muted)' }
-                }
-              >
-                {m.label}
-              </button>
-            );
-          })}
+    <div className="relative flex min-h-0 flex-1 flex-col justify-between gap-2 overflow-hidden">
+      {/* Compact Zero-Instruction Header */}
+      <div className="shrink-0 space-y-1.5">
+        {/* Mood Pills + Sound Toggle */}
+        <div className="flex items-center gap-1.5">
+          <div className="editorial-surface grid flex-1 grid-cols-3 gap-1 rounded-xl p-1">
+            {(
+              [
+                { id: 'chill', label: 'Chill' },
+                { id: 'sharp', label: 'Sharp' },
+                { id: 'my_material', label: 'My Material' },
+              ] as const
+            ).map((m) => {
+              const active = adaptive.preferredMood === m.id;
+              return (
+                <button
+                  key={m.id}
+                  type="button"
+                  onClick={() => handleMoodSwitch(m.id)}
+                  className="rounded-lg px-2 py-1.5 text-xs font-medium transition active:scale-[0.97]"
+                  style={
+                    active
+                      ? {
+                          backgroundColor: 'var(--accent)',
+                          color: 'var(--accent-contrast)',
+                        }
+                      : { color: 'var(--text-muted)' }
+                  }
+                >
+                  {m.label}
+                </button>
+              );
+            })}
+          </div>
+
+          <button
+            type="button"
+            onClick={onToggleSound}
+            aria-label={settings.soundEnabled ? 'Mute sound effects' : 'Enable sound effects'}
+            className="editorial-surface flex h-[38px] w-[38px] shrink-0 items-center justify-center rounded-xl text-[var(--text-muted)] transition hover:text-[var(--text-primary)] active:scale-[0.97]"
+          >
+            {settings.soundEnabled ? (
+              <Volume2 className="h-4 w-4 text-[var(--accent)]" />
+            ) : (
+              <VolumeX className="h-4 w-4" />
+            )}
+          </button>
         </div>
 
-        {/* Track Filter + Live Level + XP/Combo */}
+        {/* Mid-Session Game Switcher (Mix | Read | Fill | Match | Snap) + Level/XP */}
         <div className="flex items-center justify-between gap-2">
           <div className="flex items-center gap-1 overflow-x-auto">
             {(
               [
                 { id: 'mix', label: 'Mix' },
-                { id: 'ngsl', label: 'NGSL' },
-                { id: 'nawl', label: 'NAWL' },
-                { id: 'connectors', label: 'Conn' },
+                { id: 'read', label: 'Read' },
+                { id: 'fill', label: 'Fill' },
+                { id: 'match', label: 'Match' },
+                { id: 'snap', label: 'Snap' },
               ] as const
-            ).map((t) => {
-              const active = track === t.id;
+            ).map((m) => {
+              const active = gameMode === m.id;
               return (
                 <button
-                  key={t.id}
+                  key={m.id}
                   type="button"
-                  onClick={() => handleTrackSwitch(t.id)}
+                  onClick={() => handleModeSwitch(m.id)}
                   className="shrink-0 rounded-lg border px-2 py-0.5 text-[11px] font-medium transition active:scale-[0.97]"
                   style={
                     active
@@ -536,7 +810,7 @@ export function PlayView({
                         }
                   }
                 >
-                  {t.label}
+                  {m.label}
                 </button>
               );
             })}
@@ -553,12 +827,12 @@ export function PlayView({
                 ) : (
                   <Sparkles className="h-3 w-3" />
                 )}
-                <span>AI +10</span>
+                <span>+10</span>
               </button>
             )}
           </div>
 
-          <div className="font-mono-tabular flex shrink-0 items-center gap-2 text-[11px]">
+          <div className="font-mono-tabular flex shrink-0 items-center gap-1.5 text-[11px]">
             {adaptive.comboCount >= 3 && (
               <motion.span
                 initial={{ scale: 0.8 }}
@@ -576,7 +850,7 @@ export function PlayView({
           </div>
         </div>
 
-        {/* Thin Sprint Bar */}
+        {/* Thin Sprint Progress */}
         <div className="space-y-1">
           <div className="font-mono-tabular flex items-center justify-between text-[10px] text-[var(--text-muted)]">
             <span>
@@ -584,7 +858,7 @@ export function PlayView({
               {stats.streakDays > 0 ? ` · ${stats.streakDays}d` : ''}
             </span>
             {retryQueue.length > 0 && (
-              <span className="text-[var(--accent)]">{retryQueue.length} retry queued</span>
+              <span className="text-[var(--accent)]">{retryQueue.length} retry</span>
             )}
           </div>
           <div
@@ -599,7 +873,7 @@ export function PlayView({
         </div>
       </div>
 
-      {/* Live Level Shift Toast */}
+      {/* Level Shift Toast */}
       <AnimatePresence>
         {levelShiftToast && (
           <motion.div
@@ -619,61 +893,81 @@ export function PlayView({
         </div>
       )}
 
-      {/* Middle Area: Sprint Milestone OR Empty My Material OR Active Card */}
+      {/* Middle Zone */}
       {showSprintMilestone ? (
-        <motion.div
-          initial={{ opacity: 0, scale: 0.96 }}
-          animate={{ opacity: 1, scale: 1 }}
-          className="editorial-surface my-auto flex flex-col items-center rounded-2xl p-6 text-center"
-        >
-          <div className="editorial-inset mb-3 flex h-11 w-11 items-center justify-center rounded-xl text-[var(--accent)]">
-            <Sparkles className="h-5 w-5" />
-          </div>
-          <h2 className="font-editorial text-2xl font-medium text-[var(--text-primary)]">
-            Sprint Complete
-          </h2>
+        <div className="flex min-h-0 flex-1 flex-col justify-between gap-2.5 overflow-y-auto">
+          <motion.div
+            initial={{ opacity: 0, scale: 0.97 }}
+            animate={{ opacity: 1, scale: 1 }}
+            className="editorial-surface flex flex-1 flex-col justify-between rounded-2xl p-4 sm:p-6"
+          >
+            <div className="space-y-3">
+              <div className="flex items-center justify-between">
+                <h2 className="font-editorial text-xl font-medium text-[var(--text-primary)]">
+                  Sprint Complete
+                </h2>
+                <span className="font-mono-tabular text-xs font-medium text-[var(--accent)]">
+                  {sprintStartLevel.toFixed(1)} → {adaptive.userLevel.toFixed(1)}
+                </span>
+              </div>
 
-          <div className="font-mono-tabular mt-4 grid w-full max-w-xs grid-cols-2 gap-2 text-left text-xs">
-            <div className="editorial-inset rounded-xl p-3">
-              <div className="text-[10px] uppercase text-[var(--text-muted)]">Accuracy</div>
-              <div className="mt-0.5 text-base font-semibold text-[var(--success)]">
-                {accuracyPct}%
+              <div className="font-mono-tabular grid grid-cols-3 gap-2 text-center text-xs">
+                <div className="editorial-inset rounded-xl p-2.5">
+                  <div className="text-[10px] uppercase text-[var(--text-muted)]">Accuracy</div>
+                  <div className="mt-0.5 font-semibold text-[var(--success)]">{accuracyPct}%</div>
+                </div>
+                <div className="editorial-inset rounded-xl p-2.5">
+                  <div className="text-[10px] uppercase text-[var(--text-muted)]">Best</div>
+                  <div className="mt-0.5 font-semibold text-[var(--accent)]">
+                    {adaptive.bestCombo}x
+                  </div>
+                </div>
+                <div className="editorial-inset rounded-xl p-2.5">
+                  <div className="text-[10px] uppercase text-[var(--text-muted)]">Retry</div>
+                  <div className="mt-0.5 font-semibold text-[var(--text-primary)]">
+                    {retryQueue.length}
+                  </div>
+                </div>
               </div>
+
+              {/* 3-Sentence Payoff Micro-Story */}
+              {sprintStory && (
+                <div className="editorial-inset space-y-2 rounded-xl p-3.5">
+                  <div className="flex items-center justify-between text-[10px] font-semibold uppercase tracking-widest text-[var(--accent)]">
+                    <span>{sprintStory.title}</span>
+                    {isLoadingStory && <Loader2 className="h-3 w-3 animate-spin" />}
+                  </div>
+                  <div className="font-editorial space-y-1.5 text-[15px] leading-[1.55] text-[var(--text-primary)] sm:text-[16px]">
+                    {sprintStory.sentences.map((s, idx) => (
+                      <p key={idx}>
+                        {renderStorySentence(s, [
+                          ...sprintStory.targetWords,
+                          ...sprintWords,
+                        ])}
+                      </p>
+                    ))}
+                  </div>
+                </div>
+              )}
             </div>
-            <div className="editorial-inset rounded-xl p-3">
-              <div className="text-[10px] uppercase text-[var(--text-muted)]">Best Combo</div>
-              <div className="mt-0.5 text-base font-semibold text-[var(--accent)]">
-                {adaptive.bestCombo}x
-              </div>
-            </div>
-            <div className="editorial-inset rounded-xl p-3">
-              <div className="text-[10px] uppercase text-[var(--text-muted)]">Level</div>
-              <div className="mt-0.5 text-sm font-semibold text-[var(--text-primary)]">
-                {sprintStartLevel.toFixed(1)} → {adaptive.userLevel.toFixed(1)}
-              </div>
-            </div>
-            <div className="editorial-inset rounded-xl p-3">
-              <div className="text-[10px] uppercase text-[var(--text-muted)]">Retry Queue</div>
-              <div className="mt-0.5 text-sm font-semibold text-[var(--text-primary)]">
-                {retryQueue.length} cards
-              </div>
-            </div>
-          </div>
+          </motion.div>
 
           <button
             type="button"
             onClick={() => {
+              playTapTick(settings.soundEnabled);
               setSprintAnswered(0);
               setSprintCorrect(0);
+              setSprintWords([]);
               setSprintStartLevel(adaptive.userLevel);
               setShowSprintMilestone(false);
             }}
-            className="mt-5 inline-flex w-full max-w-xs items-center justify-center gap-2 rounded-xl bg-[var(--accent)] px-5 py-3 text-sm font-semibold text-[var(--accent-contrast)] transition active:scale-[0.97]"
+            className="flex min-h-12 w-full shrink-0 items-center justify-center gap-2 rounded-xl bg-[var(--accent)] px-5 py-3 text-sm font-semibold text-[var(--accent-contrast)] transition active:scale-[0.97]"
           >
             <span>Keep Flowing (+{sprintTarget})</span>
             <ArrowRight className="h-4 w-4" />
           </button>
-        </motion.div>
+        </div>
       ) : !currentCard ? (
         <motion.div
           initial={{ opacity: 0, y: 8 }}
@@ -683,25 +977,18 @@ export function PlayView({
           <div className="editorial-inset mb-3 flex h-11 w-11 items-center justify-center rounded-xl text-[var(--accent)]">
             <Upload className="h-5 w-5" />
           </div>
-          <h2 className="text-base font-medium text-[var(--text-primary)]">
-            No Uploaded Material Yet
-          </h2>
-          <p className="mt-1.5 max-w-xs text-xs leading-relaxed text-[var(--text-muted)]">
-            Upload a PDF or paste academic prose in Ingest to build your personal feed, or switch
-            to Chill / Sharp.
-          </p>
+          <h2 className="text-base font-medium text-[var(--text-primary)]">No Material Yet</h2>
           <button
             type="button"
             onClick={onGoToIngest}
             className="mt-4 inline-flex items-center gap-2 rounded-xl bg-[var(--accent)] px-4 py-2.5 text-xs font-semibold text-[var(--accent-contrast)] transition active:scale-[0.97]"
           >
-            <span>Upload PDF or Paste Text</span>
+            <span>Add PDF or Text</span>
             <ArrowRight className="h-3.5 w-3.5" />
           </button>
         </motion.div>
       ) : (
         <>
-          {/* Middle Scroll-Safe Card Container (flex-1 min-h-0) */}
           <div className="flex min-h-0 flex-1 flex-col justify-center overflow-y-auto">
             <AnimatePresence mode="wait">
               <motion.article
@@ -722,17 +1009,13 @@ export function PlayView({
                         </span>
                       )}
                       <span className="text-[var(--accent)]">
-                        {currentCard.kind === 'cloze'
-                          ? 'Logic-Cloze'
-                          : currentCard.kind === 'synonym'
-                            ? 'Speed Synonym'
-                            : 'Context Chunk'}
+                        {getKindBadgeLabel(currentCard.kind)}
                       </span>
-                      {currentCard.sourceTag && (
+                      {cleanSourceTag(currentCard.sourceTag) && (
                         <>
                           <span className="opacity-25">·</span>
                           <span className="truncate text-[var(--text-muted)]">
-                            {currentCard.sourceTag}
+                            {cleanSourceTag(currentCard.sourceTag)}
                           </span>
                         </>
                       )}
@@ -741,7 +1024,7 @@ export function PlayView({
                     <button
                       type="button"
                       onClick={() => speak(currentCard.sentence)}
-                      aria-label="Listen to sentence"
+                      aria-label="Listen"
                       className={`shrink-0 rounded-lg border p-1.5 transition active:scale-[0.97] ${
                         isSpeaking
                           ? 'animate-pulse border-[var(--accent-border)] bg-[var(--accent-tint)] text-[var(--accent)]'
@@ -754,23 +1037,25 @@ export function PlayView({
 
                   {showIosHint && (
                     <div className="mb-2 rounded-lg border border-[var(--accent-border)] bg-[var(--accent-tint)] px-2.5 py-1 text-[11px] text-[var(--accent)]">
-                      No sound? Check your iPhone silent switch.
+                      No sound? Check iPhone silent switch.
                     </div>
                   )}
 
-                  <p className="font-editorial text-[18px] leading-[1.52] text-[var(--text-primary)] sm:text-[20px]">
-                    {currentCard.kind === 'cloze' && currentCard.clozeSentence
-                      ? renderClozeSentence(
-                          currentCard.clozeSentence,
-                          clozeResult,
-                          currentCard.targetChunk
-                        )
-                      : renderHighlightedSentence(currentCard.sentence, currentCard.targetChunk)}
-                  </p>
+                  {currentCard.kind !== 'snap' && (
+                    <p className="font-editorial text-[18px] leading-[1.52] text-[var(--text-primary)] sm:text-[20px]">
+                      {currentCard.kind === 'cloze' && currentCard.clozeSentence
+                        ? renderClozeSentence(
+                            currentCard.clozeSentence,
+                            clozeResult,
+                            currentCard.targetChunk
+                          )
+                        : renderHighlightedSentence(currentCard.sentence, currentCard.targetChunk)}
+                    </p>
+                  )}
                 </div>
 
-                {/* Mechanic-Specific Middle Content */}
-                <div className="mt-4 space-y-2">
+                {/* Mechanic Bodies */}
+                <div className="mt-3.5 space-y-2">
                   {currentCard.kind === 'chunk' && (
                     <>
                       <AnimatePresence>
@@ -784,15 +1069,18 @@ export function PlayView({
                           >
                             <div className="mb-0.5 flex items-center justify-between gap-2">
                               <span className="text-[10px] font-semibold uppercase tracking-widest text-[var(--text-muted)]">
-                                Plain English (L2)
+                                Plain English
                               </span>
                               {revealStep === 1 && (
                                 <button
                                   type="button"
-                                  onClick={() => setRevealStep(2)}
+                                  onClick={() => {
+                                    playTapTick(settings.soundEnabled);
+                                    setRevealStep(2);
+                                  }}
                                   className="text-[11px] font-medium text-[var(--accent)] underline decoration-[var(--accent-border)] underline-offset-2"
                                 >
-                                  Need Hebrew?
+                                  עברית
                                 </button>
                               )}
                             </div>
@@ -814,7 +1102,7 @@ export function PlayView({
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.16 }}
                             dir="rtl"
-                            className="rounded-xl border border-[#10B981]/30 bg-[#10B981]/[0.07] px-3 py-2.5 text-right"
+                            className="rounded-xl border border-[#10B981]/30 bg-[#10B981]/[0.07] px-3 py-2 text-right"
                           >
                             <p className="text-sm font-medium text-[var(--text-primary)]">
                               {currentCard.l1Translation}
@@ -894,7 +1182,7 @@ export function PlayView({
                         >
                           <div className="flex items-center justify-between gap-2">
                             <span className="text-[10px] font-semibold uppercase tracking-wider text-[var(--accent)]">
-                              {CONNECTOR_CATEGORIES[currentCard.clozeCategory].label}
+                              {CONNECTOR_CATEGORIES[currentCard.clozeCategory].shortLabel}
                             </span>
                             <span dir="rtl" className="text-xs font-medium text-[var(--success)]">
                               {currentCard.l1Translation}
@@ -972,22 +1260,100 @@ export function PlayView({
                       )}
                     </>
                   )}
+
+                  {currentCard.kind === 'snap' && snapPuzzle && (
+                    <div className="space-y-3">
+                      {/* Answer Tray */}
+                      <div
+                        className="editorial-inset min-h-[84px] rounded-xl p-3 transition-colors"
+                        style={
+                          snapResult
+                            ? snapResult.isCorrect
+                              ? {
+                                  borderColor: 'var(--success)',
+                                  backgroundColor: 'rgba(16, 185, 129, 0.08)',
+                                }
+                              : {
+                                  borderColor: 'var(--danger)',
+                                  backgroundColor: 'rgba(244, 63, 94, 0.08)',
+                                }
+                            : undefined
+                        }
+                      >
+                        {snapPlacedIds.length === 0 ? (
+                          <div className="flex h-[58px] items-center justify-center text-xs text-[var(--text-muted)]">
+                            Tap chunks in order
+                          </div>
+                        ) : (
+                          <div className="flex flex-wrap gap-1.5">
+                            {snapPlacedIds.map((optId, slotIdx) => {
+                              const chunkText = snapPuzzle.orderedChunks[optId];
+                              return (
+                                <button
+                                  key={`${optId}-${slotIdx}`}
+                                  type="button"
+                                  disabled={snapResult !== null}
+                                  onClick={() => handleSnapRemoveSlot(slotIdx)}
+                                  className="font-editorial rounded-lg border border-[var(--accent-border)] bg-[var(--accent-tint)] px-2.5 py-1 text-[15px] text-[var(--text-primary)] transition active:scale-[0.97]"
+                                >
+                                  {chunkText}
+                                </button>
+                              );
+                            })}
+                          </div>
+                        )}
+                      </div>
+
+                      {/* Shuffled Chunk Pills */}
+                      <div className="flex flex-wrap gap-1.5">
+                        {snapPuzzle.shuffledOptions.map((opt) => {
+                          const used = snapPlacedIds.includes(opt.id);
+                          return (
+                            <button
+                              key={opt.id}
+                              type="button"
+                              disabled={used || snapResult !== null}
+                              onClick={() => handleSnapTapOption(opt.id)}
+                              className={`font-editorial rounded-xl border px-3 py-2 text-[15px] transition active:scale-[0.97] ${
+                                used
+                                  ? 'border-transparent opacity-20'
+                                  : 'editorial-inset text-[var(--text-primary)] hover:border-[var(--accent-border)]'
+                              }`}
+                            >
+                              {opt.text}
+                            </button>
+                          );
+                        })}
+                      </div>
+
+                      {snapResult && !snapResult.isCorrect && (
+                        <div className="editorial-inset rounded-xl p-2.5">
+                          <p className="font-editorial text-sm leading-relaxed text-[var(--success)]">
+                            {currentCard.sentence}
+                          </p>
+                        </div>
+                      )}
+                    </div>
+                  )}
                 </div>
               </motion.article>
             </AnimatePresence>
           </div>
 
-          {/* Locked Bottom Thumb Action Zone (shrink-0) */}
+          {/* Bottom Thumb Zone */}
           <div className="shrink-0 pt-0.5">
             {currentCard.kind === 'chunk' &&
               (revealStep === 0 ? (
                 <div className="grid grid-cols-2 gap-2.5">
                   <button
                     type="button"
-                    onClick={() => setRevealStep(1)}
+                    onClick={() => {
+                      playTapTick(settings.soundEnabled);
+                      setRevealStep(1);
+                    }}
                     className="editorial-surface flex min-h-12 items-center justify-center rounded-xl px-3 py-2.5 text-xs font-medium text-[var(--text-primary)] transition hover:border-[var(--accent-border)] active:scale-[0.97] sm:text-sm"
                   >
-                    Hint (Plain English)
+                    Hint
                   </button>
                   <button
                     type="button"
@@ -995,7 +1361,7 @@ export function PlayView({
                     className="flex min-h-12 items-center justify-center gap-1.5 rounded-xl bg-[var(--accent)] px-3 py-2.5 text-xs font-semibold text-[var(--accent-contrast)] transition active:scale-[0.97] sm:text-sm"
                   >
                     <Check className="h-4 w-4" />
-                    <span>I know this</span>
+                    <span>Know it</span>
                   </button>
                 </div>
               ) : (
@@ -1005,7 +1371,7 @@ export function PlayView({
                     onClick={() => handleChunkPostReveal(true)}
                     className="editorial-surface flex min-h-12 items-center justify-center rounded-xl px-3 py-2.5 text-xs font-medium text-[var(--text-primary)] transition hover:border-[var(--danger)] active:scale-[0.97] sm:text-sm"
                   >
-                    Still learning
+                    Again
                   </button>
                   <button
                     type="button"
@@ -1017,43 +1383,35 @@ export function PlayView({
                 </div>
               ))}
 
-            {currentCard.kind === 'cloze' && clozeResult && (
-              <div className="flex items-center gap-2">
-                {clozeResult.option?.isCorrect && (
-                  <button
-                    type="button"
-                    disabled={clozeResult.guessedFlagged}
-                    onClick={handleFlagGuessed}
-                    className="editorial-surface min-h-12 rounded-xl px-3.5 py-2.5 text-xs font-medium text-[var(--text-muted)] transition hover:text-[var(--text-primary)] active:scale-[0.97] disabled:opacity-50"
-                  >
-                    {clozeResult.guessedFlagged ? 'Marked Hard' : 'I guessed'}
-                  </button>
-                )}
-                <button
-                  type="button"
-                  onClick={() =>
-                    updateQueuesAndAdvance(currentCard, Boolean(clozeResult.option?.isCorrect))
-                  }
-                  className="flex min-h-12 flex-1 items-center justify-center gap-2 rounded-xl bg-[var(--accent)] px-4 py-2.5 text-sm font-semibold text-[var(--accent-contrast)] transition active:scale-[0.97]"
-                >
-                  <span>Next</span>
-                  <ArrowRight className="h-4 w-4" />
-                </button>
-              </div>
-            )}
+            {currentCard.kind === 'cloze' &&
+              clozeResult &&
+              renderAutoAdvanceActionBar({
+                kind: 'cloze',
+                isCorrect: Boolean(clozeResult.option?.isCorrect),
+                guessedFlagged: clozeResult.guessedFlagged,
+                autoAdvanceActive: clozeResult.autoAdvanceActive,
+                card: currentCard,
+              })}
 
-            {currentCard.kind === 'synonym' && synonymResult && (
-              <button
-                type="button"
-                onClick={() =>
-                  updateQueuesAndAdvance(currentCard, Boolean(synonymResult.option?.isCorrect))
-                }
-                className="flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-[var(--accent)] px-4 py-2.5 text-sm font-semibold text-[var(--accent-contrast)] transition active:scale-[0.97]"
-              >
-                <span>Next</span>
-                <ArrowRight className="h-4 w-4" />
-              </button>
-            )}
+            {currentCard.kind === 'synonym' &&
+              synonymResult &&
+              renderAutoAdvanceActionBar({
+                kind: 'synonym',
+                isCorrect: Boolean(synonymResult.option?.isCorrect),
+                guessedFlagged: synonymResult.guessedFlagged,
+                autoAdvanceActive: synonymResult.autoAdvanceActive,
+                card: currentCard,
+              })}
+
+            {currentCard.kind === 'snap' &&
+              snapResult &&
+              renderAutoAdvanceActionBar({
+                kind: 'snap',
+                isCorrect: snapResult.isCorrect,
+                guessedFlagged: snapResult.guessedFlagged,
+                autoAdvanceActive: snapResult.autoAdvanceActive,
+                card: currentCard,
+              })}
           </div>
         </>
       )}

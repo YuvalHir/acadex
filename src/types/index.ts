@@ -1,6 +1,8 @@
 import type { Card as FSRSCard } from 'ts-fsrs';
 
-export type CardKind = 'chunk' | 'cloze' | 'synonym';
+export type CardKind = 'chunk' | 'cloze' | 'synonym' | 'snap';
+
+export type GameMode = 'mix' | 'read' | 'fill' | 'match' | 'snap';
 
 export type ConnectorCategoryId =
   | 'contrast'
@@ -50,7 +52,7 @@ export interface AcademicCardContent {
   l2Rephrase: string;
   /** Domain-accurate L1 (Hebrew by default) contextual translation */
   l1Translation: string;
-  /** Source label e.g. "Chill · Everyday", "NAWL · Physics", or "PDF Upload" */
+  /** Source label e.g. "Chill · Habits", "Physics", or "PDF Upload" */
   sourceTag?: string;
   /** Difficulty tier 1-10 for adaptive leveling */
   difficultyLevel?: number;
@@ -76,7 +78,7 @@ export interface CandidateCard extends AcademicCardContent {
   enriched: boolean;
   /** Score for i+1 quality */
   score: number;
-  /** Unknown NAWL/academic tokens detected in this sentence */
+  /** Unknown academic tokens detected in this sentence */
   detectedTokens: string[];
 }
 
@@ -90,6 +92,7 @@ export interface AcadexSettings {
   targetL1: string;
   dailyGoal: number;
   theme: ThemeMode;
+  soundEnabled: boolean;
 }
 
 export interface AdaptiveState {
@@ -109,6 +112,15 @@ export interface StarterPack {
   domain: string;
   sampleText: string;
   precomputedCards: AcademicCardContent[];
+}
+
+export interface MicroStory {
+  id: string;
+  title: string;
+  targetWords: string[];
+  minLevel: number;
+  maxLevel: number;
+  sentences: [string, string, string];
 }
 
 export interface ExportPayload {

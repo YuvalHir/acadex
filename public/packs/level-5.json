@@ -1,0 +1,110 @@
+[
+  {
+    "lemma": "abstract",
+    "level": 5,
+    "chillSentence": "Turning abstract ideas into sketches makes design reviews much faster.",
+    "sharpSentence": "Clean software interfaces abstract hardware details away from application code.",
+    "l2Rephrase": "existing as a concept or hiding low-level detail",
+    "synonymDistractors": ["physically heavy", "permanently broken"],
+    "l1Hebrew": "מופשט / להפשיט"
+  },
+  {
+    "lemma": "accelerate",
+    "level": 5,
+    "chillSentence": "Tailwinds help planes accelerate smoothly down shorter runways.",
+    "sharpSentence": "Warming ocean temperatures accelerate seasonal melting across polar shelves.",
+    "l2Rephrase": "speed up or happen faster",
+    "synonymDistractors": ["halt abruptly", "reverse direction"],
+    "l1Hebrew": "להאיץ"
+  },
+  {
+    "lemma": "adjacent",
+    "level": 5,
+    "chillSentence": "Our hotel room sat adjacent to a quiet courtyard garden.",
+    "sharpSentence": "Heat conducts rapidly between adjacent silicon layers on stacked dies.",
+    "l2Rephrase": "right next to or adjoining",
+    "synonymDistractors": ["miles apart", "hidden beneath"],
+    "l1Hebrew": "סמוך / צמוד ל..."
+  },
+  {
+    "lemma": "adverse",
+    "level": 5,
+    "chillSentence": "Flight crews train carefully for adverse winter landing conditions.",
+    "sharpSentence": "Prolonged sleep loss produces adverse effects on prefrontal reaction speed.",
+    "l2Rephrase": "harmful or unfavorable",
+    "synonymDistractors": ["remarkably helpful", "completely neutral"],
+    "l1Hebrew": "שלילי / מזיק"
+  },
+  {
+    "lemma": "aggregate",
+    "level": 5,
+    "chillSentence": "Weather apps aggregate forecasts from several regional radar stations.",
+    "sharpSentence": "The dashboard tracks aggregate throughput across forty distributed worker nodes.",
+    "l2Rephrase": "combine into a single total",
+    "synonymDistractors": ["delete randomly", "scatter widely"],
+    "l1Hebrew": "לצרף / מצרפי (כולל)"
+  },
+  {
+    "lemma": "amplify",
+    "level": 5,
+    "chillSentence": "Small wooden rooms naturally amplify warm acoustic guitar tones.",
+    "sharpSentence": "Positive feedback loops amplify small voltage fluctuations into oscillation.",
+    "l2Rephrase": "make stronger or louder",
+    "synonymDistractors": ["quietly mute", "shrink slightly"],
+    "l1Hebrew": "להגביר / להעצים"
+  },
+  {
+    "lemma": "analogy",
+    "level": 5,
+    "chillSentence": "Comparing traffic jams to plumbing is a helpful everyday analogy.",
+    "sharpSentence": "Scientists use fluid analogy to explain electrical resistance to beginners.",
+    "l2Rephrase": "comparison showing how two things are similar",
+    "synonymDistractors": ["strict contradiction", "exact duplicate"],
+    "l1Hebrew": "אנלוגיה / הקבלה"
+  },
+  {
+    "lemma": "assess",
+    "level": 5,
+    "chillSentence": "Quick quizzes help students assess what actually stuck from lecture.",
+    "sharpSentence": "Inspectors assess structural fatigue using ultrasonic pulse reflections.",
+    "l2Rephrase": "evaluate or measure quality carefully",
+    "synonymDistractors": ["guess wildly", "abandon early"],
+    "l1Hebrew": "להעריך / לאמוד"
+  },
+  {
+    "lemma": "coherent",
+    "level": 5,
+    "chillSentence": "Even tired speakers stay coherent when using short bullet notes.",
+    "sharpSentence": "Coherent laser beams stay tightly focused across kilometer-scale optical links.",
+    "l2Rephrase": "clear, logical, and unified",
+    "synonymDistractors": ["scattered and chaotic", "silent and empty"],
+    "l1Hebrew": "קוהרנטי / עקבי וברור"
+  },
+  {
+    "lemma": "comprise",
+    "level": 5,
+    "chillSentence": "Three short chapters comprise the entire beginner field guide.",
+    "sharpSentence": "Nitrogen and oxygen comprise nearly ninety-nine percent of dry air.",
+    "l2Rephrase": "consist of or make up the parts of",
+    "synonymDistractors": ["exclude completely", "destroy gradually"],
+    "l1Hebrew": "להכיל / להרכיב את"
+  },
+  {
+    "lemma": "constrain",
+    "level": 5,
+    "chillSentence": "Tight carry-on rules constrain how many shoes you pack.",
+    "sharpSentence": "Thermal dissipation limits constrain peak clock speeds in mobile processors.",
+    "l2Rephrase": "limit or restrict within boundaries",
+    "synonymDistractors": ["expand endlessly", "release freely"],
+    "l1Hebrew": "להגביל / לכבול"
+  },
+  {
+    "lemma": "converge",
+    "level": 5,
+    "chillSentence": "Three hiking paths converge right beside the wooden footbridge.",
+    "sharpSentence": "Well-tuned gradient methods converge smoothly toward the global minimum.",
+    "l2Rephrase": "come together toward one point",
+    "synonymDistractors": ["drift apart forever", "spin sideways"],
+    "l1Hebrew": "להתכנס / להיפגש בנקודה"
+  }
+]

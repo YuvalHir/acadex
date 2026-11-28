@@ -68,7 +68,6 @@ function TinderCalibrationCard({
       transition={{ type: 'spring', stiffness: 360, damping: 28 }}
       className="editorial-surface relative flex flex-1 cursor-grab flex-col justify-between rounded-2xl p-5 select-none active:cursor-grabbing sm:p-6"
     >
-      {/* Dynamic Swipe Badges */}
       <motion.div
         style={{ opacity: rightOpacity }}
         className="pointer-events-none absolute top-4 right-4 rounded-lg border border-[#10B981]/50 bg-[#10B981]/15 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-[var(--success)]"
@@ -93,7 +92,7 @@ function TinderCalibrationCard({
             e.stopPropagation();
             onSpeak();
           }}
-          aria-label="Listen to word and example"
+          aria-label="Listen"
           className={`rounded-lg border p-2 transition active:scale-[0.97] ${
             isSpeaking
               ? 'animate-pulse border-[var(--accent-border)] bg-[var(--accent-tint)] text-[var(--accent)]'
@@ -104,7 +103,7 @@ function TinderCalibrationCard({
         </button>
       </div>
 
-      <div className="my-auto space-y-3 py-4">
+      <div className="my-auto space-y-2.5 py-3">
         <div className="font-editorial text-3xl font-medium tracking-tight text-[var(--text-primary)] sm:text-4xl">
           {item.word}
         </div>
@@ -113,8 +112,11 @@ function TinderCalibrationCard({
         </p>
       </div>
 
-      <div className="border-t pt-3 text-xs text-[var(--text-muted)]" style={{ borderColor: 'var(--border-hairline)' }}>
-        Meaning: <span className="text-[var(--text-primary)]">{item.gloss}</span>
+      <div
+        className="border-t pt-3 text-xs text-[var(--text-muted)]"
+        style={{ borderColor: 'var(--border-hairline)' }}
+      >
+        <span className="text-[var(--text-primary)]">{item.gloss}</span>
       </div>
     </motion.div>
   );
@@ -203,32 +205,21 @@ export function OnboardingView({ onComplete }: OnboardingViewProps) {
             transition={{ type: 'spring', stiffness: 320, damping: 28 }}
             className="editorial-surface rounded-2xl p-6 sm:p-8"
           >
-            <div className="mb-2 text-[11px] font-medium uppercase tracking-widest text-[var(--accent)]">
-              30-Second Setup
-            </div>
             <h1 className="font-editorial text-2xl font-medium tracking-tight text-[var(--text-primary)] sm:text-3xl">
-              How do you want to start today?
+              Pick your starting pace
             </h1>
-            <p className="mt-2 text-sm leading-relaxed text-[var(--text-muted)]">
-              Pick your starting pace, swipe through 10 quick calibration cards, and jump straight
-              into an endless adaptive flow.
-            </p>
 
-            <div className="mt-6 space-y-2.5">
+            <div className="mt-5 space-y-2.5">
               <button
                 type="button"
                 onClick={() => handleVibePick('chill')}
                 className="editorial-inset flex w-full items-center justify-between rounded-xl p-4 text-left transition hover:border-[var(--accent-border)] active:scale-[0.98]"
               >
-                <div className="flex items-start gap-3">
-                  <Sparkles className="mt-0.5 h-4 w-4 shrink-0 text-[var(--accent)]" />
+                <div className="flex items-center gap-3">
+                  <Sparkles className="h-4 w-4 shrink-0 text-[var(--accent)]" />
                   <div>
-                    <div className="text-sm font-medium text-[var(--text-primary)]">
-                      Chill — Everyday Fluency
-                    </div>
-                    <div className="mt-0.5 text-xs text-[var(--text-muted)]">
-                      Short, witty everyday sentences · NGSL Bands 2–3
-                    </div>
+                    <div className="text-sm font-medium text-[var(--text-primary)]">Chill</div>
+                    <div className="text-xs text-[var(--text-muted)]">Everyday fluency</div>
                   </div>
                 </div>
                 <ArrowRight className="h-4 w-4 shrink-0 text-[var(--text-muted)]" />
@@ -239,15 +230,11 @@ export function OnboardingView({ onComplete }: OnboardingViewProps) {
                 onClick={() => handleVibePick('sharp')}
                 className="editorial-inset flex w-full items-center justify-between rounded-xl p-4 text-left transition hover:border-[var(--accent-border)] active:scale-[0.98]"
               >
-                <div className="flex items-start gap-3">
-                  <BookOpen className="mt-0.5 h-4 w-4 shrink-0 text-[var(--accent)]" />
+                <div className="flex items-center gap-3">
+                  <BookOpen className="h-4 w-4 shrink-0 text-[var(--accent)]" />
                   <div>
-                    <div className="text-sm font-medium text-[var(--text-primary)]">
-                      Sharp — Academic Reading
-                    </div>
-                    <div className="mt-0.5 text-xs text-[var(--text-muted)]">
-                      NAWL vocabulary, Logic-Cloze &amp; science prose
-                    </div>
+                    <div className="text-sm font-medium text-[var(--text-primary)]">Sharp</div>
+                    <div className="text-xs text-[var(--text-muted)]">Academic &amp; tech</div>
                   </div>
                 </div>
                 <ArrowRight className="h-4 w-4 shrink-0 text-[var(--text-muted)]" />
@@ -258,15 +245,11 @@ export function OnboardingView({ onComplete }: OnboardingViewProps) {
                 onClick={() => handleVibePick('upload')}
                 className="editorial-inset flex w-full items-center justify-between rounded-xl p-4 text-left transition hover:border-[var(--accent-border)] active:scale-[0.98]"
               >
-                <div className="flex items-start gap-3">
-                  <Upload className="mt-0.5 h-4 w-4 shrink-0 text-[var(--text-muted)]" />
+                <div className="flex items-center gap-3">
+                  <Upload className="h-4 w-4 shrink-0 text-[var(--text-muted)]" />
                   <div>
-                    <div className="text-sm font-medium text-[var(--text-primary)]">
-                      Upload My Own Material
-                    </div>
-                    <div className="mt-0.5 text-xs text-[var(--text-muted)]">
-                      Jump straight to PDF upload or paste an article
-                    </div>
+                    <div className="text-sm font-medium text-[var(--text-primary)]">My Material</div>
+                    <div className="text-xs text-[var(--text-muted)]">Upload PDF or text</div>
                   </div>
                 </div>
                 <ArrowRight className="h-4 w-4 shrink-0 text-[var(--text-muted)]" />
@@ -282,38 +265,26 @@ export function OnboardingView({ onComplete }: OnboardingViewProps) {
             transition={{ type: 'spring', stiffness: 320, damping: 28 }}
             className="flex min-h-[calc(100dvh-7rem)] flex-col justify-between gap-3"
           >
-            {/* Live Level Meter + Visual Cue */}
-            <div className="space-y-2.5">
+            <div className="space-y-2">
               <div className="editorial-surface flex items-center justify-between rounded-xl px-4 py-2.5">
-                <div>
-                  <div className="text-[10px] font-medium uppercase tracking-widest text-[var(--text-muted)]">
-                    Estimated Level
-                  </div>
-                  <motion.div
-                    key={`${liveLevel}-${cefr}`}
-                    initial={{ scale: 1.08, opacity: 0.7 }}
-                    animate={{ scale: 1, opacity: 1 }}
-                    transition={{ type: 'spring', stiffness: 400, damping: 22 }}
-                    className="font-mono-tabular flex items-baseline gap-2"
-                  >
-                    <span className="text-lg font-semibold text-[var(--accent)]">
-                      Lv {liveLevel.toFixed(1)}
-                    </span>
-                    <span className="text-xs font-medium text-[var(--text-primary)]">{cefr}</span>
-                  </motion.div>
-                </div>
+                <motion.div
+                  key={`${liveLevel}-${cefr}`}
+                  initial={{ scale: 1.08, opacity: 0.7 }}
+                  animate={{ scale: 1, opacity: 1 }}
+                  transition={{ type: 'spring', stiffness: 400, damping: 22 }}
+                  className="font-mono-tabular flex items-baseline gap-2"
+                >
+                  <span className="text-base font-semibold text-[var(--accent)]">
+                    Lv {liveLevel.toFixed(1)}
+                  </span>
+                  <span className="text-xs font-medium text-[var(--text-primary)]">{cefr}</span>
+                </motion.div>
 
-                <div className="text-right">
-                  <div className="text-[10px] font-medium uppercase tracking-widest text-[var(--text-muted)]">
-                    Calibration
-                  </div>
-                  <div className="font-mono-tabular text-sm font-medium text-[var(--text-primary)]">
-                    {stepIndex + 1} / {CALIBRATION_STEP_COUNT}
-                  </div>
+                <div className="font-mono-tabular text-xs font-medium text-[var(--text-muted)]">
+                  {stepIndex + 1} / {CALIBRATION_STEP_COUNT}
                 </div>
               </div>
 
-              {/* 10-step progress hairline */}
               <div className="grid grid-cols-10 gap-1">
                 {Array.from({ length: CALIBRATION_STEP_COUNT }).map((_, i) => (
                   <div
@@ -332,7 +303,6 @@ export function OnboardingView({ onComplete }: OnboardingViewProps) {
               </div>
             </div>
 
-            {/* Tinder Swipeable Card */}
             <div className="relative flex flex-1 flex-col">
               <AnimatePresence mode="wait">
                 {currentItem && (
@@ -347,7 +317,6 @@ export function OnboardingView({ onComplete }: OnboardingViewProps) {
               </AnimatePresence>
             </div>
 
-            {/* Accessible Bottom Buttons */}
             <div className="grid shrink-0 grid-cols-2 gap-3 pt-1">
               <button
                 type="button"

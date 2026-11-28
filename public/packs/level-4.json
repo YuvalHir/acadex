@@ -1,0 +1,110 @@
+[
+  {
+    "lemma": "abrupt",
+    "level": 4,
+    "chillSentence": "An abrupt change in weather sent everyone running back inside.",
+    "sharpSentence": "The sensor recorded an abrupt drop in pressure before valve failure.",
+    "l2Rephrase": "sudden and unexpected",
+    "synonymDistractors": ["slow and steady", "carefully planned"],
+    "l1Hebrew": "פתאומי / חד"
+  },
+  {
+    "lemma": "advocate",
+    "level": 4,
+    "chillSentence": "Local cyclists advocate for wider bike lanes along busy streets.",
+    "sharpSentence": "Public health researchers advocate early screening for metabolic risk factors.",
+    "l2Rephrase": "publicly support or recommend",
+    "synonymDistractors": ["quietly avoid", "strictly forbid"],
+    "l1Hebrew": "לתמוך / לקדם"
+  },
+  {
+    "lemma": "agile",
+    "level": 4,
+    "chillSentence": "Small startup teams stay agile by shipping weekly improvements.",
+    "sharpSentence": "An agile control algorithm adapts rapidly when payload mass shifts.",
+    "l2Rephrase": "able to move or adapt quickly",
+    "synonymDistractors": ["heavy and rigid", "slow to respond"],
+    "l1Hebrew": "זריז / גמיש"
+  },
+  {
+    "lemma": "assert",
+    "level": 4,
+    "chillSentence": "She had to assert her boundary politely during the late meeting.",
+    "sharpSentence": "The authors assert that noise floor limits current detector sensitivity.",
+    "l2Rephrase": "state clearly and confidently",
+    "synonymDistractors": ["whisper nervously", "forget entirely"],
+    "l1Hebrew": "לטעון בתוקף / לקבוע"
+  },
+  {
+    "lemma": "blend",
+    "level": 4,
+    "chillSentence": "Good playlists blend upbeat classics with calm acoustic tracks.",
+    "sharpSentence": "Composite engineers blend carbon fibers with epoxy resin for stiffness.",
+    "l2Rephrase": "mix smoothly together",
+    "synonymDistractors": ["separate into halves", "discard completely"],
+    "l1Hebrew": "לשלב / למזג"
+  },
+  {
+    "lemma": "capable",
+    "level": 4,
+    "chillSentence": "Even compact mirrorless cameras are capable of crisp night photos.",
+    "sharpSentence": "Modern GPUs are capable of executing trillions of matrix operations.",
+    "l2Rephrase": "having the ability to do something",
+    "synonymDistractors": ["completely unable", "barely visible"],
+    "l1Hebrew": "מסוגל / בעל יכולת"
+  },
+  {
+    "lemma": "cease",
+    "level": 4,
+    "chillSentence": "Street traffic tends to cease almost completely after midnight.",
+    "sharpSentence": "Catalytic reactions cease once surface sites become saturated with sulfur.",
+    "l2Rephrase": "stop happening or come to an end",
+    "synonymDistractors": ["double in speed", "begin unexpectedly"],
+    "l1Hebrew": "לחדול / להיפסק"
+  },
+  {
+    "lemma": "compel",
+    "level": 4,
+    "chillSentence": "Sudden rainstorms often compel outdoor concerts to move indoors.",
+    "sharpSentence": "Energy constraints compel chip architects to minimize off-die memory transfers.",
+    "l2Rephrase": "force or leave no choice",
+    "synonymDistractors": ["gently entertain", "delay indefinitely"],
+    "l1Hebrew": "לאלץ / לחייב"
+  },
+  {
+    "lemma": "convey",
+    "level": 4,
+    "chillSentence": "Short voice notes often convey tone better than hurried texts.",
+    "sharpSentence": "Error bars convey measurement uncertainty across repeated experimental trials.",
+    "l2Rephrase": "communicate or carry across",
+    "synonymDistractors": ["conceal from sight", "compress tightly"],
+    "l1Hebrew": "להעביר (מסר / משמעות)"
+  },
+  {
+    "lemma": "decline",
+    "level": 4,
+    "chillSentence": "Magazine print sales continue to decline as readers shift online.",
+    "sharpSentence": "Battery capacity begins to decline noticeably after five hundred cycles.",
+    "l2Rephrase": "gradually decrease or turn down",
+    "synonymDistractors": ["climb sharply", "stay frozen"],
+    "l1Hebrew": "לרדת / לפחות"
+  },
+  {
+    "lemma": "detect",
+    "level": 4,
+    "chillSentence": "Trained baristas can detect burnt beans just by their aroma.",
+    "sharpSentence": "Acoustic arrays detect hairline cracks inside concrete bridge girders.",
+    "l2Rephrase": "notice or discover something subtle",
+    "synonymDistractors": ["ignore intentionally", "manufacture locally"],
+    "l1Hebrew": "לזהות / לאתר"
+  },
+  {
+    "lemma": "endorse",
+    "level": 4,
+    "chillSentence": "Experienced travelers rarely endorse overpacking for weeklong trips.",
+    "sharpSentence": "Clinical guidelines endorse low-dose therapy before escalating surgical intervention.",
+    "l2Rephrase": "officially approve or recommend",
+    "synonymDistractors": ["strongly oppose", "quietly cancel"],
+    "l1Hebrew": "לתמוך / לאשר"
+  }
+]

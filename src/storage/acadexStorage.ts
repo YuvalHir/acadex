@@ -17,6 +17,7 @@ export const DEFAULT_SETTINGS: AcadexSettings = {
   targetL1: 'Hebrew',
   dailyGoal: 10,
   theme: 'auto',
+  soundEnabled: true,
 };
 
 export const DEFAULT_ADAPTIVE_STATE: AdaptiveState = {

@@ -2,6 +2,7 @@ import type {
   AcademicCardContent,
   AcadexSettings,
   CandidateCard,
+  MicroStory,
   PlayMood,
 } from '../types';
 
@@ -245,6 +246,46 @@ Return strictly a JSON array of 10 objects, alternating "kind": "chunk" and "kin
           : undefined,
       };
     });
+}
+
+/**
+ * Optionally generates a custom 3-sentence micro-story weaving in words the user
+ * just practiced during their 10-card Sprint.
+ */
+export async function generateSprintStoryWithLLM(params: {
+  practicedWords: string[];
+  userLevel: number;
+  settings: AcadexSettings;
+}): Promise<MicroStory | null> {
+  const { practicedWords, userLevel, settings } = params;
+  if (!settings.apiKey.trim() || practicedWords.length === 0) return null;
+
+  const words = [...new Set(practicedWords)].slice(0, 3);
+  const prompt = `Write a cohesive, engaging 3-sentence micro-story (total ~45-60 words) at difficulty level ${userLevel}/10 that naturally uses ALL of these English words verbatim: ${words.join(', ')}.
+Return strictly valid JSON: {"title": "2-3 word title", "sentences": ["Sentence 1.", "Sentence 2.", "Sentence 3."]}`;
+
+  const raw =
+    settings.provider === 'gemini'
+      ? await callGemini(prompt, settings)
+      : await callOpenAICompatible(prompt, settings);
+
+  const parsed = parseJsonPayload(raw) as { title?: string; sentences?: string[] };
+  if (!parsed || !Array.isArray(parsed.sentences) || parsed.sentences.length < 3) {
+    return null;
+  }
+
+  return {
+    id: `ai-story-${Date.now().toString(36)}`,
+    title: (parsed.title || 'Sprint Story').trim(),
+    targetWords: words,
+    minLevel: Math.max(1, userLevel - 1),
+    maxLevel: Math.min(10, userLevel + 1),
+    sentences: [
+      String(parsed.sentences[0]).trim(),
+      String(parsed.sentences[1]).trim(),
+      String(parsed.sentences[2]).trim(),
+    ],
+  };
 }
 
 export async function testLLMConnection(

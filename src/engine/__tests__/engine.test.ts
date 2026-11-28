@@ -1,18 +1,26 @@
 import { describe, expect, it } from 'vitest';
 import { Rating } from 'ts-fsrs';
 import connectorsData from '../../data/connectors.json';
+import { pickSprintMicroStory } from '../../data/microStories';
 import { SENTENCE_BANK } from '../../data/sentenceBank';
 import { STARTER_PACKS } from '../../data/starterPacks';
 import {
   CALIBRATION_STAIRCASE,
   adjustLevelOnAnswer,
+  clearPackCacheForTesting,
   computeCalibratedLevel,
   generateInfiniteLexiconCard,
   getCefrBand,
+  loadLevelPack,
   pickNextCalibrationItem,
   selectNextPlayableCard,
   stepCalibrationLevel,
 } from '../adaptiveEngine';
+import {
+  buildChunkSnapPuzzle,
+  isChunkSnapCorrect,
+  splitIntoFourChunks,
+} from '../chunkSnap';
 import { generateClozeCandidate } from '../clozeGenerator';
 import { extractLocalCandidates } from '../extractor';
 import { initAcadexCard, isCardDue, previewCardIntervals, scheduleAcadexCard } from '../fsrsService';
@@ -20,7 +28,7 @@ import { classifyToken, normalizeLemma } from '../lexicon';
 import { cleanAcademicText, splitIntoSentences } from '../textCleaner';
 import type { AdaptiveState } from '../../types';
 
-describe('Acadex Core SLA, Adaptive & Endless Flow Engine', () => {
+describe('Acadex Core SLA, Adaptive & Phase 5 Mechanics', () => {
   it('loads 78 academic connectors across 6 logical categories', () => {
     expect(connectorsData.connectors.length).toBeGreaterThanOrEqual(70);
     expect(Object.keys(connectorsData.categories)).toHaveLength(6);
@@ -174,7 +182,79 @@ Supercalifragilistic xanthophyll stoichiometry exacerbates hyperosmotic depolari
     expect(down.nextState.userLevel).toBe(5.0);
   });
 
-  it('re-queues missed cards intra-session and falls back infinitely to NGSL/NAWL', () => {
+  it('splits short and long sentences deterministically into 4 chunks for Chunk Snap', () => {
+    const shortSentence = 'A short walk restores afternoon focus quickly.';
+    const longSentence =
+      'Once wind speed crosses a critical threshold, quiet laminar flow breaks into turbulent eddies.';
+
+    for (const s of [shortSentence, longSentence]) {
+      const chunks = splitIntoFourChunks(s);
+      expect(chunks).toHaveLength(4);
+      expect(chunks.join(' ')).toBe(s);
+
+      const puzzle = buildChunkSnapPuzzle(s);
+      expect(puzzle.shuffledOptions).toHaveLength(4);
+      // Shuffled order must differ from identity [0,1,2,3]
+      expect(puzzle.shuffledOptions.map((o) => o.id)).not.toEqual([0, 1, 2, 3]);
+      expect(isChunkSnapCorrect([0, 1, 2, 3], puzzle.orderedChunks)).toBe(true);
+      expect(isChunkSnapCorrect([3, 2, 1, 0], puzzle.orderedChunks)).toBe(false);
+    }
+  });
+
+  it('filters cleanly across mid-session GameModes (Mix, Read, Fill, Match, Snap) and loads packs safely', async () => {
+    clearPackCacheForTesting();
+    const packFallback = await loadLevelPack(9);
+    expect(Array.isArray(packFallback)).toBe(true);
+
+    const readPick = selectNextPlayableCard({
+      cards: [],
+      knownWords: new Set(),
+      mood: 'sharp',
+      gameMode: 'read',
+      userLevel: 6,
+    });
+    expect(readPick.card?.kind).toBe('chunk');
+
+    const fillPick = selectNextPlayableCard({
+      cards: [],
+      knownWords: new Set(),
+      mood: 'sharp',
+      gameMode: 'fill',
+      userLevel: 6,
+    });
+    expect(fillPick.card?.kind).toBe('cloze');
+
+    const matchPick = selectNextPlayableCard({
+      cards: [],
+      knownWords: new Set(),
+      mood: 'sharp',
+      gameMode: 'match',
+      userLevel: 6,
+    });
+    expect(matchPick.card?.kind).toBe('synonym');
+
+    const snapPick = selectNextPlayableCard({
+      cards: [],
+      knownWords: new Set(),
+      mood: 'chill',
+      gameMode: 'snap',
+      userLevel: 3,
+    });
+    expect(snapPick.card?.kind).toBe('snap');
+
+    // Mix rotates chunk -> cloze -> synonym -> snap -> chunk
+    const mixAfterMatch = selectNextPlayableCard({
+      cards: [],
+      knownWords: new Set(),
+      mood: 'chill',
+      gameMode: 'mix',
+      userLevel: 3,
+      lastKind: 'synonym',
+    });
+    expect(mixAfterMatch.card?.kind).toBe('snap');
+  });
+
+  it('re-queues missed cards intra-session, picks Sprint micro-stories, and falls back infinitely', () => {
     const missedCard = SENTENCE_BANK[0];
     const retryPick = selectNextPlayableCard({
       cards: [],
@@ -184,13 +264,16 @@ Supercalifragilistic xanthophyll stoichiometry exacerbates hyperosmotic depolari
       ],
       knownWords: new Set(),
       mood: 'chill',
-      track: 'mix',
+      gameMode: 'mix',
       userLevel: 3,
     });
     expect(retryPick.isRetry).toBe(true);
     expect(retryPick.card?.id).toBe(missedCard.id);
 
-    // Exhaust all hand-crafted + starter pack cards and confirm infinite NGSL/NAWL fallback
+    const story = pickSprintMicroStory(['empirical', 'parameter'], 6);
+    expect(story.sentences).toHaveLength(3);
+    expect(story.targetWords).toContain('empirical');
+
     const futureDue = new Date(Date.now() + 86400000 * 30);
     const allBuiltIn = [...SENTENCE_BANK, ...STARTER_PACKS.flatMap((p) => p.precomputedCards)];
     const exhaustedDeck = allBuiltIn.map((c) => ({
@@ -201,7 +284,7 @@ Supercalifragilistic xanthophyll stoichiometry exacerbates hyperosmotic depolari
       cards: exhaustedDeck,
       knownWords: new Set(),
       mood: 'sharp',
-      track: 'nawl',
+      gameMode: 'read',
       userLevel: 6.5,
     });
     expect(infinitePick.card).not.toBeNull();

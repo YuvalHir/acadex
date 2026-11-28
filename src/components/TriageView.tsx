@@ -58,65 +58,56 @@ function SwipeableTriageCard({
       animate={{ opacity: 1, scale: 1, y: 0 }}
       exit={{ opacity: 0, scale: 0.94, transition: { duration: 0.16 } }}
       transition={{ type: 'spring', stiffness: 360, damping: 28 }}
-      className="editorial-surface relative flex flex-1 cursor-grab flex-col justify-between rounded-2xl p-6 select-none active:cursor-grabbing sm:p-7"
+      className="editorial-surface relative flex flex-1 cursor-grab flex-col justify-between rounded-2xl p-5 select-none active:cursor-grabbing sm:p-6"
     >
       <motion.div
         style={{ opacity: knowOpacity }}
-        className="pointer-events-none absolute top-5 right-5 rounded-lg border border-[var(--accent-border)] bg-[var(--accent-tint)] px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-[var(--accent)]"
+        className="pointer-events-none absolute top-4 right-4 rounded-lg border border-[var(--accent-border)] bg-[var(--accent-tint)] px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-[var(--accent)]"
       >
-        Already Know
+        Know it
       </motion.div>
 
       <motion.div
         style={{ opacity: addOpacity }}
-        className="pointer-events-none absolute top-5 left-5 rounded-lg border border-[var(--success)]/50 bg-[#10B981]/10 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-[var(--success)]"
+        className="pointer-events-none absolute top-4 left-4 rounded-lg border border-[var(--success)]/50 bg-[#10B981]/10 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-[var(--success)]"
       >
-        Add to Deck
+        Keep
       </motion.div>
 
-      <div className="space-y-4">
+      <div className="space-y-3.5">
         <div className="flex items-center justify-between gap-2 text-[11px] font-medium uppercase tracking-widest">
           <span className="text-[var(--accent)]">
-            {candidate.kind === 'cloze' ? 'Logic-Cloze' : 'i+1 Chunk'}
+            {candidate.kind === 'cloze' ? 'Fill' : 'Read'}
           </span>
-          <span className="font-mono-tabular text-[var(--text-muted)]">
-            {candidate.enriched ? 'Ready' : 'Local Preview'}
-          </span>
-        </div>
-
-        <div>
-          <div className="text-[11px] uppercase tracking-wider text-[var(--text-muted)]">
-            Target
-          </div>
-          <div className="mt-0.5 text-lg font-medium tracking-tight text-[var(--accent)]">
+          <span className="text-sm font-medium normal-case tracking-tight text-[var(--accent)]">
             {candidate.targetChunk}
-          </div>
+          </span>
         </div>
 
-        <p className="font-editorial text-[19px] leading-[1.6] text-[var(--text-primary)]">
+        <p className="font-editorial text-[19px] leading-[1.55] text-[var(--text-primary)]">
           {candidate.kind === 'cloze' && candidate.clozeSentence
             ? candidate.clozeSentence
             : candidate.sentence}
         </p>
 
-        <div className="editorial-inset space-y-2 rounded-xl p-4 text-sm">
+        <div className="editorial-inset space-y-1.5 rounded-xl p-3.5 text-sm">
           {candidate.clozeCategory && (
-            <div className="text-[11px] font-semibold uppercase tracking-wider text-[var(--accent)]">
-              {CONNECTOR_CATEGORIES[candidate.clozeCategory].label}
+            <div className="text-[10px] font-semibold uppercase tracking-wider text-[var(--accent)]">
+              {CONNECTOR_CATEGORIES[candidate.clozeCategory].shortLabel}
             </div>
           )}
-          <p className="leading-relaxed text-[var(--text-muted)]">{candidate.l2Rephrase}</p>
-          <p dir="rtl" className="text-right font-medium text-[var(--success)]">
+          <p className="text-xs leading-relaxed text-[var(--text-muted)]">{candidate.l2Rephrase}</p>
+          <p dir="rtl" className="text-right text-sm font-medium text-[var(--success)]">
             {candidate.l1Translation}
           </p>
         </div>
       </div>
 
       <div
-        className="mt-5 flex items-center justify-between border-t pt-3 text-[11px] text-[var(--text-muted)]"
+        className="mt-4 flex items-center justify-between border-t pt-3 text-[11px] text-[var(--text-muted)]"
         style={{ borderColor: 'var(--border-hairline)' }}
       >
-        <span>← Swipe: Known</span>
+        <span>← Know it</span>
         <button
           type="button"
           onClick={onSkip}
@@ -124,7 +115,7 @@ function SwipeableTriageCard({
         >
           Skip
         </button>
-        <span>Swipe: Add →</span>
+        <span>Keep →</span>
       </div>
     </motion.article>
   );
@@ -172,25 +163,22 @@ export function TriageView({
           <CheckCheck className="h-5 w-5" />
         </div>
         <h2 className="text-lg font-medium tracking-tight text-[var(--text-primary)]">
-          Material Ready
+          Cards Ready
         </h2>
-        <p className="mt-1.5 text-sm text-[var(--text-muted)]">
-          Added cards are queued under &ldquo;My Material&rdquo; in Play.
-        </p>
         <div className="mt-5 flex flex-wrap justify-center gap-2.5">
           <button
             type="button"
             onClick={onBackToIngest}
             className="editorial-inset rounded-xl px-4 py-2.5 text-sm font-medium text-[var(--text-primary)] active:scale-[0.97]"
           >
-            Back to Ingest
+            Upload More
           </button>
           <button
             type="button"
             onClick={onFinishToPlay}
             className="rounded-xl bg-[var(--accent)] px-5 py-2.5 text-sm font-semibold text-[var(--accent-contrast)] transition-transform active:scale-[0.97]"
           >
-            Play My Material
+            Start Playing
           </button>
         </div>
       </motion.div>
@@ -199,14 +187,14 @@ export function TriageView({
 
   return (
     <div className="flex min-h-[calc(100dvh-10rem)] flex-col justify-between gap-4">
-      <div className="space-y-2.5">
+      <div className="space-y-2">
         <div className="flex items-center justify-between">
           <div>
             <h1 className="text-base font-medium tracking-tight text-[var(--text-primary)]">
-              Filter Extracted Cards
+              Filter Cards
             </h1>
             <p className="font-mono-tabular text-xs text-[var(--text-muted)]">
-              {candidates.length} remaining
+              {candidates.length} left
             </p>
           </div>
           <div className="flex items-center gap-2">
@@ -222,22 +210,10 @@ export function TriageView({
               onClick={onFinishToPlay}
               className="rounded-xl bg-[var(--accent)] px-3 py-1.5 text-xs font-semibold text-[var(--accent-contrast)] active:scale-[0.97]"
             >
-              Play Now
+              Play
             </button>
           </div>
         </div>
-
-        {stats && (
-          <div className="editorial-surface font-mono-tabular flex flex-wrap items-center gap-2 rounded-xl px-3.5 py-2 text-[11px] text-[var(--text-muted)]">
-            <span className="text-[var(--accent)]">{stats.clozeCount} cloze</span>
-            <span>·</span>
-            <span className="text-[var(--text-primary)]">{stats.chunkCount} i+1</span>
-            <span>·</span>
-            <span>
-              {stats.filteredTooEasy} easy / {stats.filteredTooDense} dense filtered
-            </span>
-          </div>
-        )}
 
         {stats?.llmError && (
           <div className="flex items-start gap-2 rounded-xl border border-[var(--accent-border)] bg-[var(--accent-tint)] p-3 text-xs text-[var(--accent)]">
@@ -269,10 +245,7 @@ export function TriageView({
           className="editorial-surface flex min-h-13 items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-medium text-[var(--text-primary)] transition hover:border-[var(--accent-border)] active:scale-[0.97]"
         >
           <X className="h-4 w-4 text-[var(--accent)]" />
-          <span>Already Know</span>
-          <span className="font-mono-tabular hidden text-[11px] text-[var(--text-muted)] sm:inline">
-            Space
-          </span>
+          <span>Know it</span>
         </button>
 
         <button
@@ -281,8 +254,7 @@ export function TriageView({
           className="flex min-h-13 items-center justify-center gap-2 rounded-xl bg-[var(--accent)] px-4 py-3 text-sm font-semibold text-[var(--accent-contrast)] transition active:scale-[0.97]"
         >
           <Check className="h-4 w-4" />
-          <span>Add to Deck</span>
-          <span className="font-mono-tabular hidden text-[11px] opacity-75 sm:inline">Enter</span>
+          <span>Keep</span>
         </button>
       </div>
     </div>

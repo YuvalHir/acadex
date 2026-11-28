@@ -10,6 +10,8 @@ import {
   Search,
   Trash2,
   Upload,
+  Volume2,
+  VolumeX,
   Wifi,
   XCircle,
 } from 'lucide-react';
@@ -97,10 +99,10 @@ export function SettingsView({
       const parsed = parseImportPayload(content);
       onImportAll(parsed);
       setImportStatus(
-        `Imported ${parsed.cards.length} cards and ${parsed.knownWords.size} known words.`
+        `Imported ${parsed.cards.length} cards · ${parsed.knownWords.size} words`
       );
     } catch (err) {
-      setImportStatus(err instanceof Error ? err.message : 'Failed to import JSON.');
+      setImportStatus(err instanceof Error ? err.message : 'Import failed.');
     }
   };
 
@@ -125,24 +127,19 @@ export function SettingsView({
 
   return (
     <div className="space-y-4 pb-6">
-      {/* Appearance & Calibration */}
-      <section className="editorial-surface space-y-4 rounded-2xl p-5 sm:p-6">
+      {/* Theme, Sound & Level */}
+      <section className="editorial-surface space-y-3 rounded-2xl p-5">
         <div className="flex items-center justify-between gap-3">
-          <div>
-            <h1 className="text-lg font-medium tracking-tight text-[var(--text-primary)]">
-              Appearance &amp; Level
-            </h1>
-            <p className="mt-0.5 text-xs text-[var(--text-muted)]">
-              Paper &amp; Obsidian theme adapts to your system automatically.
-            </p>
-          </div>
+          <h1 className="text-base font-medium tracking-tight text-[var(--text-primary)]">
+            Preferences
+          </h1>
           <button
             type="button"
             onClick={onRecalibrate}
-            className="editorial-inset inline-flex items-center gap-1.5 rounded-xl px-3 py-2 text-xs font-medium text-[var(--text-primary)] transition hover:border-[var(--accent-border)] active:scale-[0.97]"
+            className="editorial-inset inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-medium text-[var(--text-primary)] transition hover:border-[var(--accent-border)] active:scale-[0.97]"
           >
             <RotateCcw className="h-3.5 w-3.5 text-[var(--accent)]" />
-            <span>Recalibrate (Lv {adaptive.userLevel.toFixed(1).replace(/\.0$/, '')})</span>
+            <span>Recalibrate · Lv {adaptive.userLevel.toFixed(1)}</span>
           </button>
         </div>
 
@@ -151,8 +148,8 @@ export function SettingsView({
             const active = settings.theme === mode;
             const labels: Record<ThemeMode, string> = {
               auto: 'Auto',
-              light: 'Light (Paper)',
-              dark: 'Dark (Obsidian)',
+              light: 'Paper',
+              dark: 'Obsidian',
             };
             return (
               <button
@@ -174,26 +171,39 @@ export function SettingsView({
             );
           })}
         </div>
+
+        <button
+          type="button"
+          onClick={() =>
+            onUpdateSettings({ ...settings, soundEnabled: !settings.soundEnabled })
+          }
+          className="editorial-inset flex w-full items-center justify-between rounded-xl px-3.5 py-2.5 text-xs font-medium text-[var(--text-primary)] transition active:scale-[0.98]"
+        >
+          <span className="flex items-center gap-2">
+            {settings.soundEnabled ? (
+              <Volume2 className="h-4 w-4 text-[var(--accent)]" />
+            ) : (
+              <VolumeX className="h-4 w-4 text-[var(--text-muted)]" />
+            )}
+            <span>Sound Effects</span>
+          </span>
+          <span className="font-mono-tabular text-[var(--accent)]">
+            {settings.soundEnabled ? 'On' : 'Off'}
+          </span>
+        </button>
       </section>
 
-      {/* BYOK AI Enrichment */}
-      <section className="editorial-surface space-y-4 rounded-2xl p-5 sm:p-6">
-        <div>
-          <h2 className="text-base font-medium tracking-tight text-[var(--text-primary)]">
-            BYOK AI Enrichment
-          </h2>
-          <p className="mt-1 text-xs leading-relaxed text-[var(--text-muted)]">
-            Keys stay strictly in browser{' '}
-            <code className="font-mono-tabular text-[var(--text-primary)]">localStorage</code> and
-            talk directly to your provider. Leave blank for 100% local Logic-Cloze mode.
-          </p>
-        </div>
+      {/* AI Key (BYOK) */}
+      <section className="editorial-surface space-y-3.5 rounded-2xl p-5">
+        <h2 className="text-base font-medium tracking-tight text-[var(--text-primary)]">
+          AI Provider (Optional)
+        </h2>
 
         <div className="grid grid-cols-2 gap-2">
           <button
             type="button"
             onClick={() => handleProviderChange('gemini')}
-            className="rounded-xl border px-3 py-2.5 text-xs font-medium transition active:scale-[0.97]"
+            className="rounded-xl border px-3 py-2 text-xs font-medium transition active:scale-[0.97]"
             style={
               settings.provider === 'gemini'
                 ? {
@@ -208,12 +218,12 @@ export function SettingsView({
                   }
             }
           >
-            Google Gemini REST
+            Gemini
           </button>
           <button
             type="button"
             onClick={() => handleProviderChange('openai_compatible')}
-            className="rounded-xl border px-3 py-2.5 text-xs font-medium transition active:scale-[0.97]"
+            className="rounded-xl border px-3 py-2 text-xs font-medium transition active:scale-[0.97]"
             style={
               settings.provider === 'openai_compatible'
                 ? {
@@ -228,16 +238,13 @@ export function SettingsView({
                   }
             }
           >
-            OpenAI-Compatible
+            OpenAI / Local
           </button>
         </div>
 
-        <div className="space-y-3">
+        <div className="space-y-2.5">
           {settings.provider === 'openai_compatible' && (
             <div>
-              <label className="mb-1 block text-xs font-medium text-[var(--text-muted)]">
-                Base URL
-              </label>
               <input
                 type="url"
                 value={settings.openaiBaseUrl}
@@ -245,9 +252,9 @@ export function SettingsView({
                   onUpdateSettings({ ...settings, openaiBaseUrl: e.target.value })
                 }
                 placeholder="https://api.groq.com/openai/v1"
-                className="editorial-inset font-mono-tabular w-full rounded-xl px-3.5 py-2.5 text-xs text-[var(--text-primary)] focus:border-[var(--accent-border)] focus:outline-none"
+                className="editorial-inset font-mono-tabular w-full rounded-xl px-3.5 py-2 text-xs text-[var(--text-primary)] focus:border-[var(--accent-border)] focus:outline-none"
               />
-              <div className="mt-2 flex flex-wrap gap-1.5">
+              <div className="mt-1.5 flex flex-wrap gap-1.5">
                 {[
                   { label: 'Groq', url: 'https://api.groq.com/openai/v1' },
                   { label: 'OpenRouter', url: 'https://openrouter.ai/api/v1' },
@@ -260,7 +267,7 @@ export function SettingsView({
                     onClick={() =>
                       onUpdateSettings({ ...settings, openaiBaseUrl: preset.url })
                     }
-                    className="editorial-inset rounded-lg px-2.5 py-1 text-[11px] text-[var(--text-muted)] transition hover:text-[var(--text-primary)]"
+                    className="editorial-inset rounded-lg px-2 py-1 text-[11px] text-[var(--text-muted)] transition hover:text-[var(--text-primary)]"
                   >
                     {preset.label}
                   </button>
@@ -269,76 +276,54 @@ export function SettingsView({
             </div>
           )}
 
-          <div>
-            <label className="mb-1 block text-xs font-medium text-[var(--text-muted)]">
-              API Key
-            </label>
-            <div className="relative">
-              <input
-                type={showKey ? 'text' : 'password'}
-                value={settings.apiKey}
-                onChange={(e) => onUpdateSettings({ ...settings, apiKey: e.target.value })}
-                placeholder={
-                  settings.provider === 'gemini' ? 'AIza...' : 'sk-... / gsk_...'
-                }
-                className="editorial-inset font-mono-tabular w-full rounded-xl py-2.5 pr-11 pl-3.5 text-xs text-[var(--text-primary)] focus:border-[var(--accent-border)] focus:outline-none"
-              />
-              <button
-                type="button"
-                onClick={() => setShowKey((v) => !v)}
-                aria-label="Toggle API key visibility"
-                className="absolute top-1/2 right-3 -translate-y-1/2 text-[var(--text-muted)] hover:text-[var(--text-primary)]"
-              >
-                {showKey ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
-              </button>
-            </div>
+          <div className="relative">
+            <input
+              type={showKey ? 'text' : 'password'}
+              value={settings.apiKey}
+              onChange={(e) => onUpdateSettings({ ...settings, apiKey: e.target.value })}
+              placeholder={settings.provider === 'gemini' ? 'API Key (AIza...)' : 'API Key'}
+              className="editorial-inset font-mono-tabular w-full rounded-xl py-2.5 pr-11 pl-3.5 text-xs text-[var(--text-primary)] focus:border-[var(--accent-border)] focus:outline-none"
+            />
+            <button
+              type="button"
+              onClick={() => setShowKey((v) => !v)}
+              aria-label="Toggle API key visibility"
+              className="absolute top-1/2 right-3 -translate-y-1/2 text-[var(--text-muted)] hover:text-[var(--text-primary)]"
+            >
+              {showKey ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
+            </button>
           </div>
 
-          <div className="grid gap-3 sm:grid-cols-2">
-            <div>
-              <label className="mb-1 block text-xs font-medium text-[var(--text-muted)]">
-                Model ID
-              </label>
-              <input
-                type="text"
-                value={settings.modelId}
-                onChange={(e) => onUpdateSettings({ ...settings, modelId: e.target.value })}
-                placeholder={
-                  settings.provider === 'gemini'
-                    ? 'gemini-2.5-flash'
-                    : 'llama-3.3-70b-versatile'
-                }
-                className="editorial-inset font-mono-tabular w-full rounded-xl px-3.5 py-2.5 text-xs text-[var(--text-primary)] focus:border-[var(--accent-border)] focus:outline-none"
-              />
-            </div>
-
-            <div>
-              <label className="mb-1 block text-xs font-medium text-[var(--text-muted)]">
-                Target L1 Language
-              </label>
-              <input
-                type="text"
-                value={settings.targetL1}
-                onChange={(e) => onUpdateSettings({ ...settings, targetL1: e.target.value })}
-                placeholder="Hebrew"
-                className="editorial-inset w-full rounded-xl px-3.5 py-2.5 text-xs text-[var(--text-primary)] focus:border-[var(--accent-border)] focus:outline-none"
-              />
-            </div>
+          <div className="grid gap-2.5 sm:grid-cols-2">
+            <input
+              type="text"
+              value={settings.modelId}
+              onChange={(e) => onUpdateSettings({ ...settings, modelId: e.target.value })}
+              placeholder="Model ID"
+              className="editorial-inset font-mono-tabular w-full rounded-xl px-3.5 py-2 text-xs text-[var(--text-primary)] focus:border-[var(--accent-border)] focus:outline-none"
+            />
+            <input
+              type="text"
+              value={settings.targetL1}
+              onChange={(e) => onUpdateSettings({ ...settings, targetL1: e.target.value })}
+              placeholder="Target language"
+              className="editorial-inset w-full rounded-xl px-3.5 py-2 text-xs text-[var(--text-primary)] focus:border-[var(--accent-border)] focus:outline-none"
+            />
           </div>
 
-          <div className="flex flex-wrap items-center gap-3 pt-1">
+          <div className="flex flex-wrap items-center gap-3">
             <button
               type="button"
               disabled={testing}
               onClick={handleTest}
-              className="inline-flex items-center gap-2 rounded-xl border border-[var(--accent-border)] bg-[var(--accent-tint)] px-4 py-2 text-xs font-medium text-[var(--accent)] transition active:scale-[0.97] disabled:opacity-50"
+              className="inline-flex items-center gap-2 rounded-xl border border-[var(--accent-border)] bg-[var(--accent-tint)] px-3.5 py-2 text-xs font-medium text-[var(--accent)] transition active:scale-[0.97] disabled:opacity-50"
             >
               {testing ? (
                 <Loader2 className="h-3.5 w-3.5 animate-spin" />
               ) : (
                 <Wifi className="h-3.5 w-3.5" />
               )}
-              <span>Test Connection</span>
+              <span>Test Key</span>
             </button>
 
             {testResult && (
@@ -358,15 +343,15 @@ export function SettingsView({
         </div>
       </section>
 
-      {/* Known Words Manager */}
-      <section className="editorial-surface space-y-3 rounded-2xl p-5 sm:p-6">
-        <div>
+      {/* Known Words */}
+      <section className="editorial-surface space-y-3 rounded-2xl p-5">
+        <div className="flex items-center justify-between">
           <h2 className="text-base font-medium tracking-tight text-[var(--text-primary)]">
-            Known Words Filter
+            Known Words
           </h2>
-          <p className="font-mono-tabular mt-0.5 text-xs text-[var(--text-muted)]">
-            {knownWords.size} lemmas marked known
-          </p>
+          <span className="font-mono-tabular text-xs text-[var(--text-muted)]">
+            {knownWords.size}
+          </span>
         </div>
 
         <div className="flex gap-2">
@@ -376,7 +361,7 @@ export function SettingsView({
               type="text"
               value={wordSearch}
               onChange={(e) => setWordSearch(e.target.value)}
-              placeholder="Search known words..."
+              placeholder="Search..."
               className="editorial-inset w-full rounded-xl py-2 pr-3 pl-8 text-xs text-[var(--text-primary)] placeholder:text-[var(--text-muted)]/60 focus:border-[var(--accent-border)] focus:outline-none"
             />
           </div>
@@ -387,8 +372,8 @@ export function SettingsView({
             onKeyDown={(e) => {
               if (e.key === 'Enter') addKnownWord();
             }}
-            placeholder="Add lemma..."
-            className="editorial-inset w-28 rounded-xl px-3 py-2 text-xs text-[var(--text-primary)] placeholder:text-[var(--text-muted)]/60 focus:border-[var(--accent-border)] focus:outline-none sm:w-32"
+            placeholder="Add word..."
+            className="editorial-inset w-28 rounded-xl px-3 py-2 text-xs text-[var(--text-primary)] placeholder:text-[var(--text-muted)]/60 focus:border-[var(--accent-border)] focus:outline-none"
           />
           <button
             type="button"
@@ -400,20 +385,16 @@ export function SettingsView({
           </button>
         </div>
 
-        <div className="flex max-h-40 flex-wrap gap-1.5 overflow-y-auto pt-1">
+        <div className="flex max-h-36 flex-wrap gap-1.5 overflow-y-auto pt-1">
           {filteredKnown.length === 0 ? (
-            <span className="text-xs text-[var(--text-muted)]">
-              {knownWords.size === 0
-                ? 'No known words yet. Calibrate or mark words during Ingest.'
-                : 'No matching words.'}
-            </span>
+            <span className="text-xs text-[var(--text-muted)]">None yet</span>
           ) : (
             filteredKnown.map((word) => (
               <button
                 key={word}
                 type="button"
                 onClick={() => removeKnownWord(word)}
-                title="Remove word"
+                title="Remove"
                 className="editorial-inset font-mono-tabular inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1 text-xs text-[var(--text-primary)] transition hover:border-[var(--danger)] hover:text-[var(--danger)]"
               >
                 <span>{word}</span>
@@ -425,16 +406,14 @@ export function SettingsView({
       </section>
 
       {/* Backup & Reset */}
-      <section className="editorial-surface space-y-3 rounded-2xl p-5 sm:p-6">
-        <div>
+      <section className="editorial-surface space-y-3 rounded-2xl p-5">
+        <div className="flex items-center justify-between">
           <h2 className="text-base font-medium tracking-tight text-[var(--text-primary)]">
-            Backup &amp; iOS Sync
+            Backup
           </h2>
-          <p className="mt-1 text-xs text-[var(--text-muted)]">
-            Export or restore your FSRS deck (
-            <span className="font-mono-tabular text-[var(--text-primary)]">{cards.length}</span>{' '}
-            cards) and known words as JSON to guard against iOS Safari 7-day storage eviction.
-          </p>
+          <span className="font-mono-tabular text-xs text-[var(--text-muted)]">
+            {cards.length} cards
+          </span>
         </div>
 
         <div className="grid grid-cols-2 gap-2.5">
@@ -470,7 +449,7 @@ export function SettingsView({
           </div>
         )}
 
-        <div className="pt-2">
+        <div className="pt-1">
           {!confirmReset ? (
             <button
               type="button"
@@ -478,13 +457,11 @@ export function SettingsView({
               className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--text-muted)] transition hover:text-[var(--danger)]"
             >
               <Trash2 className="h-3.5 w-3.5" />
-              <span>Reset all local data</span>
+              <span>Reset data</span>
             </button>
           ) : (
             <div className="flex items-center gap-2 rounded-xl border border-[#F43F5E]/35 bg-[#F43F5E]/10 p-3">
-              <span className="flex-1 text-xs text-[var(--text-primary)]">
-                Erase all cards, known words, and settings?
-              </span>
+              <span className="flex-1 text-xs text-[var(--text-primary)]">Reset all data?</span>
               <button
                 type="button"
                 onClick={() => {

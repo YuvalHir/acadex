@@ -10,7 +10,6 @@ import {
 } from 'lucide-react';
 import { STARTER_PACKS } from '../data/starterPacks';
 import type { ExtractionStats } from '../engine/extractor';
-import { getLexiconStats } from '../engine/lexicon';
 import type { AcadexSettings, CandidateCard, StarterPack } from '../types';
 import { TriageView } from './TriageView';
 
@@ -46,19 +45,17 @@ export function IngestView({
   onOpenSettings,
 }: IngestViewProps) {
   const [text, setText] = useState('');
-  const [sourceTag, setSourceTag] = useState('Pasted Article');
+  const [sourceTag, setSourceTag] = useState('');
   const [isReadingPdf, setIsReadingPdf] = useState(false);
   const [pdfStatus, setPdfStatus] = useState<string | null>(null);
   const [pdfError, setPdfError] = useState<string | null>(null);
-  const [showTriageSubView, setShowTriageSubView] = useState(false);
+  const [showFilterSubView, setShowFilterSubView] = useState(false);
   const pdfInputRef = useRef<HTMLInputElement | null>(null);
 
-  const lexiconStats = getLexiconStats();
   const hasApiKey = Boolean(settings.apiKey.trim());
   const wordCount = text.trim() ? text.trim().split(/\s+/).length : 0;
 
-  // Show embedded Triage whenever extraction yields candidates
-  if (showTriageSubView || triageQueue.length > 0) {
+  if (showFilterSubView || triageQueue.length > 0) {
     return (
       <TriageView
         candidates={triageQueue}
@@ -67,12 +64,12 @@ export function IngestView({
         onAddToDeck={onAddToDeck}
         onSkip={onSkipTriage}
         onFinishToPlay={() => {
-          setShowTriageSubView(false);
+          setShowFilterSubView(false);
           onClearTriage();
           onFinishToPlay();
         }}
         onBackToIngest={() => {
-          setShowTriageSubView(false);
+          setShowFilterSubView(false);
           onClearTriage();
         }}
       />
@@ -88,17 +85,15 @@ export function IngestView({
       const { extractTextFromPdf } = await import('../engine/pdfExtractor');
       const { text: extracted, pageCount } = await extractTextFromPdf(file);
       if (!extracted.trim()) {
-        setPdfError('No selectable text found in PDF (scanned image PDFs are not supported).');
+        setPdfError('No selectable text found.');
         return;
       }
       setText(extracted);
       setSourceTag(file.name.replace(/\.pdf$/i, ''));
       const words = extracted.trim().split(/\s+/).length;
-      setPdfStatus(
-        `Loaded ${pageCount} page${pageCount === 1 ? '' : 's'} (${words.toLocaleString()} words) locally.`
-      );
+      setPdfStatus(`${pageCount} pages · ${words.toLocaleString()} words`);
     } catch (err) {
-      setPdfError(err instanceof Error ? err.message : 'Failed to parse PDF file.');
+      setPdfError(err instanceof Error ? err.message : 'PDF error.');
     } finally {
       setIsReadingPdf(false);
       if (pdfInputRef.current) pdfInputRef.current.value = '';
@@ -107,29 +102,16 @@ export function IngestView({
 
   return (
     <div className="space-y-4 pb-6">
-      <section className="editorial-surface rounded-2xl p-5 sm:p-6">
-        <div className="flex flex-wrap items-start justify-between gap-3">
-          <div>
-            <h1 className="text-lg font-medium tracking-tight text-[var(--text-primary)]">
-              Ingest Academic Material
-            </h1>
-            <p className="mt-1 text-xs leading-relaxed text-[var(--text-muted)]">
-              Paste prose or upload a PDF. Client-side NGSL/NAWL filtering (
-              <span className="font-mono-tabular text-[var(--text-primary)]">
-                {lexiconStats.ngslEntries.toLocaleString()}
-              </span>{' '}
-              +{' '}
-              <span className="font-mono-tabular text-[var(--text-primary)]">
-                {lexiconStats.nawlEntries.toLocaleString()}
-              </span>{' '}
-              forms) isolates <span className="font-mono-tabular">i+1</span> sentences at 0ms.
-            </p>
-          </div>
+      <section className="editorial-surface rounded-2xl p-5">
+        <div className="flex items-center justify-between gap-2">
+          <h1 className="text-base font-medium tracking-tight text-[var(--text-primary)]">
+            Add Material
+          </h1>
 
           <button
             type="button"
             onClick={onOpenSettings}
-            className="inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition active:scale-[0.97]"
+            className="inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-[11px] font-medium transition active:scale-[0.97]"
             style={
               hasApiKey
                 ? {
@@ -144,18 +126,18 @@ export function IngestView({
                   }
             }
           >
-            {hasApiKey ? <Cpu className="h-3.5 w-3.5" /> : <KeyRound className="h-3.5 w-3.5" />}
-            <span>{hasApiKey ? `BYOK (${settings.provider})` : 'Local Logic-Cloze Only'}</span>
+            {hasApiKey ? <Cpu className="h-3 w-3" /> : <KeyRound className="h-3 w-3" />}
+            <span>{hasApiKey ? 'AI Ready' : 'Add AI Key'}</span>
           </button>
         </div>
 
-        <div className="mt-5 space-y-3">
+        <div className="mt-4 space-y-3">
           <div className="flex flex-wrap items-center gap-2">
             <input
               type="text"
               value={sourceTag}
               onChange={(e) => setSourceTag(e.target.value)}
-              placeholder="Source label (e.g., Propulsion Ch. 4)"
+              placeholder="Title (optional)"
               className="editorial-inset min-w-0 flex-1 rounded-xl px-3.5 py-2 text-xs text-[var(--text-primary)] placeholder:text-[var(--text-muted)]/60 focus:border-[var(--accent-border)] focus:outline-none"
             />
 
@@ -170,7 +152,7 @@ export function IngestView({
               ) : (
                 <FileUp className="h-3.5 w-3.5 text-[var(--accent)]" />
               )}
-              <span>{isReadingPdf ? 'Reading PDF...' : 'Upload PDF'}</span>
+              <span>{isReadingPdf ? 'Reading...' : 'Upload PDF'}</span>
             </button>
             <input
               ref={pdfInputRef}
@@ -196,13 +178,13 @@ export function IngestView({
           </div>
 
           {pdfStatus && (
-            <div className="font-mono-tabular rounded-xl border border-[#10B981]/30 bg-[#10B981]/10 px-3.5 py-2 text-xs text-[var(--success)]">
+            <div className="font-mono-tabular rounded-xl border border-[#10B981]/30 bg-[#10B981]/10 px-3 py-1.5 text-xs text-[var(--success)]">
               {pdfStatus}
             </div>
           )}
 
           {pdfError && (
-            <div className="rounded-xl border border-[#F43F5E]/30 bg-[#F43F5E]/10 px-3.5 py-2 text-xs text-[var(--danger)]">
+            <div className="rounded-xl border border-[#F43F5E]/30 bg-[#F43F5E]/10 px-3 py-1.5 text-xs text-[var(--danger)]">
               {pdfError}
             </div>
           )}
@@ -210,18 +192,19 @@ export function IngestView({
           <textarea
             value={text}
             onChange={(e) => setText(e.target.value)}
-            rows={8}
-            placeholder="Paste academic prose or upload a PDF above... LaTeX equations ($...$), citations [1, 2], and PDF hyphenations are cleaned automatically."
-            className="editorial-inset font-editorial w-full resize-y rounded-xl p-4 text-[17px] leading-[1.6] text-[var(--text-primary)] placeholder:font-sans placeholder:text-sm placeholder:text-[var(--text-muted)]/60 focus:border-[var(--accent-border)] focus:outline-none"
+            rows={7}
+            placeholder="Paste an article, paper, or upload a PDF..."
+            className="editorial-inset font-editorial w-full resize-y rounded-xl p-3.5 text-[17px] leading-[1.55] text-[var(--text-primary)] placeholder:font-sans placeholder:text-sm placeholder:text-[var(--text-muted)]/60 focus:border-[var(--accent-border)] focus:outline-none"
           />
 
-          <div className="font-mono-tabular flex items-center justify-between text-[11px] text-[var(--text-muted)]">
-            <span>{wordCount.toLocaleString()} words</span>
-            <span>{lexiconStats.connectors} connectors indexed</span>
-          </div>
+          {wordCount > 0 && (
+            <div className="font-mono-tabular text-right text-[11px] text-[var(--text-muted)]">
+              {wordCount.toLocaleString()} words
+            </div>
+          )}
 
           {errorMsg && (
-            <div className="rounded-xl border border-[#F43F5E]/30 bg-[#F43F5E]/10 px-3.5 py-2.5 text-xs text-[var(--danger)]">
+            <div className="rounded-xl border border-[#F43F5E]/30 bg-[#F43F5E]/10 px-3 py-2 text-xs text-[var(--danger)]">
               {errorMsg}
             </div>
           )}
@@ -230,39 +213,36 @@ export function IngestView({
             type="button"
             disabled={!text.trim() || isExtracting}
             onClick={() => {
-              setShowTriageSubView(true);
-              onExtractText(text, sourceTag.trim() || 'Pasted Text');
+              setShowFilterSubView(true);
+              onExtractText(text, sourceTag.trim() || 'Uploaded');
             }}
             className="flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-[var(--accent)] px-5 py-3 text-sm font-semibold text-[var(--accent-contrast)] transition hover:brightness-105 disabled:cursor-not-allowed disabled:opacity-40 active:scale-[0.97]"
           >
             {isExtracting ? (
               <>
                 <Loader2 className="h-4 w-4 animate-spin" />
-                <span>Extracting Candidates...</span>
+                <span>Extracting...</span>
               </>
             ) : (
               <>
                 <Wand2 className="h-4 w-4" />
-                <span>Extract Practice Cards</span>
+                <span>Create Cards</span>
               </>
             )}
           </button>
         </div>
       </section>
 
-      <section className="editorial-surface rounded-2xl p-5 sm:p-6">
-        <h2 className="text-sm font-medium tracking-tight text-[var(--text-primary)]">
-          Curated Domain Packs
+      <section className="editorial-surface rounded-2xl p-5">
+        <h2 className="mb-3 text-sm font-medium tracking-tight text-[var(--text-primary)]">
+          Starter Packs
         </h2>
-        <p className="mt-1 mb-4 text-xs text-[var(--text-muted)]">
-          Filter extra domain cards into My Material, or load sample prose into the extractor.
-        </p>
 
         <div className="grid gap-3 sm:grid-cols-3">
           {STARTER_PACKS.map((pack) => (
             <div
               key={pack.id}
-              className="editorial-inset flex flex-col justify-between rounded-xl p-4"
+              className="editorial-inset flex flex-col justify-between rounded-xl p-3.5"
             >
               <div>
                 <div className="font-mono-tabular text-[10px] font-medium uppercase tracking-widest text-[var(--accent)]">
@@ -271,22 +251,19 @@ export function IngestView({
                 <h3 className="mt-1 text-sm font-medium text-[var(--text-primary)]">
                   {pack.title}
                 </h3>
-                <p className="mt-1 text-xs leading-relaxed text-[var(--text-muted)]">
-                  {pack.subtitle}
-                </p>
               </div>
 
-              <div className="mt-4 flex flex-col gap-2">
+              <div className="mt-3 flex flex-col gap-1.5">
                 <button
                   type="button"
                   onClick={() => {
-                    setShowTriageSubView(true);
+                    setShowFilterSubView(true);
                     onLoadStarterPack(pack);
                   }}
                   className="inline-flex items-center justify-center gap-1.5 rounded-lg border border-[var(--accent-border)] bg-[var(--accent-tint)] px-3 py-2 text-xs font-medium text-[var(--accent)] transition active:scale-[0.97]"
                 >
                   <Zap className="h-3.5 w-3.5" />
-                  <span>Filter {pack.precomputedCards.length} Cards</span>
+                  <span>Add {pack.precomputedCards.length} Cards</span>
                 </button>
                 <button
                   type="button"
@@ -296,10 +273,10 @@ export function IngestView({
                     setPdfStatus(null);
                     setPdfError(null);
                   }}
-                  className="editorial-surface inline-flex items-center justify-center gap-1.5 rounded-lg px-3 py-2 text-xs font-medium text-[var(--text-muted)] transition hover:text-[var(--text-primary)] active:scale-[0.97]"
+                  className="editorial-surface inline-flex items-center justify-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-medium text-[var(--text-muted)] transition hover:text-[var(--text-primary)] active:scale-[0.97]"
                 >
                   <BookPlus className="h-3.5 w-3.5" />
-                  <span>Load Sample Prose</span>
+                  <span>Load Sample</span>
                 </button>
               </div>
             </div>

@@ -53,7 +53,6 @@ export function App() {
   const [isExtracting, setIsExtracting] = useState(false);
   const [extractError, setExtractError] = useState<string | null>(null);
 
-  // Sync Auto | Light | Dark theme with <html> class and iOS <meta name="theme-color">
   useEffect(() => {
     const media = window.matchMedia('(prefers-color-scheme: dark)');
 
@@ -170,6 +169,14 @@ export function App() {
     });
   }, []);
 
+  const handleToggleSound = useCallback(() => {
+    setSettings((prev) => {
+      const next = { ...prev, soundEnabled: !prev.soundEnabled };
+      saveSettings(next);
+      return next;
+    });
+  }, []);
+
   const handleExtractText = useCallback(
     async (rawText: string, sourceTag: string) => {
       setIsExtracting(true);
@@ -185,9 +192,7 @@ export function App() {
         );
 
         if (result.candidates.length === 0) {
-          setExtractError(
-            'No new i+1 sentences or academic connectors were detected. Try pasting a longer passage or checking your Known Words filter.'
-          );
+          setExtractError('No new cards detected. Try another passage.');
           return;
         }
 
@@ -336,7 +341,7 @@ export function App() {
     { id: 'play', label: 'Play', icon: Play },
     {
       id: 'ingest',
-      label: 'Ingest',
+      label: 'Upload',
       icon: FilePlus2,
       badge: triageQueue.length > 0 ? triageQueue.length : undefined,
     },
@@ -360,7 +365,7 @@ export function App() {
             : 'pt-safe mx-auto max-w-2xl px-4 pb-28'
         }
       >
-        <div className="mb-2.5 flex shrink-0 items-center justify-between pt-1">
+        <div className="mb-2 flex shrink-0 items-center justify-between pt-1">
           <div className="flex items-center gap-2">
             <div className="editorial-surface flex h-6 w-6 items-center justify-center rounded-md text-[11px] font-semibold text-[var(--text-primary)]">
               A<span className="text-[var(--accent)]">.</span>
@@ -370,7 +375,7 @@ export function App() {
             </span>
           </div>
           <span className="font-mono-tabular text-[11px] text-[var(--text-muted)]">
-            {cards.length} tracked
+            {cards.length} saved
           </span>
         </div>
 
@@ -388,6 +393,7 @@ export function App() {
                 dailySprintTarget={settings.dailyGoal}
                 levelShiftToast={levelShiftToast}
                 onChangeMood={handleChangeMood}
+                onToggleSound={handleToggleSound}
                 onRecordAnswer={handleRecordAnswer}
                 onGoToIngest={() => setActiveTab('ingest')}
               />
