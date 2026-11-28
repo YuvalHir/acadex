@@ -1,0 +1,125 @@
+{
+  "categories": {
+    "contrast": {
+      "id": "contrast",
+      "label": "Contrast & Opposition",
+      "shortLabel": "Contrast",
+      "explanation": "Signals an opposition, divergence, or sharp distinction between two ideas, conditions, or empirical findings."
+    },
+    "cause_effect": {
+      "id": "cause_effect",
+      "label": "Cause & Effect",
+      "shortLabel": "Cause / Effect",
+      "explanation": "Establishes a causal link, logical consequence, deduction, or physical mechanism from premise to outcome."
+    },
+    "addition": {
+      "id": "addition",
+      "label": "Addition & Parallelism",
+      "shortLabel": "Addition",
+      "explanation": "Introduces supporting evidence, a parallel mechanism, or an additional constraint that reinforces the claim."
+    },
+    "condition_assumption": {
+      "id": "condition_assumption",
+      "label": "Condition & Assumption",
+      "shortLabel": "Condition",
+      "explanation": "Specifies a boundary condition, prerequisite, hypothesis, or simplifying assumption under which a statement holds."
+    },
+    "concession": {
+      "id": "concession",
+      "label": "Concession & Qualification",
+      "shortLabel": "Concession",
+      "explanation": "Acknowledges a limitation, counter-factor, or exception while maintaining the validity of the main claim."
+    },
+    "clarification_emphasis": {
+      "id": "clarification_emphasis",
+      "label": "Clarification & Emphasis",
+      "shortLabel": "Clarification",
+      "explanation": "Narrows the scope, gives a concrete specification, or underscores a critical observation."
+    }
+  },
+  "connectors": [
+    { "phrase": "whereas", "category": "contrast", "he": "בעוד ש..." },
+    { "phrase": "conversely", "category": "contrast", "he": "להיפך / במצב ההפוך" },
+    { "phrase": "on the contrary", "category": "contrast", "he": "להיפך" },
+    { "phrase": "in contrast", "category": "contrast", "he": "בניגוד לכך" },
+    { "phrase": "by contrast", "category": "contrast", "he": "לעומת זאת" },
+    { "phrase": "on the other hand", "category": "contrast", "he": "מן הצד השני" },
+    { "phrase": "however", "category": "contrast", "he": "אולם / עם זאת" },
+    { "phrase": "notwithstanding", "category": "contrast", "he": "על אף / חרף" },
+    { "phrase": "alternatively", "category": "contrast", "he": "לחלופין" },
+    { "phrase": "rather than", "category": "contrast", "he": "במקום / ולא" },
+    { "phrase": "unlike", "category": "contrast", "he": "בניגוד ל..." },
+    { "phrase": "while", "category": "contrast", "he": "בעוד ש..." },
+    { "phrase": "instead", "category": "contrast", "he": "במקום זאת" },
+
+    { "phrase": "consequently", "category": "cause_effect", "he": "כתוצאה מכך" },
+    { "phrase": "therefore", "category": "cause_effect", "he": "לפיכך / לכן" },
+    { "phrase": "hence", "category": "cause_effect", "he": "מכאן ש..." },
+    { "phrase": "thus", "category": "cause_effect", "he": "לפיכך / באופן זה" },
+    { "phrase": "accordingly", "category": "cause_effect", "he": "בהתאם לכך" },
+    { "phrase": "as a result", "category": "cause_effect", "he": "כתוצאה מכך" },
+    { "phrase": "as a consequence", "category": "cause_effect", "he": "כתוצאה מכך" },
+    { "phrase": "gives rise to", "category": "cause_effect", "he": "גורם ל... / מוליד" },
+    { "phrase": "yields", "category": "cause_effect", "he": "מניב / מוביל ל..." },
+    { "phrase": "induces", "category": "cause_effect", "he": "משרה / גורם ל..." },
+    { "phrase": "accounts for", "category": "cause_effect", "he": "מסביר את / מהווה" },
+    { "phrase": "thereby", "category": "cause_effect", "he": "ובכך" },
+    { "phrase": "owing to", "category": "cause_effect", "he": "בשל / עקב" },
+    { "phrase": "stemming from", "category": "cause_effect", "he": "הנובע מ..." },
+    { "phrase": "attributable to", "category": "cause_effect", "he": "ניתן לייחס ל..." },
+
+    { "phrase": "moreover", "category": "addition", "he": "יתר על כן" },
+    { "phrase": "furthermore", "category": "addition", "he": "נוסף על כך" },
+    { "phrase": "in addition", "category": "addition", "he": "בנוסף לכך" },
+    { "phrase": "additionally", "category": "addition", "he": "בנוסף" },
+    { "phrase": "likewise", "category": "addition", "he": "באופן דומה" },
+    { "phrase": "similarly", "category": "addition", "he": "בדומה לכך" },
+    { "phrase": "correspondingly", "category": "addition", "he": "בהתאמה" },
+    { "phrase": "alongside", "category": "addition", "he": "לצד" },
+    { "phrase": "coupled with", "category": "addition", "he": "בשילוב עם" },
+    { "phrase": "in conjunction with", "category": "addition", "he": "בשיתוף עם / יחד עם" },
+    { "phrase": "beyond that", "category": "addition", "he": "מעבר לכך" },
+    { "phrase": "equally", "category": "addition", "he": "במידה שווה" },
+
+    { "phrase": "provided that", "category": "condition_assumption", "he": "ובלבד ש..." },
+    { "phrase": "assuming that", "category": "condition_assumption", "he": "בהנחה ש..." },
+    { "phrase": "given that", "category": "condition_assumption", "he": "בהינתן ש..." },
+    { "phrase": "in the event that", "category": "condition_assumption", "he": "במקרה ש..." },
+    { "phrase": "on condition that", "category": "condition_assumption", "he": "בתנאי ש..." },
+    { "phrase": "contingent upon", "category": "condition_assumption", "he": "מותנה ב..." },
+    { "phrase": "subject to", "category": "condition_assumption", "he": "בכפוף ל..." },
+    { "phrase": "unless", "category": "condition_assumption", "he": "אלא אם כן" },
+    { "phrase": "supposing", "category": "condition_assumption", "he": "בהנחה ש..." },
+    { "phrase": "insofar as", "category": "condition_assumption", "he": "במידה ש..." },
+    { "phrase": "as long as", "category": "condition_assumption", "he": "כל עוד" },
+    { "phrase": "whereby", "category": "condition_assumption", "he": "שבאמצעותו" },
+
+    { "phrase": "albeit", "category": "concession", "he": "אם כי / הגם ש..." },
+    { "phrase": "even though", "category": "concession", "he": "למרות ש..." },
+    { "phrase": "although", "category": "concession", "he": "אף על פי ש..." },
+    { "phrase": "despite", "category": "concession", "he": "למרות" },
+    { "phrase": "in spite of", "category": "concession", "he": "חרף / למרות" },
+    { "phrase": "regardless of", "category": "concession", "he": "ללא תלות ב..." },
+    { "phrase": "nonetheless", "category": "concession", "he": "עם זאת / אף על פי כן" },
+    { "phrase": "nevertheless", "category": "concession", "he": "בכל זאת / אף על פי כן" },
+    { "phrase": "irrespective of", "category": "concession", "he": "בלי קשר ל..." },
+    { "phrase": "granted that", "category": "concession", "he": "אף שאמנם" },
+    { "phrase": "admittedly", "category": "concession", "he": "יש להודות כי" },
+    { "phrase": "even so", "category": "concession", "he": "אף על פי כן" },
+    { "phrase": "yet", "category": "concession", "he": "ואולם / עדיין" },
+
+    { "phrase": "namely", "category": "clarification_emphasis", "he": "דהיינו / כלומר" },
+    { "phrase": "specifically", "category": "clarification_emphasis", "he": "באופן ספציפי" },
+    { "phrase": "in particular", "category": "clarification_emphasis", "he": "בייחוד / בפרט" },
+    { "phrase": "notably", "category": "clarification_emphasis", "he": "ראוי לציון ש..." },
+    { "phrase": "indeed", "category": "clarification_emphasis", "he": "אכן" },
+    { "phrase": "that is", "category": "clarification_emphasis", "he": "כלומר" },
+    { "phrase": "in essence", "category": "clarification_emphasis", "he": "בעיקרו של דבר" },
+    { "phrase": "crucially", "category": "clarification_emphasis", "he": "באופן מכריע" },
+    { "phrase": "significantly", "category": "clarification_emphasis", "he": "באופן משמעותי" },
+    { "phrase": "principally", "category": "clarification_emphasis", "he": "בעיקר" },
+    { "phrase": "precisely", "category": "clarification_emphasis", "he": "בדיוק" },
+    { "phrase": "manifestly", "category": "clarification_emphasis", "he": "באופן מובהק" },
+    { "phrase": "evidently", "category": "clarification_emphasis", "he": "ככל הנראה / בעליל" }
+  ]
+}

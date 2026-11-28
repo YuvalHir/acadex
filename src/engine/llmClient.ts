@@ -1,0 +1,189 @@
+import type { AcadexSettings, CandidateCard } from '../types';
+
+interface LLMEnrichmentItem {
+  id: string;
+  targetChunk: string;
+  l2Rephrase: string;
+  l1Translation: string;
+}
+
+function stripMarkdownFences(raw: string): string {
+  const trimmed = raw.trim();
+  const fenceMatch = trimmed.match(/^```(?:json)?\s*([\s\S]*?)\s*```$/i);
+  return fenceMatch ? fenceMatch[1].trim() : trimmed;
+}
+
+function parseJsonPayload(raw: string): unknown {
+  const cleaned = stripMarkdownFences(raw);
+  try {
+    return JSON.parse(cleaned);
+  } catch {
+    // Attempt to extract the first JSON array or object block
+    const startArr = cleaned.indexOf('[');
+    const endArr = cleaned.lastIndexOf(']');
+    if (startArr !== -1 && endArr > startArr) {
+      return JSON.parse(cleaned.slice(startArr, endArr + 1));
+    }
+    const startObj = cleaned.indexOf('{');
+    const endObj = cleaned.lastIndexOf('}');
+    if (startObj !== -1 && endObj > startObj) {
+      return JSON.parse(cleaned.slice(startObj, endObj + 1));
+    }
+    throw new Error('Could not parse JSON response from LLM.');
+  }
+}
+
+function buildEnrichmentPrompt(candidates: CandidateCard[], targetL1: string): string {
+  const payload = candidates.map((c) => ({
+    id: c.id,
+    sentence: c.sentence,
+    hintTokens: c.detectedTokens,
+  }));
+
+  return `You are an expert Second Language Acquisition (SLA) editor for advanced academic reading.
+Given these pre-filtered i+1 academic sentences, identify the single highest-utility academic word or multi-word lexical chunk in each sentence (avoiding rare proper nouns or formulas) and produce:
+1. "targetChunk": exact substring from the sentence (1 to 4 words, e.g. "tractable approximation", "yields", "accounts for", "alleviate bottlenecks").
+2. "l2Rephrase": clear, natural plain-English (B1/B2) contextual explanation of what the targetChunk means in this sentence. Keep the user thinking in English.
+3. "l1Translation": accurate, domain-aware ${targetL1} translation of targetChunk in this technical context (e.g. "yield" in materials science = "מאמץ כניעה", in chemistry = "נצילות").
+
+Return strictly a JSON array of objects with keys: "id", "targetChunk", "l2Rephrase", "l1Translation".
+
+Input sentences:
+${JSON.stringify(payload, null, 2)}`;
+}
+
+async function callGemini(prompt: string, settings: AcadexSettings): Promise<string> {
+  const model = settings.modelId.trim() || 'gemini-2.5-flash';
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
+    model
+  )}:generateContent?key=${encodeURIComponent(settings.apiKey.trim())}`;
+
+  const res = await fetch(url, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      contents: [{ parts: [{ text: prompt }] }],
+      generationConfig: {
+        temperature: 0.2,
+        responseMimeType: 'application/json',
+      },
+    }),
+  });
+
+  if (!res.ok) {
+    const errText = await res.text().catch(() => res.statusText);
+    throw new Error(`Gemini API ${res.status}: ${errText.slice(0, 220)}`);
+  }
+
+  const data = await res.json();
+  const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+  if (!text) {
+    throw new Error('Gemini returned an empty response.');
+  }
+  return text;
+}
+
+async function callOpenAICompatible(prompt: string, settings: AcadexSettings): Promise<string> {
+  const baseUrl = (settings.openaiBaseUrl.trim() || 'https://api.openai.com/v1').replace(/\/+$/, '');
+  const model = settings.modelId.trim() || 'gpt-4o-mini';
+
+  const res = await fetch(`${baseUrl}/chat/completions`, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      Authorization: `Bearer ${settings.apiKey.trim()}`,
+    },
+    body: JSON.stringify({
+      model,
+      temperature: 0.2,
+      messages: [
+        {
+          role: 'system',
+          content: 'You output strictly valid JSON arrays with no markdown wrapping.',
+        },
+        { role: 'user', content: prompt },
+      ],
+    }),
+  });
+
+  if (!res.ok) {
+    const errText = await res.text().catch(() => res.statusText);
+    throw new Error(`OpenAI-Compatible API ${res.status}: ${errText.slice(0, 220)}`);
+  }
+
+  const data = await res.json();
+  const text = data?.choices?.[0]?.message?.content;
+  if (!text) {
+    throw new Error('Provider returned an empty response.');
+  }
+  return text;
+}
+
+export async function enrichCandidatesWithLLM(
+  candidates: CandidateCard[],
+  settings: AcadexSettings
+): Promise<CandidateCard[]> {
+  if (!settings.apiKey.trim() || candidates.length === 0) {
+    return candidates;
+  }
+
+  const prompt = buildEnrichmentPrompt(candidates, settings.targetL1 || 'Hebrew');
+  const rawResponse =
+    settings.provider === 'gemini'
+      ? await callGemini(prompt, settings)
+      : await callOpenAICompatible(prompt, settings);
+
+  const parsed = parseJsonPayload(rawResponse);
+  const items: LLMEnrichmentItem[] = Array.isArray(parsed)
+    ? parsed
+    : Array.isArray((parsed as { items?: LLMEnrichmentItem[] })?.items)
+      ? (parsed as { items: LLMEnrichmentItem[] }).items
+      : Array.isArray((parsed as { cards?: LLMEnrichmentItem[] })?.cards)
+        ? (parsed as { cards: LLMEnrichmentItem[] }).cards
+        : [];
+
+  const byId = new Map(items.map((item) => [item.id, item]));
+
+  return candidates.map((cand) => {
+    const match = byId.get(cand.id);
+    if (!match || !match.targetChunk || !match.l2Rephrase) {
+      return cand;
+    }
+    return {
+      ...cand,
+      targetChunk: match.targetChunk.trim(),
+      l2Rephrase: match.l2Rephrase.trim(),
+      l1Translation: (match.l1Translation || cand.l1Translation).trim(),
+      enriched: true,
+    };
+  });
+}
+
+export async function testLLMConnection(
+  settings: AcadexSettings
+): Promise<{ ok: boolean; latencyMs: number; message: string }> {
+  if (!settings.apiKey.trim()) {
+    return { ok: false, latencyMs: 0, message: 'Enter an API key first.' };
+  }
+  const started = performance.now();
+  try {
+    const probe = 'Reply with valid JSON: {"ok": true}';
+    const raw =
+      settings.provider === 'gemini'
+        ? await callGemini(probe, settings)
+        : await callOpenAICompatible(probe, settings);
+    const parsed = parseJsonPayload(raw);
+    const latencyMs = Math.round(performance.now() - started);
+    if (parsed && typeof parsed === 'object') {
+      return { ok: true, latencyMs, message: `Connected (${latencyMs}ms)` };
+    }
+    return { ok: true, latencyMs, message: `Responded (${latencyMs}ms)` };
+  } catch (err) {
+    const latencyMs = Math.round(performance.now() - started);
+    return {
+      ok: false,
+      latencyMs,
+      message: err instanceof Error ? err.message : 'Connection failed.',
+    };
+  }
+}
