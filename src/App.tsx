@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
-import { FilePlus2, Play, Settings } from 'lucide-react';
+import { FilePlus2, Home, Settings } from 'lucide-react';
 import type { Grade } from 'ts-fsrs';
+import { HomeView } from './components/HomeView';
 import { IngestView } from './components/IngestView';
 import { OnboardingView } from './components/OnboardingView';
 import { PlayView } from './components/PlayView';
@@ -32,15 +33,17 @@ import type {
   AcadexSettings,
   AdaptiveState,
   CandidateCard,
+  GameMode,
   PlayMood,
   StarterPack,
 } from './types';
 
-type TabId = 'play' | 'ingest' | 'settings';
+type TabId = 'home' | 'ingest' | 'settings';
 
 export function App() {
   const [onboarded, setOnboarded] = useState<boolean>(() => loadOnboarded());
-  const [activeTab, setActiveTab] = useState<TabId>('play');
+  const [activeTab, setActiveTab] = useState<TabId>('home');
+  const [session, setSession] = useState<{ mood: PlayMood; mode: GameMode } | null>(null);
   const [cards, setCards] = useState<AcadexCard[]>(() => loadCards());
   const [knownWords, setKnownWords] = useState<Set<string>>(() => loadKnownWords());
   const [settings, setSettings] = useState<AcadexSettings>(() => loadSettings());
@@ -104,7 +107,7 @@ export function App() {
       saveAdaptiveState(nextAdaptive);
       setOnboarded(true);
       saveOnboarded(true);
-      setActiveTab(result.goToIngest ? 'ingest' : 'play');
+      setActiveTab(result.goToIngest ? 'ingest' : 'home');
     },
     [adaptive]
   );
@@ -118,18 +121,19 @@ export function App() {
       overrideExistingCardId?: string;
     }): AcadexCard => {
       const { cardContent, grade, wasCorrect, xpGain = 0, overrideExistingCardId } = params;
-      let savedCard!: AcadexCard;
+
+      // Compute the saved card synchronously: callers need it immediately, and
+      // React is not guaranteed to run the setCards updater eagerly.
+      const existing = cards.find((c) => c.id === cardContent.id);
+      const baseCard = existing
+        ? overrideExistingCardId && 'fsrs' in cardContent
+          ? (cardContent as AcadexCard)
+          : existing
+        : initAcadexCard(cardContent);
+      const savedCard = scheduleAcadexCard(baseCard, grade);
 
       setCards((prev) => {
         const existingIdx = prev.findIndex((c) => c.id === cardContent.id);
-        const baseCard =
-          existingIdx !== -1
-            ? overrideExistingCardId && 'fsrs' in cardContent
-              ? (cardContent as AcadexCard)
-              : prev[existingIdx]
-            : initAcadexCard(cardContent);
-
-        savedCard = scheduleAcadexCard(baseCard, grade);
         const next =
           existingIdx !== -1
             ? prev.map((c, idx) => (idx === existingIdx ? savedCard : c))
@@ -158,13 +162,32 @@ export function App() {
 
       return savedCard;
     },
-    []
+    [cards]
   );
 
   const handleChangeMood = useCallback((mood: PlayMood) => {
     setAdaptive((prev) => {
       const next = { ...prev, preferredMood: mood };
       saveAdaptiveState(next);
+      return next;
+    });
+  }, []);
+
+  // Enter a Focus Session from the Home Hub: mood + game are fixed for the session
+  const handleStartSession = useCallback(
+    (mood: PlayMood, mode: GameMode) => {
+      handleChangeMood(mood);
+      setSession({ mood, mode });
+    },
+    [handleChangeMood]
+  );
+
+  // Discovery "Save" adds the insight to the FSRS deck without touching quiz stats
+  const handleSaveDiscovery = useCallback((cardContent: AcademicCardContent) => {
+    setCards((prev) => {
+      if (prev.some((c) => c.id === cardContent.id)) return prev;
+      const next = [...prev, initAcadexCard(cardContent)];
+      saveCards(next);
       return next;
     });
   }, []);
@@ -228,8 +251,7 @@ export function App() {
         }));
 
       if (candidates.length === 0) {
-        handleChangeMood('my_material');
-        setActiveTab('play');
+        handleStartSession('my_material', 'mix');
         return;
       }
 
@@ -243,7 +265,7 @@ export function App() {
         llmEnriched: true,
       });
     },
-    [cards, knownWords, handleChangeMood]
+    [cards, knownWords, handleStartSession]
   );
 
   const handleMarkKnown = useCallback((candidate: CandidateCard) => {
@@ -335,10 +357,10 @@ export function App() {
   const navItems: Array<{
     id: TabId;
     label: string;
-    icon: typeof Play;
+    icon: typeof Home;
     badge?: number;
   }> = [
-    { id: 'play', label: 'Play', icon: Play },
+    { id: 'home', label: 'Home', icon: Home },
     {
       id: 'ingest',
       label: 'Upload',
@@ -348,23 +370,9 @@ export function App() {
     { id: 'settings', label: 'Settings', icon: Settings },
   ];
 
-  const isLockedPlayViewport = onboarded && activeTab === 'play';
-
   return (
-    <div
-      className={
-        isLockedPlayViewport
-          ? 'flex h-dvh flex-col overflow-hidden bg-[var(--bg-canvas)] text-[var(--text-primary)]'
-          : 'min-h-dvh bg-[var(--bg-canvas)] text-[var(--text-primary)]'
-      }
-    >
-      <main
-        className={
-          isLockedPlayViewport
-            ? 'pt-safe mx-auto flex min-h-0 w-full max-w-2xl flex-1 flex-col px-4 pb-[calc(5.25rem+env(safe-area-inset-bottom))]'
-            : 'pt-safe mx-auto max-w-2xl px-4 pb-28'
-        }
-      >
+    <div className="min-h-dvh bg-[var(--bg-canvas)] text-[var(--text-primary)]">
+      <main className="pt-safe mx-auto max-w-2xl px-4 pb-28">
         <div className="mb-2 flex shrink-0 items-center justify-between pt-1">
           <div className="flex items-center gap-2">
             <div className="editorial-surface flex h-6 w-6 items-center justify-center rounded-md text-[11px] font-semibold text-[var(--text-primary)]">
@@ -383,19 +391,12 @@ export function App() {
           <OnboardingView onComplete={handleCompleteOnboarding} />
         ) : (
           <>
-            {activeTab === 'play' && (
-              <PlayView
+            {activeTab === 'home' && (
+              <HomeView
                 cards={cards}
-                knownWords={knownWords}
                 adaptive={adaptive}
-                settings={settings}
                 stats={stats}
-                dailySprintTarget={settings.dailyGoal}
-                levelShiftToast={levelShiftToast}
-                onChangeMood={handleChangeMood}
-                onToggleSound={handleToggleSound}
-                onRecordAnswer={handleRecordAnswer}
-                onGoToIngest={() => setActiveTab('ingest')}
+                onStartSession={handleStartSession}
               />
             )}
 
@@ -416,8 +417,7 @@ export function App() {
                   setExtractionStats(null);
                 }}
                 onFinishToPlay={() => {
-                  handleChangeMood('my_material');
-                  setActiveTab('play');
+                  handleStartSession('my_material', 'mix');
                 }}
                 onOpenSettings={() => setActiveTab('settings')}
               />
@@ -443,7 +443,7 @@ export function App() {
         )}
       </main>
 
-      {onboarded && (
+      {onboarded && !session && (
         <nav
           aria-label="Primary navigation"
           className="editorial-nav fixed bottom-[max(0.75rem,env(safe-area-inset-bottom))] left-1/2 z-30 w-[calc(100%-2rem)] max-w-sm -translate-x-1/2 rounded-2xl px-2 py-1.5"
@@ -480,6 +480,32 @@ export function App() {
             })}
           </div>
         </nav>
+      )}
+
+      {/* Focus Session overlay: hides the bottom nav and all hub chrome */}
+      {onboarded && session && (
+        <div className="fixed inset-0 z-40 flex h-dvh flex-col overflow-hidden bg-[var(--bg-canvas)] text-[var(--text-primary)]">
+          <main className="pt-safe mx-auto flex min-h-0 w-full max-w-2xl flex-1 flex-col px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
+            <PlayView
+              cards={cards}
+              knownWords={knownWords}
+              adaptive={adaptive}
+              settings={settings}
+              dailySprintTarget={settings.dailyGoal}
+              levelShiftToast={levelShiftToast}
+              mood={session.mood}
+              initialMode={session.mode}
+              onExit={() => setSession(null)}
+              onSaveDiscovery={handleSaveDiscovery}
+              onToggleSound={handleToggleSound}
+              onRecordAnswer={handleRecordAnswer}
+              onGoToIngest={() => {
+                setSession(null);
+                setActiveTab('ingest');
+              }}
+            />
+          </main>
+        </div>
       )}
     </div>
   );

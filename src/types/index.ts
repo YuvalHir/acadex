@@ -1,6 +1,6 @@
 import type { Card as FSRSCard } from 'ts-fsrs';
 
-export type CardKind = 'chunk' | 'cloze' | 'synonym' | 'snap';
+export type CardKind = 'chunk' | 'cloze' | 'synonym' | 'snap' | 'discovery';
 
 export type GameMode = 'mix' | 'read' | 'fill' | 'match' | 'snap';
 
@@ -54,6 +54,8 @@ export interface AcademicCardContent {
   l1Translation: string;
   /** Source label e.g. "Chill · Habits", "Physics", or "PDF Upload" */
   sourceTag?: string;
+  /** Reference URL backing a Discovery card's factual claim, for auditing. */
+  sourceUrl?: string;
   /** Difficulty tier 1-10 for adaptive leveling */
   difficultyLevel?: number;
   /** Pedagogical track */

@@ -81,3 +81,56 @@
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
 }
+
+/* Phase 6 — purposeful mood accents (applied by wrapping the session/home in a mood class) */
+.mood-chill {
+  --accent: #14b8a6;
+  --accent-contrast: #09090b;
+  --accent-tint: rgba(20, 184, 166, 0.14);
+  --accent-border: rgba(20, 184, 166, 0.45);
+}
+html.light .mood-chill {
+  --accent: #0d9488;
+  --accent-contrast: #ffffff;
+  --accent-tint: rgba(13, 148, 136, 0.12);
+  --accent-border: rgba(13, 148, 136, 0.42);
+}
+
+.mood-sharp {
+  --accent: #f59e0b;
+  --accent-contrast: #09090b;
+  --accent-tint: rgba(245, 158, 11, 0.12);
+  --accent-border: rgba(245, 158, 11, 0.45);
+}
+html.light .mood-sharp {
+  --accent: #d97706;
+  --accent-contrast: #ffffff;
+  --accent-tint: rgba(217, 119, 6, 0.12);
+  --accent-border: rgba(217, 119, 6, 0.42);
+}
+
+.mood-my_material {
+  --accent: #38bdf8;
+  --accent-contrast: #09090b;
+  --accent-tint: rgba(56, 189, 248, 0.14);
+  --accent-border: rgba(56, 189, 248, 0.45);
+}
+html.light .mood-my_material {
+  --accent: #0284c7;
+  --accent-contrast: #ffffff;
+  --accent-tint: rgba(2, 132, 199, 0.12);
+  --accent-border: rgba(2, 132, 199, 0.42);
+}
+
+.accent-discovery {
+  --accent: #a78bfa;
+  --accent-contrast: #09090b;
+  --accent-tint: rgba(167, 139, 250, 0.14);
+  --accent-border: rgba(167, 139, 250, 0.45);
+}
+html.light .accent-discovery {
+  --accent: #8b5cf6;
+  --accent-contrast: #ffffff;
+  --accent-tint: rgba(139, 92, 246, 0.12);
+  --accent-border: rgba(139, 92, 246, 0.42);
+}

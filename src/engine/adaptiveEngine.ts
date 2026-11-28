@@ -460,6 +460,14 @@ function getDynamicLexiconPool(): DynamicLexiconItem[] {
   return list;
 }
 
+const DYNAMIC_TEMPLATES: Array<(lemma: string, register: string) => string> = [
+  (lemma, register) => `Do you recognize "${lemma}" naturally when reading ${register}?`,
+  (lemma, register) => `How confidently can you use "${lemma}" when writing ${register}?`,
+  (lemma, register) => `Does "${lemma}" come to mind quickly while you read ${register}?`,
+  (lemma, register) => `When "${lemma}" appears in ${register}, do you catch its meaning right away?`,
+  (lemma, register) => `Could you explain "${lemma}" to a friend after seeing it in ${register}?`,
+];
+
 export function generateInfiniteLexiconCard(params: {
   userLevel: number;
   mood: PlayMood;
@@ -467,8 +475,10 @@ export function generateInfiniteLexiconCard(params: {
   knownWords: Set<string>;
   excludeLemmas: Set<string>;
   seedOffset?: number;
+  /** When given, skips any candidate whose sentence was already served this session. */
+  sentenceUsed?: (sentence: string) => boolean;
 }): AcademicCardContent | null {
-  const { userLevel, mood, track, knownWords, excludeLemmas, seedOffset = 0 } = params;
+  const { userLevel, mood, track, knownWords, excludeLemmas, seedOffset = 0, sentenceUsed } = params;
   if (mood === 'my_material' || track === 'connectors') return null;
 
   const pool = getDynamicLexiconPool().filter((entry) => {
@@ -486,35 +496,49 @@ export function generateInfiniteLexiconCard(params: {
     mood === 'chill' ? Math.min(4.0, Math.max(1.5, userLevel * 0.7)) : Math.max(4.5, userLevel);
 
   pool.sort((a, b) => Math.abs(a.level - targetLevel) - Math.abs(b.level - targetLevel));
-  const slice = pool.slice(0, Math.min(40, pool.length));
-  const chosen = slice[seedOffset % slice.length];
-  const forms = chosen.variants.slice(0, 4).join(', ');
 
-  return {
-    id: `dyn-${chosen.track}-${chosen.lemma}`,
-    kind: 'chunk',
-    track: chosen.track,
-    difficultyLevel: chosen.level,
-    sourceTag: chosen.bandLabel,
-    sentence: `Do you recognize "${chosen.lemma}" naturally when reading ${
-      chosen.track === 'nawl' ? 'technical articles' : 'everyday English'
-    }?`,
-    targetChunk: chosen.lemma,
-    targetLemma: chosen.lemma.toLowerCase(),
-    l2Rephrase: forms
-      ? `Core ${chosen.bandLabel} word. Family forms: ${forms}.`
-      : `Core ${chosen.bandLabel} word.`,
-    l1Translation: 'הוסף מפתח API בהגדרות לתרגום + משפט מקורי או סמן כמוכר',
-  };
+  // Walk the whole pool x template space from the seed position. Templates make
+  // each lemma yield several distinct sentences, so Chill/Sharp cannot run dry
+  // even after every lemma has been served once in a session.
+  const total = pool.length * DYNAMIC_TEMPLATES.length;
+  for (let step = 0; step < total; step++) {
+    const pos = seedOffset + step;
+    const chosen = pool[Math.floor(pos / DYNAMIC_TEMPLATES.length) % pool.length];
+    const templateIndex = pos % DYNAMIC_TEMPLATES.length;
+    const register = chosen.track === 'nawl' ? 'technical articles' : 'everyday English';
+    const sentence = DYNAMIC_TEMPLATES[templateIndex](chosen.lemma, register);
+    if (sentenceUsed && sentenceUsed(sentence)) continue;
+    const forms = chosen.variants.slice(0, 4).join(', ');
+    return {
+      id: `dyn-${chosen.track}-${chosen.lemma}-${templateIndex}`,
+      kind: 'chunk',
+      track: chosen.track,
+      difficultyLevel: chosen.level,
+      sourceTag: chosen.bandLabel,
+      sentence,
+      targetChunk: chosen.lemma,
+      targetLemma: chosen.lemma.toLowerCase(),
+      l2Rephrase: forms
+        ? `Core ${chosen.bandLabel} word. Family forms: ${forms}.`
+        : `Core ${chosen.bandLabel} word.`,
+      l1Translation: 'הוסף מפתח API בהגדרות לתרגום + משפט מקורי או סמן כמוכר',
+    };
+  }
+  return null;
 }
 
 function matchesMoodAndMode(
   item: { difficultyLevel?: number; track?: string; kind: string; isUserMaterial?: boolean },
   mood: PlayMood,
-  gameMode: GameMode
+  gameMode: GameMode,
+  expandedLevelWindow = false
 ): boolean {
   if (mood === 'my_material' && !item.isUserMaterial) return false;
-  if (mood === 'chill' && (item.difficultyLevel ?? 5) > 4.5 && !item.isUserMaterial) return false;
+  // Chill normally caps at 4.5; the expanded window (+2 levels) only kicks in
+  // when the strict pool is exhausted so Chill/Sharp never run dry.
+  const chillCeiling = expandedLevelWindow ? 6.5 : 4.5;
+  if (mood === 'chill' && (item.difficultyLevel ?? 5) > chillCeiling && !item.isUserMaterial)
+    return false;
 
   if (gameMode === 'read') return item.kind === 'chunk';
   if (gameMode === 'fill') return item.kind === 'cloze';
@@ -551,6 +575,19 @@ function toSnapCard(base: AcademicCardContent): AcademicCardContent {
   };
 }
 
+/** Normalizes a sentence for strict intra-session cross-mechanic deduplication. */
+export function normalizeSentenceText(sentence: string): string {
+  return sentence
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N} ]+/gu, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function sentenceWordCount(sentence: string): number {
+  return sentence.trim().split(/\s+/).length;
+}
+
 export interface RetryQueueItem {
   card: AcademicCardContent;
   remainingGap: number;
@@ -574,6 +611,8 @@ export function selectNextPlayableCard(params: {
   lastKind?: CardKind | null;
   recentIds?: string[];
   seedOffset?: number;
+  /** Normalized sentences already served this session (strict cross-mechanic dedup). */
+  usedSentences?: Set<string>;
   now?: Date;
 }): {
   card: AcademicCardContent | AcadexCard | null;
@@ -591,10 +630,11 @@ export function selectNextPlayableCard(params: {
     lastKind = null,
     recentIds = [],
     seedOffset = 0,
+    usedSentences,
     now = new Date(),
   } = params;
 
-  // 1. Intra-session Retry queue
+  // 1. Intra-session Retry queue (explicit Retry cards are exempt from sentence dedup)
   const dueRetry = retryQueue.find((r) => r.remainingGap <= 0);
   if (dueRetry) {
     return { card: dueRetry.card, isFromDeck: true, isRetry: true };
@@ -603,8 +643,10 @@ export function selectNextPlayableCard(params: {
   const recentSet = new Set(recentIds);
   const deckById = new Map(cards.map((c) => [c.id, c]));
   const desiredMixKind = gameMode === 'mix' ? getNextMixKind(lastKind) : null;
+  const isNewSentence = (item: AcademicCardContent) =>
+    !usedSentences || !usedSentences.has(normalizeSentenceText(item.sentence));
 
-  // 2. Due FSRS cards matching mood & mode
+  // 2. Due FSRS cards matching mood & mode (scheduled reviews repeat by design)
   const dueDeckCards = cards
     .filter((c) => isCardDue(c, now))
     .filter((c) => !recentSet.has(c.id))
@@ -622,7 +664,7 @@ export function selectNextPlayableCard(params: {
     return { card: dueDeckCards[0], isFromDeck: true, isRetry: false };
   }
 
-  // User uploaded material mode
+  // User uploaded material mode — the ONLY mode allowed to run dry
   if (mood === 'my_material') {
     const userCards = cards
       .filter((c) => c.isUserMaterial && !recentSet.has(c.id))
@@ -646,48 +688,60 @@ export function selectNextPlayableCard(params: {
 
   const pool = [...extraGeneratedCards, ...getAllBuiltInPool()];
 
+  // Chill opens with the easiest, shortest, most conversational cards first so
+  // the first cards of a session feel effortless; Sharp stays level-targeted.
+  const candidateScore = (item: AcademicCardContent): number => {
+    const mixBonus = desiredMixKind && item.kind === desiredMixKind ? -2.0 : 0;
+    if (mood === 'chill') {
+      return (item.difficultyLevel ?? 5) * 10 + sentenceWordCount(item.sentence) * 0.1 + mixBonus;
+    }
+    return distanceFromTargetLevel(item, userLevel, mood) + mixBonus;
+  };
+
   // Handle Snap directly (or Snap turn inside Mix) by picking a clean >=6-word sentence
-  if (gameMode === 'snap' || desiredMixKind === 'snap') {
+  const pickSnapCard = (expanded: boolean): AcademicCardContent | null => {
     const snapPool = pool
       .filter((item) => !knownWords.has(item.targetLemma.toLowerCase()))
       .filter((item) => !recentSet.has(`snap-${item.id}`) && !recentSet.has(item.id))
-      .filter((item) => (mood === 'chill' ? (item.difficultyLevel ?? 5) <= 4.5 : true))
-      .filter((item) => item.sentence.trim().split(/\s+/).length >= 6)
-      .sort(
-        (a, b) =>
-          distanceFromTargetLevel(a, userLevel, mood) -
-          distanceFromTargetLevel(b, userLevel, mood)
-      );
+      .filter((item) => isNewSentence(item))
+      .filter((item) =>
+        mood === 'chill' ? (item.difficultyLevel ?? 5) <= (expanded ? 6.5 : 4.5) : true
+      )
+      .filter((item) => sentenceWordCount(item.sentence) >= 6)
+      .sort((a, b) => candidateScore(a) - candidateScore(b));
+    return snapPool.length > 0 ? toSnapCard(snapPool[0]) : null;
+  };
 
-    if (snapPool.length > 0) {
-      return { card: toSnapCard(snapPool[0]), isFromDeck: false, isRetry: false };
+  if (gameMode === 'snap' || desiredMixKind === 'snap') {
+    const snapCard = pickSnapCard(false) ?? pickSnapCard(true);
+    if (snapCard) {
+      return { card: snapCard, isFromDeck: false, isRetry: false };
     }
   }
 
-  // 3. Unseen hand-crafted, lazy-loaded pack, and AI sentences
-  const unseenCandidates = pool
-    .filter((item) => !deckById.has(item.id))
-    .filter((item) => !knownWords.has(item.targetLemma.toLowerCase()))
-    .filter((item) => !recentSet.has(item.id))
-    .filter((item) => matchesMoodAndMode(item, mood, gameMode))
-    .sort((a, b) => {
-      const mixBonusA = desiredMixKind && a.kind === desiredMixKind ? -2.0 : 0;
-      const mixBonusB = desiredMixKind && b.kind === desiredMixKind ? -2.0 : 0;
-      const scoreA = distanceFromTargetLevel(a, userLevel, mood) + mixBonusA;
-      const scoreB = distanceFromTargetLevel(b, userLevel, mood) + mixBonusB;
-      return scoreA - scoreB;
-    });
+  // 3. Unseen hand-crafted, lazy-loaded pack, and AI sentences (strict level window)
+  const findUnseen = (expanded: boolean): AcademicCardContent | null => {
+    const unseenCandidates = pool
+      .filter((item) => !deckById.has(item.id))
+      .filter((item) => !knownWords.has(item.targetLemma.toLowerCase()))
+      .filter((item) => !recentSet.has(item.id))
+      .filter((item) => isNewSentence(item))
+      .filter((item) => matchesMoodAndMode(item, mood, gameMode, expanded))
+      .sort((a, b) => candidateScore(a) - candidateScore(b));
+    return unseenCandidates.length > 0 ? unseenCandidates[0] : null;
+  };
 
-  if (unseenCandidates.length > 0) {
-    return { card: unseenCandidates[0], isFromDeck: false, isRetry: false };
+  const unseen = findUnseen(false) ?? findUnseen(true); // +/-2 level fallback window
+  if (unseen) {
+    return { card: unseen, isFromDeck: false, isRetry: false };
   }
 
-  // 4. Infinite NGSL/NAWL fallback (for read/mix when bank is exhausted)
-  if (gameMode === 'read' || gameMode === 'mix') {
-    const excludeLemmas = new Set<string>([
-      ...cards.map((c) => c.targetLemma.toLowerCase()),
-      ...pool.map((c) => c.targetLemma.toLowerCase()),
-    ]);
+  // 4. Infinite NGSL/NAWL fallback (every mode in Chill/Sharp, snap-wrapped when
+  // needed). Deck lemmas are excluded; built-in pool lemmas stay eligible because
+  // the generator's template sentences are unique per (lemma, template) and the
+  // used-sentence predicate keeps per-session uniqueness.
+  {
+    const excludeLemmas = new Set<string>(cards.map((c) => c.targetLemma.toLowerCase()));
     const dynamicCard = generateInfiniteLexiconCard({
       userLevel,
       mood,
@@ -695,24 +749,42 @@ export function selectNextPlayableCard(params: {
       knownWords,
       excludeLemmas,
       seedOffset,
+      sentenceUsed: (sentence) =>
+        !!usedSentences && usedSentences.has(normalizeSentenceText(sentence)),
     });
     if (dynamicCard) {
-      return { card: dynamicCard, isFromDeck: false, isRetry: false };
+      const wrapped =
+        gameMode === 'snap' || desiredMixKind === 'snap' ? toSnapCard(dynamicCard) : dynamicCard;
+      return { card: wrapped, isFromDeck: false, isRetry: false };
     }
   }
 
-  // 5. Final fallback: recycle least-recent matching cards
-  const fallbackPool = pool
-    .filter((item) => !knownWords.has(item.targetLemma.toLowerCase()))
-    .filter((item) => matchesMoodAndMode(item, mood, gameMode))
-    .filter((item) => !recentSet.has(item.id));
+  // 5. Final fallbacks: recycle least-recent matching cards (never "No material yet" here)
+  const recycle = (expanded: boolean, ignoreRecents: boolean): AcademicCardContent | AcadexCard | null => {
+    const fallbackPool = pool
+      .filter((item) => !knownWords.has(item.targetLemma.toLowerCase()))
+      .filter((item) => matchesMoodAndMode(item, mood, gameMode, expanded))
+      .filter((item) => isNewSentence(item))
+      .filter((item) => ignoreRecents || !recentSet.has(item.id))
+      .sort((a, b) => candidateScore(a) - candidateScore(b));
+    if (fallbackPool.length === 0) return null;
+    const chosen = fallbackPool[0];
+    const existing = deckById.get(chosen.id);
+    return existing ?? chosen;
+  };
 
-  if (fallbackPool.length > 0) {
-    const existing = deckById.get(fallbackPool[0].id);
-    return { card: existing ?? fallbackPool[0], isFromDeck: Boolean(existing), isRetry: false };
+  const recycled =
+    recycle(false, false) ?? recycle(false, true) ?? recycle(true, false) ?? recycle(true, true);
+  if (recycled) {
+    return { card: recycled, isFromDeck: 'fsrs' in recycled, isRetry: false };
   }
 
-  const anyMatch = pool.filter((item) => matchesMoodAndMode(item, mood, gameMode));
+  // Absolute last resort: still bound by per-session sentence uniqueness. We never
+  // reset or bypass usedSentences to avoid an empty queue; if literally every
+  // sentence was served this session, an empty state is more honest than a repeat.
+  const anyMatch = pool
+    .filter((item) => matchesMoodAndMode(item, mood, gameMode, true))
+    .filter((item) => isNewSentence(item));
   if (anyMatch.length > 0) {
     return {
       card: anyMatch[seedOffset % anyMatch.length],

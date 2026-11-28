@@ -12,10 +12,19 @@ import {
   generateInfiniteLexiconCard,
   getCefrBand,
   loadLevelPack,
+  normalizeSentenceText,
   pickNextCalibrationItem,
   selectNextPlayableCard,
   stepCalibrationLevel,
 } from '../adaptiveEngine';
+import {
+  advanceDiscoveryFlow,
+  DISCOVERY_GUARANTEE_AFTER,
+  INITIAL_DISCOVERY_FLOW,
+  pickDiscoveryCard,
+  shouldServeDiscovery,
+  type DiscoveryFlowState,
+} from '../discovery';
 import {
   buildChunkSnapPuzzle,
   isChunkSnapCorrect,
@@ -299,5 +308,288 @@ Supercalifragilistic xanthophyll stoichiometry exacerbates hyperosmotic depolari
     });
     expect(dynChill).not.toBeNull();
     expect(dynChill?.track).toBe('ngsl');
+  });
+});
+
+describe('Phase 6: Queue resilience, sentence dedup & Discovery guardrails', () => {
+  const runSession = (mood: 'chill' | 'sharp', cards: number, userLevel: number) => {
+    const served: Array<{ id: string; kind: string; sentence: string }> = [];
+    const usedSentences = new Set<string>();
+    let recentIds: string[] = [];
+    let lastKind: import('../../types').CardKind | null = null;
+    let seedOffset = 0;
+
+    for (let i = 0; i < cards; i++) {
+      const pick = selectNextPlayableCard({
+        cards: [],
+        knownWords: new Set(),
+        mood,
+        gameMode: 'mix',
+        userLevel,
+        lastKind,
+        recentIds,
+        seedOffset,
+        usedSentences,
+      });
+      if (!pick.card) return { served, emptyAt: i };
+      served.push({
+        id: pick.card.id,
+        kind: pick.card.kind,
+        sentence: pick.card.sentence,
+      });
+      usedSentences.add(normalizeSentenceText(pick.card.sentence));
+      recentIds = [...recentIds.slice(-14), pick.card.id];
+      lastKind = pick.card.kind;
+      seedOffset += 1;
+    }
+    return { served, emptyAt: -1 };
+  };
+
+  it('never returns empty / "No material yet" across 25 consecutive Chill and Sharp cards', () => {
+    for (const mood of ['chill', 'sharp'] as const) {
+      const { served, emptyAt } = runSession(mood, 25, mood === 'chill' ? 3 : 6);
+      expect(emptyAt, `${mood} ran dry at card ${emptyAt}`).toBe(-1);
+      expect(served).toHaveLength(25);
+    }
+  });
+
+  it('keeps Chill/Sharp non-empty even in single-mechanic modes', () => {
+    for (const gameMode of ['read', 'fill', 'match', 'snap'] as const) {
+      let recentIds: string[] = [];
+      const usedSentences = new Set<string>();
+      for (let i = 0; i < 25; i++) {
+        const pick = selectNextPlayableCard({
+          cards: [],
+          knownWords: new Set(),
+          mood: 'chill',
+          gameMode,
+          userLevel: 3,
+          recentIds,
+          seedOffset: i,
+          usedSentences,
+        });
+        expect(pick.card, `${gameMode} ran dry at card ${i}`).not.toBeNull();
+        usedSentences.add(normalizeSentenceText(pick.card!.sentence));
+        recentIds = [...recentIds.slice(-14), pick.card!.id];
+      }
+    }
+  });
+
+  it('still returns null ("No material yet") only for My Material with 0 uploaded cards', () => {
+    const pick = selectNextPlayableCard({
+      cards: [],
+      knownWords: new Set(),
+      mood: 'my_material',
+      gameMode: 'mix',
+      userLevel: 5,
+    });
+    expect(pick.card).toBeNull();
+  });
+
+  it('never repeats a normalized sentence across Cloze/Snap/Match in a 15-card session', () => {
+    const { served } = runSession('sharp', 15, 6);
+    const normalized = served.map((c) => normalizeSentenceText(c.sentence));
+    expect(new Set(normalized).size).toBe(normalized.length);
+
+    const kinds = new Set(served.map((c) => c.kind));
+    expect(kinds.size).toBeGreaterThan(1);
+  });
+
+  it('survives pack exhaustion: 300-card Mix + 120-card single-mechanic sessions, no dups, no empty queue', () => {
+    for (const mood of ['chill', 'sharp'] as const) {
+      const { served, emptyAt } = runSession(mood, 300, 4);
+      expect(emptyAt).toBe(-1);
+      const normalized = served.map((c) => normalizeSentenceText(c.sentence));
+      expect(new Set(normalized).size).toBe(normalized.length);
+    }
+
+    for (const mode of ['read', 'fill', 'match', 'snap'] as const) {
+      const usedSentences = new Set<string>();
+      let recentIds: string[] = [];
+      let seedOffset = 0;
+      for (let i = 0; i < 120; i++) {
+        const pick = selectNextPlayableCard({
+          cards: [],
+          knownWords: new Set(),
+          mood: 'chill',
+          gameMode: mode,
+          userLevel: 4,
+          recentIds,
+          seedOffset,
+          usedSentences,
+        });
+        expect(pick.card, `${mode} ran dry at card ${i}`).not.toBeNull();
+        const norm = normalizeSentenceText(pick.card!.sentence);
+        expect(usedSentences.has(norm), `${mode} repeated a sentence at card ${i}`).toBe(false);
+        usedSentences.add(norm);
+        recentIds = [...recentIds.slice(-14), pick.card!.id];
+        seedOffset += 1;
+      }
+    }
+  });
+
+  it('dynamic fallback capacity exceeds any real session and only saturates when truly exhausted', () => {
+    // 5 phrasing templates x the full NGSL+NAWL lemma pool (thousands of lemmas)
+    // give a five-figure unique-sentence space; a session is per-sitting, so the
+    // fallback cannot run dry in practice. Spot-check distant points in the space
+    // for uniqueness, and prove the generator returns null ONLY when every
+    // (lemma, template) sentence was already served this session.
+    const seen = new Set<string>();
+    for (const seed of [0, 1, 2, 97, 1000, 4999, 9999, 14999, 19997]) {
+      const card = generateInfiniteLexiconCard({
+        userLevel: 4,
+        mood: 'chill',
+        track: 'mix',
+        knownWords: new Set(),
+        excludeLemmas: new Set(),
+        seedOffset: seed,
+      });
+      expect(card, `generator null at seed ${seed}`).not.toBeNull();
+      const norm = normalizeSentenceText(card!.sentence);
+      expect(seen.has(norm), `duplicate generated sentence at seed ${seed}`).toBe(false);
+      seen.add(norm);
+    }
+    const saturated = generateInfiniteLexiconCard({
+      userLevel: 4,
+      mood: 'chill',
+      track: 'mix',
+      knownWords: new Set(),
+      excludeLemmas: new Set(),
+      seedOffset: 0,
+      sentenceUsed: () => true, // simulate every possible sentence already used
+    });
+    expect(saturated).toBeNull();
+  });
+
+  it('at total exhaustion with every bank sentence used, a pending explicit Retry is still served (spec exception) instead of an empty queue', () => {
+    const missed = SENTENCE_BANK[1];
+    const usedSentences = new Set(SENTENCE_BANK.map((c) => normalizeSentenceText(c.sentence)));
+    const pick = selectNextPlayableCard({
+      cards: [],
+      retryQueue: [{ card: missed, remainingGap: 0 }],
+      knownWords: new Set(),
+      mood: 'chill',
+      gameMode: 'mix',
+      userLevel: 3,
+      usedSentences,
+    });
+    expect(pick.card).not.toBeNull();
+    expect(pick.isRetry).toBe(true);
+    expect(pick.card?.id).toBe(missed.id);
+  });
+
+  it('at total saturation with no pending Retry, returns null so the session ends on the graceful completion screen (never "No material yet", never a repeat)', () => {
+    // Every bank sentence already served this session, nothing missed, generator
+    // saturated: the engine hands back null and PlayView renders the Session
+    // Complete screen with Back-to-Home / Start-Fresh-Session actions.
+    const usedSentences = new Set(SENTENCE_BANK.map((c) => normalizeSentenceText(c.sentence)));
+    const pick = selectNextPlayableCard({
+      cards: [],
+      retryQueue: [],
+      // Every lemma known + every sentence used = nothing fresh exists anywhere.
+      knownWords: { has: () => true } as unknown as Set<string>,
+      mood: 'chill',
+      gameMode: 'mix',
+      userLevel: 3,
+      usedSentences,
+    });
+    expect(pick.card).toBeNull();
+    expect(pick.isRetry).toBe(false);
+  });
+
+  it('allows an explicit Retry card to repeat its own sentence (the only exception)', () => {
+    const missed = SENTENCE_BANK[0];
+    const pick = selectNextPlayableCard({
+      cards: [],
+      retryQueue: [{ card: missed, remainingGap: 0 }],
+      knownWords: new Set(),
+      mood: 'chill',
+      gameMode: 'mix',
+      userLevel: 3,
+      usedSentences: new Set([normalizeSentenceText(missed.sentence)]),
+    });
+    expect(pick.isRetry).toBe(true);
+    expect(pick.card?.id).toBe(missed.id);
+  });
+
+  it('serves Discovery cards with weighted randomness and strict guardrails', () => {
+    // Never twice in a row, even when the RNG always says "yes"
+    const afterDiscovery: DiscoveryFlowState = { lastWasDiscovery: true, quizzesSinceDiscovery: 0 };
+    expect(
+      shouldServeDiscovery({ mood: 'chill', gameMode: 'mix', flow: afterDiscovery, rand: () => 0 })
+    ).toBe(false);
+
+    // Guaranteed breather after 4 straight quiz cards, even when RNG says "no"
+    const fourQuizzes: DiscoveryFlowState = {
+      lastWasDiscovery: false,
+      quizzesSinceDiscovery: DISCOVERY_GUARANTEE_AFTER,
+    };
+    expect(
+      shouldServeDiscovery({ mood: 'sharp', gameMode: 'mix', flow: fourQuizzes, rand: () => 0.999 })
+    ).toBe(true);
+
+    // Weighted probabilities: Chill ~28%, Sharp ~18%
+    const fresh = INITIAL_DISCOVERY_FLOW;
+    expect(
+      shouldServeDiscovery({ mood: 'chill', gameMode: 'mix', flow: fresh, rand: () => 0.27 })
+    ).toBe(true);
+    expect(
+      shouldServeDiscovery({ mood: 'chill', gameMode: 'mix', flow: fresh, rand: () => 0.29 })
+    ).toBe(false);
+    expect(
+      shouldServeDiscovery({ mood: 'sharp', gameMode: 'mix', flow: fresh, rand: () => 0.17 })
+    ).toBe(true);
+    expect(
+      shouldServeDiscovery({ mood: 'sharp', gameMode: 'mix', flow: fresh, rand: () => 0.19 })
+    ).toBe(false);
+
+    // Only Mix mode, only Chill/Sharp
+    expect(
+      shouldServeDiscovery({ mood: 'chill', gameMode: 'read', flow: fresh, rand: () => 0 })
+    ).toBe(false);
+    expect(
+      shouldServeDiscovery({ mood: 'my_material', gameMode: 'mix', flow: fresh, rand: () => 0 })
+    ).toBe(false);
+
+    // Flow counters: quiz increments, discovery resets
+    let flow = INITIAL_DISCOVERY_FLOW;
+    flow = advanceDiscoveryFlow(flow, 'quiz');
+    flow = advanceDiscoveryFlow(flow, 'quiz');
+    expect(flow.quizzesSinceDiscovery).toBe(2);
+    flow = advanceDiscoveryFlow(flow, 'discovery');
+    expect(flow).toEqual({ lastWasDiscovery: true, quizzesSinceDiscovery: 0 });
+
+    // Picker respects already-served cards and exhausts cleanly
+    const first = pickDiscoveryCard(new Set(), () => 0);
+    expect(first?.kind).toBe('discovery');
+    const again = pickDiscoveryCard(new Set([first!.id]), () => 0);
+    expect(again?.id).not.toBe(first!.id);
+  });
+
+  it('simulates 60 cards and never violates Discovery guardrails', () => {
+    let flow = INITIAL_DISCOVERY_FLOW;
+    let prevWasDiscovery = false;
+    let quizRun = 0;
+    for (let i = 0; i < 60; i++) {
+      const serve = shouldServeDiscovery({
+        mood: 'chill',
+        gameMode: 'mix',
+        flow,
+        rand: Math.random,
+      });
+      if (serve) {
+        expect(prevWasDiscovery, 'two Discovery cards in a row').toBe(false);
+        quizRun = 0;
+        prevWasDiscovery = true;
+        flow = advanceDiscoveryFlow(flow, 'discovery');
+      } else {
+        quizRun += 1;
+        expect(quizRun, 'more than 4 quizzes without a breather').toBeLessThanOrEqual(
+          DISCOVERY_GUARANTEE_AFTER + 1
+        );
+        prevWasDiscovery = false;
+        flow = advanceDiscoveryFlow(flow, 'quiz');
+      }
+    }
   });
 });
