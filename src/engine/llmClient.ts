@@ -68,14 +68,17 @@ ${JSON.stringify(payload, null, 2)}`;
 }
 
 async function callGemini(prompt: string, settings: AcadexSettings): Promise<string> {
-  const model = settings.modelId.trim() || 'gemini-2.5-flash';
+  const model = settings.modelId.trim() || 'gemini-3.5-flash-lite';
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
     model
-  )}:generateContent?key=${encodeURIComponent(settings.apiKey.trim())}`;
+  )}:generateContent`;
 
   const res = await fetch(url, {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
+    headers: {
+      'Content-Type': 'application/json',
+      'x-goog-api-key': settings.apiKey.trim(),
+    },
     body: JSON.stringify({
       contents: [{ parts: [{ text: prompt }] }],
       generationConfig: {

@@ -1,12 +1,12 @@
 /**
  * Offline Pack Generator for Acadex
  * Reads NGSL (Band 3) and NAWL (963 lemmas) and batches them in chunks of 10
- * against local Ollama or any OpenAI-compatible / Gemini endpoint, resuming safely
- * and writing compact static JSON packs to public/packs/level-1.json..level-10.json.
+ * against Google Gemini (e.g. gemini-3.5-flash-lite), local Ollama, or any
+ * OpenAI-compatible API, resuming safely and writing public/packs/level-1.json..level-10.json.
  *
  * Usage:
- *   LLM_BASE_URL=http://localhost:11434/v1 LLM_MODEL=llama3.2 npx tsx scripts/generatePacks.ts
- *   LLM_PROVIDER=gemini LLM_API_KEY=... LLM_MODEL=gemini-2.5-flash npx tsx scripts/generatePacks.ts
+ *   1. Put GEMINI_API_KEY=... in .env (gitignored)
+ *   2. Run: npx tsx scripts/generatePacks.ts
  */
 
 import fs from 'node:fs';
@@ -16,6 +16,29 @@ import { fileURLToPath } from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const PACKS_DIR = path.join(ROOT, 'public', 'packs');
+
+// Load .env automatically if present in project root
+function loadDotEnv() {
+  const envPath = path.join(ROOT, '.env');
+  if (!fs.existsSync(envPath)) return;
+  const lines = fs.readFileSync(envPath, 'utf8').split(/\r?\n/);
+  for (const line of lines) {
+    const trimmed = line.trim();
+    if (!trimmed || trimmed.startsWith('#')) continue;
+    const eq = trimmed.indexOf('=');
+    if (eq === -1) continue;
+    const key = trimmed.slice(0, eq).trim();
+    let val = trimmed.slice(eq + 1).trim();
+    if ((val.startsWith('"') && val.endsWith('"')) || (val.startsWith("'") && val.endsWith("'"))) {
+      val = val.slice(1, -1);
+    }
+    if (!process.env[key]) {
+      process.env[key] = val;
+    }
+  }
+}
+
+loadDotEnv();
 
 interface RawPackEntry {
   lemma: string;
@@ -27,26 +50,49 @@ interface RawPackEntry {
   l1Hebrew: string;
 }
 
-const PROVIDER = process.env.LLM_PROVIDER || 'openai_compatible';
+const GEMINI_KEY = process.env.GEMINI_API_KEY || '';
+const PROVIDER =
+  process.env.LLM_PROVIDER || (GEMINI_KEY ? 'gemini' : 'openai_compatible');
 const BASE_URL = (process.env.LLM_BASE_URL || 'http://localhost:11434/v1').replace(/\/+$/, '');
-const API_KEY = process.env.LLM_API_KEY || 'ollama';
-const MODEL = process.env.LLM_MODEL || (PROVIDER === 'gemini' ? 'gemini-2.5-flash' : 'llama3.2');
+const API_KEY = process.env.LLM_API_KEY || GEMINI_KEY || 'ollama';
+const MODEL =
+  process.env.LLM_MODEL || (PROVIDER === 'gemini' ? 'gemini-3.5-flash-lite' : 'llama3.2');
 const BATCH_SIZE = 10;
+
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 async function callLLM(prompt: string): Promise<string> {
   if (PROVIDER === 'gemini') {
+    if (!API_KEY || API_KEY === 'ollama') {
+      throw new Error(
+        'Missing GEMINI_API_KEY. Create a .env file in the project root with GEMINI_API_KEY=your_key'
+      );
+    }
     const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
       MODEL
-    )}:generateContent?key=${encodeURIComponent(API_KEY)}`;
+    )}:generateContent`;
     const res = await fetch(url, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: {
+        'Content-Type': 'application/json',
+        'x-goog-api-key': API_KEY,
+      },
       body: JSON.stringify({
         contents: [{ parts: [{ text: prompt }] }],
-        generationConfig: { temperature: 0.25, responseMimeType: 'application/json' },
+        generationConfig: {
+          temperature: 0.25,
+          responseMimeType: 'application/json',
+        },
       }),
     });
-    if (!res.ok) throw new Error(`Gemini error ${res.status}: ${await res.text()}`);
+    if (!res.ok) {
+      const errText = await res.text();
+      const err = new Error(`Gemini error ${res.status}: ${errText}`) as Error & {
+        status?: number;
+      };
+      err.status = res.status;
+      throw err;
+    }
     const data = (await res.json()) as {
       candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }>;
     };
@@ -68,11 +114,33 @@ async function callLLM(prompt: string): Promise<string> {
       ],
     }),
   });
-  if (!res.ok) throw new Error(`API error ${res.status}: ${await res.text()}`);
+  if (!res.ok) {
+    const errText = await res.text();
+    const err = new Error(`API error ${res.status}: ${errText}`) as Error & { status?: number };
+    err.status = res.status;
+    throw err;
+  }
   const data = (await res.json()) as {
     choices?: Array<{ message?: { content?: string } }>;
   };
   return data.choices?.[0]?.message?.content || '[]';
+}
+
+async function callLLMWithRetry(prompt: string, maxAttempts = 4): Promise<string> {
+  let delayMs = 2500;
+  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+    try {
+      return await callLLM(prompt);
+    } catch (err) {
+      const status = (err as { status?: number })?.status;
+      const retryable = status === 429 || status === 500 || status === 503;
+      if (!retryable || attempt === maxAttempts) throw err;
+      console.warn(`Rate/transient error (${status}), retrying in ${delayMs}ms...`);
+      await sleep(delayMs);
+      delayMs *= 2;
+    }
+  }
+  return '[]';
 }
 
 function parseArray(raw: string): RawPackEntry[] {
@@ -125,6 +193,8 @@ function writePackIndex(levels: number[]): void {
 }
 
 async function main() {
+  console.log(`Provider: ${PROVIDER} | Model: ${MODEL}`);
+
   const ngsl = JSON.parse(
     fs.readFileSync(path.join(ROOT, 'src', 'data', 'ngsl.json'), 'utf8')
   ) as Record<string, Record<string, string[]>>;
@@ -158,7 +228,7 @@ async function main() {
 
   for (let i = 0; i < remaining.length; i += BATCH_SIZE) {
     const batch = remaining.slice(i, i + BATCH_SIZE);
-    const prompt = `Generate learning entries for these 10 English lemmas:
+    const prompt = `Generate learning entries for these ${batch.length} English lemmas:
 ${JSON.stringify(batch)}
 
 For each item, return an object with:
@@ -173,7 +243,7 @@ For each item, return an object with:
 Return strictly a JSON array.`;
 
     try {
-      const raw = await callLLM(prompt);
+      const raw = await callLLMWithRetry(prompt);
       const entries = parseArray(raw);
       for (const entry of entries) {
         const lvl = Math.min(10, Math.max(1, Math.round(Number(entry.level) || 5)));
@@ -192,8 +262,19 @@ Return strictly a JSON array.`;
       }
       writePackIndex(populatedLevels);
       console.log(`Processed ${Math.min(i + BATCH_SIZE, remaining.length)}/${remaining.length}`);
+      await sleep(250);
     } catch (err) {
+      const msg = String(err);
       console.error(`Batch ${i} failed:`, err);
+      if (
+        msg.includes('Missing GEMINI_API_KEY') ||
+        msg.includes('ECONNREFUSED') ||
+        msg.includes('401') ||
+        msg.includes('403')
+      ) {
+        console.error('Aborting early due to configuration or authentication error.');
+        process.exit(1);
+      }
     }
   }
 }

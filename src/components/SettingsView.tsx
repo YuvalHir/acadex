@@ -58,13 +58,14 @@ export function SettingsView({
 
   const handleProviderChange = (provider: LLMProvider) => {
     const defaultModel =
-      provider === 'gemini' ? 'gemini-2.5-flash' : 'llama-3.3-70b-versatile';
+      provider === 'gemini' ? 'gemini-3.5-flash-lite' : 'llama-3.3-70b-versatile';
     onUpdateSettings({
       ...settings,
       provider,
       modelId:
         settings.provider !== provider &&
-        (settings.modelId === 'gemini-2.5-flash' ||
+        (settings.modelId === 'gemini-3.5-flash-lite' ||
+          settings.modelId === 'gemini-2.5-flash' ||
           settings.modelId === 'llama-3.3-70b-versatile' ||
           !settings.modelId)
           ? defaultModel

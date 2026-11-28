@@ -12,7 +12,7 @@ export const STORAGE_KEYS = {
 export const DEFAULT_SETTINGS: AcadexSettings = {
   provider: 'gemini',
   apiKey: '',
-  modelId: 'gemini-2.5-flash',
+  modelId: 'gemini-3.5-flash-lite',
   openaiBaseUrl: 'https://api.openai.com/v1',
   targetL1: 'Hebrew',
   dailyGoal: 10,
