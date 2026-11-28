@@ -546,14 +546,14 @@ export function PlayView({
               <div className="mt-7 space-y-3">
                 {currentCard.kind === 'chunk' ? (
                   <>
-                    <AnimatePresence initial={false}>
+                    <AnimatePresence>
                       {revealStage >= 1 && (
                         <motion.div
-                          initial={{ opacity: 0, height: 0 }}
-                          animate={{ opacity: 1, height: 'auto' }}
-                          exit={{ opacity: 0, height: 0 }}
-                          transition={{ type: 'spring', stiffness: 320, damping: 28 }}
-                          className="overflow-hidden"
+                          key={`${currentCard.id}-l2`}
+                          initial={{ opacity: 0, y: 6 }}
+                          animate={{ opacity: 1, y: 0 }}
+                          exit={{ opacity: 0, y: -4 }}
+                          transition={{ type: 'spring', stiffness: 360, damping: 28 }}
                         >
                           <div className="editorial-inset rounded-xl p-4">
                             <div className="mb-1 text-[10px] font-semibold uppercase tracking-widest text-[var(--text-muted)]">
@@ -570,14 +570,14 @@ export function PlayView({
                       )}
                     </AnimatePresence>
 
-                    <AnimatePresence initial={false}>
+                    <AnimatePresence>
                       {revealStage >= 2 && (
                         <motion.div
-                          initial={{ opacity: 0, height: 0 }}
-                          animate={{ opacity: 1, height: 'auto' }}
-                          exit={{ opacity: 0, height: 0 }}
-                          transition={{ type: 'spring', stiffness: 320, damping: 28 }}
-                          className="overflow-hidden"
+                          key={`${currentCard.id}-l1`}
+                          initial={{ opacity: 0, y: 6 }}
+                          animate={{ opacity: 1, y: 0 }}
+                          exit={{ opacity: 0, y: -4 }}
+                          transition={{ type: 'spring', stiffness: 360, damping: 28 }}
                         >
                           <div
                             dir="rtl"
@@ -675,13 +675,13 @@ export function PlayView({
                       </button>
                     )}
 
-                    <AnimatePresence initial={false}>
+                    <AnimatePresence>
                       {clozeResult && currentCard.clozeCategory && (
                         <motion.div
-                          initial={{ opacity: 0, height: 0 }}
-                          animate={{ opacity: 1, height: 'auto' }}
-                          transition={{ type: 'spring', stiffness: 320, damping: 28 }}
-                          className="overflow-hidden"
+                          key={`${currentCard.id}-cloze-exp`}
+                          initial={{ opacity: 0, y: 6 }}
+                          animate={{ opacity: 1, y: 0 }}
+                          transition={{ type: 'spring', stiffness: 360, damping: 28 }}
                         >
                           <div className="editorial-inset space-y-1.5 rounded-xl p-4">
                             <div className="flex items-center justify-between gap-2">
