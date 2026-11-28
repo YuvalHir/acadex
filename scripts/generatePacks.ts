@@ -116,6 +116,14 @@ function writePack(level: number, entries: RawPackEntry[]): void {
   fs.writeFileSync(filePath, JSON.stringify(entries, null, 2));
 }
 
+function writePackIndex(levels: number[]): void {
+  fs.mkdirSync(PACKS_DIR, { recursive: true });
+  fs.writeFileSync(
+    path.join(PACKS_DIR, 'index.json'),
+    JSON.stringify({ levels: [...levels].sort((a, b) => a - b) }, null, 2)
+  );
+}
+
 async function main() {
   const ngsl = JSON.parse(
     fs.readFileSync(path.join(ROOT, 'src', 'data', 'ngsl.json'), 'utf8')
@@ -175,9 +183,14 @@ Return strictly a JSON array.`;
           packsByLevel.set(lvl, list);
         }
       }
+      const populatedLevels: number[] = [];
       for (const [lvl, list] of packsByLevel.entries()) {
-        if (list.length > 0) writePack(lvl, list);
+        if (list.length > 0) {
+          writePack(lvl, list);
+          populatedLevels.push(lvl);
+        }
       }
+      writePackIndex(populatedLevels);
       console.log(`Processed ${Math.min(i + BATCH_SIZE, remaining.length)}/${remaining.length}`);
     } catch (err) {
       console.error(`Batch ${i} failed:`, err);

@@ -778,9 +778,9 @@ export function PlayView({
           </button>
         </div>
 
-        {/* Mid-Session Game Switcher (Mix | Read | Fill | Match | Snap) + Level/XP */}
-        <div className="flex items-center justify-between gap-2">
-          <div className="flex items-center gap-1 overflow-x-auto">
+        {/* Mid-Session Game Switcher (Full-width 5-pill row, zero overflow) */}
+        <div className="flex items-center gap-1.5">
+          <div className="grid flex-1 grid-cols-5 gap-1">
             {(
               [
                 { id: 'mix', label: 'Mix' },
@@ -796,7 +796,7 @@ export function PlayView({
                   key={m.id}
                   type="button"
                   onClick={() => handleModeSwitch(m.id)}
-                  className="shrink-0 rounded-lg border px-2 py-0.5 text-[11px] font-medium transition active:scale-[0.97]"
+                  className="rounded-lg border px-1 py-1 text-center text-[11px] font-medium transition active:scale-[0.97]"
                   style={
                     active
                       ? {
@@ -814,52 +814,54 @@ export function PlayView({
                 </button>
               );
             })}
-
-            {hasApiKey && adaptive.preferredMood !== 'my_material' && (
-              <button
-                type="button"
-                disabled={isGeneratingAi}
-                onClick={handleGenerateAiFresh}
-                className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-[var(--accent-border)] bg-[var(--accent-tint)] px-2 py-0.5 text-[11px] font-medium text-[var(--accent)] active:scale-[0.97] disabled:opacity-50"
-              >
-                {isGeneratingAi ? (
-                  <Loader2 className="h-3 w-3 animate-spin" />
-                ) : (
-                  <Sparkles className="h-3 w-3" />
-                )}
-                <span>+10</span>
-              </button>
-            )}
           </div>
 
-          <div className="font-mono-tabular flex shrink-0 items-center gap-1.5 text-[11px]">
-            {adaptive.comboCount >= 3 && (
-              <motion.span
-                initial={{ scale: 0.8 }}
-                animate={{ scale: 1 }}
-                className="inline-flex items-center gap-0.5 font-semibold text-[var(--accent)]"
-              >
-                <Flame className="h-3 w-3" />
-                {adaptive.comboCount}x
-              </motion.span>
-            )}
-            <span className="text-[var(--text-muted)]">{adaptive.xp} XP</span>
-            <span className="rounded-md border border-[var(--border-hairline)] px-1.5 py-0.5 font-medium text-[var(--text-primary)]">
-              Lv {adaptive.userLevel.toFixed(1)} · {cefr}
-            </span>
-          </div>
+          {hasApiKey && adaptive.preferredMood !== 'my_material' && (
+            <button
+              type="button"
+              disabled={isGeneratingAi}
+              onClick={handleGenerateAiFresh}
+              className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-[var(--accent-border)] bg-[var(--accent-tint)] px-2 py-1 text-[11px] font-medium text-[var(--accent)] active:scale-[0.97] disabled:opacity-50"
+            >
+              {isGeneratingAi ? (
+                <Loader2 className="h-3 w-3 animate-spin" />
+              ) : (
+                <Sparkles className="h-3 w-3" />
+              )}
+              <span>+10</span>
+            </button>
+          )}
         </div>
 
-        {/* Thin Sprint Progress */}
+        {/* Thin Sprint Progress + Live Combo / XP / Level */}
         <div className="space-y-1">
-          <div className="font-mono-tabular flex items-center justify-between text-[10px] text-[var(--text-muted)]">
-            <span>
-              Sprint {sprintAnswered}/{sprintTarget}
-              {stats.streakDays > 0 ? ` · ${stats.streakDays}d` : ''}
-            </span>
-            {retryQueue.length > 0 && (
-              <span className="text-[var(--accent)]">{retryQueue.length} retry</span>
-            )}
+          <div className="font-mono-tabular flex items-center justify-between gap-2 text-[10px] text-[var(--text-muted)]">
+            <div className="flex items-center gap-2">
+              <span>
+                Sprint {sprintAnswered}/{sprintTarget}
+                {stats.streakDays > 0 ? ` · ${stats.streakDays}d` : ''}
+              </span>
+              {retryQueue.length > 0 && (
+                <span className="text-[var(--accent)]">{retryQueue.length} retry</span>
+              )}
+            </div>
+
+            <div className="flex items-center gap-1.5">
+              {adaptive.comboCount >= 3 && (
+                <motion.span
+                  initial={{ scale: 0.8 }}
+                  animate={{ scale: 1 }}
+                  className="inline-flex items-center gap-0.5 font-semibold text-[var(--accent)]"
+                >
+                  <Flame className="h-3 w-3" />
+                  {adaptive.comboCount}x
+                </motion.span>
+              )}
+              <span>{adaptive.xp} XP</span>
+              <span className="font-medium text-[var(--text-primary)]">
+                Lv {adaptive.userLevel.toFixed(1)} · {cefr}
+              </span>
+            </div>
           </div>
           <div
             className="h-[2px] w-full overflow-hidden rounded-full"

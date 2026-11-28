@@ -290,6 +290,25 @@ interface OfflinePackEntry {
 
 const packCache = new Map<number, AcademicCardContent[]>();
 const packPending = new Map<number, Promise<AcademicCardContent[]>>();
+let availableLevelsPromise: Promise<Set<number>> | null = null;
+
+function getAvailablePackLevels(): Promise<Set<number>> {
+  if (availableLevelsPromise) return availableLevelsPromise;
+  if (typeof window === 'undefined' || typeof fetch !== 'function') {
+    availableLevelsPromise = Promise.resolve(new Set());
+    return availableLevelsPromise;
+  }
+
+  availableLevelsPromise = fetch('/packs/index.json')
+    .then(async (res) => {
+      if (!res.ok) return new Set<number>();
+      const data = (await res.json()) as { levels?: number[] };
+      return new Set(Array.isArray(data?.levels) ? data.levels : []);
+    })
+    .catch(() => new Set<number>());
+
+  return availableLevelsPromise;
+}
 
 function convertPackEntries(entries: OfflinePackEntry[]): AcademicCardContent[] {
   const out: AcademicCardContent[] = [];
@@ -336,8 +355,10 @@ export async function loadLevelPack(level: number): Promise<AcademicCardContent[
     return [];
   }
 
-  const req = fetch(`/packs/level-${rounded}.json`)
-    .then(async (res) => {
+  const req = getAvailablePackLevels()
+    .then(async (levels) => {
+      if (!levels.has(rounded)) return [];
+      const res = await fetch(`/packs/level-${rounded}.json`);
       if (!res.ok) return [];
       const contentType = res.headers.get('content-type') || '';
       if (!contentType.includes('json')) return [];
@@ -367,6 +388,7 @@ export function getLoadedPackCards(): AcademicCardContent[] {
 export function clearPackCacheForTesting(): void {
   packCache.clear();
   packPending.clear();
+  availableLevelsPromise = null;
 }
 
 function getAllBuiltInPool(): AcademicCardContent[] {
