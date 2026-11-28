@@ -35,11 +35,12 @@ npm test         # Run Vitest unit tests
 npm run build    # Type-check and build production bundle to dist/
 ```
 
-### Cloudflare Pages CI/CD
+### Cloudflare Workers Builds & CI
 
-Pushes to `main` automatically run `.github/workflows/deploy.yml` via `cloudflare/wrangler-action@v3`. Configure these GitHub repository secrets to enable automated deployments:
-- `CLOUDFLARE_API_TOKEN`
-- `CLOUDFLARE_ACCOUNT_ID`
+- **Auto-Deploy:** Connected via **Cloudflare Workers Builds** on pushes to `main` (`wrangler.jsonc` static assets from `dist/`):
+  - **Build command:** `npm run build`
+  - **Deploy command:** `npx wrangler deploy`
+- **GitHub Actions CI:** `.github/workflows/deploy.yml` runs `npm test` and `npm run build` on every push and pull request.
 
 ---
 
