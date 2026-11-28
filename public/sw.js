@@ -1,4 +1,4 @@
-const CACHE_NAME = 'acadex-v1';
+const CACHE_NAME = 'acadex-v2';
 const APP_SHELL = ['/', '/index.html', '/manifest.json', '/icon.svg', '/icon-192.png', '/icon-512.png'];
 
 self.addEventListener('install', (event) => {
@@ -24,6 +24,26 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
+  // Network-first for HTML/navigation so new deployments never serve stale asset hashes
+  const isNavigation =
+    request.mode === 'navigate' || url.pathname === '/' || url.pathname === '/index.html';
+
+  if (isNavigation) {
+    event.respondWith(
+      fetch(request)
+        .then((response) => {
+          if (response && response.status === 200 && response.type === 'basic') {
+            const copy = response.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+          }
+          return response;
+        })
+        .catch(() => caches.match(request).then((cached) => cached || caches.match('/index.html')))
+    );
+    return;
+  }
+
+  // Cache-first with background refresh for static/hashed assets
   event.respondWith(
     caches.match(request).then((cached) => {
       const fetchPromise = fetch(request)
