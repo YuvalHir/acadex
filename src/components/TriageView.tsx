@@ -1,5 +1,12 @@
-import { useEffect, useState } from 'react';
-import { Check, CheckCheck, Info, Sparkles, X } from 'lucide-react';
+import { useEffect } from 'react';
+import {
+  AnimatePresence,
+  motion,
+  useMotionValue,
+  useTransform,
+  type PanInfo,
+} from 'framer-motion';
+import { Check, CheckCheck, Info, X } from 'lucide-react';
 import { CONNECTOR_CATEGORIES } from '../engine/lexicon';
 import type { ExtractionStats } from '../engine/extractor';
 import type { CandidateCard } from '../types';
@@ -13,6 +20,111 @@ interface TriageViewProps {
   onFinish: () => void;
 }
 
+interface SwipeCardProps {
+  candidate: CandidateCard;
+  onMarkKnown: () => void;
+  onAddToDeck: () => void;
+  onSkip: () => void;
+}
+
+function SwipeableTriageCard({
+  candidate,
+  onMarkKnown,
+  onAddToDeck,
+  onSkip,
+}: SwipeCardProps) {
+  const x = useMotionValue(0);
+  const rotate = useTransform(x, [-220, 0, 220], [-7, 0, 7]);
+  const knowOpacity = useTransform(x, [-130, -30, 0], [1, 0.35, 0]);
+  const addOpacity = useTransform(x, [0, 30, 130], [0, 0.35, 1]);
+
+  const handleDragEnd = (_: MouseEvent | TouchEvent | PointerEvent, info: PanInfo) => {
+    if (info.offset.x < -90 || info.velocity.x < -420) {
+      onMarkKnown();
+    } else if (info.offset.x > 90 || info.velocity.x > 420) {
+      onAddToDeck();
+    }
+  };
+
+  return (
+    <motion.article
+      style={{ x, rotate }}
+      drag="x"
+      dragConstraints={{ left: 0, right: 0 }}
+      dragElastic={0.65}
+      onDragEnd={handleDragEnd}
+      initial={{ opacity: 0, scale: 0.97, y: 12 }}
+      animate={{ opacity: 1, scale: 1, y: 0 }}
+      exit={{ opacity: 0, scale: 0.94, transition: { duration: 0.16 } }}
+      transition={{ type: 'spring', stiffness: 360, damping: 28 }}
+      className="obsidian-surface relative flex flex-1 cursor-grab flex-col justify-between rounded-2xl p-6 select-none active:cursor-grabbing sm:p-7"
+    >
+      {/* Subtle Swipe Indicators */}
+      <motion.div
+        style={{ opacity: knowOpacity }}
+        className="pointer-events-none absolute top-5 right-5 rounded-lg border border-[#F59E0B]/50 bg-[#F59E0B]/10 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-[#F59E0B]"
+      >
+        Already Know
+      </motion.div>
+
+      <motion.div
+        style={{ opacity: addOpacity }}
+        className="pointer-events-none absolute top-5 left-5 rounded-lg border border-[#10B981]/50 bg-[#10B981]/10 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-[#10B981]"
+      >
+        Add to Deck
+      </motion.div>
+
+      <div className="space-y-4">
+        <div className="flex items-center justify-between gap-2 text-[11px] font-medium uppercase tracking-widest">
+          <span className="text-[#F59E0B]">
+            {candidate.kind === 'cloze' ? 'Logic-Cloze' : 'i+1 Chunk'}
+          </span>
+          <span className="font-mono-tabular text-[#8E8E93]">
+            {candidate.enriched ? 'Ready' : 'Local Preview'}
+          </span>
+        </div>
+
+        <div>
+          <div className="text-[11px] uppercase tracking-wider text-[#8E8E93]">Target</div>
+          <div className="mt-0.5 text-lg font-medium tracking-tight text-[#F59E0B]">
+            {candidate.targetChunk}
+          </div>
+        </div>
+
+        <p className="font-editorial text-[19px] leading-[1.6] text-[#F4F4F5]">
+          {candidate.kind === 'cloze' && candidate.clozeSentence
+            ? candidate.clozeSentence
+            : candidate.sentence}
+        </p>
+
+        <div className="space-y-2 rounded-xl border border-white/[0.08] bg-[#09090B] p-4 text-sm">
+          {candidate.clozeCategory && (
+            <div className="text-[11px] font-semibold uppercase tracking-wider text-[#F59E0B]">
+              {CONNECTOR_CATEGORIES[candidate.clozeCategory].label}
+            </div>
+          )}
+          <p className="leading-relaxed text-[#8E8E93]">{candidate.l2Rephrase}</p>
+          <p dir="rtl" className="text-right font-medium text-[#10B981]">
+            {candidate.l1Translation}
+          </p>
+        </div>
+      </div>
+
+      <div className="mt-5 flex items-center justify-between border-t border-white/[0.06] pt-3 text-[11px] text-[#8E8E93]">
+        <span>← Swipe: Known</span>
+        <button
+          type="button"
+          onClick={onSkip}
+          className="underline decoration-white/20 transition hover:text-[#F4F4F5]"
+        >
+          Skip
+        </button>
+        <span>Swipe: Add →</span>
+      </div>
+    </motion.article>
+  );
+}
+
 export function TriageView({
   candidates,
   stats,
@@ -21,7 +133,6 @@ export function TriageView({
   onSkip,
   onFinish,
 }: TriageViewProps) {
-  const [touchStartX, setTouchStartX] = useState<number | null>(null);
   const current = candidates[0] ?? null;
 
   useEffect(() => {
@@ -46,154 +157,108 @@ export function TriageView({
 
   if (!current) {
     return (
-      <div className="glass-card my-8 flex flex-col items-center rounded-3xl p-8 text-center">
-        <div className="mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-500/20 text-emerald-300">
-          <CheckCheck className="h-6 w-6" />
+      <motion.div
+        initial={{ opacity: 0, y: 8 }}
+        animate={{ opacity: 1, y: 0 }}
+        className="obsidian-surface my-10 flex flex-col items-center rounded-2xl p-8 text-center"
+      >
+        <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-xl border border-white/[0.08] bg-[#09090B] text-[#10B981]">
+          <CheckCheck className="h-5 w-5" />
         </div>
-        <h2 className="text-lg font-semibold text-white">Triage Complete</h2>
-        <p className="mt-1.5 text-sm text-slate-400">
-          Selected cards are scheduled in your FSRS queue and ready to review.
+        <h2 className="text-lg font-medium tracking-tight text-[#F4F4F5]">Triage Complete</h2>
+        <p className="mt-1.5 text-sm text-[#8E8E93]">
+          Selected cards are initialized in your FSRS review queue.
         </p>
         <button
           type="button"
           onClick={onFinish}
-          className="mt-5 rounded-xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white hover:bg-indigo-500"
+          className="mt-5 rounded-xl bg-[#F59E0B] px-5 py-2.5 text-sm font-semibold text-[#09090B] transition-transform active:scale-[0.97]"
         >
           Start Reviewing
         </button>
-      </div>
+      </motion.div>
     );
   }
 
   return (
-    <div className="flex min-h-[calc(100dvh-9rem)] flex-col justify-between gap-4">
-      {/* Triage Header & Extraction Summary */}
-      <div className="space-y-2">
+    <div className="flex min-h-[calc(100dvh-9.5rem)] flex-col justify-between gap-4">
+      <div className="space-y-2.5 pt-1">
         <div className="flex items-center justify-between">
           <div>
-            <h1 className="text-base font-semibold text-white">Fast Triage</h1>
-            <p className="text-xs text-slate-400">
-              {candidates.length} candidate{candidates.length === 1 ? '' : 's'} remaining
+            <h1 className="text-base font-medium tracking-tight text-[#F4F4F5]">Fast Triage</h1>
+            <p className="font-mono-tabular text-xs text-[#8E8E93]">
+              {candidates.length} remaining
             </p>
           </div>
           <button
             type="button"
             onClick={onFinish}
-            className="rounded-xl border border-slate-700/80 px-3 py-1.5 text-xs font-medium text-slate-300 hover:text-white"
+            className="rounded-xl border border-white/[0.08] bg-[#121215] px-3 py-1.5 text-xs font-medium text-[#8E8E93] transition hover:text-[#F4F4F5] active:scale-[0.97]"
           >
             Done
           </button>
         </div>
 
         {stats && (
-          <div className="flex flex-wrap items-center gap-2 rounded-2xl border border-slate-800 bg-slate-900/65 px-3.5 py-2 text-[11px] text-slate-300">
-            <span className="font-semibold text-cyan-300">{stats.clozeCount} Logic-Cloze</span>
-            <span>•</span>
-            <span className="font-semibold text-indigo-300">{stats.chunkCount} i+1 Chunks</span>
-            <span>•</span>
-            <span className="text-slate-400">
-              Filtered {stats.filteredTooEasy} too-easy &amp; {stats.filteredTooDense} dense
+          <div className="font-mono-tabular flex flex-wrap items-center gap-2 rounded-xl border border-white/[0.08] bg-[#121215] px-3.5 py-2 text-[11px] text-[#8E8E93]">
+            <span className="text-[#F59E0B]">{stats.clozeCount} cloze</span>
+            <span>·</span>
+            <span className="text-[#F4F4F5]">{stats.chunkCount} i+1</span>
+            <span>·</span>
+            <span>
+              {stats.filteredTooEasy} easy / {stats.filteredTooDense} dense filtered
             </span>
           </div>
         )}
 
         {stats?.llmError && (
-          <div className="flex items-start gap-2 rounded-2xl border border-amber-500/35 bg-amber-500/10 p-3 text-xs text-amber-200">
+          <div className="flex items-start gap-2 rounded-xl border border-[#F59E0B]/30 bg-[#F59E0B]/10 p-3 text-xs text-[#F59E0B]">
             <Info className="mt-0.5 h-4 w-4 shrink-0" />
             <span>{stats.llmError}</span>
           </div>
         )}
       </div>
 
-      {/* Candidate Preview Card (Swipeable on mobile) */}
-      <article
-        onTouchStart={(e) => setTouchStartX(e.changedTouches[0]?.clientX ?? null)}
-        onTouchEnd={(e) => {
-          if (touchStartX === null) return;
-          const deltaX = (e.changedTouches[0]?.clientX ?? touchStartX) - touchStartX;
-          setTouchStartX(null);
-          if (deltaX < -75) onMarkKnown(current);
-          else if (deltaX > 75) onAddToDeck(current);
-        }}
-        className="glass-card flex flex-1 flex-col justify-between rounded-3xl p-5 sm:p-6"
-      >
-        <div className="space-y-4">
-          <div className="flex items-center justify-between gap-2">
-            <span
-              className={`rounded-full px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider ${
-                current.kind === 'cloze'
-                  ? 'bg-cyan-500/15 text-cyan-300 ring-1 ring-cyan-400/30'
-                  : 'bg-indigo-500/15 text-indigo-300 ring-1 ring-indigo-400/30'
-              }`}
-            >
-              {current.kind === 'cloze' ? 'Logic-Cloze' : 'i+1 Chunk'}
-            </span>
+      {/* Swipeable Deck */}
+      <div className="relative flex flex-1 flex-col">
+        {candidates.length > 1 && (
+          <div className="pointer-events-none absolute inset-x-3 -bottom-2 h-6 rounded-b-2xl border border-white/[0.05] bg-[#121215]/60" />
+        )}
+        <AnimatePresence mode="wait">
+          <SwipeableTriageCard
+            key={current.id}
+            candidate={current}
+            onMarkKnown={() => onMarkKnown(current)}
+            onAddToDeck={() => onAddToDeck(current)}
+            onSkip={() => onSkip(current)}
+          />
+        </AnimatePresence>
+      </div>
 
-            <span className="inline-flex items-center gap-1 rounded-full bg-slate-800/80 px-2.5 py-1 text-[11px] text-slate-300">
-              <Sparkles className="h-3 w-3 text-indigo-300" />
-              {current.enriched ? 'Ready' : 'Local Preview'}
-            </span>
-          </div>
-
-          <div>
-            <div className="text-xs font-medium uppercase tracking-wider text-slate-400">
-              Target
-            </div>
-            <div className="mt-1 text-lg font-bold text-indigo-200">{current.targetChunk}</div>
-          </div>
-
-          <p className="text-base leading-relaxed text-slate-100">
-            {current.kind === 'cloze' && current.clozeSentence
-              ? current.clozeSentence
-              : current.sentence}
-          </p>
-
-          <div className="space-y-2 rounded-2xl border border-slate-800 bg-slate-950/60 p-4 text-sm">
-            {current.clozeCategory && (
-              <div className="text-xs font-semibold text-cyan-300">
-                Category: {CONNECTOR_CATEGORIES[current.clozeCategory].label}
-              </div>
-            )}
-            <p className="text-slate-300">{current.l2Rephrase}</p>
-            <p dir="rtl" className="text-right font-medium text-emerald-300">
-              {current.l1Translation}
-            </p>
-          </div>
-        </div>
-
-        <div className="mt-4 flex items-center justify-between text-[11px] text-slate-500">
-          <span>Swipe left: Already Know</span>
-          <button
-            type="button"
-            onClick={() => onSkip(current)}
-            className="underline decoration-slate-600 hover:text-slate-300"
-          >
-            Skip card
-          </button>
-          <span>Swipe right: Add to Deck</span>
-        </div>
-      </article>
-
-      {/* Bottom Thumb Zone Controls */}
-      <div className="shrink-0 grid grid-cols-2 gap-3 pt-1">
+      {/* Tactile Bottom Controls */}
+      <div className="grid shrink-0 grid-cols-2 gap-3 pt-1">
         <button
           type="button"
           onClick={() => onMarkKnown(current)}
-          className="flex min-h-14 items-center justify-center gap-2 rounded-2xl border border-slate-700 bg-slate-900/90 px-4 py-3 text-sm font-semibold text-slate-200 transition hover:border-slate-500 active:scale-[0.98]"
+          className="obsidian-surface flex min-h-13 items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-medium text-[#F4F4F5] transition hover:border-[#F59E0B]/40 active:scale-[0.97]"
         >
-          <X className="h-4 w-4 text-amber-300" />
+          <X className="h-4 w-4 text-[#F59E0B]" />
           <span>Already Know</span>
-          <span className="hidden text-xs text-slate-500 sm:inline">(Space)</span>
+          <span className="font-mono-tabular hidden text-[11px] text-[#8E8E93] sm:inline">
+            Space
+          </span>
         </button>
 
         <button
           type="button"
           onClick={() => onAddToDeck(current)}
-          className="flex min-h-14 items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-4 py-3 text-sm font-semibold text-white shadow-lg shadow-indigo-500/20 transition hover:bg-indigo-500 active:scale-[0.98]"
+          className="flex min-h-13 items-center justify-center gap-2 rounded-xl bg-[#F59E0B] px-4 py-3 text-sm font-semibold text-[#09090B] transition active:scale-[0.97]"
         >
           <Check className="h-4 w-4" />
           <span>Add to Deck</span>
-          <span className="hidden text-xs text-indigo-200 sm:inline">(Enter)</span>
+          <span className="font-mono-tabular hidden text-[11px] text-[#09090B]/70 sm:inline">
+            Enter
+          </span>
         </button>
       </div>
     </div>

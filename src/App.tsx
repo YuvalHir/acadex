@@ -68,7 +68,7 @@ export function App() {
 
         if (result.candidates.length === 0) {
           setExtractError(
-            'No new i+1 sentences or academic connectors were detected. Try pasting a longer passage or reviewing your Known Words filter.'
+            'No new i+1 sentences or academic connectors were detected. Try pasting a longer passage or checking your Known Words filter.'
           );
           return;
         }
@@ -202,26 +202,19 @@ export function App() {
   ];
 
   return (
-    <div className="min-h-dvh bg-[#090d16] text-slate-100">
-      {/* Subtle Ambient Background Glow */}
-      <div className="pointer-events-none fixed inset-0 overflow-hidden">
-        <div className="absolute -top-32 left-1/2 h-72 w-96 -translate-x-1/2 rounded-full bg-indigo-600/15 blur-3xl" />
-        <div className="absolute right-0 bottom-0 h-64 w-80 rounded-full bg-cyan-500/10 blur-3xl" />
-      </div>
-
-      {/* Main Content Container */}
-      <main className="pt-safe relative mx-auto max-w-2xl px-4 pb-24">
-        <div className="mb-3 flex items-center justify-between pt-2">
-          <div className="flex items-center gap-2">
-            <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-gradient-to-br from-indigo-500 to-cyan-400 text-xs font-black text-slate-950">
-              A
+    <div className="min-h-dvh bg-[#09090B] text-[#F4F4F5]">
+      <main className="pt-safe mx-auto max-w-2xl px-4 pb-28">
+        {/* Minimal Obsidian Top Bar */}
+        <div className="mb-4 flex items-center justify-between pt-2">
+          <div className="flex items-center gap-2.5">
+            <div className="flex h-6 w-6 items-center justify-center rounded-md border border-white/10 bg-[#121215] text-[11px] font-semibold text-[#F4F4F5]">
+              A<span className="text-[#F59E0B]">.</span>
             </div>
-            <span className="text-sm font-bold tracking-tight text-white">Acadex</span>
-            <span className="rounded-md bg-slate-800/80 px-1.5 py-0.5 text-[10px] font-medium text-slate-400">
-              SLA · FSRS
-            </span>
+            <span className="text-sm font-medium tracking-tight text-[#F4F4F5]">Acadex</span>
           </div>
-          <span className="text-xs text-slate-500">{cards.length} cards in deck</span>
+          <span className="font-mono-tabular text-[11px] text-[#8E8E93]">
+            {cards.length} deck
+          </span>
         </div>
 
         {activeTab === 'review' && (
@@ -271,12 +264,12 @@ export function App() {
         )}
       </main>
 
-      {/* Bottom Tab Navigation (Thumb Ergonomics) */}
+      {/* Floating Glassmorphic Bottom Tab Bar */}
       <nav
         aria-label="Primary navigation"
-        className="glass-bar pb-safe fixed right-0 bottom-0 left-0 z-30"
+        className="fixed bottom-[max(0.75rem,env(safe-area-inset-bottom))] left-1/2 z-30 w-[calc(100%-2rem)] max-w-md -translate-x-1/2 rounded-2xl border border-white/10 bg-[#121215]/80 px-2 py-1.5 backdrop-blur-xl"
       >
-        <div className="mx-auto flex max-w-2xl items-center justify-around px-2 pt-2">
+        <div className="flex items-center justify-around">
           {navItems.map((item) => {
             const Icon = item.icon;
             const isActive = activeTab === item.id;
@@ -285,14 +278,14 @@ export function App() {
                 key={item.id}
                 type="button"
                 onClick={() => setActiveTab(item.id)}
-                className={`relative flex min-w-16 flex-col items-center gap-1 rounded-xl px-3 py-1.5 text-[11px] font-medium transition ${
-                  isActive ? 'text-indigo-300' : 'text-slate-400 hover:text-slate-200'
+                className={`relative flex min-w-16 flex-col items-center gap-1 rounded-xl px-3 py-1.5 text-[11px] font-medium transition active:scale-[0.97] ${
+                  isActive ? 'text-[#F59E0B]' : 'text-[#8E8E93] hover:text-[#F4F4F5]'
                 }`}
               >
                 <div className="relative">
-                  <Icon className="h-5 w-5" />
+                  <Icon className="h-[18px] w-[18px]" />
                   {typeof item.badge === 'number' && item.badge > 0 && (
-                    <span className="absolute -top-1.5 -right-2.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-indigo-500 px-1 text-[10px] font-bold text-white">
+                    <span className="font-mono-tabular absolute -top-1.5 -right-2.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-[#F59E0B] px-1 text-[10px] font-semibold text-[#09090B]">
                       {item.badge}
                     </span>
                   )}

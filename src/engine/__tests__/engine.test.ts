@@ -86,5 +86,20 @@ Supercalifragilistic xanthophyll stoichiometry exacerbates hyperosmotic depolari
     const reviewed = scheduleAcadexCard(card, Rating.Easy, now);
     expect(reviewed.fsrs.due.getTime()).toBeGreaterThan(now.getTime());
     expect(isCardDue(reviewed, now)).toBe(false);
+    expect(reviewed.fsrs.reps).toBe(1);
+    expect(reviewed.fsrs.stability).toBeGreaterThan(0);
+    expect(reviewed.fsrs.difficulty).toBeGreaterThan(0);
+    expect(reviewed.fsrs.scheduled_days).toBeGreaterThan(0);
+    expect(reviewed.fsrs.state).toBeDefined();
+
+    // Verify localStorage JSON serialization & Date revival round-trip
+    const serialized = JSON.stringify([reviewed]);
+    const parsed = JSON.parse(serialized);
+    expect(parsed[0].fsrs.stability).toBe(reviewed.fsrs.stability);
+    expect(parsed[0].fsrs.difficulty).toBe(reviewed.fsrs.difficulty);
+    expect(parsed[0].fsrs.elapsed_days).toBe(reviewed.fsrs.elapsed_days);
+    expect(parsed[0].fsrs.scheduled_days).toBe(reviewed.fsrs.scheduled_days);
+    expect(parsed[0].fsrs.reps).toBe(1);
+    expect(new Date(parsed[0].fsrs.due).getTime()).toBe(reviewed.fsrs.due.getTime());
   });
 });

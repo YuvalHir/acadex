@@ -12,7 +12,9 @@
     "deploy": "wrangler deploy"
   },
   "dependencies": {
+    "framer-motion": "^14.14.0",
     "lucide-react": "^0.469.0",
+    "pdfjs-dist": "^6.5.438",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "ts-fsrs": "^4.5.2"
