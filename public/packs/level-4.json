@@ -3300,16 +3300,43 @@
     "l1Hebrew": "כעס"
   },
   {
-    "lemma": "pub",
-    "level": 4,
-    "chillSentence": "Let us meet at the local pub for dinner tonight.",
-    "sharpSentence": "The neighborhood pub served as the primary gathering venue for the community association.",
-    "l2Rephrase": "a casual bar serving drinks and food",
-    "synonymDistractors": [
-      "a quiet library",
-      "a corporate office"
+    "word": "pub",
+    "difficulty": 4,
+    "sentences": [
+      "We met at the pub after work.",
+      "The pub serves cold drinks.",
+      "He owns a pub in the village."
     ],
-    "l1Hebrew": "פאב / בית מרزة"
+    "plainMeaning": "a place where people drink and meet",
+    "everyday": "bar",
+    "everydays": [
+      "bar",
+      "bar",
+      "bar"
+    ],
+    "trueMeaningPair": {
+      "correct": "We met at the pub after work.",
+      "flippedLogic": "We met at the bank after work."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We met at the pub after work.",
+        "flippedLogic": "We met at the bank after work."
+      },
+      {
+        "correct": "The pub serves cold drinks.",
+        "flippedLogic": "The library serves cold drinks."
+      },
+      {
+        "correct": "He owns a pub in the village.",
+        "flippedLogic": "He owns a bank in the village."
+      }
+    ],
+    "decoys": [
+      "library",
+      "bank"
+    ],
+    "hebrew": "פאב"
   },
   {
     "lemma": "perception",
@@ -3719,16 +3746,43 @@
     "l1Hebrew": "יחס"
   },
   {
-    "lemma": "essay",
-    "level": 4,
-    "chillSentence": "I need to write a long history essay before Monday morning.",
-    "sharpSentence": "The academic essay examines the socioeconomic factors driving urban renewable energy adoption.",
-    "l2Rephrase": "a short piece of writing",
-    "synonymDistractors": [
-      "a math formula",
-      "a novel book"
+    "word": "essay",
+    "difficulty": 4,
+    "sentences": [
+      "Students must hand in an essay on Friday.",
+      "The essay argues for change.",
+      "She wrote an essay about her trip."
     ],
-    "l1Hebrew": "חיבור"
+    "plainMeaning": "a short piece of writing on one subject",
+    "everyday": "written piece",
+    "everydays": [
+      "written piece",
+      "written piece",
+      "written piece"
+    ],
+    "trueMeaningPair": {
+      "correct": "Students must hand in an essay on Friday.",
+      "flippedLogic": "Students must hand in a poem on Friday."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Students must hand in an essay on Friday.",
+        "flippedLogic": "Students must hand in a poem on Friday."
+      },
+      {
+        "correct": "The essay argues for change.",
+        "flippedLogic": "The poem argues for change."
+      },
+      {
+        "correct": "She wrote an essay about her trip.",
+        "flippedLogic": "She wrote a novel about her trip."
+      }
+    ],
+    "decoys": [
+      "poem",
+      "novel"
+    ],
+    "hebrew": "חיבור"
   },
   {
     "lemma": "scream",
@@ -3825,16 +3879,43 @@
     "l1Hebrew": "סמל"
   },
   {
-    "lemma": "apartment",
-    "level": 4,
-    "chillSentence": "She rents a small apartment near the busy subway station.",
-    "sharpSentence": "Urban apartment complexes often utilize centralized HVAC systems to optimize energy efficiency.",
-    "l2Rephrase": "home inside a larger building",
-    "synonymDistractors": [
-      "office suite",
-      "department store"
+    "word": "apartment",
+    "difficulty": 4,
+    "sentences": [
+      "They rent an apartment downtown.",
+      "The apartment has two bedrooms.",
+      "She moved into a new apartment."
     ],
-    "l1Hebrew": "דירה"
+    "plainMeaning": "a set of rooms to live in, in a larger building",
+    "everyday": "flat",
+    "everydays": [
+      "flat",
+      "flat",
+      "flat"
+    ],
+    "trueMeaningPair": {
+      "correct": "They rent an apartment downtown.",
+      "flippedLogic": "They rent a farm downtown."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They rent an apartment downtown.",
+        "flippedLogic": "They rent a farm downtown."
+      },
+      {
+        "correct": "The apartment has two bedrooms.",
+        "flippedLogic": "The barn has two bedrooms."
+      },
+      {
+        "correct": "She moved into a new apartment.",
+        "flippedLogic": "She moved into a new tent."
+      }
+    ],
+    "decoys": [
+      "house",
+      "office"
+    ],
+    "hebrew": "דירה"
   },
   {
     "lemma": "demonstration",
@@ -4008,16 +4089,43 @@
     "l1Hebrew": "חדשנות"
   },
   {
-    "lemma": "album",
-    "level": 4,
-    "chillSentence": "My grandmother keeps old family photos inside a heavy leather album.",
-    "sharpSentence": "The indie rock band recorded their debut studio album over a cold winter.",
-    "l2Rephrase": "a collection of songs or photos",
-    "synonymDistractors": [
-      "a single ticket",
-      "a reading book"
+    "word": "album",
+    "difficulty": 4,
+    "sentences": [
+      "The band released a new album.",
+      "I listened to the whole album.",
+      "Her first album sold well."
     ],
-    "l1Hebrew": "אלבום"
+    "plainMeaning": "a collection of songs released together",
+    "everyday": "record",
+    "everydays": [
+      "record",
+      "record",
+      "record"
+    ],
+    "trueMeaningPair": {
+      "correct": "The band released a new album.",
+      "flippedLogic": "The band released a new novel."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The band released a new album.",
+        "flippedLogic": "The band released a new novel."
+      },
+      {
+        "correct": "I listened to the whole album.",
+        "flippedLogic": "I read the whole novel."
+      },
+      {
+        "correct": "Her first album sold well.",
+        "flippedLogic": "Her first poster sold well."
+      }
+    ],
+    "decoys": [
+      "novel",
+      "poster"
+    ],
+    "hebrew": "אלבום"
   },
   {
     "word": "singer",
@@ -4753,16 +4861,43 @@
     "hebrew": "בימינו"
   },
   {
-    "lemma": "poem",
-    "level": 4,
-    "chillSentence": "The teacher asked us to read a short poem aloud.",
-    "sharpSentence": "The literary analysis compared the structure of the poem to classical Greek drama.",
-    "l2Rephrase": "A piece of writing written in verse.",
-    "synonymDistractors": [
-      "news article",
-      "financial report"
+    "word": "poem",
+    "difficulty": 4,
+    "sentences": [
+      "She wrote a poem for him.",
+      "The poem rhymes.",
+      "Children learned the poem by heart."
     ],
-    "l1Hebrew": "שיר"
+    "plainMeaning": "a piece of writing arranged in lines with rhythm",
+    "everyday": "verse",
+    "everydays": [
+      "verse",
+      "verse",
+      "verse"
+    ],
+    "trueMeaningPair": {
+      "correct": "She wrote a poem for him.",
+      "flippedLogic": "She wrote a recipe for him."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She wrote a poem for him.",
+        "flippedLogic": "She wrote a recipe for him."
+      },
+      {
+        "correct": "The poem rhymes.",
+        "flippedLogic": "The report rhymes."
+      },
+      {
+        "correct": "Children learned the poem by heart.",
+        "flippedLogic": "Children learned the recipe by heart."
+      }
+    ],
+    "decoys": [
+      "recipe",
+      "report"
+    ],
+    "hebrew": "שיר"
   },
   {
     "lemma": "agricultural",
@@ -4801,16 +4936,43 @@
     "l1Hebrew": "אלכוהול"
   },
   {
-    "lemma": "festival",
-    "level": 4,
-    "chillSentence": "The town holds a huge music festival every summer by the lake.",
-    "sharpSentence": "Cultural anthropologists study how a traditional harvest festival reinforces community solidarity and shared identity.",
-    "l2Rephrase": "celebration with performances and public events",
-    "synonymDistractors": [
-      "business meeting",
-      "silent protest"
+    "word": "festival",
+    "difficulty": 4,
+    "sentences": [
+      "The town holds a festival every June.",
+      "Thousands attended the music festival.",
+      "We went to the film festival."
     ],
-    "l1Hebrew": "פסטיבל"
+    "plainMeaning": "a series of events held to celebrate something",
+    "everyday": "celebration",
+    "everydays": [
+      "celebration",
+      "celebration",
+      "celebration"
+    ],
+    "trueMeaningPair": {
+      "correct": "The town holds a festival every June.",
+      "flippedLogic": "The town holds a funeral every June."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The town holds a festival every June.",
+        "flippedLogic": "The town holds a funeral every June."
+      },
+      {
+        "correct": "Thousands attended the music festival.",
+        "flippedLogic": "Thousands attended the music exam."
+      },
+      {
+        "correct": "We went to the film festival.",
+        "flippedLogic": "We went to the film exam."
+      }
+    ],
+    "decoys": [
+      "funeral",
+      "exam"
+    ],
+    "hebrew": "פסטיבל"
   },
   {
     "lemma": "vegetable",
@@ -4825,16 +4987,43 @@
     "l1Hebrew": "ירק"
   },
   {
-    "lemma": "van",
-    "level": 4,
-    "chillSentence": "They loaded all the boxes into the back of a large white van.",
-    "sharpSentence": "Delivery logistics companies often utilize a specialized cargo van to navigate narrow urban environments.",
-    "l2Rephrase": "large motor vehicle for carrying goods",
-    "synonymDistractors": [
-      "fast motorcycle",
-      "passenger train"
+    "word": "van",
+    "difficulty": 4,
+    "sentences": [
+      "A van delivered the parcels.",
+      "He drives a white van.",
+      "They loaded the van with boxes."
     ],
-    "l1Hebrew": "טנדר / מסחרית"
+    "plainMeaning": "a small covered vehicle for carrying goods",
+    "everyday": "small lorry",
+    "everydays": [
+      "small lorry",
+      "small lorry",
+      "small lorry"
+    ],
+    "trueMeaningPair": {
+      "correct": "A van delivered the parcels.",
+      "flippedLogic": "A plane delivered the parcels."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A van delivered the parcels.",
+        "flippedLogic": "A plane delivered the parcels."
+      },
+      {
+        "correct": "He drives a white van.",
+        "flippedLogic": "He drives a white bicycle."
+      },
+      {
+        "correct": "They loaded the van with boxes.",
+        "flippedLogic": "They loaded the bicycle with boxes."
+      }
+    ],
+    "decoys": [
+      "bicycle",
+      "plane"
+    ],
+    "hebrew": "טנדר"
   },
   {
     "word": "confident",
@@ -4876,16 +5065,43 @@
     "hebrew": "בטוח"
   },
   {
-    "lemma": "planet",
-    "level": 4,
-    "chillSentence": "Earth is the only planet we know that has liquid water.",
-    "sharpSentence": "Astronomers discovered a distant extrasolar planet orbiting a red dwarf star in a habitable zone.",
-    "l2Rephrase": "large round body orbiting a star",
-    "synonymDistractors": [
-      "bright comet",
-      "burning star"
+    "word": "planet",
+    "difficulty": 4,
+    "sentences": [
+      "Mars is a red planet.",
+      "Scientists found a new planet.",
+      "Earth is our home planet."
     ],
-    "l1Hebrew": "כוכב לכת"
+    "plainMeaning": "a large round object that moves around a star",
+    "everyday": "world",
+    "everydays": [
+      "world",
+      "world",
+      "world"
+    ],
+    "trueMeaningPair": {
+      "correct": "Mars is a red planet.",
+      "flippedLogic": "Mars is a red star."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Mars is a red planet.",
+        "flippedLogic": "Mars is a red star."
+      },
+      {
+        "correct": "Scientists found a new planet.",
+        "flippedLogic": "Scientists found a new star."
+      },
+      {
+        "correct": "Earth is our home planet.",
+        "flippedLogic": "Earth is our home moon."
+      }
+    ],
+    "decoys": [
+      "star",
+      "moon"
+    ],
+    "hebrew": "כוכב לכת"
   },
   {
     "lemma": "curve",
