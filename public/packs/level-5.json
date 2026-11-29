@@ -1225,16 +1225,43 @@
     "l1Hebrew": "אַרְכֵאוֹלוֹגְיָה"
   },
   {
-    "lemma": "architect",
-    "level": 5,
-    "chillSentence": "The architect designed a modern house with huge glass windows.",
-    "sharpSentence": "The lead software architect designed a scalable microservices framework for the enterprise application.",
-    "l2Rephrase": "Person who designs buildings",
-    "synonymDistractors": [
-      "construction worker",
-      "interior decorator"
+    "word": "architect",
+    "difficulty": 5,
+    "sentences": [
+      "The architect drew the plans.",
+      "She is a famous architect.",
+      "An architect visited the site."
     ],
-    "l1Hebrew": "אַדְרִיכָל"
+    "plainMeaning": "a person who designs buildings",
+    "everyday": "building designer",
+    "everydays": [
+      "building designer",
+      "building designer",
+      "building designer"
+    ],
+    "trueMeaningPair": {
+      "correct": "The architect drew the plans.",
+      "flippedLogic": "The painter drew the plans."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The architect drew the plans.",
+        "flippedLogic": "The painter drew the plans."
+      },
+      {
+        "correct": "She is a famous architect.",
+        "flippedLogic": "She is a famous painter."
+      },
+      {
+        "correct": "An architect visited the site.",
+        "flippedLogic": "A farmer visited the site."
+      }
+    ],
+    "decoys": [
+      "builder",
+      "painter"
+    ],
+    "hebrew": "אדריכל"
   },
   {
     "lemma": "array",
@@ -2162,16 +2189,43 @@
     "l1Hebrew": "קמפוס"
   },
   {
-    "lemma": "candidate",
-    "level": 5,
-    "chillSentence": "Every political candidate promised to improve local parks and schools.",
-    "sharpSentence": "Each qualified candidate must complete a rigorous technical interview before final selection.",
-    "l2Rephrase": "person applying for a position",
-    "synonymDistractors": [
-      "current employee",
-      "voting booth"
+    "word": "candidate",
+    "difficulty": 5,
+    "sentences": [
+      "The candidate gave a speech.",
+      "Each candidate answered five questions.",
+      "A strong candidate applied."
     ],
-    "l1Hebrew": "מועמד"
+    "plainMeaning": "a person applying for a job or running in an election",
+    "everyday": "person running",
+    "everydays": [
+      "contender",
+      "applicant",
+      "applicant"
+    ],
+    "trueMeaningPair": {
+      "correct": "The contender gave a speech.",
+      "flippedLogic": "The voter gave a speech."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The contender gave a speech.",
+        "flippedLogic": "The voter gave a speech."
+      },
+      {
+        "correct": "Each candidate answered five questions.",
+        "flippedLogic": "Each voter answered five questions."
+      },
+      {
+        "correct": "A strong candidate applied.",
+        "flippedLogic": "A strong customer applied."
+      }
+    ],
+    "decoys": [
+      "voter",
+      "winner"
+    ],
+    "hebrew": "מועמד"
   },
   {
     "lemma": "capillary",
@@ -2684,16 +2738,43 @@
     "l1Hebrew": "ללחוץ"
   },
   {
-    "lemma": "client",
-    "level": 5,
-    "chillSentence": "The lawyer met with her new client this bright morning.",
-    "sharpSentence": "The database server efficiently handles requests from every connected network client simultaneously.",
-    "l2Rephrase": "a customer receiving professional services",
-    "synonymDistractors": [
-      "software program",
-      "market vendor"
+    "word": "client",
+    "difficulty": 5,
+    "sentences": [
+      "The lawyer met her client.",
+      "Each client gets a free review.",
+      "A client called about the bill."
     ],
-    "l1Hebrew": "לקוח"
+    "plainMeaning": "a person who pays for a professional service",
+    "everyday": "customer",
+    "everydays": [
+      "customer",
+      "customer",
+      "customer"
+    ],
+    "trueMeaningPair": {
+      "correct": "The lawyer met her client.",
+      "flippedLogic": "The lawyer met her boss."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The lawyer met her client.",
+        "flippedLogic": "The lawyer met her boss."
+      },
+      {
+        "correct": "Each client gets a free review.",
+        "flippedLogic": "Each employee gets a free review."
+      },
+      {
+        "correct": "A client called about the bill.",
+        "flippedLogic": "A neighbour called about the bill."
+      }
+    ],
+    "decoys": [
+      "boss",
+      "guest"
+    ],
+    "hebrew": "לקוח"
   },
   {
     "lemma": "clinic",

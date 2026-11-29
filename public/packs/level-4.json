@@ -5858,16 +5858,43 @@
     "hebrew": "טהור"
   },
   {
-    "lemma": "ally",
-    "level": 4,
-    "chillSentence": "In the game, she proved to be a reliable ally.",
-    "sharpSentence": "The smaller tech firm agreed to ally with the multinational corporation for research.",
-    "l2Rephrase": "a helpful partner or friend",
-    "synonymDistractors": [
-      "paid employee",
-      "neutral observer"
+    "word": "ally",
+    "difficulty": 4,
+    "sentences": [
+      "France was an ally in the war.",
+      "She found an ally in her sister.",
+      "The ally sent troops."
     ],
-    "l1Hebrew": "בעל ברית"
+    "plainMeaning": "a person or country that supports another",
+    "everyday": "partner",
+    "everydays": [
+      "partner",
+      "supporter",
+      "partner"
+    ],
+    "trueMeaningPair": {
+      "correct": "France was an ally in the war.",
+      "flippedLogic": "France was an enemy in the war."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "France was an ally in the war.",
+        "flippedLogic": "France was an enemy in the war."
+      },
+      {
+        "correct": "She found an ally in her sister.",
+        "flippedLogic": "She found an enemy in her sister."
+      },
+      {
+        "correct": "The ally sent troops.",
+        "flippedLogic": "The enemy sent troops."
+      }
+    ],
+    "decoys": [
+      "enemy",
+      "stranger"
+    ],
+    "hebrew": "בעל ברית"
   },
   {
     "lemma": "quantity",
@@ -6418,16 +6445,43 @@
     "hebrew": "מדי פעם"
   },
   {
-    "lemma": "shareholder",
-    "level": 4,
-    "chillSentence": "Every shareholder voted on the new company policy today.",
-    "sharpSentence": "Corporate governance requires management to act in the best interest of every shareholder.",
-    "l2Rephrase": "owner of company stock",
-    "synonymDistractors": [
-      "salaried employee",
-      "external auditor"
+    "word": "shareholder",
+    "difficulty": 4,
+    "sentences": [
+      "Each shareholder got a dividend.",
+      "The shareholder voted against it.",
+      "A shareholder asked about profit."
     ],
-    "l1Hebrew": "בעל מניות"
+    "plainMeaning": "a person who owns shares in a company",
+    "everyday": "part-owner",
+    "everydays": [
+      "part-owner",
+      "part-owner",
+      "part-owner"
+    ],
+    "trueMeaningPair": {
+      "correct": "Each shareholder got a dividend.",
+      "flippedLogic": "Each employee got a dividend."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Each shareholder got a dividend.",
+        "flippedLogic": "Each employee got a dividend."
+      },
+      {
+        "correct": "The shareholder voted against it.",
+        "flippedLogic": "The customer voted against it."
+      },
+      {
+        "correct": "A shareholder asked about profit.",
+        "flippedLogic": "A visitor asked about profit."
+      }
+    ],
+    "decoys": [
+      "employee",
+      "customer"
+    ],
+    "hebrew": "בעל מניות"
   },
   {
     "lemma": "bowl",
@@ -7732,16 +7786,43 @@
     "l1Hebrew": "ניתוח"
   },
   {
-    "lemma": "musician",
-    "level": 4,
-    "chillSentence": "A talented street musician played lovely jazz tunes downtown today.",
-    "sharpSentence": "Neurological studies examine how a professional musician processes complex auditory information in real time.",
-    "l2Rephrase": "A person who plays a musical instrument.",
-    "synonymDistractors": [
-      "skilled painter",
-      "professional athlete"
+    "word": "musician",
+    "difficulty": 4,
+    "sentences": [
+      "The musician tuned her guitar.",
+      "He wants to be a musician.",
+      "A young musician won the prize."
     ],
-    "l1Hebrew": "מוזיקאי"
+    "plainMeaning": "a person who plays an instrument or writes music",
+    "everyday": "player of music",
+    "everydays": [
+      "player of music",
+      "music player",
+      "music maker"
+    ],
+    "trueMeaningPair": {
+      "correct": "The musician tuned her guitar.",
+      "flippedLogic": "The painter tuned her guitar."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The musician tuned her guitar.",
+        "flippedLogic": "The painter tuned her guitar."
+      },
+      {
+        "correct": "He wants to be a musician.",
+        "flippedLogic": "He wants to be a painter."
+      },
+      {
+        "correct": "A young musician won the prize.",
+        "flippedLogic": "A young painter won the prize."
+      }
+    ],
+    "decoys": [
+      "painter",
+      "listener"
+    ],
+    "hebrew": "נגן"
   },
   {
     "lemma": "significance",
@@ -7933,16 +8014,43 @@
     "l1Hebrew": "יועץ"
   },
   {
-    "lemma": "historian",
-    "level": 4,
-    "chillSentence": "The local historian explained how the old bridge was built.",
-    "sharpSentence": "The prominent historian analyzed primary archival documents to reconstruct medieval economic networks.",
-    "l2Rephrase": "A person who studies past events.",
-    "synonymDistractors": [
-      "futuristic designer",
-      "geology expert"
+    "word": "historian",
+    "difficulty": 4,
+    "sentences": [
+      "The historian wrote a book on Rome.",
+      "She works as a historian.",
+      "A historian checked the old letters."
     ],
-    "l1Hebrew": "היסטוריון"
+    "plainMeaning": "a person who studies and writes about the past",
+    "everyday": "expert on the past",
+    "everydays": [
+      "expert on the past",
+      "expert on history",
+      "expert on the past"
+    ],
+    "trueMeaningPair": {
+      "correct": "The historian wrote a book on Rome.",
+      "flippedLogic": "The poet wrote a book on Rome."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The historian wrote a book on Rome.",
+        "flippedLogic": "The poet wrote a book on Rome."
+      },
+      {
+        "correct": "She works as a historian.",
+        "flippedLogic": "She works as a poet."
+      },
+      {
+        "correct": "A historian checked the old letters.",
+        "flippedLogic": "A poet checked the old letters."
+      }
+    ],
+    "decoys": [
+      "scientist",
+      "poet"
+    ],
+    "hebrew": "היסטוריון"
   },
   {
     "lemma": "cousin",
@@ -8707,16 +8815,43 @@
     "hebrew": "מתחת"
   },
   {
-    "lemma": "opponent",
-    "level": 4,
-    "chillSentence": "Our chess club opponent played a surprisingly clever opening move.",
-    "sharpSentence": "The political opponent challenged the validity of the statistical polling methodology presented.",
-    "l2Rephrase": "A person competing against you",
-    "synonymDistractors": [
-      "Supportive partner",
-      "Neutral spectator"
+    "word": "opponent",
+    "difficulty": 4,
+    "sentences": [
+      "He shook hands with his opponent.",
+      "An opponent criticised the plan.",
+      "Her opponent made a mistake."
     ],
-    "l1Hebrew": "יריב"
+    "plainMeaning": "a person you compete or argue against",
+    "everyday": "rival",
+    "everydays": [
+      "rival",
+      "rival",
+      "rival"
+    ],
+    "trueMeaningPair": {
+      "correct": "He shook hands with his opponent.",
+      "flippedLogic": "He shook hands with his teammate."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He shook hands with his opponent.",
+        "flippedLogic": "He shook hands with his teammate."
+      },
+      {
+        "correct": "An opponent criticised the plan.",
+        "flippedLogic": "A supporter criticised the plan."
+      },
+      {
+        "correct": "Her opponent made a mistake.",
+        "flippedLogic": "Her partner made a mistake."
+      }
+    ],
+    "decoys": [
+      "partner",
+      "teammate"
+    ],
+    "hebrew": "יריב"
   },
   {
     "word": "resist",

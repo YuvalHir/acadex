@@ -1,0 +1,342 @@
+[
+ {
+  "word": "musician",
+  "sentences": [
+   "The musician tuned her guitar.",
+   "He wants to be a musician.",
+   "A young musician won the prize."
+  ],
+  "plainMeaning": "a person who plays an instrument or writes music",
+  "everyday": "player of music",
+  "everydays": [
+   "player of music",
+   "music player",
+   "music maker"
+  ],
+  "hebrew": "נגן",
+  "decoys": [
+   "painter",
+   "listener"
+  ],
+  "pairs": [
+   [
+    "The musician tuned her guitar.",
+    "The painter tuned her guitar."
+   ],
+   [
+    "He wants to be a musician.",
+    "He wants to be a painter."
+   ],
+   [
+    "A young musician won the prize.",
+    "A young painter won the prize."
+   ]
+  ]
+ },
+ {
+  "word": "historian",
+  "sentences": [
+   "The historian wrote a book on Rome.",
+   "She works as a historian.",
+   "A historian checked the old letters."
+  ],
+  "plainMeaning": "a person who studies and writes about the past",
+  "everyday": "expert on the past",
+  "everydays": [
+   "expert on the past",
+   "expert on history",
+   "expert on the past"
+  ],
+  "hebrew": "היסטוריון",
+  "decoys": [
+   "scientist",
+   "poet"
+  ],
+  "pairs": [
+   [
+    "The historian wrote a book on Rome.",
+    "The poet wrote a book on Rome."
+   ],
+   [
+    "She works as a historian.",
+    "She works as a poet."
+   ],
+   [
+    "A historian checked the old letters.",
+    "A poet checked the old letters."
+   ]
+  ]
+ },
+ {
+  "word": "architect",
+  "sentences": [
+   "The architect drew the plans.",
+   "She is a famous architect.",
+   "An architect visited the site."
+  ],
+  "plainMeaning": "a person who designs buildings",
+  "everyday": "building designer",
+  "everydays": [
+   "building designer",
+   "building designer",
+   "building designer"
+  ],
+  "hebrew": "אדריכל",
+  "decoys": [
+   "builder",
+   "painter"
+  ],
+  "pairs": [
+   [
+    "The architect drew the plans.",
+    "The painter drew the plans."
+   ],
+   [
+    "She is a famous architect.",
+    "She is a famous painter."
+   ],
+   [
+    "An architect visited the site.",
+    "A farmer visited the site."
+   ]
+  ]
+ },
+ {
+  "word": "surgeon",
+  "sentences": [
+   "The surgeon washed her hands.",
+   "He trained to become a surgeon.",
+   "A surgeon explained the risks."
+  ],
+  "plainMeaning": "a doctor who performs operations",
+  "everyday": "operating doctor",
+  "everydays": [
+   "operating doctor",
+   "operating doctor",
+   "operating doctor"
+  ],
+  "hebrew": "מנתח",
+  "decoys": [
+   "nurse",
+   "patient"
+  ],
+  "pairs": [
+   [
+    "The surgeon washed her hands.",
+    "The patient washed her hands."
+   ],
+   [
+    "He trained to become a surgeon.",
+    "He trained to become a pilot."
+   ],
+   [
+    "A surgeon explained the risks.",
+    "A baker explained the risks."
+   ]
+  ]
+ },
+ {
+  "word": "lecturer",
+  "sentences": [
+   "The lecturer handed back the essays.",
+   "She is a lecturer in physics.",
+   "A lecturer gave a talk on bees."
+  ],
+  "plainMeaning": "a person who teaches at a university",
+  "everyday": "university teacher",
+  "everydays": [
+   "university teacher",
+   "university teacher",
+   "university teacher"
+  ],
+  "hebrew": "מרצה",
+  "decoys": [
+   "student",
+   "guard"
+  ],
+  "pairs": [
+   [
+    "The lecturer handed back the essays.",
+    "The student handed back the essays."
+   ],
+   [
+    "She is a lecturer in physics.",
+    "She is a student in physics."
+   ],
+   [
+    "A lecturer gave a talk on bees.",
+    "A cook gave a talk on bees."
+   ]
+  ]
+ },
+ {
+  "word": "opponent",
+  "sentences": [
+   "He shook hands with his opponent.",
+   "An opponent criticised the plan.",
+   "Her opponent made a mistake."
+  ],
+  "plainMeaning": "a person you compete or argue against",
+  "everyday": "rival",
+  "everydays": [
+   "rival",
+   "rival",
+   "rival"
+  ],
+  "hebrew": "יריב",
+  "decoys": [
+   "partner",
+   "teammate"
+  ],
+  "pairs": [
+   [
+    "He shook hands with his opponent.",
+    "He shook hands with his teammate."
+   ],
+   [
+    "An opponent criticised the plan.",
+    "A supporter criticised the plan."
+   ],
+   [
+    "Her opponent made a mistake.",
+    "Her partner made a mistake."
+   ]
+  ]
+ },
+ {
+  "word": "ally",
+  "sentences": [
+   "France was an ally in the war.",
+   "She found an ally in her sister.",
+   "The ally sent troops."
+  ],
+  "plainMeaning": "a person or country that supports another",
+  "everyday": "partner",
+  "everydays": [
+   "partner",
+   "supporter",
+   "partner"
+  ],
+  "hebrew": "בעל ברית",
+  "decoys": [
+   "enemy",
+   "stranger"
+  ],
+  "pairs": [
+   [
+    "France was an ally in the war.",
+    "France was an enemy in the war."
+   ],
+   [
+    "She found an ally in her sister.",
+    "She found an enemy in her sister."
+   ],
+   [
+    "The ally sent troops.",
+    "The enemy sent troops."
+   ]
+  ]
+ },
+ {
+  "word": "candidate",
+  "sentences": [
+   "The candidate gave a speech.",
+   "Each candidate answered five questions.",
+   "A strong candidate applied."
+  ],
+  "plainMeaning": "a person applying for a job or running in an election",
+  "everyday": "person running",
+  "everydays": [
+   "contender",
+   "applicant",
+   "applicant"
+  ],
+  "hebrew": "מועמד",
+  "decoys": [
+   "voter",
+   "winner"
+  ],
+  "pairs": [
+   [
+    "The contender gave a speech.",
+    "The voter gave a speech."
+   ],
+   [
+    "Each candidate answered five questions.",
+    "Each voter answered five questions."
+   ],
+   [
+    "A strong candidate applied.",
+    "A strong customer applied."
+   ]
+  ]
+ },
+ {
+  "word": "client",
+  "sentences": [
+   "The lawyer met her client.",
+   "Each client gets a free review.",
+   "A client called about the bill."
+  ],
+  "plainMeaning": "a person who pays for a professional service",
+  "everyday": "customer",
+  "everydays": [
+   "customer",
+   "customer",
+   "customer"
+  ],
+  "hebrew": "לקוח",
+  "decoys": [
+   "boss",
+   "guest"
+  ],
+  "pairs": [
+   [
+    "The lawyer met her client.",
+    "The lawyer met her boss."
+   ],
+   [
+    "Each client gets a free review.",
+    "Each employee gets a free review."
+   ],
+   [
+    "A client called about the bill.",
+    "A neighbour called about the bill."
+   ]
+  ]
+ },
+ {
+  "word": "shareholder",
+  "sentences": [
+   "Each shareholder got a dividend.",
+   "The shareholder voted against it.",
+   "A shareholder asked about profit."
+  ],
+  "plainMeaning": "a person who owns shares in a company",
+  "everyday": "part-owner",
+  "everydays": [
+   "part-owner",
+   "part-owner",
+   "part-owner"
+  ],
+  "hebrew": "בעל מניות",
+  "decoys": [
+   "employee",
+   "customer"
+  ],
+  "pairs": [
+   [
+    "Each shareholder got a dividend.",
+    "Each employee got a dividend."
+   ],
+   [
+    "The shareholder voted against it.",
+    "The customer voted against it."
+   ],
+   [
+    "A shareholder asked about profit.",
+    "A visitor asked about profit."
+   ]
+  ]
+ }
+]

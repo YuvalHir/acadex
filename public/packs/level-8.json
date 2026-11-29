@@ -48,16 +48,43 @@
     ]
   },
   {
-    "lemma": "lecturer",
-    "level": 8,
-    "chillSentence": "The guest lecturer explained complex economic theories with surprising clarity and humor.",
-    "sharpSentence": "Senior university lecturers are often expected to balance heavy teaching loads with active research.",
-    "l1Hebrew": "מרצה",
-    "l2Rephrase": "Someone who teaches at a college",
-    "synonymDistractors": [
-      "student advisor",
-      "library clerk"
-    ]
+    "word": "lecturer",
+    "difficulty": 8,
+    "sentences": [
+      "The lecturer handed back the essays.",
+      "She is a lecturer in physics.",
+      "A lecturer gave a talk on bees."
+    ],
+    "plainMeaning": "a person who teaches at a university",
+    "everyday": "university teacher",
+    "everydays": [
+      "university teacher",
+      "university teacher",
+      "university teacher"
+    ],
+    "trueMeaningPair": {
+      "correct": "The lecturer handed back the essays.",
+      "flippedLogic": "The student handed back the essays."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The lecturer handed back the essays.",
+        "flippedLogic": "The student handed back the essays."
+      },
+      {
+        "correct": "She is a lecturer in physics.",
+        "flippedLogic": "She is a student in physics."
+      },
+      {
+        "correct": "A lecturer gave a talk on bees.",
+        "flippedLogic": "A cook gave a talk on bees."
+      }
+    ],
+    "decoys": [
+      "student",
+      "guard"
+    ],
+    "hebrew": "מרצה"
   },
   {
     "lemma": "legend",

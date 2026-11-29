@@ -581,17 +581,43 @@
     "l1Hebrew": "לכאורה"
   },
   {
-    "lemma": "surgeon",
-    "level": 10,
-    "selectedMeaning": "A medical practitioner qualified to practice surgery.",
-    "chillSentence": "The skilled surgeon explained the knee operation to my nervous father.",
-    "sharpSentence": "The orthopedic surgeon utilized advanced robotic assistance to perform the complex spinal reconstruction procedure.",
-    "l2Rephrase": "doctor who performs operations",
-    "synonymDistractors": [
-      "pharmacist",
-      "radiologist"
+    "word": "surgeon",
+    "difficulty": 10,
+    "sentences": [
+      "The surgeon washed her hands.",
+      "He trained to become a surgeon.",
+      "A surgeon explained the risks."
     ],
-    "l1Hebrew": "מנתח"
+    "plainMeaning": "a doctor who performs operations",
+    "everyday": "operating doctor",
+    "everydays": [
+      "operating doctor",
+      "operating doctor",
+      "operating doctor"
+    ],
+    "trueMeaningPair": {
+      "correct": "The surgeon washed her hands.",
+      "flippedLogic": "The patient washed her hands."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The surgeon washed her hands.",
+        "flippedLogic": "The patient washed her hands."
+      },
+      {
+        "correct": "He trained to become a surgeon.",
+        "flippedLogic": "He trained to become a pilot."
+      },
+      {
+        "correct": "A surgeon explained the risks.",
+        "flippedLogic": "A baker explained the risks."
+      }
+    ],
+    "decoys": [
+      "nurse",
+      "patient"
+    ],
+    "hebrew": "מנתח"
   },
   {
     "lemma": "surgical",
