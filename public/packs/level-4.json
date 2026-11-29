@@ -13288,16 +13288,43 @@
     "l1Hebrew": "חִבֵּר, הִרְכִּיב"
   },
   {
-    "lemma": "jail",
-    "level": 4,
-    "chillSentence": "The thief was sent to jail for stealing cars.",
-    "sharpSentence": "The court decided to jail the repeat offender pending further forensic investigation.",
-    "l2Rephrase": "put someone in prison",
-    "synonymDistractors": [
-      "free completely",
-      "hire formally"
+    "word": "jail",
+    "difficulty": 4,
+    "sentences": [
+      "The thief was sent to the jail.",
+      "He spent a year in the jail.",
+      "The man escaped from the jail."
     ],
-    "l1Hebrew": "כֶּלֶא, הִכְנִיס לְבֵית סוֹהֶר"
+    "plainMeaning": "a place where people who broke the law are kept",
+    "everyday": "place where criminals are kept",
+    "everydays": [
+      "place where criminals are kept",
+      "place where criminals are kept",
+      "place where criminals are kept"
+    ],
+    "trueMeaningPair": {
+      "correct": "The thief was sent to the place where criminals are kept.",
+      "flippedLogic": "The thief was sent to the school."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The thief was sent to the place where criminals are kept.",
+        "flippedLogic": "The thief was sent to the school."
+      },
+      {
+        "correct": "He spent a year in the place where criminals are kept.",
+        "flippedLogic": "He spent a year in the school."
+      },
+      {
+        "correct": "The man escaped from the place where criminals are kept.",
+        "flippedLogic": "The man escaped from the school."
+      }
+    ],
+    "decoys": [
+      "school",
+      "hospital"
+    ],
+    "hebrew": "כלא"
   },
   {
     "lemma": "shelter",
@@ -13423,40 +13450,121 @@
     "l1Hebrew": "הרס"
   },
   {
-    "lemma": "guitar",
-    "level": 4,
-    "chillSentence": "He played a lovely tune on his wooden acoustic guitar outside.",
-    "sharpSentence": "Acoustic resonance within the hollow guitar body amplifies the fundamental string frequencies.",
-    "l2Rephrase": "A stringed musical instrument played by plucking.",
-    "synonymDistractors": [
-      "small drum",
-      "metal flute"
+    "word": "guitar",
+    "difficulty": 4,
+    "sentences": [
+      "He plays the guitar in a band.",
+      "She bought a new guitar.",
+      "One string on the guitar broke."
     ],
-    "l1Hebrew": "גיטרה"
+    "plainMeaning": "an instrument with strings that you play with your fingers",
+    "everyday": "musical instrument with strings that you play with your fingers",
+    "everydays": [
+      "musical instrument with strings that you play with your fingers",
+      "musical instrument with strings that you play with your fingers",
+      "musical instrument with strings that you play with your fingers"
+    ],
+    "trueMeaningPair": {
+      "correct": "He plays the musical instrument with strings that you play with your fingers in a band.",
+      "flippedLogic": "He plays the trumpet in a band."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He plays the musical instrument with strings that you play with your fingers in a band.",
+        "flippedLogic": "He plays the trumpet in a band."
+      },
+      {
+        "correct": "She bought a new musical instrument with strings that you play with your fingers.",
+        "flippedLogic": "She bought a new trumpet."
+      },
+      {
+        "correct": "One string on the musical instrument with strings that you play with your fingers broke.",
+        "flippedLogic": "One string on the drum broke."
+      }
+    ],
+    "decoys": [
+      "drum",
+      "trumpet"
+    ],
+    "hebrew": "גיטרה"
   },
   {
-    "lemma": "flag",
-    "level": 4,
-    "chillSentence": "A red flag waved proudly in the strong afternoon wind.",
-    "sharpSentence": "System administrators can flag suspicious network packets for deeper security analysis and protocol inspection.",
-    "l2Rephrase": "A piece of cloth used as a symbol.",
-    "synonymDistractors": [
-      "heavy coat",
-      "sharp tool"
+    "word": "flag",
+    "difficulty": 4,
+    "sentences": [
+      "The flag was waving in the wind.",
+      "Each country has its own flag.",
+      "They raised the flag at the school."
     ],
-    "l1Hebrew": "דגל"
+    "plainMeaning": "a piece of cloth with colors that stands for a country",
+    "everyday": "piece of cloth that stands for a country",
+    "everydays": [
+      "piece of cloth that stands for a country",
+      "piece of cloth that stands for a country",
+      "piece of cloth that stands for a country"
+    ],
+    "trueMeaningPair": {
+      "correct": "The piece of cloth that stands for a country was waving in the wind.",
+      "flippedLogic": "The map was waving in the wind."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The piece of cloth that stands for a country was waving in the wind.",
+        "flippedLogic": "The map was waving in the wind."
+      },
+      {
+        "correct": "Each country has its own piece of cloth that stands for a country.",
+        "flippedLogic": "Each country has its own map."
+      },
+      {
+        "correct": "They raised the piece of cloth that stands for a country at the school.",
+        "flippedLogic": "They raised the map at the school."
+      }
+    ],
+    "decoys": [
+      "map",
+      "coin"
+    ],
+    "hebrew": "דגל"
   },
   {
-    "lemma": "piano",
-    "level": 4,
-    "chillSentence": "She practiced her favorite classical song on the living room piano.",
-    "sharpSentence": "Hammer velocities inside a grand piano determine the acoustic intensity of each struck note.",
-    "l2Rephrase": "A large keyboard instrument played with hammers.",
-    "synonymDistractors": [
-      "small violin",
-      "loud speaker"
+    "word": "piano",
+    "difficulty": 4,
+    "sentences": [
+      "She plays the piano every evening.",
+      "The piano is in the living room.",
+      "He sat down at the piano."
     ],
-    "l1Hebrew": "פסנתר"
+    "plainMeaning": "a large instrument with black and white keys",
+    "everyday": "large musical instrument with black and white keys",
+    "everydays": [
+      "large musical instrument with black and white keys",
+      "large musical instrument with black and white keys",
+      "large musical instrument with black and white keys"
+    ],
+    "trueMeaningPair": {
+      "correct": "She plays the large musical instrument with black and white keys every evening.",
+      "flippedLogic": "She plays the flute every evening."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She plays the large musical instrument with black and white keys every evening.",
+        "flippedLogic": "She plays the flute every evening."
+      },
+      {
+        "correct": "The large musical instrument with black and white keys is in the living room.",
+        "flippedLogic": "The violin is in the living room."
+      },
+      {
+        "correct": "He sat down at the large musical instrument with black and white keys.",
+        "flippedLogic": "He sat down at the violin."
+      }
+    ],
+    "decoys": [
+      "violin",
+      "flute"
+    ],
+    "hebrew": "פסנתר"
   },
   {
     "lemma": "magic",
@@ -13935,16 +14043,43 @@
     "l1Hebrew": "חֲגוֹרָה"
   },
   {
-    "lemma": "potato",
-    "level": 4,
-    "chillSentence": "We baked a large potato for dinner last night.",
-    "sharpSentence": "The potato originated in the Andes mountains before spreading globally.",
-    "l2Rephrase": "A starchy underground vegetable",
-    "synonymDistractors": [
-      "ripe apple",
-      "green leaf"
+    "word": "potato",
+    "difficulty": 4,
+    "sentences": [
+      "She peeled the potato.",
+      "He dropped the potato.",
+      "I cut the potato in half."
     ],
-    "l1Hebrew": "תַּפּוּחַ אֲדָמָה"
+    "plainMeaning": "a round vegetable that grows under the ground",
+    "everyday": "round vegetable that grows under the ground",
+    "everydays": [
+      "round vegetable that grows under the ground",
+      "round vegetable that grows under the ground",
+      "round vegetable that grows under the ground"
+    ],
+    "trueMeaningPair": {
+      "correct": "She peeled the round vegetable that grows under the ground.",
+      "flippedLogic": "She peeled the tomato."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She peeled the round vegetable that grows under the ground.",
+        "flippedLogic": "She peeled the tomato."
+      },
+      {
+        "correct": "He dropped the round vegetable that grows under the ground.",
+        "flippedLogic": "He dropped the tomato."
+      },
+      {
+        "correct": "I cut the round vegetable that grows under the ground in half.",
+        "flippedLogic": "I cut the tomato in half."
+      }
+    ],
+    "decoys": [
+      "tomato",
+      "carrot"
+    ],
+    "hebrew": "תפוח אדמה"
   },
   {
     "lemma": "narrative",
@@ -14046,16 +14181,43 @@
     "l1Hebrew": "מקצוען / בעד"
   },
   {
-    "lemma": "stair",
-    "level": 4,
-    "chillSentence": "He missed the last stair and dropped his coffee.",
-    "sharpSentence": "Each concrete stair was reinforced with steel mesh to withstand heavy foot traffic loads.",
-    "l2Rephrase": "a step in a staircase",
-    "synonymDistractors": [
-      "a flat hallway floor",
-      "a glass window pane"
+    "word": "stair",
+    "difficulty": 4,
+    "sentences": [
+      "She sat on the bottom stair.",
+      "He tripped on a stair.",
+      "The top stair was broken."
     ],
-    "l1Hebrew": "מדרגה"
+    "plainMeaning": "one step in a set of steps inside a building",
+    "everyday": "step that you walk up inside a building",
+    "everydays": [
+      "step that you walk up inside a building",
+      "step that you walk up inside a building",
+      "step that you walk up inside a building"
+    ],
+    "trueMeaningPair": {
+      "correct": "She sat on the bottom step that you walk up inside a building.",
+      "flippedLogic": "She sat on the bottom ladder."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She sat on the bottom step that you walk up inside a building.",
+        "flippedLogic": "She sat on the bottom ladder."
+      },
+      {
+        "correct": "He tripped on a step that you walk up inside a building.",
+        "flippedLogic": "He tripped on a ladder."
+      },
+      {
+        "correct": "The top step that you walk up inside a building was broken.",
+        "flippedLogic": "The top ladder was broken."
+      }
+    ],
+    "decoys": [
+      "elevator",
+      "ladder"
+    ],
+    "hebrew": "מדרגה"
   },
   {
     "word": "hesitate",
@@ -14691,16 +14853,43 @@
     "l1Hebrew": "הרפתקה"
   },
   {
-    "lemma": "fence",
-    "level": 4,
-    "chillSentence": "The old wooden fence separates our yard from the neighbor's property.",
-    "sharpSentence": "Researchers erected a temporary security fence around the archaeological excavation site.",
-    "l2Rephrase": "a barrier enclosing an area",
-    "synonymDistractors": [
-      "an open gateway",
-      "a paved road"
+    "word": "fence",
+    "difficulty": 4,
+    "sentences": [
+      "The dog jumped over the fence.",
+      "They painted the fence white.",
+      "There is a fence behind the house."
     ],
-    "l1Hebrew": "גדר"
+    "plainMeaning": "a wall of wood or wire around a garden or field",
+    "everyday": "wall of wood or wire around a yard",
+    "everydays": [
+      "wall of wood or wire around a yard",
+      "wall of wood or wire around a yard",
+      "wall of wood or wire around a yard"
+    ],
+    "trueMeaningPair": {
+      "correct": "The dog jumped over the wall of wood or wire around a yard.",
+      "flippedLogic": "The dog jumped over the roof."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The dog jumped over the wall of wood or wire around a yard.",
+        "flippedLogic": "The dog jumped over the roof."
+      },
+      {
+        "correct": "They painted the wall of wood or wire around a yard white.",
+        "flippedLogic": "They painted the roof white."
+      },
+      {
+        "correct": "There is a wall of wood or wire around a yard behind the house.",
+        "flippedLogic": "There is a roof behind the house."
+      }
+    ],
+    "decoys": [
+      "gate",
+      "roof"
+    ],
+    "hebrew": "גדר"
   },
   {
     "lemma": "exhaust",
@@ -15393,16 +15582,43 @@
     "l1Hebrew": "תחבורה"
   },
   {
-    "lemma": "harbor",
-    "level": 4,
-    "chillSentence": "Several colorful fishing boats rested safely inside the quiet harbor.",
-    "sharpSentence": "Stagnant standing water can harbor numerous bacteria and harmful pathogens.",
-    "l2Rephrase": "A place for ships or shelter.",
-    "synonymDistractors": [
-      "open ocean",
-      "mountain peak"
+    "word": "harbor",
+    "difficulty": 4,
+    "sentences": [
+      "The ships stayed in the harbor all night.",
+      "We walked along the harbor.",
+      "A small boat entered the harbor."
     ],
-    "l1Hebrew": "נמל / נשא (מחלה)"
+    "plainMeaning": "a safe place by the coast where ships stay",
+    "everyday": "place where ships stay near the land",
+    "everydays": [
+      "place where ships stay near the land",
+      "place where ships stay near the land",
+      "place where ships stay near the land"
+    ],
+    "trueMeaningPair": {
+      "correct": "The ships stayed in the place where ships stay near the land all night.",
+      "flippedLogic": "The ships stayed in the forest all night."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The ships stayed in the place where ships stay near the land all night.",
+        "flippedLogic": "The ships stayed in the forest all night."
+      },
+      {
+        "correct": "We walked along the place where ships stay near the land.",
+        "flippedLogic": "We walked along the forest."
+      },
+      {
+        "correct": "A small boat entered the place where ships stay near the land.",
+        "flippedLogic": "A small boat entered the desert."
+      }
+    ],
+    "decoys": [
+      "desert",
+      "forest"
+    ],
+    "hebrew": "נמל"
   },
   {
     "lemma": "comedy",
@@ -15894,16 +16110,43 @@
     "l1Hebrew": "הסתברות"
   },
   {
-    "lemma": "leather",
-    "level": 4,
-    "chillSentence": "He wore a worn leather jacket to the cool party.",
-    "sharpSentence": "Synthetic alternatives are increasingly replacing traditional leather in modern automotive interior manufacturing.",
-    "l2Rephrase": "animal skin treated for use",
-    "synonymDistractors": [
-      "woven cotton fabric",
-      "melted plastic resin"
+    "word": "leather",
+    "difficulty": 4,
+    "sentences": [
+      "These shoes are made of leather.",
+      "Her bag is made of leather.",
+      "The sofa is covered in soft leather."
     ],
-    "l1Hebrew": "עור"
+    "plainMeaning": "the skin of an animal, used to make shoes and bags",
+    "everyday": "skin of an animal used to make things",
+    "everydays": [
+      "skin of an animal used to make things",
+      "skin of an animal used to make things",
+      "skin of an animal used to make things"
+    ],
+    "trueMeaningPair": {
+      "correct": "These shoes are made of skin of an animal used to make things.",
+      "flippedLogic": "These shoes are made of cotton."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "These shoes are made of skin of an animal used to make things.",
+        "flippedLogic": "These shoes are made of cotton."
+      },
+      {
+        "correct": "Her bag is made of skin of an animal used to make things.",
+        "flippedLogic": "Her bag is made of cotton."
+      },
+      {
+        "correct": "The sofa is covered in soft skin of an animal used to make things.",
+        "flippedLogic": "The sofa is covered in soft cotton."
+      }
+    ],
+    "decoys": [
+      "cotton",
+      "wool"
+    ],
+    "hebrew": "עור"
   },
   {
     "lemma": "uncertainty",
@@ -16140,16 +16383,43 @@
     "l1Hebrew": "לאחר מכן"
   },
   {
-    "lemma": "gentle",
-    "level": 4,
-    "chillSentence": "She gave her little puppy a gentle pat on the head.",
-    "sharpSentence": "The laboratory equipment requires a gentle airflow to prevent contamination of sensitive samples.",
-    "l2Rephrase": "kind, mild, or soft in action",
-    "synonymDistractors": [
-      "extremely harsh",
-      "rapidly moving"
+    "word": "gentle",
+    "difficulty": 4,
+    "sentences": [
+      "The nurse was very gentle.",
+      "He is gentle with the baby.",
+      "My grandmother is a gentle woman."
     ],
-    "l1Hebrew": "עדין"
+    "plainMeaning": "soft and kind, not rough",
+    "everyday": "soft and kind",
+    "everydays": [
+      "soft and kind",
+      "soft and kind",
+      "soft and kind"
+    ],
+    "trueMeaningPair": {
+      "correct": "The nurse was very soft and kind.",
+      "flippedLogic": "The nurse was very rough."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The nurse was very soft and kind.",
+        "flippedLogic": "The nurse was very rough."
+      },
+      {
+        "correct": "He is soft and kind with the baby.",
+        "flippedLogic": "He is rough with the baby."
+      },
+      {
+        "correct": "My grandmother is a soft and kind woman.",
+        "flippedLogic": "My grandmother is a rough woman."
+      }
+    ],
+    "decoys": [
+      "rough",
+      "harsh"
+    ],
+    "hebrew": "עדין"
   },
   {
     "lemma": "attendance",
@@ -16299,16 +16569,43 @@
     "l1Hebrew": "אורגני"
   },
   {
-    "lemma": "tongue",
-    "level": 4,
-    "chillSentence": "She bit her tongue to stop herself from laughing out loud.",
-    "sharpSentence": "The human tongue utilizes numerous papillae and receptors to transmit complex gustatory signals to the brain.",
-    "l2Rephrase": "The muscle inside your mouth.",
-    "synonymDistractors": [
-      "A sharp tooth",
-      "The upper lip"
+    "word": "tongue",
+    "difficulty": 4,
+    "sentences": [
+      "The doctor looked at my tongue.",
+      "I burned my tongue on the hot soup.",
+      "The baby stuck out his tongue."
     ],
-    "l1Hebrew": "לשון"
+    "plainMeaning": "the soft part inside your mouth that helps you taste",
+    "everyday": "soft part inside your mouth",
+    "everydays": [
+      "soft part inside my mouth",
+      "soft part inside my mouth",
+      "soft part inside his mouth"
+    ],
+    "trueMeaningPair": {
+      "correct": "The doctor looked at my soft part inside my mouth.",
+      "flippedLogic": "The doctor looked at my nose."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The doctor looked at my soft part inside my mouth.",
+        "flippedLogic": "The doctor looked at my nose."
+      },
+      {
+        "correct": "I burned my soft part inside my mouth on the hot soup.",
+        "flippedLogic": "I burned my nose on the hot soup."
+      },
+      {
+        "correct": "The baby stuck out his soft part inside his mouth.",
+        "flippedLogic": "The baby stuck out his nose."
+      }
+    ],
+    "decoys": [
+      "tooth",
+      "nose"
+    ],
+    "hebrew": "לשון"
   },
   {
     "lemma": "server",
@@ -16545,16 +16842,43 @@
     "l1Hebrew": "תיאורטי"
   },
   {
-    "lemma": "curtain",
-    "level": 4,
-    "chillSentence": "She pulled the heavy green curtain to block the morning sunlight completely.",
-    "sharpSentence": "The cleanroom utilizes an anti-static vinyl curtain to separate the sterile assembly zone from the corridor.",
-    "l2Rephrase": "hanging cloth covering a window",
-    "synonymDistractors": [
-      "carpet",
-      "wall"
+    "word": "curtain",
+    "difficulty": 4,
+    "sentences": [
+      "Please close the curtain.",
+      "The curtain blocked the sunlight.",
+      "She hung a new curtain in the bedroom."
     ],
-    "l1Hebrew": "ווילון"
+    "plainMeaning": "a piece of cloth that hangs over a window",
+    "everyday": "cloth that covers a window",
+    "everydays": [
+      "cloth that covers a window",
+      "cloth that covers a window",
+      "cloth that covers a window"
+    ],
+    "trueMeaningPair": {
+      "correct": "Please close the cloth that covers a window.",
+      "flippedLogic": "Please close the carpet."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Please close the cloth that covers a window.",
+        "flippedLogic": "Please close the carpet."
+      },
+      {
+        "correct": "The cloth that covers a window blocked the sunlight.",
+        "flippedLogic": "The pillow blocked the sunlight."
+      },
+      {
+        "correct": "She hung a new cloth that covers a window in the bedroom.",
+        "flippedLogic": "She hung a new carpet in the bedroom."
+      }
+    ],
+    "decoys": [
+      "carpet",
+      "pillow"
+    ],
+    "hebrew": "וילון"
   },
   {
     "lemma": "mayor",
@@ -16629,16 +16953,43 @@
     "l1Hebrew": "מאזין"
   },
   {
-    "lemma": "tender",
-    "level": 4,
-    "chillSentence": "The roasted beef was so tender that it melted instantly.",
-    "sharpSentence": "Tender plant tissues are particularly vulnerable to sudden frost damage.",
-    "l2Rephrase": "soft and easy to chew",
-    "synonymDistractors": [
-      "tough meat",
-      "bitter taste"
+    "word": "tender",
+    "difficulty": 4,
+    "sentences": [
+      "The meat was very tender.",
+      "The chicken is tender after cooking.",
+      "Cook it until it feels tender."
     ],
-    "l1Hebrew": "רך"
+    "plainMeaning": "soft and easy to cut or chew",
+    "everyday": "soft and easy to cut or chew",
+    "everydays": [
+      "soft and easy to chew",
+      "soft and easy to chew",
+      "soft and easy to chew"
+    ],
+    "trueMeaningPair": {
+      "correct": "The meat was very soft and easy to chew.",
+      "flippedLogic": "The meat was very tough."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The meat was very soft and easy to chew.",
+        "flippedLogic": "The meat was very tough."
+      },
+      {
+        "correct": "The chicken is soft and easy to chew after cooking.",
+        "flippedLogic": "The chicken is tough after cooking."
+      },
+      {
+        "correct": "Cook it until it feels soft and easy to chew.",
+        "flippedLogic": "Cook it until it feels hard."
+      }
+    ],
+    "decoys": [
+      "tough",
+      "hard"
+    ],
+    "hebrew": "רך"
   },
   {
     "lemma": "density",
