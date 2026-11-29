@@ -12,16 +12,43 @@
     "l1Hebrew": "כשירות, מיומנות"
   },
   {
-    "lemma": "competent",
-    "level": 6,
-    "chillSentence": "We need a competent mechanic to fix this loud engine problem.",
-    "sharpSentence": "Only a competent data analyst can accurately interpret these complex multivariate regression models.",
-    "l2Rephrase": "having enough skill or knowledge",
-    "synonymDistractors": [
-      "completely finished",
-      "highly competitive"
+    "word": "competent",
+    "difficulty": 6,
+    "sentences": [
+      "She is a competent driver.",
+      "We need a competent nurse.",
+      "He is competent at his job."
     ],
-    "l1Hebrew": "מוכשר, בעל יכולת"
+    "plainMeaning": "having enough skill to do something well",
+    "everyday": "skilled",
+    "everydays": [
+      "skilled",
+      "skilled",
+      "good"
+    ],
+    "trueMeaningPair": {
+      "correct": "She is a competent driver.",
+      "flippedLogic": "She is a reckless driver."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is a competent driver.",
+        "flippedLogic": "She is a reckless driver."
+      },
+      {
+        "correct": "We need a competent nurse.",
+        "flippedLogic": "We need a clumsy nurse."
+      },
+      {
+        "correct": "He is competent at his job.",
+        "flippedLogic": "He is hopeless at his job."
+      }
+    ],
+    "decoys": [
+      "clumsy",
+      "famous"
+    ],
+    "hebrew": "מוכשר"
   },
   {
     "lemma": "complement",
@@ -226,16 +253,43 @@
     "l1Hebrew": "תצורה, הגדרה"
   },
   {
-    "lemma": "confine",
-    "level": 6,
-    "chillSentence": "Please confine your messy painting to the garage area today.",
-    "sharpSentence": "Biologists had to confine the endangered species within a protected wildlife reserve.",
-    "l2Rephrase": "to keep within limits",
-    "synonymDistractors": [
-      "to expand outward",
-      "to let wander freely"
+    "word": "confine",
+    "difficulty": 6,
+    "sentences": [
+      "Guards confine the prisoners at night.",
+      "Please confine your answer to one page.",
+      "The illness can confine him to bed."
     ],
-    "l1Hebrew": "להגביל, לכלוא"
+    "plainMeaning": "to keep something within limits or a space",
+    "everyday": "keep",
+    "everydays": [
+      "keep",
+      "keep",
+      "keep"
+    ],
+    "trueMeaningPair": {
+      "correct": "Guards confine the prisoners at night.",
+      "flippedLogic": "Guards free the prisoners at night."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Guards confine the prisoners at night.",
+        "flippedLogic": "Guards free the prisoners at night."
+      },
+      {
+        "correct": "Please confine your answer to one page.",
+        "flippedLogic": "Please stretch your answer to ten pages."
+      },
+      {
+        "correct": "The illness can confine him to bed.",
+        "flippedLogic": "The illness can drag him out of bed."
+      }
+    ],
+    "decoys": [
+      "free",
+      "spread"
+    ],
+    "hebrew": "להגביל"
   },
   {
     "lemma": "confound",
@@ -368,16 +422,43 @@
     "l1Hebrew": "שימור"
   },
   {
-    "lemma": "conserve",
-    "level": 6,
-    "chillSentence": "We must turn off lights to conserve electricity at home.",
-    "sharpSentence": "Ecosystems help conserve biodiversity by providing varied habitats for endangered species.",
-    "l2Rephrase": "protect from harm or loss",
-    "synonymDistractors": [
-      "waste away",
-      "destroy quickly"
+    "word": "conserve",
+    "difficulty": 6,
+    "sentences": [
+      "We must conserve water in summer.",
+      "Turn off lights to conserve energy.",
+      "Parks help conserve wildlife."
     ],
-    "l1Hebrew": "לשמור, לחסוך"
+    "plainMeaning": "to use something carefully so it lasts",
+    "everyday": "save",
+    "everydays": [
+      "save",
+      "save",
+      "protect"
+    ],
+    "trueMeaningPair": {
+      "correct": "We must conserve water in summer.",
+      "flippedLogic": "We must waste water in summer."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We must conserve water in summer.",
+        "flippedLogic": "We must waste water in summer."
+      },
+      {
+        "correct": "Turn off lights to conserve energy.",
+        "flippedLogic": "Turn on lights to waste energy."
+      },
+      {
+        "correct": "Parks help conserve wildlife.",
+        "flippedLogic": "Parks help destroy wildlife."
+      }
+    ],
+    "decoys": [
+      "waste",
+      "spend"
+    ],
+    "hebrew": "לשמר"
   },
   {
     "lemma": "consonant",
@@ -522,16 +603,43 @@
     "l1Hebrew": "סתירה"
   },
   {
-    "lemma": "contradictory",
-    "level": 6,
-    "chillSentence": "The two witnesses gave contradictory accounts of the car accident.",
-    "sharpSentence": "Contradictory findings in clinical trials necessitate further peer-reviewed replication studies.",
-    "l2Rephrase": "Mutually opposed or inconsistent statements.",
-    "synonymDistractors": [
-      "fully compatible",
-      "logically sound"
+    "word": "contradictory",
+    "difficulty": 6,
+    "sentences": [
+      "The two reports were contradictory.",
+      "He gave contradictory answers.",
+      "The advice seems contradictory."
     ],
-    "l1Hebrew": "סותר"
+    "plainMeaning": "having parts that cannot both be true",
+    "everyday": "opposing",
+    "everydays": [
+      "opposing",
+      "opposing",
+      "opposing"
+    ],
+    "trueMeaningPair": {
+      "correct": "The two reports were contradictory.",
+      "flippedLogic": "The two reports were consistent."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The two reports were contradictory.",
+        "flippedLogic": "The two reports were consistent."
+      },
+      {
+        "correct": "He gave contradictory answers.",
+        "flippedLogic": "He gave consistent answers."
+      },
+      {
+        "correct": "The advice seems contradictory.",
+        "flippedLogic": "The advice seems consistent."
+      }
+    ],
+    "decoys": [
+      "consistent",
+      "clear"
+    ],
+    "hebrew": "סותר"
   },
   {
     "lemma": "contrary",
@@ -642,16 +750,43 @@
     "l1Hebrew": "תיקון"
   },
   {
-    "lemma": "correctly",
-    "level": 6,
-    "chillSentence": "If you follow these steps correctly, the door will open.",
-    "sharpSentence": "The algorithm must parse syntax trees correctly to interpret complex programming language structures.",
-    "l2Rephrase": "In a way that is accurate.",
-    "synonymDistractors": [
-      "Badly",
-      "Slowly"
+    "word": "correctly",
+    "difficulty": 6,
+    "sentences": [
+      "She answered correctly.",
+      "Is the machine working correctly?",
+      "He spelled every word correctly."
     ],
-    "l1Hebrew": "בצורה נכונה"
+    "plainMeaning": "in a right way, without mistakes",
+    "everyday": "properly",
+    "everydays": [
+      "properly",
+      "properly",
+      "properly"
+    ],
+    "trueMeaningPair": {
+      "correct": "She answered correctly.",
+      "flippedLogic": "She answered wrongly."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She answered correctly.",
+        "flippedLogic": "She answered wrongly."
+      },
+      {
+        "correct": "Is the machine working correctly?",
+        "flippedLogic": "Is the machine working badly?"
+      },
+      {
+        "correct": "He spelled every word correctly.",
+        "flippedLogic": "He spelled every word wrongly."
+      }
+    ],
+    "decoys": [
+      "wrongly",
+      "slowly"
+    ],
+    "hebrew": "נכון"
   },
   {
     "word": "correlate",
@@ -760,16 +895,43 @@
     "l1Hebrew": "קריטריונים / תבחינים"
   },
   {
-    "lemma": "critically",
-    "level": 6,
-    "chillSentence": "She thought critically about the advertisement before buying the product.",
-    "sharpSentence": "Water availability is critically important for maintaining sustainable agricultural ecosystems.",
-    "l2Rephrase": "in a way requiring careful thought",
-    "synonymDistractors": [
-      "thoughtlessly",
-      "casually"
+    "word": "critically",
+    "difficulty": 6,
+    "sentences": [
+      "He was critically ill.",
+      "Oil is critically important here.",
+      "Supplies were critically low."
     ],
-    "l1Hebrew": "באופן ביקורתי / באופן קריטי"
+    "plainMeaning": "in a serious or very important way",
+    "everyday": "very",
+    "everydays": [
+      "dangerously",
+      "very",
+      "dangerously"
+    ],
+    "trueMeaningPair": {
+      "correct": "He was critically ill.",
+      "flippedLogic": "He was mildly ill."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He was critically ill.",
+        "flippedLogic": "He was mildly ill."
+      },
+      {
+        "correct": "Oil is critically important here.",
+        "flippedLogic": "Oil is slightly important here."
+      },
+      {
+        "correct": "Supplies were critically low.",
+        "flippedLogic": "Supplies were comfortably high."
+      }
+    ],
+    "decoys": [
+      "mildly",
+      "slightly"
+    ],
+    "hebrew": "באופן ביקורתי"
   },
   {
     "lemma": "critique",
@@ -842,16 +1004,43 @@
     "l1Hebrew": "רמז"
   },
   {
-    "lemma": "cure",
-    "level": 6,
-    "chillSentence": "Doctors are still searching for a permanent cure for this disease.",
-    "sharpSentence": "Researchers hope to develop a clinical cure for the genetic disorder within a decade.",
-    "l2Rephrase": "Something that makes a sick person well.",
-    "synonymDistractors": [
-      "Temporary symptom relief",
-      "Preventive dietary habit"
+    "word": "cure",
+    "difficulty": 6,
+    "sentences": [
+      "Rest can cure a cold.",
+      "Doctors hope to cure the disease.",
+      "No pill will cure her fear."
     ],
-    "l1Hebrew": "תרופה"
+    "plainMeaning": "to make someone healthy again",
+    "everyday": "heal",
+    "everydays": [
+      "heal",
+      "heal",
+      "heal"
+    ],
+    "trueMeaningPair": {
+      "correct": "Rest can cure a cold.",
+      "flippedLogic": "Rest can cause a cold."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Rest can cure a cold.",
+        "flippedLogic": "Rest can cause a cold."
+      },
+      {
+        "correct": "Doctors hope to cure the disease.",
+        "flippedLogic": "Doctors hope to spread the disease."
+      },
+      {
+        "correct": "No pill will cure her fear.",
+        "flippedLogic": "No pill will cause her fear."
+      }
+    ],
+    "decoys": [
+      "cause",
+      "spread"
+    ],
+    "hebrew": "לרפא"
   },
   {
     "lemma": "curriculum",
@@ -890,16 +1079,43 @@
     "l1Hebrew": "גליל"
   },
   {
-    "lemma": "damp",
-    "level": 6,
-    "chillSentence": "My jacket felt damp after walking in the misty morning air.",
-    "sharpSentence": "High humidity kept the soil damp, preventing the delicate plant roots from drying out.",
-    "l2Rephrase": "Slightly wet or moist.",
-    "synonymDistractors": [
-      "Completely frozen solid",
-      "Warm and dusty"
+    "word": "damp",
+    "difficulty": 6,
+    "sentences": [
+      "The towel was still damp.",
+      "The cellar smells damp.",
+      "Wipe it with a damp cloth."
     ],
-    "l1Hebrew": "לחה"
+    "plainMeaning": "slightly wet",
+    "everyday": "slightly wet",
+    "everydays": [
+      "slightly wet",
+      "slightly wet",
+      "slightly wet"
+    ],
+    "trueMeaningPair": {
+      "correct": "The towel was still damp.",
+      "flippedLogic": "The towel was bone dry."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The towel was still damp.",
+        "flippedLogic": "The towel was bone dry."
+      },
+      {
+        "correct": "The cellar smells damp.",
+        "flippedLogic": "The cellar smells dry."
+      },
+      {
+        "correct": "Wipe it with a damp cloth.",
+        "flippedLogic": "Wipe it with a dry cloth."
+      }
+    ],
+    "decoys": [
+      "dry",
+      "hot"
+    ],
+    "hebrew": "לח"
   },
   {
     "lemma": "deadline",
@@ -1729,17 +1945,43 @@
     "l1Hebrew": "עבודת דוקטורט, דיסרטציה"
   },
   {
-    "lemma": "dissolve",
-    "level": 6,
-    "levelInteger": 6,
-    "chillSentence": "Watch the sugar cube dissolve completely in your warm tea.",
-    "sharpSentence": "Certain polymers dissolve in organic solvents when heated to specific temperatures.",
-    "l2Rephrase": "to melt into a liquid",
-    "synonymDistractors": [
-      "to freeze solid",
-      "to float upward"
+    "word": "dissolve",
+    "difficulty": 6,
+    "sentences": [
+      "Sugar will dissolve in tea.",
+      "Stir until the salt can dissolve.",
+      "The tablet should dissolve quickly."
     ],
-    "l1Hebrew": "להמיס, להתרות"
+    "plainMeaning": "to mix into a liquid until it disappears",
+    "everyday": "melt away",
+    "everydays": [
+      "melt away",
+      "melt away",
+      "melt away"
+    ],
+    "trueMeaningPair": {
+      "correct": "Sugar will dissolve in tea.",
+      "flippedLogic": "Sugar will freeze in tea."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Sugar will dissolve in tea.",
+        "flippedLogic": "Sugar will freeze in tea."
+      },
+      {
+        "correct": "Stir until the salt can dissolve.",
+        "flippedLogic": "Stir until the salt can harden."
+      },
+      {
+        "correct": "The tablet should dissolve quickly.",
+        "flippedLogic": "The tablet should harden quickly."
+      }
+    ],
+    "decoys": [
+      "freeze",
+      "harden"
+    ],
+    "hebrew": "להמיס"
   },
   {
     "lemma": "distribution",
@@ -1896,16 +2138,43 @@
     "l1Hebrew": "מנה (תרופה)"
   },
   {
-    "lemma": "drain",
-    "level": 6,
-    "chillSentence": "Please pull the plug to drain the water from the sink.",
-    "sharpSentence": "Heavy rains can quickly drain the local reservoirs if drainage systems fail.",
-    "l2Rephrase": "cause liquid to flow away",
-    "synonymDistractors": [
-      "fill up completely with liquid",
-      "clean with strong chemicals"
+    "word": "drain",
+    "difficulty": 6,
+    "sentences": [
+      "Please drain the sink.",
+      "Workers will drain the pond.",
+      "You must drain the tank first."
     ],
-    "l1Hebrew": "לרוקן / ניקוז"
+    "plainMeaning": "to make liquid flow out of something",
+    "everyday": "empty",
+    "everydays": [
+      "empty",
+      "empty",
+      "empty"
+    ],
+    "trueMeaningPair": {
+      "correct": "Please empty the sink.",
+      "flippedLogic": "Please fill the sink."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Please empty the sink.",
+        "flippedLogic": "Please fill the sink."
+      },
+      {
+        "correct": "Workers will drain the pond.",
+        "flippedLogic": "Workers will fill the pond."
+      },
+      {
+        "correct": "You must drain the tank first.",
+        "flippedLogic": "You must fill the tank first."
+      }
+    ],
+    "decoys": [
+      "fill",
+      "soak"
+    ],
+    "hebrew": "לנקז"
   },
   {
     "word": "drift",
@@ -1966,16 +2235,43 @@
     "l1Hebrew": "צבע"
   },
   {
-    "lemma": "dynamic",
-    "level": 6,
-    "chillSentence": "The team needs a dynamic leader to handle new challenges.",
-    "sharpSentence": "The software models the dynamic behavior of fluids under extreme pressure conditions.",
-    "l2Rephrase": "Constantly changing or full of energy.",
-    "synonymDistractors": [
-      "static object",
-      "rigid structure"
+    "word": "dynamic",
+    "difficulty": 6,
+    "sentences": [
+      "She is a dynamic leader.",
+      "The city has a dynamic economy.",
+      "It is a dynamic and growing firm."
     ],
-    "l1Hebrew": "דינמי"
+    "plainMeaning": "full of energy and change",
+    "everyday": "energetic",
+    "everydays": [
+      "energetic",
+      "lively",
+      "energetic"
+    ],
+    "trueMeaningPair": {
+      "correct": "She is a dynamic leader.",
+      "flippedLogic": "She is a dull leader."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is a dynamic leader.",
+        "flippedLogic": "She is a dull leader."
+      },
+      {
+        "correct": "The city has a dynamic economy.",
+        "flippedLogic": "The city has a stagnant economy."
+      },
+      {
+        "correct": "It is a dynamic and growing firm.",
+        "flippedLogic": "It is a dull and shrinking firm."
+      }
+    ],
+    "decoys": [
+      "static",
+      "dull"
+    ],
+    "hebrew": "דינמי"
   },
   {
     "lemma": "ecological",
@@ -2108,28 +2404,82 @@
     "l1Hebrew": "אלקטרון"
   },
   {
-    "lemma": "elementary",
-    "level": 6,
-    "chillSentence": "We learned elementary math before moving on to harder algebra.",
-    "sharpSentence": "Physicists study elementary particles to understand the fundamental laws of nature.",
-    "l2Rephrase": "basic and simple in nature",
-    "synonymDistractors": [
-      "extremely complex",
-      "secondary result"
+    "word": "elementary",
+    "difficulty": 6,
+    "sentences": [
+      "She teaches an elementary course.",
+      "That is an elementary mistake.",
+      "He has elementary French."
     ],
-    "l1Hebrew": "יסודי"
+    "plainMeaning": "simple and at the first level",
+    "everyday": "basic",
+    "everydays": [
+      "basic",
+      "basic",
+      "basic"
+    ],
+    "trueMeaningPair": {
+      "correct": "She teaches an elementary course.",
+      "flippedLogic": "She teaches an advanced course."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She teaches an elementary course.",
+        "flippedLogic": "She teaches an advanced course."
+      },
+      {
+        "correct": "That is an elementary mistake.",
+        "flippedLogic": "That is an advanced mistake."
+      },
+      {
+        "correct": "He has elementary French.",
+        "flippedLogic": "He has advanced French."
+      }
+    ],
+    "decoys": [
+      "advanced",
+      "complex"
+    ],
+    "hebrew": "יסודי"
   },
   {
-    "lemma": "elevate",
-    "level": 6,
-    "chillSentence": "Please elevate your feet to reduce the swelling in them.",
-    "sharpSentence": "Engineers designed the new bridge to elevate the highway above flood levels.",
-    "l2Rephrase": "raise to a higher position",
-    "synonymDistractors": [
-      "lower down",
-      "spread apart"
+    "word": "elevate",
+    "difficulty": 6,
+    "sentences": [
+      "Elevate your feet to rest them.",
+      "Good food can elevate your mood.",
+      "The prize will elevate her career."
     ],
-    "l1Hebrew": "להעלות"
+    "plainMeaning": "to lift something to a higher level",
+    "everyday": "raise",
+    "everydays": [
+      "raise",
+      "raise",
+      "boost"
+    ],
+    "trueMeaningPair": {
+      "correct": "Elevate your feet to rest them.",
+      "flippedLogic": "Lower your feet to rest them."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Elevate your feet to rest them.",
+        "flippedLogic": "Lower your feet to rest them."
+      },
+      {
+        "correct": "Good food can elevate your mood.",
+        "flippedLogic": "Good food can lower your mood."
+      },
+      {
+        "correct": "The prize will elevate her career.",
+        "flippedLogic": "The prize will ruin her career."
+      }
+    ],
+    "decoys": [
+      "lower",
+      "drop"
+    ],
+    "hebrew": "להרים"
   },
   {
     "lemma": "elevation",

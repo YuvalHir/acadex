@@ -48,16 +48,43 @@
     "l1Hebrew": "שְׁקִילוּת"
   },
   {
-    "lemma": "erase",
-    "level": 7,
-    "chillSentence": "Please erase the incorrect math problem from the whiteboard now.",
-    "sharpSentence": "Disk formatting protocols completely erase all existing data sectors from the magnetic storage.",
-    "l2Rephrase": "To rub or wipe away.",
-    "synonymDistractors": [
-      "to write down",
-      "to print out"
+    "word": "erase",
+    "difficulty": 7,
+    "sentences": [
+      "Erase the old answer.",
+      "You can erase the file.",
+      "Time cannot erase the memory."
     ],
-    "l1Hebrew": "לִמְחוֹק"
+    "plainMeaning": "to remove writing or a record completely",
+    "everyday": "wipe out",
+    "everydays": [
+      "wipe out",
+      "wipe out",
+      "wipe out"
+    ],
+    "trueMeaningPair": {
+      "correct": "Erase the old answer.",
+      "flippedLogic": "Write the old answer."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Erase the old answer.",
+        "flippedLogic": "Write the old answer."
+      },
+      {
+        "correct": "You can erase the file.",
+        "flippedLogic": "You can print the file."
+      },
+      {
+        "correct": "Time cannot erase the memory.",
+        "flippedLogic": "Time cannot keep the memory."
+      }
+    ],
+    "decoys": [
+      "write",
+      "print"
+    ],
+    "hebrew": "למחוק"
   },
   {
     "lemma": "essence",
@@ -282,16 +309,43 @@
     "hebrew": "מפורש"
   },
   {
-    "lemma": "explicitly",
-    "level": 7,
-    "chillSentence": "He was told explicitly not to touch the wet paint.",
-    "sharpSentence": "The contract explicitly prohibits sharing proprietary algorithms with unauthorized third-party vendors.",
-    "l2Rephrase": "In a very clear and direct manner",
-    "synonymDistractors": [
-      "secretly and quietly",
-      "vaguely and broadly"
+    "word": "explicitly",
+    "difficulty": 7,
+    "sentences": [
+      "The rules explicitly ban phones.",
+      "He explicitly asked for help.",
+      "She did not explicitly say no."
     ],
-    "l1Hebrew": "בפירוש"
+    "plainMeaning": "in a clear and direct way",
+    "everyday": "clearly",
+    "everydays": [
+      "clearly",
+      "clearly",
+      "clearly"
+    ],
+    "trueMeaningPair": {
+      "correct": "The rules explicitly ban phones.",
+      "flippedLogic": "The rules vaguely ban phones."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The rules explicitly ban phones.",
+        "flippedLogic": "The rules vaguely ban phones."
+      },
+      {
+        "correct": "He explicitly asked for help.",
+        "flippedLogic": "He secretly asked for help."
+      },
+      {
+        "correct": "She did not explicitly say no.",
+        "flippedLogic": "She did not secretly say no."
+      }
+    ],
+    "decoys": [
+      "vaguely",
+      "secretly"
+    ],
+    "hebrew": "במפורש"
   },
   {
     "word": "exploit",
@@ -364,16 +418,43 @@
     "l1Hebrew": "הֶבֵּט / פָּה"
   },
   {
-    "lemma": "facilitate",
-    "level": 7,
-    "chillSentence": "This new software will facilitate online communication for our team.",
-    "sharpSentence": "Catalysts facilitate chemical reactions by significantly lowering the required activation energy.",
-    "l2Rephrase": "make an action easier",
-    "synonymDistractors": [
-      "block progress",
-      "slow down"
+    "word": "facilitate",
+    "difficulty": 7,
+    "sentences": [
+      "Ramps facilitate access for wheelchairs.",
+      "The app should facilitate sharing.",
+      "Good tools facilitate learning."
     ],
-    "l1Hebrew": "לְהָקֵל / לְסַיֵּעַ"
+    "plainMeaning": "to make a process easier",
+    "everyday": "ease",
+    "everydays": [
+      "ease",
+      "ease",
+      "ease"
+    ],
+    "trueMeaningPair": {
+      "correct": "Ramps ease access for wheelchairs.",
+      "flippedLogic": "Stairs block access for wheelchairs."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Ramps ease access for wheelchairs.",
+        "flippedLogic": "Stairs block access for wheelchairs."
+      },
+      {
+        "correct": "The app should ease sharing.",
+        "flippedLogic": "The app should block sharing."
+      },
+      {
+        "correct": "Good tools ease learning.",
+        "flippedLogic": "Good tools delay learning."
+      }
+    ],
+    "decoys": [
+      "block",
+      "delay"
+    ],
+    "hebrew": "להקל"
   },
   {
     "lemma": "factorial",
@@ -617,16 +698,43 @@
     "l1Hebrew": "הערת שוליים"
   },
   {
-    "lemma": "formally",
-    "level": 7,
-    "chillSentence": "The company invited all employees to dress formally for the annual dinner.",
-    "sharpSentence": "The committee will formally review the research proposal before granting final institutional clearance.",
-    "l2Rephrase": "in an official manner",
-    "synonymDistractors": [
-      "informally over coffee",
-      "completely in secret"
+    "word": "formally",
+    "difficulty": 7,
+    "sentences": [
+      "She was formally appointed.",
+      "They dressed formally for dinner.",
+      "He formally apologised."
     ],
-    "l1Hebrew": "באופן רשמי"
+    "plainMeaning": "in an official or serious way",
+    "everyday": "officially",
+    "everydays": [
+      "officially",
+      "smartly",
+      "officially"
+    ],
+    "trueMeaningPair": {
+      "correct": "She was formally appointed.",
+      "flippedLogic": "She was casually appointed."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She was formally appointed.",
+        "flippedLogic": "She was casually appointed."
+      },
+      {
+        "correct": "They dressed formally for dinner.",
+        "flippedLogic": "They dressed casually for dinner."
+      },
+      {
+        "correct": "He formally apologised.",
+        "flippedLogic": "He casually apologised."
+      }
+    ],
+    "decoys": [
+      "casually",
+      "secretly"
+    ],
+    "hebrew": "באופן רשמי"
   },
   {
     "lemma": "formulation",
@@ -701,16 +809,43 @@
     "l1Hebrew": "שבר / סדק"
   },
   {
-    "lemma": "freely",
-    "level": 7,
-    "chillSentence": "Fresh air flows freely through the open window.",
-    "sharpSentence": "Data circulates freely across the network without requiring any encryption keys.",
-    "l2Rephrase": "Without restriction or limit.",
-    "synonymDistractors": [
-      "Very slowly",
-      "With difficulty"
+    "word": "freely",
+    "difficulty": 7,
+    "sentences": [
+      "Birds fly freely.",
+      "You may speak freely here.",
+      "Water flowed freely."
     ],
-    "l1Hebrew": "בחופשיות"
+    "plainMeaning": "without being controlled or limited",
+    "everyday": "without limits",
+    "everydays": [
+      "without limits",
+      "openly",
+      "without limits"
+    ],
+    "trueMeaningPair": {
+      "correct": "Birds fly freely.",
+      "flippedLogic": "Birds fly in cages."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Birds fly freely.",
+        "flippedLogic": "Birds fly in cages."
+      },
+      {
+        "correct": "You may speak freely here.",
+        "flippedLogic": "You may speak only when told."
+      },
+      {
+        "correct": "Water flowed freely.",
+        "flippedLogic": "Water barely trickled."
+      }
+    ],
+    "decoys": [
+      "strictly",
+      "secretly"
+    ],
+    "hebrew": "בחופשיות"
   },
   {
     "lemma": "friction",
@@ -1085,17 +1220,43 @@
     "l1Hebrew": "דף עזר / חלוקת נדבה"
   },
   {
-    "lemma": "harvest",
-    "level": 7,
-    "levelInt": 7,
-    "chillSentence": "Farmers work long hours to harvest the ripe corn before winter.",
-    "sharpSentence": "Advanced agricultural sensors determine the optimal time to harvest seasonal crops efficiently.",
-    "l2Rephrase": "gathering ripe crops",
-    "synonymDistractors": [
-      "planting seeds",
-      "storing water"
+    "word": "harvest",
+    "difficulty": 7,
+    "sentences": [
+      "Farmers harvest wheat in summer.",
+      "They harvest the grapes by hand.",
+      "It is time to harvest the corn."
     ],
-    "l1Hebrew": "קציר / אסיף"
+    "plainMeaning": "to collect a crop when it is ready",
+    "everyday": "gather",
+    "everydays": [
+      "gather",
+      "gather",
+      "gather"
+    ],
+    "trueMeaningPair": {
+      "correct": "Farmers harvest wheat in summer.",
+      "flippedLogic": "Farmers plant wheat in summer."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Farmers harvest wheat in summer.",
+        "flippedLogic": "Farmers plant wheat in summer."
+      },
+      {
+        "correct": "They harvest the grapes by hand.",
+        "flippedLogic": "They plant the grapes by hand."
+      },
+      {
+        "correct": "It is time to harvest the corn.",
+        "flippedLogic": "It is time to plant the corn."
+      }
+    ],
+    "decoys": [
+      "plant",
+      "sell"
+    ],
+    "hebrew": "לקצור"
   },
   {
     "lemma": "hawk",
@@ -1235,16 +1396,43 @@
     "l1Hebrew": "אופק"
   },
   {
-    "lemma": "horizontal",
-    "level": 7,
-    "chillSentence": "Draw a straight horizontal line across the middle of the paper.",
-    "sharpSentence": "The architectural blueprints required precise horizontal alignment to ensure structural integrity against seismic loads.",
-    "l2Rephrase": "Parallel to the ground",
-    "synonymDistractors": [
-      "Vertical slope",
-      "Diagonal angle"
+    "word": "horizontal",
+    "difficulty": 7,
+    "sentences": [
+      "Draw a horizontal line.",
+      "The shelf must be horizontal.",
+      "Lie in a horizontal position."
     ],
-    "l1Hebrew": "אופקי"
+    "plainMeaning": "level and parallel to the ground",
+    "everyday": "flat",
+    "everydays": [
+      "flat",
+      "level",
+      "flat"
+    ],
+    "trueMeaningPair": {
+      "correct": "Draw a horizontal line.",
+      "flippedLogic": "Draw a vertical line."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Draw a horizontal line.",
+        "flippedLogic": "Draw a vertical line."
+      },
+      {
+        "correct": "The shelf must be horizontal.",
+        "flippedLogic": "The shelf must be vertical."
+      },
+      {
+        "correct": "Lie in a horizontal position.",
+        "flippedLogic": "Lie in an upright position."
+      }
+    ],
+    "decoys": [
+      "vertical",
+      "tilted"
+    ],
+    "hebrew": "אופקי"
   },
   {
     "lemma": "hormone",
@@ -1714,16 +1902,43 @@
     "l1Hebrew": "באופן בלתי נמנע"
   },
   {
-    "lemma": "infect",
-    "level": 7,
-    "chillSentence": "A bad virus can easily infect your home computer system.",
-    "sharpSentence": "Pathogens can rapidly infect host cells by bypassing the immune system defense.",
-    "l2Rephrase": "to pass a disease or virus",
-    "synonymDistractors": [
-      "heal a wound",
-      "clean completely"
+    "word": "infect",
+    "difficulty": 7,
+    "sentences": [
+      "Mosquitoes can infect people.",
+      "The virus can infect children.",
+      "A dirty cut can infect easily."
     ],
-    "l1Hebrew": "להدביק"
+    "plainMeaning": "to pass a disease to a person or animal",
+    "everyday": "give a disease to",
+    "everydays": [
+      "give a disease to",
+      "give a disease to",
+      "become diseased"
+    ],
+    "trueMeaningPair": {
+      "correct": "Mosquitoes can infect people.",
+      "flippedLogic": "Mosquitoes can cure people."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Mosquitoes can infect people.",
+        "flippedLogic": "Mosquitoes can cure people."
+      },
+      {
+        "correct": "The virus can give a disease to children.",
+        "flippedLogic": "The virus can protect children."
+      },
+      {
+        "correct": "A dirty cut can infect easily.",
+        "flippedLogic": "A clean cut can heal easily."
+      }
+    ],
+    "decoys": [
+      "cure",
+      "protect"
+    ],
+    "hebrew": "להדביק"
   },
   {
     "lemma": "infectious",
@@ -2204,16 +2419,43 @@
     "l1Hebrew": "בינוני"
   },
   {
-    "lemma": "interrupt",
-    "level": 7,
-    "chillSentence": "Try not to interrupt your teacher when she is talking.",
-    "sharpSentence": "A sudden power surge can interrupt the ongoing data processing sequence.",
-    "l2Rephrase": "To stop an action temporarily.",
-    "synonymDistractors": [
-      "Continue",
-      "Begin"
+    "word": "interrupt",
+    "difficulty": 7,
+    "sentences": [
+      "It is rude to interrupt a speaker.",
+      "Sorry to interrupt, but dinner is ready.",
+      "Do not interrupt her work."
     ],
-    "l1Hebrew": "להפריע"
+    "plainMeaning": "to stop someone while they speak or work",
+    "everyday": "cut in on",
+    "everydays": [
+      "cut in on",
+      "cut in",
+      "break into"
+    ],
+    "trueMeaningPair": {
+      "correct": "It is rude to interrupt a speaker.",
+      "flippedLogic": "It is polite to hear a speaker."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It is rude to interrupt a speaker.",
+        "flippedLogic": "It is polite to hear a speaker."
+      },
+      {
+        "correct": "Sorry to interrupt, but dinner is ready.",
+        "flippedLogic": "Sorry to wait, but dinner is ready."
+      },
+      {
+        "correct": "Do not interrupt her work.",
+        "flippedLogic": "Do not praise her work."
+      }
+    ],
+    "decoys": [
+      "listen",
+      "join"
+    ],
+    "hebrew": "להפריע"
   },
   {
     "lemma": "interval",
@@ -2274,16 +2516,43 @@
     "l1Hebrew": "מראיין"
   },
   {
-    "lemma": "invade",
-    "level": 7,
-    "chillSentence": "Ants always try to invade our kitchen during the summer.",
-    "sharpSentence": "Pathogens can invade healthy host cells and disrupt normal biological functions.",
-    "l2Rephrase": "To enter by force.",
-    "synonymDistractors": [
-      "Protect",
-      "Escape"
+    "word": "invade",
+    "difficulty": 7,
+    "sentences": [
+      "The army planned to invade the island.",
+      "Weeds invade the garden every spring.",
+      "Troops could invade at dawn."
     ],
-    "l1Hebrew": "לפלוש"
+    "plainMeaning": "to enter a place by force to take control",
+    "everyday": "attack",
+    "everydays": [
+      "attack",
+      "take over",
+      "attack"
+    ],
+    "trueMeaningPair": {
+      "correct": "The army planned to invade the island.",
+      "flippedLogic": "The army planned to defend the island."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The army planned to invade the island.",
+        "flippedLogic": "The army planned to defend the island."
+      },
+      {
+        "correct": "Weeds invade the garden every spring.",
+        "flippedLogic": "Weeds leave the garden every spring."
+      },
+      {
+        "correct": "Troops could invade at dawn.",
+        "flippedLogic": "Troops could leave at dawn."
+      }
+    ],
+    "decoys": [
+      "defend",
+      "leave"
+    ],
+    "hebrew": "לפלוש"
   },
   {
     "lemma": "invasion",
