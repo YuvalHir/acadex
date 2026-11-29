@@ -178,16 +178,43 @@
     "hebrew": "ספונטני"
   },
   {
-    "lemma": "spray",
-    "level": 10,
-    "chillSentence": "He used a spray bottle to water his delicate indoor plants.",
-    "sharpSentence": "The specialized nozzle produces a fine liquid spray to optimize chemical absorption.",
-    "l2Rephrase": "tiny drops flying through the air",
-    "synonymDistractors": [
-      "solid block",
-      "thick paste"
+    "word": "spray",
+    "difficulty": 10,
+    "sentences": [
+      "Spray the plants with water.",
+      "Please spray the room with perfume.",
+      "He used a hose to spray the car."
     ],
-    "l1Hebrew": "תרסיס, להתיז"
+    "plainMeaning": "to send liquid out in small drops",
+    "everyday": "squirt",
+    "everydays": [
+      "Squirt",
+      "squirt",
+      "squirt"
+    ],
+    "trueMeaningPair": {
+      "correct": "Spray the plants with water.",
+      "flippedLogic": "Pour the plants into water."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Spray the plants with water.",
+        "flippedLogic": "Pour the plants into water."
+      },
+      {
+        "correct": "Please spray the room with perfume.",
+        "flippedLogic": "Please sweep the room with a broom."
+      },
+      {
+        "correct": "He used a hose to spray the car.",
+        "flippedLogic": "He used a cloth to dry the car."
+      }
+    ],
+    "decoys": [
+      "pour",
+      "drip"
+    ],
+    "hebrew": "לרסס"
   },
   {
     "lemma": "stabilize",
@@ -202,16 +229,43 @@
     "l1Hebrew": "להציב, לייצב"
   },
   {
-    "lemma": "stack",
-    "level": 10,
-    "chillSentence": "Please stack those wooden chairs neatly in the corner.",
-    "sharpSentence": "Data structures like a LIFO stack manage memory efficiently during execution.",
-    "l2Rephrase": "pile objects neatly on top of each other",
-    "synonymDistractors": [
-      "scatter randomly",
-      "flatten completely"
+    "word": "stack",
+    "difficulty": 10,
+    "sentences": [
+      "Stack the plates neatly.",
+      "He began to stack the boxes.",
+      "Please stack the books by the door."
     ],
-    "l1Hebrew": "ערימה, לערום"
+    "plainMeaning": "to put things on top of each other",
+    "everyday": "pile",
+    "everydays": [
+      "Pile",
+      "pile",
+      "pile"
+    ],
+    "trueMeaningPair": {
+      "correct": "Stack the plates neatly.",
+      "flippedLogic": "Scatter the plates around."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Stack the plates neatly.",
+        "flippedLogic": "Scatter the plates around."
+      },
+      {
+        "correct": "He began to stack the boxes.",
+        "flippedLogic": "He began to scatter the boxes."
+      },
+      {
+        "correct": "Please stack the books by the door.",
+        "flippedLogic": "Please spread the books across the floor."
+      }
+    ],
+    "decoys": [
+      "scatter",
+      "spread"
+    ],
+    "hebrew": "לערום"
   },
   {
     "lemma": "stadium",
@@ -473,16 +527,43 @@
     "l1Hebrew": "מצע / סובסטרט"
   },
   {
-    "lemma": "subtle",
-    "level": 10,
-    "chillSentence": "There was a subtle hint of vanilla in the delicious homemade cookies.",
-    "sharpSentence": "The researchers detected subtle variations in the seismic data preceding the volcanic eruption.",
-    "l2Rephrase": "Hard to notice or delicate.",
-    "synonymDistractors": [
-      "blatantly obvious",
-      "loudly disruptive"
+    "word": "subtle",
+    "difficulty": 10,
+    "sentences": [
+      "There is a subtle difference.",
+      "She gave a subtle hint.",
+      "The soup has a subtle flavour."
     ],
-    "l1Hebrew": "מעודן / עדין"
+    "plainMeaning": "not obvious and hard to notice",
+    "everyday": "slight",
+    "everydays": [
+      "slight",
+      "slight",
+      "mild"
+    ],
+    "trueMeaningPair": {
+      "correct": "There is a subtle difference.",
+      "flippedLogic": "There is an obvious difference."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There is a subtle difference.",
+        "flippedLogic": "There is an obvious difference."
+      },
+      {
+        "correct": "She gave a subtle hint.",
+        "flippedLogic": "She gave an obvious hint."
+      },
+      {
+        "correct": "The soup has a subtle flavour.",
+        "flippedLogic": "The soup has a strong flavour."
+      }
+    ],
+    "decoys": [
+      "obvious",
+      "loud"
+    ],
+    "hebrew": "עדין"
   },
   {
     "word": "subtract",
@@ -727,17 +808,43 @@
     "hebrew": "להחליף"
   },
   {
-    "lemma": "swell",
-    "level": 10,
-    "selectedMeaning": "Become larger or greater in number, volume, or intensity.",
-    "chillSentence": "My injured ankle began to swell after I tripped walking home.",
-    "sharpSentence": "Ocean tides swell significantly during periods when gravitational forces from the moon align precisely.",
-    "l2Rephrase": "grow larger in size",
-    "synonymDistractors": [
-      "shrink",
-      "flatten"
+    "word": "swell",
+    "difficulty": 10,
+    "sentences": [
+      "Her ankle began to swell.",
+      "Rivers swell after heavy rain.",
+      "Beans swell in water."
     ],
-    "l1Hebrew": "להתנפח"
+    "plainMeaning": "to become larger or rounder",
+    "everyday": "get bigger",
+    "everydays": [
+      "get bigger",
+      "get bigger",
+      "get bigger"
+    ],
+    "trueMeaningPair": {
+      "correct": "Her ankle began to swell.",
+      "flippedLogic": "Her ankle began to shrink."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Her ankle began to swell.",
+        "flippedLogic": "Her ankle began to shrink."
+      },
+      {
+        "correct": "Rivers swell after heavy rain.",
+        "flippedLogic": "Rivers shrink after heavy rain."
+      },
+      {
+        "correct": "Beans swell in water.",
+        "flippedLogic": "Beans shrink in water."
+      }
+    ],
+    "decoys": [
+      "shrink",
+      "dry"
+    ],
+    "hebrew": "להתנפח"
   },
   {
     "lemma": "sword",
@@ -955,16 +1062,43 @@
     "l1Hebrew": "מינוח"
   },
   {
-    "lemma": "terribly",
-    "level": 10,
-    "chillSentence": "I am terribly sorry about dropping your favorite glass.",
-    "sharpSentence": "The algorithm performed terribly on unstructured noisy image datasets.",
-    "l2Rephrase": "Extremely or very badly.",
-    "synonymDistractors": [
-      "wonderfully",
-      "slightly"
+    "word": "terribly",
+    "difficulty": 10,
+    "sentences": [
+      "I am terribly sorry.",
+      "It was terribly cold.",
+      "She was terribly tired."
     ],
-    "l1Hebrew": "בצורה נוראית"
+    "plainMeaning": "to a very great degree",
+    "everyday": "very",
+    "everydays": [
+      "very",
+      "very",
+      "very"
+    ],
+    "trueMeaningPair": {
+      "correct": "I am terribly sorry.",
+      "flippedLogic": "I am slightly sorry."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I am terribly sorry.",
+        "flippedLogic": "I am slightly sorry."
+      },
+      {
+        "correct": "It was terribly cold.",
+        "flippedLogic": "It was barely cold."
+      },
+      {
+        "correct": "She was terribly tired.",
+        "flippedLogic": "She was hardly tired."
+      }
+    ],
+    "decoys": [
+      "slightly",
+      "barely"
+    ],
+    "hebrew": "נורא"
   },
   {
     "lemma": "textbook",
@@ -1111,16 +1245,43 @@
     "l1Hebrew": "טוֹן"
   },
   {
-    "lemma": "toxic",
-    "level": 10,
-    "chillSentence": "Some wild mushrooms are extremely toxic and should never be eaten.",
-    "sharpSentence": "Chemical analysis confirmed the industrial runoff contained toxic heavy metals harmful to aquatic ecosystems.",
-    "l2Rephrase": "Poisonous and very harmful",
-    "synonymDistractors": [
-      "infectious",
-      "corrosive"
+    "word": "toxic",
+    "difficulty": 10,
+    "sentences": [
+      "The fumes are toxic.",
+      "Some plants are toxic.",
+      "The factory dumped toxic waste."
     ],
-    "l1Hebrew": "רָעִיל"
+    "plainMeaning": "containing poison that can harm living things",
+    "everyday": "poisonous",
+    "everydays": [
+      "poisonous",
+      "poisonous",
+      "poisonous"
+    ],
+    "trueMeaningPair": {
+      "correct": "The fumes are toxic.",
+      "flippedLogic": "The fumes are harmless."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The fumes are toxic.",
+        "flippedLogic": "The fumes are harmless."
+      },
+      {
+        "correct": "Some plants are toxic.",
+        "flippedLogic": "Some plants are harmless."
+      },
+      {
+        "correct": "The factory dumped toxic waste.",
+        "flippedLogic": "The factory dumped harmless waste."
+      }
+    ],
+    "decoys": [
+      "harmless",
+      "healthy"
+    ],
+    "hebrew": "רעיל"
   },
   {
     "lemma": "tract",
@@ -1256,17 +1417,43 @@
     "l1Hebrew": "הַעֲבָרָה, תִּקּוֹרֶת"
   },
   {
-    "lemma": "transmit",
-    "level": 10,
-    "c1hll": "transmit",
-    "chillSentence": "Please transmit the digital photos to my email address.",
-    "sharpSentence": "Radio towers transmit electromagnetic signals across vast geographical distances efficiently.",
-    "l2Rephrase": "To send information or signals.",
-    "synonymDistractors": [
-      "to absorb quietly",
-      "to block access"
+    "word": "transmit",
+    "difficulty": 10,
+    "sentences": [
+      "Towers transmit radio signals.",
+      "Mosquitoes can transmit disease.",
+      "The cable will transmit data."
     ],
-    "l1Hebrew": "לְשָׁדֵר, לְהַעֲבִיר"
+    "plainMeaning": "to send a signal or a disease from one place to another",
+    "everyday": "send",
+    "everydays": [
+      "send",
+      "pass on",
+      "carry"
+    ],
+    "trueMeaningPair": {
+      "correct": "Towers transmit radio signals.",
+      "flippedLogic": "Towers block radio signals."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Towers transmit radio signals.",
+        "flippedLogic": "Towers block radio signals."
+      },
+      {
+        "correct": "Mosquitoes can transmit disease.",
+        "flippedLogic": "Mosquitoes can cure disease."
+      },
+      {
+        "correct": "The cable will transmit data.",
+        "flippedLogic": "The cable will delete data."
+      }
+    ],
+    "decoys": [
+      "receive",
+      "block"
+    ],
+    "hebrew": "לשדר"
   },
   {
     "lemma": "transparency",
@@ -1321,17 +1508,43 @@
     "l1Hebrew": "אֲמָנָה, חוֹזֶה בֵּין-לְאֻמִּי"
   },
   {
-    "lemma": "tremendous",
-    "level": 10,
-    "c1hll": "tremendous",
-    "chillSentence": "They made a tremendous effort to finish the project early.",
-    "sharpSentence": "The recent technological breakthrough yielded tremendous improvements in processing speeds.",
-    "l2Rephrase": "Very great in scale or amount.",
-    "synonymDistractors": [
-      "barely noticeable",
-      "slightly disappointing"
+    "word": "tremendous",
+    "difficulty": 10,
+    "sentences": [
+      "It was a tremendous success.",
+      "She showed tremendous courage.",
+      "A tremendous noise woke us."
     ],
-    "l1Hebrew": "עָצוּם, אַדִּיר"
+    "plainMeaning": "very great in size or amount",
+    "everyday": "huge",
+    "everydays": [
+      "huge",
+      "great",
+      "huge"
+    ],
+    "trueMeaningPair": {
+      "correct": "It was a tremendous success.",
+      "flippedLogic": "It was a tiny success."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It was a tremendous success.",
+        "flippedLogic": "It was a tiny success."
+      },
+      {
+        "correct": "She showed tremendous courage.",
+        "flippedLogic": "She showed little courage."
+      },
+      {
+        "correct": "A tremendous noise woke us.",
+        "flippedLogic": "A faint noise woke us."
+      }
+    ],
+    "decoys": [
+      "tiny",
+      "average"
+    ],
+    "hebrew": "עצום"
   },
   {
     "lemma": "triangle",
@@ -1500,28 +1713,82 @@
     "l1Hebrew": "סטודנט לתואר ראשון"
   },
   {
-    "lemma": "undermine",
-    "level": 10,
-    "chillSentence": "Constant negative gossip can easily undermine trust between close friends.",
-    "sharpSentence": "Corrosion in the foundation will gradually undermine the structural integrity.",
-    "l2Rephrase": "weaken or damage gradually",
-    "synonymDistractors": [
-      "support strongly",
-      "build higher"
+    "word": "undermine",
+    "difficulty": 10,
+    "sentences": [
+      "Rumours undermine trust.",
+      "Waves undermine the cliffs.",
+      "Do not undermine her efforts."
     ],
-    "l1Hebrew": "לערער"
+    "plainMeaning": "to make something less strong or safe",
+    "everyday": "weaken",
+    "everydays": [
+      "weaken",
+      "wear away",
+      "weaken"
+    ],
+    "trueMeaningPair": {
+      "correct": "Rumours undermine trust.",
+      "flippedLogic": "Rumours build trust."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Rumours undermine trust.",
+        "flippedLogic": "Rumours build trust."
+      },
+      {
+        "correct": "Waves undermine the cliffs.",
+        "flippedLogic": "Waves protect the cliffs."
+      },
+      {
+        "correct": "Do not undermine her efforts.",
+        "flippedLogic": "Do not praise her efforts."
+      }
+    ],
+    "decoys": [
+      "support",
+      "build"
+    ],
+    "hebrew": "לערער"
   },
   {
-    "lemma": "underneath",
-    "level": 10,
-    "chillSentence": "We found the lost keys hiding underneath the sofa cushions.",
-    "sharpSentence": "Geologists analyzed rock strata hidden underneath the thick glacial ice sheet.",
-    "l2Rephrase": "situated directly below something",
-    "synonymDistractors": [
-      "floating above",
-      "placed beside"
+    "word": "underneath",
+    "difficulty": 10,
+    "sentences": [
+      "The keys are underneath the book.",
+      "He wore a vest underneath his shirt.",
+      "Underneath, the water was cold."
     ],
-    "l1Hebrew": "מתחת"
+    "plainMeaning": "in a place directly under something",
+    "everyday": "below",
+    "everydays": [
+      "below",
+      "under",
+      "Below"
+    ],
+    "trueMeaningPair": {
+      "correct": "The keys are underneath the book.",
+      "flippedLogic": "The keys are above the book."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The keys are underneath the book.",
+        "flippedLogic": "The keys are above the book."
+      },
+      {
+        "correct": "He wore a vest underneath his shirt.",
+        "flippedLogic": "He wore a vest over his shirt."
+      },
+      {
+        "correct": "Underneath, the water was cold.",
+        "flippedLogic": "On top, the water was cold."
+      }
+    ],
+    "decoys": [
+      "above",
+      "beside"
+    ],
+    "hebrew": "מתחת"
   },
   {
     "lemma": "unemployed",
@@ -1594,16 +1861,43 @@
     "l1Hebrew": "אחדות"
   },
   {
-    "lemma": "unstable",
-    "level": 10,
-    "chillSentence": "Do not stand on that unstable chair in the corner.",
-    "sharpSentence": "Radioactive isotopes often decay because their atomic nuclei remain highly unstable.",
-    "l2Rephrase": "Likely to change or fall over.",
-    "synonymDistractors": [
-      "Very secure",
-      "Completely flat"
+    "word": "unstable",
+    "difficulty": 10,
+    "sentences": [
+      "The ladder is unstable.",
+      "The country is politically unstable.",
+      "He has an unstable temper."
     ],
-    "l1Hebrew": "לא יציב"
+    "plainMeaning": "not firm or likely to change suddenly",
+    "everyday": "shaky",
+    "everydays": [
+      "shaky",
+      "shaky",
+      "changeable"
+    ],
+    "trueMeaningPair": {
+      "correct": "The ladder is unstable.",
+      "flippedLogic": "The ladder is steady."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The ladder is unstable.",
+        "flippedLogic": "The ladder is steady."
+      },
+      {
+        "correct": "The country is politically unstable.",
+        "flippedLogic": "The country is politically steady."
+      },
+      {
+        "correct": "He has an unstable temper.",
+        "flippedLogic": "He has a steady temper."
+      }
+    ],
+    "decoys": [
+      "steady",
+      "solid"
+    ],
+    "hebrew": "לא יציב"
   },
   {
     "lemma": "uplift",
@@ -1618,16 +1912,43 @@
     "l1Hebrew": "לרומם"
   },
   {
-    "lemma": "upward",
-    "level": 10,
-    "chillSentence": "Look upward to see the bright stars tonight.",
-    "sharpSentence": "Economic indicators point toward a consistent upward trend in consumer spending.",
-    "l2Rephrase": "Moving toward a higher position.",
-    "synonymDistractors": [
-      "Downward spiral",
-      "Sideways drift"
+    "word": "upward",
+    "difficulty": 10,
+    "sentences": [
+      "The smoke rose upward.",
+      "Prices moved upward.",
+      "She looked upward."
     ],
-    "l1Hebrew": "כלפי מעלה"
+    "plainMeaning": "towards a higher place",
+    "everyday": "higher",
+    "everydays": [
+      "higher",
+      "higher",
+      "up"
+    ],
+    "trueMeaningPair": {
+      "correct": "The smoke rose upward.",
+      "flippedLogic": "The smoke fell downward."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The smoke rose upward.",
+        "flippedLogic": "The smoke fell downward."
+      },
+      {
+        "correct": "Prices moved upward.",
+        "flippedLogic": "Prices moved downward."
+      },
+      {
+        "correct": "She looked upward.",
+        "flippedLogic": "She looked downward."
+      }
+    ],
+    "decoys": [
+      "downward",
+      "sideways"
+    ],
+    "hebrew": "כלפי מעלה"
   },
   {
     "lemma": "urine",
@@ -1912,16 +2233,43 @@
     "l1Hebrew": "אנכי"
   },
   {
-    "lemma": "viable",
-    "level": 10,
-    "chillSentence": "We need to find a viable solution to this problem.",
-    "sharpSentence": "Researchers must demonstrate that the proposed biofuel is economically viable before commercial scaling.",
-    "l2Rephrase": "Capable of working successfully.",
-    "synonymDistractors": [
-      "theoretical only",
-      "completely obsolete"
+    "word": "viable",
+    "difficulty": 10,
+    "sentences": [
+      "It is a viable plan.",
+      "Solar power is now viable.",
+      "Is the idea viable?"
     ],
-    "l1Hebrew": "בר-ביצוע"
+    "plainMeaning": "able to work or succeed",
+    "everyday": "workable",
+    "everydays": [
+      "workable",
+      "workable",
+      "workable"
+    ],
+    "trueMeaningPair": {
+      "correct": "It is a viable plan.",
+      "flippedLogic": "It is a hopeless plan."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It is a viable plan.",
+        "flippedLogic": "It is a hopeless plan."
+      },
+      {
+        "correct": "Solar power is now viable.",
+        "flippedLogic": "Solar power is now useless."
+      },
+      {
+        "correct": "Is the idea workable?",
+        "flippedLogic": "Is the idea hopeless?"
+      }
+    ],
+    "decoys": [
+      "hopeless",
+      "useless"
+    ],
+    "hebrew": "בר קיימא"
   },
   {
     "lemma": "virtue",
@@ -2008,16 +2356,43 @@
     "l1Hebrew": "אורך גל"
   },
   {
-    "lemma": "weave",
-    "level": 10,
-    "chillSentence": "She loves to weave colorful yarn into beautiful winter scarves.",
-    "sharpSentence": "Advanced algorithms weave disparate data sources into a cohesive intelligence dashboard.",
-    "l2Rephrase": "To intertwine threads or ideas together.",
-    "synonymDistractors": [
-      "To tear apart",
-      "To sew loosely"
+    "word": "weave",
+    "difficulty": 10,
+    "sentences": [
+      "They weave baskets from reeds.",
+      "Spiders weave webs at night.",
+      "She learned to weave."
     ],
-    "l1Hebrew": "לשזור"
+    "plainMeaning": "to make cloth by crossing threads",
+    "everyday": "knit together",
+    "everydays": [
+      "make",
+      "spin",
+      "make cloth"
+    ],
+    "trueMeaningPair": {
+      "correct": "They weave baskets from reeds.",
+      "flippedLogic": "They cut baskets from reeds."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They weave baskets from reeds.",
+        "flippedLogic": "They cut baskets from reeds."
+      },
+      {
+        "correct": "Spiders weave webs at night.",
+        "flippedLogic": "Spiders break webs at night."
+      },
+      {
+        "correct": "She learned to make cloth.",
+        "flippedLogic": "She learned to unravel."
+      }
+    ],
+    "decoys": [
+      "unravel",
+      "cut"
+    ],
+    "hebrew": "לארוג"
   },
   {
     "lemma": "wheat",

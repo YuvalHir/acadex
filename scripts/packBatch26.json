@@ -1,0 +1,478 @@
+[
+ {
+  "word": "spray",
+  "sentences": [
+   "Spray the plants with water.",
+   "Please spray the room with perfume.",
+   "He used a hose to spray the car."
+  ],
+  "plainMeaning": "to send liquid out in small drops",
+  "everyday": "squirt",
+  "everydays": [
+   "Squirt",
+   "squirt",
+   "squirt"
+  ],
+  "hebrew": "לרסס",
+  "decoys": [
+   "pour",
+   "drip"
+  ],
+  "pairs": [
+   [
+    "Spray the plants with water.",
+    "Pour the plants into water."
+   ],
+   [
+    "Please spray the room with perfume.",
+    "Please sweep the room with a broom."
+   ],
+   [
+    "He used a hose to spray the car.",
+    "He used a cloth to dry the car."
+   ]
+  ]
+ },
+ {
+  "word": "swell",
+  "sentences": [
+   "Her ankle began to swell.",
+   "Rivers swell after heavy rain.",
+   "Beans swell in water."
+  ],
+  "plainMeaning": "to become larger or rounder",
+  "everyday": "get bigger",
+  "everydays": [
+   "get bigger",
+   "get bigger",
+   "get bigger"
+  ],
+  "hebrew": "להתנפח",
+  "decoys": [
+   "shrink",
+   "dry"
+  ],
+  "pairs": [
+   [
+    "Her ankle began to swell.",
+    "Her ankle began to shrink."
+   ],
+   [
+    "Rivers swell after heavy rain.",
+    "Rivers shrink after heavy rain."
+   ],
+   [
+    "Beans swell in water.",
+    "Beans shrink in water."
+   ]
+  ]
+ },
+ {
+  "word": "subtle",
+  "sentences": [
+   "There is a subtle difference.",
+   "She gave a subtle hint.",
+   "The soup has a subtle flavour."
+  ],
+  "plainMeaning": "not obvious and hard to notice",
+  "everyday": "slight",
+  "everydays": [
+   "slight",
+   "slight",
+   "mild"
+  ],
+  "hebrew": "עדין",
+  "decoys": [
+   "obvious",
+   "loud"
+  ],
+  "pairs": [
+   [
+    "There is a subtle difference.",
+    "There is an obvious difference."
+   ],
+   [
+    "She gave a subtle hint.",
+    "She gave an obvious hint."
+   ],
+   [
+    "The soup has a subtle flavour.",
+    "The soup has a strong flavour."
+   ]
+  ]
+ },
+ {
+  "word": "tremendous",
+  "sentences": [
+   "It was a tremendous success.",
+   "She showed tremendous courage.",
+   "A tremendous noise woke us."
+  ],
+  "plainMeaning": "very great in size or amount",
+  "everyday": "huge",
+  "everydays": [
+   "huge",
+   "great",
+   "huge"
+  ],
+  "hebrew": "עצום",
+  "decoys": [
+   "tiny",
+   "average"
+  ],
+  "pairs": [
+   [
+    "It was a tremendous success.",
+    "It was a tiny success."
+   ],
+   [
+    "She showed tremendous courage.",
+    "She showed little courage."
+   ],
+   [
+    "A tremendous noise woke us.",
+    "A faint noise woke us."
+   ]
+  ]
+ },
+ {
+  "word": "terribly",
+  "sentences": [
+   "I am terribly sorry.",
+   "It was terribly cold.",
+   "She was terribly tired."
+  ],
+  "plainMeaning": "to a very great degree",
+  "everyday": "very",
+  "everydays": [
+   "very",
+   "very",
+   "very"
+  ],
+  "hebrew": "נורא",
+  "decoys": [
+   "slightly",
+   "barely"
+  ],
+  "pairs": [
+   [
+    "I am terribly sorry.",
+    "I am slightly sorry."
+   ],
+   [
+    "It was terribly cold.",
+    "It was barely cold."
+   ],
+   [
+    "She was terribly tired.",
+    "She was hardly tired."
+   ]
+  ]
+ },
+ {
+  "word": "unstable",
+  "sentences": [
+   "The ladder is unstable.",
+   "The country is politically unstable.",
+   "He has an unstable temper."
+  ],
+  "plainMeaning": "not firm or likely to change suddenly",
+  "everyday": "shaky",
+  "everydays": [
+   "shaky",
+   "shaky",
+   "changeable"
+  ],
+  "hebrew": "לא יציב",
+  "decoys": [
+   "steady",
+   "solid"
+  ],
+  "pairs": [
+   [
+    "The ladder is unstable.",
+    "The ladder is steady."
+   ],
+   [
+    "The country is politically unstable.",
+    "The country is politically steady."
+   ],
+   [
+    "He has an unstable temper.",
+    "He has a steady temper."
+   ]
+  ]
+ },
+ {
+  "word": "upward",
+  "sentences": [
+   "The smoke rose upward.",
+   "Prices moved upward.",
+   "She looked upward."
+  ],
+  "plainMeaning": "towards a higher place",
+  "everyday": "higher",
+  "everydays": [
+   "higher",
+   "higher",
+   "up"
+  ],
+  "hebrew": "כלפי מעלה",
+  "decoys": [
+   "downward",
+   "sideways"
+  ],
+  "pairs": [
+   [
+    "The smoke rose upward.",
+    "The smoke fell downward."
+   ],
+   [
+    "Prices moved upward.",
+    "Prices moved downward."
+   ],
+   [
+    "She looked upward.",
+    "She looked downward."
+   ]
+  ]
+ },
+ {
+  "word": "underneath",
+  "sentences": [
+   "The keys are underneath the book.",
+   "He wore a vest underneath his shirt.",
+   "Underneath, the water was cold."
+  ],
+  "plainMeaning": "in a place directly under something",
+  "everyday": "below",
+  "everydays": [
+   "below",
+   "under",
+   "Below"
+  ],
+  "hebrew": "מתחת",
+  "decoys": [
+   "above",
+   "beside"
+  ],
+  "pairs": [
+   [
+    "The keys are underneath the book.",
+    "The keys are above the book."
+   ],
+   [
+    "He wore a vest underneath his shirt.",
+    "He wore a vest over his shirt."
+   ],
+   [
+    "Underneath, the water was cold.",
+    "On top, the water was cold."
+   ]
+  ]
+ },
+ {
+  "word": "weave",
+  "sentences": [
+   "They weave baskets from reeds.",
+   "Spiders weave webs at night.",
+   "She learned to weave."
+  ],
+  "plainMeaning": "to make cloth by crossing threads",
+  "everyday": "knit together",
+  "everydays": [
+   "make",
+   "spin",
+   "make cloth"
+  ],
+  "hebrew": "לארוג",
+  "decoys": [
+   "unravel",
+   "cut"
+  ],
+  "pairs": [
+   [
+    "They weave baskets from reeds.",
+    "They cut baskets from reeds."
+   ],
+   [
+    "Spiders weave webs at night.",
+    "Spiders break webs at night."
+   ],
+   [
+    "She learned to make cloth.",
+    "She learned to unravel."
+   ]
+  ]
+ },
+ {
+  "word": "undermine",
+  "sentences": [
+   "Rumours undermine trust.",
+   "Waves undermine the cliffs.",
+   "Do not undermine her efforts."
+  ],
+  "plainMeaning": "to make something less strong or safe",
+  "everyday": "weaken",
+  "everydays": [
+   "weaken",
+   "wear away",
+   "weaken"
+  ],
+  "hebrew": "לערער",
+  "decoys": [
+   "support",
+   "build"
+  ],
+  "pairs": [
+   [
+    "Rumours undermine trust.",
+    "Rumours build trust."
+   ],
+   [
+    "Waves undermine the cliffs.",
+    "Waves protect the cliffs."
+   ],
+   [
+    "Do not undermine her efforts.",
+    "Do not praise her efforts."
+   ]
+  ]
+ },
+ {
+  "word": "transmit",
+  "sentences": [
+   "Towers transmit radio signals.",
+   "Mosquitoes can transmit disease.",
+   "The cable will transmit data."
+  ],
+  "plainMeaning": "to send a signal or a disease from one place to another",
+  "everyday": "send",
+  "everydays": [
+   "send",
+   "pass on",
+   "carry"
+  ],
+  "hebrew": "לשדר",
+  "decoys": [
+   "receive",
+   "block"
+  ],
+  "pairs": [
+   [
+    "Towers transmit radio signals.",
+    "Towers block radio signals."
+   ],
+   [
+    "Mosquitoes can transmit disease.",
+    "Mosquitoes can cure disease."
+   ],
+   [
+    "The cable will transmit data.",
+    "The cable will delete data."
+   ]
+  ]
+ },
+ {
+  "word": "stack",
+  "sentences": [
+   "Stack the plates neatly.",
+   "He began to stack the boxes.",
+   "Please stack the books by the door."
+  ],
+  "plainMeaning": "to put things on top of each other",
+  "everyday": "pile",
+  "everydays": [
+   "Pile",
+   "pile",
+   "pile"
+  ],
+  "hebrew": "לערום",
+  "decoys": [
+   "scatter",
+   "spread"
+  ],
+  "pairs": [
+   [
+    "Stack the plates neatly.",
+    "Scatter the plates around."
+   ],
+   [
+    "He began to stack the boxes.",
+    "He began to scatter the boxes."
+   ],
+   [
+    "Please stack the books by the door.",
+    "Please spread the books across the floor."
+   ]
+  ]
+ },
+ {
+  "word": "toxic",
+  "sentences": [
+   "The fumes are toxic.",
+   "Some plants are toxic.",
+   "The factory dumped toxic waste."
+  ],
+  "plainMeaning": "containing poison that can harm living things",
+  "everyday": "poisonous",
+  "everydays": [
+   "poisonous",
+   "poisonous",
+   "poisonous"
+  ],
+  "hebrew": "רעיל",
+  "decoys": [
+   "harmless",
+   "healthy"
+  ],
+  "pairs": [
+   [
+    "The fumes are toxic.",
+    "The fumes are harmless."
+   ],
+   [
+    "Some plants are toxic.",
+    "Some plants are harmless."
+   ],
+   [
+    "The factory dumped toxic waste.",
+    "The factory dumped harmless waste."
+   ]
+  ]
+ },
+ {
+  "word": "viable",
+  "sentences": [
+   "It is a viable plan.",
+   "Solar power is now viable.",
+   "Is the idea viable?"
+  ],
+  "plainMeaning": "able to work or succeed",
+  "everyday": "workable",
+  "everydays": [
+   "workable",
+   "workable",
+   "workable"
+  ],
+  "hebrew": "בר קיימא",
+  "decoys": [
+   "hopeless",
+   "useless"
+  ],
+  "pairs": [
+   [
+    "It is a viable plan.",
+    "It is a hopeless plan."
+   ],
+   [
+    "Solar power is now viable.",
+    "Solar power is now useless."
+   ],
+   [
+    "Is the idea workable?",
+    "Is the idea hopeless?"
+   ]
+  ]
+ }
+]
