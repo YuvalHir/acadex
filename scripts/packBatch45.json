@@ -1,0 +1,274 @@
+[
+ {
+  "word": "muscle",
+  "sentences": [
+   "He pulled a muscle in his leg.",
+   "Lifting weights makes the muscle strong.",
+   "She felt a sharp pain in her muscle."
+  ],
+  "plainMeaning": "a part of the body that tightens to make you move",
+  "everyday": "body part that makes you move and gives you strength",
+  "everydays": [
+   "body part that makes you move",
+   "body part that makes you move",
+   "body part that makes you move"
+  ],
+  "hebrew": "שריר",
+  "decoys": [
+   "bone",
+   "skin"
+  ],
+  "pairs": [
+   [
+    "He pulled a body part that makes you move in his leg.",
+    "He pulled a bone in his leg."
+   ],
+   [
+    "Lifting weights makes the body part that makes you move strong.",
+    "Lifting weights makes the bone strong."
+   ],
+   [
+    "She felt a sharp pain in her body part that makes you move.",
+    "She felt a sharp pain in her bone."
+   ]
+  ]
+ },
+ {
+  "word": "wound",
+  "sentences": [
+   "The nurse cleaned the wound.",
+   "He had a deep wound on his arm.",
+   "The wound was bleeding."
+  ],
+  "plainMeaning": "an injury where the skin is cut or broken",
+  "everyday": "place where the skin is cut or hurt",
+  "everydays": [
+   "place where the skin is cut",
+   "place where the skin is cut",
+   "place where the skin is cut"
+  ],
+  "hebrew": "פצע",
+  "decoys": [
+   "bruise",
+   "scar"
+  ],
+  "pairs": [
+   [
+    "The nurse cleaned the place where the skin is cut.",
+    "The nurse cleaned the bruise."
+   ],
+   [
+    "He had a deep place where the skin is cut on his arm.",
+    "He had a deep bruise on his arm."
+   ],
+   [
+    "The place where the skin is cut was bleeding.",
+    "The bruise was bleeding."
+   ]
+  ]
+ },
+ {
+  "word": "trail",
+  "sentences": [
+   "We followed the trail up the mountain.",
+   "The trail was muddy after the rain.",
+   "A narrow trail led to the lake."
+  ],
+  "plainMeaning": "a path through the countryside or forest",
+  "everyday": "path through the countryside",
+  "everydays": [
+   "path through the countryside",
+   "path through the countryside",
+   "path through the countryside"
+  ],
+  "hebrew": "שביל",
+  "decoys": [
+   "highway",
+   "street"
+  ],
+  "pairs": [
+   [
+    "We followed the path through the countryside up the mountain.",
+    "We followed the highway up the mountain."
+   ],
+   [
+    "The path through the countryside was muddy after the rain.",
+    "The highway was muddy after the rain."
+   ],
+   [
+    "A narrow path through the countryside led to the lake.",
+    "A narrow highway led to the lake."
+   ]
+  ]
+ },
+ {
+  "word": "pink",
+  "sentences": [
+   "She wore a pink dress.",
+   "The sky turned pink at sunset.",
+   "Her cheeks are pink from the cold."
+  ],
+  "plainMeaning": "a light red color",
+  "everyday": "light red color",
+  "everydays": [
+   "light red",
+   "light red",
+   "light red"
+  ],
+  "hebrew": "ורוד",
+  "decoys": [
+   "black",
+   "green"
+  ],
+  "pairs": [
+   [
+    "She wore a light red dress.",
+    "She wore a black dress."
+   ],
+   [
+    "The sky turned light red at sunset.",
+    "The sky turned black at sunset."
+   ],
+   [
+    "Her cheeks are light red from the cold.",
+    "Her cheeks are green from the cold."
+   ]
+  ]
+ },
+ {
+  "word": "chocolate",
+  "sentences": [
+   "I love chocolate cake.",
+   "He gave her a box of chocolate.",
+   "The ice cream is made with chocolate."
+  ],
+  "plainMeaning": "a sweet brown food made from cocoa",
+  "everyday": "sweet brown food",
+  "everydays": [
+   "sweet brown",
+   "sweet brown food",
+   "sweet brown food"
+  ],
+  "hebrew": "שוקולד",
+  "decoys": [
+   "cheese",
+   "bread"
+  ],
+  "pairs": [
+   [
+    "I love sweet brown cake.",
+    "I love cheese cake."
+   ],
+   [
+    "He gave her a box of sweet brown food.",
+    "He gave her a box of cheese."
+   ],
+   [
+    "The ice cream is made with sweet brown food.",
+    "The ice cream is made with cheese."
+   ]
+  ]
+ },
+ {
+  "word": "stamp",
+  "sentences": [
+   "Put a stamp on the letter.",
+   "She showed me a rare stamp.",
+   "I need to buy a stamp."
+  ],
+  "plainMeaning": "a small piece of paper you stick on a letter to pay for the post",
+  "everyday": "small paper label you stick on a letter",
+  "everydays": [
+   "small paper label for the post",
+   "small paper label for the post",
+   "small paper label for the post"
+  ],
+  "hebrew": "בול",
+  "decoys": [
+   "ticket",
+   "coin"
+  ],
+  "pairs": [
+   [
+    "Put a small paper label for the post on the letter.",
+    "Put a ticket on the letter."
+   ],
+   [
+    "She showed me a rare small paper label for the post.",
+    "She showed me a rare ticket."
+   ],
+   [
+    "I need to buy a small paper label for the post.",
+    "I need to buy a ticket."
+   ]
+  ]
+ },
+ {
+  "word": "chest",
+  "sentences": [
+   "He felt a pain in his chest.",
+   "The doctor listened to my chest.",
+   "She held the baby against her chest."
+  ],
+  "plainMeaning": "the front part of the body between the neck and the stomach",
+  "everyday": "upper front part of the body",
+  "everydays": [
+   "upper front part of the body",
+   "upper front part of the body",
+   "upper front part of the body"
+  ],
+  "hebrew": "חזה",
+  "decoys": [
+   "back",
+   "leg"
+  ],
+  "pairs": [
+   [
+    "He felt a pain in his upper front part of the body.",
+    "He felt a pain in his leg."
+   ],
+   [
+    "The doctor listened to my upper front part of the body.",
+    "The doctor listened to my leg."
+   ],
+   [
+    "She held the baby against her upper front part of the body.",
+    "She held the baby against her leg."
+   ]
+  ]
+ },
+ {
+  "word": "curve",
+  "sentences": [
+   "The car slowed down at the curve.",
+   "There is a curve ahead.",
+   "She drew a long curve on the paper."
+  ],
+  "plainMeaning": "a smooth bend in a line or road",
+  "everyday": "smooth bend in a line or road",
+  "everydays": [
+   "smooth bend in the road",
+   "smooth bend",
+   "smooth bend"
+  ],
+  "hebrew": "עיקול",
+  "decoys": [
+   "corner",
+   "straight line"
+  ],
+  "pairs": [
+   [
+    "The car slowed down at the smooth bend in the road.",
+    "The car slowed down at the corner."
+   ],
+   [
+    "There is a smooth bend ahead.",
+    "There is a corner ahead."
+   ],
+   [
+    "She drew a long smooth bend on the paper.",
+    "She drew a long corner on the paper."
+   ]
+  ]
+ }
+]

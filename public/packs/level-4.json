@@ -4404,16 +4404,43 @@
     "hebrew": "כל הזמן"
   },
   {
-    "lemma": "muscle",
-    "level": 4,
-    "chillSentence": "He felt a sharp pain in his leg muscle after running.",
-    "sharpSentence": "Each skeletal muscle contraction is triggered by electrical impulses traveling from motor neurons.",
-    "l2Rephrase": "body tissue that helps you move",
-    "synonymDistractors": [
-      "bone structure",
-      "blood vessel"
+    "word": "muscle",
+    "difficulty": 4,
+    "sentences": [
+      "He pulled a muscle in his leg.",
+      "Lifting weights makes the muscle strong.",
+      "She felt a sharp pain in her muscle."
     ],
-    "l1Hebrew": "שריר"
+    "plainMeaning": "a part of the body that tightens to make you move",
+    "everyday": "body part that makes you move and gives you strength",
+    "everydays": [
+      "body part that makes you move",
+      "body part that makes you move",
+      "body part that makes you move"
+    ],
+    "trueMeaningPair": {
+      "correct": "He pulled a body part that makes you move in his leg.",
+      "flippedLogic": "He pulled a bone in his leg."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He pulled a body part that makes you move in his leg.",
+        "flippedLogic": "He pulled a bone in his leg."
+      },
+      {
+        "correct": "Lifting weights makes the body part that makes you move strong.",
+        "flippedLogic": "Lifting weights makes the bone strong."
+      },
+      {
+        "correct": "She felt a sharp pain in her body part that makes you move.",
+        "flippedLogic": "She felt a sharp pain in her bone."
+      }
+    ],
+    "decoys": [
+      "bone",
+      "skin"
+    ],
+    "hebrew": "שריר"
   },
   {
     "word": "scare",
@@ -4904,16 +4931,43 @@
     "hebrew": "לשנות מהיסוד"
   },
   {
-    "lemma": "wound",
-    "level": 4,
-    "chillSentence": "He wrapped a clean bandage around the deep wound on his knee.",
-    "sharpSentence": "The clinical study evaluated how rapidly the surgical wound healed under different sterile dressings.",
-    "l2Rephrase": "an injury where the skin is broken",
-    "synonymDistractors": [
-      "a hidden illness",
-      "a sharp tool"
+    "word": "wound",
+    "difficulty": 4,
+    "sentences": [
+      "The nurse cleaned the wound.",
+      "He had a deep wound on his arm.",
+      "The wound was bleeding."
     ],
-    "l1Hebrew": "פצע"
+    "plainMeaning": "an injury where the skin is cut or broken",
+    "everyday": "place where the skin is cut or hurt",
+    "everydays": [
+      "place where the skin is cut",
+      "place where the skin is cut",
+      "place where the skin is cut"
+    ],
+    "trueMeaningPair": {
+      "correct": "The nurse cleaned the place where the skin is cut.",
+      "flippedLogic": "The nurse cleaned the bruise."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The nurse cleaned the place where the skin is cut.",
+        "flippedLogic": "The nurse cleaned the bruise."
+      },
+      {
+        "correct": "He had a deep place where the skin is cut on his arm.",
+        "flippedLogic": "He had a deep bruise on his arm."
+      },
+      {
+        "correct": "The place where the skin is cut was bleeding.",
+        "flippedLogic": "The bruise was bleeding."
+      }
+    ],
+    "decoys": [
+      "bruise",
+      "scar"
+    ],
+    "hebrew": "פצע"
   },
   {
     "lemma": "restriction",
@@ -5054,16 +5108,43 @@
     "hebrew": "זמר"
   },
   {
-    "lemma": "trail",
-    "level": 4,
-    "chillSentence": "We followed the muddy hiking trail through the thick pine forest.",
-    "sharpSentence": "Researchers used GPS tracking devices to map the migration trail of the endangered birds.",
-    "l2Rephrase": "a path through the countryside",
-    "synonymDistractors": [
-      "a paved highway",
-      "a closed fence"
+    "word": "trail",
+    "difficulty": 4,
+    "sentences": [
+      "We followed the trail up the mountain.",
+      "The trail was muddy after the rain.",
+      "A narrow trail led to the lake."
     ],
-    "l1Hebrew": "שביל"
+    "plainMeaning": "a path through the countryside or forest",
+    "everyday": "path through the countryside",
+    "everydays": [
+      "path through the countryside",
+      "path through the countryside",
+      "path through the countryside"
+    ],
+    "trueMeaningPair": {
+      "correct": "We followed the path through the countryside up the mountain.",
+      "flippedLogic": "We followed the highway up the mountain."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We followed the path through the countryside up the mountain.",
+        "flippedLogic": "We followed the highway up the mountain."
+      },
+      {
+        "correct": "The path through the countryside was muddy after the rain.",
+        "flippedLogic": "The highway was muddy after the rain."
+      },
+      {
+        "correct": "A narrow path through the countryside led to the lake.",
+        "flippedLogic": "A narrow highway led to the lake."
+      }
+    ],
+    "decoys": [
+      "highway",
+      "street"
+    ],
+    "hebrew": "שביל"
   },
   {
     "word": "trap",
@@ -6098,16 +6179,43 @@
     "hebrew": "כוכב לכת"
   },
   {
-    "lemma": "curve",
-    "level": 4,
-    "chillSentence": "Drive slowly because there is a sharp curve in the road ahead.",
-    "sharpSentence": "The mathematical function creates a steep upward curve on the graphical coordinate system.",
-    "l2Rephrase": "smooth bending line or shape",
-    "synonymDistractors": [
-      "straight line",
-      "sharp angle"
+    "word": "curve",
+    "difficulty": 4,
+    "sentences": [
+      "The car slowed down at the curve.",
+      "There is a curve ahead.",
+      "She drew a long curve on the paper."
     ],
-    "l1Hebrew": "עקומה / סיבוב"
+    "plainMeaning": "a smooth bend in a line or road",
+    "everyday": "smooth bend in a line or road",
+    "everydays": [
+      "smooth bend in the road",
+      "smooth bend",
+      "smooth bend"
+    ],
+    "trueMeaningPair": {
+      "correct": "The car slowed down at the smooth bend in the road.",
+      "flippedLogic": "The car slowed down at the corner."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The car slowed down at the smooth bend in the road.",
+        "flippedLogic": "The car slowed down at the corner."
+      },
+      {
+        "correct": "There is a smooth bend ahead.",
+        "flippedLogic": "There is a corner ahead."
+      },
+      {
+        "correct": "She drew a long smooth bend on the paper.",
+        "flippedLogic": "She drew a long corner on the paper."
+      }
+    ],
+    "decoys": [
+      "corner",
+      "straight line"
+    ],
+    "hebrew": "עיקול"
   },
   {
     "word": "knee",
@@ -6538,17 +6646,43 @@
     "hebrew": "להתייעץ עם"
   },
   {
-    "lemma": "pink",
-    "level": 4,
-    "levelInteger": 4,
-    "chillSentence": "She painted her bedroom wall a bright pink color.",
-    "sharpSentence": "The chemical reaction produced a pale pink solution within several seconds.",
-    "l2Rephrase": "color between red and white",
-    "synonymDistractors": [
-      "dark navy",
-      "forest green"
+    "word": "pink",
+    "difficulty": 4,
+    "sentences": [
+      "She wore a pink dress.",
+      "The sky turned pink at sunset.",
+      "Her cheeks are pink from the cold."
     ],
-    "l1Hebrew": "ורוד"
+    "plainMeaning": "a light red color",
+    "everyday": "light red color",
+    "everydays": [
+      "light red",
+      "light red",
+      "light red"
+    ],
+    "trueMeaningPair": {
+      "correct": "She wore a light red dress.",
+      "flippedLogic": "She wore a black dress."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She wore a light red dress.",
+        "flippedLogic": "She wore a black dress."
+      },
+      {
+        "correct": "The sky turned light red at sunset.",
+        "flippedLogic": "The sky turned black at sunset."
+      },
+      {
+        "correct": "Her cheeks are light red from the cold.",
+        "flippedLogic": "Her cheeks are green from the cold."
+      }
+    ],
+    "decoys": [
+      "black",
+      "green"
+    ],
+    "hebrew": "ורוד"
   },
   {
     "word": "shadow",
@@ -12184,16 +12318,43 @@
     "hebrew": "תוקפני"
   },
   {
-    "lemma": "chest",
-    "level": 4,
-    "chillSentence": "He crossed his arms tightly across his chest in frustration.",
-    "sharpSentence": "An X-ray of the chest revealed no abnormalities in the pulmonary region.",
-    "l2Rephrase": "front part of the upper body",
-    "synonymDistractors": [
-      "lower stomach area",
-      "upper back section"
+    "word": "chest",
+    "difficulty": 4,
+    "sentences": [
+      "He felt a pain in his chest.",
+      "The doctor listened to my chest.",
+      "She held the baby against her chest."
     ],
-    "l1Hebrew": "חזה"
+    "plainMeaning": "the front part of the body between the neck and the stomach",
+    "everyday": "upper front part of the body",
+    "everydays": [
+      "upper front part of the body",
+      "upper front part of the body",
+      "upper front part of the body"
+    ],
+    "trueMeaningPair": {
+      "correct": "He felt a pain in his upper front part of the body.",
+      "flippedLogic": "He felt a pain in his leg."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He felt a pain in his upper front part of the body.",
+        "flippedLogic": "He felt a pain in his leg."
+      },
+      {
+        "correct": "The doctor listened to my upper front part of the body.",
+        "flippedLogic": "The doctor listened to my leg."
+      },
+      {
+        "correct": "She held the baby against her upper front part of the body.",
+        "flippedLogic": "She held the baby against her leg."
+      }
+    ],
+    "decoys": [
+      "back",
+      "leg"
+    ],
+    "hebrew": "חזה"
   },
   {
     "lemma": "format",
@@ -15279,16 +15440,43 @@
     "l1Hebrew": "יַצְרָן"
   },
   {
-    "lemma": "chocolate",
-    "level": 4,
-    "chillSentence": "She bought a sweet dark chocolate bar at the store.",
-    "sharpSentence": "Dark chocolate contains flavonoids that may improve cardiovascular health and cognitive function.",
-    "l2Rephrase": "A sweet brown food made from cacao",
-    "synonymDistractors": [
-      "fresh fruit",
-      "cold water"
+    "word": "chocolate",
+    "difficulty": 4,
+    "sentences": [
+      "I love chocolate cake.",
+      "He gave her a box of chocolate.",
+      "The ice cream is made with chocolate."
     ],
-    "l1Hebrew": "שׁוֹקוֹלָד"
+    "plainMeaning": "a sweet brown food made from cocoa",
+    "everyday": "sweet brown food",
+    "everydays": [
+      "sweet brown",
+      "sweet brown food",
+      "sweet brown food"
+    ],
+    "trueMeaningPair": {
+      "correct": "I love sweet brown cake.",
+      "flippedLogic": "I love cheese cake."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I love sweet brown cake.",
+        "flippedLogic": "I love cheese cake."
+      },
+      {
+        "correct": "He gave her a box of sweet brown food.",
+        "flippedLogic": "He gave her a box of cheese."
+      },
+      {
+        "correct": "The ice cream is made with sweet brown food.",
+        "flippedLogic": "The ice cream is made with cheese."
+      }
+    ],
+    "decoys": [
+      "cheese",
+      "bread"
+    ],
+    "hebrew": "שוקולד"
   },
   {
     "word": "stimulate",
@@ -16087,16 +16275,43 @@
     "hebrew": "זהוב"
   },
   {
-    "lemma": "stamp",
-    "level": 4,
-    "chillSentence": "Please put a small stamp on the top right corner.",
-    "sharpSentence": "Each official document requires a unique digital stamp to verify its authenticity.",
-    "l2Rephrase": "a small adhesive label for mail",
-    "synonymDistractors": [
-      "paper clip",
-      "blank envelope"
+    "word": "stamp",
+    "difficulty": 4,
+    "sentences": [
+      "Put a stamp on the letter.",
+      "She showed me a rare stamp.",
+      "I need to buy a stamp."
     ],
-    "l1Hebrew": "בצורת בולים / חותמת"
+    "plainMeaning": "a small piece of paper you stick on a letter to pay for the post",
+    "everyday": "small paper label you stick on a letter",
+    "everydays": [
+      "small paper label for the post",
+      "small paper label for the post",
+      "small paper label for the post"
+    ],
+    "trueMeaningPair": {
+      "correct": "Put a small paper label for the post on the letter.",
+      "flippedLogic": "Put a ticket on the letter."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Put a small paper label for the post on the letter.",
+        "flippedLogic": "Put a ticket on the letter."
+      },
+      {
+        "correct": "She showed me a rare small paper label for the post.",
+        "flippedLogic": "She showed me a rare ticket."
+      },
+      {
+        "correct": "I need to buy a small paper label for the post.",
+        "flippedLogic": "I need to buy a ticket."
+      }
+    ],
+    "decoys": [
+      "ticket",
+      "coin"
+    ],
+    "hebrew": "בול"
   },
   {
     "lemma": "guideline",
