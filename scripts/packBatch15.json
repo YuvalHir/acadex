@@ -1,0 +1,376 @@
+[
+ {
+  "word": "frighten",
+  "sentences": [
+   "Sudden noises can frighten young children.",
+   "I did not mean to frighten you.",
+   "Spiders frighten many people."
+  ],
+  "plainMeaning": "to make someone feel afraid",
+  "everyday": "scare",
+  "everydays": [
+   "scare",
+   "scare",
+   "scare"
+  ],
+  "hebrew": "להפחיד",
+  "decoys": [
+   "calm",
+   "amuse"
+  ],
+  "pairs": [
+   [
+    "Sudden noises can scare young children.",
+    "Sudden noises can calm young children."
+   ],
+   [
+    "I did not mean to scare you.",
+    "I did not mean to amuse you."
+   ],
+   [
+    "Spiders scare many people.",
+    "Spiders delight many people."
+   ]
+  ]
+ },
+ {
+  "word": "impress",
+  "sentences": [
+   "She hoped to impress the judges.",
+   "His speed did impress the coach.",
+   "Try to impress your new boss."
+  ],
+  "plainMeaning": "to make someone feel admiration",
+  "everyday": "wow",
+  "everydays": [
+   "wow",
+   "wow",
+   "win over"
+  ],
+  "hebrew": "להרשים",
+  "decoys": [
+   "bore",
+   "annoy"
+  ],
+  "pairs": [
+   [
+    "She hoped to wow the judges.",
+    "She hoped to bore the judges."
+   ],
+   [
+    "His speed did wow the coach.",
+    "His speed did bore the coach."
+   ],
+   [
+    "Try to win over your new boss.",
+    "Try to annoy your new boss."
+   ]
+  ]
+ },
+ {
+  "word": "incorporate",
+  "sentences": [
+   "The chef will incorporate fresh herbs.",
+   "The design must incorporate feedback from users.",
+   "They plan to incorporate solar panels."
+  ],
+  "plainMeaning": "to make something part of a larger whole",
+  "everyday": "include",
+  "everydays": [
+   "add",
+   "include",
+   "build in"
+  ],
+  "hebrew": "לשלב",
+  "decoys": [
+   "remove",
+   "ignore"
+  ],
+  "pairs": [
+   [
+    "The chef will add fresh herbs.",
+    "The chef will remove fresh herbs."
+   ],
+   [
+    "The design must include feedback from users.",
+    "The design must ignore feedback from users."
+   ],
+   [
+    "They plan to build in solar panels.",
+    "They plan to remove solar panels."
+   ]
+  ]
+ },
+ {
+  "word": "lend",
+  "sentences": [
+   "Could you lend me a pen?",
+   "Banks lend money to small firms.",
+   "She agreed to lend him her car."
+  ],
+  "plainMeaning": "to give something to someone for a short time",
+  "everyday": "loan",
+  "everydays": [
+   "loan",
+   "loan",
+   "loan"
+  ],
+  "hebrew": "להשאיל",
+  "decoys": [
+   "borrow",
+   "keep"
+  ],
+  "pairs": [
+   [
+    "Could you loan me a pen?",
+    "Could you borrow me a pen?"
+   ],
+   [
+    "Banks loan money to small firms.",
+    "Banks refuse money to small firms."
+   ],
+   [
+    "She agreed to loan him her car.",
+    "She agreed to sell him her car."
+   ]
+  ]
+ },
+ {
+  "word": "translate",
+  "sentences": [
+   "Can you translate this letter?",
+   "She plans to translate the book into ten languages.",
+   "Apps can translate speech instantly."
+  ],
+  "plainMeaning": "to change words from one language into another",
+  "everyday": "put into another language",
+  "everydays": [
+   "put into another language",
+   "turn",
+   "convert"
+  ],
+  "hebrew": "לתרגם",
+  "decoys": [
+   "copy",
+   "read"
+  ],
+  "pairs": [
+   [
+    "Can you put into another language this letter?",
+    "Can you copy this letter?"
+   ],
+   [
+    "She plans to turn the book into ten languages.",
+    "She plans to burn the book in ten languages."
+   ],
+   [
+    "Apps can convert speech instantly.",
+    "Apps can repeat speech instantly."
+   ]
+  ]
+ },
+ {
+  "word": "edit",
+  "sentences": [
+   "Please edit my essay.",
+   "She will edit the video tonight.",
+   "Always edit your work before sending it."
+  ],
+  "plainMeaning": "to change a text to improve it",
+  "everyday": "revise",
+  "everydays": [
+   "revise",
+   "cut",
+   "check"
+  ],
+  "hebrew": "לערוך",
+  "decoys": [
+   "write",
+   "print"
+  ],
+  "pairs": [
+   [
+    "Please revise my essay.",
+    "Please destroy my essay."
+   ],
+   [
+    "She will cut the video tonight.",
+    "She will film the video tonight."
+   ],
+   [
+    "Always check your work before sending it.",
+    "Never look at your work before sending it."
+   ]
+  ]
+ },
+ {
+  "word": "specialize",
+  "sentences": [
+   "She wants to specialize in law.",
+   "The shop will specialize in tea.",
+   "Doctors often specialize in one field."
+  ],
+  "plainMeaning": "to concentrate on one particular subject",
+  "everyday": "focus",
+  "everydays": [
+   "major",
+   "deal",
+   "work only"
+  ],
+  "hebrew": "להתמחות",
+  "decoys": [
+   "avoid",
+   "mix"
+  ],
+  "pairs": [
+   [
+    "She wants to major in law.",
+    "She wants to avoid law."
+   ],
+   [
+    "The shop will deal in tea.",
+    "The shop will stay away from tea."
+   ],
+   [
+    "Doctors often work only in one field.",
+    "Doctors often quit one field."
+   ]
+  ]
+ },
+ {
+  "word": "universal",
+  "sentences": [
+   "Music is a universal language.",
+   "The idea has universal appeal.",
+   "Hunger is a universal problem."
+  ],
+  "plainMeaning": "true or used everywhere or by everyone",
+  "everyday": "worldwide",
+  "everydays": [
+   "worldwide",
+   "wide",
+   "worldwide"
+  ],
+  "hebrew": "אוניברסלי",
+  "decoys": [
+   "local",
+   "rare"
+  ],
+  "pairs": [
+   [
+    "Music is a worldwide language.",
+    "Music is a local language."
+   ],
+   [
+    "The idea has wide appeal.",
+    "The idea has limited appeal."
+   ],
+   [
+    "Hunger is a worldwide problem.",
+    "Hunger is a rare problem."
+   ]
+  ]
+ },
+ {
+  "word": "visual",
+  "sentences": [
+   "She has a good visual memory.",
+   "The chart is a visual aid.",
+   "Children enjoy visual games."
+  ],
+  "plainMeaning": "connected with seeing",
+  "everyday": "to do with sight",
+  "everydays": [
+   "picture",
+   "picture",
+   "picture"
+  ],
+  "hebrew": "חזותי",
+  "decoys": [
+   "audio",
+   "verbal"
+  ],
+  "pairs": [
+   [
+    "She has a good picture memory.",
+    "She has a good verbal memory."
+   ],
+   [
+    "The chart is a picture aid.",
+    "The chart is a spoken aid."
+   ],
+   [
+    "Children enjoy picture games.",
+    "Children enjoy word games."
+   ]
+  ]
+ },
+ {
+  "word": "false",
+  "sentences": [
+   "The answer was false.",
+   "He gave a false name.",
+   "The alarm was false."
+  ],
+  "plainMeaning": "not true or not real",
+  "everyday": "untrue",
+  "everydays": [
+   "untrue",
+   "made-up",
+   "a mistake"
+  ],
+  "hebrew": "שגוי",
+  "decoys": [
+   "true",
+   "fair"
+  ],
+  "pairs": [
+   [
+    "The answer was untrue.",
+    "The answer was right."
+   ],
+   [
+    "He gave a made-up name.",
+    "He gave his real name."
+   ],
+   [
+    "The alarm was a mistake.",
+    "The alarm was real."
+   ]
+  ]
+ },
+ {
+  "word": "solid",
+  "sentences": [
+   "Water becomes solid at zero degrees.",
+   "The table is made of solid oak.",
+   "They found solid evidence."
+  ],
+  "plainMeaning": "firm and not liquid or gas",
+  "everyday": "hard",
+  "everydays": [
+   "frozen",
+   "real",
+   "firm"
+  ],
+  "hebrew": "מוצק",
+  "decoys": [
+   "liquid",
+   "hollow"
+  ],
+  "pairs": [
+   [
+    "Water becomes frozen at zero degrees.",
+    "Water becomes steam at zero degrees."
+   ],
+   [
+    "The table is made of real oak.",
+    "The table is made of thin plastic."
+   ],
+   [
+    "They found firm evidence.",
+    "They found weak evidence."
+   ]
+  ]
+ }
+]

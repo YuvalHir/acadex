@@ -1032,16 +1032,43 @@
     "l1Hebrew": "שווה ערך"
   },
   {
-    "lemma": "solid",
-    "level": 4,
-    "chillSentence": "Ice is the solid form of water during cold winters.",
-    "sharpSentence": "Geologists drilled deep into the solid bedrock to test mineral composition.",
-    "l2Rephrase": "firm and hard in substance",
-    "synonymDistractors": [
-      "gaseous cloud",
-      "liquid state"
+    "word": "solid",
+    "difficulty": 4,
+    "sentences": [
+      "Water becomes solid at zero degrees.",
+      "The table is made of solid oak.",
+      "They found solid evidence."
     ],
-    "l1Hebrew": "מוצק"
+    "plainMeaning": "firm and not liquid or gas",
+    "everyday": "hard",
+    "everydays": [
+      "frozen",
+      "real",
+      "firm"
+    ],
+    "trueMeaningPair": {
+      "correct": "Water becomes frozen at zero degrees.",
+      "flippedLogic": "Water becomes steam at zero degrees."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Water becomes frozen at zero degrees.",
+        "flippedLogic": "Water becomes steam at zero degrees."
+      },
+      {
+        "correct": "The table is made of real oak.",
+        "flippedLogic": "The table is made of thin plastic."
+      },
+      {
+        "correct": "They found firm evidence.",
+        "flippedLogic": "They found weak evidence."
+      }
+    ],
+    "decoys": [
+      "liquid",
+      "hollow"
+    ],
+    "hebrew": "מוצק"
   },
   {
     "lemma": "enterprise",
@@ -1929,16 +1956,43 @@
     "l1Hebrew": "תלמיד / אישון"
   },
   {
-    "lemma": "false",
-    "level": 4,
-    "chillSentence": "He gave a false name to the security guard outside.",
-    "sharpSentence": "The experimental hypothesis was proven false after analyzing the comprehensive dataset.",
-    "l2Rephrase": "not true or incorrect",
-    "synonymDistractors": [
-      "partial",
-      "complex"
+    "word": "false",
+    "difficulty": 4,
+    "sentences": [
+      "The answer was false.",
+      "He gave a false name.",
+      "The alarm was false."
     ],
-    "l1Hebrew": "שקר / שגוי"
+    "plainMeaning": "not true or not real",
+    "everyday": "untrue",
+    "everydays": [
+      "untrue",
+      "made-up",
+      "a mistake"
+    ],
+    "trueMeaningPair": {
+      "correct": "The answer was untrue.",
+      "flippedLogic": "The answer was right."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The answer was untrue.",
+        "flippedLogic": "The answer was right."
+      },
+      {
+        "correct": "He gave a made-up name.",
+        "flippedLogic": "He gave his real name."
+      },
+      {
+        "correct": "The alarm was a mistake.",
+        "flippedLogic": "The alarm was real."
+      }
+    ],
+    "decoys": [
+      "true",
+      "fair"
+    ],
+    "hebrew": "שגוי"
   },
   {
     "word": "assist",
@@ -2618,16 +2672,43 @@
     "l1Hebrew": "סיפוק"
   },
   {
-    "lemma": "incorporate",
-    "level": 4,
-    "chillSentence": "We should incorporate more fresh vegetables into our daily meals.",
-    "sharpSentence": "Researchers aim to incorporate advanced machine learning algorithms into the diagnostic platform.",
-    "l2Rephrase": "to include or combine things together",
-    "synonymDistractors": [
-      "to separate entirely",
-      "to destroy quickly"
+    "word": "incorporate",
+    "difficulty": 4,
+    "sentences": [
+      "The chef will incorporate fresh herbs.",
+      "The design must incorporate feedback from users.",
+      "They plan to incorporate solar panels."
     ],
-    "l1Hebrew": "לשלב"
+    "plainMeaning": "to make something part of a larger whole",
+    "everyday": "include",
+    "everydays": [
+      "add",
+      "include",
+      "build in"
+    ],
+    "trueMeaningPair": {
+      "correct": "The chef will add fresh herbs.",
+      "flippedLogic": "The chef will remove fresh herbs."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The chef will add fresh herbs.",
+        "flippedLogic": "The chef will remove fresh herbs."
+      },
+      {
+        "correct": "The design must include feedback from users.",
+        "flippedLogic": "The design must ignore feedback from users."
+      },
+      {
+        "correct": "They plan to build in solar panels.",
+        "flippedLogic": "They plan to remove solar panels."
+      }
+    ],
+    "decoys": [
+      "remove",
+      "ignore"
+    ],
+    "hebrew": "לשלב"
   },
   {
     "word": "pour",
@@ -3597,16 +3678,43 @@
     "l1Hebrew": "מעבר"
   },
   {
-    "lemma": "frighten",
-    "level": 4,
-    "chillSentence": "Loud thunder can easily frighten small children during a stormy night.",
-    "sharpSentence": "Sudden fluctuations in market liquidity can significantly frighten risk-averse institutional investors.",
-    "l2Rephrase": "to make someone feel afraid",
-    "synonymDistractors": [
-      "to calm down",
-      "to confuse deeply"
+    "word": "frighten",
+    "difficulty": 4,
+    "sentences": [
+      "Sudden noises can frighten young children.",
+      "I did not mean to frighten you.",
+      "Spiders frighten many people."
     ],
-    "l1Hebrew": "להפחיד"
+    "plainMeaning": "to make someone feel afraid",
+    "everyday": "scare",
+    "everydays": [
+      "scare",
+      "scare",
+      "scare"
+    ],
+    "trueMeaningPair": {
+      "correct": "Sudden noises can scare young children.",
+      "flippedLogic": "Sudden noises can calm young children."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Sudden noises can scare young children.",
+        "flippedLogic": "Sudden noises can calm young children."
+      },
+      {
+        "correct": "I did not mean to scare you.",
+        "flippedLogic": "I did not mean to amuse you."
+      },
+      {
+        "correct": "Spiders scare many people.",
+        "flippedLogic": "Spiders delight many people."
+      }
+    ],
+    "decoys": [
+      "calm",
+      "amuse"
+    ],
+    "hebrew": "להפחיד"
   },
   {
     "lemma": "bid",
@@ -4452,17 +4560,43 @@
     "l1Hebrew": "התערבות"
   },
   {
-    "lemma": "impress",
-    "level": 4,
-    "levelInteger": 4,
-    "chillSentence": "She tried to impress her new boss with great work.",
-    "sharpSentence": "The complex architectural design aims to impress modern engineering standards.",
-    "l2Rephrase": "make someone feel admiration",
-    "synonymDistractors": [
-      "bore deeply",
-      "disappoint quickly"
+    "word": "impress",
+    "difficulty": 4,
+    "sentences": [
+      "She hoped to impress the judges.",
+      "His speed did impress the coach.",
+      "Try to impress your new boss."
     ],
-    "l1Hebrew": "להרשים"
+    "plainMeaning": "to make someone feel admiration",
+    "everyday": "wow",
+    "everydays": [
+      "wow",
+      "wow",
+      "win over"
+    ],
+    "trueMeaningPair": {
+      "correct": "She hoped to wow the judges.",
+      "flippedLogic": "She hoped to bore the judges."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She hoped to wow the judges.",
+        "flippedLogic": "She hoped to bore the judges."
+      },
+      {
+        "correct": "His speed did wow the coach.",
+        "flippedLogic": "His speed did bore the coach."
+      },
+      {
+        "correct": "Try to win over your new boss.",
+        "flippedLogic": "Try to annoy your new boss."
+      }
+    ],
+    "decoys": [
+      "bore",
+      "annoy"
+    ],
+    "hebrew": "להרשים"
   },
   {
     "lemma": "exam",
@@ -5729,16 +5863,43 @@
     "l1Hebrew": "לזכות ב-"
   },
   {
-    "lemma": "lend",
-    "level": 4,
-    "chillSentence": "Can you please lend me your red umbrella today?",
-    "sharpSentence": "Commercial banks lend capital to small businesses to stimulate local economic growth and innovation.",
-    "l2Rephrase": "to give something temporarily",
-    "synonymDistractors": [
-      "to borrow money",
-      "to steal items"
+    "word": "lend",
+    "difficulty": 4,
+    "sentences": [
+      "Could you lend me a pen?",
+      "Banks lend money to small firms.",
+      "She agreed to lend him her car."
     ],
-    "l1Hebrew": "להלוות"
+    "plainMeaning": "to give something to someone for a short time",
+    "everyday": "loan",
+    "everydays": [
+      "loan",
+      "loan",
+      "loan"
+    ],
+    "trueMeaningPair": {
+      "correct": "Could you loan me a pen?",
+      "flippedLogic": "Could you borrow me a pen?"
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Could you loan me a pen?",
+        "flippedLogic": "Could you borrow me a pen?"
+      },
+      {
+        "correct": "Banks loan money to small firms.",
+        "flippedLogic": "Banks refuse money to small firms."
+      },
+      {
+        "correct": "She agreed to loan him her car.",
+        "flippedLogic": "She agreed to sell him her car."
+      }
+    ],
+    "decoys": [
+      "borrow",
+      "keep"
+    ],
+    "hebrew": "להשאיל"
   },
   {
     "lemma": "involvement",
@@ -5816,28 +5977,82 @@
     "hebrew": "דיגיטלי"
   },
   {
-    "lemma": "translate",
-    "level": 4,
-    "chillSentence": "Can you translate this short Spanish phrase into English?",
-    "sharpSentence": "Ribosomes translate genetic mRNA sequences into specific functional proteins within the cellular cytoplasm.",
-    "l2Rephrase": "to change words into another language",
-    "synonymDistractors": [
-      "to speak loudly",
-      "to write clearly"
+    "word": "translate",
+    "difficulty": 4,
+    "sentences": [
+      "Can you translate this letter?",
+      "She plans to translate the book into ten languages.",
+      "Apps can translate speech instantly."
     ],
-    "l1Hebrew": "לתרגם"
+    "plainMeaning": "to change words from one language into another",
+    "everyday": "put into another language",
+    "everydays": [
+      "put into another language",
+      "turn",
+      "convert"
+    ],
+    "trueMeaningPair": {
+      "correct": "Can you put into another language this letter?",
+      "flippedLogic": "Can you copy this letter?"
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Can you put into another language this letter?",
+        "flippedLogic": "Can you copy this letter?"
+      },
+      {
+        "correct": "She plans to turn the book into ten languages.",
+        "flippedLogic": "She plans to burn the book in ten languages."
+      },
+      {
+        "correct": "Apps can convert speech instantly.",
+        "flippedLogic": "Apps can repeat speech instantly."
+      }
+    ],
+    "decoys": [
+      "copy",
+      "read"
+    ],
+    "hebrew": "לתרגם"
   },
   {
-    "lemma": "edit",
-    "level": 4,
-    "chillSentence": "Please edit your essay before handing it to the teacher.",
-    "sharpSentence": "Researchers utilize CRISPR technology to edit specific genetic sequences within living organism genomes.",
-    "l2Rephrase": "to correct or change text",
-    "synonymDistractors": [
-      "to print out",
-      "to delete completely"
+    "word": "edit",
+    "difficulty": 4,
+    "sentences": [
+      "Please edit my essay.",
+      "She will edit the video tonight.",
+      "Always edit your work before sending it."
     ],
-    "l1Hebrew": "לערוך"
+    "plainMeaning": "to change a text to improve it",
+    "everyday": "revise",
+    "everydays": [
+      "revise",
+      "cut",
+      "check"
+    ],
+    "trueMeaningPair": {
+      "correct": "Please revise my essay.",
+      "flippedLogic": "Please destroy my essay."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Please revise my essay.",
+        "flippedLogic": "Please destroy my essay."
+      },
+      {
+        "correct": "She will cut the video tonight.",
+        "flippedLogic": "She will film the video tonight."
+      },
+      {
+        "correct": "Always check your work before sending it.",
+        "flippedLogic": "Never look at your work before sending it."
+      }
+    ],
+    "decoys": [
+      "write",
+      "print"
+    ],
+    "hebrew": "לערוך"
   },
   {
     "lemma": "formation",
@@ -6351,16 +6566,43 @@
     "l1Hebrew": "תלוי ב-"
   },
   {
-    "lemma": "specialize",
-    "level": 4,
-    "chillSentence": "Many local bakeries specialize in gluten-free sourdough bread.",
-    "sharpSentence": "Modern medical practitioners often specialize in narrow fields of neurology.",
-    "l2Rephrase": "focus on a specific area",
-    "synonymDistractors": [
-      "to generalize broadly",
-      "to ignore details"
+    "word": "specialize",
+    "difficulty": 4,
+    "sentences": [
+      "She wants to specialize in law.",
+      "The shop will specialize in tea.",
+      "Doctors often specialize in one field."
     ],
-    "l1Hebrew": "להתמחות"
+    "plainMeaning": "to concentrate on one particular subject",
+    "everyday": "focus",
+    "everydays": [
+      "major",
+      "deal",
+      "work only"
+    ],
+    "trueMeaningPair": {
+      "correct": "She wants to major in law.",
+      "flippedLogic": "She wants to avoid law."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She wants to major in law.",
+        "flippedLogic": "She wants to avoid law."
+      },
+      {
+        "correct": "The shop will deal in tea.",
+        "flippedLogic": "The shop will stay away from tea."
+      },
+      {
+        "correct": "Doctors often work only in one field.",
+        "flippedLogic": "Doctors often quit one field."
+      }
+    ],
+    "decoys": [
+      "avoid",
+      "mix"
+    ],
+    "hebrew": "להתמחות"
   },
   {
     "lemma": "angle",
@@ -6636,16 +6878,43 @@
     "l1Hebrew": "צדקה"
   },
   {
-    "lemma": "universal",
-    "level": 4,
-    "chillSentence": "The need for clean drinking water is a universal concern.",
-    "sharpSentence": "Physicists search for a universal theory that successfully unifies quantum mechanics and general relativity.",
-    "l2Rephrase": "Applicable to all cases or everyone.",
-    "synonymDistractors": [
-      "highly localized",
-      "completely temporary"
+    "word": "universal",
+    "difficulty": 4,
+    "sentences": [
+      "Music is a universal language.",
+      "The idea has universal appeal.",
+      "Hunger is a universal problem."
     ],
-    "l1Hebrew": "אוניברסלי"
+    "plainMeaning": "true or used everywhere or by everyone",
+    "everyday": "worldwide",
+    "everydays": [
+      "worldwide",
+      "wide",
+      "worldwide"
+    ],
+    "trueMeaningPair": {
+      "correct": "Music is a worldwide language.",
+      "flippedLogic": "Music is a local language."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Music is a worldwide language.",
+        "flippedLogic": "Music is a local language."
+      },
+      {
+        "correct": "The idea has wide appeal.",
+        "flippedLogic": "The idea has limited appeal."
+      },
+      {
+        "correct": "Hunger is a worldwide problem.",
+        "flippedLogic": "Hunger is a rare problem."
+      }
+    ],
+    "decoys": [
+      "local",
+      "rare"
+    ],
+    "hebrew": "אוניברסלי"
   },
   {
     "lemma": "cigarette",
@@ -6747,16 +7016,43 @@
     "l1Hebrew": "בן דוד"
   },
   {
-    "lemma": "visual",
-    "level": 4,
-    "chillSentence": "The teacher used a visual aid to explain the map.",
-    "sharpSentence": "Functional magnetic resonance imaging maps regional visual cortex activation during complex tasks.",
-    "l2Rephrase": "Relating to sight or seeing things.",
-    "synonymDistractors": [
-      "auditory signal",
-      "tactile sensation"
+    "word": "visual",
+    "difficulty": 4,
+    "sentences": [
+      "She has a good visual memory.",
+      "The chart is a visual aid.",
+      "Children enjoy visual games."
     ],
-    "l1Hebrew": "חזותי"
+    "plainMeaning": "connected with seeing",
+    "everyday": "to do with sight",
+    "everydays": [
+      "picture",
+      "picture",
+      "picture"
+    ],
+    "trueMeaningPair": {
+      "correct": "She has a good picture memory.",
+      "flippedLogic": "She has a good verbal memory."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She has a good picture memory.",
+        "flippedLogic": "She has a good verbal memory."
+      },
+      {
+        "correct": "The chart is a picture aid.",
+        "flippedLogic": "The chart is a spoken aid."
+      },
+      {
+        "correct": "Children enjoy picture games.",
+        "flippedLogic": "Children enjoy word games."
+      }
+    ],
+    "decoys": [
+      "audio",
+      "verbal"
+    ],
+    "hebrew": "חזותי"
   },
   {
     "word": "stupid",
