@@ -1,0 +1,376 @@
+[
+ {
+  "word": "gently",
+  "sentences": [
+   "She touched the baby gently.",
+   "He closed the door gently.",
+   "Pet the dog gently."
+  ],
+  "plainMeaning": "in a soft and careful way",
+  "everyday": "in a soft and careful way",
+  "everydays": [
+   "in a soft and careful way",
+   "in a soft and careful way",
+   "in a soft and careful way"
+  ],
+  "hebrew": "בעדינות",
+  "decoys": [
+   "roughly",
+   "loudly"
+  ],
+  "pairs": [
+   [
+    "She touched the baby in a soft and careful way.",
+    "She touched the baby roughly."
+   ],
+   [
+    "He closed the door in a soft and careful way.",
+    "He closed the door roughly."
+   ],
+   [
+    "Pet the dog in a soft and careful way.",
+    "Pet the dog roughly."
+   ]
+  ]
+ },
+ {
+  "word": "automatically",
+  "sentences": [
+   "The door opens automatically.",
+   "The lights turn on automatically.",
+   "The file saves automatically."
+  ],
+  "plainMeaning": "by itself, without a person doing it",
+  "everyday": "by itself, without anyone pushing a button",
+  "everydays": [
+   "by itself",
+   "by itself",
+   "by itself"
+  ],
+  "hebrew": "אוטומטית",
+  "decoys": [
+   "slowly",
+   "manually"
+  ],
+  "pairs": [
+   [
+    "The door opens by itself.",
+    "The door opens slowly."
+   ],
+   [
+    "The lights turn on by itself.",
+    "The lights turn on slowly."
+   ],
+   [
+    "The file saves by itself.",
+    "The file saves slowly."
+   ]
+  ]
+ },
+ {
+  "word": "differently",
+  "sentences": [
+   "Twins can think differently.",
+   "She did the exercise differently.",
+   "Everyone dresses differently."
+  ],
+  "plainMeaning": "in a way that is not the same",
+  "everyday": "in another way",
+  "everydays": [
+   "in another way",
+   "in another way",
+   "in another way"
+  ],
+  "hebrew": "אחרת",
+  "decoys": [
+   "identically",
+   "slowly"
+  ],
+  "pairs": [
+   [
+    "Twins can think in another way.",
+    "Twins can think identically."
+   ],
+   [
+    "She did the exercise in another way.",
+    "She did the exercise identically."
+   ],
+   [
+    "Everyone dresses in another way.",
+    "Everyone dresses identically."
+   ]
+  ]
+ },
+ {
+  "word": "undergo",
+  "sentences": [
+   "He will undergo surgery next week.",
+   "The town had to undergo big changes.",
+   "Patients undergo many tests."
+  ],
+  "plainMeaning": "to go through something, often hard or painful",
+  "everyday": "go through something difficult",
+  "everydays": [
+   "go through",
+   "go through",
+   "go through"
+  ],
+  "hebrew": "לעבור",
+  "decoys": [
+   "avoid",
+   "enjoy"
+  ],
+  "pairs": [
+   [
+    "He will go through surgery next week.",
+    "He will avoid surgery next week."
+   ],
+   [
+    "The town had to go through big changes.",
+    "The town had to avoid big changes."
+   ],
+   [
+    "Patients go through many tests.",
+    "Patients avoid many tests."
+   ]
+  ]
+ },
+ {
+  "word": "intense",
+  "sentences": [
+   "The heat was intense.",
+   "The pain became intense.",
+   "Her stare was intense."
+  ],
+  "plainMeaning": "very strong and deep",
+  "everyday": "very strong",
+  "everydays": [
+   "very strong",
+   "very strong",
+   "very strong"
+  ],
+  "hebrew": "עז",
+  "decoys": [
+   "mild",
+   "weak"
+  ],
+  "pairs": [
+   [
+    "The heat was very strong.",
+    "The heat was mild."
+   ],
+   [
+    "The pain became very strong.",
+    "The pain became mild."
+   ],
+   [
+    "Her stare was very strong.",
+    "Her stare was weak."
+   ]
+  ]
+ },
+ {
+  "word": "distinct",
+  "sentences": [
+   "The two songs are very distinct.",
+   "Each color is distinct.",
+   "His accent is distinct."
+  ],
+  "plainMeaning": "clearly different from others",
+  "everyday": "clearly different",
+  "everydays": [
+   "clearly different",
+   "clearly different",
+   "clearly different"
+  ],
+  "hebrew": "מובחן",
+  "decoys": [
+   "similar",
+   "vague"
+  ],
+  "pairs": [
+   [
+    "The two songs are very clearly different.",
+    "The two songs are very similar."
+   ],
+   [
+    "Each color is clearly different.",
+    "Each color is similar."
+   ],
+   [
+    "His accent is clearly different.",
+    "His accent is similar."
+   ]
+  ]
+ },
+ {
+  "word": "precise",
+  "sentences": [
+   "The measurement was precise.",
+   "Her answer was precise.",
+   "He is always precise with numbers."
+  ],
+  "plainMeaning": "exactly right, with no mistakes",
+  "everyday": "exactly right",
+  "everydays": [
+   "exactly right",
+   "exactly right",
+   "exactly right"
+  ],
+  "hebrew": "מדויק",
+  "decoys": [
+   "rough",
+   "vague"
+  ],
+  "pairs": [
+   [
+    "The measurement was exactly right.",
+    "The measurement was rough."
+   ],
+   [
+    "Her answer was exactly right.",
+    "Her answer was vague."
+   ],
+   [
+    "He is always exactly right with numbers.",
+    "He is always rough with numbers."
+   ]
+  ]
+ },
+ {
+  "word": "pot",
+  "sentences": [
+   "She cooked soup in a big pot.",
+   "The pot is on the stove.",
+   "He washed the pot after dinner."
+  ],
+  "plainMeaning": "a deep round container used for cooking",
+  "everyday": "round container for cooking",
+  "everydays": [
+   "round container for cooking",
+   "round container for cooking",
+   "round container for cooking"
+  ],
+  "hebrew": "סיר",
+  "decoys": [
+   "bag",
+   "hat"
+  ],
+  "pairs": [
+   [
+    "She cooked soup in a big round container for cooking.",
+    "She cooked soup in a big bag."
+   ],
+   [
+    "The round container for cooking is on the stove.",
+    "The hat is on the stove."
+   ],
+   [
+    "He washed the round container for cooking after dinner.",
+    "He washed the bag after dinner."
+   ]
+  ]
+ },
+ {
+  "word": "bin",
+  "sentences": [
+   "Throw the paper in the bin.",
+   "The bin is full.",
+   "There is a bin next to the bench."
+  ],
+  "plainMeaning": "a container for throwing away rubbish",
+  "everyday": "container for throwing away rubbish",
+  "everydays": [
+   "container for throwing away rubbish",
+   "container for throwing away rubbish",
+   "container for throwing away rubbish"
+  ],
+  "hebrew": "פח",
+  "decoys": [
+   "fridge",
+   "basket"
+  ],
+  "pairs": [
+   [
+    "Throw the paper in the container for throwing away rubbish.",
+    "Throw the paper in the fridge."
+   ],
+   [
+    "The container for throwing away rubbish is full.",
+    "The fridge is full."
+   ],
+   [
+    "There is a container for throwing away rubbish next to the bench.",
+    "There is a fridge next to the bench."
+   ]
+  ]
+ },
+ {
+  "word": "pile",
+  "sentences": [
+   "There is a pile of books on the desk.",
+   "She left a pile of clothes on the bed.",
+   "A pile of leaves covered the path."
+  ],
+  "plainMeaning": "a heap of things lying on top of each other",
+  "everyday": "heap",
+  "everydays": [
+   "heap",
+   "heap",
+   "heap"
+  ],
+  "hebrew": "ערימה",
+  "decoys": [
+   "pair",
+   "single"
+  ],
+  "pairs": [
+   [
+    "There is a heap of books on the desk.",
+    "There is a pair of books on the desk."
+   ],
+   [
+    "She left a heap of clothes on the bed.",
+    "She left a pair of clothes on the bed."
+   ],
+   [
+    "A heap of leaves covered the path.",
+    "A pair of leaves covered the path."
+   ]
+  ]
+ },
+ {
+  "word": "brush",
+  "sentences": [
+   "I need a brush to paint the wall.",
+   "He cleaned his shoes with a brush.",
+   "The artist put down her brush."
+  ],
+  "plainMeaning": "a tool with thin hairs used for painting or cleaning",
+  "everyday": "tool with thin hairs for painting or cleaning",
+  "everydays": [
+   "tool with thin hairs for painting or cleaning",
+   "tool with thin hairs for painting or cleaning",
+   "tool with thin hairs for painting or cleaning"
+  ],
+  "hebrew": "מברשת",
+  "decoys": [
+   "ladder",
+   "spoon"
+  ],
+  "pairs": [
+   [
+    "I need a tool with thin hairs for painting or cleaning to paint the wall.",
+    "I need a ladder to paint the wall."
+   ],
+   [
+    "He cleaned his shoes with a tool with thin hairs for painting or cleaning.",
+    "He cleaned his shoes with a spoon."
+   ],
+   [
+    "The artist put down her tool with thin hairs for painting or cleaning.",
+    "The artist put down her ticket."
+   ]
+  ]
+ }
+]

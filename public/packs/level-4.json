@@ -11667,16 +11667,43 @@
     "l1Hebrew": "תחרות"
   },
   {
-    "lemma": "brush",
-    "level": 4,
-    "chillSentence": "Always brush your teeth before going to bed tonight.",
-    "sharpSentence": "Microscopic bristles on the scanning probe brush across the sample surface.",
-    "l2Rephrase": "Tool with bristles for cleaning",
-    "synonymDistractors": [
-      "sharp knife",
-      "smooth cloth"
+    "word": "brush",
+    "difficulty": 4,
+    "sentences": [
+      "I need a brush to paint the wall.",
+      "He cleaned his shoes with a brush.",
+      "The artist put down her brush."
     ],
-    "l1Hebrew": "מברשת, להבריش"
+    "plainMeaning": "a tool with thin hairs used for painting or cleaning",
+    "everyday": "tool with thin hairs for painting or cleaning",
+    "everydays": [
+      "tool with thin hairs for painting or cleaning",
+      "tool with thin hairs for painting or cleaning",
+      "tool with thin hairs for painting or cleaning"
+    ],
+    "trueMeaningPair": {
+      "correct": "I need a tool with thin hairs for painting or cleaning to paint the wall.",
+      "flippedLogic": "I need a ladder to paint the wall."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I need a tool with thin hairs for painting or cleaning to paint the wall.",
+        "flippedLogic": "I need a ladder to paint the wall."
+      },
+      {
+        "correct": "He cleaned his shoes with a tool with thin hairs for painting or cleaning.",
+        "flippedLogic": "He cleaned his shoes with a spoon."
+      },
+      {
+        "correct": "The artist put down her tool with thin hairs for painting or cleaning.",
+        "flippedLogic": "The artist put down her ticket."
+      }
+    ],
+    "decoys": [
+      "ladder",
+      "spoon"
+    ],
+    "hebrew": "מברשת"
   },
   {
     "lemma": "embarrass",
@@ -12629,16 +12656,43 @@
     "l1Hebrew": "טקס"
   },
   {
-    "lemma": "pile",
-    "level": 4,
-    "chillSentence": "He left a huge pile of dirty laundry on the floor.",
-    "sharpSentence": "The geological survey revealed a dense pile of sediment beneath the ocean floor.",
-    "l2Rephrase": "things laid on top of each other",
-    "synonymDistractors": [
-      "empty space",
-      "single layer"
+    "word": "pile",
+    "difficulty": 4,
+    "sentences": [
+      "There is a pile of books on the desk.",
+      "She left a pile of clothes on the bed.",
+      "A pile of leaves covered the path."
     ],
-    "l1Hebrew": "ערימה"
+    "plainMeaning": "a heap of things lying on top of each other",
+    "everyday": "heap",
+    "everydays": [
+      "heap",
+      "heap",
+      "heap"
+    ],
+    "trueMeaningPair": {
+      "correct": "There is a heap of books on the desk.",
+      "flippedLogic": "There is a pair of books on the desk."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There is a heap of books on the desk.",
+        "flippedLogic": "There is a pair of books on the desk."
+      },
+      {
+        "correct": "She left a heap of clothes on the bed.",
+        "flippedLogic": "She left a pair of clothes on the bed."
+      },
+      {
+        "correct": "A heap of leaves covered the path.",
+        "flippedLogic": "A pair of leaves covered the path."
+      }
+    ],
+    "decoys": [
+      "pair",
+      "single"
+    ],
+    "hebrew": "ערימה"
   },
   {
     "word": "pig",
@@ -12692,16 +12746,43 @@
     "l1Hebrew": "תערובת"
   },
   {
-    "lemma": "automatically",
-    "level": 4,
-    "chillSentence": "The lights turn on automatically when you walk into the room.",
-    "sharpSentence": "The software updates automatically whenever a security patch is released online.",
-    "l2Rephrase": "happening by itself without human input",
-    "synonymDistractors": [
-      "manually controlled",
-      "slowly initiated"
+    "word": "automatically",
+    "difficulty": 4,
+    "sentences": [
+      "The door opens automatically.",
+      "The lights turn on automatically.",
+      "The file saves automatically."
     ],
-    "l1Hebrew": "באופן אוטומטי"
+    "plainMeaning": "by itself, without a person doing it",
+    "everyday": "by itself, without anyone pushing a button",
+    "everydays": [
+      "by itself",
+      "by itself",
+      "by itself"
+    ],
+    "trueMeaningPair": {
+      "correct": "The door opens by itself.",
+      "flippedLogic": "The door opens slowly."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The door opens by itself.",
+        "flippedLogic": "The door opens slowly."
+      },
+      {
+        "correct": "The lights turn on by itself.",
+        "flippedLogic": "The lights turn on slowly."
+      },
+      {
+        "correct": "The file saves by itself.",
+        "flippedLogic": "The file saves slowly."
+      }
+    ],
+    "decoys": [
+      "slowly",
+      "manually"
+    ],
+    "hebrew": "אוטומטית"
   },
   {
     "lemma": "scholar",
@@ -13225,16 +13306,43 @@
     "l1Hebrew": "כתוצאה מכך"
   },
   {
-    "lemma": "pot",
-    "level": 4,
-    "chillSentence": "She boiled some fresh water in a large metal pot.",
-    "sharpSentence": "In the chemical experiment, a clay pot is used to withstand extremely high temperatures.",
-    "l2Rephrase": "deep round cooking container",
-    "synonymDistractors": [
-      "spoon",
-      "plate"
+    "word": "pot",
+    "difficulty": 4,
+    "sentences": [
+      "She cooked soup in a big pot.",
+      "The pot is on the stove.",
+      "He washed the pot after dinner."
     ],
-    "l1Hebrew": "סיר"
+    "plainMeaning": "a deep round container used for cooking",
+    "everyday": "round container for cooking",
+    "everydays": [
+      "round container for cooking",
+      "round container for cooking",
+      "round container for cooking"
+    ],
+    "trueMeaningPair": {
+      "correct": "She cooked soup in a big round container for cooking.",
+      "flippedLogic": "She cooked soup in a big bag."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She cooked soup in a big round container for cooking.",
+        "flippedLogic": "She cooked soup in a big bag."
+      },
+      {
+        "correct": "The round container for cooking is on the stove.",
+        "flippedLogic": "The hat is on the stove."
+      },
+      {
+        "correct": "He washed the round container for cooking after dinner.",
+        "flippedLogic": "He washed the bag after dinner."
+      }
+    ],
+    "decoys": [
+      "bag",
+      "hat"
+    ],
+    "hebrew": "סיר"
   },
   {
     "word": "cow",
@@ -13324,28 +13432,82 @@
     "l1Hebrew": "לקפל"
   },
   {
-    "lemma": "bin",
-    "level": 4,
-    "chillSentence": "Make sure you throw your empty plastic bottle into the bin.",
-    "sharpSentence": "Automated sorting systems categorize recyclable materials deposited in the municipal waste bin.",
-    "l2Rephrase": "container for storing waste",
-    "synonymDistractors": [
-      "shelf",
-      "desk"
+    "word": "bin",
+    "difficulty": 4,
+    "sentences": [
+      "Throw the paper in the bin.",
+      "The bin is full.",
+      "There is a bin next to the bench."
     ],
-    "l1Hebrew": "פח אשפה"
+    "plainMeaning": "a container for throwing away rubbish",
+    "everyday": "container for throwing away rubbish",
+    "everydays": [
+      "container for throwing away rubbish",
+      "container for throwing away rubbish",
+      "container for throwing away rubbish"
+    ],
+    "trueMeaningPair": {
+      "correct": "Throw the paper in the container for throwing away rubbish.",
+      "flippedLogic": "Throw the paper in the fridge."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Throw the paper in the container for throwing away rubbish.",
+        "flippedLogic": "Throw the paper in the fridge."
+      },
+      {
+        "correct": "The container for throwing away rubbish is full.",
+        "flippedLogic": "The fridge is full."
+      },
+      {
+        "correct": "There is a container for throwing away rubbish next to the bench.",
+        "flippedLogic": "There is a fridge next to the bench."
+      }
+    ],
+    "decoys": [
+      "fridge",
+      "basket"
+    ],
+    "hebrew": "פח"
   },
   {
-    "lemma": "undergo",
-    "level": 4,
-    "chillSentence": "Patients usually undergo a brief medical checkup before surgery.",
-    "sharpSentence": "The composite materials must undergo rigorous thermal stress testing prior to assembly.",
-    "l2Rephrase": "experience or go through a process",
-    "synonymDistractors": [
-      "avoid completely",
-      "speed up"
+    "word": "undergo",
+    "difficulty": 4,
+    "sentences": [
+      "He will undergo surgery next week.",
+      "The town had to undergo big changes.",
+      "Patients undergo many tests."
     ],
-    "l1Hebrew": "לעבור, לחוווה"
+    "plainMeaning": "to go through something, often hard or painful",
+    "everyday": "go through something difficult",
+    "everydays": [
+      "go through",
+      "go through",
+      "go through"
+    ],
+    "trueMeaningPair": {
+      "correct": "He will go through surgery next week.",
+      "flippedLogic": "He will avoid surgery next week."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He will go through surgery next week.",
+        "flippedLogic": "He will avoid surgery next week."
+      },
+      {
+        "correct": "The town had to go through big changes.",
+        "flippedLogic": "The town had to avoid big changes."
+      },
+      {
+        "correct": "Patients go through many tests.",
+        "flippedLogic": "Patients avoid many tests."
+      }
+    ],
+    "decoys": [
+      "avoid",
+      "enjoy"
+    ],
+    "hebrew": "לעבור"
   },
   {
     "lemma": "potentially",
@@ -13447,16 +13609,43 @@
     "l1Hebrew": "גאווה"
   },
   {
-    "lemma": "intense",
-    "level": 4,
-    "chillSentence": "The athletes went through an intense workout session this morning.",
-    "sharpSentence": "Intense gravitational forces near black holes distort surrounding spacetime trajectories.",
-    "l2Rephrase": "very strong or extreme degree",
-    "synonymDistractors": [
-      "mildly casual",
-      "gentle and slow"
+    "word": "intense",
+    "difficulty": 4,
+    "sentences": [
+      "The heat was intense.",
+      "The pain became intense.",
+      "Her stare was intense."
     ],
-    "l1Hebrew": "אינטנסיבי, עז"
+    "plainMeaning": "very strong and deep",
+    "everyday": "very strong",
+    "everydays": [
+      "very strong",
+      "very strong",
+      "very strong"
+    ],
+    "trueMeaningPair": {
+      "correct": "The heat was very strong.",
+      "flippedLogic": "The heat was mild."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The heat was very strong.",
+        "flippedLogic": "The heat was mild."
+      },
+      {
+        "correct": "The pain became very strong.",
+        "flippedLogic": "The pain became mild."
+      },
+      {
+        "correct": "Her stare was very strong.",
+        "flippedLogic": "Her stare was weak."
+      }
+    ],
+    "decoys": [
+      "mild",
+      "weak"
+    ],
+    "hebrew": "עז"
   },
   {
     "lemma": "inquiry",
@@ -13597,16 +13786,43 @@
     "l1Hebrew": "لعنة / ארור"
   },
   {
-    "lemma": "distinct",
-    "level": 4,
-    "chillSentence": "The twins look completely different because they have distinct facial features.",
-    "sharpSentence": "Biologists identified three distinct species within the genus based on genetic sequencing data.",
-    "l2Rephrase": "Clearly different or separate.",
-    "synonymDistractors": [
-      "Blurry shape",
-      "Same thing"
+    "word": "distinct",
+    "difficulty": 4,
+    "sentences": [
+      "The two songs are very distinct.",
+      "Each color is distinct.",
+      "His accent is distinct."
     ],
-    "l1Hebrew": "מובחן / ברור"
+    "plainMeaning": "clearly different from others",
+    "everyday": "clearly different",
+    "everydays": [
+      "clearly different",
+      "clearly different",
+      "clearly different"
+    ],
+    "trueMeaningPair": {
+      "correct": "The two songs are very clearly different.",
+      "flippedLogic": "The two songs are very similar."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The two songs are very clearly different.",
+        "flippedLogic": "The two songs are very similar."
+      },
+      {
+        "correct": "Each color is clearly different.",
+        "flippedLogic": "Each color is similar."
+      },
+      {
+        "correct": "His accent is clearly different.",
+        "flippedLogic": "His accent is similar."
+      }
+    ],
+    "decoys": [
+      "similar",
+      "vague"
+    ],
+    "hebrew": "מובחן"
   },
   {
     "lemma": "humor",
@@ -15177,16 +15393,43 @@
     "l1Hebrew": "הטיה"
   },
   {
-    "lemma": "differently",
-    "level": 4,
-    "chillSentence": "Everyone handles stressful situations quite differently based on their personality.",
-    "sharpSentence": "The two cell cultures reacted quite differently when exposed to the same compound.",
-    "l2Rephrase": "in a way that is not the same",
-    "synonymDistractors": [
-      "in the same way",
-      "without any change"
+    "word": "differently",
+    "difficulty": 4,
+    "sentences": [
+      "Twins can think differently.",
+      "She did the exercise differently.",
+      "Everyone dresses differently."
     ],
-    "l1Hebrew": "באופן שונה"
+    "plainMeaning": "in a way that is not the same",
+    "everyday": "in another way",
+    "everydays": [
+      "in another way",
+      "in another way",
+      "in another way"
+    ],
+    "trueMeaningPair": {
+      "correct": "Twins can think in another way.",
+      "flippedLogic": "Twins can think identically."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Twins can think in another way.",
+        "flippedLogic": "Twins can think identically."
+      },
+      {
+        "correct": "She did the exercise in another way.",
+        "flippedLogic": "She did the exercise identically."
+      },
+      {
+        "correct": "Everyone dresses in another way.",
+        "flippedLogic": "Everyone dresses identically."
+      }
+    ],
+    "decoys": [
+      "identically",
+      "slowly"
+    ],
+    "hebrew": "אחרת"
   },
   {
     "lemma": "catalog",
@@ -16801,17 +17044,43 @@
     "hebrew": "אוהל"
   },
   {
-    "lemma": "precise",
-    "level": 4,
-    "currentLevel": 4,
-    "chillSentence": "Can you give me the precise time the train arrives?",
-    "sharpSentence": "The laser measurement tool provides precise calculations down to the micrometer.",
-    "l2Rephrase": "Exact and accurate in every detail.",
-    "synonymDistractors": [
-      "roughly estimated",
-      "completely random"
+    "word": "precise",
+    "difficulty": 4,
+    "sentences": [
+      "The measurement was precise.",
+      "Her answer was precise.",
+      "He is always precise with numbers."
     ],
-    "l1Hebrew": "מדויק"
+    "plainMeaning": "exactly right, with no mistakes",
+    "everyday": "exactly right",
+    "everydays": [
+      "exactly right",
+      "exactly right",
+      "exactly right"
+    ],
+    "trueMeaningPair": {
+      "correct": "The measurement was exactly right.",
+      "flippedLogic": "The measurement was rough."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The measurement was exactly right.",
+        "flippedLogic": "The measurement was rough."
+      },
+      {
+        "correct": "Her answer was exactly right.",
+        "flippedLogic": "Her answer was vague."
+      },
+      {
+        "correct": "He is always exactly right with numbers.",
+        "flippedLogic": "He is always rough with numbers."
+      }
+    ],
+    "decoys": [
+      "rough",
+      "vague"
+    ],
+    "hebrew": "מדויק"
   },
   {
     "word": "distant",
@@ -17639,16 +17908,43 @@
     "l1Hebrew": "לאחד"
   },
   {
-    "lemma": "gently",
-    "level": 4,
-    "chillSentence": "He closed the bedroom door gently so the baby stayed asleep.",
-    "sharpSentence": "The laboratory technician stirred the fragile chemical solution gently to prevent premature precipitation.",
-    "l2Rephrase": "With soft, careful movements.",
-    "synonymDistractors": [
-      "With extreme force",
-      "Very quickly"
+    "word": "gently",
+    "difficulty": 4,
+    "sentences": [
+      "She touched the baby gently.",
+      "He closed the door gently.",
+      "Pet the dog gently."
     ],
-    "l1Hebrew": "בעדינות"
+    "plainMeaning": "in a soft and careful way",
+    "everyday": "in a soft and careful way",
+    "everydays": [
+      "in a soft and careful way",
+      "in a soft and careful way",
+      "in a soft and careful way"
+    ],
+    "trueMeaningPair": {
+      "correct": "She touched the baby in a soft and careful way.",
+      "flippedLogic": "She touched the baby roughly."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She touched the baby in a soft and careful way.",
+        "flippedLogic": "She touched the baby roughly."
+      },
+      {
+        "correct": "He closed the door in a soft and careful way.",
+        "flippedLogic": "He closed the door roughly."
+      },
+      {
+        "correct": "Pet the dog in a soft and careful way.",
+        "flippedLogic": "Pet the dog roughly."
+      }
+    ],
+    "decoys": [
+      "roughly",
+      "loudly"
+    ],
+    "hebrew": "בעדינות"
   },
   {
     "lemma": "compute",
