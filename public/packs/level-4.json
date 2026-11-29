@@ -3308,16 +3308,43 @@
     "l1Hebrew": "לְיַד"
   },
   {
-    "lemma": "sail",
-    "level": 4,
-    "chillSentence": "They rented a small boat to sail across the lake.",
-    "sharpSentence": "Wind pressure against the fabric sail propels the vessel forward efficiently.",
-    "l2Rephrase": "travel on water using wind power",
-    "synonymDistractors": [
-      "sink down",
-      "fly high"
+    "word": "sail",
+    "difficulty": 4,
+    "sentences": [
+      "They will sail across the sea.",
+      "We like to sail on weekends.",
+      "The ship will sail at noon."
     ],
-    "l1Hebrew": "לָשׁוּט"
+    "plainMeaning": "to travel on water in a boat",
+    "everyday": "travel by boat",
+    "everydays": [
+      "travel by boat",
+      "travel by boat",
+      "leave by water"
+    ],
+    "trueMeaningPair": {
+      "correct": "They will travel by boat across the sea.",
+      "flippedLogic": "They will drive across the sea."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They will travel by boat across the sea.",
+        "flippedLogic": "They will drive across the sea."
+      },
+      {
+        "correct": "We like to travel by boat on weekends.",
+        "flippedLogic": "We like to fly on weekends."
+      },
+      {
+        "correct": "The ship will leave by water at noon.",
+        "flippedLogic": "The ship will land at noon."
+      }
+    ],
+    "decoys": [
+      "drive",
+      "fly"
+    ],
+    "hebrew": "להפליג"
   },
   {
     "lemma": "disaster",
@@ -10511,16 +10538,43 @@
     "l1Hebrew": "נטייה"
   },
   {
-    "lemma": "frequent",
-    "level": 4,
-    "chillSentence": "We are frequent visitors at the local community library.",
-    "sharpSentence": "Engineers monitor frequent system reboots to identify potential memory leaks in the software.",
-    "l2Rephrase": "occurring often in time",
-    "synonymDistractors": [
-      "rarely seen",
-      "very loud"
+    "word": "frequent",
+    "difficulty": 4,
+    "sentences": [
+      "He makes frequent visits to his grandmother.",
+      "Rain is frequent in winter.",
+      "We had frequent problems with the old bus."
     ],
-    "l1Hebrew": "תדיר"
+    "plainMeaning": "happening again and again, often",
+    "everyday": "happening often",
+    "everydays": [
+      "repeated",
+      "happening often",
+      "repeated"
+    ],
+    "trueMeaningPair": {
+      "correct": "He makes repeated visits to his grandmother.",
+      "flippedLogic": "He makes rare visits to his grandmother."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He makes repeated visits to his grandmother.",
+        "flippedLogic": "He makes rare visits to his grandmother."
+      },
+      {
+        "correct": "Rain is happening often in winter.",
+        "flippedLogic": "Rain is rare in winter."
+      },
+      {
+        "correct": "We had repeated problems with the old bus.",
+        "flippedLogic": "We had no problems with the old bus."
+      }
+    ],
+    "decoys": [
+      "rare",
+      "sudden"
+    ],
+    "hebrew": "תכוף"
   },
   {
     "lemma": "motor",
@@ -10736,17 +10790,43 @@
     "l1Hebrew": "חשמלי"
   },
   {
-    "lemma": "impressive",
-    "level": 4,
-    "chillSentence": "He built an impressive treehouse in the backyard last summer.",
-    "sharpSentence": "The architectural design achieved impressive structural stability despite high winds.",
-    "l2Report": "evoking admiration through quality",
-    "l2Rephrase": "causing great admiration",
-    "synonymDistractors": [
-      "very disappointing",
-      "completely boring"
+    "word": "impressive",
+    "difficulty": 4,
+    "sentences": [
+      "Her speech was impressive.",
+      "That is an impressive result.",
+      "The castle looked impressive."
     ],
-    "l1Hebrew": "מרשים"
+    "plainMeaning": "causing admiration because it is very good",
+    "everyday": "very good",
+    "everydays": [
+      "very good",
+      "excellent",
+      "very grand"
+    ],
+    "trueMeaningPair": {
+      "correct": "Her speech was very good.",
+      "flippedLogic": "Her speech was boring."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Her speech was very good.",
+        "flippedLogic": "Her speech was boring."
+      },
+      {
+        "correct": "That is an excellent result.",
+        "flippedLogic": "That is a poor result."
+      },
+      {
+        "correct": "The castle looked very grand.",
+        "flippedLogic": "The castle looked dull."
+      }
+    ],
+    "decoys": [
+      "boring",
+      "poor"
+    ],
+    "hebrew": "מרשים"
   },
   {
     "lemma": "evolution",
@@ -10773,16 +10853,43 @@
     "l1Hebrew": "מודעות"
   },
   {
-    "lemma": "violent",
-    "level": 4,
-    "chillSentence": "A violent storm knocked down several large trees last night.",
-    "sharpSentence": "Tectonic plate collisions often result in violent seismic activity and earthquakes.",
-    "l2Rephrase": "involving physical force causing damage",
-    "synonymDistractors": [
-      "gentle and calm",
-      "quiet and peaceful"
+    "word": "violent",
+    "difficulty": 4,
+    "sentences": [
+      "The movie was too violent for children.",
+      "A violent storm hit the coast.",
+      "He became violent when he was angry."
     ],
-    "l1Hebrew": "אלימים"
+    "plainMeaning": "using physical force to hurt people or things",
+    "everyday": "using hurting force",
+    "everydays": [
+      "full of fighting",
+      "very strong and destructive",
+      "ready to hurt people"
+    ],
+    "trueMeaningPair": {
+      "correct": "The movie was too full of fighting for children.",
+      "flippedLogic": "The movie was too gentle for children."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The movie was too full of fighting for children.",
+        "flippedLogic": "The movie was too gentle for children."
+      },
+      {
+        "correct": "A very strong and destructive storm hit the coast.",
+        "flippedLogic": "A gentle storm hit the coast."
+      },
+      {
+        "correct": "He became ready to hurt people when he was angry.",
+        "flippedLogic": "He became peaceful when he was angry."
+      }
+    ],
+    "decoys": [
+      "gentle",
+      "peaceful"
+    ],
+    "hebrew": "אלים"
   },
   {
     "lemma": "slave",
@@ -11029,16 +11136,43 @@
     "l1Hebrew": "קונה"
   },
   {
-    "lemma": "mutual",
-    "level": 4,
-    "chillSentence": "They share a mutual love for playing acoustic guitar music.",
-    "sharpSentence": "The two organisms exist in a mutual symbiosis crucial for their survival.",
-    "l2Rephrase": "shared between two or more people",
-    "synonymDistractors": [
-      "completely one-sided",
-      "entirely independent"
+    "word": "mutual",
+    "difficulty": 4,
+    "sentences": [
+      "Their love is mutual.",
+      "We have a mutual friend.",
+      "The feeling is mutual."
     ],
-    "l1Hebrew": "הדדי"
+    "plainMeaning": "felt or done by two people toward each other",
+    "everyday": "shared by both",
+    "everydays": [
+      "shared by both",
+      "shared",
+      "shared by both of us"
+    ],
+    "trueMeaningPair": {
+      "correct": "Their love is shared by both.",
+      "flippedLogic": "Their love is one-sided."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Their love is shared by both.",
+        "flippedLogic": "Their love is one-sided."
+      },
+      {
+        "correct": "We have a shared friend.",
+        "flippedLogic": "We have a private friend."
+      },
+      {
+        "correct": "The feeling is shared by both of us.",
+        "flippedLogic": "The feeling is hidden."
+      }
+    ],
+    "decoys": [
+      "private",
+      "one-sided"
+    ],
+    "hebrew": "הדדי"
   },
   {
     "lemma": "rail",
@@ -11161,16 +11295,43 @@
     "l1Hebrew": "להקדיש"
   },
   {
-    "lemma": "roughly",
-    "level": 4,
-    "chillSentence": "The new jacket costs roughly fifty dollars at the store.",
-    "sharpSentence": "The experimental group performed roughly twenty percent better than the control cohort.",
-    "l2Rephrase": "approximately or not precisely",
-    "synonymDistractors": [
-      "with great speed",
-      "in a violent manner"
+    "word": "roughly",
+    "difficulty": 4,
+    "sentences": [
+      "It costs roughly ten dollars.",
+      "There were roughly fifty people.",
+      "The trip takes roughly two hours."
     ],
-    "l1Hebrew": "בקירוב, בערך"
+    "plainMeaning": "not exactly; about",
+    "everyday": "about",
+    "everydays": [
+      "about",
+      "about",
+      "about"
+    ],
+    "trueMeaningPair": {
+      "correct": "It costs about ten dollars.",
+      "flippedLogic": "It costs exactly ten dollars."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It costs about ten dollars.",
+        "flippedLogic": "It costs exactly ten dollars."
+      },
+      {
+        "correct": "There were about fifty people.",
+        "flippedLogic": "There were exactly fifty people."
+      },
+      {
+        "correct": "The trip takes about two hours.",
+        "flippedLogic": "The trip takes exactly two hours."
+      }
+    ],
+    "decoys": [
+      "exactly",
+      "never"
+    ],
+    "hebrew": "בערך"
   },
   {
     "lemma": "skirt",
@@ -11650,16 +11811,43 @@
     "l1Hebrew": "גרעון"
   },
   {
-    "lemma": "modify",
-    "level": 4,
-    "chillSentence": "We need to modify our travel plans due to rain.",
-    "sharpSentence": "Scientists can genetically modify bacterial strains to produce therapeutic human proteins efficiently.",
-    "l2Rephrase": "change something slightly to improve",
-    "synonymDistractors": [
-      "destroy completely now",
-      "copy exactly alike"
+    "word": "modify",
+    "difficulty": 4,
+    "sentences": [
+      "We had to modify the plan.",
+      "He wants to modify his car.",
+      "You can modify the recipe."
     ],
-    "l1Hebrew": "להתאים"
+    "plainMeaning": "to change something a little",
+    "everyday": "change a little",
+    "everydays": [
+      "make small changes to",
+      "make small changes to",
+      "make small changes to"
+    ],
+    "trueMeaningPair": {
+      "correct": "We had to make small changes to the plan.",
+      "flippedLogic": "We had to destroy the plan."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We had to make small changes to the plan.",
+        "flippedLogic": "We had to destroy the plan."
+      },
+      {
+        "correct": "He wants to make small changes to his car.",
+        "flippedLogic": "He wants to keep his car."
+      },
+      {
+        "correct": "You can make small changes to the recipe.",
+        "flippedLogic": "You can ignore the recipe."
+      }
+    ],
+    "decoys": [
+      "destroy",
+      "keep"
+    ],
+    "hebrew": "לשנות"
   },
   {
     "lemma": "flash",
@@ -11785,16 +11973,43 @@
     "hebrew": "נפלא"
   },
   {
-    "lemma": "assign",
-    "level": 4,
-    "chillSentence": "The teacher will assign new homework projects tomorrow morning.",
-    "sharpSentence": "Operating systems dynamically assign memory addresses to active processes during execution phases.",
-    "l2Rephrase": "To allocate a task or responsibility.",
-    "synonymDistractors": [
-      "to take away",
-      "to ignore completely"
+    "word": "assign",
+    "difficulty": 4,
+    "sentences": [
+      "The teacher will assign homework.",
+      "They assign a guard to each door.",
+      "Who will assign the roles?"
     ],
-    "l1Hebrew": "לְהַקְצוֹת / לְהָטִיל"
+    "plainMeaning": "to give someone a job or task",
+    "everyday": "give as a task",
+    "everydays": [
+      "give out",
+      "send",
+      "hand out"
+    ],
+    "trueMeaningPair": {
+      "correct": "The teacher will give out homework.",
+      "flippedLogic": "The teacher will cancel homework."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The teacher will give out homework.",
+        "flippedLogic": "The teacher will cancel homework."
+      },
+      {
+        "correct": "They send a guard to each door.",
+        "flippedLogic": "They remove a guard from each door."
+      },
+      {
+        "correct": "Who will hand out the roles?",
+        "flippedLogic": "Who will refuse the roles?"
+      }
+    ],
+    "decoys": [
+      "take",
+      "refuse"
+    ],
+    "hebrew": "להקצות"
   },
   {
     "lemma": "inflation",
@@ -11860,16 +12075,43 @@
     "hebrew": "לפצוע"
   },
   {
-    "lemma": "remote",
-    "level": 4,
-    "chillSentence": "They live in a remote cabin deep in the snowy woods.",
-    "sharpSentence": "Researchers accessed the remote meteorological station via satellite connection during the severe winter storm.",
-    "l2Rephrase": "far away from populated areas",
-    "synonymDistractors": [
-      "extremely crowded",
-      "visually striking"
+    "word": "remote",
+    "difficulty": 4,
+    "sentences": [
+      "They live in a remote village.",
+      "The island is very remote.",
+      "She found a remote cabin in the mountains."
     ],
-    "l1Hebrew": "מרוחק"
+    "plainMeaning": "far away from other places or people",
+    "everyday": "far away",
+    "everydays": [
+      "far-away",
+      "far from everything",
+      "faraway"
+    ],
+    "trueMeaningPair": {
+      "correct": "They live in a far-away village.",
+      "flippedLogic": "They live in a crowded village."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They live in a far-away village.",
+        "flippedLogic": "They live in a crowded village."
+      },
+      {
+        "correct": "The island is very far from everything.",
+        "flippedLogic": "The island is very close."
+      },
+      {
+        "correct": "She found a faraway cabin in the mountains.",
+        "flippedLogic": "She found a nearby cabin in the mountains."
+      }
+    ],
+    "decoys": [
+      "crowded",
+      "nearby"
+    ],
+    "hebrew": "מרוחק"
   },
   {
     "lemma": "therapy",
@@ -13621,16 +13863,43 @@
     "l1Hebrew": "רְקִמָה"
   },
   {
-    "lemma": "barely",
-    "level": 4,
-    "chillSentence": "I was so tired I could barely keep my eyes open.",
-    "sharpSentence": "The archaeological site was barely preserved due to decades of urban development.",
-    "l2Rephrase": "Only just or almost not at all",
-    "synonymDistractors": [
-      "very easily",
-      "quite often"
+    "word": "barely",
+    "difficulty": 4,
+    "sentences": [
+      "I could barely hear him.",
+      "She barely passed the test.",
+      "They barely had enough food."
     ],
-    "l1Hebrew": "בְּקֹשִׁי"
+    "plainMeaning": "only just; almost not at all",
+    "everyday": "only just",
+    "everydays": [
+      "only just",
+      "only just",
+      "only just"
+    ],
+    "trueMeaningPair": {
+      "correct": "I could only just hear him.",
+      "flippedLogic": "I could easily hear him."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I could only just hear him.",
+        "flippedLogic": "I could easily hear him."
+      },
+      {
+        "correct": "She only just passed the test.",
+        "flippedLogic": "She easily passed the test."
+      },
+      {
+        "correct": "They only just had enough food.",
+        "flippedLogic": "They fully had enough food."
+      }
+    ],
+    "decoys": [
+      "easily",
+      "fully"
+    ],
+    "hebrew": "בקושי"
   },
   {
     "lemma": "invent",
@@ -13783,16 +14052,43 @@
     "l1Hebrew": "רומנטי"
   },
   {
-    "lemma": "firmly",
-    "level": 4,
-    "chillSentence": "She held the rope firmly with both hands.",
-    "sharpSentence": "The committee believes firmly that policy reforms will stabilize the national economic sector.",
-    "l2Rephrase": "in a strong and secure way",
-    "synonymDistractors": [
-      "loosely and carelessly",
-      "temporarily and briefly"
+    "word": "firmly",
+    "difficulty": 4,
+    "sentences": [
+      "She held the rope firmly.",
+      "He firmly refused to leave.",
+      "Push the door firmly."
     ],
-    "l1Hebrew": "בחוזקה / בתקיפות"
+    "plainMeaning": "in a strong and steady way",
+    "everyday": "very strongly",
+    "everydays": [
+      "very tightly",
+      "very strongly",
+      "with strong pressure"
+    ],
+    "trueMeaningPair": {
+      "correct": "She held the rope very tightly.",
+      "flippedLogic": "She held the rope weakly."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She held the rope very tightly.",
+        "flippedLogic": "She held the rope weakly."
+      },
+      {
+        "correct": "He very strongly refused to leave.",
+        "flippedLogic": "He weakly refused to leave."
+      },
+      {
+        "correct": "Push the door with strong pressure.",
+        "flippedLogic": "Push the door gently."
+      }
+    ],
+    "decoys": [
+      "gently",
+      "weakly"
+    ],
+    "hebrew": "בתקיפות"
   },
   {
     "lemma": "interior",
@@ -14281,16 +14577,43 @@
     "l1Hebrew": "אוקיינוס"
   },
   {
-    "lemma": "quietly",
-    "level": 4,
-    "chillSentence": "The cat walked quietly across the room to catch the mouse.",
-    "sharpSentence": "The laboratory assistant quietly recorded the sensor data during the experiment.",
-    "l2Rephrase": "making very little noise",
-    "synonymDistractors": [
-      "loudly and clearly",
-      "very aggressively"
+    "word": "quietly",
+    "difficulty": 4,
+    "sentences": [
+      "She quietly closed the door.",
+      "They spoke quietly.",
+      "The cat walked quietly across the room."
     ],
-    "l1Hebrew": "בשקט"
+    "plainMeaning": "in a way that makes little or no noise",
+    "everyday": "without noise",
+    "everydays": [
+      "very softly",
+      "in soft voices",
+      "without a sound"
+    ],
+    "trueMeaningPair": {
+      "correct": "She very softly closed the door.",
+      "flippedLogic": "She loudly closed the door."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She very softly closed the door.",
+        "flippedLogic": "She loudly closed the door."
+      },
+      {
+        "correct": "They spoke in soft voices.",
+        "flippedLogic": "They spoke loudly."
+      },
+      {
+        "correct": "The cat walked without a sound across the room.",
+        "flippedLogic": "The cat walked loudly across the room."
+      }
+    ],
+    "decoys": [
+      "loudly",
+      "angrily"
+    ],
+    "hebrew": "בשקט"
   },
   {
     "lemma": "castle",

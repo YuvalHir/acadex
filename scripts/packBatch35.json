@@ -1,0 +1,410 @@
+[
+ {
+  "word": "frequent",
+  "sentences": [
+   "He makes frequent visits to his grandmother.",
+   "Rain is frequent in winter.",
+   "We had frequent problems with the old bus."
+  ],
+  "plainMeaning": "happening again and again, often",
+  "everyday": "happening often",
+  "everydays": [
+   "repeated",
+   "happening often",
+   "repeated"
+  ],
+  "hebrew": "תכוף",
+  "decoys": [
+   "rare",
+   "sudden"
+  ],
+  "pairs": [
+   [
+    "He makes repeated visits to his grandmother.",
+    "He makes rare visits to his grandmother."
+   ],
+   [
+    "Rain is happening often in winter.",
+    "Rain is rare in winter."
+   ],
+   [
+    "We had repeated problems with the old bus.",
+    "We had no problems with the old bus."
+   ]
+  ]
+ },
+ {
+  "word": "remote",
+  "sentences": [
+   "They live in a remote village.",
+   "The island is very remote.",
+   "She found a remote cabin in the mountains."
+  ],
+  "plainMeaning": "far away from other places or people",
+  "everyday": "far away",
+  "everydays": [
+   "far-away",
+   "far from everything",
+   "faraway"
+  ],
+  "hebrew": "מרוחק",
+  "decoys": [
+   "crowded",
+   "nearby"
+  ],
+  "pairs": [
+   [
+    "They live in a far-away village.",
+    "They live in a crowded village."
+   ],
+   [
+    "The island is very far from everything.",
+    "The island is very close."
+   ],
+   [
+    "She found a faraway cabin in the mountains.",
+    "She found a nearby cabin in the mountains."
+   ]
+  ]
+ },
+ {
+  "word": "mutual",
+  "sentences": [
+   "Their love is mutual.",
+   "We have a mutual friend.",
+   "The feeling is mutual."
+  ],
+  "plainMeaning": "felt or done by two people toward each other",
+  "everyday": "shared by both",
+  "everydays": [
+   "shared by both",
+   "shared",
+   "shared by both of us"
+  ],
+  "hebrew": "הדדי",
+  "decoys": [
+   "private",
+   "one-sided"
+  ],
+  "pairs": [
+   [
+    "Their love is shared by both.",
+    "Their love is one-sided."
+   ],
+   [
+    "We have a shared friend.",
+    "We have a private friend."
+   ],
+   [
+    "The feeling is shared by both of us.",
+    "The feeling is hidden."
+   ]
+  ]
+ },
+ {
+  "word": "barely",
+  "sentences": [
+   "I could barely hear him.",
+   "She barely passed the test.",
+   "They barely had enough food."
+  ],
+  "plainMeaning": "only just; almost not at all",
+  "everyday": "only just",
+  "everydays": [
+   "only just",
+   "only just",
+   "only just"
+  ],
+  "hebrew": "בקושי",
+  "decoys": [
+   "easily",
+   "fully"
+  ],
+  "pairs": [
+   [
+    "I could only just hear him.",
+    "I could easily hear him."
+   ],
+   [
+    "She only just passed the test.",
+    "She easily passed the test."
+   ],
+   [
+    "They only just had enough food.",
+    "They fully had enough food."
+   ]
+  ]
+ },
+ {
+  "word": "firmly",
+  "sentences": [
+   "She held the rope firmly.",
+   "He firmly refused to leave.",
+   "Push the door firmly."
+  ],
+  "plainMeaning": "in a strong and steady way",
+  "everyday": "very strongly",
+  "everydays": [
+   "very tightly",
+   "very strongly",
+   "with strong pressure"
+  ],
+  "hebrew": "בתקיפות",
+  "decoys": [
+   "gently",
+   "weakly"
+  ],
+  "pairs": [
+   [
+    "She held the rope very tightly.",
+    "She held the rope weakly."
+   ],
+   [
+    "He very strongly refused to leave.",
+    "He weakly refused to leave."
+   ],
+   [
+    "Push the door with strong pressure.",
+    "Push the door gently."
+   ]
+  ]
+ },
+ {
+  "word": "quietly",
+  "sentences": [
+   "She quietly closed the door.",
+   "They spoke quietly.",
+   "The cat walked quietly across the room."
+  ],
+  "plainMeaning": "in a way that makes little or no noise",
+  "everyday": "without noise",
+  "everydays": [
+   "very softly",
+   "in soft voices",
+   "without a sound"
+  ],
+  "hebrew": "בשקט",
+  "decoys": [
+   "loudly",
+   "angrily"
+  ],
+  "pairs": [
+   [
+    "She very softly closed the door.",
+    "She loudly closed the door."
+   ],
+   [
+    "They spoke in soft voices.",
+    "They spoke loudly."
+   ],
+   [
+    "The cat walked without a sound across the room.",
+    "The cat walked loudly across the room."
+   ]
+  ]
+ },
+ {
+  "word": "roughly",
+  "sentences": [
+   "It costs roughly ten dollars.",
+   "There were roughly fifty people.",
+   "The trip takes roughly two hours."
+  ],
+  "plainMeaning": "not exactly; about",
+  "everyday": "about",
+  "everydays": [
+   "about",
+   "about",
+   "about"
+  ],
+  "hebrew": "בערך",
+  "decoys": [
+   "exactly",
+   "never"
+  ],
+  "pairs": [
+   [
+    "It costs about ten dollars.",
+    "It costs exactly ten dollars."
+   ],
+   [
+    "There were about fifty people.",
+    "There were exactly fifty people."
+   ],
+   [
+    "The trip takes about two hours.",
+    "The trip takes exactly two hours."
+   ]
+  ]
+ },
+ {
+  "word": "violent",
+  "sentences": [
+   "The movie was too violent for children.",
+   "A violent storm hit the coast.",
+   "He became violent when he was angry."
+  ],
+  "plainMeaning": "using physical force to hurt people or things",
+  "everyday": "using hurting force",
+  "everydays": [
+   "full of fighting",
+   "very strong and destructive",
+   "ready to hurt people"
+  ],
+  "hebrew": "אלים",
+  "decoys": [
+   "gentle",
+   "peaceful"
+  ],
+  "pairs": [
+   [
+    "The movie was too full of fighting for children.",
+    "The movie was too gentle for children."
+   ],
+   [
+    "A very strong and destructive storm hit the coast.",
+    "A gentle storm hit the coast."
+   ],
+   [
+    "He became ready to hurt people when he was angry.",
+    "He became peaceful when he was angry."
+   ]
+  ]
+ },
+ {
+  "word": "impressive",
+  "sentences": [
+   "Her speech was impressive.",
+   "That is an impressive result.",
+   "The castle looked impressive."
+  ],
+  "plainMeaning": "causing admiration because it is very good",
+  "everyday": "very good",
+  "everydays": [
+   "very good",
+   "excellent",
+   "very grand"
+  ],
+  "hebrew": "מרשים",
+  "decoys": [
+   "boring",
+   "poor"
+  ],
+  "pairs": [
+   [
+    "Her speech was very good.",
+    "Her speech was boring."
+   ],
+   [
+    "That is an excellent result.",
+    "That is a poor result."
+   ],
+   [
+    "The castle looked very grand.",
+    "The castle looked dull."
+   ]
+  ]
+ },
+ {
+  "word": "modify",
+  "sentences": [
+   "We had to modify the plan.",
+   "He wants to modify his car.",
+   "You can modify the recipe."
+  ],
+  "plainMeaning": "to change something a little",
+  "everyday": "change a little",
+  "everydays": [
+   "make small changes to",
+   "make small changes to",
+   "make small changes to"
+  ],
+  "hebrew": "לשנות",
+  "decoys": [
+   "destroy",
+   "keep"
+  ],
+  "pairs": [
+   [
+    "We had to make small changes to the plan.",
+    "We had to destroy the plan."
+   ],
+   [
+    "He wants to make small changes to his car.",
+    "He wants to keep his car."
+   ],
+   [
+    "You can make small changes to the recipe.",
+    "You can ignore the recipe."
+   ]
+  ]
+ },
+ {
+  "word": "assign",
+  "sentences": [
+   "The teacher will assign homework.",
+   "They assign a guard to each door.",
+   "Who will assign the roles?"
+  ],
+  "plainMeaning": "to give someone a job or task",
+  "everyday": "give as a task",
+  "everydays": [
+   "give out",
+   "send",
+   "hand out"
+  ],
+  "hebrew": "להקצות",
+  "decoys": [
+   "take",
+   "refuse"
+  ],
+  "pairs": [
+   [
+    "The teacher will give out homework.",
+    "The teacher will cancel homework."
+   ],
+   [
+    "They send a guard to each door.",
+    "They remove a guard from each door."
+   ],
+   [
+    "Who will hand out the roles?",
+    "Who will refuse the roles?"
+   ]
+  ]
+ },
+ {
+  "word": "sail",
+  "sentences": [
+   "They will sail across the sea.",
+   "We like to sail on weekends.",
+   "The ship will sail at noon."
+  ],
+  "plainMeaning": "to travel on water in a boat",
+  "everyday": "travel by boat",
+  "everydays": [
+   "travel by boat",
+   "travel by boat",
+   "leave by water"
+  ],
+  "hebrew": "להפליג",
+  "decoys": [
+   "drive",
+   "fly"
+  ],
+  "pairs": [
+   [
+    "They will travel by boat across the sea.",
+    "They will drive across the sea."
+   ],
+   [
+    "We like to travel by boat on weekends.",
+    "We like to fly on weekends."
+   ],
+   [
+    "The ship will leave by water at noon.",
+    "The ship will land at noon."
+   ]
+  ]
+ }
+]
