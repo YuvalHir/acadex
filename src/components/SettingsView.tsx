@@ -61,6 +61,23 @@ export function SettingsView({
   const [importStatus, setImportStatus] = useState<string | null>(null);
   const [confirmReset, setConfirmReset] = useState(false);
   const fileInputRef = useRef<HTMLInputElement | null>(null);
+  const checkInputRef = useRef<HTMLInputElement | null>(null);
+  const [checkStatus, setCheckStatus] = useState<{ ok: boolean; text: string } | null>(null);
+
+  // Read-only: parses a backup file and reports what it contains. Never changes app data and never shows the API key.
+  const handleCheckFile = async (file: File | undefined) => {
+    if (!file) return;
+    try {
+      const p = parseImportPayload(await file.text());
+      const empty = p.cards.length === 0 && p.knownWords.size === 0;
+      setCheckStatus({
+        ok: !empty,
+        text: `${empty ? 'Backup file is EMPTY' : 'Backup file is valid'}: ${p.cards.length} cards (now ${cards.length}) · ${p.knownWords.size} words (now ${knownWords.size}) · streak ${p.reviewStats?.streakDays ?? 'n/a'} · level ${p.adaptive?.userLevel ?? 'n/a'} · API key ${p.settings.apiKey ? 'included' : 'not set'}`,
+      });
+    } catch (err) {
+      setCheckStatus({ ok: false, text: err instanceof Error ? err.message : 'Not a valid backup file.' });
+    }
+  };
 
   const handleProviderChange = (provider: LLMProvider) => {
     const defaultModel =
@@ -449,6 +466,35 @@ export function SettingsView({
             className="hidden"
           />
         </div>
+
+        <button
+          type="button"
+          onClick={() => checkInputRef.current?.click()}
+          className="editorial-inset flex w-full items-center justify-center gap-2 rounded-xl px-4 py-3 text-xs font-medium text-[var(--text-primary)] transition hover:border-[var(--accent-border)] active:scale-[0.97]"
+        >
+          <span>Check a backup file (no changes)</span>
+        </button>
+        <input
+          ref={checkInputRef}
+          type="file"
+          accept="application/json,.json"
+          onChange={(e) => {
+            handleCheckFile(e.target.files?.[0]);
+            e.target.value = '';
+          }}
+          className="hidden"
+        />
+        {checkStatus && (
+          <div
+            className={`font-mono-tabular rounded-xl border px-3 py-2 text-xs ${
+              checkStatus.ok
+                ? 'border-[#10B981]/30 bg-[#10B981]/10 text-[var(--success)]'
+                : 'border-[#F43F5E]/35 bg-[#F43F5E]/10 text-[var(--danger)]'
+            }`}
+          >
+            {checkStatus.text}
+          </div>
+        )}
 
         {importStatus && (
           <div className="font-mono-tabular rounded-xl border border-[#10B981]/30 bg-[#10B981]/10 px-3 py-2 text-xs text-[var(--success)]">
