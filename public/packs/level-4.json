@@ -461,16 +461,43 @@
     "l1Hebrew": "עמית"
   },
   {
-    "lemma": "pension",
-    "level": 4,
-    "chillSentence": "My grandfather looks forward to receiving his monthly pension check.",
-    "sharpSentence": "Economic analysts frequently debate the long-term sustainability of state-funded public pension systems.",
-    "l2Rephrase": "Regular payment made after retiring from work.",
-    "synonymDistractors": [
-      "hourly wage",
-      "startup loan"
+    "word": "pension",
+    "difficulty": 4,
+    "sentences": [
+      "He lives on a small pension.",
+      "She will get a pension at sixty-five.",
+      "The pension was paid monthly."
     ],
-    "l1Hebrew": "פנסיה"
+    "plainMeaning": "money paid to a person who has stopped working because of age",
+    "everyday": "retirement income",
+    "everydays": [
+      "retirement income",
+      "retirement income",
+      "retirement income"
+    ],
+    "trueMeaningPair": {
+      "correct": "He lives on a small pension.",
+      "flippedLogic": "He lives on a small salary."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He lives on a small pension.",
+        "flippedLogic": "He lives on a small salary."
+      },
+      {
+        "correct": "She will get a pension at sixty-five.",
+        "flippedLogic": "She will get a salary at sixty-five."
+      },
+      {
+        "correct": "The pension was paid monthly.",
+        "flippedLogic": "The salary was paid monthly."
+      }
+    ],
+    "decoys": [
+      "salary",
+      "tax"
+    ],
+    "hebrew": "פנסיה"
   },
   {
     "word": "wing",
@@ -524,16 +551,43 @@
     "l1Hebrew": "רכישה"
   },
   {
-    "lemma": "laughter",
-    "level": 4,
-    "chillSentence": "Warm laughter filled the kitchen while we cooked dinner together.",
-    "sharpSentence": "Neurological studies show that shared social laughter triggers the release of endorphins.",
-    "l2Rephrase": "The sound of laughing and being happy.",
-    "synonymDistractors": [
-      "quiet crying",
-      "angry shouting"
+    "word": "laughter",
+    "difficulty": 4,
+    "sentences": [
+      "Laughter filled the room.",
+      "We heard laughter from the garden.",
+      "His joke was met with laughter."
     ],
-    "l1Hebrew": "צחוק"
+    "plainMeaning": "the sound people make when they find something funny",
+    "everyday": "sound of amusement",
+    "everydays": [
+      "The sound of amusement",
+      "the sound of amusement",
+      "the sound of amusement"
+    ],
+    "trueMeaningPair": {
+      "correct": "Laughter filled the room.",
+      "flippedLogic": "Silence filled the room."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Laughter filled the room.",
+        "flippedLogic": "Silence filled the room."
+      },
+      {
+        "correct": "We heard laughter from the garden.",
+        "flippedLogic": "We heard silence from the garden."
+      },
+      {
+        "correct": "His joke was met with laughter.",
+        "flippedLogic": "His joke was met with silence."
+      }
+    ],
+    "decoys": [
+      "tears",
+      "silence"
+    ],
+    "hebrew": "צחוק"
   },
   {
     "word": "deeply",
@@ -587,16 +641,43 @@
     "l1Hebrew": "הכרה"
   },
   {
-    "lemma": "electricity",
-    "level": 4,
-    "chillSentence": "The heavy storm knocked out the electricity in our neighborhood.",
-    "sharpSentence": "Solar panels convert sunlight directly into clean electricity for modern urban households.",
-    "l2Rephrase": "invisible energy that powers electrical devices",
-    "synonymDistractors": [
-      "running water",
-      "digital signal"
+    "word": "electricity",
+    "difficulty": 4,
+    "sentences": [
+      "The storm cut the electricity.",
+      "The house runs on electricity.",
+      "They saved electricity by turning off lights."
     ],
-    "l1Hebrew": "חשמל"
+    "plainMeaning": "the power that makes lights and machines work",
+    "everyday": "mains power",
+    "everydays": [
+      "mains power",
+      "mains power",
+      "mains power"
+    ],
+    "trueMeaningPair": {
+      "correct": "The storm cut the mains power.",
+      "flippedLogic": "The storm cut the water."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The storm cut the mains power.",
+        "flippedLogic": "The storm cut the water."
+      },
+      {
+        "correct": "The house runs on mains power.",
+        "flippedLogic": "The house runs on gas."
+      },
+      {
+        "correct": "They saved mains power by turning off lights.",
+        "flippedLogic": "They saved water by turning off lights."
+      }
+    ],
+    "decoys": [
+      "water",
+      "gas"
+    ],
+    "hebrew": "חשמל"
   },
   {
     "lemma": "assistance",
@@ -897,16 +978,43 @@
     "l1Hebrew": "מַדְפֵּסָה"
   },
   {
-    "lemma": "silver",
-    "level": 4,
-    "chillSentence": "She wore a shiny silver necklace that matched her earrings.",
-    "sharpSentence": "Silver nanoparticles exhibit unique antimicrobial properties beneficial in modern medical applications.",
-    "l2Rephrase": "a shiny grey precious metal",
-    "synonymDistractors": [
-      "dark stone",
-      "golden ring"
+    "word": "silver",
+    "difficulty": 4,
+    "sentences": [
+      "The ring is made of silver.",
+      "She polished the silver.",
+      "They sell silver at the market."
     ],
-    "l1Hebrew": "כֶּסֶף"
+    "plainMeaning": "a shiny grey metal used for jewellery and coins",
+    "everyday": "shiny grey metal",
+    "everydays": [
+      "shiny grey metal",
+      "shiny grey metal",
+      "shiny grey metal"
+    ],
+    "trueMeaningPair": {
+      "correct": "The ring is made of silver.",
+      "flippedLogic": "The ring is made of gold."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The ring is made of silver.",
+        "flippedLogic": "The ring is made of gold."
+      },
+      {
+        "correct": "She polished the silver.",
+        "flippedLogic": "She polished the gold."
+      },
+      {
+        "correct": "They sell silver at the market.",
+        "flippedLogic": "They sell gold at the market."
+      }
+    ],
+    "decoys": [
+      "gold",
+      "copper"
+    ],
+    "hebrew": "כסף"
   },
   {
     "lemma": "entertainment",
@@ -1212,16 +1320,43 @@
     "hebrew": "להגביל"
   },
   {
-    "lemma": "trace",
-    "level": 4,
-    "chillSentence": "Detectives tried to trace the missing cat through the park.",
-    "sharpSentence": "Archaeologists use carbon dating to trace the evolutionary history of ancient hominids.",
-    "l2Rephrase": "to find or follow a path",
-    "synonymDistractors": [
-      "to erase completely",
-      "to jump over"
+    "word": "trace",
+    "difficulty": 4,
+    "sentences": [
+      "There was no trace of the thief.",
+      "The test found a trace of poison.",
+      "A trace of smoke remained."
     ],
-    "l1Hebrew": "לעקוב / להשאיר עקבות"
+    "plainMeaning": "a very small sign that something was there",
+    "everyday": "tiny sign",
+    "everydays": [
+      "tiny sign",
+      "tiny sign",
+      "tiny sign"
+    ],
+    "trueMeaningPair": {
+      "correct": "There was no trace of the thief.",
+      "flippedLogic": "There was no pile of the thief."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There was no trace of the thief.",
+        "flippedLogic": "There was no pile of the thief."
+      },
+      {
+        "correct": "The test found a trace of poison.",
+        "flippedLogic": "The test found a pile of poison."
+      },
+      {
+        "correct": "A trace of smoke remained.",
+        "flippedLogic": "A pile of smoke remained."
+      }
+    ],
+    "decoys": [
+      "pile",
+      "crowd"
+    ],
+    "hebrew": "עקבה"
   },
   {
     "lemma": "inch",
@@ -1376,30 +1511,82 @@
     "l1Hebrew": "אחיד"
   },
   {
-    "lemma": "port",
-    "level": 4,
-    "current_level": 4,
-    "chillSentence": "Big cargo ships arrived at the busy port early this morning.",
-    "sharpSentence": "Developers updated the software port to support the latest Linux kernel architecture.",
-    "l2Rephrase": "A harbor or software connection point.",
-    "synonymDistractors": [
-      "airport gate",
-      "strong wine"
+    "word": "port",
+    "difficulty": 4,
+    "sentences": [
+      "The ship reached the port at dawn.",
+      "The port is busy in summer.",
+      "He works at the port."
     ],
-    "l1Hebrew": "נמל"
+    "plainMeaning": "a town or city with a harbour for ships",
+    "everyday": "harbour town",
+    "everydays": [
+      "harbour town",
+      "harbour town",
+      "harbour town"
+    ],
+    "trueMeaningPair": {
+      "correct": "The ship reached the port at dawn.",
+      "flippedLogic": "The ship reached the airport at dawn."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The ship reached the port at dawn.",
+        "flippedLogic": "The ship reached the airport at dawn."
+      },
+      {
+        "correct": "The port is busy in summer.",
+        "flippedLogic": "The airport is busy in summer."
+      },
+      {
+        "correct": "He works at the port.",
+        "flippedLogic": "He works at the airport."
+      }
+    ],
+    "decoys": [
+      "airport",
+      "village"
+    ],
+    "hebrew": "נמל"
   },
   {
-    "lemma": "pitch",
-    "level": 4,
-    "current_level": 4,
-    "chillSentence": "She hit the baseball across the green pitch during practice.",
-    "sharpSentence": "Acoustic engineers measured the high pitch of the ultrasonic wave using specialized sensors.",
-    "l2Rephrase": "A field, sound frequency, or sales talk.",
-    "synonymDistractors": [
-      "dark tar",
-      "hard throw"
+    "word": "pitch",
+    "difficulty": 4,
+    "sentences": [
+      "The players walked onto the pitch.",
+      "The pitch was wet and muddy.",
+      "Fans ran onto the pitch."
     ],
-    "l1Hebrew": "מגרש"
+    "plainMeaning": "an area of ground marked out for a game",
+    "everyday": "sports field",
+    "everydays": [
+      "sports field",
+      "sports field",
+      "sports field"
+    ],
+    "trueMeaningPair": {
+      "correct": "The players walked onto the pitch.",
+      "flippedLogic": "The players walked onto the stage."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The players walked onto the pitch.",
+        "flippedLogic": "The players walked onto the stage."
+      },
+      {
+        "correct": "The pitch was wet and muddy.",
+        "flippedLogic": "The stage was wet and muddy."
+      },
+      {
+        "correct": "Fans ran onto the pitch.",
+        "flippedLogic": "Fans ran onto the stage."
+      }
+    ],
+    "decoys": [
+      "stage",
+      "track"
+    ],
+    "hebrew": "מגרש"
   },
   {
     "lemma": "arrival",
@@ -1604,40 +1791,121 @@
     "l1Hebrew": "פרופיל"
   },
   {
-    "lemma": "mood",
-    "level": 4,
-    "chillSentence": "Good music always puts me in a better mood.",
-    "sharpSentence": "Circadian rhythms significantly influence human mood and cognitive performance.",
-    "l2Rephrase": "temporary state of mind",
-    "synonymDistractors": [
-      "physical strength",
-      "weather condition"
+    "word": "mood",
+    "difficulty": 4,
+    "sentences": [
+      "She was in a good mood.",
+      "His mood changed quickly.",
+      "The music improved her mood."
     ],
-    "l1Hebrew": "מצב רוח"
+    "plainMeaning": "the way someone feels at a particular time",
+    "everyday": "state of feeling",
+    "everydays": [
+      "state of feeling",
+      "state of feeling",
+      "state of feeling"
+    ],
+    "trueMeaningPair": {
+      "correct": "She was in a good mood.",
+      "flippedLogic": "She was in a good costume."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She was in a good mood.",
+        "flippedLogic": "She was in a good costume."
+      },
+      {
+        "correct": "His mood changed quickly.",
+        "flippedLogic": "His costume changed quickly."
+      },
+      {
+        "correct": "The music improved her mood.",
+        "flippedLogic": "The music improved her habit."
+      }
+    ],
+    "decoys": [
+      "costume",
+      "habit"
+    ],
+    "hebrew": "מצב רוח"
   },
   {
-    "lemma": "episode",
-    "level": 4,
-    "chillSentence": "We watched three episodes of our favorite show tonight.",
-    "sharpSentence": "The patient experienced a sudden cardiac episode during physical therapy.",
-    "l2Rephrase": "an event or part of a series",
-    "synonymDistractors": [
-      "a solid barrier",
-      "a long journey"
+    "word": "episode",
+    "difficulty": 4,
+    "sentences": [
+      "We watched the last episode.",
+      "Each episode lasts forty minutes.",
+      "The episode was funny."
     ],
-    "l1Hebrew": "פרק / אירוע"
+    "plainMeaning": "one part of a television or radio series",
+    "everyday": "instalment",
+    "everydays": [
+      "instalment",
+      "instalment",
+      "instalment"
+    ],
+    "trueMeaningPair": {
+      "correct": "We watched the last instalment.",
+      "flippedLogic": "We watched the last season."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We watched the last instalment.",
+        "flippedLogic": "We watched the last season."
+      },
+      {
+        "correct": "Each instalment lasts forty minutes.",
+        "flippedLogic": "Each season lasts forty minutes."
+      },
+      {
+        "correct": "The instalment was funny.",
+        "flippedLogic": "The season was funny."
+      }
+    ],
+    "decoys": [
+      "season",
+      "channel"
+    ],
+    "hebrew": "פרק"
   },
   {
-    "lemma": "crack",
-    "level": 4,
-    "chillSentence": "Be careful not to crack the screen on your phone.",
-    "sharpSentence": "Thermal stress can cause a microscopic crack to propagate through metal.",
-    "l2Rephrase": "a break or split line",
-    "synonymDistractors": [
-      "a loud noise",
-      "a bright light"
+    "word": "crack",
+    "difficulty": 4,
+    "sentences": [
+      "There is a crack in the cup.",
+      "A crack ran across the wall.",
+      "The crack grew wider."
     ],
-    "l1Hebrew": "סדק"
+    "plainMeaning": "a thin line where something has broken but not fallen apart",
+    "everyday": "thin split",
+    "everydays": [
+      "thin split",
+      "thin split",
+      "thin split"
+    ],
+    "trueMeaningPair": {
+      "correct": "There is a crack in the cup.",
+      "flippedLogic": "There is a hole in the cup."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There is a crack in the cup.",
+        "flippedLogic": "There is a hole in the cup."
+      },
+      {
+        "correct": "A crack ran across the wall.",
+        "flippedLogic": "A hole ran across the wall."
+      },
+      {
+        "correct": "The crack grew wider.",
+        "flippedLogic": "The hole grew wider."
+      }
+    ],
+    "decoys": [
+      "hole",
+      "stain"
+    ],
+    "hebrew": "סדק"
   },
   {
     "word": "numerous",
@@ -1708,16 +1976,43 @@
     "hebrew": "להגיש"
   },
   {
-    "lemma": "symptom",
-    "level": 4,
-    "chillSentence": "A sore throat is often the first symptom of a cold.",
-    "sharpSentence": "Fever remains a primary symptom associated with various bacterial infections.",
-    "l2Rephrase": "a sign of a condition",
-    "synonymDistractors": [
-      "a medical cure",
-      "a final result"
+    "word": "symptom",
+    "difficulty": 4,
+    "sentences": [
+      "A cough can be a symptom.",
+      "The doctor asked about the symptom.",
+      "Fever is a common symptom."
     ],
-    "l1Hebrew": "תסמין"
+    "plainMeaning": "a sign that a person has an illness",
+    "everyday": "sign of illness",
+    "everydays": [
+      "sign of illness",
+      "sign of illness",
+      "sign of illness"
+    ],
+    "trueMeaningPair": {
+      "correct": "A cough can be a sign of illness.",
+      "flippedLogic": "A cough can be a cure."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A cough can be a sign of illness.",
+        "flippedLogic": "A cough can be a cure."
+      },
+      {
+        "correct": "The doctor asked about the symptom.",
+        "flippedLogic": "The doctor asked about the cure."
+      },
+      {
+        "correct": "Fever is a common symptom.",
+        "flippedLogic": "Fever is a common cure."
+      }
+    ],
+    "decoys": [
+      "cure",
+      "cause"
+    ],
+    "hebrew": "סימפטום"
   },
   {
     "word": "virtually",
@@ -1759,16 +2054,43 @@
     "hebrew": "כמעט"
   },
   {
-    "lemma": "era",
-    "level": 4,
-    "chillSentence": "The invention of the smartphone started a new era of communication.",
-    "sharpSentence": "The Pleistocene era is characterized by repeated glacial cycles worldwide.",
-    "l2Rephrase": "a long period of history",
-    "synonymDistractors": [
-      "a sudden error",
-      "an open area"
+    "word": "era",
+    "difficulty": 4,
+    "sentences": [
+      "It was the era of steam trains.",
+      "A new era began after the war.",
+      "Her music defined an era."
     ],
-    "l1Hebrew": "עידן"
+    "plainMeaning": "a long period of history with its own features",
+    "everyday": "long period",
+    "everydays": [
+      "long period",
+      "long period",
+      "long period"
+    ],
+    "trueMeaningPair": {
+      "correct": "It was the era of steam trains.",
+      "flippedLogic": "It was the minute of steam trains."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It was the era of steam trains.",
+        "flippedLogic": "It was the minute of steam trains."
+      },
+      {
+        "correct": "A new era began after the war.",
+        "flippedLogic": "A new moment began after the war."
+      },
+      {
+        "correct": "Her music defined an era.",
+        "flippedLogic": "Her music defined a moment."
+      }
+    ],
+    "decoys": [
+      "minute",
+      "moment"
+    ],
+    "hebrew": "תקופה"
   },
   {
     "lemma": "coverage",

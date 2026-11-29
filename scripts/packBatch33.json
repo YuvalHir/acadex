@@ -1,0 +1,410 @@
+[
+ {
+  "word": "laughter",
+  "sentences": [
+   "Laughter filled the room.",
+   "We heard laughter from the garden.",
+   "His joke was met with laughter."
+  ],
+  "plainMeaning": "the sound people make when they find something funny",
+  "everyday": "sound of amusement",
+  "everydays": [
+   "The sound of amusement",
+   "the sound of amusement",
+   "the sound of amusement"
+  ],
+  "hebrew": "צחוק",
+  "decoys": [
+   "tears",
+   "silence"
+  ],
+  "pairs": [
+   [
+    "Laughter filled the room.",
+    "Silence filled the room."
+   ],
+   [
+    "We heard laughter from the garden.",
+    "We heard silence from the garden."
+   ],
+   [
+    "His joke was met with laughter.",
+    "His joke was met with silence."
+   ]
+  ]
+ },
+ {
+  "word": "electricity",
+  "sentences": [
+   "The storm cut the electricity.",
+   "The house runs on electricity.",
+   "They saved electricity by turning off lights."
+  ],
+  "plainMeaning": "the power that makes lights and machines work",
+  "everyday": "mains power",
+  "everydays": [
+   "mains power",
+   "mains power",
+   "mains power"
+  ],
+  "hebrew": "חשמל",
+  "decoys": [
+   "water",
+   "gas"
+  ],
+  "pairs": [
+   [
+    "The storm cut the mains power.",
+    "The storm cut the water."
+   ],
+   [
+    "The house runs on mains power.",
+    "The house runs on gas."
+   ],
+   [
+    "They saved mains power by turning off lights.",
+    "They saved water by turning off lights."
+   ]
+  ]
+ },
+ {
+  "word": "pension",
+  "sentences": [
+   "He lives on a small pension.",
+   "She will get a pension at sixty-five.",
+   "The pension was paid monthly."
+  ],
+  "plainMeaning": "money paid to a person who has stopped working because of age",
+  "everyday": "retirement income",
+  "everydays": [
+   "retirement income",
+   "retirement income",
+   "retirement income"
+  ],
+  "hebrew": "פנסיה",
+  "decoys": [
+   "salary",
+   "tax"
+  ],
+  "pairs": [
+   [
+    "He lives on a small pension.",
+    "He lives on a small salary."
+   ],
+   [
+    "She will get a pension at sixty-five.",
+    "She will get a salary at sixty-five."
+   ],
+   [
+    "The pension was paid monthly.",
+    "The salary was paid monthly."
+   ]
+  ]
+ },
+ {
+  "word": "silver",
+  "sentences": [
+   "The ring is made of silver.",
+   "She polished the silver.",
+   "They sell silver at the market."
+  ],
+  "plainMeaning": "a shiny grey metal used for jewellery and coins",
+  "everyday": "shiny grey metal",
+  "everydays": [
+   "shiny grey metal",
+   "shiny grey metal",
+   "shiny grey metal"
+  ],
+  "hebrew": "כסף",
+  "decoys": [
+   "gold",
+   "copper"
+  ],
+  "pairs": [
+   [
+    "The ring is made of silver.",
+    "The ring is made of gold."
+   ],
+   [
+    "She polished the silver.",
+    "She polished the gold."
+   ],
+   [
+    "They sell silver at the market.",
+    "They sell gold at the market."
+   ]
+  ]
+ },
+ {
+  "word": "port",
+  "sentences": [
+   "The ship reached the port at dawn.",
+   "The port is busy in summer.",
+   "He works at the port."
+  ],
+  "plainMeaning": "a town or city with a harbour for ships",
+  "everyday": "harbour town",
+  "everydays": [
+   "harbour town",
+   "harbour town",
+   "harbour town"
+  ],
+  "hebrew": "נמל",
+  "decoys": [
+   "airport",
+   "village"
+  ],
+  "pairs": [
+   [
+    "The ship reached the port at dawn.",
+    "The ship reached the airport at dawn."
+   ],
+   [
+    "The port is busy in summer.",
+    "The airport is busy in summer."
+   ],
+   [
+    "He works at the port.",
+    "He works at the airport."
+   ]
+  ]
+ },
+ {
+  "word": "pitch",
+  "sentences": [
+   "The players walked onto the pitch.",
+   "The pitch was wet and muddy.",
+   "Fans ran onto the pitch."
+  ],
+  "plainMeaning": "an area of ground marked out for a game",
+  "everyday": "sports field",
+  "everydays": [
+   "sports field",
+   "sports field",
+   "sports field"
+  ],
+  "hebrew": "מגרש",
+  "decoys": [
+   "stage",
+   "track"
+  ],
+  "pairs": [
+   [
+    "The players walked onto the pitch.",
+    "The players walked onto the stage."
+   ],
+   [
+    "The pitch was wet and muddy.",
+    "The stage was wet and muddy."
+   ],
+   [
+    "Fans ran onto the pitch.",
+    "Fans ran onto the stage."
+   ]
+  ]
+ },
+ {
+  "word": "mood",
+  "sentences": [
+   "She was in a good mood.",
+   "His mood changed quickly.",
+   "The music improved her mood."
+  ],
+  "plainMeaning": "the way someone feels at a particular time",
+  "everyday": "state of feeling",
+  "everydays": [
+   "state of feeling",
+   "state of feeling",
+   "state of feeling"
+  ],
+  "hebrew": "מצב רוח",
+  "decoys": [
+   "costume",
+   "habit"
+  ],
+  "pairs": [
+   [
+    "She was in a good mood.",
+    "She was in a good costume."
+   ],
+   [
+    "His mood changed quickly.",
+    "His costume changed quickly."
+   ],
+   [
+    "The music improved her mood.",
+    "The music improved her habit."
+   ]
+  ]
+ },
+ {
+  "word": "episode",
+  "sentences": [
+   "We watched the last episode.",
+   "Each episode lasts forty minutes.",
+   "The episode was funny."
+  ],
+  "plainMeaning": "one part of a television or radio series",
+  "everyday": "instalment",
+  "everydays": [
+   "instalment",
+   "instalment",
+   "instalment"
+  ],
+  "hebrew": "פרק",
+  "decoys": [
+   "season",
+   "channel"
+  ],
+  "pairs": [
+   [
+    "We watched the last instalment.",
+    "We watched the last season."
+   ],
+   [
+    "Each instalment lasts forty minutes.",
+    "Each season lasts forty minutes."
+   ],
+   [
+    "The instalment was funny.",
+    "The season was funny."
+   ]
+  ]
+ },
+ {
+  "word": "crack",
+  "sentences": [
+   "There is a crack in the cup.",
+   "A crack ran across the wall.",
+   "The crack grew wider."
+  ],
+  "plainMeaning": "a thin line where something has broken but not fallen apart",
+  "everyday": "thin split",
+  "everydays": [
+   "thin split",
+   "thin split",
+   "thin split"
+  ],
+  "hebrew": "סדק",
+  "decoys": [
+   "hole",
+   "stain"
+  ],
+  "pairs": [
+   [
+    "There is a crack in the cup.",
+    "There is a hole in the cup."
+   ],
+   [
+    "A crack ran across the wall.",
+    "A hole ran across the wall."
+   ],
+   [
+    "The crack grew wider.",
+    "The hole grew wider."
+   ]
+  ]
+ },
+ {
+  "word": "symptom",
+  "sentences": [
+   "A cough can be a symptom.",
+   "The doctor asked about the symptom.",
+   "Fever is a common symptom."
+  ],
+  "plainMeaning": "a sign that a person has an illness",
+  "everyday": "sign of illness",
+  "everydays": [
+   "sign of illness",
+   "sign of illness",
+   "sign of illness"
+  ],
+  "hebrew": "סימפטום",
+  "decoys": [
+   "cure",
+   "cause"
+  ],
+  "pairs": [
+   [
+    "A cough can be a sign of illness.",
+    "A cough can be a cure."
+   ],
+   [
+    "The doctor asked about the symptom.",
+    "The doctor asked about the cure."
+   ],
+   [
+    "Fever is a common symptom.",
+    "Fever is a common cure."
+   ]
+  ]
+ },
+ {
+  "word": "era",
+  "sentences": [
+   "It was the era of steam trains.",
+   "A new era began after the war.",
+   "Her music defined an era."
+  ],
+  "plainMeaning": "a long period of history with its own features",
+  "everyday": "long period",
+  "everydays": [
+   "long period",
+   "long period",
+   "long period"
+  ],
+  "hebrew": "תקופה",
+  "decoys": [
+   "minute",
+   "moment"
+  ],
+  "pairs": [
+   [
+    "It was the era of steam trains.",
+    "It was the minute of steam trains."
+   ],
+   [
+    "A new era began after the war.",
+    "A new moment began after the war."
+   ],
+   [
+    "Her music defined an era.",
+    "Her music defined a moment."
+   ]
+  ]
+ },
+ {
+  "word": "trace",
+  "sentences": [
+   "There was no trace of the thief.",
+   "The test found a trace of poison.",
+   "A trace of smoke remained."
+  ],
+  "plainMeaning": "a very small sign that something was there",
+  "everyday": "tiny sign",
+  "everydays": [
+   "tiny sign",
+   "tiny sign",
+   "tiny sign"
+  ],
+  "hebrew": "עקבה",
+  "decoys": [
+   "pile",
+   "crowd"
+  ],
+  "pairs": [
+   [
+    "There was no trace of the thief.",
+    "There was no pile of the thief."
+   ],
+   [
+    "The test found a trace of poison.",
+    "The test found a pile of poison."
+   ],
+   [
+    "A trace of smoke remained.",
+    "A pile of smoke remained."
+   ]
+  ]
+ }
+]
