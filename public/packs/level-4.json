@@ -34,16 +34,38 @@
     "hebrew": "פתאומי / חד"
   },
   {
-    "lemma": "advocate",
-    "level": 4,
-    "chillSentence": "Local cyclists advocate for wider bike lanes along busy streets.",
-    "sharpSentence": "Public health researchers advocate early screening for metabolic risk factors.",
-    "l2Rephrase": "publicly support or recommend",
-    "synonymDistractors": [
-      "quietly avoid",
-      "strictly forbid"
+    "word": "advocate",
+    "difficulty": 4,
+    "sentences": [
+      "Doctors advocate regular exercise.",
+      "Some groups advocate stricter rules for drivers.",
+      "Many teachers advocate shorter school days."
     ],
-    "l1Hebrew": "לתמוך / לקדם"
+    "plainMeaning": "to publicly support an idea or plan",
+    "everyday": "speak up for",
+    "trueMeaningPair": {
+      "correct": "Doctors speak up for regular exercise.",
+      "flippedLogic": "Doctors speak out against regular exercise."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Doctors speak up for regular exercise.",
+        "flippedLogic": "Doctors speak out against regular exercise."
+      },
+      {
+        "correct": "Some groups speak up for stricter rules for drivers.",
+        "flippedLogic": "Some groups oppose stricter rules for drivers."
+      },
+      {
+        "correct": "Many teachers speak up for shorter school days.",
+        "flippedLogic": "Many teachers oppose shorter school days."
+      }
+    ],
+    "decoys": [
+      "oppose",
+      "ignore"
+    ],
+    "hebrew": "לתמוך ב"
   },
   {
     "lemma": "agile",
@@ -58,40 +80,106 @@
     "l1Hebrew": "זריז / גמיש"
   },
   {
-    "lemma": "assert",
-    "level": 4,
-    "chillSentence": "She had to assert her boundary politely during the late meeting.",
-    "sharpSentence": "The authors assert that noise floor limits current detector sensitivity.",
-    "l2Rephrase": "state clearly and confidently",
-    "synonymDistractors": [
-      "whisper nervously",
-      "forget entirely"
+    "word": "assert",
+    "difficulty": 4,
+    "sentences": [
+      "Critics assert that the plan will fail.",
+      "Some scientists assert that the effect is real.",
+      "He tends to assert that he was right."
     ],
-    "l1Hebrew": "לטעון בתוקף / לקבוע"
+    "plainMeaning": "to state something firmly as true",
+    "everyday": "insist",
+    "trueMeaningPair": {
+      "correct": "Critics insist that the plan will fail.",
+      "flippedLogic": "Critics doubt that the plan will fail."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Critics insist that the plan will fail.",
+        "flippedLogic": "Critics doubt that the plan will fail."
+      },
+      {
+        "correct": "Some scientists insist that the effect is real.",
+        "flippedLogic": "Some scientists doubt that the effect is real."
+      },
+      {
+        "correct": "He tends to insist that he was right.",
+        "flippedLogic": "He tends to admit that he was wrong."
+      }
+    ],
+    "decoys": [
+      "deny",
+      "wonder"
+    ],
+    "hebrew": "לטעון"
   },
   {
-    "lemma": "blend",
-    "level": 4,
-    "chillSentence": "Good playlists blend upbeat classics with calm acoustic tracks.",
-    "sharpSentence": "Composite engineers blend carbon fibers with epoxy resin for stiffness.",
-    "l2Rephrase": "mix smoothly together",
-    "synonymDistractors": [
-      "separate into halves",
-      "discard completely"
+    "word": "blend",
+    "difficulty": 4,
+    "sentences": [
+      "Blend the flour and sugar before adding eggs.",
+      "Her music tends to blend jazz and folk.",
+      "Good designers blend old and new styles."
     ],
-    "l1Hebrew": "לשלב / למזג"
+    "plainMeaning": "to combine things so they become one",
+    "everyday": "mix",
+    "trueMeaningPair": {
+      "correct": "Mix the flour and sugar before adding eggs.",
+      "flippedLogic": "Keep the flour and sugar apart when adding eggs."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Mix the flour and sugar before adding eggs.",
+        "flippedLogic": "Keep the flour and sugar apart when adding eggs."
+      },
+      {
+        "correct": "Her music tends to mix jazz and folk.",
+        "flippedLogic": "Her music keeps jazz and folk apart."
+      },
+      {
+        "correct": "Good designers mix old and new styles.",
+        "flippedLogic": "Good designers keep old and new styles apart."
+      }
+    ],
+    "decoys": [
+      "separate",
+      "measure"
+    ],
+    "hebrew": "לערבב"
   },
   {
-    "lemma": "capable",
-    "level": 4,
-    "chillSentence": "Even compact mirrorless cameras are capable of crisp night photos.",
-    "sharpSentence": "Modern GPUs are capable of executing trillions of matrix operations.",
-    "l2Rephrase": "having the ability to do something",
-    "synonymDistractors": [
-      "completely unable",
-      "barely visible"
+    "word": "capable",
+    "difficulty": 4,
+    "sentences": [
+      "She is a capable manager.",
+      "The software is capable and fast.",
+      "He proved a capable leader."
     ],
-    "l1Hebrew": "מסוגל / בעל יכולת"
+    "plainMeaning": "having the skill to do something well",
+    "everyday": "able",
+    "trueMeaningPair": {
+      "correct": "She is an able manager.",
+      "flippedLogic": "She is a weak manager."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is an able manager.",
+        "flippedLogic": "She is a weak manager."
+      },
+      {
+        "correct": "The software is able and fast.",
+        "flippedLogic": "The software is weak and slow."
+      },
+      {
+        "correct": "He proved an able leader.",
+        "flippedLogic": "He proved a poor leader."
+      }
+    ],
+    "decoys": [
+      "careless",
+      "reluctant"
+    ],
+    "hebrew": "מוכשר"
   },
   {
     "word": "cease",
@@ -128,64 +216,174 @@
     "hebrew": "להפסיק"
   },
   {
-    "lemma": "compel",
-    "level": 4,
-    "chillSentence": "Sudden rainstorms often compel outdoor concerts to move indoors.",
-    "sharpSentence": "Energy constraints compel chip architects to minimize off-die memory transfers.",
-    "l2Rephrase": "force or leave no choice",
-    "synonymDistractors": [
-      "gently entertain",
-      "delay indefinitely"
+    "word": "compel",
+    "difficulty": 4,
+    "sentences": [
+      "The law may compel firms to report their emissions.",
+      "Fear can compel people to act without thinking.",
+      "Nothing could compel him to stay."
     ],
-    "l1Hebrew": "לאלץ / לחייב"
+    "plainMeaning": "to make someone do something",
+    "everyday": "force",
+    "trueMeaningPair": {
+      "correct": "The law may force firms to report their emissions.",
+      "flippedLogic": "The law may let firms keep their emissions secret."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The law may force firms to report their emissions.",
+        "flippedLogic": "The law may let firms keep their emissions secret."
+      },
+      {
+        "correct": "Fear can force people to act without thinking.",
+        "flippedLogic": "Fear helps people think before they act."
+      },
+      {
+        "correct": "Nothing could force him to stay.",
+        "flippedLogic": "Anything could force him to stay."
+      }
+    ],
+    "decoys": [
+      "allow",
+      "persuade"
+    ],
+    "hebrew": "לאלץ"
   },
   {
-    "lemma": "convey",
-    "level": 4,
-    "chillSentence": "Short voice notes often convey tone better than hurried texts.",
-    "sharpSentence": "Error bars convey measurement uncertainty across repeated experimental trials.",
-    "l2Rephrase": "communicate or carry across",
-    "synonymDistractors": [
-      "conceal from sight",
-      "compress tightly"
+    "word": "convey",
+    "difficulty": 4,
+    "sentences": [
+      "Pictures can convey emotion better than words.",
+      "She tried to convey her thanks.",
+      "Good charts convey complex data at a glance."
     ],
-    "l1Hebrew": "להעביר (מסר / משמעות)"
+    "plainMeaning": "to communicate an idea, feeling or message",
+    "everyday": "get across",
+    "trueMeaningPair": {
+      "correct": "Pictures can get across emotion better than words.",
+      "flippedLogic": "Pictures hide emotion better than words."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Pictures can get across emotion better than words.",
+        "flippedLogic": "Pictures hide emotion better than words."
+      },
+      {
+        "correct": "She tried to get across her thanks.",
+        "flippedLogic": "She tried to hide her thanks."
+      },
+      {
+        "correct": "Good charts get across complex data at a glance.",
+        "flippedLogic": "Good charts hide complex data."
+      }
+    ],
+    "decoys": [
+      "conceal",
+      "transport"
+    ],
+    "hebrew": "להעביר"
   },
   {
-    "lemma": "decline",
-    "level": 4,
-    "chillSentence": "Magazine print sales continue to decline as readers shift online.",
-    "sharpSentence": "Battery capacity begins to decline noticeably after five hundred cycles.",
-    "l2Rephrase": "gradually decrease or turn down",
-    "synonymDistractors": [
-      "climb sharply",
-      "stay frozen"
+    "word": "decline",
+    "difficulty": 4,
+    "sentences": [
+      "He chose to decline the offer.",
+      "She had to decline the invitation.",
+      "Many firms decline requests for discounts."
     ],
-    "l1Hebrew": "לרדת / לפחות"
+    "plainMeaning": "to politely refuse something",
+    "everyday": "turn down",
+    "trueMeaningPair": {
+      "correct": "He chose to turn down the offer.",
+      "flippedLogic": "He chose to accept the offer."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He chose to turn down the offer.",
+        "flippedLogic": "He chose to accept the offer."
+      },
+      {
+        "correct": "She had to turn down the invitation.",
+        "flippedLogic": "She was glad to accept the invitation."
+      },
+      {
+        "correct": "Many firms turn down requests for discounts.",
+        "flippedLogic": "Many firms agree to requests for discounts."
+      }
+    ],
+    "decoys": [
+      "accept",
+      "announce"
+    ],
+    "hebrew": "לסרב"
   },
   {
-    "lemma": "detect",
-    "level": 4,
-    "chillSentence": "Trained baristas can detect burnt beans just by their aroma.",
-    "sharpSentence": "Acoustic arrays detect hairline cracks inside concrete bridge girders.",
-    "l2Rephrase": "notice or discover something subtle",
-    "synonymDistractors": [
-      "ignore intentionally",
-      "manufacture locally"
+    "word": "detect",
+    "difficulty": 4,
+    "sentences": [
+      "Sensors detect smoke within seconds.",
+      "Doctors can detect early signs of the disease.",
+      "Dogs can detect certain illnesses by smell."
     ],
-    "l1Hebrew": "לזהות / לאתר"
+    "plainMeaning": "to notice or find something that is hard to see",
+    "everyday": "spot",
+    "trueMeaningPair": {
+      "correct": "Sensors spot smoke within seconds.",
+      "flippedLogic": "Sensors miss smoke for hours."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Sensors spot smoke within seconds.",
+        "flippedLogic": "Sensors miss smoke for hours."
+      },
+      {
+        "correct": "Doctors can spot early signs of the disease.",
+        "flippedLogic": "Doctors cannot see early signs of the disease."
+      },
+      {
+        "correct": "Dogs can spot certain illnesses by smell.",
+        "flippedLogic": "Dogs cannot smell any illness."
+      }
+    ],
+    "decoys": [
+      "create",
+      "ignore"
+    ],
+    "hebrew": "לזהות"
   },
   {
-    "lemma": "endorse",
-    "level": 4,
-    "chillSentence": "Experienced travelers rarely endorse overpacking for weeklong trips.",
-    "sharpSentence": "Clinical guidelines endorse low-dose therapy before escalating surgical intervention.",
-    "l2Rephrase": "officially approve or recommend",
-    "synonymDistractors": [
-      "strongly oppose",
-      "quietly cancel"
+    "word": "endorse",
+    "difficulty": 4,
+    "sentences": [
+      "The union will endorse the plan.",
+      "Celebrities often endorse products for money.",
+      "Few experts endorse that claim."
     ],
-    "l1Hebrew": "לתמוך / לאשר"
+    "plainMeaning": "to publicly say you support someone or something",
+    "everyday": "back",
+    "trueMeaningPair": {
+      "correct": "The union will back the plan.",
+      "flippedLogic": "The union will oppose the plan."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The union will back the plan.",
+        "flippedLogic": "The union will oppose the plan."
+      },
+      {
+        "correct": "Celebrities often back products for money.",
+        "flippedLogic": "Celebrities never back products."
+      },
+      {
+        "correct": "Few experts back that claim.",
+        "flippedLogic": "Most experts back that claim."
+      }
+    ],
+    "decoys": [
+      "reject",
+      "borrow"
+    ],
+    "hebrew": "לתמוך / לאשר"
   },
   {
     "lemma": "supplier",
@@ -573,16 +771,38 @@
     "l1Hebrew": "יָשָׁר"
   },
   {
-    "lemma": "undertake",
-    "level": 4,
-    "chillSentence": "They plan to undertake a long road trip across the country.",
-    "sharpSentence": "The research team will undertake a comprehensive study regarding urban climate change impacts.",
-    "l2Rephrase": "to start doing a task",
-    "synonymDistractors": [
-      "avoid completely",
-      "finish rapidly"
+    "word": "undertake",
+    "difficulty": 4,
+    "sentences": [
+      "The team will undertake a major study next year.",
+      "She decided to undertake the repair herself.",
+      "Students must undertake an internship."
     ],
-    "l1Hebrew": "לָקַחַת עַל עַצְמוֹ"
+    "plainMeaning": "to start and be responsible for a task",
+    "everyday": "take on",
+    "trueMeaningPair": {
+      "correct": "The team will take on a major study next year.",
+      "flippedLogic": "The team will drop a major study next year."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The team will take on a major study next year.",
+        "flippedLogic": "The team will drop a major study next year."
+      },
+      {
+        "correct": "She decided to take on the repair herself.",
+        "flippedLogic": "She decided to leave the repair to others."
+      },
+      {
+        "correct": "Students must take on an internship.",
+        "flippedLogic": "Students must avoid an internship."
+      }
+    ],
+    "decoys": [
+      "abandon",
+      "postpone"
+    ],
+    "hebrew": "לבצע / לקחת על עצמו"
   },
   {
     "lemma": "retail",
@@ -645,16 +865,38 @@
     "l1Hebrew": "פִּרְסוּם"
   },
   {
-    "lemma": "slight",
-    "level": 4,
-    "chillSentence": "There was a slight delay before our train finally arrived.",
-    "sharpSentence": "The spectrometer detected a slight variation in molecular absorption frequencies during testing.",
-    "l2Rephrase": "small in degree or amount",
-    "synonymDistractors": [
-      "massive change",
-      "complete absence"
+    "word": "slight",
+    "difficulty": 4,
+    "sentences": [
+      "There was a slight delay at the gate.",
+      "There is only a slight chance of rain.",
+      "The two versions have a slight difference."
     ],
-    "l1Hebrew": "קַל"
+    "plainMeaning": "small in degree or amount",
+    "everyday": "tiny",
+    "trueMeaningPair": {
+      "correct": "There was a tiny delay at the gate.",
+      "flippedLogic": "There was a huge delay at the gate."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There was a tiny delay at the gate.",
+        "flippedLogic": "There was a huge delay at the gate."
+      },
+      {
+        "correct": "There is only a tiny chance of rain.",
+        "flippedLogic": "There is a very high chance of rain."
+      },
+      {
+        "correct": "The two versions have a tiny difference.",
+        "flippedLogic": "The two versions have a huge difference."
+      }
+    ],
+    "decoys": [
+      "severe",
+      "sudden"
+    ],
+    "hebrew": "קל"
   },
   {
     "lemma": "unknown",
@@ -1023,16 +1265,38 @@
     "l1Hebrew": "סדק"
   },
   {
-    "lemma": "numerous",
-    "level": 4,
-    "chillSentence": "There are numerous reasons to visit the park today.",
-    "sharpSentence": "Numerous studies confirm a strong correlation between sleep and memory.",
-    "l2Rephrase": "existing in large numbers",
-    "synonymDistractors": [
-      "very small",
-      "hard to find"
+    "word": "numerous",
+    "difficulty": 4,
+    "sentences": [
+      "Numerous studies support this view.",
+      "The shop received numerous complaints.",
+      "After numerous attempts, she passed the test."
     ],
-    "l1Hebrew": "רבים"
+    "plainMeaning": "great in number",
+    "everyday": "many",
+    "trueMeaningPair": {
+      "correct": "Many studies support this view.",
+      "flippedLogic": "Few studies support this view."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Many studies support this view.",
+        "flippedLogic": "Few studies support this view."
+      },
+      {
+        "correct": "The shop received many complaints.",
+        "flippedLogic": "The shop received almost no complaints."
+      },
+      {
+        "correct": "After many attempts, she passed the test.",
+        "flippedLogic": "After one attempt, she passed the test."
+      }
+    ],
+    "decoys": [
+      "rare",
+      "single"
+    ],
+    "hebrew": "רבים"
   },
   {
     "word": "submit",
@@ -1177,16 +1441,43 @@
     "l1Hebrew": "קלט"
   },
   {
-    "lemma": "isolate",
-    "level": 4,
-    "chillSentence": "They had to isolate the sick puppy from the older dogs.",
-    "sharpSentence": "Researchers tried to isolate the specific bacterial strain causing the infection.",
-    "l2Rephrase": "To separate from others completely.",
-    "synonymDistractors": [
-      "bring together",
-      "mix freely"
+    "word": "isolate",
+    "difficulty": 4,
+    "sentences": [
+      "Doctors isolate patients who carry the infection.",
+      "Storms can isolate small mountain villages.",
+      "Researchers isolate one variable at a time."
     ],
-    "l1Hebrew": "לבודד"
+    "plainMeaning": "to keep something apart from others",
+    "everyday": "separate",
+    "everydays": [
+      "separate",
+      "cut off",
+      "separate"
+    ],
+    "trueMeaningPair": {
+      "correct": "Doctors separate patients who carry the infection.",
+      "flippedLogic": "Doctors mix patients who carry the infection with others."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Doctors separate patients who carry the infection.",
+        "flippedLogic": "Doctors mix patients who carry the infection with others."
+      },
+      {
+        "correct": "Storms can cut off small mountain villages.",
+        "flippedLogic": "Storms can connect small mountain villages."
+      },
+      {
+        "correct": "Researchers separate one variable at a time.",
+        "flippedLogic": "Researchers mix all variables at once."
+      }
+    ],
+    "decoys": [
+      "connect",
+      "combine"
+    ],
+    "hebrew": "לבודד"
   },
   {
     "lemma": "prisoner",
@@ -1463,28 +1754,72 @@
     "l1Hebrew": "נוסחה"
   },
   {
-    "lemma": "alter",
-    "level": 4,
-    "chillSentence": "I need to alter this jacket because it is too big.",
-    "sharpSentence": "Climate change can significantly alter marine ecosystems over a relatively short period.",
-    "l2Rephrase": "to change or modify",
-    "synonymDistractors": [
-      "preserve",
-      "complete"
+    "word": "alter",
+    "difficulty": 4,
+    "sentences": [
+      "Heat can alter the shape of the metal.",
+      "She had to alter her plans.",
+      "Small edits can alter the meaning of a sentence."
     ],
-    "l1Hebrew": "לשנות"
+    "plainMeaning": "to make something different",
+    "everyday": "change",
+    "trueMeaningPair": {
+      "correct": "Heat can change the shape of the metal.",
+      "flippedLogic": "Heat cannot change the shape of the metal."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Heat can change the shape of the metal.",
+        "flippedLogic": "Heat cannot change the shape of the metal."
+      },
+      {
+        "correct": "She had to change her plans.",
+        "flippedLogic": "She kept her plans exactly the same."
+      },
+      {
+        "correct": "Small edits can change the meaning of a sentence.",
+        "flippedLogic": "Small edits never change the meaning of a sentence."
+      }
+    ],
+    "decoys": [
+      "preserve",
+      "repeat"
+    ],
+    "hebrew": "לשנות"
   },
   {
-    "lemma": "perceive",
-    "level": 4,
-    "chillSentence": "Cats can perceive movement in the dark much better than humans.",
-    "sharpSentence": "Consumers tend to perceive higher-priced products as having superior quality and durability.",
-    "l2Rephrase": "to become aware of through senses",
-    "synonymDistractors": [
-      "ignore",
-      "manufacture"
+    "word": "perceive",
+    "difficulty": 4,
+    "sentences": [
+      "People perceive red as a warm colour.",
+      "Customers perceive the brand as reliable.",
+      "Children perceive danger differently from adults."
     ],
-    "l1Hebrew": "להבחין / לתפוס"
+    "plainMeaning": "to notice or understand something in a particular way",
+    "everyday": "see",
+    "trueMeaningPair": {
+      "correct": "People see red as a warm colour.",
+      "flippedLogic": "People see red as a cold colour."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "People see red as a warm colour.",
+        "flippedLogic": "People see red as a cold colour."
+      },
+      {
+        "correct": "Customers see the brand as reliable.",
+        "flippedLogic": "Customers see the brand as unreliable."
+      },
+      {
+        "correct": "Children see danger differently from adults.",
+        "flippedLogic": "Children see danger exactly like adults."
+      }
+    ],
+    "decoys": [
+      "ignore",
+      "produce"
+    ],
+    "hebrew": "לתפוס / לראות"
   },
   {
     "lemma": "routine",
@@ -1703,28 +2038,72 @@
     "l1Hebrew": "טְרוֹרִיסְט"
   },
   {
-    "lemma": "justify",
-    "level": 4,
-    "chillSentence": "He tried to justify buying the expensive new video game.",
-    "sharpSentence": "Scientists must gather empirical data to justify their new theoretical model.",
-    "l2Rephrase": "prove or show to be right",
-    "synonymDistractors": [
-      "hide facts",
-      "doubt truth"
+    "word": "justify",
+    "difficulty": 4,
+    "sentences": [
+      "Nothing can justify that kind of violence.",
+      "How do you justify the cost of the project?",
+      "The results justify the extra effort."
     ],
-    "l1Hebrew": "לְהַצְדִּיק"
+    "plainMeaning": "to show that something is reasonable or right",
+    "everyday": "give good reasons for",
+    "trueMeaningPair": {
+      "correct": "Nothing can give good reasons for that kind of violence.",
+      "flippedLogic": "Everything gives good reasons for that kind of violence."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Nothing can give good reasons for that kind of violence.",
+        "flippedLogic": "Everything gives good reasons for that kind of violence."
+      },
+      {
+        "correct": "How do you give good reasons for the cost of the project?",
+        "flippedLogic": "How do you hide the cost of the project?"
+      },
+      {
+        "correct": "The results give good reasons for the extra effort.",
+        "flippedLogic": "The results show the extra effort was wasted."
+      }
+    ],
+    "decoys": [
+      "condemn",
+      "estimate"
+    ],
+    "hebrew": "להצדיק"
   },
   {
-    "lemma": "vital",
-    "level": 4,
-    "chillSentence": "Water is vital for all living plants and animals to survive.",
-    "sharpSentence": "Accurate sensor calibration is vital for maintaining the experimental integrity.",
-    "l2Rephrase": "extremely important or necessary",
-    "synonymDistractors": [
-      "totally optional",
-      "barely useful"
+    "word": "vital",
+    "difficulty": 4,
+    "sentences": [
+      "Sleep plays a vital role in learning.",
+      "It is vital to save your work often.",
+      "The nurse gave us vital information."
     ],
-    "l1Hebrew": "חִיּוּנִי"
+    "plainMeaning": "absolutely necessary or very important",
+    "everyday": "essential",
+    "trueMeaningPair": {
+      "correct": "Sleep plays an essential role in learning.",
+      "flippedLogic": "Sleep plays a minor role in learning."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Sleep plays an essential role in learning.",
+        "flippedLogic": "Sleep plays a minor role in learning."
+      },
+      {
+        "correct": "It is essential to save your work often.",
+        "flippedLogic": "It is a waste of time to save your work often."
+      },
+      {
+        "correct": "The nurse gave us essential information.",
+        "flippedLogic": "The nurse gave us useless information."
+      }
+    ],
+    "decoys": [
+      "optional",
+      "minor"
+    ],
+    "hebrew": "חיוני"
   },
   {
     "word": "fascinate",
@@ -1917,16 +2296,38 @@
     "l1Hebrew": "חובה"
   },
   {
-    "lemma": "evaluate",
-    "level": 4,
-    "chillSentence": "Teachers evaluate student essays based on clarity, structure, and grammar.",
-    "sharpSentence": "Engineers must carefully evaluate structural integrity before approving the bridge for public traffic.",
-    "l2Rephrase": "to judge value or quality",
-    "synonymDistractors": [
-      "to ignore completely",
-      "to write blindly"
+    "word": "evaluate",
+    "difficulty": 4,
+    "sentences": [
+      "Teachers evaluate essays on clarity and evidence.",
+      "We need to evaluate the new design before launch.",
+      "How do you evaluate a source online?"
     ],
-    "l1Hebrew": "להעריך"
+    "plainMeaning": "to form an opinion about the quality or value of something",
+    "everyday": "judge",
+    "trueMeaningPair": {
+      "correct": "Teachers judge essays on clarity and evidence.",
+      "flippedLogic": "Teachers ignore clarity and evidence in essays."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Teachers judge essays on clarity and evidence.",
+        "flippedLogic": "Teachers ignore clarity and evidence in essays."
+      },
+      {
+        "correct": "We need to judge the new design before launch.",
+        "flippedLogic": "We need to launch the new design without looking at it."
+      },
+      {
+        "correct": "How do you judge a source online?",
+        "flippedLogic": "How do you copy a source online?"
+      }
+    ],
+    "decoys": [
+      "ignore",
+      "borrow"
+    ],
+    "hebrew": "להעריך"
   },
   {
     "lemma": "anger",
@@ -2798,16 +3199,38 @@
     "l1Hebrew": "להציג / להוות"
   },
   {
-    "lemma": "adjust",
-    "level": 4,
-    "chillSentence": "Can you adjust the volume on the television please?",
-    "sharpSentence": "Researchers must adjust their methodology to account for environmental variables.",
-    "l2Rephrase": "To alter something slightly for improvement.",
-    "synonymDistractors": [
-      "to ignore",
-      "to repeat"
+    "word": "adjust",
+    "difficulty": 4,
+    "sentences": [
+      "Adjust the seat before you drive.",
+      "Teachers adjust the lesson when students struggle.",
+      "Drivers must adjust their speed in the rain."
     ],
-    "l1Hebrew": "להתאים / לכוון"
+    "plainMeaning": "to change something slightly to make it work better",
+    "everyday": "tweak",
+    "trueMeaningPair": {
+      "correct": "Tweak the seat before you drive.",
+      "flippedLogic": "Never touch the seat before you drive."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Tweak the seat before you drive.",
+        "flippedLogic": "Never touch the seat before you drive."
+      },
+      {
+        "correct": "Teachers tweak the lesson when students struggle.",
+        "flippedLogic": "Teachers never change the lesson when students struggle."
+      },
+      {
+        "correct": "Drivers must tweak their speed in the rain.",
+        "flippedLogic": "Drivers must keep the same speed in the rain."
+      }
+    ],
+    "decoys": [
+      "destroy",
+      "announce"
+    ],
+    "hebrew": "להתאים"
   },
   {
     "lemma": "creative",
@@ -2966,16 +3389,38 @@
     "l1Hebrew": "ברך"
   },
   {
-    "lemma": "overcome",
-    "level": 4,
-    "chillSentence": "You must practice hard to overcome your fear of public speaking.",
-    "sharpSentence": "Innovative engineering strategies help developing nations overcome severe infrastructure challenges in remote regions.",
-    "l2Rephrase": "successfully deal with a problem",
-    "synonymDistractors": [
-      "give up",
-      "create trouble"
+    "word": "overcome",
+    "difficulty": 4,
+    "sentences": [
+      "She worked hard to overcome her fear of speaking.",
+      "Teams overcome problems by talking openly.",
+      "Nothing could overcome his stubbornness."
     ],
-    "l1Hebrew": "להתגבר"
+    "plainMeaning": "to deal with a problem or feeling and defeat it",
+    "everyday": "get past",
+    "trueMeaningPair": {
+      "correct": "She worked hard to get past her fear of speaking.",
+      "flippedLogic": "She worked hard to keep her fear of speaking."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She worked hard to get past her fear of speaking.",
+        "flippedLogic": "She worked hard to keep her fear of speaking."
+      },
+      {
+        "correct": "Teams get past problems by talking openly.",
+        "flippedLogic": "Teams get stuck on problems by talking openly."
+      },
+      {
+        "correct": "Nothing could get past his stubbornness.",
+        "flippedLogic": "Everything could get past his stubbornness."
+      }
+    ],
+    "decoys": [
+      "cause",
+      "ignore"
+    ],
+    "hebrew": "להתגבר על"
   },
   {
     "lemma": "web",
@@ -3086,16 +3531,38 @@
     "l1Hebrew": "רחב היקף"
   },
   {
-    "lemma": "interpret",
-    "level": 4,
-    "chillSentence": "It is hard to interpret the confusing ending of that movie.",
-    "sharpSentence": "Data scientists must interpret complex statistical models to find meaningful trends.",
-    "l2Rephrase": "Explain the meaning of.",
-    "synonymDistractors": [
-      "ignore completely",
-      "write down"
+    "word": "interpret",
+    "difficulty": 4,
+    "sentences": [
+      "Experts interpret the data differently.",
+      "Readers can interpret the poem in many ways.",
+      "It is hard to interpret her silence."
     ],
-    "l1Hebrew": "לפרש"
+    "plainMeaning": "to explain the meaning of something",
+    "everyday": "make sense of",
+    "trueMeaningPair": {
+      "correct": "Experts make sense of the data differently.",
+      "flippedLogic": "Experts do not look at the data."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Experts make sense of the data differently.",
+        "flippedLogic": "Experts do not look at the data."
+      },
+      {
+        "correct": "Readers can make sense of the poem in many ways.",
+        "flippedLogic": "Readers can make sense of the poem in only one way."
+      },
+      {
+        "correct": "It is hard to make sense of her silence.",
+        "flippedLogic": "It is easy to make sense of her silence."
+      }
+    ],
+    "decoys": [
+      "translate",
+      "ignore"
+    ],
+    "hebrew": "לפרש"
   },
   {
     "lemma": "independence",
@@ -4406,16 +4873,38 @@
     "l1Hebrew": "עטף"
   },
   {
-    "lemma": "anticipate",
-    "level": 4,
-    "chillSentence": "We did not anticipate such heavy traffic this morning.",
-    "sharpSentence": "Researchers anticipate significant breakthroughs in quantum computing over the coming decade.",
-    "l2Rephrase": "to expect or look forward to",
-    "synonymDistractors": [
-      "to remember past events",
-      "to ignore a warning"
+    "word": "anticipate",
+    "difficulty": 4,
+    "sentences": [
+      "Analysts anticipate higher prices next year.",
+      "We did not anticipate so many visitors.",
+      "Good players anticipate their opponent's moves."
     ],
-    "l1Hebrew": "לצפות"
+    "plainMeaning": "to think that something will happen and prepare for it",
+    "everyday": "expect",
+    "trueMeaningPair": {
+      "correct": "Analysts expect higher prices next year.",
+      "flippedLogic": "Analysts expect lower prices next year."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Analysts expect higher prices next year.",
+        "flippedLogic": "Analysts expect lower prices next year."
+      },
+      {
+        "correct": "We did not expect so many visitors.",
+        "flippedLogic": "We expected a lot of visitors."
+      },
+      {
+        "correct": "Good players expect their opponent's moves.",
+        "flippedLogic": "Good players are surprised by their opponent's moves."
+      }
+    ],
+    "decoys": [
+      "remember",
+      "regret"
+    ],
+    "hebrew": "לצפות"
   },
   {
     "lemma": "dependent",
