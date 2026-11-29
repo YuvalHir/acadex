@@ -326,7 +326,7 @@ export const EXTRA_SEEDS: ExtraSeed[] = [
     decoys: ['delete', 'witness'],
   },
   {
-    word: 'streamline', level: 4.5, pos: 'verb', everyday: 'make simpler', tag: 'Everyday · Work',
+    word: 'streamline', level: 4.5, pos: 'verb', everyday: 'simplify', tag: 'Everyday · Work',
     meaning: 'to make a process simpler and more efficient',
     he: 'לייעל',
     s: [
