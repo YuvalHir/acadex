@@ -484,6 +484,9 @@ export function SettingsView({
           )}
         </div>
       </section>
+      <p className="font-mono-tabular pb-2 text-center text-xs text-[var(--text-muted)]">
+        Version {__APP_VERSION__}
+      </p>
     </div>
   );
 }
