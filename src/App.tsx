@@ -5,6 +5,8 @@ import { HomeView } from './components/HomeView';
 import { IngestView } from './components/IngestView';
 import { OnboardingView } from './components/OnboardingView';
 import { PlayView } from './components/PlayView';
+import { VaultView } from './components/VaultView';
+import { wordKey } from './engine/wordEngine';
 import { SettingsView } from './components/SettingsView';
 import { adjustLevelOnAnswer, getCefrBand } from './engine/adaptiveEngine';
 import { addDiscoveryToDeck } from './engine/discovery';
@@ -45,7 +47,8 @@ type TabId = 'home' | 'ingest' | 'settings';
 export function App() {
   const [onboarded, setOnboarded] = useState<boolean>(() => loadOnboarded());
   const [activeTab, setActiveTab] = useState<TabId>('home');
-  const [session, setSession] = useState<{ mood: PlayMood; mode: GameMode } | null>(null);
+  const [session, setSession] = useState<{ mode: GameMode } | null>(null);
+  const [showVault, setShowVault] = useState(false);
   const [cards, setCards] = useState<AcadexCard[]>(() => loadCards());
   const [knownWords, setKnownWords] = useState<Set<string>>(() => loadKnownWords());
   const [settings, setSettings] = useState<AcadexSettings>(() => loadSettings());
@@ -126,7 +129,9 @@ export function App() {
 
       // Compute the saved card synchronously: callers need it immediately, and
       // React is not guaranteed to run the setCards updater eagerly.
-      const existing = cards.find((c) => c.id === cardContent.id);
+      const key = wordKey(cardContent);
+      const existing =
+        cards.find((c) => c.id === cardContent.id) ?? cards.find((c) => wordKey(c) === key);
       const baseCard = existing
         ? overrideExistingCardId && 'fsrs' in cardContent
           ? (cardContent as AcadexCard)
@@ -135,7 +140,7 @@ export function App() {
       const savedCard = scheduleAcadexCard(baseCard, grade);
 
       setCards((prev) => {
-        const existingIdx = prev.findIndex((c) => c.id === cardContent.id);
+        const existingIdx = prev.findIndex((c) => c.id === cardContent.id || wordKey(c) === key);
         const next =
           existingIdx !== -1
             ? prev.map((c, idx) => (idx === existingIdx ? savedCard : c))
@@ -167,22 +172,10 @@ export function App() {
     [cards]
   );
 
-  const handleChangeMood = useCallback((mood: PlayMood) => {
-    setAdaptive((prev) => {
-      const next = { ...prev, preferredMood: mood };
-      saveAdaptiveState(next);
-      return next;
-    });
+  // Enter the unified feed from the Home Hub; `mode` is the filter pill (Mix by default)
+  const handleStartSession = useCallback((mode: GameMode) => {
+    setSession({ mode });
   }, []);
-
-  // Enter a Focus Session from the Home Hub: mood + game are fixed for the session
-  const handleStartSession = useCallback(
-    (mood: PlayMood, mode: GameMode) => {
-      handleChangeMood(mood);
-      setSession({ mood, mode });
-    },
-    [handleChangeMood]
-  );
 
   // Discovery "Save" adds the insight to the FSRS deck without touching quiz stats
   const handleSaveDiscovery = useCallback((cardContent: AcademicCardContent) => {
@@ -252,7 +245,7 @@ export function App() {
         }));
 
       if (candidates.length === 0) {
-        handleStartSession('my_material', 'mix');
+        handleStartSession('mix');
         return;
       }
 
@@ -285,6 +278,10 @@ export function App() {
       id: candidate.id,
       kind: candidate.kind,
       sentence: candidate.sentence,
+      sentences: candidate.sentences,
+      everyday: candidate.everyday,
+      pos: candidate.pos,
+      trueMeaningPair: candidate.trueMeaningPair,
       targetChunk: candidate.targetChunk,
       targetLemma: candidate.targetLemma,
       l2Rephrase: candidate.l2Rephrase,
@@ -300,7 +297,7 @@ export function App() {
     });
 
     setCards((prev) => {
-      if (prev.some((c) => c.id === newCard.id)) return prev;
+      if (prev.some((c) => c.id === newCard.id || wordKey(c) === wordKey(newCard))) return prev;
       const next = [...prev, newCard];
       saveCards(next);
       return next;
@@ -405,12 +402,17 @@ export function App() {
           <OnboardingView onComplete={handleCompleteOnboarding} onRestore={handleImportAll} />
         ) : (
           <>
-            {activeTab === 'home' && (
+            {activeTab === 'home' && showVault && (
+              <VaultView cards={cards} onBack={() => setShowVault(false)} />
+            )}
+
+            {activeTab === 'home' && !showVault && (
               <HomeView
                 cards={cards}
                 adaptive={adaptive}
                 stats={stats}
                 onStartSession={handleStartSession}
+                onOpenVault={() => setShowVault(true)}
               />
             )}
 
@@ -431,7 +433,7 @@ export function App() {
                   setExtractionStats(null);
                 }}
                 onFinishToPlay={() => {
-                  handleStartSession('my_material', 'mix');
+                  handleStartSession('mix');
                 }}
                 onOpenSettings={() => setActiveTab('settings')}
               />
@@ -470,7 +472,10 @@ export function App() {
                 <button
                   key={item.id}
                   type="button"
-                  onClick={() => setActiveTab(item.id)}
+                  onClick={() => {
+                    setActiveTab(item.id);
+                    setShowVault(false);
+                  }}
                   className="relative flex min-w-16 flex-col items-center gap-1 rounded-xl px-4 py-1.5 text-[11px] font-medium transition active:scale-[0.97]"
                   style={{ color: isActive ? 'var(--accent)' : 'var(--text-muted)' }}
                 >
@@ -505,9 +510,7 @@ export function App() {
               knownWords={knownWords}
               adaptive={adaptive}
               settings={settings}
-              dailySprintTarget={settings.dailyGoal}
               levelShiftToast={levelShiftToast}
-              mood={session.mood}
               initialMode={session.mode}
               onExit={() => setSession(null)}
               onSaveDiscovery={handleSaveDiscovery}

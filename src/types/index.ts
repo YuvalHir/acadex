@@ -2,7 +2,17 @@ import type { Card as FSRSCard } from 'ts-fsrs';
 
 export type CardKind = 'chunk' | 'cloze' | 'synonym' | 'snap' | 'discovery';
 
-export type GameMode = 'mix' | 'read' | 'fill' | 'match' | 'snap';
+/** Home filter pills: Mix serves all four active games (+ rare Discovery). */
+export type GameMode = 'mix' | 'upgrade' | 'meaning' | 'recall' | 'snap';
+/** The four active mechanics of the unified feed. */
+export type ActiveGame = 'upgrade' | 'meaning' | 'recall' | 'snap';
+
+export interface TrueMeaningPair {
+  /** Plain-English paraphrase that keeps the sentence's logic. */
+  correct: string;
+  /** Plain-English paraphrase that subtly flips the logic. */
+  flippedLogic: string;
+}
 
 export type ConnectorCategoryId =
   | 'contrast'
@@ -68,6 +78,17 @@ export interface AcademicCardContent {
   clozeOptions?: ClozeOption[];
   /** Speed Synonym-specific fields */
   synonymOptions?: SynonymOption[];
+  /**
+   * Phase 7 word-centric content: up to three distinct sentences for ONE word.
+   * `sentence` always equals `sentences[0]`. Rep N uses `sentences[N % length]`.
+   */
+  sentences?: string[];
+  /** Everyday phrase that can replace the target in a sentence (Upgrade game). */
+  everyday?: string;
+  /** Part of speech bucket, used to pick Upgrade distractors of the same kind. */
+  pos?: 'adj' | 'verb' | 'conn' | 'chunk';
+  /** Paraphrase pair for the True Meaning game; written for `sentences[0]`. */
+  trueMeaningPair?: TrueMeaningPair;
 }
 
 export interface AcadexCard extends AcademicCardContent {
@@ -126,7 +147,7 @@ export interface MicroStory {
 }
 
 export interface ExportPayload {
-  version: 1 | 2;
+  version: 1 | 2 | 3;
   exportedAt: string;
   cards: AcadexCard[];
   knownWords: string[];

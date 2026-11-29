@@ -1,3 +1,4 @@
+import { migrateToWordCentric } from '../engine/wordEngine';
 import type { AcadexCard, AcadexSettings, AdaptiveState, ExportPayload } from '../types';
 
 export const STORAGE_KEYS = {
@@ -7,7 +8,13 @@ export const STORAGE_KEYS = {
   STREAK: 'acadex_review_stats',
   ONBOARDED: 'acadex_onboarded',
   ADAPTIVE: 'acadex_adaptive_state',
+  /** Phase 7: schema marker ('3' = word-centric). */
+  SCHEMA: 'acadex_schema',
+  /** Phase 7: untouched copy of the stored cards taken just before migration. */
+  CARDS_BACKUP: 'acadex_cards_pre_phase7',
 } as const;
+
+export const WORD_SCHEMA_VERSION = '3';
 
 export const DEFAULT_SETTINGS: AcadexSettings = {
   provider: 'gemini',
@@ -50,10 +57,28 @@ function reviveCard(raw: AcadexCard): AcadexCard {
 export function loadCards(): AcadexCard[] {
   try {
     const raw = localStorage.getItem(STORAGE_KEYS.CARDS);
-    if (!raw) return [];
+    if (!raw) {
+      localStorage.setItem(STORAGE_KEYS.SCHEMA, WORD_SCHEMA_VERSION);
+      return [];
+    }
     const parsed = JSON.parse(raw);
     if (!Array.isArray(parsed)) return [];
-    return parsed.map(reviveCard);
+    const cards = parsed.map(reviveCard);
+    if (localStorage.getItem(STORAGE_KEYS.SCHEMA) === WORD_SCHEMA_VERSION) return cards;
+
+    // One-time, non-destructive migration to the word-centric model. The raw
+    // pre-migration cards are kept under CARDS_BACKUP and are never overwritten.
+    const result = migrateToWordCentric(cards);
+    try {
+      if (localStorage.getItem(STORAGE_KEYS.CARDS_BACKUP) === null) {
+        localStorage.setItem(STORAGE_KEYS.CARDS_BACKUP, raw);
+      }
+      localStorage.setItem(STORAGE_KEYS.CARDS, JSON.stringify(result.cards));
+      localStorage.setItem(STORAGE_KEYS.SCHEMA, WORD_SCHEMA_VERSION);
+    } catch {
+      // Storage full or blocked: keep the in-memory migrated cards for this run.
+    }
+    return result.cards;
   } catch {
     return [];
   }
@@ -174,7 +199,7 @@ export function buildExportPayload(
   reviewStats?: ReviewStats
 ): ExportPayload {
   return {
-    version: 2,
+    version: 3,
     exportedAt: new Date().toISOString(),
     cards,
     knownWords: [...knownWords].sort(),
@@ -196,7 +221,7 @@ export function parseImportPayload(jsonText: string): {
     throw new Error('Invalid Acadex backup file format.');
   }
   return {
-    cards: data.cards.map(reviveCard),
+    cards: migrateToWordCentric(data.cards.map(reviveCard)).cards,
     knownWords: new Set(data.knownWords.map((w) => String(w).toLowerCase())),
     settings: { ...DEFAULT_SETTINGS, ...(data.settings ?? {}) },
     adaptive: data.adaptive ? { ...DEFAULT_ADAPTIVE_STATE, ...data.adaptive } : undefined,
@@ -221,4 +246,6 @@ export function clearAllAcadexData(): void {
   localStorage.removeItem(STORAGE_KEYS.STREAK);
   localStorage.removeItem(STORAGE_KEYS.ONBOARDED);
   localStorage.removeItem(STORAGE_KEYS.ADAPTIVE);
+  localStorage.removeItem(STORAGE_KEYS.SCHEMA);
+  localStorage.removeItem(STORAGE_KEYS.CARDS_BACKUP);
 }

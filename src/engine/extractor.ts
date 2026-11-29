@@ -1,6 +1,7 @@
 import { generateClozeCandidate } from './clozeGenerator';
 import { classifyToken, isConnectorWord } from './lexicon';
-import { enrichCandidatesWithLLM } from './llmClient';
+import { normalizeTargetWord } from './adaptiveEngine';
+import { extractWordsWithLLM } from './llmClient';
 import { splitIntoSentences } from './textCleaner';
 import type { AcadexSettings, CandidateCard } from '../types';
 
@@ -207,18 +208,29 @@ export async function runHybridExtraction(
   sourceTag = 'Pasted Text'
 ): Promise<ExtractionResult> {
   const local = extractLocalCandidates(rawText, knownWords, existingLemmas, sourceTag);
-  let enrichedChunks = local.chunkCandidates;
-  let llmEnriched = false;
   let llmError: string | undefined;
 
-  if (settings.apiKey.trim() && local.chunkCandidates.length > 0) {
+  // LLM-first: with a key, the model returns finished word cards (3 sentences, pair, meaning).
+  if (settings.apiKey.trim()) {
     try {
-      enrichedChunks = await enrichCandidatesWithLLM(local.chunkCandidates, settings);
-      llmEnriched = enrichedChunks.some((c) => c.enriched);
+      const keys = new Set(
+        [...existingLemmas].map((l) => normalizeTargetWord({ targetLemma: l, targetChunk: l }))
+      );
+      const words = await extractWordsWithLLM(rawText, settings, sourceTag, keys, knownWords);
+      if (words.length > 0) {
+        return {
+          candidates: words,
+          stats: { ...local.stats, clozeCount: 0, chunkCount: words.length, llmEnriched: true },
+        };
+      }
+      llmError = 'The model returned no usable words; using local cards.';
     } catch (err) {
-      llmError = err instanceof Error ? err.message : 'LLM enrichment failed; using local i+1 cards.';
+      llmError = err instanceof Error ? err.message : 'LLM extraction failed; using local cards.';
     }
   }
+
+  const enrichedChunks = local.chunkCandidates;
+  const llmEnriched = false;
 
   // Interleave Cloze and Chunk cards with highest-scoring items first
   const combined = [...local.clozeCandidates, ...enrichedChunks].sort((a, b) => {

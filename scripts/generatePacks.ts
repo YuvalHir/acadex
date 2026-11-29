@@ -40,14 +40,19 @@ function loadDotEnv() {
 
 loadDotEnv();
 
+/** Phase 7 schema, identical to the in-app LLM extraction (src/engine/llmClient.ts). */
 interface RawPackEntry {
-  lemma: string;
-  level: number;
-  chillSentence: string;
-  sharpSentence: string;
-  l2Rephrase: string;
-  synonymDistractors: [string, string];
-  l1Hebrew: string;
+  word: string;
+  difficulty: number;
+  /** 3 sentences, each containing `word` in the same written form. */
+  sentences: string[];
+  /** Plain-English meaning plus one everyday synonym. */
+  plainMeaning: string;
+  /** Paraphrase of sentences[0] that keeps the logic vs one that flips it. */
+  trueMeaningPair: { correct: string; flippedLogic: string };
+  hebrew: string;
+  /** Optional everyday phrase that can replace `word` in sentences[0] (Upgrade game). */
+  everyday?: string;
 }
 
 const GEMINI_KEY = process.env.GEMINI_API_KEY || '';
@@ -154,17 +159,24 @@ function parseArray(raw: string): RawPackEntry[] {
   const slice = start !== -1 && end > start ? cleaned.slice(start, end + 1) : cleaned;
   const parsed = JSON.parse(slice);
   if (!Array.isArray(parsed)) return [];
-  return parsed.filter(
-    (x) =>
-      x &&
-      typeof x.lemma === 'string' &&
-      typeof x.chillSentence === 'string' &&
-      typeof x.sharpSentence === 'string' &&
-      typeof x.l2Rephrase === 'string' &&
-      Array.isArray(x.synonymDistractors) &&
-      x.synonymDistractors.length >= 2 &&
-      typeof x.l1Hebrew === 'string'
-  );
+  return parsed
+    .filter(
+      (x) =>
+        x &&
+        typeof x.word === 'string' &&
+        Array.isArray(x.sentences) &&
+        x.sentences.length >= 3 &&
+        x.sentences.every((t: unknown) => typeof t === 'string') &&
+        typeof x.plainMeaning === 'string' &&
+        x.trueMeaningPair &&
+        typeof x.trueMeaningPair.correct === 'string' &&
+        typeof x.trueMeaningPair.flippedLogic === 'string' &&
+        typeof x.hebrew === 'string' &&
+        x.sentences
+          .slice(0, 3)
+          .every((t: string) => t.toLowerCase().includes(String(x.word).toLowerCase()))
+    )
+    .map((x) => ({ ...x, sentences: x.sentences.slice(0, 3) }));
 }
 
 function readExistingPack(level: number): RawPackEntry[] {
@@ -218,7 +230,9 @@ async function main() {
   for (let lvl = 1; lvl <= 10; lvl++) {
     const existing = readExistingPack(lvl);
     packsByLevel.set(lvl, existing);
-    for (const e of existing) doneLemmas.add(e.lemma.toLowerCase());
+    for (const e of existing as Array<Partial<RawPackEntry> & { lemma?: string }>) {
+      doneLemmas.add(String(e.word ?? e.lemma ?? '').toLowerCase());
+    }
   }
 
   const remaining = targets.filter((t) => !doneLemmas.has(t.lemma.toLowerCase()));
@@ -228,17 +242,17 @@ async function main() {
 
   for (let i = 0; i < remaining.length; i += BATCH_SIZE) {
     const batch = remaining.slice(i, i + BATCH_SIZE);
-    const prompt = `Generate learning entries for these ${batch.length} English lemmas:
+    const prompt = `Generate learning entries for these ${batch.length} English words (each has a target difficulty level 1-10):
 ${JSON.stringify(batch)}
 
 For each item, return an object with:
-- "lemma": exact input lemma
-- "level": integer 1-10 from input
-- "chillSentence": crisp 9-13 word everyday sentence using the lemma verbatim
-- "sharpSentence": clear 12-18 word science/tech/academic sentence using the lemma verbatim
-- "l2Rephrase": concise plain-English meaning (4-8 words)
-- "synonymDistractors": array of 2 plausible but wrong short English meanings
-- "l1Hebrew": accurate Hebrew translation
+- "word": exact input lemma, lowercase
+- "difficulty": integer 1-10 (start from the input level)
+- "sentences": array of exactly 3 natural 10-18 word academic sentences in different contexts, each containing "word" verbatim in the same written form
+- "plainMeaning": plain-English meaning plus one everyday synonym
+- "trueMeaningPair": {"correct": a paraphrase of sentences[0] that keeps its logic, "flippedLogic": a paraphrase that reverses the logic}
+- "hebrew": accurate Hebrew translation
+- "everyday": a plain phrase that can replace "word" in sentences[0]
 
 Return strictly a JSON array.`;
 
@@ -246,9 +260,9 @@ Return strictly a JSON array.`;
       const raw = await callLLMWithRetry(prompt);
       const entries = parseArray(raw);
       for (const entry of entries) {
-        const lvl = Math.min(10, Math.max(1, Math.round(Number(entry.level) || 5)));
+        const lvl = Math.min(10, Math.max(1, Math.round(Number(entry.difficulty) || 5)));
         const list = packsByLevel.get(lvl) || [];
-        if (!list.some((x) => x.lemma.toLowerCase() === entry.lemma.toLowerCase())) {
+        if (!list.some((x) => String(x.word ?? '').toLowerCase() === entry.word.toLowerCase())) {
           list.push(entry);
           packsByLevel.set(lvl, list);
         }

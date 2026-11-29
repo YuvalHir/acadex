@@ -1,13 +1,13 @@
 import { DISCOVERY_CARDS } from '../data/discoveryCards';
 import { initAcadexCard } from './fsrsService';
-import type { AcadexCard, AcademicCardContent, GameMode, PlayMood } from '../types';
+import type { AcadexCard, AcademicCardContent, GameMode } from '../types';
 
 /**
  * Phase 6.5: weighted-random "Discovery" card flow.
  *
  * Discovery cards are zero-pressure insight cards woven into Mix sessions with
  * organic weighted randomness (not a rigid every-Nth pattern):
- * - ~13% of Mix cards (target 10-15%), the same for Chill and Sharp.
+ * - ~10% of Mix cards.
  * - Guardrails: never two Discovery cards back-to-back, and at most
  *   DISCOVERY_MAX_PER_WINDOW (2) in any 10 consecutive cards.
  * - Actions: Skip (seen, not saved) and Practice (saved to the FSRS deck).
@@ -33,30 +33,24 @@ export const INITIAL_DISCOVERY_FLOW: DiscoveryFlowState = {
   recent: [],
 };
 
-export const DISCOVERY_PROBABILITY: Record<'chill' | 'sharp', number> = {
-  chill: 0.13,
-  sharp: 0.13,
-};
+export const DISCOVERY_PROBABILITY = 0.1;
 
 /**
  * Decides whether the next card served should be a Discovery card.
- * Only applies to Mix mode in Chill/Sharp moods; never in My Material,
- * never in single-mechanic modes, never twice in a row, never more than
- * 2 within any 10 consecutive cards.
+ * Only applies to Mix mode; never in single-game filters, never twice in a
+ * row, never more than 2 within any 10 consecutive cards.
  */
 export function shouldServeDiscovery(params: {
-  mood: PlayMood;
   gameMode: GameMode;
   flow: DiscoveryFlowState;
   rand: () => number;
 }): boolean {
-  const { mood, gameMode, flow, rand } = params;
+  const { gameMode, flow, rand } = params;
   if (gameMode !== 'mix') return false;
-  if (mood !== 'chill' && mood !== 'sharp') return false;
   if (flow.lastWasDiscovery) return false;
   const inWindow = flow.recent.slice(-(DISCOVERY_WINDOW - 1)).filter(Boolean).length;
   if (inWindow >= DISCOVERY_MAX_PER_WINDOW) return false;
-  return rand() < DISCOVERY_PROBABILITY[mood];
+  return rand() < DISCOVERY_PROBABILITY;
 }
 
 /**

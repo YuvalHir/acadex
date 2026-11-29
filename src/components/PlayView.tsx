@@ -1,38 +1,25 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import {
-  ArrowRight,
-  Bookmark,
-  Check,
-  Flame,
-  RotateCcw,
-  Sparkles,
-  Upload,
-  Volume2,
-  VolumeX,
-  X,
-} from 'lucide-react';
+import { ArrowRight, Bookmark, Flame, RotateCcw, Sparkles, Volume2, VolumeX, X } from 'lucide-react';
 import { Rating, type Grade } from 'ts-fsrs';
+import { isChunkSnapCorrect } from '../engine/chunkSnap';
+import { initAcadexCard } from '../engine/fsrsService';
 import {
   advanceRetryQueue,
-  createSeenTracker,
-  resolveReadAnswer,
-  isCardSeen,
-  loadLevelPack,
-  markCardSeen,
-  selectNextPlayableCard,
-  type RetryQueueItem,
-  type SeenTracker,
-} from '../engine/adaptiveEngine';
-import {
-  advanceDiscoveryFlow,
-  INITIAL_DISCOVERY_FLOW,
-  pickDiscoveryCard,
-  shouldServeDiscovery,
-  type DiscoveryFlowState,
-} from '../engine/discovery';
-import { buildChunkSnapPuzzle, isChunkSnapCorrect } from '../engine/chunkSnap';
-import { CONNECTOR_CATEGORIES } from '../engine/lexicon';
+  createSession,
+  gradeChoice,
+  gradeRecall,
+  gradeSnap,
+  isRecallCorrect,
+  nextItem,
+  recallRevealed,
+  scheduleBadge,
+  shouldRetry,
+  type PlayItem,
+  type RecallPayload,
+  type SessionState,
+  type WordContent,
+} from '../engine/wordEngine';
 import {
   playMissThud,
   playSprintComplete,
@@ -45,11 +32,7 @@ import type {
   AcadexCard,
   AcadexSettings,
   AdaptiveState,
-  CardKind,
-  ClozeOption,
   GameMode,
-  PlayMood,
-  SynonymOption,
 } from '../types';
 
 interface PlayViewProps {
@@ -57,9 +40,7 @@ interface PlayViewProps {
   knownWords: Set<string>;
   adaptive: AdaptiveState;
   settings: AcadexSettings;
-  dailySprintTarget: number;
   levelShiftToast: string | null;
-  mood: PlayMood;
   initialMode: GameMode;
   onExit: () => void;
   onSaveDiscovery: (card: AcademicCardContent) => void;
@@ -75,159 +56,114 @@ interface PlayViewProps {
 }
 
 const MILESTONE_EVERY = 10;
-const MILESTONE_TOAST_MS = 1800;
 const AUTO_ADVANCE_MS = 2500;
-const KNOW_FLASH_MS = 3000;
 
-function renderHighlightedSentence(sentence: string, targetChunk: string) {
-  if (!targetChunk) return <span>{sentence}</span>;
-  const idx = sentence.toLowerCase().indexOf(targetChunk.toLowerCase());
-  if (idx === -1) return <span>{sentence}</span>;
+const GAME_LABEL: Record<string, string> = {
+  upgrade: 'Upgrade',
+  meaning: 'True Meaning',
+  recall: '1-Word Recall',
+  snap: 'Chunk Snap',
+  discovery: 'Discovery',
+};
 
-  const before = sentence.slice(0, idx);
-  const match = sentence.slice(idx, idx + targetChunk.length);
-  const after = sentence.slice(idx + targetChunk.length);
+const GAME_ACCENT: Record<string, string> = {
+  upgrade: 'mood-sharp',
+  meaning: 'mood-my_material',
+  recall: 'mood-chill',
+  snap: 'mood-sharp',
+  discovery: 'accent-discovery',
+};
 
-  return (
-    <>
-      {before}
-      <mark
-        style={{
-          backgroundColor: 'var(--accent-tint)',
-          color: 'var(--accent)',
-          borderBottom: '1px solid var(--accent-border)',
-        }}
-        className="rounded-sm px-1 py-0.5 font-medium"
-      >
-        {match}
-      </mark>
-      {after}
-    </>
-  );
+interface Result {
+  grade: Grade;
+  correct: boolean;
+  guessed: boolean;
+  badge: string;
+  /** Card as it was before this answer, for the "I guessed" regrade. */
+  preGrade: AcadexCard;
+  /** Choice made (upgrade tile / meaning text), for highlighting. */
+  chosen?: string;
 }
 
-function renderClozeSentence(
-  clozeSentence: string,
-  answeredState: { option: ClozeOption | null; notSure: boolean } | null,
-  correctPhrase: string
-) {
-  const parts = clozeSentence.split('[___]');
-  if (parts.length === 1) return <span>{clozeSentence}</span>;
-
-  const isCorrect = Boolean(answeredState?.option?.isCorrect);
-  const blankText = answeredState
-    ? isCorrect && answeredState.option
-      ? answeredState.option.phrase
-      : correctPhrase
-    : '________';
-
-  return (
-    <>
-      {parts[0]}
-      <span
-        className="mx-1 inline-flex items-center rounded px-2 py-0.5 font-medium transition-colors"
-        style={
-          !answeredState
-            ? {
-                border: '1px dashed var(--accent-border)',
-                backgroundColor: 'var(--accent-tint)',
-                color: 'var(--accent)',
-              }
-            : isCorrect
-              ? {
-                  border: '1px solid var(--success)',
-                  backgroundColor: 'rgba(16, 185, 129, 0.12)',
-                  color: 'var(--success)',
-                }
-              : {
-                  border: '1px solid var(--accent-border)',
-                  backgroundColor: 'var(--accent-tint)',
-                  color: 'var(--accent)',
-                }
-        }
-      >
-        {blankText}
-      </span>
-      {parts.slice(1).join('[___]')}
-    </>
-  );
-}
-
-function getKindBadgeLabel(kind: CardKind): string {
-  if (kind === 'cloze') return 'Fill';
-  if (kind === 'synonym') return 'Match';
-  if (kind === 'snap') return 'Snap';
-  if (kind === 'discovery') return 'Discovery';
-  return 'Read';
-}
-
-/** Mechanic color cues: each card type gets its own subtle dot color. */
-function getKindDotColor(kind: CardKind): string {
-  switch (kind) {
-    case 'chunk':
-      return '#14B8A6';
-    case 'cloze':
-      return '#F59E0B';
-    case 'synonym':
-      return '#38BDF8';
-    case 'snap':
-      return '#34D399';
-    case 'discovery':
-      return '#A78BFA';
-  }
-}
-
-/** Lightweight sparkle/confetti burst for 5x combos and sprint completion. */
-function SparkleBurst({ burstKey, color }: { burstKey: number; color: string }) {
+function SparkleBurst({ burstKey }: { burstKey: number }) {
   const particles = useMemo(
     () =>
-      Array.from({ length: 16 }, (_, i) => {
-        const angle = (i / 16) * Math.PI * 2 + Math.random() * 0.5;
-        const dist = 42 + Math.random() * 52;
+      Array.from({ length: 14 }, (_, i) => {
+        const angle = (i / 14) * Math.PI * 2 + Math.random() * 0.5;
+        const dist = 40 + Math.random() * 50;
         return {
           id: i,
           x: Math.cos(angle) * dist,
           y: Math.sin(angle) * dist,
           size: 3 + Math.random() * 4,
-          delay: Math.random() * 0.08,
         };
       }),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
     [burstKey]
   );
   if (burstKey === 0) return null;
   return (
     <div key={burstKey} className="pointer-events-none absolute top-1/2 left-1/2 z-30">
-      {particles.map((particle) => (
+      {particles.map((p) => (
         <motion.span
-          key={particle.id}
+          key={p.id}
           initial={{ opacity: 1, x: 0, y: 0, scale: 1 }}
-          animate={{ opacity: 0, x: particle.x, y: particle.y, scale: 0.2 }}
-          transition={{ duration: 0.75, delay: particle.delay, ease: 'easeOut' }}
+          animate={{ opacity: 0, x: p.x, y: p.y, scale: 0.2 }}
+          transition={{ duration: 0.7, ease: 'easeOut' }}
           className="absolute rounded-full"
-          style={{
-            width: particle.size,
-            height: particle.size,
-            backgroundColor: particle.id % 3 === 0 ? '#34D399' : color,
-          }}
+          style={{ width: p.size, height: p.size, backgroundColor: 'var(--accent)' }}
         />
       ))}
     </div>
   );
 }
 
-/** Calm, supportive miss feedback — no harsh red failure states. */
-const MISS_OPTION_STYLE: React.CSSProperties = {
-  borderColor: 'var(--border-hairline)',
-  backgroundColor: 'var(--bg-inset)',
-  color: 'var(--text-muted)',
-  opacity: 0.55,
-};
+function Highlight({ text }: { text: string }) {
+  return (
+    <mark
+      style={{
+        backgroundColor: 'var(--accent-tint)',
+        color: 'var(--accent)',
+        borderBottom: '1px solid var(--accent-border)',
+      }}
+      className="rounded-sm px-1 py-0.5 font-medium"
+    >
+      {text}
+    </mark>
+  );
+}
 
-function cleanSourceTag(tag?: string): string {
-  if (!tag) return '';
-  return tag
-    .replace(/^(?:NAWL|NGSL(?:\s+Band\s+\d+)?|Discovery)\s*·\s*/i, '')
-    .trim();
+const OPT_BASE =
+  'min-h-12 w-full rounded-xl border px-3 py-2.5 text-left text-[15px] transition active:scale-[0.98]';
+
+function optionStyle(state: 'idle' | 'correct' | 'chosen-wrong' | 'dim'): React.CSSProperties {
+  switch (state) {
+    case 'correct':
+      return {
+        borderColor: 'var(--success)',
+        backgroundColor: 'rgba(16, 185, 129, 0.12)',
+        color: 'var(--success)',
+      };
+    case 'chosen-wrong':
+      return {
+        borderColor: 'var(--border-strong)',
+        backgroundColor: 'var(--bg-inset)',
+        color: 'var(--text-muted)',
+      };
+    case 'dim':
+      return {
+        borderColor: 'var(--border-hairline)',
+        backgroundColor: 'var(--bg-inset)',
+        color: 'var(--text-muted)',
+        opacity: 0.5,
+      };
+    default:
+      return {
+        borderColor: 'var(--border-hairline)',
+        backgroundColor: 'var(--bg-inset)',
+        color: 'var(--text-primary)',
+      };
+  }
 }
 
 export function PlayView({
@@ -236,7 +172,6 @@ export function PlayView({
   adaptive,
   settings,
   levelShiftToast,
-  mood,
   initialMode,
   onExit,
   onSaveDiscovery,
@@ -244,664 +179,733 @@ export function PlayView({
   onRecordAnswer,
   onGoToIngest,
 }: PlayViewProps) {
-  const [gameMode] = useState<GameMode>(initialMode);
-  const [recentIds, setRecentIds] = useState<string[]>([]);
-  const [retryQueue, setRetryQueue] = useState<RetryQueueItem[]>([]);
-  const [seedOffset, setSeedOffset] = useState(0);
-  const [extraGeneratedCards] = useState<AcademicCardContent[]>([]);
-  const [discoveryFlow, setDiscoveryFlow] = useState<DiscoveryFlowState>({
-    ...INITIAL_DISCOVERY_FLOW,
-  });
-  const [usedDiscoveryIds, setUsedDiscoveryIds] = useState<Set<string>>(new Set());
-  const [discoveryShowL1, setDiscoveryShowL1] = useState(false);
-  const [burstKey, setBurstKey] = useState(0);
-  const prevComboRef = useRef(adaptive.comboCount);
+  const sessionRef = useRef<SessionState>(createSession());
+  const cardsRef = useRef(cards);
+  cardsRef.current = cards;
+  const adaptiveRef = useRef(adaptive);
+  adaptiveRef.current = adaptive;
 
-  // Session-wide dedup: every served sentence and target word (refs, so timer
-  // callbacks and stale closures can never miss an entry).
-  const seenRef = useRef<SeenTracker>(createSeenTracker());
-  const recentKindsRef = useRef<CardKind[]>([]);
-
-  // Continuous feed session tracking (no blocking wall; summary only on ×)
-  const [sessionAnswered, setSessionAnswered] = useState(0);
-  const [sessionCorrect, setSessionCorrect] = useState(0);
-  const [sessionWords, setSessionWords] = useState<string[]>([]);
-  const sessionStartXpRef = useRef(adaptive.xp);
-  const sessionStartLevelRef = useRef(adaptive.userLevel);
-  const [milestoneToast, setMilestoneToast] = useState<string | null>(null);
+  const [item, setItem] = useState<PlayItem | null>(null);
+  const [started, setStarted] = useState(false);
+  const [result, setResult] = useState<Result | null>(null);
   const [showSummary, setShowSummary] = useState(false);
+  const [burstKey, setBurstKey] = useState(0);
+  const [answered, setAnswered] = useState(0);
+  const [correctCount, setCorrectCount] = useState(0);
+  const [words, setWords] = useState<string[]>([]);
+  const [milestone, setMilestone] = useState<string | null>(null);
+  const [showL1, setShowL1] = useState(false);
 
-  // Per-card state
-  const [revealStep, setRevealStep] = useState<0 | 1 | 2>(0);
-  const [chunkKnow, setChunkKnow] = useState<{
-    original: AcademicCardContent;
-    undone: boolean;
-  } | null>(null);
-  const [clozeResult, setClozeResult] = useState<{
-    option: ClozeOption | null;
-    notSure: boolean;
-    preGradeSnapshot: AcadexCard | null;
-    guessedFlagged: boolean;
-    autoAdvanceActive: boolean;
-  } | null>(null);
-  const [synonymResult, setSynonymResult] = useState<{
-    option: SynonymOption | null;
-    notSure: boolean;
-    preGradeSnapshot: AcadexCard | null;
-    guessedFlagged: boolean;
-    autoAdvanceActive: boolean;
-  } | null>(null);
-  const [snapPlacedIds, setSnapPlacedIds] = useState<number[]>([]);
-  const [snapResult, setSnapResult] = useState<{
-    isCorrect: boolean;
-    preGradeSnapshot: AcadexCard | null;
-    guessedFlagged: boolean;
-    autoAdvanceActive: boolean;
-  } | null>(null);
+  // Snap
+  const [snapPlaced, setSnapPlaced] = useState<number[]>([]);
+  // Recall
+  const [entry, setEntry] = useState('');
+  const [hints, setHints] = useState(0);
+  const [usedTiles, setUsedTiles] = useState<number[]>([]);
 
-  const shownAtRef = useRef<number>(performance.now());
-  const autoAdvanceTimerRef = useRef<number | null>(null);
+  const shownAtRef = useRef(Date.now());
+  const timerRef = useRef<number | null>(null);
+  const startXpRef = useRef(adaptive.xp);
+  const startLevelRef = useRef(adaptive.userLevel);
   const { isSpeaking, showIosHint, speak, stop } = useSpeechSynthesis();
+  const sound = settings.soundEnabled;
 
-  const initialPickRef = useRef<{
-    card: AcademicCardContent | AcadexCard | null;
-    isFromDeck: boolean;
-    isRetry: boolean;
-  } | null>(null);
-  if (initialPickRef.current === null) {
-    initialPickRef.current = selectNextPlayableCard({
-      cards,
-      extraGeneratedCards: [],
-      retryQueue: [],
-      knownWords,
-      mood,
-      gameMode: initialMode,
-      userLevel: adaptive.userLevel,
-      lastKind: null,
-      recentKinds: [],
-      recentIds: [],
-      seedOffset: 0,
-      seenSentences: seenRef.current.seenSentences,
-      seenTargetWords: seenRef.current.seenTargetWords,
-    });
-    const first = initialPickRef.current.card;
-    if (first) {
-      markCardSeen(seenRef.current, first);
-      recentKindsRef.current = [first.kind];
+  const clearTimer = () => {
+    if (timerRef.current !== null) {
+      window.clearTimeout(timerRef.current);
+      timerRef.current = null;
     }
-  }
-  const [activeSelection, setActiveSelection] = useState(initialPickRef.current);
+  };
 
-  // Lazy-load offline level pack for current level & adjacent level
-  useEffect(() => {
-    const lvl = Math.round(adaptive.userLevel);
-    loadLevelPack(lvl);
-    if (lvl > 1) loadLevelPack(lvl - 1);
-  }, [adaptive.userLevel]);
+  const resetCardState = () => {
+    setResult(null);
+    setSnapPlaced([]);
+    setEntry('');
+    setHints(0);
+    setUsedTiles([]);
+    setShowL1(false);
+    shownAtRef.current = Date.now();
+  };
 
+  const pick = () => {
+    const next = nextItem(sessionRef.current, {
+      deck: cardsRef.current,
+      knownWords,
+      userLevel: adaptiveRef.current.userLevel,
+      gameMode: initialMode,
+    });
+    resetCardState();
+    setItem(next);
+    if (!next) setShowSummary(true);
+  };
+
+  // First card (guarded so StrictMode double-invocation cannot serve twice)
   useEffect(() => {
-    return () => {
-      if (autoAdvanceTimerRef.current) window.clearTimeout(autoAdvanceTimerRef.current);
-    };
+    if (started) return;
+    setStarted(true);
+    pick();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  // Celebratory sparkle burst when the combo reaches 5x
-  useEffect(() => {
-    if (adaptive.comboCount >= 5 && adaptive.comboCount > prevComboRef.current) {
-      setBurstKey((k) => k + 1);
-    }
-    prevComboRef.current = adaptive.comboCount;
-  }, [adaptive.comboCount]);
+  useEffect(() => () => clearTimer(), []);
 
-  // Non-blocking milestone toast every 10 cards: the feed keeps flowing.
-  useEffect(() => {
-    if (sessionAnswered === 0 || sessionAnswered % MILESTONE_EVERY !== 0) return;
-    const xp = Math.max(0, adaptive.xp - sessionStartXpRef.current);
-    setMilestoneToast(`${sessionAnswered} cards · +${xp} XP 🔥`);
-    playSprintComplete(settings.soundEnabled);
-    setBurstKey((k) => k + 1);
-    const t = window.setTimeout(() => setMilestoneToast(null), MILESTONE_TOAST_MS);
-    return () => window.clearTimeout(t);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [sessionAnswered]);
-
-  const clearAutoAdvance = () => {
-    if (autoAdvanceTimerRef.current) {
-      window.clearTimeout(autoAdvanceTimerRef.current);
-      autoAdvanceTimerRef.current = null;
-    }
-  };
-
-  const pickNextCard = (params: {
-    updatedRecent?: string[];
-    nextRetryQueue?: RetryQueueItem[];
-    nextSeedOffset?: number;
-  }) => {
-    clearAutoAdvance();
+  const advance = () => {
+    clearTimer();
     stop();
-    setRevealStep(0);
-    setChunkKnow(null);
-    setClozeResult(null);
-    setSynonymResult(null);
-    setSnapPlacedIds([]);
-    setSnapResult(null);
-    setDiscoveryShowL1(false);
-    shownAtRef.current = performance.now();
-
-    const updatedRecent = params.updatedRecent ?? recentIds;
-    const nextRetry = params.nextRetryQueue ?? retryQueue;
-    const nextSeed = params.nextSeedOffset ?? seedOffset;
-    const seen = seenRef.current;
-
-    // Weighted-random Discovery card (~13% of Mix cards, max 2 per 10, never
-    // back-to-back, never ahead of a due Retry).
-    if (
-      shouldServeDiscovery({
-        mood,
-        gameMode,
-        flow: discoveryFlow,
-        rand: Math.random,
-      }) &&
-      !nextRetry.some((r) => r.remainingGap <= 0)
-    ) {
-      const discoveryCard = pickDiscoveryCard(usedDiscoveryIds, Math.random, (c) =>
-        isCardSeen(seen, c)
+    if (!item) return;
+    if (item.game !== 'discovery' && result) {
+      advanceRetryQueue(
+        sessionRef.current,
+        item.card,
+        shouldRetry(result.grade, result.guessed) && !item.isRetry
       );
-      if (discoveryCard) {
-        markCardSeen(seen, discoveryCard);
-        setUsedDiscoveryIds((prev) => new Set(prev).add(discoveryCard.id));
-        setDiscoveryFlow((prev) => advanceDiscoveryFlow(prev, 'discovery'));
-        setActiveSelection({ card: discoveryCard, isFromDeck: false, isRetry: false });
-        return;
-      }
     }
-
-    const picked = selectNextPlayableCard({
-      cards,
-      extraGeneratedCards,
-      retryQueue: nextRetry,
-      knownWords,
-      mood,
-      gameMode,
-      userLevel: adaptive.userLevel,
-      lastKind: recentKindsRef.current[recentKindsRef.current.length - 1] ?? null,
-      recentKinds: recentKindsRef.current,
-      recentIds: updatedRecent,
-      seedOffset: nextSeed,
-      seenSentences: seen.seenSentences,
-      seenTargetWords: seen.seenTargetWords,
-    });
-    if (picked.card) {
-      markCardSeen(seen, picked.card);
-      recentKindsRef.current = [...recentKindsRef.current.slice(-5), picked.card.kind];
-      setDiscoveryFlow((prev) => advanceDiscoveryFlow(prev, 'quiz'));
+    const n = answered;
+    if (n > 0 && n % MILESTONE_EVERY === 0 && result) {
+      playSprintComplete(sound);
+      setBurstKey((k) => k + 1);
+      setMilestone(`${n} cards`);
+      window.setTimeout(() => setMilestone(null), 1600);
     }
-    setActiveSelection(picked);
+    pick();
   };
+  const advanceRef = useRef(advance);
+  advanceRef.current = advance;
 
-  useEffect(() => {
-    if (!activeSelection.card && mood === 'my_material') {
-      const check = selectNextPlayableCard({
-        cards,
-        knownWords,
-        mood: 'my_material',
-        gameMode,
-        userLevel: adaptive.userLevel,
-      });
-      if (check.card) setActiveSelection(check);
-    }
-  }, [cards, mood, adaptive.userLevel, gameMode, knownWords, activeSelection.card]);
-
-  const currentCard = activeSelection.card;
-
-  const snapPuzzle = useMemo(() => {
-    if (!currentCard || currentCard.kind !== 'snap') return null;
-    return buildChunkSnapPuzzle(currentCard.sentence);
-  }, [currentCard]);
-
-  const advanceAfterCard = (
-    card: AcademicCardContent,
-    wasCorrect: boolean,
-    guessedOverride = false
-  ) => {
-    clearAutoAdvance();
-
-    const shouldRetry = !wasCorrect || guessedOverride;
-    // Retry returns 3 cards later (3 other cards in between)
-    const nextQueue = advanceRetryQueue(retryQueue, card, shouldRetry);
-    setRetryQueue(nextQueue);
-
-    setSessionAnswered((n) => n + 1);
-    setSessionCorrect((n) => n + (wasCorrect ? 1 : 0));
-    setSessionWords((prev) => [...prev, card.targetLemma]);
-
-    const nextRecent = [...recentIds.slice(-14), card.id];
-    const nextSeed = seedOffset + 1;
-    setRecentIds(nextRecent);
-    setSeedOffset(nextSeed);
-
-    pickNextCard({
-      updatedRecent: nextRecent,
-      nextRetryQueue: nextQueue,
-      nextSeedOffset: nextSeed,
-    });
-  };
-
-  // Timers always call the freshest closure so retry/session state is never stale.
-  const advanceRef = useRef(advanceAfterCard);
-  advanceRef.current = advanceAfterCard;
-
-  const scheduleAutoAdvance = (card: AcademicCardContent, ms = AUTO_ADVANCE_MS) => {
-    clearAutoAdvance();
-    autoAdvanceTimerRef.current = window.setTimeout(() => {
-      advanceRef.current(card, true, false);
-    }, ms);
-  };
-
-  const handleClozeAnswer = (option: ClozeOption | null, notSure = false) => {
-    if (!currentCard || clozeResult) return;
-    const elapsedMs = performance.now() - shownAtRef.current;
-    const isCorrect = Boolean(option?.isCorrect) && !notSure;
-    const grade: Grade = isCorrect
-      ? elapsedMs < 4000
-        ? Rating.Easy
-        : Rating.Good
-      : Rating.Again;
-
-    if (isCorrect) playSuccessChime(settings.soundEnabled, adaptive.comboCount + 1);
-    else playMissThud(settings.soundEnabled);
-
-    const snapshot = 'fsrs' in currentCard ? currentCard : null;
-    const saved = onRecordAnswer({
-      cardContent: currentCard,
-      grade,
-      wasCorrect: isCorrect,
-      xpGain: isCorrect ? 15 + (adaptive.comboCount >= 2 ? 5 : 0) : 2,
-    });
-
-    setActiveSelection((prev) => ({ ...prev, card: saved, isFromDeck: true }));
-    setClozeResult({
-      option,
-      notSure,
-      preGradeSnapshot: snapshot,
-      guessedFlagged: false,
-      autoAdvanceActive: isCorrect,
-    });
-
-    if (isCorrect) scheduleAutoAdvance(saved);
-  };
-
-  const handleSynonymAnswer = (option: SynonymOption | null, notSure = false) => {
-    if (!currentCard || synonymResult) return;
-    const elapsedMs = performance.now() - shownAtRef.current;
-    const isCorrect = Boolean(option?.isCorrect) && !notSure;
-    const grade: Grade = isCorrect
-      ? elapsedMs < 4000
-        ? Rating.Easy
-        : Rating.Good
-      : Rating.Again;
-
-    if (isCorrect) playSuccessChime(settings.soundEnabled, adaptive.comboCount + 1);
-    else playMissThud(settings.soundEnabled);
-
-    const snapshot = 'fsrs' in currentCard ? currentCard : null;
-    const saved = onRecordAnswer({
-      cardContent: currentCard,
-      grade,
-      wasCorrect: isCorrect,
-      xpGain: isCorrect ? 15 + (adaptive.comboCount >= 2 ? 5 : 0) : 2,
-    });
-
-    setActiveSelection((prev) => ({ ...prev, card: saved, isFromDeck: true }));
-    setSynonymResult({
-      option,
-      notSure,
-      preGradeSnapshot: snapshot,
-      guessedFlagged: false,
-      autoAdvanceActive: isCorrect,
-    });
-
-    if (isCorrect) scheduleAutoAdvance(saved);
-  };
-
-  const handleSnapTapOption = (optionId: number) => {
-    if (!currentCard || !snapPuzzle || snapResult) return;
-    if (snapPlacedIds.includes(optionId)) return;
-
-    playTapTick(settings.soundEnabled);
-    const nextPlaced = [...snapPlacedIds, optionId];
-    setSnapPlacedIds(nextPlaced);
-
-    if (nextPlaced.length === snapPuzzle.orderedChunks.length) {
-      const elapsedMs = performance.now() - shownAtRef.current;
-      const isCorrect = isChunkSnapCorrect(nextPlaced, snapPuzzle.orderedChunks);
-      const grade: Grade = isCorrect
-        ? elapsedMs < 6000
-          ? Rating.Easy
-          : Rating.Good
-        : Rating.Again;
-
-      if (isCorrect) playSuccessChime(settings.soundEnabled, adaptive.comboCount + 1);
-      else playMissThud(settings.soundEnabled);
-
-      const snapshot = 'fsrs' in currentCard ? currentCard : null;
-      const saved = onRecordAnswer({
-        cardContent: currentCard,
-        grade,
-        wasCorrect: isCorrect,
-        xpGain: isCorrect ? 20 + (adaptive.comboCount >= 2 ? 5 : 0) : 3,
-      });
-
-      setActiveSelection((prev) => ({ ...prev, card: saved, isFromDeck: true }));
-      setSnapResult({
-        isCorrect,
-        preGradeSnapshot: snapshot,
-        guessedFlagged: false,
-        autoAdvanceActive: isCorrect,
-      });
-
-      if (isCorrect) scheduleAutoAdvance(saved);
-    }
-  };
-
-  const handleSnapRemoveSlot = (slotIdx: number) => {
-    if (snapResult) return;
-    playTapTick(settings.soundEnabled);
-    setSnapPlacedIds((prev) => prev.filter((_, i) => i !== slotIdx));
-  };
-
-  const handleFlagGuessed = (kind: 'cloze' | 'synonym' | 'snap') => {
-    if (!currentCard) return;
-    clearAutoAdvance();
-    playTapTick(settings.soundEnabled);
-
-    const snapshot =
-      kind === 'cloze'
-        ? clozeResult?.preGradeSnapshot
-        : kind === 'synonym'
-          ? synonymResult?.preGradeSnapshot
-          : snapResult?.preGradeSnapshot;
-
-    onRecordAnswer({
-      cardContent: snapshot ?? currentCard,
-      grade: Rating.Hard,
-      wasCorrect: false,
-      xpGain: 0,
-      overrideExistingCardId: currentCard.id,
-    });
-
-    // Also queue card for retry later in this session
-    setRetryQueue((prev) => {
-      if (prev.some((r) => r.card.id === currentCard.id)) return prev;
-      return [...prev, { card: currentCard, remainingGap: 3 }];
-    });
-
-    if (kind === 'cloze' && clozeResult) {
-      setClozeResult({ ...clozeResult, guessedFlagged: true, autoAdvanceActive: false });
-    } else if (kind === 'synonym' && synonymResult) {
-      setSynonymResult({ ...synonymResult, guessedFlagged: true, autoAdvanceActive: false });
-    } else if (kind === 'snap' && snapResult) {
-      setSnapResult({ ...snapResult, guessedFlagged: true, autoAdvanceActive: false });
-    }
-  };
-
-  const advanceAfterDiscovery = (card: AcademicCardContent) => {
-    const nextRecent = [...recentIds.slice(-14), card.id];
-    const nextSeed = seedOffset + 1;
-    setRecentIds(nextRecent);
-    setSeedOffset(nextSeed);
-    pickNextCard({ updatedRecent: nextRecent, nextSeedOffset: nextSeed });
-  };
-
-  /** Discovery "Skip": marked as seen, NOT added to the review deck. */
-  const handleDiscoverySkip = () => {
-    if (!currentCard) return;
-    playTapTick(settings.soundEnabled);
-    advanceAfterDiscovery(currentCard);
-  };
-
-  /** Discovery "Practice": saved to the FSRS deck so it returns for active practice. */
-  const handleDiscoveryPractice = () => {
-    if (!currentCard) return;
-    playSuccessChime(settings.soundEnabled, 1);
-    onSaveDiscovery(currentCard);
-    advanceAfterDiscovery(currentCard);
-  };
-
-  /**
-   * Read + "Know it" (no hint): flash the answer for 3s with an Undo option.
-   * NOTHING is recorded yet: the single final answer effect (Easy, or Again if
-   * undone) is committed once, when the flash ends / Next is tapped / the
-   * session is closed. An undone answer therefore never also counts as success.
-   */
-  const handleChunkKnowInstant = () => {
-    if (!currentCard || chunkKnow) return;
-    playSuccessChime(settings.soundEnabled, adaptive.comboCount + 1);
-    setChunkKnow({ original: currentCard as AcademicCardContent, undone: false });
-    clearAutoAdvance();
-    autoAdvanceTimerRef.current = window.setTimeout(() => finalizeRef.current(true), KNOW_FLASH_MS);
-  };
-
-  /** "Actually, I didn't": cancel the timer; the final effect becomes Again + Retry. */
-  const handleChunkUndo = () => {
-    if (!chunkKnow || chunkKnow.undone) return;
-    clearAutoAdvance();
-    playMissThud(settings.soundEnabled);
-    setChunkKnow({ ...chunkKnow, undone: true });
-  };
-
-  /** Commits the one final Read "Know it" answer; optionally advances. */
-  const finalizeChunkKnow = (advance: boolean) => {
-    if (!chunkKnow) return;
-    clearAutoAdvance();
-    const outcome = resolveReadAnswer({
-      revealStep: 0,
-      undone: chunkKnow.undone,
-      comboCount: adaptive.comboCount,
-    });
-    const saved = onRecordAnswer({
-      cardContent: chunkKnow.original,
-      grade: outcome.grade,
-      wasCorrect: outcome.wasCorrect,
-      xpGain: outcome.xpGain,
-    });
-    if (advance) {
-      advanceAfterCard(saved, outcome.wasCorrect);
+  /** Single grading path for every game. */
+  const commit = (params: {
+    grade: Grade;
+    correct: boolean;
+    chosen?: string;
+    autoAdvance: boolean;
+  }) => {
+    if (!item || item.game === 'discovery' || result) return;
+    const { grade, correct, chosen, autoAdvance } = params;
+    const card = item.card;
+    const preGrade: AcadexCard = 'fsrs' in card ? card : initAcadexCard(card);
+    const combo = adaptiveRef.current.comboCount;
+    const xp = correct ? 15 + (combo >= 2 ? 5 : 0) : 2;
+    const saved = onRecordAnswer({ cardContent: card, grade, wasCorrect: correct, xpGain: xp });
+    const badge = scheduleBadge(saved, grade);
+    setResult({ grade, correct, guessed: false, badge, preGrade, chosen });
+    setAnswered((n) => n + 1);
+    if (correct) setCorrectCount((n) => n + 1);
+    setWords((w) => [...w, card.targetChunk]);
+    if (correct) {
+      playSuccessChime(sound, combo + 1);
+      if ((combo + 1) % 5 === 0) setBurstKey((k) => k + 1);
     } else {
-      setChunkKnow(null);
-      setSessionAnswered((n) => n + 1);
-      setSessionCorrect((n) => n + (outcome.wasCorrect ? 1 : 0));
-      setSessionWords((prev) => [...prev, saved.targetLemma]);
+      playMissThud(sound);
+    }
+    clearTimer();
+    if (correct && autoAdvance) {
+      timerRef.current = window.setTimeout(() => advanceRef.current(), AUTO_ADVANCE_MS);
     }
   };
-  const finalizeRef = useRef<(advance: boolean) => void>(() => {});
-  finalizeRef.current = finalizeChunkKnow;
 
-  const handleChunkKnowNext = () => {
-    if (!chunkKnow || !currentCard) return;
-    playTapTick(settings.soundEnabled);
-    finalizeChunkKnow(true);
-  };
-
-  /**
-   * Read after a Hint: "Got it" = Hard, "Again" = Again. Once Hebrew was revealed
-   * the card is ALWAYS graded Again and queued for Retry (single "Next" button).
-   */
-  const handleChunkPostReveal = (again: boolean) => {
-    if (!currentCard) return;
-    const outcome = resolveReadAnswer({
-      revealStep,
-      gotIt: !again,
-      comboCount: adaptive.comboCount,
-    });
-    if (outcome.retry) playMissThud(settings.soundEnabled);
-    else playTapTick(settings.soundEnabled);
-
+  const flagGuessed = () => {
+    if (!item || item.game === 'discovery' || !result || result.guessed || !result.correct) return;
+    clearTimer();
+    playTapTick(sound);
     const saved = onRecordAnswer({
-      cardContent: currentCard,
-      grade: outcome.grade,
-      wasCorrect: outcome.wasCorrect,
-      xpGain: outcome.xpGain,
+      cardContent: result.preGrade,
+      grade: Rating.Hard,
+      wasCorrect: true,
+      xpGain: 0,
+      overrideExistingCardId: result.preGrade.id,
     });
-    advanceAfterCard(saved, !outcome.retry);
+    setResult({
+      ...result,
+      grade: Rating.Hard,
+      guessed: true,
+      badge: scheduleBadge(saved, Rating.Hard),
+    });
   };
 
-  const handleExitTap = () => {
-    playTapTick(settings.soundEnabled);
-    clearAutoAdvance();
-    stop();
-    if (chunkKnow) {
-      // Commit the pending Know it (or undone) answer exactly once before leaving
-      finalizeChunkKnow(false);
-      setShowSummary(true);
-      return;
+  const elapsed = () => Date.now() - shownAtRef.current;
+
+  // ---- Game handlers -----------------------------------------------------
+  const answerUpgrade = (opt: string | null) => {
+    if (!item || item.game !== 'upgrade') return;
+    const correct = opt === item.payload.correct;
+    commit({
+      grade: gradeChoice({ correct, notSure: opt === null, elapsedMs: elapsed() }),
+      correct,
+      chosen: opt ?? '',
+      autoAdvance: true,
+    });
+  };
+
+  const answerMeaning = (opt: { text: string; isCorrect: boolean } | null) => {
+    if (!item || item.game !== 'meaning') return;
+    const correct = Boolean(opt?.isCorrect);
+    commit({
+      grade: gradeChoice({ correct, notSure: opt === null, elapsedMs: elapsed() }),
+      correct,
+      chosen: opt?.text ?? '',
+      autoAdvance: true,
+    });
+  };
+
+  const missingOf = (p: RecallPayload, h: number): string[] => {
+    const rev = recallRevealed(p, h);
+    return [...p.answer].filter((ch, i) => /[a-z]/.test(ch) && !rev[i]);
+  };
+
+  const submitRecall = (value: string, notSure = false) => {
+    if (!item || item.game !== 'recall') return;
+    const p = item.payload;
+    const typed = value.toLowerCase().replace(/[^a-z]/g, '');
+    const full = isRecallCorrect(typed, p.answer);
+    const rest = typed === missingOf(p, hints).join('');
+    const correct = !notSure && (full || rest);
+    commit({
+      grade: gradeRecall({ correct, notSure, hints, elapsedMs: elapsed() }),
+      correct,
+      chosen: typed,
+      autoAdvance: true,
+    });
+  };
+
+  const tapTile = (idx: number, ch: string) => {
+    if (!item || item.game !== 'recall' || result || usedTiles.includes(idx)) return;
+    playTapTick(sound);
+    const next = entry + ch;
+    setUsedTiles([...usedTiles, idx]);
+    setEntry(next);
+    if (next.length >= missingOf(item.payload, hints).length) submitRecall(next);
+  };
+
+  const revealLetter = () => {
+    if (!item || item.game !== 'recall' || result) return;
+    if (hints >= missingOf(item.payload, 0).length - 1) return;
+    playTapTick(sound);
+    setHints(hints + 1);
+    setEntry('');
+    setUsedTiles([]);
+  };
+
+  const tapSnap = (optId: number) => {
+    if (!item || item.game !== 'snap' || result || snapPlaced.includes(optId)) return;
+    playTapTick(sound);
+    const next = [...snapPlaced, optId];
+    setSnapPlaced(next);
+    if (next.length === item.payload.orderedChunks.length) {
+      const correct = isChunkSnapCorrect(next, item.payload.orderedChunks);
+      commit({ grade: gradeSnap({ correct, elapsedMs: elapsed() }), correct, autoAdvance: true });
     }
-    if (sessionAnswered === 0) {
+  };
+
+  const exitTap = () => {
+    playTapTick(sound);
+    clearTimer();
+    stop();
+    if (answered === 0) {
       onExit();
       return;
     }
+    // A word already graded is saved; make sure its retry bookkeeping is irrelevant on exit.
     setShowSummary(true);
   };
 
+  // Keyboard: Enter advances once graded
   useEffect(() => {
-    if (!currentCard || showSummary) return;
-
-    const onKeyDown = (e: KeyboardEvent) => {
-      const target = e.target as HTMLElement | null;
-      if (target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA')) return;
-
-      if (currentCard.kind === 'chunk') {
-        if (chunkKnow) {
-          if (e.key === 'Enter') {
-            e.preventDefault();
-            handleChunkKnowNext();
-          }
-          return;
+    const onKey = (e: KeyboardEvent) => {
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA')) {
+        if (e.key === 'Enter' && item?.game === 'recall' && !result) {
+          e.preventDefault();
+          submitRecall(entry);
         }
-        if (e.code === 'Space') {
-          e.preventDefault();
-          if (revealStep < 2) setRevealStep((prev) => (prev + 1) as 0 | 1 | 2);
-        } else if (e.key === 'Enter' && revealStep === 0) {
-          e.preventDefault();
-          handleChunkKnowInstant();
-        } else if (revealStep >= 1 && e.key === '1') {
-          e.preventDefault();
-          handleChunkPostReveal(true);
-        } else if (revealStep >= 1 && e.key === '2') {
-          e.preventDefault();
-          handleChunkPostReveal(false);
-        }
-      } else if (currentCard.kind === 'cloze' && clozeResult && e.key === 'Enter') {
+        return;
+      }
+      if (e.key === 'Enter' && result && !showSummary) {
         e.preventDefault();
-        advanceAfterCard(
-          currentCard,
-          Boolean(clozeResult.option?.isCorrect),
-          clozeResult.guessedFlagged
-        );
-      } else if (currentCard.kind === 'synonym' && synonymResult && e.key === 'Enter') {
-        e.preventDefault();
-        advanceAfterCard(
-          currentCard,
-          Boolean(synonymResult.option?.isCorrect),
-          synonymResult.guessedFlagged
-        );
-      } else if (currentCard.kind === 'snap' && snapResult && e.key === 'Enter') {
-        e.preventDefault();
-        advanceAfterCard(currentCard, snapResult.isCorrect, snapResult.guessedFlagged);
-      } else if (currentCard.kind === 'discovery' && e.key === 'Enter') {
-        e.preventDefault();
-        handleDiscoverySkip();
+        advanceRef.current();
       }
     };
-
-    window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
   });
 
+  const accuracyPct = answered > 0 ? Math.round((correctCount / answered) * 100) : 100;
+  const sessionXp = Math.max(0, adaptive.xp - startXpRef.current);
   const milestonePct =
-    sessionAnswered > 0 && sessionAnswered % MILESTONE_EVERY === 0
+    answered > 0 && answered % MILESTONE_EVERY === 0
       ? 100
-      : (sessionAnswered % MILESTONE_EVERY) * (100 / MILESTONE_EVERY);
-  const accuracyPct =
-    sessionAnswered > 0 ? Math.round((sessionCorrect / sessionAnswered) * 100) : 100;
-  const sessionXp = Math.max(0, adaptive.xp - sessionStartXpRef.current);
+      : (answered % MILESTONE_EVERY) * (100 / MILESTONE_EVERY);
+  const accent = item ? GAME_ACCENT[item.game] : 'mood-sharp';
+  const cardKey = item ? `${item.card.id}-${item.game}-${session_served(sessionRef.current)}` : 'none';
 
-  const renderAutoAdvanceActionBar = (params: {
-    kind: 'cloze' | 'synonym' | 'snap';
-    isCorrect: boolean;
-    guessedFlagged: boolean;
-    autoAdvanceActive: boolean;
-    card: AcademicCardContent;
-  }) => (
-    <div className="flex items-center gap-2">
-      {params.isCorrect && (
+  // ---- Card bodies ---------------------------------------------------------
+  const renderBody = () => {
+    if (!item) return null;
+    if (item.game === 'discovery') {
+      const c = item.card;
+      return (
+        <div className="space-y-2.5">
+          <p className="font-editorial text-[20px] leading-[1.45] text-[var(--text-primary)]">
+            {c.sentence.toLowerCase().includes(c.targetChunk.toLowerCase()) ? (
+              (() => {
+                const i = c.sentence.toLowerCase().indexOf(c.targetChunk.toLowerCase());
+                return (
+                  <>
+                    {c.sentence.slice(0, i)}
+                    <Highlight text={c.sentence.slice(i, i + c.targetChunk.length)} />
+                    {c.sentence.slice(i + c.targetChunk.length)}
+                  </>
+                );
+              })()
+            ) : (
+              c.sentence
+            )}
+          </p>
+          <div className="editorial-inset rounded-xl p-3">
+            <div className="mb-0.5 flex items-center justify-between">
+              <span className="text-[10px] font-semibold uppercase tracking-widest text-[var(--text-muted)]">
+                Plain English
+              </span>
+              {!showL1 && (
+                <button
+                  type="button"
+                  onClick={() => setShowL1(true)}
+                  className="text-[11px] font-medium text-[var(--accent)] underline underline-offset-2"
+                >
+                  עברית
+                </button>
+              )}
+            </div>
+            <p className="text-sm leading-relaxed text-[var(--text-primary)]">
+              <span className="font-medium text-[var(--accent)]">{c.targetChunk}: </span>
+              {c.l2Rephrase}
+            </p>
+          </div>
+          {showL1 && (
+            <p
+              dir="rtl"
+              className="rounded-xl border border-[#10B981]/30 bg-[#10B981]/[0.07] px-3 py-2 text-right text-sm font-medium text-[var(--text-primary)]"
+            >
+              {c.l1Translation}
+            </p>
+          )}
+        </div>
+      );
+    }
+
+    if (item.game === 'upgrade') {
+      const p = item.payload;
+      return (
+        <div className="space-y-3">
+          <p className="font-editorial text-[21px] leading-[1.45] text-[var(--text-primary)]">
+            {p.before}
+            {result ? (
+              <Highlight text={p.correct} />
+            ) : (
+              <Highlight text={p.phrase} />
+            )}
+            {p.after}
+          </p>
+          <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--text-muted)]">
+            {result ? 'The academic upgrade' : 'Pick the academic upgrade'}
+          </p>
+          <div className="grid grid-cols-1 gap-2">
+            {p.options.map((opt) => {
+              let st: 'idle' | 'correct' | 'chosen-wrong' | 'dim' = 'idle';
+              if (result) {
+                if (opt === p.correct) st = 'correct';
+                else st = result.chosen === opt ? 'chosen-wrong' : 'dim';
+              }
+              return (
+                <button
+                  key={opt}
+                  type="button"
+                  disabled={Boolean(result)}
+                  onClick={() => answerUpgrade(opt)}
+                  className={`${OPT_BASE} font-editorial text-[17px]`}
+                  style={optionStyle(st)}
+                >
+                  {opt}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      );
+    }
+
+    if (item.game === 'meaning') {
+      const p = item.payload;
+      return (
+        <div className="space-y-3">
+          <p className="font-editorial text-[20px] leading-[1.45] text-[var(--text-primary)]">
+            {renderWithTarget(p.sentence, item.card.targetChunk)}
+          </p>
+          <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--text-muted)]">
+            Which keeps the true meaning?
+          </p>
+          <div className="grid grid-cols-1 gap-2">
+            {p.options.map((opt) => {
+              let st: 'idle' | 'correct' | 'chosen-wrong' | 'dim' = 'idle';
+              if (result) {
+                if (opt.isCorrect) st = 'correct';
+                else st = result.chosen === opt.text ? 'chosen-wrong' : 'dim';
+              }
+              return (
+                <button
+                  key={opt.text}
+                  type="button"
+                  disabled={Boolean(result)}
+                  onClick={() => answerMeaning(opt)}
+                  className={`${OPT_BASE} text-sm leading-snug`}
+                  style={optionStyle(st)}
+                >
+                  {opt.text}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      );
+    }
+
+    if (item.game === 'recall') {
+      const p = item.payload;
+      const rev = recallRevealed(p, hints);
+      const chars = [...p.answer];
+      let ei = 0;
+      const shown = chars.map((ch, i) => {
+        if (!/[a-z]/.test(ch)) return ch === ' ' ? '\u00a0\u00a0' : ch;
+        if (rev[i] || result) return ch;
+        const typedCh = entry[ei++];
+        return typedCh ?? '_';
+      });
+      const needed = missingOf(p, hints).length;
+      return (
+        <div className="space-y-3">
+          <p className="font-editorial text-[20px] leading-[1.5] text-[var(--text-primary)]">
+            {p.before}
+            <span
+              data-testid="recall-mask"
+              className="mx-0.5 inline-block rounded-md px-1.5 py-0.5 font-medium tracking-[0.18em]"
+              style={{
+                backgroundColor: 'var(--accent-tint)',
+                color: result ? (result.correct ? 'var(--success)' : 'var(--accent)') : 'var(--accent)',
+                border: '1px dashed var(--accent-border)',
+              }}
+            >
+              {shown
+                .join(' ')
+                .split(/\s{3,}|\u00a0+/)
+                .map((w, wi) => (
+                  <span key={wi} className="inline-block whitespace-nowrap">
+                    {wi > 0 ? '\u00a0\u00a0' : ''}
+                    {w}
+                  </span>
+                ))}
+            </span>
+            {p.after}
+          </p>
+          <div className="editorial-inset rounded-xl p-2.5">
+            <span className="text-[10px] font-semibold uppercase tracking-widest text-[var(--text-muted)]">
+              Clue
+            </span>
+            <p className="text-sm leading-snug text-[var(--text-primary)]">{p.clue}</p>
+          </div>
+          {!result && (
+            <>
+              <div className="flex gap-2">
+                <input
+                  value={entry}
+                  onChange={(e) => {
+                    setEntry(e.target.value.replace(/[^a-zA-Z]/g, '').slice(0, needed + 2));
+                    setUsedTiles([]);
+                  }}
+                  inputMode="text"
+                  autoCapitalize="none"
+                  autoCorrect="off"
+                  spellCheck={false}
+                  placeholder={`${needed} letters`}
+                  aria-label="Type the missing letters"
+                  className="editorial-inset min-h-11 min-w-0 flex-1 rounded-xl px-3 text-base text-[var(--text-primary)] outline-none"
+                />
+                <button
+                  type="button"
+                  onClick={() => submitRecall(entry)}
+                  disabled={entry.length === 0}
+                  className="min-h-11 rounded-xl bg-[var(--accent)] px-4 text-sm font-semibold text-[var(--accent-contrast)] disabled:opacity-40"
+                >
+                  Check
+                </button>
+              </div>
+              <div className="flex flex-wrap gap-1.5">
+                {p.tiles.map((t, i) => (
+                  <button
+                    key={`${t}-${i}`}
+                    type="button"
+                    disabled={usedTiles.includes(i)}
+                    onClick={() => tapTile(i, t)}
+                    className="editorial-inset font-editorial h-11 w-11 rounded-xl text-lg text-[var(--text-primary)] transition active:scale-95 disabled:opacity-20"
+                  >
+                    {t}
+                  </button>
+                ))}
+              </div>
+            </>
+          )}
+        </div>
+      );
+    }
+
+    // snap
+    const p = item.payload;
+    return (
+      <div className="space-y-3">
+        <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--text-muted)]">
+          Tap the chunks in order
+        </p>
+        <div
+          className="editorial-inset min-h-[84px] rounded-xl p-3"
+          style={
+            result
+              ? result.correct
+                ? { borderColor: 'var(--success)', backgroundColor: 'rgba(16, 185, 129, 0.08)' }
+                : undefined
+              : undefined
+          }
+        >
+          {snapPlaced.length === 0 ? (
+            <div className="flex h-[58px] items-center justify-center text-xs text-[var(--text-muted)]">
+              Build the sentence
+            </div>
+          ) : (
+            <div className="flex flex-wrap gap-1.5">
+              {snapPlaced.map((optId, slot) => (
+                <button
+                  key={`${optId}-${slot}`}
+                  type="button"
+                  disabled={Boolean(result)}
+                  onClick={() => setSnapPlaced((prev) => prev.filter((_, i) => i !== slot))}
+                  className="font-editorial rounded-lg border border-[var(--accent-border)] bg-[var(--accent-tint)] px-2.5 py-1 text-[15px] text-[var(--text-primary)]"
+                >
+                  {p.orderedChunks[optId]}
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
+        <div className="flex flex-wrap gap-1.5">
+          {p.shuffledOptions.map((opt) => {
+            const used = snapPlaced.includes(opt.id);
+            return (
+              <button
+                key={opt.id}
+                type="button"
+                disabled={used || Boolean(result)}
+                onClick={() => tapSnap(opt.id)}
+                className={`font-editorial rounded-xl border px-3 py-2 text-[15px] transition active:scale-[0.97] ${
+                  used
+                    ? 'border-transparent opacity-20'
+                    : 'editorial-inset text-[var(--text-primary)]'
+                }`}
+              >
+                {opt.text}
+              </button>
+            );
+          })}
+        </div>
+        {result && !result.correct && (
+          <div className="editorial-inset rounded-xl p-2.5">
+            <p className="font-editorial text-sm leading-relaxed text-[var(--text-primary)]">
+              {item.sentence}
+            </p>
+          </div>
+        )}
+      </div>
+    );
+  };
+
+  const meaningFooter = () => {
+    if (!item || item.game === 'discovery' || !result) return null;
+    const c = item.card as WordContent;
+    return (
+      <motion.div
+        initial={{ opacity: 0, y: 4 }}
+        animate={{ opacity: 1, y: 0 }}
+        className="mt-3 space-y-1.5"
+      >
+        <div className="flex items-center gap-2">
+          <span
+            data-testid="fsrs-badge"
+            className="font-mono-tabular rounded-full px-2.5 py-1 text-[11px] font-semibold"
+            style={{ backgroundColor: 'var(--accent-tint)', color: 'var(--accent)' }}
+          >
+            {result.badge}
+          </span>
+          {item.isRetry && <span className="text-[11px] text-[var(--text-muted)]">retry</span>}
+        </div>
+        <p className="text-xs leading-snug text-[var(--text-muted)]">
+          <span className="font-medium text-[var(--text-primary)]">{c.targetChunk}</span>
+          {' · '}
+          {c.l2Rephrase}
+        </p>
+        {c.l1Translation && (
+          <p dir="rtl" className="text-right text-xs text-[var(--text-muted)]">
+            {c.l1Translation}
+          </p>
+        )}
+      </motion.div>
+    );
+  };
+
+  const bottomBar = () => {
+    if (!item) return null;
+    if (item.game === 'discovery') {
+      return (
+        <div className="grid grid-cols-2 gap-2.5">
+          <button
+            type="button"
+            onClick={() => {
+              playTapTick(sound);
+              advance();
+            }}
+            className="editorial-surface flex min-h-14 flex-col items-center justify-center rounded-xl px-3 py-2"
+          >
+            <span className="text-sm font-medium">Skip</span>
+            <span className="text-[10px] text-[var(--text-muted)]">Seen, not saved</span>
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              playSuccessChime(sound, 1);
+              onSaveDiscovery(item.card);
+              advance();
+            }}
+            className="flex min-h-14 flex-col items-center justify-center rounded-xl bg-[var(--accent)] px-3 py-2 text-[var(--accent-contrast)]"
+          >
+            <span className="flex items-center gap-1.5 text-sm font-semibold">
+              <Bookmark className="h-4 w-4" />
+              Practice
+            </span>
+            <span className="text-[10px] opacity-80">Adds to your review deck</span>
+          </button>
+        </div>
+      );
+    }
+    if (result) {
+      return (
+        <div className="flex items-center gap-2">
+          {result.correct && item.game !== 'recall' && (
+            <button
+              type="button"
+              disabled={result.guessed}
+              onClick={flagGuessed}
+              className="editorial-surface min-h-12 shrink-0 rounded-xl px-3.5 text-xs font-medium text-[var(--text-muted)] disabled:opacity-50"
+            >
+              {result.guessed ? 'Saved Hard' : 'I guessed'}
+            </button>
+          )}
+          <button
+            type="button"
+            data-testid="next"
+            onClick={advance}
+            className="relative flex min-h-12 flex-1 items-center justify-center gap-2 overflow-hidden rounded-xl bg-[var(--accent)] px-4 text-sm font-semibold text-[var(--accent-contrast)] active:scale-[0.97]"
+          >
+            {result.correct && !result.guessed && (
+              <motion.span
+                key={`${cardKey}-timer`}
+                initial={{ scaleX: 0 }}
+                animate={{ scaleX: 1 }}
+                transition={{ duration: AUTO_ADVANCE_MS / 1000, ease: 'linear' }}
+                style={{ originX: 0 }}
+                className="pointer-events-none absolute inset-0 bg-black/15"
+              />
+            )}
+            <span className="relative z-10">Next</span>
+            <ArrowRight className="relative z-10 h-4 w-4" />
+          </button>
+        </div>
+      );
+    }
+    if (item.game === 'upgrade') {
+      return (
         <button
           type="button"
-          disabled={params.guessedFlagged}
-          onClick={() => handleFlagGuessed(params.kind)}
-          className="editorial-surface min-h-12 shrink-0 rounded-xl px-3.5 py-2.5 text-xs font-medium text-[var(--text-muted)] transition hover:text-[var(--text-primary)] active:scale-[0.97] disabled:opacity-50"
+          onClick={() => answerUpgrade(null)}
+          className="editorial-surface min-h-12 w-full rounded-xl text-sm font-medium text-[var(--text-muted)]"
         >
-          {params.guessedFlagged ? 'Saved Hard' : 'I guessed'}
+          Not sure
         </button>
-      )}
-      <button
-        type="button"
-        onClick={() => advanceAfterCard(params.card, params.isCorrect, params.guessedFlagged)}
-        className="relative flex min-h-12 flex-1 items-center justify-center gap-2 overflow-hidden rounded-xl bg-[var(--accent)] px-4 py-2.5 text-sm font-semibold text-[var(--accent-contrast)] transition active:scale-[0.97]"
-      >
-        {params.autoAdvanceActive && (
-          <motion.span
-            key={`${params.card.id}-timer`}
-            initial={{ scaleX: 0 }}
-            animate={{ scaleX: 1 }}
-            transition={{ duration: AUTO_ADVANCE_MS / 1000, ease: 'linear' }}
-            style={{ originX: 0 }}
-            className="pointer-events-none absolute inset-0 bg-black/15"
-          />
-        )}
-        <span className="relative z-10">Next</span>
-        <ArrowRight className="relative z-10 h-4 w-4" />
-      </button>
-    </div>
-  );
+      );
+    }
+    if (item.game === 'meaning') {
+      return (
+        <button
+          type="button"
+          onClick={() => answerMeaning(null)}
+          className="editorial-surface min-h-12 w-full rounded-xl text-sm font-medium text-[var(--text-muted)]"
+        >
+          Not sure
+        </button>
+      );
+    }
+    if (item.game === 'recall') {
+      return (
+        <div className="grid grid-cols-2 gap-2.5">
+          <button
+            type="button"
+            onClick={revealLetter}
+            className="editorial-surface min-h-12 rounded-xl text-sm font-medium text-[var(--text-primary)]"
+          >
+            Reveal 1 letter
+          </button>
+          <button
+            type="button"
+            onClick={() => submitRecall('', true)}
+            className="editorial-surface min-h-12 rounded-xl text-sm font-medium text-[var(--text-muted)]"
+          >
+            Not sure
+          </button>
+        </div>
+      );
+    }
+    return null;
+  };
 
-  const accentClass = currentCard?.kind === 'discovery' ? 'accent-discovery' : `mood-${mood}`;
+  const listenText = item ? (item.game === 'discovery' ? item.card.sentence : item.sentence) : '';
 
   return (
     <div
-      className={`${accentClass} relative flex min-h-0 flex-1 flex-col justify-between gap-2 overflow-hidden transition-colors`}
+      className={`${accent} relative flex min-h-0 flex-1 flex-col justify-between gap-2 overflow-hidden transition-colors`}
+      style={{ height: '100dvh' }}
     >
-      {/* Dynamic ambient tint: soft radial glow that follows the active card/mood */}
       <AnimatePresence>
         <motion.div
-          key={accentClass}
+          key={accent}
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.6 }}
           className="pointer-events-none absolute inset-0"
           style={{
-            background:
-              'radial-gradient(68% 44% at 50% 30%, var(--accent-tint), transparent 74%)',
+            background: 'radial-gradient(68% 44% at 50% 30%, var(--accent-tint), transparent 74%)',
           }}
         />
       </AnimatePresence>
-      <SparkleBurst burstKey={burstKey} color="var(--accent)" />
-      {/* Focus Mode top bar: explicit safe-area padding, full-contrast controls */}
+      <SparkleBurst burstKey={burstKey} />
+
       <div
         className="relative z-20 shrink-0 bg-[var(--bg-canvas)] pb-1"
         style={{ paddingTop: 'max(env(safe-area-inset-top), 12px)' }}
       >
-        <div className="flex items-center gap-2.5 opacity-100">
+        <div className="flex items-center gap-2.5">
           <button
             type="button"
-            onClick={handleExitTap}
+            onClick={exitTap}
             aria-label="End session"
-            className="flex h-[38px] w-[38px] shrink-0 items-center justify-center rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--text-primary)] opacity-100 transition active:scale-[0.97]"
+            className="flex h-[38px] w-[38px] shrink-0 items-center justify-center rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--text-primary)] active:scale-[0.97]"
           >
             <X className="h-[18px] w-[18px]" strokeWidth={2.25} />
           </button>
-
           <div
             className="h-1 flex-1 overflow-hidden rounded-full"
             style={{ backgroundColor: 'var(--border-strong)' }}
@@ -911,25 +915,20 @@ export function PlayView({
               style={{ width: `${milestonePct}%`, backgroundColor: 'var(--accent)' }}
             />
           </div>
-
           <div className="flex shrink-0 items-center gap-1.5">
             {adaptive.comboCount >= 3 && (
-              <motion.span
-                initial={{ scale: 0.8 }}
-                animate={{ scale: 1 }}
-                className="font-mono-tabular inline-flex items-center gap-0.5 text-xs font-semibold text-[var(--accent)] opacity-100"
-              >
+              <span className="font-mono-tabular inline-flex items-center gap-0.5 text-xs font-semibold text-[var(--accent)]">
                 <Flame className="h-3.5 w-3.5" />
                 {adaptive.comboCount}x
-              </motion.span>
+              </span>
             )}
             <button
               type="button"
               onClick={onToggleSound}
-              aria-label={settings.soundEnabled ? 'Mute sound effects' : 'Enable sound effects'}
-              className="flex h-[38px] w-[38px] items-center justify-center rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--text-primary)] opacity-100 transition active:scale-[0.97]"
+              aria-label={sound ? 'Mute sound effects' : 'Enable sound effects'}
+              className="flex h-[38px] w-[38px] items-center justify-center rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--text-primary)] active:scale-[0.97]"
             >
-              {settings.soundEnabled ? (
+              {sound ? (
                 <Volume2 className="h-[18px] w-[18px] text-[var(--accent)]" strokeWidth={2.25} />
               ) : (
                 <VolumeX className="h-[18px] w-[18px]" strokeWidth={2.25} />
@@ -939,24 +938,20 @@ export function PlayView({
         </div>
       </div>
 
-      {/* Milestone toast (non-blocking) + Level Shift Toast */}
       <AnimatePresence>
-        {milestoneToast && !showSummary && (
+        {milestone && !showSummary && (
           <motion.div
-            key="milestone-toast"
+            key="milestone"
             data-testid="milestone-toast"
             initial={{ opacity: 0, y: -10 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -10 }}
-            transition={{ duration: 0.2 }}
             className="font-mono-tabular pointer-events-none absolute left-1/2 z-30 -translate-x-1/2 whitespace-nowrap rounded-full border border-[var(--accent-border)] bg-[var(--bg-surface)] px-4 py-1.5 text-xs font-semibold text-[var(--accent)] shadow-lg"
             style={{ top: 'calc(max(env(safe-area-inset-top), 12px) + 52px)' }}
           >
-            {milestoneToast}
+            {milestone}
           </motion.div>
         )}
-      </AnimatePresence>
-      <AnimatePresence>
         {levelShiftToast && (
           <motion.div
             initial={{ opacity: 0, y: -8 }}
@@ -970,9 +965,8 @@ export function PlayView({
         )}
       </AnimatePresence>
 
-      {/* Middle Zone */}
       {showSummary ? (
-        <div className="flex min-h-0 flex-1 flex-col justify-between gap-2.5 overflow-y-auto px-0.5">
+        <div className="flex min-h-0 flex-1 flex-col justify-between gap-2.5 px-0.5">
           <motion.div
             initial={{ opacity: 0, scale: 0.97 }}
             animate={{ opacity: 1, scale: 1 }}
@@ -980,38 +974,31 @@ export function PlayView({
             className="editorial-surface my-auto space-y-3 rounded-2xl p-4"
           >
             <div className="flex items-center justify-between">
-              <h2 className="font-editorial text-xl font-medium text-[var(--text-primary)]">
-                Session Summary
+              <h2 className="font-editorial text-xl font-medium">
+                {item === null && answered === 0 ? 'Nothing to play yet' : 'Session Summary'}
               </h2>
               <span className="font-mono-tabular text-xs font-medium text-[var(--accent)]">
-                {sessionStartLevelRef.current.toFixed(1)} → {adaptive.userLevel.toFixed(1)}
+                {startLevelRef.current.toFixed(1)} → {adaptive.userLevel.toFixed(1)}
               </span>
             </div>
             <div className="font-mono-tabular grid grid-cols-4 gap-2 text-center text-xs">
-              <div className="editorial-inset rounded-xl p-2">
-                <div className="text-[10px] uppercase text-[var(--text-muted)]">Cards</div>
-                <div className="mt-0.5 font-semibold text-[var(--text-primary)]">
-                  {sessionAnswered}
+              {[
+                ['Cards', String(answered), 'var(--text-primary)'],
+                ['Acc.', `${accuracyPct}%`, 'var(--success)'],
+                ['XP', `+${sessionXp}`, 'var(--accent)'],
+                ['Best', `${adaptive.bestCombo}x`, 'var(--text-primary)'],
+              ].map(([l, v, col]) => (
+                <div key={l} className="editorial-inset rounded-xl p-2">
+                  <div className="text-[10px] uppercase text-[var(--text-muted)]">{l}</div>
+                  <div className="mt-0.5 font-semibold" style={{ color: col }}>
+                    {v}
+                  </div>
                 </div>
-              </div>
-              <div className="editorial-inset rounded-xl p-2">
-                <div className="text-[10px] uppercase text-[var(--text-muted)]">Acc.</div>
-                <div className="mt-0.5 font-semibold text-[var(--success)]">{accuracyPct}%</div>
-              </div>
-              <div className="editorial-inset rounded-xl p-2">
-                <div className="text-[10px] uppercase text-[var(--text-muted)]">XP</div>
-                <div className="mt-0.5 font-semibold text-[var(--accent)]">+{sessionXp}</div>
-              </div>
-              <div className="editorial-inset rounded-xl p-2">
-                <div className="text-[10px] uppercase text-[var(--text-muted)]">Best</div>
-                <div className="mt-0.5 font-semibold text-[var(--text-primary)]">
-                  {adaptive.bestCombo}x
-                </div>
-              </div>
+              ))}
             </div>
-            {sessionWords.length > 0 && (
+            {words.length > 0 && (
               <div className="flex flex-wrap gap-1.5">
-                {Array.from(new Set(sessionWords))
+                {Array.from(new Set(words))
                   .slice(0, 12)
                   .map((w) => (
                     <span
@@ -1023,678 +1010,97 @@ export function PlayView({
                   ))}
               </div>
             )}
+            {item === null && answered === 0 && (
+              <button
+                type="button"
+                onClick={onGoToIngest}
+                className="inline-flex items-center gap-2 rounded-xl bg-[var(--accent)] px-4 py-2.5 text-xs font-semibold text-[var(--accent-contrast)]"
+              >
+                Add PDF or Text
+                <ArrowRight className="h-3.5 w-3.5" />
+              </button>
+            )}
           </motion.div>
-
           <button
             type="button"
             onClick={() => {
-              playTapTick(settings.soundEnabled);
+              playTapTick(sound);
               onExit();
             }}
-            className="flex min-h-12 w-full shrink-0 items-center justify-center gap-2 rounded-xl bg-[var(--accent)] px-5 py-3 text-sm font-semibold text-[var(--accent-contrast)] transition active:scale-[0.97]"
+            className="flex min-h-12 w-full shrink-0 items-center justify-center rounded-xl bg-[var(--accent)] px-5 py-3 text-sm font-semibold text-[var(--accent-contrast)]"
           >
-            <span>Done</span>
+            Done
           </button>
         </div>
-      ) : !currentCard && mood !== 'my_material' ? (
-        // Total saturation is practically unreachable (five-figure unique
-        // fallback space), but if it ever happens: end gracefully, never
-        // "No material yet", never a repeated sentence.
-        <motion.div
-          initial={{ opacity: 0, y: 8 }}
-          animate={{ opacity: 1, y: 0 }}
-          className="editorial-surface my-auto flex flex-col items-center rounded-2xl p-6 text-center"
-        >
-          <div className="editorial-inset mb-3 flex h-11 w-11 items-center justify-center rounded-xl text-[var(--accent)]">
-            <Sparkles className="h-5 w-5" />
-          </div>
-          <h2 className="text-base font-medium text-[var(--text-primary)]">Session Complete</h2>
-          <p className="mt-1.5 text-xs leading-relaxed text-[var(--text-muted)]">
-            You covered every fresh sentence available in this mode - no repeats.
-          </p>
-          <button
-            type="button"
-            onClick={() => {
-              playTapTick(settings.soundEnabled);
-              seenRef.current = createSeenTracker();
-              recentKindsRef.current = [];
-              setRecentIds([]);
-              setSeedOffset(0);
-              setRetryQueue([]);
-              setUsedDiscoveryIds(new Set());
-              setDiscoveryFlow({ ...INITIAL_DISCOVERY_FLOW });
-              pickNextCard({
-                updatedRecent: [],
-                nextRetryQueue: [],
-                nextSeedOffset: 0,
-              });
-            }}
-            className="mt-4 inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-[var(--accent)] px-5 py-3 text-sm font-semibold text-[var(--accent-contrast)] transition active:scale-[0.97]"
-          >
-            <span>Start Fresh Session</span>
-            <ArrowRight className="h-4 w-4" />
-          </button>
-          <button
-            type="button"
-            onClick={onExit}
-            className="mt-2 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl border border-[var(--border-subtle)] px-4 py-2.5 text-xs font-semibold text-[var(--text-secondary)] transition active:scale-[0.97]"
-          >
-            <span>Back to Home</span>
-          </button>
-        </motion.div>
-      ) : !currentCard ? (
-        <motion.div
-          initial={{ opacity: 0, y: 8 }}
-          animate={{ opacity: 1, y: 0 }}
-          className="editorial-surface my-auto flex flex-col items-center rounded-2xl p-6 text-center"
-        >
-          <div className="editorial-inset mb-3 flex h-11 w-11 items-center justify-center rounded-xl text-[var(--accent)]">
-            <Upload className="h-5 w-5" />
-          </div>
-          <h2 className="text-base font-medium text-[var(--text-primary)]">No Material Yet</h2>
-          <button
-            type="button"
-            onClick={onGoToIngest}
-            className="mt-4 inline-flex items-center gap-2 rounded-xl bg-[var(--accent)] px-4 py-2.5 text-xs font-semibold text-[var(--accent-contrast)] transition active:scale-[0.97]"
-          >
-            <span>Add PDF or Text</span>
-            <ArrowRight className="h-3.5 w-3.5" />
-          </button>
-        </motion.div>
-      ) : (
+      ) : !item ? null : (
         <>
-          <div className="flex min-h-0 flex-1 flex-col justify-center overflow-y-auto">
+          <div className="flex min-h-0 flex-1 flex-col justify-center overflow-hidden">
             <AnimatePresence mode="wait">
               <motion.article
-                key={currentCard.id + (activeSelection.isRetry ? '-retry' : '')}
+                key={cardKey}
                 initial={{ opacity: 0, x: 14 }}
                 animate={{ opacity: 1, x: 0 }}
                 exit={{ opacity: 0, x: -14 }}
                 transition={{ type: 'spring', stiffness: 380, damping: 30 }}
-                className="editorial-surface flex max-h-full flex-col justify-between overflow-y-auto rounded-2xl p-4 sm:p-6"
+                className="editorial-surface flex max-h-full flex-col overflow-hidden rounded-2xl p-4"
               >
-                <div>
-                  <div className="mb-3 flex items-center justify-between gap-2">
-                    <div className="flex min-w-0 items-center gap-2 text-[10px] font-medium uppercase tracking-widest">
-                      {activeSelection.isRetry && (
-                        <span className="inline-flex items-center gap-1 rounded border border-[var(--accent-border)] bg-[var(--accent-tint)] px-1.5 py-0.5 text-[10px] font-semibold text-[var(--accent)]">
-                          <RotateCcw className="h-2.5 w-2.5" />
-                          Retry
-                        </span>
-                      )}
-                      {currentCard.kind === 'discovery' ? (
-                        <Sparkles
-                          className="h-3 w-3"
-                          style={{ color: getKindDotColor(currentCard.kind) }}
-                        />
-                      ) : (
-                        <span
-                          className="inline-block h-1.5 w-1.5 rounded-full"
-                          style={{ backgroundColor: getKindDotColor(currentCard.kind) }}
-                        />
-                      )}
-                      <span className="text-[var(--accent)]">
-                        {getKindBadgeLabel(currentCard.kind)}
+                <div className="mb-3 flex items-center justify-between gap-2">
+                  <div className="flex min-w-0 items-center gap-2 text-[10px] font-medium uppercase tracking-widest">
+                    {item.isRetry && (
+                      <span className="inline-flex items-center gap-1 rounded border border-[var(--accent-border)] bg-[var(--accent-tint)] px-1.5 py-0.5 text-[10px] font-semibold text-[var(--accent)]">
+                        <RotateCcw className="h-2.5 w-2.5" />
+                        Retry
                       </span>
-                      {cleanSourceTag(currentCard.sourceTag) && (
-                        <>
-                          <span className="opacity-25">·</span>
-                          <span className="truncate text-[var(--text-muted)]">
-                            {cleanSourceTag(currentCard.sourceTag)}
-                          </span>
-                        </>
-                      )}
-                    </div>
-
-                    <button
-                      type="button"
-                      onClick={() => speak(currentCard.sentence)}
-                      aria-label="Listen"
-                      className={`shrink-0 rounded-lg border p-1.5 transition active:scale-[0.97] ${
-                        isSpeaking
-                          ? 'animate-pulse border-[var(--accent-border)] bg-[var(--accent-tint)] text-[var(--accent)]'
-                          : 'editorial-inset text-[var(--text-muted)] hover:text-[var(--text-primary)]'
-                      }`}
-                    >
-                      <Volume2 className="h-4 w-4" />
-                    </button>
+                    )}
+                    {item.game === 'discovery' && (
+                      <Sparkles className="h-3 w-3 text-[var(--accent)]" />
+                    )}
+                    <span data-testid="game-label" className="text-[var(--accent)]">
+                      {GAME_LABEL[item.game]}
+                    </span>
                   </div>
-
-                  {showIosHint && (
-                    <div className="mb-2 rounded-lg border border-[var(--accent-border)] bg-[var(--accent-tint)] px-2.5 py-1 text-[11px] text-[var(--accent)]">
-                      No sound? Check iPhone silent switch.
-                    </div>
-                  )}
-
-                  {currentCard.kind !== 'snap' && (
-                    <p className="font-editorial text-[18px] leading-[1.52] text-[var(--text-primary)] sm:text-[20px]">
-                      {currentCard.kind === 'cloze' && currentCard.clozeSentence
-                        ? renderClozeSentence(
-                            currentCard.clozeSentence,
-                            clozeResult,
-                            currentCard.targetChunk
-                          )
-                        : renderHighlightedSentence(currentCard.sentence, currentCard.targetChunk)}
-                    </p>
-                  )}
+                  <button
+                    type="button"
+                    onClick={() => speak(listenText)}
+                    aria-label="Listen"
+                    className={`shrink-0 rounded-lg border p-1.5 ${
+                      isSpeaking
+                        ? 'animate-pulse border-[var(--accent-border)] bg-[var(--accent-tint)] text-[var(--accent)]'
+                        : 'editorial-inset text-[var(--text-muted)]'
+                    }`}
+                  >
+                    <Volume2 className="h-4 w-4" />
+                  </button>
                 </div>
-
-                {/* Mechanic Bodies */}
-                <div className="mt-3.5 space-y-2">
-                  {currentCard.kind === 'chunk' && (
-                    <>
-                      <AnimatePresence>
-                        {revealStep >= 1 && (
-                          <motion.div
-                            key={`${currentCard.id}-l2`}
-                            initial={{ opacity: 0, y: 4 }}
-                            animate={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 0.16 }}
-                            className="editorial-inset rounded-xl p-3"
-                          >
-                            <div className="mb-0.5 flex items-center justify-between gap-2">
-                              <span className="text-[10px] font-semibold uppercase tracking-widest text-[var(--text-muted)]">
-                                Plain English
-                              </span>
-                              {revealStep === 1 && (
-                                <button
-                                  type="button"
-                                  onClick={() => {
-                                    playTapTick(settings.soundEnabled);
-                                    setRevealStep(2);
-                                  }}
-                                  className="text-[11px] font-medium text-[var(--accent)] underline decoration-[var(--accent-border)] underline-offset-2"
-                                >
-                                  עברית
-                                </button>
-                              )}
-                            </div>
-                            <p className="text-xs leading-relaxed text-[var(--text-primary)] sm:text-sm">
-                              <span className="font-medium text-[var(--accent)]">
-                                {currentCard.targetChunk}:{' '}
-                              </span>
-                              {currentCard.l2Rephrase}
-                            </p>
-                          </motion.div>
-                        )}
-                      </AnimatePresence>
-
-                      {chunkKnow && (
-                        <motion.div
-                          key={`${currentCard.id}-know`}
-                          data-testid="know-flash"
-                          initial={{ opacity: 0, y: 4 }}
-                          animate={{ opacity: 1, y: 0 }}
-                          transition={{ duration: 0.16 }}
-                          className="flex items-start gap-2 rounded-xl border border-[#10B981]/35 bg-[#10B981]/[0.10] px-3 py-2"
-                        >
-                          <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#10B981]" />
-                          <p className="text-xs leading-relaxed text-[var(--text-primary)] sm:text-sm">
-                            <span className="font-semibold text-[#10B981]">
-                              {currentCard.targetChunk}:{' '}
-                            </span>
-                            {currentCard.l2Rephrase}
-                            {chunkKnow.undone && (
-                              <span className="mt-0.5 block text-[11px] text-[var(--text-muted)]">
-                                No problem, it will come back in a few cards.
-                              </span>
-                            )}
-                          </p>
-                        </motion.div>
-                      )}
-
-                      <AnimatePresence>
-                        {revealStep >= 2 && (
-                          <motion.div
-                            key={`${currentCard.id}-l1`}
-                            initial={{ opacity: 0, y: 4 }}
-                            animate={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 0.16 }}
-                            dir="rtl"
-                            className="rounded-xl border border-[#10B981]/30 bg-[#10B981]/[0.07] px-3 py-2 text-right"
-                          >
-                            <p className="text-sm font-medium text-[var(--text-primary)]">
-                              {currentCard.l1Translation}
-                            </p>
-                          </motion.div>
-                        )}
-                      </AnimatePresence>
-                    </>
-                  )}
-
-                  {currentCard.kind === 'discovery' && (
-                    <div className="space-y-2">
-                      <motion.div
-                        initial={{ opacity: 0, y: 4 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.18 }}
-                        className="editorial-inset rounded-xl p-3"
-                      >
-                        <div className="mb-0.5 flex items-center justify-between gap-2">
-                          <span className="text-[10px] font-semibold uppercase tracking-widest text-[var(--text-muted)]">
-                            Plain English
-                          </span>
-                          {!discoveryShowL1 && (
-                            <button
-                              type="button"
-                              onClick={() => {
-                                playTapTick(settings.soundEnabled);
-                                setDiscoveryShowL1(true);
-                              }}
-                              className="text-[11px] font-medium text-[var(--accent)] underline decoration-[var(--accent-border)] underline-offset-2"
-                            >
-                              עברית
-                            </button>
-                          )}
-                        </div>
-                        <p className="text-xs leading-relaxed text-[var(--text-primary)] sm:text-sm">
-                          <span className="font-medium text-[var(--accent)]">
-                            {currentCard.targetChunk}:{' '}
-                          </span>
-                          {currentCard.l2Rephrase}
-                        </p>
-                      </motion.div>
-
-                      {discoveryShowL1 && (
-                        <motion.div
-                          initial={{ opacity: 0, y: 4 }}
-                          animate={{ opacity: 1, y: 0 }}
-                          transition={{ duration: 0.16 }}
-                          dir="rtl"
-                          className="rounded-xl border border-[#10B981]/30 bg-[#10B981]/[0.07] px-3 py-2 text-right"
-                        >
-                          <p className="text-sm font-medium text-[var(--text-primary)]">
-                            {currentCard.l1Translation}
-                          </p>
-                        </motion.div>
-                      )}
-                    </div>
-                  )}
-
-                  {currentCard.kind === 'cloze' && (
-                    <>
-                      <div className="grid grid-cols-1 gap-1.5 sm:grid-cols-3">
-                        {(currentCard.clozeOptions ?? []).map((opt) => {
-                          const isChosen = clozeResult?.option?.phrase === opt.phrase;
-                          let styleObj: React.CSSProperties = {
-                            borderColor: 'var(--border-hairline)',
-                            backgroundColor: 'var(--bg-inset)',
-                            color: 'var(--text-primary)',
-                          };
-                          if (clozeResult) {
-                            if (opt.isCorrect) {
-                              styleObj = {
-                                borderColor: 'var(--success)',
-                                backgroundColor: 'rgba(16, 185, 129, 0.12)',
-                                color: 'var(--success)',
-                              };
-                            } else if (isChosen) {
-                              styleObj = MISS_OPTION_STYLE;
-                            } else {
-                              styleObj = {
-                                borderColor: 'var(--border-hairline)',
-                                backgroundColor: 'var(--bg-inset)',
-                                color: 'var(--text-muted)',
-                                opacity: 0.45,
-                              };
-                            }
-                          }
-                          return (
-                            <button
-                              key={opt.phrase}
-                              type="button"
-                              disabled={clozeResult !== null}
-                              onClick={() => handleClozeAnswer(opt, false)}
-                              style={styleObj}
-                              className="flex min-h-10 items-center justify-between rounded-xl border px-3 py-2 text-xs font-medium transition active:scale-[0.97] sm:text-sm"
-                            >
-                              <span>{opt.phrase}</span>
-                              {clozeResult && opt.isCorrect && <Check className="h-3.5 w-3.5" />}
-                            </button>
-                          );
-                        })}
-                      </div>
-
-                      {!clozeResult && (
-                        <button
-                          type="button"
-                          onClick={() => handleClozeAnswer(null, true)}
-                          className="w-full py-1 text-center text-xs font-medium text-[var(--text-muted)] hover:text-[var(--text-primary)]"
-                        >
-                          Not sure
-                        </button>
-                      )}
-
-                      {clozeResult && currentCard.clozeCategory && (
-                        <motion.div
-                          initial={{ opacity: 0, y: 4 }}
-                          animate={{ opacity: 1, y: 0 }}
-                          className="editorial-inset rounded-xl p-3"
-                        >
-                          {!clozeResult.option?.isCorrect && (
-                            <p className="mb-1.5 text-xs font-medium text-[var(--text-primary)]">
-                              Almost —{' '}
-                              <span className="text-[var(--accent)]">{currentCard.targetChunk}</span>{' '}
-                              signals{' '}
-                              {CONNECTOR_CATEGORIES[
-                                currentCard.clozeCategory
-                              ].shortLabel.toLowerCase()}
-                            </p>
-                          )}
-                          <div className="flex items-center justify-between gap-2">
-                            <span className="text-[10px] font-semibold uppercase tracking-wider text-[var(--accent)]">
-                              {CONNECTOR_CATEGORIES[currentCard.clozeCategory].shortLabel}
-                            </span>
-                            <span dir="rtl" className="text-xs font-medium text-[var(--success)]">
-                              {currentCard.l1Translation}
-                            </span>
-                          </div>
-                          <p className="mt-1 text-xs leading-snug text-[var(--text-muted)]">
-                            {CONNECTOR_CATEGORIES[currentCard.clozeCategory].explanation}
-                          </p>
-                        </motion.div>
-                      )}
-                    </>
-                  )}
-
-                  {currentCard.kind === 'synonym' && (
-                    <>
-                      <div className="grid grid-cols-1 gap-1.5">
-                        {(currentCard.synonymOptions ?? []).map((opt) => {
-                          const isChosen = synonymResult?.option?.text === opt.text;
-                          let styleObj: React.CSSProperties = {
-                            borderColor: 'var(--border-hairline)',
-                            backgroundColor: 'var(--bg-inset)',
-                            color: 'var(--text-primary)',
-                          };
-                          if (synonymResult) {
-                            if (opt.isCorrect) {
-                              styleObj = {
-                                borderColor: 'var(--success)',
-                                backgroundColor: 'rgba(16, 185, 129, 0.12)',
-                                color: 'var(--success)',
-                              };
-                            } else if (isChosen) {
-                              styleObj = MISS_OPTION_STYLE;
-                            } else {
-                              styleObj = {
-                                borderColor: 'var(--border-hairline)',
-                                backgroundColor: 'var(--bg-inset)',
-                                color: 'var(--text-muted)',
-                                opacity: 0.45,
-                              };
-                            }
-                          }
-                          return (
-                            <button
-                              key={opt.text}
-                              type="button"
-                              disabled={synonymResult !== null}
-                              onClick={() => handleSynonymAnswer(opt, false)}
-                              style={styleObj}
-                              className="flex min-h-10 items-center justify-between rounded-xl border px-3.5 py-2 text-left text-xs font-medium transition active:scale-[0.97] sm:text-sm"
-                            >
-                              <span>{opt.text}</span>
-                              {synonymResult && opt.isCorrect && (
-                                <Check className="h-3.5 w-3.5 shrink-0" />
-                              )}
-                            </button>
-                          );
-                        })}
-                      </div>
-
-                      {!synonymResult && (
-                        <button
-                          type="button"
-                          onClick={() => handleSynonymAnswer(null, true)}
-                          className="w-full py-1 text-center text-xs font-medium text-[var(--text-muted)] hover:text-[var(--text-primary)]"
-                        >
-                          Not sure
-                        </button>
-                      )}
-
-                      {synonymResult && !synonymResult.option?.isCorrect && (
-                        <motion.div
-                          initial={{ opacity: 0, y: 4 }}
-                          animate={{ opacity: 1, y: 0 }}
-                          className="editorial-inset rounded-xl p-3"
-                        >
-                          <p className="text-xs leading-snug text-[var(--text-primary)]">
-                            Almost —{' '}
-                            <span className="font-medium text-[var(--accent)]">
-                              {currentCard.targetChunk}
-                            </span>{' '}
-                            means "
-                            {currentCard.synonymOptions?.find((o) => o.isCorrect)?.text ?? ''}"
-                          </p>
-                        </motion.div>
-                      )}
-                    </>
-                  )}
-
-                  {currentCard.kind === 'snap' && snapPuzzle && (
-                    <div className="space-y-3">
-                      {/* Answer Tray */}
-                      <div
-                        className="editorial-inset min-h-[84px] rounded-xl p-3 transition-colors"
-                        style={
-                          snapResult
-                            ? snapResult.isCorrect
-                              ? {
-                                  borderColor: 'var(--success)',
-                                  backgroundColor: 'rgba(16, 185, 129, 0.08)',
-                                }
-                              : {
-                                  borderColor: 'var(--border-strong)',
-                                  backgroundColor: 'var(--bg-inset)',
-                                }
-                            : undefined
-                        }
-                      >
-                        {snapPlacedIds.length === 0 ? (
-                          <div className="flex h-[58px] items-center justify-center text-xs text-[var(--text-muted)]">
-                            Tap chunks in order
-                          </div>
-                        ) : (
-                          <div className="flex flex-wrap gap-1.5">
-                            {snapPlacedIds.map((optId, slotIdx) => {
-                              const chunkText = snapPuzzle.orderedChunks[optId];
-                              return (
-                                <button
-                                  key={`${optId}-${slotIdx}`}
-                                  type="button"
-                                  disabled={snapResult !== null}
-                                  onClick={() => handleSnapRemoveSlot(slotIdx)}
-                                  className="font-editorial rounded-lg border border-[var(--accent-border)] bg-[var(--accent-tint)] px-2.5 py-1 text-[15px] text-[var(--text-primary)] transition active:scale-[0.97]"
-                                >
-                                  {chunkText}
-                                </button>
-                              );
-                            })}
-                          </div>
-                        )}
-                      </div>
-
-                      {/* Shuffled Chunk Pills */}
-                      <div className="flex flex-wrap gap-1.5">
-                        {snapPuzzle.shuffledOptions.map((opt) => {
-                          const used = snapPlacedIds.includes(opt.id);
-                          return (
-                            <button
-                              key={opt.id}
-                              type="button"
-                              disabled={used || snapResult !== null}
-                              onClick={() => handleSnapTapOption(opt.id)}
-                              className={`font-editorial rounded-xl border px-3 py-2 text-[15px] transition active:scale-[0.97] ${
-                                used
-                                  ? 'border-transparent opacity-20'
-                                  : 'editorial-inset text-[var(--text-primary)] hover:border-[var(--accent-border)]'
-                              }`}
-                            >
-                              {opt.text}
-                            </button>
-                          );
-                        })}
-                      </div>
-
-                      {snapResult && !snapResult.isCorrect && (
-                        <div className="editorial-inset rounded-xl p-2.5">
-                          <p className="mb-1 text-[10px] font-semibold uppercase tracking-widest text-[var(--text-muted)]">
-                            Almost — the natural order
-                          </p>
-                          <p className="font-editorial text-sm leading-relaxed text-[var(--text-primary)]">
-                            {currentCard.sentence}
-                          </p>
-                        </div>
-                      )}
-                    </div>
-                  )}
-                </div>
+                {showIosHint && (
+                  <div className="mb-2 rounded-lg border border-[var(--accent-border)] bg-[var(--accent-tint)] px-2.5 py-1 text-[11px] text-[var(--accent)]">
+                    No sound? Check iPhone silent switch.
+                  </div>
+                )}
+                {renderBody()}
+                {meaningFooter()}
               </motion.article>
             </AnimatePresence>
           </div>
-
-          {/* Bottom Thumb Zone */}
-          <div className="shrink-0 pt-0.5">
-            {currentCard.kind === 'discovery' && (
-              <div className="grid grid-cols-2 gap-2.5">
-                <button
-                  type="button"
-                  onClick={handleDiscoverySkip}
-                  className="editorial-surface flex min-h-14 flex-col items-center justify-center rounded-xl px-3 py-2 text-[var(--text-primary)] transition hover:border-[var(--accent-border)] active:scale-[0.97]"
-                >
-                  <span className="text-sm font-medium">Skip</span>
-                  <span className="text-[10px] text-[var(--text-muted)]">Seen, not saved</span>
-                </button>
-                <button
-                  type="button"
-                  onClick={handleDiscoveryPractice}
-                  className="flex min-h-14 flex-col items-center justify-center rounded-xl bg-[var(--accent)] px-3 py-2 text-[var(--accent-contrast)] transition active:scale-[0.97]"
-                >
-                  <span className="flex items-center gap-1.5 text-sm font-semibold">
-                    <Bookmark className="h-4 w-4" />
-                    Practice
-                  </span>
-                  <span className="text-[10px] opacity-80">Adds to your review deck</span>
-                </button>
-              </div>
-            )}
-
-            {currentCard.kind === 'chunk' &&
-              (chunkKnow ? (
-                <div className="flex items-center gap-2">
-                  {!chunkKnow.undone && (
-                    <button
-                      type="button"
-                      data-testid="undo-know"
-                      onClick={handleChunkUndo}
-                      className="editorial-surface min-h-12 shrink-0 rounded-xl px-3.5 py-2.5 text-xs font-semibold text-[var(--text-primary)] transition active:scale-[0.97]"
-                    >
-                      Actually, I didn&apos;t
-                    </button>
-                  )}
-                  <button
-                    type="button"
-                    data-testid="know-next"
-                    onClick={handleChunkKnowNext}
-                    className="relative flex min-h-12 flex-1 items-center justify-center gap-2 overflow-hidden rounded-xl bg-[var(--accent)] px-4 py-2.5 text-sm font-semibold text-[var(--accent-contrast)] transition active:scale-[0.97]"
-                  >
-                    {!chunkKnow.undone && (
-                      <motion.span
-                        key={`${currentCard.id}-know-timer`}
-                        initial={{ scaleX: 0 }}
-                        animate={{ scaleX: 1 }}
-                        transition={{ duration: KNOW_FLASH_MS / 1000, ease: 'linear' }}
-                        style={{ originX: 0 }}
-                        className="pointer-events-none absolute inset-0 bg-black/20"
-                      />
-                    )}
-                    <span className="relative z-10">Next</span>
-                    <ArrowRight className="relative z-10 h-4 w-4" />
-                  </button>
-                </div>
-              ) : revealStep === 0 ? (
-                <div className="grid grid-cols-2 gap-2.5">
-                  <button
-                    type="button"
-                    onClick={() => {
-                      playTapTick(settings.soundEnabled);
-                      setRevealStep(1);
-                    }}
-                    className="editorial-surface flex min-h-12 items-center justify-center rounded-xl px-3 py-2.5 text-xs font-medium text-[var(--text-primary)] transition hover:border-[var(--accent-border)] active:scale-[0.97] sm:text-sm"
-                  >
-                    Hint
-                  </button>
-                  <button
-                    type="button"
-                    onClick={handleChunkKnowInstant}
-                    className="flex min-h-12 items-center justify-center gap-1.5 rounded-xl bg-[var(--accent)] px-3 py-2.5 text-xs font-semibold text-[var(--accent-contrast)] transition active:scale-[0.97] sm:text-sm"
-                  >
-                    <Check className="h-4 w-4" />
-                    <span>Know it</span>
-                  </button>
-                </div>
-              ) : revealStep === 1 ? (
-                <div className="grid grid-cols-2 gap-2.5">
-                  <button
-                    type="button"
-                    onClick={() => handleChunkPostReveal(true)}
-                    className="editorial-surface flex min-h-12 items-center justify-center rounded-xl px-3 py-2.5 text-xs font-medium text-[var(--text-primary)] transition hover:border-[var(--danger)] active:scale-[0.97] sm:text-sm"
-                  >
-                    Again
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => handleChunkPostReveal(false)}
-                    className="flex min-h-12 items-center justify-center rounded-xl bg-[var(--accent)] px-3 py-2.5 text-xs font-semibold text-[var(--accent-contrast)] transition active:scale-[0.97] sm:text-sm"
-                  >
-                    Got it
-                  </button>
-                </div>
-              ) : (
-                <button
-                  type="button"
-                  data-testid="hebrew-next"
-                  onClick={() => handleChunkPostReveal(true)}
-                  className="flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-[var(--accent)] px-4 py-2.5 text-sm font-semibold text-[var(--accent-contrast)] transition active:scale-[0.97]"
-                >
-                  <span>Next</span>
-                  <ArrowRight className="h-4 w-4" />
-                </button>
-              ))}
-
-            {currentCard.kind === 'cloze' &&
-              clozeResult &&
-              renderAutoAdvanceActionBar({
-                kind: 'cloze',
-                isCorrect: Boolean(clozeResult.option?.isCorrect),
-                guessedFlagged: clozeResult.guessedFlagged,
-                autoAdvanceActive: clozeResult.autoAdvanceActive,
-                card: currentCard,
-              })}
-
-            {currentCard.kind === 'synonym' &&
-              synonymResult &&
-              renderAutoAdvanceActionBar({
-                kind: 'synonym',
-                isCorrect: Boolean(synonymResult.option?.isCorrect),
-                guessedFlagged: synonymResult.guessedFlagged,
-                autoAdvanceActive: synonymResult.autoAdvanceActive,
-                card: currentCard,
-              })}
-
-            {currentCard.kind === 'snap' &&
-              snapResult &&
-              renderAutoAdvanceActionBar({
-                kind: 'snap',
-                isCorrect: snapResult.isCorrect,
-                guessedFlagged: snapResult.guessedFlagged,
-                autoAdvanceActive: snapResult.autoAdvanceActive,
-                card: currentCard,
-              })}
-          </div>
+          <div className="shrink-0 pt-0.5">{bottomBar()}</div>
         </>
       )}
     </div>
+  );
+}
+
+function session_served(s: SessionState): number {
+  return s.served;
+}
+
+function renderWithTarget(sentence: string, target: string) {
+  const i = sentence.toLowerCase().indexOf(target.toLowerCase());
+  if (!target || i === -1) return <span>{sentence}</span>;
+  return (
+    <>
+      {sentence.slice(0, i)}
+      <Highlight text={sentence.slice(i, i + target.length)} />
+      {sentence.slice(i + target.length)}
+    </>
   );
 }

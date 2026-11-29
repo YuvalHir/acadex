@@ -1,27 +1,6 @@
-import type {
-  AcademicCardContent,
-  AcadexSettings,
-  CandidateCard,
-  MicroStory,
-  PlayMood,
-} from '../types';
-
-interface LLMEnrichmentItem {
-  id: string;
-  targetChunk: string;
-  l2Rephrase: string;
-  l1Translation: string;
-}
-
-interface GeneratedSentenceItem {
-  sentence: string;
-  targetChunk: string;
-  targetLemma: string;
-  l2Rephrase: string;
-  l1Translation: string;
-  distractors?: string[];
-  kind?: 'chunk' | 'synonym';
-}
+import { findTarget } from './wordEngine';
+import { normalizeTargetWord } from './adaptiveEngine';
+import type { AcadexSettings, CandidateCard, TrueMeaningPair } from '../types';
 
 function stripMarkdownFences(raw: string): string {
   const trimmed = raw.trim();
@@ -48,27 +27,122 @@ function parseJsonPayload(raw: string): unknown {
   }
 }
 
-function buildEnrichmentPrompt(candidates: CandidateCard[], targetL1: string): string {
-  const payload = candidates.map((c) => ({
-    id: c.id,
-    sentence: c.sentence,
-    hintTokens: c.detectedTokens,
-  }));
+/** One extracted item, exactly as the LLM must return it. */
+export interface LLMWordItem {
+  word: string;
+  difficulty: number;
+  sentences: string[];
+  plainMeaning: string;
+  trueMeaningPair: TrueMeaningPair;
+  hebrew: string;
+  /** Optional extra: everyday phrase for the Upgrade game. */
+  everyday?: string;
+}
 
-  return `You are an expert Second Language Acquisition (SLA) editor for advanced academic reading.
-Given these pre-filtered i+1 academic sentences, identify the single highest-utility academic word or multi-word lexical chunk in each sentence (avoiding rare proper nouns or formulas) and produce:
-1. "targetChunk": exact substring from the sentence (1 to 4 words, e.g. "tractable approximation", "yields", "accounts for", "alleviate bottlenecks").
-2. "l2Rephrase": clear, natural plain-English (B1/B2) contextual explanation of what the targetChunk means in this sentence. Keep the user thinking in English.
-3. "l1Translation": accurate, domain-aware ${targetL1} translation of targetChunk in this technical context.
+export const DEFAULT_LLM_MODEL_HINT = 'gemini-3.5-flash-lite';
 
-Return strictly a JSON array of objects with keys: "id", "targetChunk", "l2Rephrase", "l1Translation".
+export function buildWordExtractionPrompt(text: string, targetL1: string): string {
+  const excerpt = text.length > 14000 ? text.slice(0, 14000) : text;
+  return `You are an expert academic-English editor. From the TEXT below pick 15-20 high-utility ACADEMIC VERBS, COLLOCATIONS and CONNECTORS (single words or short chunks of up to 3 words) that a strong B2 learner should own. Skip proper nouns, formulas and very common words.
 
-Input sentences:
-${JSON.stringify(payload, null, 2)}`;
+For every item return one JSON object with exactly these keys:
+- "word": the target exactly as written in sentences[0] (lowercase).
+- "difficulty": integer 1-10 (5 = B1, 7 = B2/C1, 9 = C2).
+- "sentences": array of exactly 3 sentences, each containing "word" in the same written form. sentences[0] MUST be copied verbatim from the TEXT. sentences[1] and sentences[2] are NEW natural sentences you write, in different contexts.
+- "plainMeaning": plain-English meaning plus one everyday synonym (e.g. "to make something less severe; ease").
+- "trueMeaningPair": {"correct": a paraphrase of sentences[0] that keeps its logic, "flippedLogic": a paraphrase that sounds similar but reverses the logic}.
+- "hebrew": accurate ${targetL1 || 'Hebrew'} translation of "word".
+- "everyday": a plain everyday phrase that could replace "word" in sentences[0].
+
+Return strictly a JSON array. No markdown.
+
+TEXT:
+${excerpt}`;
+}
+
+function str(v: unknown): string {
+  return typeof v === 'string' ? v.trim() : '';
+}
+
+/** Validates the LLM response. Invalid items are dropped, never guessed. */
+export function parseWordItems(raw: unknown): LLMWordItem[] {
+  const list: unknown[] = Array.isArray(raw)
+    ? raw
+    : Array.isArray((raw as { items?: unknown[] })?.items)
+      ? (raw as { items: unknown[] }).items
+      : Array.isArray((raw as { words?: unknown[] })?.words)
+        ? (raw as { words: unknown[] }).words
+        : [];
+  const out: LLMWordItem[] = [];
+  const seen = new Set<string>();
+  for (const entry of list) {
+    const o = entry as Record<string, unknown> | null;
+    if (!o || typeof o !== 'object') continue;
+    const word = str(o.word).toLowerCase();
+    const sentences = Array.isArray(o.sentences) ? o.sentences.map(str).filter(Boolean) : [];
+    const plainMeaning = str(o.plainMeaning);
+    const pair = o.trueMeaningPair as Record<string, unknown> | undefined;
+    const correct = str(pair?.correct);
+    const flippedLogic = str(pair?.flippedLogic);
+    const diff = Number(o.difficulty);
+    if (!word || sentences.length < 3 || !plainMeaning || !correct || !flippedLogic) continue;
+    if (!Number.isFinite(diff)) continue;
+    // Every sentence must contain the word, or the games cannot mask it.
+    if (!sentences.slice(0, 3).every((s) => findTarget(s, word, true))) continue;
+    if (seen.has(word)) continue;
+    seen.add(word);
+    const everyday = str(o.everyday);
+    out.push({
+      word,
+      difficulty: Math.min(10, Math.max(1, Math.round(diff))),
+      sentences: sentences.slice(0, 3),
+      plainMeaning,
+      trueMeaningPair: { correct, flippedLogic },
+      hebrew: str(o.hebrew),
+      everyday: everyday && !/\s{2,}/.test(everyday) ? everyday : undefined,
+    });
+  }
+  return out;
+}
+
+export function wordItemsToCandidates(
+  items: LLMWordItem[],
+  sourceTag: string,
+  existingKeys: Set<string>,
+  knownWords: Set<string>
+): CandidateCard[] {
+  const stamp = Date.now().toString(36);
+  const out: CandidateCard[] = [];
+  items.forEach((item, idx) => {
+    const lemma = item.word.toLowerCase();
+    const key = normalizeTargetWord({ targetLemma: lemma, targetChunk: item.word });
+    if (existingKeys.has(key) || knownWords.has(lemma)) return;
+    const match = findTarget(item.sentences[0], item.word, true);
+    out.push({
+      id: `llm-${stamp}-${idx}`,
+      kind: 'chunk',
+      track: 'nawl',
+      sentence: item.sentences[0],
+      sentences: item.sentences,
+      targetChunk: match ? match.text : item.word,
+      targetLemma: lemma,
+      l2Rephrase: item.plainMeaning,
+      l1Translation: item.hebrew,
+      everyday: item.everyday,
+      trueMeaningPair: item.trueMeaningPair,
+      difficultyLevel: item.difficulty,
+      sourceTag,
+      isUserMaterial: true,
+      enriched: true,
+      score: 100,
+      detectedTokens: [lemma],
+    });
+  });
+  return out;
 }
 
 async function callGemini(prompt: string, settings: AcadexSettings): Promise<string> {
-  const model = settings.modelId.trim() || 'gemini-3.5-flash-lite';
+  const model = settings.modelId.trim() || DEFAULT_LLM_MODEL_HINT;
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
     model
   )}:generateContent`;
@@ -137,158 +211,22 @@ async function callOpenAICompatible(prompt: string, settings: AcadexSettings): P
   return text;
 }
 
-export async function enrichCandidatesWithLLM(
-  candidates: CandidateCard[],
-  settings: AcadexSettings
+/** LLM-first extraction: the model reads the text and returns finished word cards. */
+export async function extractWordsWithLLM(
+  text: string,
+  settings: AcadexSettings,
+  sourceTag: string,
+  existingKeys: Set<string>,
+  knownWords: Set<string>
 ): Promise<CandidateCard[]> {
-  if (!settings.apiKey.trim() || candidates.length === 0) {
-    return candidates;
-  }
-
-  const prompt = buildEnrichmentPrompt(candidates, settings.targetL1 || 'Hebrew');
-  const rawResponse =
-    settings.provider === 'gemini'
-      ? await callGemini(prompt, settings)
-      : await callOpenAICompatible(prompt, settings);
-
-  const parsed = parseJsonPayload(rawResponse);
-  const items: LLMEnrichmentItem[] = Array.isArray(parsed)
-    ? parsed
-    : Array.isArray((parsed as { items?: LLMEnrichmentItem[] })?.items)
-      ? (parsed as { items: LLMEnrichmentItem[] }).items
-      : Array.isArray((parsed as { cards?: LLMEnrichmentItem[] })?.cards)
-        ? (parsed as { cards: LLMEnrichmentItem[] }).cards
-        : [];
-
-  const byId = new Map(items.map((item) => [item.id, item]));
-
-  return candidates.map((cand) => {
-    const match = byId.get(cand.id);
-    if (!match || !match.targetChunk || !match.l2Rephrase) {
-      return cand;
-    }
-    return {
-      ...cand,
-      targetChunk: match.targetChunk.trim(),
-      l2Rephrase: match.l2Rephrase.trim(),
-      l1Translation: (match.l1Translation || cand.l1Translation).trim(),
-      enriched: true,
-    };
-  });
-}
-
-/**
- * Generates 10 fresh custom sentences tailored to userLevel and Mood when BYOK API key is configured.
- */
-export async function generateFreshSentencesWithLLM(params: {
-  userLevel: number;
-  mood: PlayMood;
-  knownWords: Set<string>;
-  settings: AcadexSettings;
-}): Promise<AcademicCardContent[]> {
-  const { userLevel, mood, knownWords, settings } = params;
-  if (!settings.apiKey.trim()) {
-    throw new Error('Configure a BYOK API key in Settings first.');
-  }
-
-  const skipSample = [...knownWords].slice(0, 40).join(', ');
-  const styleDesc =
-    mood === 'chill'
-      ? 'crisp, witty, 9-14 word everyday fluency sentences about travel, food, tech, habits, or psychology (NGSL Band 2-3 vocabulary)'
-      : 'sharp, readable 12-20 word academic/scientific sentences (NAWL / technical vocabulary across physics, biology, CS, economics)';
-
-  const prompt = `Generate 10 fresh English learning cards for an intermediate-to-advanced learner at difficulty level ${userLevel}/10.
-Style: ${styleDesc}.
-Avoid these already-known words as target words: [${skipSample}].
-
-Return strictly a JSON array of 10 objects, alternating "kind": "chunk" and "kind": "synonym":
-- "sentence": natural English sentence containing targetChunk verbatim
-- "targetChunk": 1-3 word target phrase from sentence
-- "targetLemma": lowercase base lemma
-- "l2Rephrase": concise plain-English meaning (4-10 words)
-- "l1Translation": accurate ${settings.targetL1 || 'Hebrew'} translation
-- "kind": "chunk" or "synonym"
-- "distractors": (required for "synonym") array of 2 plausible but incorrect plain-English short meanings`;
-
+  if (!settings.apiKey.trim()) throw new Error('No API key configured.');
+  const prompt = buildWordExtractionPrompt(text, settings.targetL1 || 'Hebrew');
   const raw =
     settings.provider === 'gemini'
       ? await callGemini(prompt, settings)
       : await callOpenAICompatible(prompt, settings);
-
-  const parsed = parseJsonPayload(raw);
-  const items: GeneratedSentenceItem[] = Array.isArray(parsed)
-    ? parsed
-    : Array.isArray((parsed as { cards?: GeneratedSentenceItem[] })?.cards)
-      ? (parsed as { cards: GeneratedSentenceItem[] }).cards
-      : [];
-
-  const stamp = Date.now().toString(36);
-  return items
-    .filter((i) => i && i.sentence && i.targetChunk && i.l2Rephrase)
-    .slice(0, 10)
-    .map((item, idx) => {
-      const isSynonym =
-        item.kind === 'synonym' && Array.isArray(item.distractors) && item.distractors.length >= 2;
-      return {
-        id: `ai-${stamp}-${idx}`,
-        kind: isSynonym ? 'synonym' : 'chunk',
-        track: mood === 'chill' ? 'ngsl' : 'nawl',
-        difficultyLevel: userLevel,
-        sourceTag: mood === 'chill' ? 'AI Fresh · Chill' : 'AI Fresh · Sharp',
-        sentence: item.sentence.trim(),
-        targetChunk: item.targetChunk.trim(),
-        targetLemma: (item.targetLemma || item.targetChunk).toLowerCase().trim(),
-        l2Rephrase: item.l2Rephrase.trim(),
-        l1Translation: (item.l1Translation || '').trim(),
-        synonymOptions: isSynonym
-          ? [
-              { text: item.l2Rephrase.trim(), isCorrect: true },
-              { text: item.distractors![0].trim(), isCorrect: false },
-              { text: item.distractors![1].trim(), isCorrect: false },
-            ].sort(() => (idx % 2 === 0 ? 1 : -1))
-          : undefined,
-      };
-    });
-}
-
-/**
- * Optionally generates a custom 3-sentence micro-story weaving in words the user
- * just practiced during their 10-card Sprint.
- */
-export async function generateSprintStoryWithLLM(params: {
-  practicedWords: string[];
-  userLevel: number;
-  settings: AcadexSettings;
-}): Promise<MicroStory | null> {
-  const { practicedWords, userLevel, settings } = params;
-  if (!settings.apiKey.trim() || practicedWords.length === 0) return null;
-
-  const words = [...new Set(practicedWords)].slice(0, 3);
-  const prompt = `Write a cohesive, engaging 3-sentence micro-story (total ~45-60 words) at difficulty level ${userLevel}/10 that naturally uses ALL of these English words verbatim: ${words.join(', ')}.
-Return strictly valid JSON: {"title": "2-3 word title", "sentences": ["Sentence 1.", "Sentence 2.", "Sentence 3."]}`;
-
-  const raw =
-    settings.provider === 'gemini'
-      ? await callGemini(prompt, settings)
-      : await callOpenAICompatible(prompt, settings);
-
-  const parsed = parseJsonPayload(raw) as { title?: string; sentences?: string[] };
-  if (!parsed || !Array.isArray(parsed.sentences) || parsed.sentences.length < 3) {
-    return null;
-  }
-
-  return {
-    id: `ai-story-${Date.now().toString(36)}`,
-    title: (parsed.title || 'Sprint Story').trim(),
-    targetWords: words,
-    minLevel: Math.max(1, userLevel - 1),
-    maxLevel: Math.min(10, userLevel + 1),
-    sentences: [
-      String(parsed.sentences[0]).trim(),
-      String(parsed.sentences[1]).trim(),
-      String(parsed.sentences[2]).trim(),
-    ],
-  };
+  const items = parseWordItems(parseJsonPayload(raw));
+  return wordItemsToCandidates(items, sourceTag, existingKeys, knownWords);
 }
 
 export async function testLLMConnection(

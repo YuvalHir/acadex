@@ -88,3 +88,34 @@ describe('backup round trip', () => {
     expect(parsed.knownWords.has('x')).toBe(true);
   });
 });
+
+describe('Phase 7 storage migration', () => {
+  it('backs up raw cards once, migrates, sets the schema marker, keeps FSRS, and is stable on reload', () => {
+    const m = stubStorage();
+    const mk = (id: string, sentence: string) => {
+      const c = initAcadexCard({
+        id,
+        kind: 'chunk',
+        sentence,
+        targetChunk: 'mitigate',
+        targetLemma: 'mitigate',
+        l2Rephrase: 'x',
+        l1Translation: 'y',
+        difficultyLevel: 6,
+      });
+      return { ...c, fsrs: { ...c.fsrs, reps: id === 'b' ? 4 : 1 } };
+    };
+    saveCards([mk('a', 'We mitigate risk here.'), mk('b', 'Filters mitigate the noise.')]);
+    m.delete(STORAGE_KEYS.SCHEMA);
+    const raw = m.get(STORAGE_KEYS.CARDS)!;
+    const first = loadCards();
+    expect(first).toHaveLength(1);
+    expect(first[0].fsrs.reps).toBe(4);
+    expect(m.get(STORAGE_KEYS.CARDS_BACKUP)).toBe(raw);
+    expect(m.get(STORAGE_KEYS.SCHEMA)).toBe('3');
+    const second = loadCards();
+    expect(second).toHaveLength(1);
+    expect(m.get(STORAGE_KEYS.CARDS_BACKUP)).toBe(raw);
+    expect(buildExportPayload(second, new Set(), loadSettings()).version).toBe(3);
+  });
+});
