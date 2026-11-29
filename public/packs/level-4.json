@@ -1405,16 +1405,43 @@
     "l1Hebrew": "כבל"
   },
   {
-    "lemma": "sensitive",
-    "level": 4,
-    "chillSentence": "She has very sensitive skin and sunburns easily at the beach.",
-    "sharpSentence": "The laboratory equipment is extremely sensitive to minor temperature fluctuations.",
-    "l2Rephrase": "Easily damaged or emotionally reactive.",
-    "synonymDistractors": [
-      "dull surface",
-      "thick skin"
+    "word": "sensitive",
+    "difficulty": 4,
+    "sentences": [
+      "Babies have sensitive skin.",
+      "He is sensitive about his height.",
+      "The microphone is very sensitive."
     ],
-    "l1Hebrew": "רגיש"
+    "plainMeaning": "quickly or strongly affected by something",
+    "everyday": "delicate",
+    "everydays": [
+      "delicate",
+      "touchy",
+      "responsive"
+    ],
+    "trueMeaningPair": {
+      "correct": "Babies have delicate skin.",
+      "flippedLogic": "Babies have tough skin."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Babies have delicate skin.",
+        "flippedLogic": "Babies have tough skin."
+      },
+      {
+        "correct": "He is touchy about his height.",
+        "flippedLogic": "He does not mind about his height."
+      },
+      {
+        "correct": "The microphone is very responsive.",
+        "flippedLogic": "The microphone barely picks up any sound."
+      }
+    ],
+    "decoys": [
+      "hard",
+      "bored"
+    ],
+    "hebrew": "רגיש"
   },
   {
     "word": "nervous",
@@ -1548,16 +1575,43 @@
     "hebrew": "לחסל / להסיר"
   },
   {
-    "lemma": "tight",
-    "level": 4,
-    "chillSentence": "My new jeans are a bit too tight around the waist.",
-    "sharpSentence": "The airtight seal ensures a tight barrier against moisture and atmospheric gases.",
-    "l2Rephrase": "Firmly fixed or fitting very closely.",
-    "synonymDistractors": [
-      "loose fit",
-      "wide open"
+    "word": "tight",
+    "difficulty": 4,
+    "sentences": [
+      "Make sure the lid is tight.",
+      "These shoes are too tight.",
+      "He kept a tight grip on the rope."
     ],
-    "l1Hebrew": "הָדוּק / צָפוּף"
+    "plainMeaning": "fitting closely or held firmly",
+    "everyday": "snug",
+    "everydays": [
+      "screwed on firmly",
+      "small",
+      "firm"
+    ],
+    "trueMeaningPair": {
+      "correct": "Make sure the lid is screwed on firmly.",
+      "flippedLogic": "Make sure the lid is loose."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Make sure the lid is screwed on firmly.",
+        "flippedLogic": "Make sure the lid is loose."
+      },
+      {
+        "correct": "These shoes are too small.",
+        "flippedLogic": "These shoes are too roomy."
+      },
+      {
+        "correct": "He kept a firm grip on the rope.",
+        "flippedLogic": "He kept a weak grip on the rope."
+      }
+    ],
+    "decoys": [
+      "loose",
+      "broken"
+    ],
+    "hebrew": "צמוד"
   },
   {
     "lemma": "wet",
@@ -1688,16 +1742,43 @@
     "l1Hebrew": "ענן"
   },
   {
-    "lemma": "persuade",
-    "level": 4,
-    "chillSentence": "She tried to persuade her friends to order pizza tonight.",
-    "sharpSentence": "Advertisers use psychological techniques to persuade consumers into buying unnecessary products.",
-    "l2Rephrase": "convince someone to do something",
-    "synonymDistractors": [
-      "force someone",
-      "ignore completely"
+    "word": "persuade",
+    "difficulty": 4,
+    "sentences": [
+      "I could not persuade him to come with us.",
+      "Ads try to persuade people to buy things.",
+      "She tried to persuade her boss to wait."
     ],
-    "l1Hebrew": "לשכנע"
+    "plainMeaning": "to get someone to agree to do something",
+    "everyday": "convince",
+    "everydays": [
+      "convince",
+      "convince",
+      "convince"
+    ],
+    "trueMeaningPair": {
+      "correct": "I could not convince him to come with us.",
+      "flippedLogic": "I could not stop him from coming with us."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I could not convince him to come with us.",
+        "flippedLogic": "I could not stop him from coming with us."
+      },
+      {
+        "correct": "Ads try to convince people to buy things.",
+        "flippedLogic": "Ads try to stop people from buying things."
+      },
+      {
+        "correct": "She tried to convince her boss to wait.",
+        "flippedLogic": "She tried to forbid her boss to wait."
+      }
+    ],
+    "decoys": [
+      "force",
+      "warn"
+    ],
+    "hebrew": "לשכנע"
   },
   {
     "word": "inspire",
@@ -2004,16 +2085,43 @@
     "l1Hebrew": "תומך"
   },
   {
-    "lemma": "convert",
-    "level": 4,
-    "chillSentence": "They plan to convert the old barn into a house.",
-    "sharpSentence": "Engineers must convert solar energy into usable electrical power efficiently.",
-    "l2Rephrase": "To change into another form",
-    "synonymDistractors": [
-      "Keep identical",
-      "Destroy completely"
+    "word": "convert",
+    "difficulty": 4,
+    "sentences": [
+      "You can convert the file to a PDF.",
+      "Plants convert sunlight into energy.",
+      "They plan to convert the barn into a house."
     ],
-    "l1Hebrew": "להמיר"
+    "plainMeaning": "to change something from one form to another",
+    "everyday": "change",
+    "everydays": [
+      "change",
+      "turn",
+      "turn"
+    ],
+    "trueMeaningPair": {
+      "correct": "You can change the file to a PDF.",
+      "flippedLogic": "You can keep the file as it is."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "You can change the file to a PDF.",
+        "flippedLogic": "You can keep the file as it is."
+      },
+      {
+        "correct": "Plants turn sunlight into energy.",
+        "flippedLogic": "Plants waste sunlight."
+      },
+      {
+        "correct": "They plan to turn the barn into a house.",
+        "flippedLogic": "They plan to leave the barn as a barn."
+      }
+    ],
+    "decoys": [
+      "copy",
+      "store"
+    ],
+    "hebrew": "להמיר"
   },
   {
     "word": "steady",
@@ -2414,16 +2522,43 @@
     "l1Hebrew": "לשלב"
   },
   {
-    "lemma": "pour",
-    "level": 4,
-    "chillSentence": "Please pour some cold water into this empty glass cup.",
-    "sharpSentence": "Sensors detect when coolant begins to pour steadily through the damaged reactor pipe.",
-    "l2Rephrase": "to make liquid flow from a container",
-    "synonymDistractors": [
-      "to freeze solid",
-      "to block tightly"
+    "word": "pour",
+    "difficulty": 4,
+    "sentences": [
+      "Please pour the milk into the glass.",
+      "Heavy rain began to pour.",
+      "Let me pour you some tea."
     ],
-    "l1Hebrew": "למזוג"
+    "plainMeaning": "to make liquid flow out of a container",
+    "everyday": "let flow",
+    "everydays": [
+      "let the milk flow",
+      "fall",
+      "serve"
+    ],
+    "trueMeaningPair": {
+      "correct": "Please let the milk flow the milk into the glass.",
+      "flippedLogic": "Please keep the milk in the bottle."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Please let the milk flow the milk into the glass.",
+        "flippedLogic": "Please keep the milk in the bottle."
+      },
+      {
+        "correct": "Heavy rain began to fall.",
+        "flippedLogic": "Heavy rain began to ease."
+      },
+      {
+        "correct": "Let me serve you some tea.",
+        "flippedLogic": "Let me take your tea away."
+      }
+    ],
+    "decoys": [
+      "drink",
+      "freeze"
+    ],
+    "hebrew": "לצקת"
   },
   {
     "word": "sweep",
@@ -2980,16 +3115,43 @@
     "l1Hebrew": "עוגה"
   },
   {
-    "lemma": "transform",
-    "level": 4,
-    "chillSentence": "A fresh coat of yellow paint can transform this dark room.",
-    "sharpSentence": "Scientists use specialized enzymes to transform raw plant material into usable biofuels efficiently.",
-    "l2Rephrase": "to change completely in form or appearance",
-    "synonymDistractors": [
-      "to destroy completely",
-      "to measure precisely"
+    "word": "transform",
+    "difficulty": 4,
+    "sentences": [
+      "Smartphones transform the way we shop.",
+      "The new park will transform the old district.",
+      "Heat can transform ice into water."
     ],
-    "l1Hebrew": "להפוך, לשנות צורה"
+    "plainMeaning": "to change something completely",
+    "everyday": "change",
+    "everydays": [
+      "completely change",
+      "completely change",
+      "turn"
+    ],
+    "trueMeaningPair": {
+      "correct": "Smartphones completely change the way we shop.",
+      "flippedLogic": "Smartphones leave the way we shop exactly as it was."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Smartphones completely change the way we shop.",
+        "flippedLogic": "Smartphones leave the way we shop exactly as it was."
+      },
+      {
+        "correct": "The new park will completely change the old district.",
+        "flippedLogic": "The new park will leave the old district untouched."
+      },
+      {
+        "correct": "Heat can turn ice into water.",
+        "flippedLogic": "Heat can keep ice as ice."
+      }
+    ],
+    "decoys": [
+      "repeat",
+      "damage"
+    ],
+    "hebrew": "לשנות מהיסוד"
   },
   {
     "lemma": "wound",
@@ -3113,17 +3275,43 @@
     "l1Hebrew": "מלכודת"
   },
   {
-    "lemma": "loose",
-    "level": 4,
-    "allowed_level": 4,
-    "chillSentence": "My favorite blue jeans feel a little too loose today.",
-    "sharpSentence": "The mechanical bolt became loose due to continuous vibration from the heavy engine.",
-    "l2Rephrase": "Not tightly fixed in place.",
-    "synonymDistractors": [
-      "very strict",
-      "completely hidden"
+    "word": "loose",
+    "difficulty": 4,
+    "sentences": [
+      "One of the screws came loose.",
+      "She wore a loose shirt in the heat.",
+      "The dog got loose from its lead."
     ],
-    "l1Hebrew": "רפוי"
+    "plainMeaning": "not tight or firmly fixed",
+    "everyday": "slack",
+    "everydays": [
+      "undone",
+      "baggy",
+      "free"
+    ],
+    "trueMeaningPair": {
+      "correct": "One of the screws came undone.",
+      "flippedLogic": "One of the screws was fastened firmly."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "One of the screws came undone.",
+        "flippedLogic": "One of the screws was fastened firmly."
+      },
+      {
+        "correct": "She wore a baggy shirt in the heat.",
+        "flippedLogic": "She wore a skin-tight shirt in the heat."
+      },
+      {
+        "correct": "The dog got free from its lead.",
+        "flippedLogic": "The dog stayed tied to its lead."
+      }
+    ],
+    "decoys": [
+      "tight",
+      "heavy"
+    ],
+    "hebrew": "רופף"
   },
   {
     "lemma": "extension",
@@ -3627,16 +3815,43 @@
     "l1Hebrew": "טנדר / מסחרית"
   },
   {
-    "lemma": "confident",
-    "level": 4,
-    "chillSentence": "She felt very confident about passing her driving test this afternoon.",
-    "sharpSentence": "Psychological studies indicate that highly confident individuals tend to perform better under extreme pressure.",
-    "l2Rephrase": "sure of your own abilities",
-    "synonymDistractors": [
-      "feeling nervous",
-      "easily confused"
+    "word": "confident",
+    "difficulty": 4,
+    "sentences": [
+      "She felt confident before the exam.",
+      "He gave a confident speech.",
+      "I am confident that we will win."
     ],
-    "l1Hebrew": "בטוח בעצמו"
+    "plainMeaning": "feeling sure about your own ability",
+    "everyday": "sure",
+    "everydays": [
+      "sure of herself",
+      "self-assured",
+      "sure"
+    ],
+    "trueMeaningPair": {
+      "correct": "She felt sure of herself before the exam.",
+      "flippedLogic": "She felt anxious before the exam."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She felt sure of herself before the exam.",
+        "flippedLogic": "She felt anxious before the exam."
+      },
+      {
+        "correct": "He gave a self-assured speech.",
+        "flippedLogic": "He gave a nervous speech."
+      },
+      {
+        "correct": "I am sure that we will win.",
+        "flippedLogic": "I doubt that we will win."
+      }
+    ],
+    "decoys": [
+      "shy",
+      "proud"
+    ],
+    "hebrew": "בטוח"
   },
   {
     "lemma": "planet",
@@ -4234,16 +4449,43 @@
     "l1Hebrew": "יְעִילוּת"
   },
   {
-    "lemma": "dirty",
-    "level": 4,
-    "chillSentence": "My white sneakers got really dirty during the morning hike.",
-    "sharpSentence": "The laboratory sample was contaminated by dirty glassware left unsterilized in the sink.",
-    "l2Rephrase": "not clean or full of dirt",
-    "synonymDistractors": [
-      "bright color",
-      "empty space"
+    "word": "dirty",
+    "difficulty": 4,
+    "sentences": [
+      "Wash your dirty hands.",
+      "The kitchen was dirty and smelly.",
+      "He wore dirty boots in the house."
     ],
-    "l1Hebrew": "מְלוּכְלָךְ"
+    "plainMeaning": "covered with dirt",
+    "everyday": "filthy",
+    "everydays": [
+      "grubby",
+      "filthy",
+      "muddy"
+    ],
+    "trueMeaningPair": {
+      "correct": "Wash your grubby hands.",
+      "flippedLogic": "Wash your clean hands."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Wash your grubby hands.",
+        "flippedLogic": "Wash your clean hands."
+      },
+      {
+        "correct": "The kitchen was filthy and smelly.",
+        "flippedLogic": "The kitchen was spotless and fresh."
+      },
+      {
+        "correct": "He wore muddy boots in the house.",
+        "flippedLogic": "He wore clean boots in the house."
+      }
+    ],
+    "decoys": [
+      "wet",
+      "old"
+    ],
+    "hebrew": "מלוכלך"
   },
   {
     "lemma": "statistic",
@@ -4369,16 +4611,43 @@
     "l1Hebrew": "עִוֵּר"
   },
   {
-    "lemma": "pure",
-    "level": 4,
-    "chillSentence": "She wore a simple dress made of pure white cotton.",
-    "sharpSentence": "The chemical analysis confirmed the extracted compound was of extremely high pure quality.",
-    "l2Rephrase": "not mixed with anything else",
-    "synonymDistractors": [
-      "partially mixed",
-      "synthetic material"
+    "word": "pure",
+    "difficulty": 4,
+    "sentences": [
+      "The ring is made of pure gold.",
+      "They drink pure water from the spring.",
+      "It was pure luck that we met."
     ],
-    "l1Hebrew": "טהור"
+    "plainMeaning": "not mixed with anything else",
+    "everyday": "clean",
+    "everydays": [
+      "solid",
+      "clean",
+      "just"
+    ],
+    "trueMeaningPair": {
+      "correct": "The ring is made of solid gold.",
+      "flippedLogic": "The ring is made of mixed metal."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The ring is made of solid gold.",
+        "flippedLogic": "The ring is made of mixed metal."
+      },
+      {
+        "correct": "They drink clean water from the spring.",
+        "flippedLogic": "They drink dirty water from the pond."
+      },
+      {
+        "correct": "It was just luck that we met.",
+        "flippedLogic": "It was careful planning that made us meet."
+      }
+    ],
+    "decoys": [
+      "fresh",
+      "cold"
+    ],
+    "hebrew": "טהור"
   },
   {
     "lemma": "ally",
@@ -4405,16 +4674,43 @@
     "l1Hebrew": "כמות"
   },
   {
-    "lemma": "bend",
-    "level": 4,
-    "chillSentence": "Be careful not to bend the metal spoon too far.",
-    "sharpSentence": "Engineers tested how much stress the steel beam could take before it began to bend.",
-    "l2Rephrase": "curve without breaking",
-    "synonymDistractors": [
-      "snap completely",
-      "stretch longer"
+    "word": "bend",
+    "difficulty": 4,
+    "sentences": [
+      "Steel can bend without breaking.",
+      "You must bend your knees when you lift.",
+      "The road will bend to the left."
     ],
-    "l1Hebrew": "כופף"
+    "plainMeaning": "to make something curved instead of straight",
+    "everyday": "curve",
+    "everydays": [
+      "curve",
+      "flex",
+      "curve"
+    ],
+    "trueMeaningPair": {
+      "correct": "Steel can curve without breaking.",
+      "flippedLogic": "Steel can stay stiff without bending."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Steel can curve without breaking.",
+        "flippedLogic": "Steel can stay stiff without bending."
+      },
+      {
+        "correct": "You must flex your knees when you lift.",
+        "flippedLogic": "You must keep your knees stiff when you lift."
+      },
+      {
+        "correct": "The road will curve to the left.",
+        "flippedLogic": "The road will run straight ahead."
+      }
+    ],
+    "decoys": [
+      "break",
+      "straighten"
+    ],
+    "hebrew": "לכופף"
   },
   {
     "word": "mature",
@@ -4536,16 +4832,43 @@
     "hebrew": "להפריע"
   },
   {
-    "lemma": "sustain",
-    "level": 4,
-    "chillSentence": "Plants need water and sunlight to sustain their green leaves.",
-    "sharpSentence": "Solar panels provide enough renewable energy to sustain the laboratory's daily operations.",
-    "l2Rephrase": "keep going or support",
-    "synonymDistractors": [
-      "suddenly collapse",
-      "gradually decrease"
+    "word": "sustain",
+    "difficulty": 4,
+    "sentences": [
+      "Farms need rain to sustain the crops.",
+      "It is hard to sustain this pace for long.",
+      "The team could not sustain its early lead."
     ],
-    "l1Hebrew": "קיים"
+    "plainMeaning": "to keep something going over a long time",
+    "everyday": "keep up",
+    "everydays": [
+      "support",
+      "keep up",
+      "hold on to"
+    ],
+    "trueMeaningPair": {
+      "correct": "Farms need rain to support the crops.",
+      "flippedLogic": "Farms need drought to ruin the crops."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Farms need rain to support the crops.",
+        "flippedLogic": "Farms need drought to ruin the crops."
+      },
+      {
+        "correct": "It is hard to keep up this pace for long.",
+        "flippedLogic": "It is easy to stop this pace at once."
+      },
+      {
+        "correct": "The team could not hold on to its early lead.",
+        "flippedLogic": "The team easily kept its early lead."
+      }
+    ],
+    "decoys": [
+      "end",
+      "begin"
+    ],
+    "hebrew": "לקיים"
   },
   {
     "lemma": "flood",
@@ -4890,16 +5213,43 @@
     "l1Hebrew": "לפגוע / לבקר"
   },
   {
-    "lemma": "tap",
-    "level": 4,
-    "chillSentence": "Please turn off the kitchen tap when you brush teeth.",
-    "sharpSentence": "Sensors in the touchscreen detect a light tap to execute commands.",
-    "l2Rephrase": "hit gently or water valve",
-    "synonymDistractors": [
-      "heavy kick",
-      "loud shout"
+    "word": "tap",
+    "difficulty": 4,
+    "sentences": [
+      "Please tap the screen twice.",
+      "She began to tap on the window.",
+      "He would tap the table when he was bored."
     ],
-    "l1Hebrew": "ברז / טפיחה"
+    "plainMeaning": "to hit something gently",
+    "everyday": "knock",
+    "everydays": [
+      "touch",
+      "knock",
+      "drum on"
+    ],
+    "trueMeaningPair": {
+      "correct": "Please touch the screen twice.",
+      "flippedLogic": "Please leave the screen alone."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Please touch the screen twice.",
+        "flippedLogic": "Please leave the screen alone."
+      },
+      {
+        "correct": "She began to knock on the window.",
+        "flippedLogic": "She began to smash the window."
+      },
+      {
+        "correct": "He would drum on the table when he was bored.",
+        "flippedLogic": "He would sleep at the table when he was bored."
+      }
+    ],
+    "decoys": [
+      "smash",
+      "rub"
+    ],
+    "hebrew": "להקיש"
   },
   {
     "lemma": "philosophy",
@@ -5006,16 +5356,43 @@
     "l1Hebrew": "אישור"
   },
   {
-    "lemma": "grab",
-    "level": 4,
-    "chillSentence": "Let us grab some coffee before the meeting starts soon.",
-    "sharpSentence": "The robotic arm is programmed to grab the delicate glass specimen.",
-    "l2Rephrase": "take hold of something quickly",
-    "synonymDistractors": [
-      "push away",
-      "drop down"
+    "word": "grab",
+    "difficulty": 4,
+    "sentences": [
+      "He tried to grab my bag.",
+      "I will grab a coffee on the way.",
+      "Quick, grab the rope!"
     ],
-    "l1Hebrew": "לחטוף / לתפוס"
+    "plainMeaning": "to take hold of something quickly",
+    "everyday": "snatch",
+    "everydays": [
+      "snatch",
+      "get",
+      "take hold of"
+    ],
+    "trueMeaningPair": {
+      "correct": "He tried to snatch my bag.",
+      "flippedLogic": "He tried to hand me my bag."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He tried to snatch my bag.",
+        "flippedLogic": "He tried to hand me my bag."
+      },
+      {
+        "correct": "I will get a coffee on the way.",
+        "flippedLogic": "I will skip coffee on the way."
+      },
+      {
+        "correct": "Quick, take hold of the rope!",
+        "flippedLogic": "Quick, let go of the rope!"
+      }
+    ],
+    "decoys": [
+      "drop",
+      "offer"
+    ],
+    "hebrew": "לתפוס"
   },
   {
     "lemma": "entitle",
@@ -5314,16 +5691,43 @@
     "hebrew": "לאפיין"
   },
   {
-    "lemma": "specify",
-    "level": 4,
-    "chillSentence": "Please specify the exact time you want to meet us.",
-    "sharpSentence": "The engineering guidelines specify the maximum load capacity for the bridge structure.",
-    "l2Rephrase": "state a detail very clearly",
-    "synonymDistractors": [
-      "guess roughly",
-      "ignore completely"
+    "word": "specify",
+    "difficulty": 4,
+    "sentences": [
+      "Please specify your size when you order.",
+      "The contract does not specify a date.",
+      "Can you specify what went wrong?"
     ],
-    "l1Hebrew": "פירט"
+    "plainMeaning": "to state something clearly and exactly",
+    "everyday": "name",
+    "everydays": [
+      "state",
+      "name",
+      "say exactly"
+    ],
+    "trueMeaningPair": {
+      "correct": "Please state your size when you order.",
+      "flippedLogic": "Please leave out your size when you order."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Please state your size when you order.",
+        "flippedLogic": "Please leave out your size when you order."
+      },
+      {
+        "correct": "The contract does not name a date.",
+        "flippedLogic": "The contract names a date."
+      },
+      {
+        "correct": "Can you say exactly what went wrong?",
+        "flippedLogic": "Can you stay vague about what went wrong?"
+      }
+    ],
+    "decoys": [
+      "guess",
+      "hide"
+    ],
+    "hebrew": "לציין"
   },
   {
     "word": "exact",

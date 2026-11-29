@@ -1,0 +1,512 @@
+[
+ {
+  "word": "pour",
+  "sentences": [
+   "Please pour the milk into the glass.",
+   "Heavy rain began to pour.",
+   "Let me pour you some tea."
+  ],
+  "plainMeaning": "to make liquid flow out of a container",
+  "everyday": "let flow",
+  "everydays": [
+   "let the milk flow",
+   "fall",
+   "serve"
+  ],
+  "hebrew": "לצקת",
+  "decoys": [
+   "drink",
+   "freeze"
+  ],
+  "pairs": [
+   [
+    "Please let the milk flow the milk into the glass.",
+    "Please keep the milk in the bottle."
+   ],
+   [
+    "Heavy rain began to fall.",
+    "Heavy rain began to ease."
+   ],
+   [
+    "Let me serve you some tea.",
+    "Let me take your tea away."
+   ]
+  ]
+ },
+ {
+  "word": "tap",
+  "sentences": [
+   "Please tap the screen twice.",
+   "She began to tap on the window.",
+   "He would tap the table when he was bored."
+  ],
+  "plainMeaning": "to hit something gently",
+  "everyday": "knock",
+  "everydays": [
+   "touch",
+   "knock",
+   "drum on"
+  ],
+  "hebrew": "להקיש",
+  "decoys": [
+   "smash",
+   "rub"
+  ],
+  "pairs": [
+   [
+    "Please touch the screen twice.",
+    "Please leave the screen alone."
+   ],
+   [
+    "She began to knock on the window.",
+    "She began to smash the window."
+   ],
+   [
+    "He would drum on the table when he was bored.",
+    "He would sleep at the table when he was bored."
+   ]
+  ]
+ },
+ {
+  "word": "sustain",
+  "sentences": [
+   "Farms need rain to sustain the crops.",
+   "It is hard to sustain this pace for long.",
+   "The team could not sustain its early lead."
+  ],
+  "plainMeaning": "to keep something going over a long time",
+  "everyday": "keep up",
+  "everydays": [
+   "support",
+   "keep up",
+   "hold on to"
+  ],
+  "hebrew": "לקיים",
+  "decoys": [
+   "end",
+   "begin"
+  ],
+  "pairs": [
+   [
+    "Farms need rain to support the crops.",
+    "Farms need drought to ruin the crops."
+   ],
+   [
+    "It is hard to keep up this pace for long.",
+    "It is easy to stop this pace at once."
+   ],
+   [
+    "The team could not hold on to its early lead.",
+    "The team easily kept its early lead."
+   ]
+  ]
+ },
+ {
+  "word": "specify",
+  "sentences": [
+   "Please specify your size when you order.",
+   "The contract does not specify a date.",
+   "Can you specify what went wrong?"
+  ],
+  "plainMeaning": "to state something clearly and exactly",
+  "everyday": "name",
+  "everydays": [
+   "state",
+   "name",
+   "say exactly"
+  ],
+  "hebrew": "לציין",
+  "decoys": [
+   "guess",
+   "hide"
+  ],
+  "pairs": [
+   [
+    "Please state your size when you order.",
+    "Please leave out your size when you order."
+   ],
+   [
+    "The contract does not name a date.",
+    "The contract names a date."
+   ],
+   [
+    "Can you say exactly what went wrong?",
+    "Can you stay vague about what went wrong?"
+   ]
+  ]
+ },
+ {
+  "word": "convert",
+  "sentences": [
+   "You can convert the file to a PDF.",
+   "Plants convert sunlight into energy.",
+   "They plan to convert the barn into a house."
+  ],
+  "plainMeaning": "to change something from one form to another",
+  "everyday": "change",
+  "everydays": [
+   "change",
+   "turn",
+   "turn"
+  ],
+  "hebrew": "להמיר",
+  "decoys": [
+   "copy",
+   "store"
+  ],
+  "pairs": [
+   [
+    "You can change the file to a PDF.",
+    "You can keep the file as it is."
+   ],
+   [
+    "Plants turn sunlight into energy.",
+    "Plants waste sunlight."
+   ],
+   [
+    "They plan to turn the barn into a house.",
+    "They plan to leave the barn as a barn."
+   ]
+  ]
+ },
+ {
+  "word": "bend",
+  "sentences": [
+   "Steel can bend without breaking.",
+   "You must bend your knees when you lift.",
+   "The road will bend to the left."
+  ],
+  "plainMeaning": "to make something curved instead of straight",
+  "everyday": "curve",
+  "everydays": [
+   "curve",
+   "flex",
+   "curve"
+  ],
+  "hebrew": "לכופף",
+  "decoys": [
+   "break",
+   "straighten"
+  ],
+  "pairs": [
+   [
+    "Steel can curve without breaking.",
+    "Steel can stay stiff without bending."
+   ],
+   [
+    "You must flex your knees when you lift.",
+    "You must keep your knees stiff when you lift."
+   ],
+   [
+    "The road will curve to the left.",
+    "The road will run straight ahead."
+   ]
+  ]
+ },
+ {
+  "word": "grab",
+  "sentences": [
+   "He tried to grab my bag.",
+   "I will grab a coffee on the way.",
+   "Quick, grab the rope!"
+  ],
+  "plainMeaning": "to take hold of something quickly",
+  "everyday": "snatch",
+  "everydays": [
+   "snatch",
+   "get",
+   "take hold of"
+  ],
+  "hebrew": "לתפוס",
+  "decoys": [
+   "drop",
+   "offer"
+  ],
+  "pairs": [
+   [
+    "He tried to snatch my bag.",
+    "He tried to hand me my bag."
+   ],
+   [
+    "I will get a coffee on the way.",
+    "I will skip coffee on the way."
+   ],
+   [
+    "Quick, take hold of the rope!",
+    "Quick, let go of the rope!"
+   ]
+  ]
+ },
+ {
+  "word": "transform",
+  "sentences": [
+   "Smartphones transform the way we shop.",
+   "The new park will transform the old district.",
+   "Heat can transform ice into water."
+  ],
+  "plainMeaning": "to change something completely",
+  "everyday": "change",
+  "everydays": [
+   "completely change",
+   "completely change",
+   "turn"
+  ],
+  "hebrew": "לשנות מהיסוד",
+  "decoys": [
+   "repeat",
+   "damage"
+  ],
+  "pairs": [
+   [
+    "Smartphones completely change the way we shop.",
+    "Smartphones leave the way we shop exactly as it was."
+   ],
+   [
+    "The new park will completely change the old district.",
+    "The new park will leave the old district untouched."
+   ],
+   [
+    "Heat can turn ice into water.",
+    "Heat can keep ice as ice."
+   ]
+  ]
+ },
+ {
+  "word": "persuade",
+  "sentences": [
+   "I could not persuade him to come with us.",
+   "Ads try to persuade people to buy things.",
+   "She tried to persuade her boss to wait."
+  ],
+  "plainMeaning": "to get someone to agree to do something",
+  "everyday": "convince",
+  "everydays": [
+   "convince",
+   "convince",
+   "convince"
+  ],
+  "hebrew": "לשכנע",
+  "decoys": [
+   "force",
+   "warn"
+  ],
+  "pairs": [
+   [
+    "I could not convince him to come with us.",
+    "I could not stop him from coming with us."
+   ],
+   [
+    "Ads try to convince people to buy things.",
+    "Ads try to stop people from buying things."
+   ],
+   [
+    "She tried to convince her boss to wait.",
+    "She tried to forbid her boss to wait."
+   ]
+  ]
+ },
+ {
+  "word": "tight",
+  "sentences": [
+   "Make sure the lid is tight.",
+   "These shoes are too tight.",
+   "He kept a tight grip on the rope."
+  ],
+  "plainMeaning": "fitting closely or held firmly",
+  "everyday": "snug",
+  "everydays": [
+   "screwed on firmly",
+   "small",
+   "firm"
+  ],
+  "hebrew": "צמוד",
+  "decoys": [
+   "loose",
+   "broken"
+  ],
+  "pairs": [
+   [
+    "Make sure the lid is screwed on firmly.",
+    "Make sure the lid is loose."
+   ],
+   [
+    "These shoes are too small.",
+    "These shoes are too roomy."
+   ],
+   [
+    "He kept a firm grip on the rope.",
+    "He kept a weak grip on the rope."
+   ]
+  ]
+ },
+ {
+  "word": "loose",
+  "sentences": [
+   "One of the screws came loose.",
+   "She wore a loose shirt in the heat.",
+   "The dog got loose from its lead."
+  ],
+  "plainMeaning": "not tight or firmly fixed",
+  "everyday": "slack",
+  "everydays": [
+   "undone",
+   "baggy",
+   "free"
+  ],
+  "hebrew": "רופף",
+  "decoys": [
+   "tight",
+   "heavy"
+  ],
+  "pairs": [
+   [
+    "One of the screws came undone.",
+    "One of the screws was fastened firmly."
+   ],
+   [
+    "She wore a baggy shirt in the heat.",
+    "She wore a skin-tight shirt in the heat."
+   ],
+   [
+    "The dog got free from its lead.",
+    "The dog stayed tied to its lead."
+   ]
+  ]
+ },
+ {
+  "word": "pure",
+  "sentences": [
+   "The ring is made of pure gold.",
+   "They drink pure water from the spring.",
+   "It was pure luck that we met."
+  ],
+  "plainMeaning": "not mixed with anything else",
+  "everyday": "clean",
+  "everydays": [
+   "solid",
+   "clean",
+   "just"
+  ],
+  "hebrew": "טהור",
+  "decoys": [
+   "fresh",
+   "cold"
+  ],
+  "pairs": [
+   [
+    "The ring is made of solid gold.",
+    "The ring is made of mixed metal."
+   ],
+   [
+    "They drink clean water from the spring.",
+    "They drink dirty water from the pond."
+   ],
+   [
+    "It was just luck that we met.",
+    "It was careful planning that made us meet."
+   ]
+  ]
+ },
+ {
+  "word": "sensitive",
+  "sentences": [
+   "Babies have sensitive skin.",
+   "He is sensitive about his height.",
+   "The microphone is very sensitive."
+  ],
+  "plainMeaning": "quickly or strongly affected by something",
+  "everyday": "delicate",
+  "everydays": [
+   "delicate",
+   "touchy",
+   "responsive"
+  ],
+  "hebrew": "רגיש",
+  "decoys": [
+   "hard",
+   "bored"
+  ],
+  "pairs": [
+   [
+    "Babies have delicate skin.",
+    "Babies have tough skin."
+   ],
+   [
+    "He is touchy about his height.",
+    "He does not mind about his height."
+   ],
+   [
+    "The microphone is very responsive.",
+    "The microphone barely picks up any sound."
+   ]
+  ]
+ },
+ {
+  "word": "confident",
+  "sentences": [
+   "She felt confident before the exam.",
+   "He gave a confident speech.",
+   "I am confident that we will win."
+  ],
+  "plainMeaning": "feeling sure about your own ability",
+  "everyday": "sure",
+  "everydays": [
+   "sure of herself",
+   "self-assured",
+   "sure"
+  ],
+  "hebrew": "בטוח",
+  "decoys": [
+   "shy",
+   "proud"
+  ],
+  "pairs": [
+   [
+    "She felt sure of herself before the exam.",
+    "She felt anxious before the exam."
+   ],
+   [
+    "He gave a self-assured speech.",
+    "He gave a nervous speech."
+   ],
+   [
+    "I am sure that we will win.",
+    "I doubt that we will win."
+   ]
+  ]
+ },
+ {
+  "word": "dirty",
+  "sentences": [
+   "Wash your dirty hands.",
+   "The kitchen was dirty and smelly.",
+   "He wore dirty boots in the house."
+  ],
+  "plainMeaning": "covered with dirt",
+  "everyday": "filthy",
+  "everydays": [
+   "grubby",
+   "filthy",
+   "muddy"
+  ],
+  "hebrew": "מלוכלך",
+  "decoys": [
+   "wet",
+   "old"
+  ],
+  "pairs": [
+   [
+    "Wash your grubby hands.",
+    "Wash your clean hands."
+   ],
+   [
+    "The kitchen was filthy and smelly.",
+    "The kitchen was spotless and fresh."
+   ],
+   [
+    "He wore muddy boots in the house.",
+    "He wore clean boots in the house."
+   ]
+  ]
+ }
+]
