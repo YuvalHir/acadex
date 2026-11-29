@@ -1643,17 +1643,43 @@
     "hebrew": "מגרש"
   },
   {
-    "lemma": "arrival",
-    "level": 4,
-    "current_level": 4,
-    "chillSentence": "We waited near the airport gate for our friend's arrival.",
-    "sharpSentence": "The sudden arrival of the cold front caused a rapid drop in barometric pressure.",
-    "l2Rephrase": "The act of coming somewhere.",
-    "synonymDistractors": [
-      "departure time",
-      "travel ticket"
+    "word": "arrival",
+    "difficulty": 4,
+    "sentences": [
+      "We waited for the arrival of the train.",
+      "Her arrival surprised everyone.",
+      "The arrival of spring made us happy."
     ],
-    "l1Hebrew": "הגעה"
+    "plainMeaning": "the act of coming to a place",
+    "everyday": "act of coming to a place",
+    "everydays": [
+      "coming",
+      "coming",
+      "coming"
+    ],
+    "trueMeaningPair": {
+      "correct": "We waited for the coming of the train.",
+      "flippedLogic": "We waited for the departure of the train."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We waited for the coming of the train.",
+        "flippedLogic": "We waited for the departure of the train."
+      },
+      {
+        "correct": "Her coming surprised everyone.",
+        "flippedLogic": "Her departure surprised everyone."
+      },
+      {
+        "correct": "The coming of spring made us happy.",
+        "flippedLogic": "The departure of spring made us happy."
+      }
+    ],
+    "decoys": [
+      "departure",
+      "delay"
+    ],
+    "hebrew": "הגעה"
   },
   {
     "word": "contemporary",
@@ -6881,16 +6907,43 @@
     "hebrew": "להרשים"
   },
   {
-    "lemma": "exam",
-    "level": 4,
-    "chillSentence": "She studied all night for her big math exam tomorrow.",
-    "sharpSentence": "The final exam evaluates comprehensive understanding of advanced molecular biology principles and techniques.",
-    "l2Rephrase": "A formal test of knowledge",
-    "synonymDistractors": [
-      "quick review session",
-      "informal homework assignment"
+    "word": "exam",
+    "difficulty": 4,
+    "sentences": [
+      "She studied hard for the exam.",
+      "The exam was very difficult.",
+      "He passed the final exam."
     ],
-    "l1Hebrew": "מבחן"
+    "plainMeaning": "a test of what you know",
+    "everyday": "test of what you know",
+    "everydays": [
+      "test of what you know",
+      "test of what you know",
+      "test of what you know"
+    ],
+    "trueMeaningPair": {
+      "correct": "She studied hard for the test of what you know.",
+      "flippedLogic": "She studied hard for the party."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She studied hard for the test of what you know.",
+        "flippedLogic": "She studied hard for the party."
+      },
+      {
+        "correct": "The test of what you know was very difficult.",
+        "flippedLogic": "The party was very difficult."
+      },
+      {
+        "correct": "He passed the final test of what you know.",
+        "flippedLogic": "He passed the final party."
+      }
+    ],
+    "decoys": [
+      "lesson",
+      "party"
+    ],
+    "hebrew": "בחינה"
   },
   {
     "lemma": "vice",
@@ -8269,16 +8322,43 @@
     "hebrew": "קערה"
   },
   {
-    "lemma": "discovery",
-    "level": 4,
-    "chillSentence": "Finding my lost keys was a great relief.",
-    "sharpSentence": "The recent archaeological discovery sheds light on ancient human migration patterns.",
-    "l2Rephrase": "finding something new or unknown",
-    "synonymDistractors": [
-      "hidden error",
-      "lost item"
+    "word": "discovery",
+    "difficulty": 4,
+    "sentences": [
+      "Everyone talked about the discovery.",
+      "It was an important discovery.",
+      "Scientists announced a new discovery."
     ],
-    "l1Hebrew": "גילוי"
+    "plainMeaning": "finding something new for the first time",
+    "everyday": "act of finding something new",
+    "everydays": [
+      "finding of something new",
+      "finding of something new",
+      "finding of something new"
+    ],
+    "trueMeaningPair": {
+      "correct": "Everyone talked about the finding of something new.",
+      "flippedLogic": "Everyone talked about the loss."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Everyone talked about the finding of something new.",
+        "flippedLogic": "Everyone talked about the loss."
+      },
+      {
+        "correct": "It was an important finding of something new.",
+        "flippedLogic": "It was an important loss."
+      },
+      {
+        "correct": "Scientists announced a new finding of something new.",
+        "flippedLogic": "Scientists announced a new loss."
+      }
+    ],
+    "decoys": [
+      "loss",
+      "mistake"
+    ],
+    "hebrew": "תגלית"
   },
   {
     "lemma": "resistance",
@@ -11339,16 +11419,43 @@
     "l1Hebrew": "מנוע"
   },
   {
-    "lemma": "survival",
-    "level": 4,
-    "chillSentence": "Water is essential for the survival of all living creatures.",
-    "sharpSentence": "Bacterial mutation rates often accelerate under extreme stress to ensure cellular survival.",
-    "l2Rephrase": "the state of continuing to live or exist",
-    "synonymDistractors": [
-      "rapid growth",
-      "sudden failure"
+    "word": "survival",
+    "difficulty": 4,
+    "sentences": [
+      "Water is important for survival.",
+      "Animals fight for survival.",
+      "Their survival was a miracle."
     ],
-    "l1Hebrew": "הישרדות"
+    "plainMeaning": "the state of staying alive in a hard situation",
+    "everyday": "staying alive",
+    "everydays": [
+      "staying alive",
+      "staying alive",
+      "staying alive"
+    ],
+    "trueMeaningPair": {
+      "correct": "Water is important for staying alive.",
+      "flippedLogic": "Water is important for death."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Water is important for staying alive.",
+        "flippedLogic": "Water is important for death."
+      },
+      {
+        "correct": "Animals fight for staying alive.",
+        "flippedLogic": "Animals fight for death."
+      },
+      {
+        "correct": "Their staying alive was a miracle.",
+        "flippedLogic": "Their death was a miracle."
+      }
+    ],
+    "decoys": [
+      "death",
+      "rescue"
+    ],
+    "hebrew": "הישרדות"
   },
   {
     "lemma": "counter",
@@ -12399,16 +12506,43 @@
     "l1Hebrew": "להשלים, להשיג"
   },
   {
-    "lemma": "weakness",
-    "level": 4,
-    "chillSentence": "Everyone has a personal weakness when eating sweet chocolate.",
-    "sharpSentence": "Identifying a structural weakness in the bridge prevented a potential disaster.",
-    "l2Rephrase": "A lack of strength or flaw",
-    "synonymDistractors": [
-      "hidden power",
-      "extreme confidence"
+    "word": "weakness",
+    "difficulty": 4,
+    "sentences": [
+      "He felt weakness in his legs.",
+      "Illness caused weakness.",
+      "Weakness made it hard to stand."
     ],
-    "l1Hebrew": "חולשה"
+    "plainMeaning": "the state of not being strong",
+    "everyday": "lack of strength",
+    "everydays": [
+      "a lack of strength",
+      "a lack of strength",
+      "Lack of strength"
+    ],
+    "trueMeaningPair": {
+      "correct": "He felt a lack of strength in his legs.",
+      "flippedLogic": "He felt strength in his legs."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He felt a lack of strength in his legs.",
+        "flippedLogic": "He felt strength in his legs."
+      },
+      {
+        "correct": "Illness caused a lack of strength.",
+        "flippedLogic": "Illness caused strength."
+      },
+      {
+        "correct": "Lack of strength made it hard to stand.",
+        "flippedLogic": "Strength made it hard to stand."
+      }
+    ],
+    "decoys": [
+      "strength",
+      "courage"
+    ],
+    "hebrew": "חולשה"
   },
   {
     "lemma": "announcement",
@@ -12855,16 +12989,43 @@
     "l1Hebrew": "מוציא לאור"
   },
   {
-    "lemma": "celebration",
-    "level": 4,
-    "chillSentence": "We had a big birthday celebration with cake and friends.",
-    "sharpSentence": "The annual cultural celebration fosters community cohesion through historical public rituals.",
-    "l2Rephrase": "happy party for a special event",
-    "synonymDistractors": [
-      "quiet reflection time",
-      "business conference meeting"
+    "word": "celebration",
+    "difficulty": 4,
+    "sentences": [
+      "We planned a big celebration.",
+      "The celebration lasted all night.",
+      "There was a celebration in the street."
     ],
-    "l1Hebrew": "חגיגה"
+    "plainMeaning": "a party or special event to mark something good",
+    "everyday": "party for a special event",
+    "everydays": [
+      "party for a special event",
+      "party for a special event",
+      "party for a special event"
+    ],
+    "trueMeaningPair": {
+      "correct": "We planned a big party for a special event.",
+      "flippedLogic": "We planned a big funeral."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We planned a big party for a special event.",
+        "flippedLogic": "We planned a big funeral."
+      },
+      {
+        "correct": "The party for a special event lasted all night.",
+        "flippedLogic": "The funeral lasted all night."
+      },
+      {
+        "correct": "There was a party for a special event in the street.",
+        "flippedLogic": "There was a funeral in the street."
+      }
+    ],
+    "decoys": [
+      "funeral",
+      "lesson"
+    ],
+    "hebrew": "חגיגה"
   },
   {
     "lemma": "golf",
@@ -12990,16 +13151,43 @@
     "l1Hebrew": "הבחה"
   },
   {
-    "lemma": "friendship",
-    "level": 4,
-    "chillSentence": "Their strong friendship lasted through many years of changing life.",
-    "sharpSentence": "Social network analysis often measures the strength of human friendship using communication frequency.",
-    "l2Rephrase": "A close relationship between two people.",
-    "synonymDistractors": [
-      "formal business contract",
-      "temporary casual acquaintance"
+    "word": "friendship",
+    "difficulty": 4,
+    "sentences": [
+      "Their friendship lasted fifty years.",
+      "I value your friendship.",
+      "A strong friendship grew between them."
     ],
-    "l1Hebrew": "חֲבֵרוּת"
+    "plainMeaning": "a close and warm relationship between friends",
+    "everyday": "close and warm relationship between friends",
+    "everydays": [
+      "relationship between friends",
+      "relationship as friends",
+      "relationship between friends"
+    ],
+    "trueMeaningPair": {
+      "correct": "Their relationship between friends lasted fifty years.",
+      "flippedLogic": "Their rivalry lasted fifty years."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Their relationship between friends lasted fifty years.",
+        "flippedLogic": "Their rivalry lasted fifty years."
+      },
+      {
+        "correct": "I value your relationship as friends.",
+        "flippedLogic": "I value your rivalry."
+      },
+      {
+        "correct": "A strong relationship between friends grew between them.",
+        "flippedLogic": "A strong rivalry grew between them."
+      }
+    ],
+    "decoys": [
+      "rivalry",
+      "distance"
+    ],
+    "hebrew": "ידידות"
   },
   {
     "lemma": "profession",
@@ -18883,16 +19071,43 @@
     "l1Hebrew": "לערבב"
   },
   {
-    "lemma": "excitement",
-    "level": 4,
-    "chillSentence": "The children felt great excitement when they opened their birthday gifts.",
-    "sharpSentence": "Neurological research demonstrates how dopamine levels spike during moments of intense social excitement.",
-    "l2Rephrase": "a feeling of great enthusiasm",
-    "synonymDistractors": [
-      "bored silence",
-      "deep sadness"
+    "word": "excitement",
+    "difficulty": 4,
+    "sentences": [
+      "The children screamed with excitement.",
+      "She could not hide her excitement.",
+      "Everyone felt excitement before the game."
     ],
-    "l1Hebrew": "התרגשות"
+    "plainMeaning": "a strong happy feeling when something good is happening or will happen",
+    "everyday": "strong happy feeling about something good",
+    "everydays": [
+      "strong happy feeling",
+      "strong happy feeling",
+      "strong happy feeling"
+    ],
+    "trueMeaningPair": {
+      "correct": "The children screamed with strong happy feeling.",
+      "flippedLogic": "The children screamed with boredom."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The children screamed with strong happy feeling.",
+        "flippedLogic": "The children screamed with boredom."
+      },
+      {
+        "correct": "She could not hide her strong happy feeling.",
+        "flippedLogic": "She could not hide her boredom."
+      },
+      {
+        "correct": "Everyone felt strong happy feeling before the game.",
+        "flippedLogic": "Everyone felt boredom before the game."
+      }
+    ],
+    "decoys": [
+      "boredom",
+      "fear"
+    ],
+    "hebrew": "התרגשות"
   },
   {
     "word": "sigh",
@@ -19771,16 +19986,43 @@
     "hebrew": "ראש עיר"
   },
   {
-    "lemma": "darkness",
-    "level": 4,
-    "chillSentence": "The sudden darkness made the little children scream with fear.",
-    "sharpSentence": "Total darkness in the deep ocean prevents photosynthesis from occurring entirely.",
-    "l2Rephrase": "absence of any visible light",
-    "synonymDistractors": [
-      "bright morning",
-      "shadowy corner"
+    "word": "darkness",
+    "difficulty": 4,
+    "sentences": [
+      "We sat in darkness during the storm.",
+      "The cat can see in darkness.",
+      "She was afraid of the darkness."
     ],
-    "l1Hebrew": "חושך"
+    "plainMeaning": "the state of having no light",
+    "everyday": "lack of light",
+    "everydays": [
+      "a lack of light",
+      "a lack of light",
+      "lack of light"
+    ],
+    "trueMeaningPair": {
+      "correct": "We sat in a lack of light during the storm.",
+      "flippedLogic": "We sat in brightness during the storm."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We sat in a lack of light during the storm.",
+        "flippedLogic": "We sat in brightness during the storm."
+      },
+      {
+        "correct": "The cat can see in a lack of light.",
+        "flippedLogic": "The cat can see in brightness."
+      },
+      {
+        "correct": "She was afraid of the lack of light.",
+        "flippedLogic": "She was afraid of the brightness."
+      }
+    ],
+    "decoys": [
+      "brightness",
+      "noise"
+    ],
+    "hebrew": "חושך"
   },
   {
     "word": "tournament",
