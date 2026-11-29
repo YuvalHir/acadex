@@ -62,7 +62,8 @@
 }
 
 .pt-safe {
-  padding-top: max(0.75rem, env(safe-area-inset-top));
+  /* iOS standalone (black-translucent) fades content under the status bar; clear the whole fade zone */
+  padding-top: max(0.75rem, calc(env(safe-area-inset-top) + 1.75rem));
 }
 
 .editorial-surface {
