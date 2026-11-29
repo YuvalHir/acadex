@@ -1,0 +1,611 @@
+[
+ {
+  "word": "abrupt",
+  "sentences": [
+   "The talks ended in abrupt silence.",
+   "Her abrupt reply surprised everyone in the room.",
+   "Abrupt changes in temperature can crack the glass."
+  ],
+  "plainMeaning": "sudden and unexpected; sometimes rude and short",
+  "everyday": "sudden",
+  "hebrew": "פתאומי / חד",
+  "decoys": [
+   "gradual",
+   "expected"
+  ],
+  "pairs": [
+   [
+    "The talks ended in sudden silence.",
+    "The talks ended in a long, slow conversation."
+   ],
+   [
+    "Her sudden, short reply surprised everyone in the room.",
+    "Her long, gentle reply calmed everyone in the room."
+   ],
+   [
+    "Sudden changes in temperature can crack the glass.",
+    "Slow changes in temperature can crack the glass."
+   ]
+  ]
+ },
+ {
+  "word": "cease",
+  "sentences": [
+   "The factory will cease production at the end of the month.",
+   "Complaints did not cease after the apology.",
+   "Heavy rain should cease by the evening."
+  ],
+  "plainMeaning": "to stop; to come to an end",
+  "everyday": "stop",
+  "hebrew": "להפסיק",
+  "decoys": [
+   "increase",
+   "resume"
+  ],
+  "pairs": [
+   [
+    "The factory will stop production at the end of the month.",
+    "The factory will start production at the end of the month."
+   ],
+   [
+    "Complaints did not stop after the apology.",
+    "Complaints stopped right after the apology."
+   ],
+   [
+    "Heavy rain should stop by the evening.",
+    "Heavy rain should start by the evening."
+   ]
+  ]
+ },
+ {
+  "word": "restrict",
+  "sentences": [
+   "New rules restrict how much water farms can use.",
+   "Fear can restrict the way people think.",
+   "The park will restrict access to the old bridge."
+  ],
+  "plainMeaning": "to limit the size, amount or freedom of something",
+  "everyday": "put limits on",
+  "hebrew": "להגביל",
+  "decoys": [
+   "encourage",
+   "reward"
+  ],
+  "pairs": [
+   [
+    "New rules put limits on how much water farms can use.",
+    "New rules let farms use as much water as they like."
+   ],
+   [
+    "Fear can put limits on the way people think.",
+    "Fear can free the way people think."
+   ],
+   [
+    "The park will put limits on access to the old bridge.",
+    "The park will open up access to the old bridge."
+   ]
+  ]
+ },
+ {
+  "word": "assure",
+  "sentences": [
+   "The manager tried to assure customers that the data was safe.",
+   "Doctors assure patients that the test is routine.",
+   "I can assure you that the offer is genuine."
+  ],
+  "plainMeaning": "to tell someone firmly that something is true so they stop worrying",
+  "everyday": "promise",
+  "hebrew": "להבטיח / להרגיע",
+  "decoys": [
+   "warn",
+   "remind"
+  ],
+  "pairs": [
+   [
+    "The manager tried to promise customers that the data was safe.",
+    "The manager tried to warn customers that the data was unsafe."
+   ],
+   [
+    "Doctors promise patients that the test is routine.",
+    "Doctors warn patients that the test is dangerous."
+   ],
+   [
+    "I can promise you that the offer is genuine.",
+    "I cannot promise you that the offer is genuine."
+   ]
+  ]
+ },
+ {
+  "word": "exclude",
+  "sentences": [
+   "The survey did not exclude people over sixty.",
+   "Some tests exclude children under twelve.",
+   "Please do not exclude anyone from the group chat."
+  ],
+  "plainMeaning": "to keep someone or something out; to leave out on purpose",
+  "everyday": "leave out",
+  "hebrew": "להוציא / לשלול",
+  "decoys": [
+   "include",
+   "invite"
+  ],
+  "pairs": [
+   [
+    "The survey did not leave out people over sixty.",
+    "The survey left out people over sixty."
+   ],
+   [
+    "Some tests leave out children under twelve.",
+    "Some tests are made only for children under twelve."
+   ],
+   [
+    "Please do not leave anyone out of the group chat.",
+    "Please leave several people out of the group chat."
+   ]
+  ]
+ },
+ {
+  "word": "remarkable",
+  "sentences": [
+   "The team made remarkable progress in one week.",
+   "It is remarkable that nobody was hurt.",
+   "She has a remarkable memory for faces."
+  ],
+  "plainMeaning": "unusual and worth noticing; impressive",
+  "everyday": "really impressive",
+  "hebrew": "מדהים / יוצא דופן",
+  "decoys": [
+   "ordinary",
+   "careless"
+  ],
+  "pairs": [
+   [
+    "The team made really impressive progress in one week.",
+    "The team made no progress in one week."
+   ],
+   [
+    "It is surprising and impressive that nobody was hurt.",
+    "It is not surprising that everybody was hurt."
+   ],
+   [
+    "She has a really impressive memory for faces.",
+    "She has a poor memory for faces."
+   ]
+  ]
+ },
+ {
+  "word": "reverse",
+  "sentences": [
+   "The court decided to reverse the earlier ruling.",
+   "The council may reverse its decision after the protest.",
+   "It is hard to reverse a habit that took years to form."
+  ],
+  "plainMeaning": "to change something to its opposite; to undo it",
+  "everyday": "undo",
+  "hebrew": "להפוך / לבטל",
+  "decoys": [
+   "confirm",
+   "repeat"
+  ],
+  "pairs": [
+   [
+    "The court decided to undo the earlier ruling.",
+    "The court decided to keep the earlier ruling."
+   ],
+   [
+    "The council may undo its decision after the protest.",
+    "The council will certainly keep its decision after the protest."
+   ],
+   [
+    "It is hard to undo a habit that took years to form.",
+    "It is easy to undo a habit that took years to form."
+   ]
+  ]
+ },
+ {
+  "word": "dismiss",
+  "sentences": [
+   "The manager chose to dismiss the complaint.",
+   "It is unwise to dismiss a warning from an expert.",
+   "Critics tend to dismiss the idea too quickly."
+  ],
+  "plainMeaning": "to treat something as not worth serious thought",
+  "everyday": "brush aside",
+  "hebrew": "לדחות / לפטר",
+  "decoys": [
+   "welcome",
+   "delay"
+  ],
+  "pairs": [
+   [
+    "The manager chose to brush aside the complaint.",
+    "The manager chose to look into the complaint."
+   ],
+   [
+    "It is unwise to brush aside a warning from an expert.",
+    "It is wise to brush aside a warning from an expert."
+   ],
+   [
+    "Critics tend to brush aside the idea too quickly.",
+    "Critics tend to study the idea closely."
+   ]
+  ]
+ },
+ {
+  "word": "acceptable",
+  "sentences": [
+   "A small delay is acceptable if the work is correct.",
+   "The noise level was not acceptable for the neighbours.",
+   "Is this answer acceptable, or should I add more detail?"
+  ],
+  "plainMeaning": "good enough; allowed by most people",
+  "everyday": "good enough",
+  "hebrew": "מקובל / ראוי",
+  "decoys": [
+   "remarkable",
+   "negligible"
+  ],
+  "pairs": [
+   [
+    "A small delay is fine if the work is correct.",
+    "A small delay is never fine, even if the work is correct."
+   ],
+   [
+    "The noise level was too high for the neighbours to accept.",
+    "The noise level was low enough for the neighbours to accept."
+   ],
+   [
+    "Is this answer good enough, or should I add more detail?",
+    "Is this answer too long, or should I cut some detail?"
+   ]
+  ]
+ },
+ {
+  "word": "reliable",
+  "sentences": [
+   "A reliable source will name where its data comes from.",
+   "The old car is cheap but reliable.",
+   "We need a reliable way to back up the files."
+  ],
+  "plainMeaning": "able to be trusted to work well or tell the truth",
+  "everyday": "dependable",
+  "hebrew": "אמין",
+  "decoys": [
+   "profitable",
+   "visible"
+  ],
+  "pairs": [
+   [
+    "A dependable source will name where its data comes from.",
+    "A dependable source will hide where its data comes from."
+   ],
+   [
+    "The old car is cheap and you can count on it.",
+    "The old car is cheap and often breaks down."
+   ],
+   [
+    "We need a dependable way to back up the files.",
+    "We need a risky way to back up the files."
+   ]
+  ]
+ },
+ {
+  "word": "curious",
+  "sentences": [
+   "Children are naturally curious about the world.",
+   "I was curious about how the experiment would end.",
+   "He is curious about every new gadget."
+  ],
+  "plainMeaning": "eager to learn or know; sometimes strange and interesting",
+  "everyday": "eager to know",
+  "hebrew": "סקרן",
+  "decoys": [
+   "anxious",
+   "generous"
+  ],
+  "pairs": [
+   [
+    "Children are naturally eager to know about the world.",
+    "Children are naturally bored by the world."
+   ],
+   [
+    "I was eager to know about how the experiment would end.",
+    "I did not care how the experiment would end."
+   ],
+   [
+    "He is eager to know about every new gadget.",
+    "He ignores every new gadget."
+   ]
+  ]
+ },
+ {
+  "word": "stimulate",
+  "sentences": [
+   "Low prices can stimulate demand.",
+   "Good teachers stimulate curiosity in their students.",
+   "Bright light helps stimulate the brain in the morning."
+  ],
+  "plainMeaning": "to make something more active or lively",
+  "everyday": "boost",
+  "hebrew": "לעורר / לגרות",
+  "decoys": [
+   "suppress",
+   "measure"
+  ],
+  "pairs": [
+   [
+    "Low prices can boost demand.",
+    "Low prices can kill demand."
+   ],
+   [
+    "Good teachers boost curiosity in their students.",
+    "Good teachers kill curiosity in their students."
+   ],
+   [
+    "Bright light helps boost the brain in the morning.",
+    "Bright light helps put the brain to sleep in the morning."
+   ]
+  ]
+ },
+ {
+  "word": "distant",
+  "sentences": [
+   "The noise came from a distant part of the building.",
+   "They are distant relatives and rarely meet.",
+   "In the distant past, the region was covered by sea."
+  ],
+  "plainMeaning": "far away in space, time or relationship",
+  "everyday": "far away",
+  "hebrew": "רחוק",
+  "decoys": [
+   "familiar",
+   "nearby"
+  ],
+  "pairs": [
+   [
+    "The noise came from a part of the building that was far away.",
+    "The noise came from a part of the building right next to us."
+   ],
+   [
+    "They are relatives who are far apart in the family and rarely meet.",
+    "They are close relatives who meet often."
+   ],
+   [
+    "In the far away past, the region was covered by sea.",
+    "In the recent past, the region was covered by sea."
+   ]
+  ]
+ },
+ {
+  "word": "accelerate",
+  "sentences": [
+   "Heat can accelerate the chemical reaction.",
+   "The company plans to accelerate its research next year.",
+   "Cars accelerate more slowly when they are heavily loaded."
+  ],
+  "plainMeaning": "to speed up; to happen faster",
+  "everyday": "speed up",
+  "hebrew": "להאיץ",
+  "decoys": [
+   "interrupt",
+   "dissolve"
+  ],
+  "pairs": [
+   [
+    "Heat can speed up the chemical reaction.",
+    "Heat can slow down the chemical reaction."
+   ],
+   [
+    "The company plans to speed up its research next year.",
+    "The company plans to stop its research next year."
+   ],
+   [
+    "Cars speed up more slowly when they are heavily loaded.",
+    "Cars speed up more quickly when they are heavily loaded."
+   ]
+  ]
+ },
+ {
+  "word": "adjacent",
+  "sentences": [
+   "The adjacent room was empty.",
+   "Fires can spread to adjacent buildings.",
+   "She sat at the adjacent table."
+  ],
+  "plainMeaning": "next to or very near something",
+  "everyday": "neighbouring",
+  "hebrew": "סמוך",
+  "decoys": [
+   "opposite",
+   "identical"
+  ],
+  "pairs": [
+   [
+    "The neighbouring room was empty.",
+    "The room far away was empty."
+   ],
+   [
+    "Fires can spread to neighbouring buildings.",
+    "Fires can never spread to neighbouring buildings."
+   ],
+   [
+    "She sat at the neighbouring table.",
+    "She sat at a table across the room."
+   ]
+  ]
+ },
+ {
+  "word": "adverse",
+  "sentences": [
+   "Adverse weather delayed the rescue team.",
+   "The drug can have adverse effects on the kidneys.",
+   "Small firms are hit hardest by adverse market conditions."
+  ],
+  "plainMeaning": "harmful or unfavourable",
+  "everyday": "harmful",
+  "hebrew": "שלילי / מזיק",
+  "decoys": [
+   "generous",
+   "gradual"
+  ],
+  "pairs": [
+   [
+    "Harmful weather delayed the rescue team.",
+    "Good weather helped the rescue team."
+   ],
+   [
+    "The drug can have harmful effects on the kidneys.",
+    "The drug can have helpful effects on the kidneys."
+   ],
+   [
+    "Small firms are hit hardest by harmful market conditions.",
+    "Small firms are helped most by favourable market conditions."
+   ]
+  ]
+ },
+ {
+  "word": "comply",
+  "sentences": [
+   "Drivers who refuse to comply will pay a fine.",
+   "Most users comply without complaint.",
+   "Firms that fail to comply risk losing their licence."
+  ],
+  "plainMeaning": "to follow a rule, order or request",
+  "everyday": "obey",
+  "hebrew": "לציית / לעמוד ב",
+  "decoys": [
+   "compete",
+   "complain"
+  ],
+  "pairs": [
+   [
+    "Drivers who refuse to obey the rules will pay a fine.",
+    "Drivers who refuse to obey the rules will be thanked."
+   ],
+   [
+    "Most users obey the rules without complaint.",
+    "Most users complain loudly and break the rules."
+   ],
+   [
+    "Firms that fail to obey the rules risk losing their licence.",
+    "Firms that fail to obey the rules are given extra licences."
+   ]
+  ]
+ },
+ {
+  "word": "contradict",
+  "sentences": [
+   "The new data contradict the earlier findings.",
+   "Witnesses seemed to contradict each other.",
+   "Her actions contradict everything she says."
+  ],
+  "plainMeaning": "to say or show the opposite of something; to disagree with",
+  "everyday": "go against",
+  "hebrew": "לסתור",
+  "decoys": [
+   "confirm",
+   "summarize"
+  ],
+  "pairs": [
+   [
+    "The new data go against the earlier findings.",
+    "The new data agree with the earlier findings."
+   ],
+   [
+    "Witnesses seemed to say opposite things to each other.",
+    "Witnesses seemed to say the same thing as each other."
+   ],
+   [
+    "Her actions go against everything she says.",
+    "Her actions fit everything she says."
+   ]
+  ]
+ },
+ {
+  "word": "deceive",
+  "sentences": [
+   "Fake reviews can deceive shoppers.",
+   "He tried to deceive the examiners with a copied answer.",
+   "Do not let the quiet surface deceive you."
+  ],
+  "plainMeaning": "to make someone believe something that is not true",
+  "everyday": "fool",
+  "hebrew": "להונות",
+  "decoys": [
+   "inform",
+   "persuade"
+  ],
+  "pairs": [
+   [
+    "Fake reviews can fool shoppers.",
+    "Fake reviews can help shoppers."
+   ],
+   [
+    "He tried to fool the examiners with a copied answer.",
+    "He tried to help the examiners with a copied answer."
+   ],
+   [
+    "Do not let the quiet surface fool you.",
+    "Trust the quiet surface and take it as it is."
+   ]
+  ]
+ },
+ {
+  "word": "diverse",
+  "sentences": [
+   "The city has a diverse population.",
+   "The team brought together diverse skills.",
+   "Students need diverse sources, not just one textbook."
+  ],
+  "plainMeaning": "made up of many different kinds",
+  "everyday": "very mixed",
+  "hebrew": "מגוון",
+  "decoys": [
+   "uniform",
+   "isolated"
+  ],
+  "pairs": [
+   [
+    "The city has a population made up of many different kinds of people.",
+    "The city has a population of one kind of person."
+   ],
+   [
+    "The team brought together many different skills.",
+    "The team brought together one skill."
+   ],
+   [
+    "Students need many different sources, not just one textbook.",
+    "Students need one source: a single textbook."
+   ]
+  ]
+ },
+ {
+  "word": "elaborate",
+  "sentences": [
+   "She tried to elaborate on her answer.",
+   "The report does not elaborate on the cost.",
+   "Could you elaborate on that idea a little?"
+  ],
+  "plainMeaning": "to give more detail about something",
+  "everyday": "go into more detail",
+  "hebrew": "להרחיב",
+  "decoys": [
+   "abbreviate",
+   "contradict"
+  ],
+  "pairs": [
+   [
+    "She tried to go into more detail on her answer.",
+    "She tried to say less on her answer."
+   ],
+   [
+    "The report does not go into more detail on the cost.",
+    "The report goes into full detail on the cost."
+   ],
+   [
+    "Could you go into more detail on that idea a little?",
+    "Could you drop that idea?"
+   ]
+  ]
+ }
+]

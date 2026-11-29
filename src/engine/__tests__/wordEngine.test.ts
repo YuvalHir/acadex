@@ -508,13 +508,23 @@ describe('Phase 7: extraction source check and offline pack compatibility', () =
   });
 });
 
+describe('Phase 7: Upgrade article agreement', () => {
+  it('switches a/an to match the everyday phrase', () => {
+    const card = { ...WORD_BANK[0], targetChunk: 'arbitrary', targetLemma: 'arbitrary', everyday: 'random', decoys: ['x', 'y'] };
+    const p = buildUpgradePayload(card, 'It was an arbitrary decision.', [], seeded(1))!;
+    expect(p.before).toBe('It was a ');
+    const q = buildUpgradePayload({ ...card, everyday: 'easy to see' }, 'It was a arbitrary decision.', [], seeded(1))!;
+    expect(q.before).toBe('It was an ');
+  });
+});
+
 describe('Phase 7: public packs migrated to the new schema', () => {
   const entries = [4, 5, 6, 7, 8, 9, 10].flatMap(
     (l) => JSON.parse(readFileSync(`public/packs/level-${l}.json`, 'utf8')) as Array<Record<string, unknown>>
   );
   const migrated = entries.filter((e) => 'word' in e);
   it('reports migrated vs legacy counts (legacy remain playable as Recall and Snap)', () => {
-    expect(migrated.length).toBeGreaterThanOrEqual(20);
+    expect(migrated.length).toBeGreaterThanOrEqual(44);
     expect(entries.length).toBe(1761);
   });
   it('every migrated entry has 3 sentences with the target, 3 aligned pairs, 2 decoys, and a leak-free Upgrade', () => {

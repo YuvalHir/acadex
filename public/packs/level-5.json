@@ -12,40 +12,106 @@
     "l1Hebrew": "מופשט / להפשיט"
   },
   {
-    "lemma": "accelerate",
-    "level": 5,
-    "chillSentence": "Tailwinds help planes accelerate smoothly down shorter runways.",
-    "sharpSentence": "Warming ocean temperatures accelerate seasonal melting across polar shelves.",
-    "l2Rephrase": "speed up or happen faster",
-    "synonymDistractors": [
-      "halt abruptly",
-      "reverse direction"
+    "word": "accelerate",
+    "difficulty": 5,
+    "sentences": [
+      "Heat can accelerate the chemical reaction.",
+      "The company plans to accelerate its research next year.",
+      "Cars accelerate more slowly when they are heavily loaded."
     ],
-    "l1Hebrew": "להאיץ"
+    "plainMeaning": "to speed up; to happen faster",
+    "everyday": "speed up",
+    "trueMeaningPair": {
+      "correct": "Heat can speed up the chemical reaction.",
+      "flippedLogic": "Heat can slow down the chemical reaction."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Heat can speed up the chemical reaction.",
+        "flippedLogic": "Heat can slow down the chemical reaction."
+      },
+      {
+        "correct": "The company plans to speed up its research next year.",
+        "flippedLogic": "The company plans to stop its research next year."
+      },
+      {
+        "correct": "Cars speed up more slowly when they are heavily loaded.",
+        "flippedLogic": "Cars speed up more quickly when they are heavily loaded."
+      }
+    ],
+    "decoys": [
+      "interrupt",
+      "dissolve"
+    ],
+    "hebrew": "להאיץ"
   },
   {
-    "lemma": "adjacent",
-    "level": 5,
-    "chillSentence": "Our hotel room sat adjacent to a quiet courtyard garden.",
-    "sharpSentence": "Heat conducts rapidly between adjacent silicon layers on stacked dies.",
-    "l2Rephrase": "right next to or adjoining",
-    "synonymDistractors": [
-      "miles apart",
-      "hidden beneath"
+    "word": "adjacent",
+    "difficulty": 5,
+    "sentences": [
+      "The adjacent room was empty.",
+      "Fires can spread to adjacent buildings.",
+      "She sat at the adjacent table."
     ],
-    "l1Hebrew": "סמוך / צמוד ל..."
+    "plainMeaning": "next to or very near something",
+    "everyday": "neighbouring",
+    "trueMeaningPair": {
+      "correct": "The neighbouring room was empty.",
+      "flippedLogic": "The room far away was empty."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The neighbouring room was empty.",
+        "flippedLogic": "The room far away was empty."
+      },
+      {
+        "correct": "Fires can spread to neighbouring buildings.",
+        "flippedLogic": "Fires can never spread to neighbouring buildings."
+      },
+      {
+        "correct": "She sat at the neighbouring table.",
+        "flippedLogic": "She sat at a table across the room."
+      }
+    ],
+    "decoys": [
+      "opposite",
+      "identical"
+    ],
+    "hebrew": "סמוך"
   },
   {
-    "lemma": "adverse",
-    "level": 5,
-    "chillSentence": "Flight crews train carefully for adverse winter landing conditions.",
-    "sharpSentence": "Prolonged sleep loss produces adverse effects on prefrontal reaction speed.",
-    "l2Rephrase": "harmful or unfavorable",
-    "synonymDistractors": [
-      "remarkably helpful",
-      "completely neutral"
+    "word": "adverse",
+    "difficulty": 5,
+    "sentences": [
+      "Adverse weather delayed the rescue team.",
+      "The drug can have adverse effects on the kidneys.",
+      "Small firms are hit hardest by adverse market conditions."
     ],
-    "l1Hebrew": "שלילי / מזיק"
+    "plainMeaning": "harmful or unfavourable",
+    "everyday": "harmful",
+    "trueMeaningPair": {
+      "correct": "Harmful weather delayed the rescue team.",
+      "flippedLogic": "Good weather helped the rescue team."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Harmful weather delayed the rescue team.",
+        "flippedLogic": "Good weather helped the rescue team."
+      },
+      {
+        "correct": "The drug can have harmful effects on the kidneys.",
+        "flippedLogic": "The drug can have helpful effects on the kidneys."
+      },
+      {
+        "correct": "Small firms are hit hardest by harmful market conditions.",
+        "flippedLogic": "Small firms are helped most by favourable market conditions."
+      }
+    ],
+    "decoys": [
+      "generous",
+      "gradual"
+    ],
+    "hebrew": "שלילי / מזיק"
   },
   {
     "lemma": "aggregate",

@@ -1,15 +1,37 @@
 [
   {
-    "lemma": "abrupt",
-    "level": 4,
-    "chillSentence": "An abrupt change in weather sent everyone running back inside.",
-    "sharpSentence": "The sensor recorded an abrupt drop in pressure before valve failure.",
-    "l2Rephrase": "sudden and unexpected",
-    "synonymDistractors": [
-      "slow and steady",
-      "carefully planned"
+    "word": "abrupt",
+    "difficulty": 4,
+    "sentences": [
+      "The talks ended in abrupt silence.",
+      "Her abrupt reply surprised everyone in the room.",
+      "Abrupt changes in temperature can crack the glass."
     ],
-    "l1Hebrew": "פתאומי / חד"
+    "plainMeaning": "sudden and unexpected; sometimes rude and short",
+    "everyday": "sudden",
+    "trueMeaningPair": {
+      "correct": "The talks ended in sudden silence.",
+      "flippedLogic": "The talks ended in a long, slow conversation."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The talks ended in sudden silence.",
+        "flippedLogic": "The talks ended in a long, slow conversation."
+      },
+      {
+        "correct": "Her sudden, short reply surprised everyone in the room.",
+        "flippedLogic": "Her long, gentle reply calmed everyone in the room."
+      },
+      {
+        "correct": "Sudden changes in temperature can crack the glass.",
+        "flippedLogic": "Slow changes in temperature can crack the glass."
+      }
+    ],
+    "decoys": [
+      "gradual",
+      "expected"
+    ],
+    "hebrew": "פתאומי / חד"
   },
   {
     "lemma": "advocate",
@@ -72,16 +94,38 @@
     "l1Hebrew": "מסוגל / בעל יכולת"
   },
   {
-    "lemma": "cease",
-    "level": 4,
-    "chillSentence": "Street traffic tends to cease almost completely after midnight.",
-    "sharpSentence": "Catalytic reactions cease once surface sites become saturated with sulfur.",
-    "l2Rephrase": "stop happening or come to an end",
-    "synonymDistractors": [
-      "double in speed",
-      "begin unexpectedly"
+    "word": "cease",
+    "difficulty": 4,
+    "sentences": [
+      "The factory will cease production at the end of the month.",
+      "Complaints did not cease after the apology.",
+      "Heavy rain should cease by the evening."
     ],
-    "l1Hebrew": "לחדול / להיפסק"
+    "plainMeaning": "to stop; to come to an end",
+    "everyday": "stop",
+    "trueMeaningPair": {
+      "correct": "The factory will stop production at the end of the month.",
+      "flippedLogic": "The factory will start production at the end of the month."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The factory will stop production at the end of the month.",
+        "flippedLogic": "The factory will start production at the end of the month."
+      },
+      {
+        "correct": "Complaints did not stop after the apology.",
+        "flippedLogic": "Complaints stopped right after the apology."
+      },
+      {
+        "correct": "Heavy rain should stop by the evening.",
+        "flippedLogic": "Heavy rain should start by the evening."
+      }
+    ],
+    "decoys": [
+      "increase",
+      "resume"
+    ],
+    "hebrew": "להפסיק"
   },
   {
     "lemma": "compel",
@@ -649,16 +693,38 @@
     "l1Hebrew": "אזור"
   },
   {
-    "lemma": "restrict",
-    "level": 4,
-    "chillSentence": "Dietary rules restrict us from eating too much sugar.",
-    "sharpSentence": "Firewalls restrict unauthorized network traffic to protect sensitive institutional databases.",
-    "l2Rephrase": "to limit or keep control",
-    "synonymDistractors": [
-      "to expand freely",
-      "to release fully"
+    "word": "restrict",
+    "difficulty": 4,
+    "sentences": [
+      "New rules restrict how much water farms can use.",
+      "Fear can restrict the way people think.",
+      "The park will restrict access to the old bridge."
     ],
-    "l1Hebrew": "להגביל"
+    "plainMeaning": "to limit the size, amount or freedom of something",
+    "everyday": "put limits on",
+    "trueMeaningPair": {
+      "correct": "New rules put limits on how much water farms can use.",
+      "flippedLogic": "New rules let farms use as much water as they like."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "New rules put limits on how much water farms can use.",
+        "flippedLogic": "New rules let farms use as much water as they like."
+      },
+      {
+        "correct": "Fear can put limits on the way people think.",
+        "flippedLogic": "Fear can free the way people think."
+      },
+      {
+        "correct": "The park will put limits on access to the old bridge.",
+        "flippedLogic": "The park will open up access to the old bridge."
+      }
+    ],
+    "decoys": [
+      "encourage",
+      "reward"
+    ],
+    "hebrew": "להגביל"
   },
   {
     "lemma": "trace",
@@ -875,16 +941,38 @@
     "l1Hebrew": "מומחה"
   },
   {
-    "lemma": "assure",
-    "level": 4,
-    "chillSentence": "I can assure you that everything will be fine today.",
-    "sharpSentence": "Clinical trials assure that the new treatment meets high safety standards.",
-    "l2Rephrase": "to make someone feel certain",
-    "synonymDistractors": [
-      "to delay action",
-      "to request help"
+    "word": "assure",
+    "difficulty": 4,
+    "sentences": [
+      "The manager tried to assure customers that the data was safe.",
+      "Doctors assure patients that the test is routine.",
+      "I can assure you that the offer is genuine."
     ],
-    "l1Hebrew": "להבטיח"
+    "plainMeaning": "to tell someone firmly that something is true so they stop worrying",
+    "everyday": "promise",
+    "trueMeaningPair": {
+      "correct": "The manager tried to promise customers that the data was safe.",
+      "flippedLogic": "The manager tried to warn customers that the data was unsafe."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The manager tried to promise customers that the data was safe.",
+        "flippedLogic": "The manager tried to warn customers that the data was unsafe."
+      },
+      {
+        "correct": "Doctors promise patients that the test is routine.",
+        "flippedLogic": "Doctors warn patients that the test is dangerous."
+      },
+      {
+        "correct": "I can promise you that the offer is genuine.",
+        "flippedLogic": "I cannot promise you that the offer is genuine."
+      }
+    ],
+    "decoys": [
+      "warn",
+      "remind"
+    ],
+    "hebrew": "להבטיח / להרגיע"
   },
   {
     "lemma": "profile",
@@ -1163,16 +1251,38 @@
     "l1Hebrew": "לגייס"
   },
   {
-    "lemma": "exclude",
-    "level": 4,
-    "chillSentence": "Please do not exclude anyone from the group chat.",
-    "sharpSentence": "Researchers must exclude outlier data points to maintain statistical accuracy in experiments.",
-    "l2Rephrase": "leave out or keep away",
-    "synonymDistractors": [
-      "include everyone",
-      "bring together"
+    "word": "exclude",
+    "difficulty": 4,
+    "sentences": [
+      "The survey did not exclude people over sixty.",
+      "Some tests exclude children under twelve.",
+      "Please do not exclude anyone from the group chat."
     ],
-    "l1Hebrew": "להוציא מכלל"
+    "plainMeaning": "to keep someone or something out; to leave out on purpose",
+    "everyday": "leave out",
+    "trueMeaningPair": {
+      "correct": "The survey did not leave out people over sixty.",
+      "flippedLogic": "The survey left out people over sixty."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The survey did not leave out people over sixty.",
+        "flippedLogic": "The survey left out people over sixty."
+      },
+      {
+        "correct": "Some tests leave out children under twelve.",
+        "flippedLogic": "Some tests are made only for children under twelve."
+      },
+      {
+        "correct": "Please do not leave anyone out of the group chat.",
+        "flippedLogic": "Please leave several people out of the group chat."
+      }
+    ],
+    "decoys": [
+      "include",
+      "invite"
+    ],
+    "hebrew": "להוציא / לשלול"
   },
   {
     "lemma": "string",
@@ -2394,17 +2504,38 @@
     "l1Hebrew": "רע"
   },
   {
-    "lemma": "remarkable",
-    "level": 4,
-    "allowed_level": 4,
-    "chillSentence": "She showed remarkable talent during the school art exhibition yesterday.",
-    "sharpSentence": "The archaeological team made a remarkable discovery beneath the ancient temple floor.",
-    "l2Rephrase": "Unusual and worth noticing.",
-    "synonymDistractors": [
-      "totally boring",
-      "hidden away"
+    "word": "remarkable",
+    "difficulty": 4,
+    "sentences": [
+      "The team made remarkable progress in one week.",
+      "It is remarkable that nobody was hurt.",
+      "She has a remarkable memory for faces."
     ],
-    "l1Hebrew": "ראוי לציון"
+    "plainMeaning": "unusual and worth noticing; impressive",
+    "everyday": "really impressive",
+    "trueMeaningPair": {
+      "correct": "The team made really impressive progress in one week.",
+      "flippedLogic": "The team made no progress in one week."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The team made really impressive progress in one week.",
+        "flippedLogic": "The team made no progress in one week."
+      },
+      {
+        "correct": "It is surprising and impressive that nobody was hurt.",
+        "flippedLogic": "It is not surprising that everybody was hurt."
+      },
+      {
+        "correct": "She has a really impressive memory for faces.",
+        "flippedLogic": "She has a poor memory for faces."
+      }
+    ],
+    "decoys": [
+      "ordinary",
+      "careless"
+    ],
+    "hebrew": "מדהים / יוצא דופן"
   },
   {
     "lemma": "tune",
@@ -2541,16 +2672,38 @@
     "l1Hebrew": "גבעול / לנבוע מ-"
   },
   {
-    "lemma": "reverse",
-    "level": 4,
-    "chillSentence": "Please put the car in reverse to back out of the driveway.",
-    "sharpSentence": "Researchers attempted to reverse the cellular aging process using novel gene therapy techniques.",
-    "l2Rephrase": "to move backward or opposite way",
-    "synonymDistractors": [
-      "to accelerate forward",
-      "to keep constant"
+    "word": "reverse",
+    "difficulty": 4,
+    "sentences": [
+      "The court decided to reverse the earlier ruling.",
+      "The council may reverse its decision after the protest.",
+      "It is hard to reverse a habit that took years to form."
     ],
-    "l1Hebrew": "להפוך / רוורס"
+    "plainMeaning": "to change something to its opposite; to undo it",
+    "everyday": "undo",
+    "trueMeaningPair": {
+      "correct": "The court decided to undo the earlier ruling.",
+      "flippedLogic": "The court decided to keep the earlier ruling."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The court decided to undo the earlier ruling.",
+        "flippedLogic": "The court decided to keep the earlier ruling."
+      },
+      {
+        "correct": "The council may undo its decision after the protest.",
+        "flippedLogic": "The council will certainly keep its decision after the protest."
+      },
+      {
+        "correct": "It is hard to undo a habit that took years to form.",
+        "flippedLogic": "It is easy to undo a habit that took years to form."
+      }
+    ],
+    "decoys": [
+      "confirm",
+      "repeat"
+    ],
+    "hebrew": "להפוך / לבטל"
   },
   {
     "lemma": "mode",
@@ -4793,16 +4946,38 @@
     "l1Hebrew": "חרטה"
   },
   {
-    "lemma": "dismiss",
-    "level": 4,
-    "chillSentence": "The teacher told us to dismiss our worries about the exam.",
-    "sharpSentence": "Reviewers often dismiss outlier data points without thoroughly investigating potential systemic measurement errors.",
-    "l2Rephrase": "To send away or reject something",
-    "synonymDistractors": [
-      "Accept warmly",
-      "Gather closely"
+    "word": "dismiss",
+    "difficulty": 4,
+    "sentences": [
+      "The manager chose to dismiss the complaint.",
+      "It is unwise to dismiss a warning from an expert.",
+      "Critics tend to dismiss the idea too quickly."
     ],
-    "l1Hebrew": "לפטור"
+    "plainMeaning": "to treat something as not worth serious thought",
+    "everyday": "brush aside",
+    "trueMeaningPair": {
+      "correct": "The manager chose to brush aside the complaint.",
+      "flippedLogic": "The manager chose to look into the complaint."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The manager chose to brush aside the complaint.",
+        "flippedLogic": "The manager chose to look into the complaint."
+      },
+      {
+        "correct": "It is unwise to brush aside a warning from an expert.",
+        "flippedLogic": "It is wise to brush aside a warning from an expert."
+      },
+      {
+        "correct": "Critics tend to brush aside the idea too quickly.",
+        "flippedLogic": "Critics tend to study the idea closely."
+      }
+    ],
+    "decoys": [
+      "welcome",
+      "delay"
+    ],
+    "hebrew": "לדחות / לפטר"
   },
   {
     "lemma": "margin",
@@ -5226,16 +5401,38 @@
     "l1Hebrew": "ארכיטקטורה"
   },
   {
-    "lemma": "acceptable",
-    "level": 4,
-    "chillSentence": "Getting a B on the difficult math test is totally acceptable.",
-    "sharpSentence": "The experimental results fell within acceptable statistical parameters for the primary hypothesis.",
-    "l2Rephrase": "good enough to be approved",
-    "synonymDistractors": [
-      "strictly forbidden",
-      "utterly flawless"
+    "word": "acceptable",
+    "difficulty": 4,
+    "sentences": [
+      "A small delay is acceptable if the work is correct.",
+      "The noise level was not acceptable for the neighbours.",
+      "Is this answer acceptable, or should I add more detail?"
     ],
-    "l1Hebrew": "קביל"
+    "plainMeaning": "good enough; allowed by most people",
+    "everyday": "good enough",
+    "trueMeaningPair": {
+      "correct": "A small delay is fine if the work is correct.",
+      "flippedLogic": "A small delay is never fine, even if the work is correct."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A small delay is fine if the work is correct.",
+        "flippedLogic": "A small delay is never fine, even if the work is correct."
+      },
+      {
+        "correct": "The noise level was too high for the neighbours to accept.",
+        "flippedLogic": "The noise level was low enough for the neighbours to accept."
+      },
+      {
+        "correct": "Is this answer good enough, or should I add more detail?",
+        "flippedLogic": "Is this answer too long, or should I cut some detail?"
+      }
+    ],
+    "decoys": [
+      "remarkable",
+      "negligible"
+    ],
+    "hebrew": "מקובל / ראוי"
   },
   {
     "lemma": "journal",
@@ -6234,16 +6431,38 @@
     "l1Hebrew": "בהריון"
   },
   {
-    "lemma": "reliable",
-    "level": 4,
-    "chillSentence": "My old brown sedan is surprisingly reliable on long road trips.",
-    "sharpSentence": "Engineers must select reliable materials to ensure structural integrity under extreme thermal stress.",
-    "l2Rephrase": "dependable and trustworthy in performance",
-    "synonymDistractors": [
-      "broken often",
-      "brand new"
+    "word": "reliable",
+    "difficulty": 4,
+    "sentences": [
+      "A reliable source will name where its data comes from.",
+      "The old car is cheap but reliable.",
+      "We need a reliable way to back up the files."
     ],
-    "l1Hebrew": "אמין"
+    "plainMeaning": "able to be trusted to work well or tell the truth",
+    "everyday": "dependable",
+    "trueMeaningPair": {
+      "correct": "A dependable source will name where its data comes from.",
+      "flippedLogic": "A dependable source will hide where its data comes from."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A dependable source will name where its data comes from.",
+        "flippedLogic": "A dependable source will hide where its data comes from."
+      },
+      {
+        "correct": "The old car is cheap and you can count on it.",
+        "flippedLogic": "The old car is cheap and often breaks down."
+      },
+      {
+        "correct": "We need a dependable way to back up the files.",
+        "flippedLogic": "We need a risky way to back up the files."
+      }
+    ],
+    "decoys": [
+      "profitable",
+      "visible"
+    ],
+    "hebrew": "אמין"
   },
   {
     "lemma": "gear",
@@ -6595,16 +6814,38 @@
     "l1Hebrew": "הפלה"
   },
   {
-    "lemma": "curious",
-    "level": 4,
-    "chillSentence": "The curious cat stared intently at the moving shadow.",
-    "sharpSentence": "Scientists remained curious about the anomalous radio signals detected from deep space.",
-    "l2Rephrase": "eager to know or learn something",
-    "synonymDistractors": [
-      "bored stiff",
-      "frightened away"
+    "word": "curious",
+    "difficulty": 4,
+    "sentences": [
+      "Children are naturally curious about the world.",
+      "I was curious about how the experiment would end.",
+      "He is curious about every new gadget."
     ],
-    "l1Hebrew": "סקרן"
+    "plainMeaning": "eager to learn or know; sometimes strange and interesting",
+    "everyday": "eager to know",
+    "trueMeaningPair": {
+      "correct": "Children are naturally eager to know about the world.",
+      "flippedLogic": "Children are naturally bored by the world."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Children are naturally eager to know about the world.",
+        "flippedLogic": "Children are naturally bored by the world."
+      },
+      {
+        "correct": "I was eager to know about how the experiment would end.",
+        "flippedLogic": "I did not care how the experiment would end."
+      },
+      {
+        "correct": "He is eager to know about every new gadget.",
+        "flippedLogic": "He ignores every new gadget."
+      }
+    ],
+    "decoys": [
+      "anxious",
+      "generous"
+    ],
+    "hebrew": "סקרן"
   },
   {
     "lemma": "wooden",
@@ -7532,16 +7773,38 @@
     "l1Hebrew": "שׁוֹקוֹלָד"
   },
   {
-    "lemma": "stimulate",
-    "level": 4,
-    "chillSentence": "Bright lights and loud noises stimulate the active puppy.",
-    "sharpSentence": "Researchers use electrical currents to stimulate specific neural pathways in the brain.",
-    "l2Rephrase": "To encourage activity or interest",
-    "synonymDistractors": [
-      "make sleepy",
-      "completely calm"
+    "word": "stimulate",
+    "difficulty": 4,
+    "sentences": [
+      "Low prices can stimulate demand.",
+      "Good teachers stimulate curiosity in their students.",
+      "Bright light helps stimulate the brain in the morning."
     ],
-    "l1Hebrew": "לְעוֹדֵד"
+    "plainMeaning": "to make something more active or lively",
+    "everyday": "boost",
+    "trueMeaningPair": {
+      "correct": "Low prices can boost demand.",
+      "flippedLogic": "Low prices can kill demand."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Low prices can boost demand.",
+        "flippedLogic": "Low prices can kill demand."
+      },
+      {
+        "correct": "Good teachers boost curiosity in their students.",
+        "flippedLogic": "Good teachers kill curiosity in their students."
+      },
+      {
+        "correct": "Bright light helps boost the brain in the morning.",
+        "flippedLogic": "Bright light helps put the brain to sleep in the morning."
+      }
+    ],
+    "decoys": [
+      "suppress",
+      "measure"
+    ],
+    "hebrew": "לעורר / לגרות"
   },
   {
     "lemma": "belt",
@@ -8762,17 +9025,38 @@
     "l1Hebrew": "מדויק"
   },
   {
-    "lemma": "distant",
-    "level": 4,
-    "currentLevel": 4,
-    "chillSentence": "We could see the distant mountains covered in bright white snow.",
-    "sharpSentence": "Astronomers detected radio waves originating from a distant galaxy billions of light-years away.",
-    "l2Rephrase": "Far away in space or time.",
-    "synonymDistractors": [
-      "right here",
-      "very loud"
+    "word": "distant",
+    "difficulty": 4,
+    "sentences": [
+      "The noise came from a distant part of the building.",
+      "They are distant relatives and rarely meet.",
+      "In the distant past, the region was covered by sea."
     ],
-    "l1Hebrew": "מרוחק"
+    "plainMeaning": "far away in space, time or relationship",
+    "everyday": "far away",
+    "trueMeaningPair": {
+      "correct": "The noise came from a part of the building that was far away.",
+      "flippedLogic": "The noise came from a part of the building right next to us."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The noise came from a part of the building that was far away.",
+        "flippedLogic": "The noise came from a part of the building right next to us."
+      },
+      {
+        "correct": "They are relatives who are far apart in the family and rarely meet.",
+        "flippedLogic": "They are close relatives who meet often."
+      },
+      {
+        "correct": "In the far away past, the region was covered by sea.",
+        "flippedLogic": "In the recent past, the region was covered by sea."
+      }
+    ],
+    "decoys": [
+      "familiar",
+      "nearby"
+    ],
+    "hebrew": "רחוק"
   },
   {
     "lemma": "stranger",

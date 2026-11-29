@@ -48,16 +48,38 @@
     "l1Hebrew": "סיבוך"
   },
   {
-    "lemma": "comply",
-    "level": 6,
-    "chillSentence": "All visitors must comply with the park safety rules at all times.",
-    "sharpSentence": "Industrial facilities must strictly comply with federal environmental emission standards to avoid penalties.",
-    "l2Rephrase": "to obey rules or laws",
-    "synonymDistractors": [
-      "to complete tasks",
-      "to complain loudly"
+    "word": "comply",
+    "difficulty": 6,
+    "sentences": [
+      "Drivers who refuse to comply will pay a fine.",
+      "Most users comply without complaint.",
+      "Firms that fail to comply risk losing their licence."
     ],
-    "l1Hebrew": "לציית, לעמוד בכללים"
+    "plainMeaning": "to follow a rule, order or request",
+    "everyday": "obey",
+    "trueMeaningPair": {
+      "correct": "Drivers who refuse to obey the rules will pay a fine.",
+      "flippedLogic": "Drivers who refuse to obey the rules will be thanked."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Drivers who refuse to obey the rules will pay a fine.",
+        "flippedLogic": "Drivers who refuse to obey the rules will be thanked."
+      },
+      {
+        "correct": "Most users obey the rules without complaint.",
+        "flippedLogic": "Most users complain loudly and break the rules."
+      },
+      {
+        "correct": "Firms that fail to obey the rules risk losing their licence.",
+        "flippedLogic": "Firms that fail to obey the rules are given extra licences."
+      }
+    ],
+    "decoys": [
+      "compete",
+      "complain"
+    ],
+    "hebrew": "לציית / לעמוד ב"
   },
   {
     "lemma": "composer",
@@ -432,16 +454,38 @@
     "l1Hebrew": "קו מתאר"
   },
   {
-    "lemma": "contradict",
-    "level": 6,
-    "chillSentence": "Do not contradict your older brother when he speaks to guests.",
-    "sharpSentence": "New empirical data frequently contradict established hypotheses in evolutionary biology.",
-    "l2Rephrase": "To assert the opposite of truth.",
-    "synonymDistractors": [
-      "fully support",
-      "gently agree"
+    "word": "contradict",
+    "difficulty": 6,
+    "sentences": [
+      "The new data contradict the earlier findings.",
+      "Witnesses seemed to contradict each other.",
+      "Her actions contradict everything she says."
     ],
-    "l1Hebrew": "להכחיש"
+    "plainMeaning": "to say or show the opposite of something; to disagree with",
+    "everyday": "go against",
+    "trueMeaningPair": {
+      "correct": "The new data go against the earlier findings.",
+      "flippedLogic": "The new data agree with the earlier findings."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The new data go against the earlier findings.",
+        "flippedLogic": "The new data agree with the earlier findings."
+      },
+      {
+        "correct": "Witnesses seemed to say opposite things to each other.",
+        "flippedLogic": "Witnesses seemed to say the same thing as each other."
+      },
+      {
+        "correct": "Her actions go against everything she says.",
+        "flippedLogic": "Her actions fit everything she says."
+      }
+    ],
+    "decoys": [
+      "confirm",
+      "summarize"
+    ],
+    "hebrew": "לסתור"
   },
   {
     "lemma": "contradiction",
@@ -816,16 +860,38 @@
     "l1Hebrew": "ריקבון"
   },
   {
-    "lemma": "deceive",
-    "level": 6,
-    "chillSentence": "Do not let his friendly smile deceive you into trusting him.",
-    "sharpSentence": "Phishing scams use sophisticated techniques to deceive users into revealing confidential security credentials.",
-    "l2Rephrase": "To trick someone into believing a lie.",
-    "synonymDistractors": [
-      "To help someone learn",
-      "To encourage honest behavior"
+    "word": "deceive",
+    "difficulty": 6,
+    "sentences": [
+      "Fake reviews can deceive shoppers.",
+      "He tried to deceive the examiners with a copied answer.",
+      "Do not let the quiet surface deceive you."
     ],
-    "l1Hebrew": "להسጥלות"
+    "plainMeaning": "to make someone believe something that is not true",
+    "everyday": "fool",
+    "trueMeaningPair": {
+      "correct": "Fake reviews can fool shoppers.",
+      "flippedLogic": "Fake reviews can help shoppers."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Fake reviews can fool shoppers.",
+        "flippedLogic": "Fake reviews can help shoppers."
+      },
+      {
+        "correct": "He tried to fool the examiners with a copied answer.",
+        "flippedLogic": "He tried to help the examiners with a copied answer."
+      },
+      {
+        "correct": "Do not let the quiet surface fool you.",
+        "flippedLogic": "Trust the quiet surface and take it as it is."
+      }
+    ],
+    "decoys": [
+      "inform",
+      "persuade"
+    ],
+    "hebrew": "להונות"
   },
   {
     "lemma": "defect",
@@ -1438,16 +1504,38 @@
     "l1Hebrew": "הפרעה, מטרד"
   },
   {
-    "lemma": "diverse",
-    "level": 6,
-    "chillSentence": "Our school has a very diverse group of friendly students.",
-    "sharpSentence": "Ecosystems with diverse plant species generally exhibit greater stability against environmental disturbances.",
-    "l2Rephrase": "showing a great deal of variety",
-    "synonymDistractors": [
-      "identical in every way",
-      "limited to one option"
+    "word": "diverse",
+    "difficulty": 6,
+    "sentences": [
+      "The city has a diverse population.",
+      "The team brought together diverse skills.",
+      "Students need diverse sources, not just one textbook."
     ],
-    "l1Hebrew": "מגוון"
+    "plainMeaning": "made up of many different kinds",
+    "everyday": "very mixed",
+    "trueMeaningPair": {
+      "correct": "The city has a population made up of many different kinds of people.",
+      "flippedLogic": "The city has a population of one kind of person."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The city has a population made up of many different kinds of people.",
+        "flippedLogic": "The city has a population of one kind of person."
+      },
+      {
+        "correct": "The team brought together many different skills.",
+        "flippedLogic": "The team brought together one skill."
+      },
+      {
+        "correct": "Students need many different sources, not just one textbook.",
+        "flippedLogic": "Students need one source: a single textbook."
+      }
+    ],
+    "decoys": [
+      "uniform",
+      "isolated"
+    ],
+    "hebrew": "מגוון"
   },
   {
     "lemma": "domain",
@@ -1642,16 +1730,38 @@
     "l1Hebrew": "יעילות"
   },
   {
-    "lemma": "elaborate",
-    "level": 6,
-    "chillSentence": "She made an elaborate birthday cake with lots of decorations.",
-    "sharpSentence": "The researchers created an elaborate model to simulate the complex quantum system.",
-    "l2Rephrase": "Very detailed and complicated.",
-    "synonymDistractors": [
-      "simple design",
-      "plain surface"
+    "word": "elaborate",
+    "difficulty": 6,
+    "sentences": [
+      "She tried to elaborate on her answer.",
+      "The report does not elaborate on the cost.",
+      "Could you elaborate on that idea a little?"
     ],
-    "l1Hebrew": "מפורט / מורכב"
+    "plainMeaning": "to give more detail about something",
+    "everyday": "go into more detail",
+    "trueMeaningPair": {
+      "correct": "She tried to go into more detail on her answer.",
+      "flippedLogic": "She tried to say less on her answer."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She tried to go into more detail on her answer.",
+        "flippedLogic": "She tried to say less on her answer."
+      },
+      {
+        "correct": "The report does not go into more detail on the cost.",
+        "flippedLogic": "The report goes into full detail on the cost."
+      },
+      {
+        "correct": "Could you go into more detail on that idea a little?",
+        "flippedLogic": "Could you drop that idea?"
+      }
+    ],
+    "decoys": [
+      "abbreviate",
+      "contradict"
+    ],
+    "hebrew": "להרחיב"
   },
   {
     "lemma": "elastic",

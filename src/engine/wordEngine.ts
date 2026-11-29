@@ -271,6 +271,16 @@ function capitalizeLike(model: string, text: string): string {
   return /^[A-Z]/.test(model) ? text.charAt(0).toUpperCase() + text.slice(1) : text;
 }
 
+/** Keeps "a"/"an" right when the everyday phrase starts with a different sound. */
+function fixArticle(before: string, phrase: string): string {
+  const m = /(^|[\s(])(a|an)(\s+)$/i.exec(before);
+  if (!m) return before;
+  const vowel = /^[aeiou]/i.test(phrase.trim());
+  const art = vowel ? 'an' : 'a';
+  const out = m[2][0] === 'A' ? art[0].toUpperCase() + art.slice(1) : art;
+  return before.slice(0, m.index) + m[1] + out + m[3];
+}
+
 export function buildUpgradePayload(
   card: WordContent,
   sentence: string,
@@ -291,7 +301,7 @@ export function buildUpgradePayload(
   const correct = card.targetChunk.toLowerCase();
   const options = shuffle([correct, ...picks], rand);
   return {
-    before: sentence.slice(0, match.start),
+    before: fixArticle(sentence.slice(0, match.start), card.everyday),
     phrase: capitalizeLike(match.text, card.everyday),
     after: sentence.slice(match.end),
     options,
