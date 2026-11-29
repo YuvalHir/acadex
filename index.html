@@ -11,7 +11,23 @@
       name="description"
       content="Open-source mobile-first PWA for fluent academic & technical reading via i+1 sentence mining, Logic-Cloze, and FSRS spaced repetition."
     />
-    <meta name="theme-color" content="#09090B" />
+    <meta name="theme-color" content="#FAF9F6" />
+    <script>
+      // Resolve the saved theme before first paint so the document theme colour matches the canvas.
+      (function () {
+        try {
+          var t = 'auto';
+          try {
+            t = (JSON.parse(localStorage.getItem('acadex_settings') || '{}') || {}).theme || 'auto';
+          } catch (e) {}
+          var dark = t === 'dark' || (t === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          var r = document.documentElement;
+          r.classList.toggle('dark', dark);
+          r.classList.toggle('light', !dark);
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', dark ? '#09090B' : '#FAF9F6');
+        } catch (e) {}
+      })();
+    </script>
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="Acadex" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -24,7 +40,7 @@
     <link rel="icon" type="image/svg+xml" href="/icon.svg" />
     <link rel="apple-touch-icon" href="/icon-192.png" />
   </head>
-  <body class="bg-[#09090B] text-[#F4F4F5] antialiased selection:bg-[#F59E0B]/25 selection:text-[#F4F4F5]">
+  <body class="antialiased selection:bg-[#F59E0B]/25 selection:text-[#F4F4F5]">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
