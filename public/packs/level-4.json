@@ -12213,16 +12213,43 @@
     "l1Hebrew": "לא להסכים"
   },
   {
-    "lemma": "throat",
-    "level": 4,
-    "chillSentence": "Drinking warm honey tea really helps soothe a sore throat.",
-    "sharpSentence": "Foreign body airway obstruction in the throat requires immediate emergency medical intervention.",
-    "l2Rephrase": "the passage from the mouth down",
-    "synonymDistractors": [
-      "the chest cavity",
-      "the nasal passage"
+    "word": "throat",
+    "difficulty": 4,
+    "sentences": [
+      "I have a sore throat.",
+      "The fish bone got stuck in his throat.",
+      "The doctor looked in my throat."
     ],
-    "l1Hebrew": "גרון"
+    "plainMeaning": "the tube at the back of your mouth that goes down to your stomach",
+    "everyday": "tube at the back of your mouth",
+    "everydays": [
+      "tube at the back of my mouth",
+      "tube at the back of his mouth",
+      "tube at the back of my mouth"
+    ],
+    "trueMeaningPair": {
+      "correct": "I have a sore tube at the back of my mouth.",
+      "flippedLogic": "I have a sore elbow."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I have a sore tube at the back of my mouth.",
+        "flippedLogic": "I have a sore elbow."
+      },
+      {
+        "correct": "The fish bone got stuck in his tube at the back of his mouth.",
+        "flippedLogic": "The fish bone got stuck in his elbow."
+      },
+      {
+        "correct": "The doctor looked in my tube at the back of my mouth.",
+        "flippedLogic": "The doctor looked in my elbow."
+      }
+    ],
+    "decoys": [
+      "knee",
+      "elbow"
+    ],
+    "hebrew": "גרון"
   },
   {
     "lemma": "insight",
@@ -12404,16 +12431,43 @@
     "l1Hebrew": "ציוד, גלגל שיניים"
   },
   {
-    "lemma": "poet",
-    "level": 4,
-    "chillSentence": "The local poet read a beautiful piece about the ocean.",
-    "sharpSentence": "The famous Romantic poet explored themes of industrial alienation in his later works.",
-    "l2Rephrase": "someone who writes poems",
-    "synonymDistractors": [
-      "music singer",
-      "book printer"
+    "word": "poet",
+    "difficulty": 4,
+    "sentences": [
+      "The poet read her new poem.",
+      "He wanted to become a poet.",
+      "A famous poet lived in that house."
     ],
-    "l1Hebrew": "משורר"
+    "plainMeaning": "a person who writes poems",
+    "everyday": "person who writes poems",
+    "everydays": [
+      "person who writes poems",
+      "person who writes poems",
+      "person who writes poems"
+    ],
+    "trueMeaningPair": {
+      "correct": "The person who writes poems read her new poem.",
+      "flippedLogic": "The painter read her new poem."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The person who writes poems read her new poem.",
+        "flippedLogic": "The painter read her new poem."
+      },
+      {
+        "correct": "He wanted to become a person who writes poems.",
+        "flippedLogic": "He wanted to become a pilot."
+      },
+      {
+        "correct": "A famous person who writes poems lived in that house.",
+        "flippedLogic": "A famous painter lived in that house."
+      }
+    ],
+    "decoys": [
+      "pilot",
+      "painter"
+    ],
+    "hebrew": "משורר"
   },
   {
     "lemma": "fortune",
@@ -12452,16 +12506,43 @@
     "l1Hebrew": "ערימה"
   },
   {
-    "lemma": "pig",
-    "level": 4,
-    "chillSentence": "The farmer fed the hungry pig with fresh corn every morning.",
-    "sharpSentence": "Researchers often study the domestic pig to understand human cardiovascular systems.",
-    "l2Rephrase": "a pink farm animal with a snout",
-    "synonymDistractors": [
-      "wild bird",
-      "grazing mammal"
+    "word": "pig",
+    "difficulty": 4,
+    "sentences": [
+      "The pig was rolling in the mud.",
+      "The farmer feeds the pig twice a day.",
+      "We saw a pig at the farm."
     ],
-    "l1Hebrew": "חזיר"
+    "plainMeaning": "a farm animal with a short curly tail and a flat nose",
+    "everyday": "pink farm animal with a short curly tail",
+    "everydays": [
+      "pink farm animal with a short curly tail",
+      "pink farm animal with a short curly tail",
+      "pink farm animal with a short curly tail"
+    ],
+    "trueMeaningPair": {
+      "correct": "The pink farm animal with a short curly tail was rolling in the mud.",
+      "flippedLogic": "The goat was rolling in the mud."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The pink farm animal with a short curly tail was rolling in the mud.",
+        "flippedLogic": "The goat was rolling in the mud."
+      },
+      {
+        "correct": "The farmer feeds the pink farm animal with a short curly tail twice a day.",
+        "flippedLogic": "The farmer feeds the goat twice a day."
+      },
+      {
+        "correct": "We saw a pink farm animal with a short curly tail at the farm.",
+        "flippedLogic": "We saw a goat at the farm."
+      }
+    ],
+    "decoys": [
+      "goat",
+      "duck"
+    ],
+    "hebrew": "חזיר"
   },
   {
     "lemma": "mixture",
@@ -12886,16 +12967,43 @@
     "l1Hebrew": "סיר"
   },
   {
-    "lemma": "cow",
-    "level": 4,
-    "chillSentence": "A friendly brown cow stood chewing grass near the fence.",
-    "sharpSentence": "Dairy farming research investigates how a single cow converts feed into milk.",
-    "l2Rephrase": "large farm animal giving milk",
-    "synonymDistractors": [
-      "bull",
-      "calf"
+    "word": "cow",
+    "difficulty": 4,
+    "sentences": [
+      "The farmer milked the cow.",
+      "A cow was standing in the field.",
+      "Milk comes from a cow."
     ],
-    "l1Hebrew": "פרה"
+    "plainMeaning": "a large farm animal that gives milk",
+    "everyday": "large farm animal that gives milk",
+    "everydays": [
+      "large farm animal that gives milk",
+      "large farm animal that gives milk",
+      "large farm animal that gives milk"
+    ],
+    "trueMeaningPair": {
+      "correct": "The farmer milked the large farm animal that gives milk.",
+      "flippedLogic": "The farmer milked the horse."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The farmer milked the large farm animal that gives milk.",
+        "flippedLogic": "The farmer milked the horse."
+      },
+      {
+        "correct": "A large farm animal that gives milk was standing in the field.",
+        "flippedLogic": "A horse was standing in the field."
+      },
+      {
+        "correct": "Milk comes from a large farm animal that gives milk.",
+        "flippedLogic": "Milk comes from a horse."
+      }
+    ],
+    "decoys": [
+      "horse",
+      "sheep"
+    ],
+    "hebrew": "פרה"
   },
   {
     "lemma": "strengthen",
@@ -13141,16 +13249,43 @@
     "l1Hebrew": "בטון / מוחשי"
   },
   {
-    "lemma": "shell",
-    "level": 4,
-    "chillSentence": "He found a tiny sea shell walking on the beach.",
-    "sharpSentence": "The kernel is safely protected within a hard outer shell throughout its growth cycle.",
-    "l2Rephrase": "Hard protective outer covering.",
-    "synonymDistractors": [
-      "Soft center",
-      "Empty space"
+    "word": "shell",
+    "difficulty": 4,
+    "sentences": [
+      "The snail hid inside its shell.",
+      "She collected a shell on the beach.",
+      "Crack the shell before you eat the nut."
     ],
-    "l1Hebrew": "קליפה / שריון"
+    "plainMeaning": "the hard outside cover of an egg, a nut or a sea animal",
+    "everyday": "hard outside cover of a nut, egg or sea animal",
+    "everydays": [
+      "hard outside cover of a sea animal",
+      "hard outside cover of a sea animal",
+      "hard outside cover of a nut"
+    ],
+    "trueMeaningPair": {
+      "correct": "The snail hid inside its hard outside cover of a sea animal.",
+      "flippedLogic": "The snail hid inside its feather."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The snail hid inside its hard outside cover of a sea animal.",
+        "flippedLogic": "The snail hid inside its feather."
+      },
+      {
+        "correct": "She collected a hard outside cover of a sea animal on the beach.",
+        "flippedLogic": "She collected a feather on the beach."
+      },
+      {
+        "correct": "Crack the hard outside cover of a nut before you eat the nut.",
+        "flippedLogic": "Crack the feather before you eat the nut."
+      }
+    ],
+    "decoys": [
+      "feather",
+      "wing"
+    ],
+    "hebrew": "קונכייה"
   },
   {
     "lemma": "damn",
@@ -13426,16 +13561,43 @@
     "l1Hebrew": "הִפְעִיל, הֵעִיר (הֶעֱלָה מֵהַהַתְחָלָה)"
   },
   {
-    "lemma": "pipe",
-    "level": 4,
-    "chillSentence": "Water leaked slowly from the old metal pipe in the basement.",
-    "sharpSentence": "High-pressure fluid dynamics are safely regulated using reinforced industrial pipe networks across the facility.",
-    "l2Rephrase": "A long tube for carrying liquids.",
-    "synonymDistractors": [
-      "electric wire",
-      "plastic bottle"
+    "word": "pipe",
+    "difficulty": 4,
+    "sentences": [
+      "The pipe under the sink is leaking.",
+      "A plumber fixed the broken pipe.",
+      "Water flows through the pipe."
     ],
-    "l1Hebrew": "צינור"
+    "plainMeaning": "a long tube that carries water or gas",
+    "everyday": "long tube that carries water or gas",
+    "everydays": [
+      "long tube that carries water or gas",
+      "long tube that carries water or gas",
+      "long tube that carries water or gas"
+    ],
+    "trueMeaningPair": {
+      "correct": "The long tube that carries water or gas under the sink is leaking.",
+      "flippedLogic": "The wire under the sink is leaking."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The long tube that carries water or gas under the sink is leaking.",
+        "flippedLogic": "The wire under the sink is leaking."
+      },
+      {
+        "correct": "A plumber fixed the broken long tube that carries water or gas.",
+        "flippedLogic": "A plumber fixed the broken wire."
+      },
+      {
+        "correct": "Water flows through the long tube that carries water or gas.",
+        "flippedLogic": "Water flows through the rope."
+      }
+    ],
+    "decoys": [
+      "wire",
+      "rope"
+    ],
+    "hebrew": "צינור"
   },
   {
     "lemma": "destruction",
@@ -13678,16 +13840,43 @@
     ]
   },
   {
-    "lemma": "moon",
-    "level": 4,
-    "chillSentence": "The bright full moon lit up our night walk.",
-    "sharpSentence": "Gravitational interactions between the planet and its largest moon create extreme tidal forces.",
-    "l1Hebrew": "יָרֵחַ",
-    "l2Rephrase": "Natural satellite orbiting a planet.",
-    "synonymDistractors": [
-      "distant star",
-      "solar eclipse"
-    ]
+    "word": "moon",
+    "difficulty": 4,
+    "sentences": [
+      "The moon was bright last night.",
+      "We looked at the moon through a telescope.",
+      "The moon goes around the Earth."
+    ],
+    "plainMeaning": "the bright round object that you see in the night sky",
+    "everyday": "bright round thing in the sky at night",
+    "everydays": [
+      "bright round thing in the sky at night",
+      "bright round thing in the sky at night",
+      "bright round thing in the sky at night"
+    ],
+    "trueMeaningPair": {
+      "correct": "The bright round thing in the sky at night was bright last night.",
+      "flippedLogic": "The sun was bright last night."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The bright round thing in the sky at night was bright last night.",
+        "flippedLogic": "The sun was bright last night."
+      },
+      {
+        "correct": "We looked at the bright round thing in the sky at night through a telescope.",
+        "flippedLogic": "We looked at the sun through a telescope."
+      },
+      {
+        "correct": "The bright round thing in the sky at night goes around the Earth.",
+        "flippedLogic": "The sun goes around the Earth."
+      }
+    ],
+    "decoys": [
+      "sun",
+      "star"
+    ],
+    "hebrew": "ירח"
   },
   {
     "lemma": "presumably",
@@ -14031,16 +14220,43 @@
     "hebrew": "לעורר / לגרות"
   },
   {
-    "lemma": "belt",
-    "level": 4,
-    "chillSentence": "He wore a black leather belt around his jeans.",
-    "sharpSentence": "The asteroid belt orbits the Sun between Mars and Jupiter.",
-    "l2Rephrase": "A band worn around the waist",
-    "synonymDistractors": [
-      "tall hat",
-      "soft shoe"
+    "word": "belt",
+    "difficulty": 4,
+    "sentences": [
+      "He wore a black belt.",
+      "My pants are loose, so I need a belt.",
+      "She tightened her belt."
     ],
-    "l1Hebrew": "חֲגוֹרָה"
+    "plainMeaning": "a strip of leather that you wear around your waist",
+    "everyday": "strip of leather that you wear around your waist",
+    "everydays": [
+      "strip of leather that you wear around your waist",
+      "strip of leather that you wear around your waist",
+      "strip of leather that you wear around her waist"
+    ],
+    "trueMeaningPair": {
+      "correct": "He wore a black strip of leather that you wear around your waist.",
+      "flippedLogic": "He wore a black scarf."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He wore a black strip of leather that you wear around your waist.",
+        "flippedLogic": "He wore a black scarf."
+      },
+      {
+        "correct": "My pants are loose, so I need a strip of leather that you wear around your waist.",
+        "flippedLogic": "My pants are loose, so I need a scarf."
+      },
+      {
+        "correct": "She tightened her strip of leather that you wear around her waist.",
+        "flippedLogic": "She tightened her scarf."
+      }
+    ],
+    "decoys": [
+      "hat",
+      "scarf"
+    ],
+    "hebrew": "חגורה"
   },
   {
     "word": "potato",
@@ -14373,16 +14589,43 @@
     "l1Hebrew": "פנים (של מבנה/חפץ)"
   },
   {
-    "lemma": "stomach",
-    "level": 4,
-    "chillSentence": "Eating too much spicy food always upsets my poor stomach.",
-    "sharpSentence": "Digestion primarily occurs in the stomach, where enzymes break down complex nutrients.",
-    "l2Rephrase": "The organ that digests your food.",
-    "synonymDistractors": [
-      "breathing tube",
-      "heart valve"
+    "word": "stomach",
+    "difficulty": 4,
+    "sentences": [
+      "My stomach hurts.",
+      "Don't swim on a full stomach.",
+      "He felt sick in his stomach."
     ],
-    "l1Hebrew": "קיבה"
+    "plainMeaning": "the part inside your body where food goes after you eat",
+    "everyday": "part of your body where food goes",
+    "everydays": [
+      "part inside my body where food goes",
+      "part inside your body where food goes",
+      "part inside his body where food goes"
+    ],
+    "trueMeaningPair": {
+      "correct": "My part inside my body where food goes hurts.",
+      "flippedLogic": "My knee hurts."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "My part inside my body where food goes hurts.",
+        "flippedLogic": "My knee hurts."
+      },
+      {
+        "correct": "Don't swim on a full part inside your body where food goes.",
+        "flippedLogic": "Don't swim on a full knee."
+      },
+      {
+        "correct": "He felt sick in his part inside his body where food goes.",
+        "flippedLogic": "He felt sick in his lung."
+      }
+    ],
+    "decoys": [
+      "lung",
+      "knee"
+    ],
+    "hebrew": "קיבה"
   },
   {
     "lemma": "nowhere",
@@ -15735,16 +15978,43 @@
     "hebrew": "נורא"
   },
   {
-    "lemma": "sheep",
-    "level": 4,
-    "chillSentence": "The farmer fed his sheep fresh hay every single morning.",
-    "sharpSentence": "Researchers tracked the grazing behavior of the domestic sheep across the pasture.",
-    "l2Rephrase": "wool-producing farm animal",
-    "synonymDistractors": [
-      "wild deer",
-      "small bird"
+    "word": "sheep",
+    "difficulty": 4,
+    "sentences": [
+      "The shepherd counted every sheep.",
+      "We saw a sheep on the hill.",
+      "Wool comes from a sheep."
     ],
-    "l1Hebrew": "כבשה"
+    "plainMeaning": "a farm animal with thick wool",
+    "everyday": "farm animal with thick wool",
+    "everydays": [
+      "farm animal with thick wool",
+      "farm animal with thick wool",
+      "farm animal with thick wool"
+    ],
+    "trueMeaningPair": {
+      "correct": "The shepherd counted every farm animal with thick wool.",
+      "flippedLogic": "The shepherd counted every goat."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The shepherd counted every farm animal with thick wool.",
+        "flippedLogic": "The shepherd counted every goat."
+      },
+      {
+        "correct": "We saw a farm animal with thick wool on the hill.",
+        "flippedLogic": "We saw a goat on the hill."
+      },
+      {
+        "correct": "Wool comes from a farm animal with thick wool.",
+        "flippedLogic": "Wool comes from a goat."
+      }
+    ],
+    "decoys": [
+      "cow",
+      "goat"
+    ],
+    "hebrew": "כבשה"
   },
   {
     "lemma": "lover",
@@ -15759,16 +16029,43 @@
     "l1Hebrew": "חובב"
   },
   {
-    "lemma": "rat",
-    "level": 4,
-    "chillSentence": "We saw a large rat run quickly across the alley.",
-    "sharpSentence": "The laboratory rat demonstrated spatial learning capabilities during the maze experiment.",
-    "l2Rephrase": "small rodent with a long tail",
-    "synonymDistractors": [
-      "flying insect",
-      "aquatic reptile"
+    "word": "rat",
+    "difficulty": 4,
+    "sentences": [
+      "A rat ran across the kitchen floor.",
+      "The cat caught a rat.",
+      "They found a rat in the cellar."
     ],
-    "l1Hebrew": "חולדה"
+    "plainMeaning": "a small animal with a long tail, like a big mouse",
+    "everyday": "small animal with a long tail that looks like a big mouse",
+    "everydays": [
+      "small animal with a long tail that looks like a big mouse",
+      "small animal with a long tail that looks like a big mouse",
+      "small animal with a long tail that looks like a big mouse"
+    ],
+    "trueMeaningPair": {
+      "correct": "A small animal with a long tail that looks like a big mouse ran across the kitchen floor.",
+      "flippedLogic": "A rabbit ran across the kitchen floor."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A small animal with a long tail that looks like a big mouse ran across the kitchen floor.",
+        "flippedLogic": "A rabbit ran across the kitchen floor."
+      },
+      {
+        "correct": "The cat caught a small animal with a long tail that looks like a big mouse.",
+        "flippedLogic": "The cat caught a rabbit."
+      },
+      {
+        "correct": "They found a small animal with a long tail that looks like a big mouse in the cellar.",
+        "flippedLogic": "They found a rabbit in the cellar."
+      }
+    ],
+    "decoys": [
+      "rabbit",
+      "squirrel"
+    ],
+    "hebrew": "חולדה"
   },
   {
     "lemma": "portrait",
@@ -15984,17 +16281,43 @@
     "hebrew": "רחוק"
   },
   {
-    "lemma": "stranger",
-    "level": 4,
-    "currentLevel": 4,
-    "chillSentence": "A friendly stranger helped me find the correct bus stop.",
-    "sharpSentence": "The psychological experiment tested how participants reacted when approached by a stranger.",
-    "l2Rephrase": "A person you do not know.",
-    "synonymDistractors": [
-      "close friend",
-      "family member"
+    "word": "stranger",
+    "difficulty": 4,
+    "sentences": [
+      "Never talk to a stranger.",
+      "A stranger knocked on the door.",
+      "She spoke to a stranger on the bus."
     ],
-    "l1Hebrew": "זר"
+    "plainMeaning": "a person you have never met before",
+    "everyday": "person you do not know",
+    "everydays": [
+      "person you do not know",
+      "person you do not know",
+      "person you do not know"
+    ],
+    "trueMeaningPair": {
+      "correct": "Never talk to a person you do not know.",
+      "flippedLogic": "Never talk to a friend."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Never talk to a person you do not know.",
+        "flippedLogic": "Never talk to a friend."
+      },
+      {
+        "correct": "A person you do not know knocked on the door.",
+        "flippedLogic": "A friend knocked on the door."
+      },
+      {
+        "correct": "She spoke to a person you do not know on the bus.",
+        "flippedLogic": "She spoke to a friend on the bus."
+      }
+    ],
+    "decoys": [
+      "friend",
+      "neighbor"
+    ],
+    "hebrew": "זר"
   },
   {
     "lemma": "shade",
@@ -16545,16 +16868,43 @@
     "l1Hebrew": "כתם"
   },
   {
-    "lemma": "athlete",
-    "level": 4,
-    "chillSentence": "The young athlete trained hard every morning before school.",
-    "sharpSentence": "Each professional athlete undergoes rigorous physiological testing to optimize cardiovascular endurance and overall performance.",
-    "l2Rephrase": "A person trained in sports.",
-    "synonymDistractors": [
-      "A lazy person",
-      "A musical artist"
+    "word": "athlete",
+    "difficulty": 4,
+    "sentences": [
+      "The athlete ran faster than everyone.",
+      "She is a famous athlete.",
+      "Every athlete trains six days a week."
     ],
-    "l1Hebrew": "ספורטאי"
+    "plainMeaning": "a person who is very good at sports",
+    "everyday": "person who is good at sports",
+    "everydays": [
+      "person who is good at sports",
+      "person who is good at sports",
+      "person who is good at sports"
+    ],
+    "trueMeaningPair": {
+      "correct": "The person who is good at sports ran faster than everyone.",
+      "flippedLogic": "The singer ran faster than everyone."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The person who is good at sports ran faster than everyone.",
+        "flippedLogic": "The singer ran faster than everyone."
+      },
+      {
+        "correct": "She is a famous person who is good at sports.",
+        "flippedLogic": "She is a famous singer."
+      },
+      {
+        "correct": "Every person who is good at sports trains six days a week.",
+        "flippedLogic": "Every singer trains six days a week."
+      }
+    ],
+    "decoys": [
+      "scientist",
+      "singer"
+    ],
+    "hebrew": "ספורטאי"
   },
   {
     "lemma": "organic",
@@ -16632,16 +16982,43 @@
     "l1Hebrew": "מבני"
   },
   {
-    "lemma": "fool",
-    "level": 4,
-    "chillSentence": "Do not be a fool and trust that obvious online scam.",
-    "sharpSentence": "Historians often document how powerful leaders can easily fool the public through systematic propaganda campaigns.",
-    "l2Rephrase": "A silly or unwise person.",
-    "synonymDistractors": [
-      "A wise scholar",
-      "A careful planner"
+    "word": "fool",
+    "difficulty": 4,
+    "sentences": [
+      "He felt like a fool.",
+      "Don't be a fool.",
+      "Everyone thinks he is a fool."
     ],
-    "l1Hebrew": "טיפש / להטות"
+    "plainMeaning": "a person who does silly things",
+    "everyday": "person who does silly things",
+    "everydays": [
+      "person who does silly things",
+      "person who does silly things",
+      "person who does silly things"
+    ],
+    "trueMeaningPair": {
+      "correct": "He felt like a person who does silly things.",
+      "flippedLogic": "He felt like a genius."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He felt like a person who does silly things.",
+        "flippedLogic": "He felt like a genius."
+      },
+      {
+        "correct": "Don't be a person who does silly things.",
+        "flippedLogic": "Don't be a genius."
+      },
+      {
+        "correct": "Everyone thinks he is a person who does silly things.",
+        "flippedLogic": "Everyone thinks he is a hero."
+      }
+    ],
+    "decoys": [
+      "genius",
+      "hero"
+    ],
+    "hebrew": "שוטה"
   },
   {
     "lemma": "alongside",
@@ -16881,16 +17258,43 @@
     "hebrew": "וילון"
   },
   {
-    "lemma": "mayor",
-    "level": 4,
-    "chillSentence": "The local mayor came to the park to open the new playground.",
-    "sharpSentence": "The city council and the mayor collaborated on drafting municipal zoning regulations for urban development.",
-    "l2Rephrase": "head of a city government",
-    "synonymDistractors": [
-      "senator",
-      "captain"
+    "word": "mayor",
+    "difficulty": 4,
+    "sentences": [
+      "The mayor opened the new park.",
+      "People voted for a new mayor.",
+      "The mayor gave a speech in the square."
     ],
-    "l1Hebrew": "ראש עיר"
+    "plainMeaning": "the person who is elected to lead a city",
+    "everyday": "person who leads a city",
+    "everydays": [
+      "person who leads a city",
+      "person who leads a city",
+      "person who leads a city"
+    ],
+    "trueMeaningPair": {
+      "correct": "The person who leads a city opened the new park.",
+      "flippedLogic": "The teacher opened the new park."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The person who leads a city opened the new park.",
+        "flippedLogic": "The teacher opened the new park."
+      },
+      {
+        "correct": "People voted for a new person who leads a city.",
+        "flippedLogic": "People voted for a new judge."
+      },
+      {
+        "correct": "The person who leads a city gave a speech in the square.",
+        "flippedLogic": "The judge gave a speech in the square."
+      }
+    ],
+    "decoys": [
+      "teacher",
+      "judge"
+    ],
+    "hebrew": "ראש עיר"
   },
   {
     "lemma": "darkness",
