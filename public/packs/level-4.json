@@ -710,16 +710,43 @@
     "l1Hebrew": "הוכחה"
   },
   {
-    "lemma": "soil",
-    "level": 4,
-    "chillSentence": "He planted fresh flowers in the rich dark garden soil.",
-    "sharpSentence": "Microbial activity in fertile soil is essential for decomposing organic matter efficiently.",
-    "l2Rephrase": "upper layer of earth for plants",
-    "synonymDistractors": [
-      "ocean water",
-      "clear air"
+    "word": "soil",
+    "difficulty": 4,
+    "sentences": [
+      "Plants need rich soil.",
+      "The soil was dry and hard.",
+      "She dug the soil by hand."
     ],
-    "l1Hebrew": "אדמה"
+    "plainMeaning": "the top layer of earth where plants grow",
+    "everyday": "earth",
+    "everydays": [
+      "earth",
+      "earth",
+      "earth"
+    ],
+    "trueMeaningPair": {
+      "correct": "Plants need rich soil.",
+      "flippedLogic": "Plants need rich rock."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Plants need rich soil.",
+        "flippedLogic": "Plants need rich rock."
+      },
+      {
+        "correct": "The soil was dry and hard.",
+        "flippedLogic": "The rock was dry and hard."
+      },
+      {
+        "correct": "She dug the soil by hand.",
+        "flippedLogic": "She dug the water by hand."
+      }
+    ],
+    "decoys": [
+      "rock",
+      "water"
+    ],
+    "hebrew": "אדמה"
   },
   {
     "lemma": "smart",
@@ -1426,17 +1453,43 @@
     "l1Hebrew": "הקל"
   },
   {
-    "lemma": "beer",
-    "level": 4,
-    "current_level": 4,
-    "chillSentence": "They ordered a cold beer after finishing their long hike.",
-    "sharpSentence": "Microbrewers analyze specific yeast strains during the fermentation phase of beer production.",
-    "l2Rephrase": "An alcoholic drink made from grain.",
-    "synonymDistractors": [
-      "sweet wine",
-      "hard cider"
+    "word": "beer",
+    "difficulty": 4,
+    "sentences": [
+      "He ordered a cold beer.",
+      "The beer was too bitter.",
+      "They drank beer after the match."
     ],
-    "l1Hebrew": "בירה"
+    "plainMeaning": "an alcoholic drink made from malted grain",
+    "everyday": "malt drink",
+    "everydays": [
+      "malt drink",
+      "malt drink",
+      "malt drink"
+    ],
+    "trueMeaningPair": {
+      "correct": "He ordered a cold beer.",
+      "flippedLogic": "He ordered a cold juice."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He ordered a cold beer.",
+        "flippedLogic": "He ordered a cold juice."
+      },
+      {
+        "correct": "The beer was too bitter.",
+        "flippedLogic": "The juice was too bitter."
+      },
+      {
+        "correct": "They drank beer after the match.",
+        "flippedLogic": "They drank milk after the match."
+      }
+    ],
+    "decoys": [
+      "milk",
+      "juice"
+    ],
+    "hebrew": "בירה"
   },
   {
     "lemma": "specialist",
@@ -4035,28 +4088,82 @@
     "l1Hebrew": "רציף / פלטפורמה"
   },
   {
-    "lemma": "steel",
-    "level": 4,
-    "chillSentence": "The bridge is built with strong steel beams and cables.",
-    "sharpSentence": "Stainless steel resists corrosion due to the inclusion of chromium in its alloy composition.",
-    "l2Rephrase": "strong metal made of iron",
-    "synonymDistractors": [
-      "solid stone",
-      "rubber band"
+    "word": "steel",
+    "difficulty": 4,
+    "sentences": [
+      "The bridge is made of steel.",
+      "He bought a steel knife.",
+      "The steel frame held firm."
     ],
-    "l1Hebrew": "פלדה"
+    "plainMeaning": "a hard strong metal made from iron",
+    "everyday": "strong metal",
+    "everydays": [
+      "strong metal",
+      "strong metal",
+      "strong metal"
+    ],
+    "trueMeaningPair": {
+      "correct": "The bridge is made of steel.",
+      "flippedLogic": "The bridge is made of wood."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The bridge is made of steel.",
+        "flippedLogic": "The bridge is made of wood."
+      },
+      {
+        "correct": "He bought a steel knife.",
+        "flippedLogic": "He bought a wood knife."
+      },
+      {
+        "correct": "The strong metal frame held firm.",
+        "flippedLogic": "The paper frame held firm."
+      }
+    ],
+    "decoys": [
+      "wood",
+      "glass"
+    ],
+    "hebrew": "פלדה"
   },
   {
-    "lemma": "cake",
-    "level": 4,
-    "chillSentence": "We baked a chocolate birthday cake for our good friend.",
-    "sharpSentence": "The baker decorated the tiered cake with intricate fondant flowers and edible pearls.",
-    "l2Rephrase": "sweet baked dessert food",
-    "synonymDistractors": [
-      "warm soup",
-      "crisp salad"
+    "word": "cake",
+    "difficulty": 4,
+    "sentences": [
+      "She baked a cake for his birthday.",
+      "The cake was very sweet.",
+      "He cut the cake into eight pieces."
     ],
-    "l1Hebrew": "עוגה"
+    "plainMeaning": "a sweet food made by baking flour, sugar and eggs",
+    "everyday": "sweet baked treat",
+    "everydays": [
+      "sweet baked treat",
+      "sweet baked treat",
+      "sweet baked treat"
+    ],
+    "trueMeaningPair": {
+      "correct": "She baked a cake for his birthday.",
+      "flippedLogic": "She baked a salad for his birthday."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She baked a cake for his birthday.",
+        "flippedLogic": "She baked a salad for his birthday."
+      },
+      {
+        "correct": "The cake was very sweet.",
+        "flippedLogic": "The soup was very sweet."
+      },
+      {
+        "correct": "He cut the cake into eight pieces.",
+        "flippedLogic": "He cut the salad into eight pieces."
+      }
+    ],
+    "decoys": [
+      "soup",
+      "salad"
+    ],
+    "hebrew": "עוגה"
   },
   {
     "word": "transform",
@@ -6704,16 +6811,43 @@
     "l1Hebrew": "לממן"
   },
   {
-    "lemma": "boot",
-    "level": 4,
-    "chillSentence": "I need to zip up my warm leather boot before going outside.",
-    "sharpSentence": "The operating system may fail to boot if the primary storage drive is disconnected.",
-    "l2Rephrase": "sturdy footwear or start a computer",
-    "synonymDistractors": [
-      "lightweight sandal",
-      "paper envelope"
+    "word": "boot",
+    "difficulty": 4,
+    "sentences": [
+      "He put on a boot and went out.",
+      "The boot was full of mud.",
+      "She lost a boot in the snow."
     ],
-    "l1Hebrew": "מגף"
+    "plainMeaning": "a strong shoe that covers the foot and ankle",
+    "everyday": "high shoe",
+    "everydays": [
+      "high shoe",
+      "high shoe",
+      "high shoe"
+    ],
+    "trueMeaningPair": {
+      "correct": "He put on a boot and went out.",
+      "flippedLogic": "He put on a sandal and went out."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He put on a boot and went out.",
+        "flippedLogic": "He put on a sandal and went out."
+      },
+      {
+        "correct": "The boot was full of mud.",
+        "flippedLogic": "The sandal was full of mud."
+      },
+      {
+        "correct": "She lost a boot in the snow.",
+        "flippedLogic": "She lost a glove in the snow."
+      }
+    ],
+    "decoys": [
+      "sandal",
+      "glove"
+    ],
+    "hebrew": "מגף"
   },
   {
     "word": "accurate",
@@ -7596,16 +7730,43 @@
     "hebrew": "לאטום"
   },
   {
-    "lemma": "tube",
-    "level": 4,
-    "chillSentence": "I need to buy a new tube of toothpaste from the shop.",
-    "sharpSentence": "Water flows through a microscopic glass tube during the microfluidic analysis procedure.",
-    "l2Rephrase": "A long hollow cylinder for liquids.",
-    "synonymDistractors": [
-      "Solid block",
-      "Flat sheet"
+    "word": "tube",
+    "difficulty": 4,
+    "sentences": [
+      "Air flows through the tube.",
+      "The doctor used a thin tube.",
+      "A glass tube broke."
     ],
-    "l1Hebrew": "צינור"
+    "plainMeaning": "a long hollow pipe of metal, glass or plastic",
+    "everyday": "long hollow pipe",
+    "everydays": [
+      "long hollow pipe",
+      "long hollow pipe",
+      "long hollow pipe"
+    ],
+    "trueMeaningPair": {
+      "correct": "Air flows through the tube.",
+      "flippedLogic": "Air flows through the rope."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Air flows through the tube.",
+        "flippedLogic": "Air flows through the rope."
+      },
+      {
+        "correct": "The doctor used a thin tube.",
+        "flippedLogic": "The doctor used a thin rope."
+      },
+      {
+        "correct": "A glass tube broke.",
+        "flippedLogic": "A glass sheet broke."
+      }
+    ],
+    "decoys": [
+      "rope",
+      "sheet"
+    ],
+    "hebrew": "צינור"
   },
   {
     "word": "tower",
@@ -8871,28 +9032,82 @@
     "hebrew": "להסתגל"
   },
   {
-    "lemma": "sand",
-    "level": 4,
-    "chillSentence": "The kids built a huge castle out of wet sand.",
-    "sharpSentence": "Wind erosion constantly transports fine sand particles across the arid landscape of the desert.",
-    "l2Rephrase": "tiny grains of crushed rock",
-    "synonymDistractors": [
-      "hard granite",
-      "thick mud"
+    "word": "sand",
+    "difficulty": 4,
+    "sentences": [
+      "Children played in the sand.",
+      "There was sand in my shoes.",
+      "The sand was hot underfoot."
     ],
-    "l1Hebrew": "חוֹל"
+    "plainMeaning": "tiny grains of rock found on beaches",
+    "everyday": "beach grains",
+    "everydays": [
+      "beach grains",
+      "beach grains",
+      "beach grains"
+    ],
+    "trueMeaningPair": {
+      "correct": "Children played in the sand.",
+      "flippedLogic": "Children played in the snow."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Children played in the sand.",
+        "flippedLogic": "Children played in the snow."
+      },
+      {
+        "correct": "There was sand in my shoes.",
+        "flippedLogic": "There was water in my shoes."
+      },
+      {
+        "correct": "The sand was hot underfoot.",
+        "flippedLogic": "The water was hot underfoot."
+      }
+    ],
+    "decoys": [
+      "water",
+      "snow"
+    ],
+    "hebrew": "חול"
   },
   {
-    "lemma": "cap",
-    "level": 4,
-    "chillSentence": "He wore a warm blue cap on his head today.",
-    "sharpSentence": "Governments often implement a regulatory carbon cap to limit industrial greenhouse gas emissions effectively.",
-    "l2Rephrase": "a top cover or limit",
-    "synonymDistractors": [
-      "a wide base",
-      "an open hole"
+    "word": "cap",
+    "difficulty": 4,
+    "sentences": [
+      "He wore a baseball cap.",
+      "The cap hid his eyes.",
+      "She took off her cap."
     ],
-    "l1Hebrew": "כַּפְתּוֹר / מִכְסֶה"
+    "plainMeaning": "a soft flat hat with a peak",
+    "everyday": "soft hat",
+    "everydays": [
+      "soft hat",
+      "soft hat",
+      "soft hat"
+    ],
+    "trueMeaningPair": {
+      "correct": "He wore a baseball cap.",
+      "flippedLogic": "He wore a baseball glove."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He wore a baseball cap.",
+        "flippedLogic": "He wore a baseball glove."
+      },
+      {
+        "correct": "The cap hid his eyes.",
+        "flippedLogic": "The scarf hid his eyes."
+      },
+      {
+        "correct": "She took off her cap.",
+        "flippedLogic": "She took off her glove."
+      }
+    ],
+    "decoys": [
+      "glove",
+      "scarf"
+    ],
+    "hebrew": "כובע מצחיה"
   },
   {
     "lemma": "prompt",

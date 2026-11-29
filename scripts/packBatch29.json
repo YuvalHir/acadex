@@ -1,0 +1,274 @@
+[
+ {
+  "word": "beer",
+  "sentences": [
+   "He ordered a cold beer.",
+   "The beer was too bitter.",
+   "They drank beer after the match."
+  ],
+  "plainMeaning": "an alcoholic drink made from malted grain",
+  "everyday": "malt drink",
+  "everydays": [
+   "malt drink",
+   "malt drink",
+   "malt drink"
+  ],
+  "hebrew": "בירה",
+  "decoys": [
+   "milk",
+   "juice"
+  ],
+  "pairs": [
+   [
+    "He ordered a cold beer.",
+    "He ordered a cold juice."
+   ],
+   [
+    "The beer was too bitter.",
+    "The juice was too bitter."
+   ],
+   [
+    "They drank beer after the match.",
+    "They drank milk after the match."
+   ]
+  ]
+ },
+ {
+  "word": "cake",
+  "sentences": [
+   "She baked a cake for his birthday.",
+   "The cake was very sweet.",
+   "He cut the cake into eight pieces."
+  ],
+  "plainMeaning": "a sweet food made by baking flour, sugar and eggs",
+  "everyday": "sweet baked treat",
+  "everydays": [
+   "sweet baked treat",
+   "sweet baked treat",
+   "sweet baked treat"
+  ],
+  "hebrew": "עוגה",
+  "decoys": [
+   "soup",
+   "salad"
+  ],
+  "pairs": [
+   [
+    "She baked a cake for his birthday.",
+    "She baked a salad for his birthday."
+   ],
+   [
+    "The cake was very sweet.",
+    "The soup was very sweet."
+   ],
+   [
+    "He cut the cake into eight pieces.",
+    "He cut the salad into eight pieces."
+   ]
+  ]
+ },
+ {
+  "word": "cap",
+  "sentences": [
+   "He wore a baseball cap.",
+   "The cap hid his eyes.",
+   "She took off her cap."
+  ],
+  "plainMeaning": "a soft flat hat with a peak",
+  "everyday": "soft hat",
+  "everydays": [
+   "soft hat",
+   "soft hat",
+   "soft hat"
+  ],
+  "hebrew": "כובע מצחיה",
+  "decoys": [
+   "glove",
+   "scarf"
+  ],
+  "pairs": [
+   [
+    "He wore a baseball cap.",
+    "He wore a baseball glove."
+   ],
+   [
+    "The cap hid his eyes.",
+    "The scarf hid his eyes."
+   ],
+   [
+    "She took off her cap.",
+    "She took off her glove."
+   ]
+  ]
+ },
+ {
+  "word": "sand",
+  "sentences": [
+   "Children played in the sand.",
+   "There was sand in my shoes.",
+   "The sand was hot underfoot."
+  ],
+  "plainMeaning": "tiny grains of rock found on beaches",
+  "everyday": "beach grains",
+  "everydays": [
+   "beach grains",
+   "beach grains",
+   "beach grains"
+  ],
+  "hebrew": "חול",
+  "decoys": [
+   "water",
+   "snow"
+  ],
+  "pairs": [
+   [
+    "Children played in the sand.",
+    "Children played in the snow."
+   ],
+   [
+    "There was sand in my shoes.",
+    "There was water in my shoes."
+   ],
+   [
+    "The sand was hot underfoot.",
+    "The water was hot underfoot."
+   ]
+  ]
+ },
+ {
+  "word": "tube",
+  "sentences": [
+   "Air flows through the tube.",
+   "The doctor used a thin tube.",
+   "A glass tube broke."
+  ],
+  "plainMeaning": "a long hollow pipe of metal, glass or plastic",
+  "everyday": "long hollow pipe",
+  "everydays": [
+   "long hollow pipe",
+   "long hollow pipe",
+   "long hollow pipe"
+  ],
+  "hebrew": "צינור",
+  "decoys": [
+   "rope",
+   "sheet"
+  ],
+  "pairs": [
+   [
+    "Air flows through the tube.",
+    "Air flows through the rope."
+   ],
+   [
+    "The doctor used a thin tube.",
+    "The doctor used a thin rope."
+   ],
+   [
+    "A glass tube broke.",
+    "A glass sheet broke."
+   ]
+  ]
+ },
+ {
+  "word": "boot",
+  "sentences": [
+   "He put on a boot and went out.",
+   "The boot was full of mud.",
+   "She lost a boot in the snow."
+  ],
+  "plainMeaning": "a strong shoe that covers the foot and ankle",
+  "everyday": "high shoe",
+  "everydays": [
+   "high shoe",
+   "high shoe",
+   "high shoe"
+  ],
+  "hebrew": "מגף",
+  "decoys": [
+   "sandal",
+   "glove"
+  ],
+  "pairs": [
+   [
+    "He put on a boot and went out.",
+    "He put on a sandal and went out."
+   ],
+   [
+    "The boot was full of mud.",
+    "The sandal was full of mud."
+   ],
+   [
+    "She lost a boot in the snow.",
+    "She lost a glove in the snow."
+   ]
+  ]
+ },
+ {
+  "word": "soil",
+  "sentences": [
+   "Plants need rich soil.",
+   "The soil was dry and hard.",
+   "She dug the soil by hand."
+  ],
+  "plainMeaning": "the top layer of earth where plants grow",
+  "everyday": "earth",
+  "everydays": [
+   "earth",
+   "earth",
+   "earth"
+  ],
+  "hebrew": "אדמה",
+  "decoys": [
+   "rock",
+   "water"
+  ],
+  "pairs": [
+   [
+    "Plants need rich soil.",
+    "Plants need rich rock."
+   ],
+   [
+    "The soil was dry and hard.",
+    "The rock was dry and hard."
+   ],
+   [
+    "She dug the soil by hand.",
+    "She dug the water by hand."
+   ]
+  ]
+ },
+ {
+  "word": "steel",
+  "sentences": [
+   "The bridge is made of steel.",
+   "He bought a steel knife.",
+   "The steel frame held firm."
+  ],
+  "plainMeaning": "a hard strong metal made from iron",
+  "everyday": "strong metal",
+  "everydays": [
+   "strong metal",
+   "strong metal",
+   "strong metal"
+  ],
+  "hebrew": "פלדה",
+  "decoys": [
+   "wood",
+   "glass"
+  ],
+  "pairs": [
+   [
+    "The bridge is made of steel.",
+    "The bridge is made of wood."
+   ],
+   [
+    "He bought a steel knife.",
+    "He bought a wood knife."
+   ],
+   [
+    "The strong metal frame held firm.",
+    "The paper frame held firm."
+   ]
+  ]
+ }
+]
