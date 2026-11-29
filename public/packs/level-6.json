@@ -1038,16 +1038,38 @@
     "l1Hebrew": "תְּלוּת"
   },
   {
-    "lemma": "depict",
-    "level": 6,
-    "chillSentence": "The new mural on the brick wall shows local wildlife.",
-    "sharpSentence": "Historical archives depict the complex social dynamics of the industrial revolution.",
-    "l2Rephrase": "show or represent by drawing",
-    "synonymDistractors": [
-      "erase completely",
-      "hide away"
+    "word": "depict",
+    "difficulty": 6,
+    "sentences": [
+      "The painting seems to depict a harvest scene.",
+      "The film does not depict the war realistically.",
+      "Ancient carvings depict animals and hunters."
     ],
-    "l1Hebrew": "תִּאֵר / הִצִּיג"
+    "plainMeaning": "to show or describe something in a picture or in words",
+    "everyday": "show",
+    "trueMeaningPair": {
+      "correct": "The painting seems to show a harvest scene.",
+      "flippedLogic": "The painting seems to hide a harvest scene."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The painting seems to show a harvest scene.",
+        "flippedLogic": "The painting seems to hide a harvest scene."
+      },
+      {
+        "correct": "The film does not show the war realistically.",
+        "flippedLogic": "The film shows the war very realistically."
+      },
+      {
+        "correct": "Ancient carvings show animals and hunters.",
+        "flippedLogic": "Ancient carvings never show animals or hunters."
+      }
+    ],
+    "decoys": [
+      "measure",
+      "persuade"
+    ],
+    "hebrew": "לתאר / לצייר"
   },
   {
     "lemma": "derivative",
@@ -1134,16 +1156,38 @@
     "l1Hebrew": "סְטִיָּה"
   },
   {
-    "lemma": "diagnose",
-    "level": 6,
-    "chillSentence": "The mechanic will diagnose the strange engine noise today.",
-    "sharpSentence": "Physicians use advanced imaging technology to accurately diagnose complex medical conditions.",
-    "l2Rephrase": "to identify the cause of a problem",
-    "synonymDistractors": [
-      "to repair completely",
-      "to ignore an issue"
+    "word": "diagnose",
+    "difficulty": 6,
+    "sentences": [
+      "Doctors can usually diagnose a patient from a simple test.",
+      "It took months to diagnose her condition.",
+      "The software can diagnose faulty cables automatically."
     ],
-    "l1Hebrew": "לאבחן"
+    "plainMeaning": "to find out what is wrong by examining signs and symptoms",
+    "everyday": "find out what is wrong with",
+    "trueMeaningPair": {
+      "correct": "Doctors can usually find out what is wrong with a patient from a simple test.",
+      "flippedLogic": "Doctors can never find out what is wrong with a patient from a simple test."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Doctors can usually find out what is wrong with a patient from a simple test.",
+        "flippedLogic": "Doctors can never find out what is wrong with a patient from a simple test."
+      },
+      {
+        "correct": "It took months to find out what was wrong with her condition.",
+        "flippedLogic": "It took one minute to find out what was wrong with her condition."
+      },
+      {
+        "correct": "The software can find out what is wrong with faulty cables automatically.",
+        "flippedLogic": "The software cannot detect faulty cables."
+      }
+    ],
+    "decoys": [
+      "prevent",
+      "announce"
+    ],
+    "hebrew": "לאבחן"
   },
   {
     "lemma": "diagnosis",

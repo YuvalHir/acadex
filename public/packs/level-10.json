@@ -144,16 +144,38 @@
     "l1Hebrew": "חסות"
   },
   {
-    "lemma": "spontaneous",
-    "level": 10,
-    "chillSentence": "The crowd burst into spontaneous applause when she finished singing.",
-    "sharpSentence": "Radioactive decay is a spontaneous process that occurs without external energy input.",
-    "l2Rephrase": "happening naturally without external planning",
-    "synonymDistractors": [
-      "carefully scripted",
-      "delayed response"
+    "word": "spontaneous",
+    "difficulty": 10,
+    "sentences": [
+      "The crowd broke into spontaneous applause.",
+      "It was a spontaneous decision to take the earlier train.",
+      "Spontaneous conversations often lead to new ideas."
     ],
-    "l1Hebrew": "ספונטני"
+    "plainMeaning": "done naturally, without planning",
+    "everyday": "unplanned",
+    "trueMeaningPair": {
+      "correct": "The crowd broke into applause nobody had planned.",
+      "flippedLogic": "The crowd broke into applause that had been planned."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The crowd broke into applause nobody had planned.",
+        "flippedLogic": "The crowd broke into applause that had been planned."
+      },
+      {
+        "correct": "It was an unplanned decision to take the earlier train.",
+        "flippedLogic": "It was a carefully planned decision to take the earlier train."
+      },
+      {
+        "correct": "Unplanned conversations often lead to new ideas.",
+        "flippedLogic": "Carefully planned conversations never lead to new ideas."
+      }
+    ],
+    "decoys": [
+      "scheduled",
+      "rehearsed"
+    ],
+    "hebrew": "ספונטני"
   },
   {
     "lemma": "spray",
@@ -305,17 +327,38 @@
     "l1Hebrew": "גירוי"
   },
   {
-    "lemma": "straightforward",
-    "level": 10,
-    "elliptical": false,
-    "chillSentence": "Following the baking recipe instructions is very straightforward for beginners.",
-    "sharpSentence": "The software update provided a straightforward method for fixing the security vulnerability.",
-    "l2Rephrase": "easy to understand and simple",
-    "synonymDistractors": [
-      "deeply confusing",
-      "morally ambiguous"
+    "word": "straightforward",
+    "difficulty": 10,
+    "sentences": [
+      "The instructions are straightforward and take five minutes.",
+      "It was not a straightforward decision.",
+      "A straightforward answer is better than a clever excuse."
     ],
-    "l1Hebrew": "ישיר / פשוט"
+    "plainMeaning": "simple and easy to understand or do; honest and direct",
+    "everyday": "easy and direct",
+    "trueMeaningPair": {
+      "correct": "The instructions are easy and direct and take five minutes.",
+      "flippedLogic": "The instructions are complicated and take five hours."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The instructions are easy and direct and take five minutes.",
+        "flippedLogic": "The instructions are complicated and take five hours."
+      },
+      {
+        "correct": "It was not an easy, direct decision.",
+        "flippedLogic": "It was a very easy decision."
+      },
+      {
+        "correct": "An honest, direct answer is better than a clever excuse.",
+        "flippedLogic": "A clever excuse is better than an honest answer."
+      }
+    ],
+    "decoys": [
+      "ambiguous",
+      "reluctant"
+    ],
+    "hebrew": "פשוט / ישיר"
   },
   {
     "lemma": "strand",
@@ -1218,16 +1261,38 @@
     "l1Hebrew": "מְסֻבָּךְ, טִרְדָּנִי"
   },
   {
-    "lemma": "trivial",
-    "level": 10,
-    "chillSentence": "Do not worry about such trivial mistakes on your test.",
-    "sharpSentence": "The researchers dismissed the minor data fluctuations as trivial background noise.",
-    "l2Rephrase": "of little importance or value",
-    "synonymDistractors": [
-      "extremely complex",
-      "highly dangerous"
+    "word": "trivial",
+    "difficulty": 10,
+    "sentences": [
+      "The difference between the two options is trivial.",
+      "Do not worry about trivial mistakes.",
+      "She dismissed the problem as trivial."
     ],
-    "l1Hebrew": "שולי"
+    "plainMeaning": "of very little value or importance",
+    "everyday": "minor",
+    "trueMeaningPair": {
+      "correct": "The difference between the two options is minor.",
+      "flippedLogic": "The difference between the two options is major."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The difference between the two options is minor.",
+        "flippedLogic": "The difference between the two options is major."
+      },
+      {
+        "correct": "Do not worry about minor mistakes.",
+        "flippedLogic": "Do worry about minor mistakes."
+      },
+      {
+        "correct": "She said the problem was minor.",
+        "flippedLogic": "She said the problem was serious."
+      }
+    ],
+    "decoys": [
+      "substantial",
+      "urgent"
+    ],
+    "hebrew": "פעוט / טריוויאלי"
   },
   {
     "lemma": "tropical",
@@ -1470,28 +1535,72 @@
     "l1Hebrew": "הֶגֶה, אֲמִירָה"
   },
   {
-    "lemma": "vague",
-    "level": 10,
-    "chillSentence": "His explanation was so vague that nobody understood the plan.",
-    "sharpSentence": "The preliminary satellite images provided only vague details of the geographical terrain.",
-    "l2Rephrase": "Unclear or lacking precise detail.",
-    "synonymDistractors": [
-      "extremely sharp",
-      "fully confirmed"
+    "word": "vague",
+    "difficulty": 10,
+    "sentences": [
+      "Her answer was too vague to be useful.",
+      "I have only a vague memory of the trip.",
+      "The rules are vague about who can apply."
     ],
-    "l1Hebrew": "עֲמוּם, לֹא בָּרוּר"
+    "plainMeaning": "not clear or exact",
+    "everyday": "unclear",
+    "trueMeaningPair": {
+      "correct": "Her answer was too unclear to be useful.",
+      "flippedLogic": "Her answer was clear enough to be useful."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Her answer was too unclear to be useful.",
+        "flippedLogic": "Her answer was clear enough to be useful."
+      },
+      {
+        "correct": "I have only a faint, unclear memory of the trip.",
+        "flippedLogic": "I have a sharp, clear memory of the trip."
+      },
+      {
+        "correct": "The rules are not clear about who can apply.",
+        "flippedLogic": "The rules are clear about who can apply."
+      }
+    ],
+    "decoys": [
+      "precise",
+      "generous"
+    ],
+    "hebrew": "מעורפל"
   },
   {
-    "lemma": "valid",
-    "level": 10,
-    "chillSentence": "She raised a valid point about the budget during our chat.",
-    "sharpSentence": "Researchers must ensure their experimental methodology remains valid across all trial groups.",
-    "l2Rephrase": "Logically sound and well-founded.",
-    "synonymDistractors": [
-      "proven false",
-      "completely expired"
+    "word": "valid",
+    "difficulty": 10,
+    "sentences": [
+      "She made a valid point about the cost.",
+      "The teacher said my objection was valid.",
+      "It is a valid concern, but the risk is small."
     ],
-    "l1Hebrew": "תָּקֵף, נָכוֹן"
+    "plainMeaning": "reasonable and correct; acceptable by logic or rules",
+    "everyday": "fair",
+    "trueMeaningPair": {
+      "correct": "She made a fair point about the cost.",
+      "flippedLogic": "She made an unfair point about the cost."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She made a fair point about the cost.",
+        "flippedLogic": "She made an unfair point about the cost."
+      },
+      {
+        "correct": "The teacher said my objection was fair.",
+        "flippedLogic": "The teacher said my objection was unfair."
+      },
+      {
+        "correct": "It is a fair concern, but the risk is small.",
+        "flippedLogic": "It is a silly concern, and the risk is huge."
+      }
+    ],
+    "decoys": [
+      "optional",
+      "temporary"
+    ],
+    "hebrew": "תקף / מוצדק"
   },
   {
     "lemma": "validity",
@@ -1782,16 +1891,38 @@
     "l1Hebrew": "מי ש..."
   },
   {
-    "lemma": "widespread",
-    "level": 10,
-    "chillSentence": "The new cafe gained widespread popularity across the local neighborhood.",
-    "sharpSentence": "The software patch successfully resolved a widespread vulnerability affecting corporate servers globally.",
-    "l2Rephrase": "Found across a large area.",
-    "synonymDistractors": [
-      "Deeply hidden",
-      "Narrowly focused"
+    "word": "widespread",
+    "difficulty": 10,
+    "sentences": [
+      "Concern about the new law is widespread.",
+      "Colds are widespread in winter.",
+      "The practice was once widespread in rural areas."
     ],
-    "l1Hebrew": "נרחב"
+    "plainMeaning": "found or happening in many places or among many people",
+    "everyday": "common",
+    "trueMeaningPair": {
+      "correct": "Concern about the new law is common.",
+      "flippedLogic": "Concern about the new law is rare."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Concern about the new law is common.",
+        "flippedLogic": "Concern about the new law is rare."
+      },
+      {
+        "correct": "Colds are common in winter.",
+        "flippedLogic": "Colds are rare in winter."
+      },
+      {
+        "correct": "The practice was once common in rural areas.",
+        "flippedLogic": "The practice was once rare in rural areas."
+      }
+    ],
+    "decoys": [
+      "isolated",
+      "temporary"
+    ],
+    "hebrew": "נפוץ"
   },
   {
     "lemma": "wisdom",

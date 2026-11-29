@@ -1,0 +1,640 @@
+[
+ {
+  "word": "assess",
+  "sentences": [
+   "Teachers assess progress with short weekly quizzes.",
+   "Engineers must assess the risk before the bridge reopens.",
+   "It is hard to assess a new drug without long trials."
+  ],
+  "plainMeaning": "to judge the quality, size or value of something carefully",
+  "everyday": "judge",
+  "hebrew": "להעריך",
+  "decoys": [
+   "ignore",
+   "reward"
+  ],
+  "pairs": [
+   [
+    "Teachers judge progress with short weekly quizzes.",
+    "Teachers never judge progress."
+   ],
+   [
+    "Engineers must judge the risk before the bridge reopens.",
+    "Engineers must ignore the risk before the bridge reopens."
+   ],
+   [
+    "It is hard to judge a new drug without long trials.",
+    "It is easy to judge a new drug without any trials."
+   ]
+  ]
+ },
+ {
+  "word": "amplify",
+  "sentences": [
+   "Microphones amplify the sound of a small voice.",
+   "Social media can amplify rumours within minutes.",
+   "Stress tends to amplify small worries."
+  ],
+  "plainMeaning": "to make something stronger, louder or more powerful",
+  "everyday": "boost",
+  "hebrew": "להגביר",
+  "decoys": [
+   "silence",
+   "estimate"
+  ],
+  "pairs": [
+   [
+    "Microphones boost the sound of a small voice.",
+    "Microphones shrink the sound of a small voice."
+   ],
+   [
+    "Social media can boost rumours within minutes.",
+    "Social media can kill rumours within minutes."
+   ],
+   [
+    "Stress tends to boost small worries.",
+    "Stress tends to remove small worries."
+   ]
+  ]
+ },
+ {
+  "word": "constrain",
+  "sentences": [
+   "A tight budget will constrain what the team can build.",
+   "Old laws constrain how cities can grow.",
+   "Fear of failure can constrain creative thinking."
+  ],
+  "plainMeaning": "to limit or hold back someone's freedom or something's growth",
+  "everyday": "hold back",
+  "hebrew": "להגביל / לרסן",
+  "decoys": [
+   "encourage",
+   "announce"
+  ],
+  "pairs": [
+   [
+    "A tight budget will hold back what the team can build.",
+    "A tight budget will let the team build anything."
+   ],
+   [
+    "Old laws hold back how cities can grow.",
+    "Old laws speed up how cities can grow."
+   ],
+   [
+    "Fear of failure can hold back creative thinking.",
+    "Fear of failure can free creative thinking."
+   ]
+  ]
+ },
+ {
+  "word": "converge",
+  "sentences": [
+   "Several roads converge at the old market.",
+   "Opinions began to converge after a long debate.",
+   "The two rivers converge just before the sea."
+  ],
+  "plainMeaning": "to come together at one point or become similar",
+  "everyday": "come together",
+  "hebrew": "להתכנס / להתלכד",
+  "decoys": [
+   "diverge",
+   "separate"
+  ],
+  "pairs": [
+   [
+    "Several roads come together at the old market.",
+    "Several roads lead away from the old market in different directions."
+   ],
+   [
+    "Opinions began to come together after a long debate.",
+    "Opinions began to move further apart after a long debate."
+   ],
+   [
+    "The two rivers come together just before the sea.",
+    "The two rivers split apart just before the sea."
+   ]
+  ]
+ },
+ {
+  "word": "acute",
+  "sentences": [
+   "The region faces an acute shortage of clean water.",
+   "He felt acute pain in his lower back.",
+   "Doctors treat acute infections quickly."
+  ],
+  "plainMeaning": "very serious or sharp; intense",
+  "everyday": "severe",
+  "hebrew": "חריף / חמור",
+  "decoys": [
+   "mild",
+   "gradual"
+  ],
+  "pairs": [
+   [
+    "The region faces a severe shortage of clean water.",
+    "The region faces a tiny shortage of clean water."
+   ],
+   [
+    "He felt severe pain in his lower back.",
+    "He felt only a faint ache in his lower back."
+   ],
+   [
+    "Doctors treat severe infections quickly.",
+    "Doctors ignore severe infections."
+   ]
+  ]
+ },
+ {
+  "word": "bizarre",
+  "sentences": [
+   "The film has a bizarre ending that nobody expected.",
+   "It is bizarre that the shop closes at noon.",
+   "They made a bizarre request for green carpets."
+  ],
+  "plainMeaning": "very strange and unusual",
+  "everyday": "really strange",
+  "hebrew": "מוזר",
+  "decoys": [
+   "ordinary",
+   "reliable"
+  ],
+  "pairs": [
+   [
+    "The film has a really strange ending that nobody expected.",
+    "The film has a normal ending that everybody expected."
+   ],
+   [
+    "It is really strange that the shop closes at noon.",
+    "It is perfectly normal that the shop closes at noon."
+   ],
+   [
+    "They made a really strange request for green carpets.",
+    "They made a sensible request for plain carpets."
+   ]
+  ]
+ },
+ {
+  "word": "chronic",
+  "sentences": [
+   "She suffers from chronic back pain.",
+   "Chronic shortages of staff slowed the clinic.",
+   "The city has a chronic problem with traffic."
+  ],
+  "plainMeaning": "lasting a long time or constantly returning",
+  "everyday": "long-lasting",
+  "hebrew": "כרוני",
+  "decoys": [
+   "sudden",
+   "imaginary"
+  ],
+  "pairs": [
+   [
+    "She suffers from back pain that lasts a long time.",
+    "She suffers from back pain that lasts only a moment."
+   ],
+   [
+    "Long-lasting shortages of staff slowed the clinic.",
+    "One-day shortages of staff slowed the clinic."
+   ],
+   [
+    "The city has a long-lasting problem with traffic.",
+    "The city has a brand-new problem with traffic."
+   ]
+  ]
+ },
+ {
+  "word": "comparable",
+  "sentences": [
+   "The two phones have comparable prices.",
+   "Her results are comparable to those of the professionals.",
+   "There is no comparable case in the history of the law."
+  ],
+  "plainMeaning": "similar enough to be compared",
+  "everyday": "similar",
+  "hebrew": "דומה / בר השוואה",
+  "decoys": [
+   "contradictory",
+   "remarkable"
+  ],
+  "pairs": [
+   [
+    "The two phones have similar prices.",
+    "The two phones have very different prices."
+   ],
+   [
+    "Her results are similar to those of the professionals.",
+    "Her results are far worse than those of the professionals."
+   ],
+   [
+    "There is no similar case in the history of the law.",
+    "There are many similar cases in the history of the law."
+   ]
+  ]
+ },
+ {
+  "word": "depict",
+  "sentences": [
+   "The painting seems to depict a harvest scene.",
+   "The film does not depict the war realistically.",
+   "Ancient carvings depict animals and hunters."
+  ],
+  "plainMeaning": "to show or describe something in a picture or in words",
+  "everyday": "show",
+  "hebrew": "לתאר / לצייר",
+  "decoys": [
+   "measure",
+   "persuade"
+  ],
+  "pairs": [
+   [
+    "The painting seems to show a harvest scene.",
+    "The painting seems to hide a harvest scene."
+   ],
+   [
+    "The film does not show the war realistically.",
+    "The film shows the war very realistically."
+   ],
+   [
+    "Ancient carvings show animals and hunters.",
+    "Ancient carvings never show animals or hunters."
+   ]
+  ]
+ },
+ {
+  "word": "diagnose",
+  "sentences": [
+   "Doctors can usually diagnose a patient from a simple test.",
+   "It took months to diagnose her condition.",
+   "The software can diagnose faulty cables automatically."
+  ],
+  "plainMeaning": "to find out what is wrong by examining signs and symptoms",
+  "everyday": "find out what is wrong with",
+  "hebrew": "לאבחן",
+  "decoys": [
+   "prevent",
+   "announce"
+  ],
+  "pairs": [
+   [
+    "Doctors can usually find out what is wrong with a patient from a simple test.",
+    "Doctors can never find out what is wrong with a patient from a simple test."
+   ],
+   [
+    "It took months to find out what was wrong with her condition.",
+    "It took one minute to find out what was wrong with her condition."
+   ],
+   [
+    "The software can find out what is wrong with faulty cables automatically.",
+    "The software cannot detect faulty cables."
+   ]
+  ]
+ },
+ {
+  "word": "obtain",
+  "sentences": [
+   "You need a permit to obtain the building licence.",
+   "Researchers obtain samples from the river every week.",
+   "It is easy to obtain cheap loans, but hard to repay them."
+  ],
+  "plainMeaning": "to get something, usually by effort",
+  "everyday": "get hold of",
+  "hebrew": "להשיג",
+  "decoys": [
+   "refuse",
+   "borrow"
+  ],
+  "pairs": [
+   [
+    "You need a permit to get hold of the building licence.",
+    "You need a permit to give away the building licence."
+   ],
+   [
+    "Researchers get hold of samples from the river every week.",
+    "Researchers throw samples into the river every week."
+   ],
+   [
+    "It is easy to get hold of cheap loans, but hard to repay them.",
+    "It is hard to get hold of cheap loans, but easy to repay them."
+   ]
+  ]
+ },
+ {
+  "word": "obscure",
+  "sentences": [
+   "The author is an obscure poet from a small village.",
+   "She cited an obscure study that few people had read.",
+   "The band stayed obscure until a film used its song."
+  ],
+  "plainMeaning": "not well known; hard to notice or understand",
+  "everyday": "little known",
+  "hebrew": "סתום / לא ידוע",
+  "decoys": [
+   "obvious",
+   "famous"
+  ],
+  "pairs": [
+   [
+    "The author is a little known poet from a small village.",
+    "The author is a famous poet from a small village."
+   ],
+   [
+    "She cited a little known study that few people had read.",
+    "She cited a famous study that everyone had read."
+   ],
+   [
+    "The band stayed little known until a film used its song.",
+    "The band was famous long before a film used its song."
+   ]
+  ]
+ },
+ {
+  "word": "optimal",
+  "sentences": [
+   "The optimal temperature for the experiment is twenty degrees.",
+   "This is not the optimal solution, but it works.",
+   "Sleep is optimal when the room is dark and quiet."
+  ],
+  "plainMeaning": "the best possible; most favourable",
+  "everyday": "best possible",
+  "hebrew": "אופטימלי",
+  "decoys": [
+   "negligible",
+   "arbitrary"
+  ],
+  "pairs": [
+   [
+    "The best possible temperature for the experiment is twenty degrees.",
+    "The worst possible temperature for the experiment is twenty degrees."
+   ],
+   [
+    "This is not the best possible solution, but it works.",
+    "This is the best possible solution, and it works."
+   ],
+   [
+    "Sleep is at its best when the room is dark and quiet.",
+    "Sleep is at its worst when the room is dark and quiet."
+   ]
+  ]
+ },
+ {
+  "word": "overlap",
+  "sentences": [
+   "The two courses overlap in the first month.",
+   "Our working hours overlap for only two hours.",
+   "Their roles overlap, so tasks are sometimes done twice."
+  ],
+  "plainMeaning": "to cover part of the same area, time or subject",
+  "everyday": "cross over",
+  "hebrew": "לחפוף",
+  "decoys": [
+   "conflict",
+   "expire"
+  ],
+  "pairs": [
+   [
+    "The two courses cover some of the same material in the first month.",
+    "The two courses have nothing in common in the first month."
+   ],
+   [
+    "Our working hours share two hours at the same time.",
+    "Our working hours never meet."
+   ],
+   [
+    "Their roles share some of the same work, so tasks are sometimes done twice.",
+    "Their roles are completely separate, so tasks are never done twice."
+   ]
+  ]
+ },
+ {
+  "word": "partial",
+  "sentences": [
+   "The company made a partial refund.",
+   "A partial list of names was released.",
+   "The test gave only a partial answer."
+  ],
+  "plainMeaning": "not complete; only a part of the whole",
+  "everyday": "limited",
+  "hebrew": "חלקי",
+  "decoys": [
+   "generous",
+   "permanent"
+  ],
+  "pairs": [
+   [
+    "The company made a limited refund, not the full amount.",
+    "The company made a full refund."
+   ],
+   [
+    "A limited list of names was released, not all of them.",
+    "A full list of names was released."
+   ],
+   [
+    "The test gave only a limited answer, not the whole one.",
+    "The test gave a full answer."
+   ]
+  ]
+ },
+ {
+  "word": "spontaneous",
+  "sentences": [
+   "The crowd broke into spontaneous applause.",
+   "It was a spontaneous decision to take the earlier train.",
+   "Spontaneous conversations often lead to new ideas."
+  ],
+  "plainMeaning": "done naturally, without planning",
+  "everyday": "unplanned",
+  "hebrew": "ספונטני",
+  "decoys": [
+   "scheduled",
+   "rehearsed"
+  ],
+  "pairs": [
+   [
+    "The crowd broke into applause nobody had planned.",
+    "The crowd broke into applause that had been planned."
+   ],
+   [
+    "It was an unplanned decision to take the earlier train.",
+    "It was a carefully planned decision to take the earlier train."
+   ],
+   [
+    "Unplanned conversations often lead to new ideas.",
+    "Carefully planned conversations never lead to new ideas."
+   ]
+  ]
+ },
+ {
+  "word": "straightforward",
+  "sentences": [
+   "The instructions are straightforward and take five minutes.",
+   "It was not a straightforward decision.",
+   "A straightforward answer is better than a clever excuse."
+  ],
+  "plainMeaning": "simple and easy to understand or do; honest and direct",
+  "everyday": "easy and direct",
+  "hebrew": "פשוט / ישיר",
+  "decoys": [
+   "ambiguous",
+   "reluctant"
+  ],
+  "pairs": [
+   [
+    "The instructions are easy and direct and take five minutes.",
+    "The instructions are complicated and take five hours."
+   ],
+   [
+    "It was not an easy, direct decision.",
+    "It was a very easy decision."
+   ],
+   [
+    "An honest, direct answer is better than a clever excuse.",
+    "A clever excuse is better than an honest answer."
+   ]
+  ]
+ },
+ {
+  "word": "trivial",
+  "sentences": [
+   "The difference between the two options is trivial.",
+   "Do not worry about trivial mistakes.",
+   "She dismissed the problem as trivial."
+  ],
+  "plainMeaning": "of very little value or importance",
+  "everyday": "minor",
+  "hebrew": "פעוט / טריוויאלי",
+  "decoys": [
+   "substantial",
+   "urgent"
+  ],
+  "pairs": [
+   [
+    "The difference between the two options is minor.",
+    "The difference between the two options is major."
+   ],
+   [
+    "Do not worry about minor mistakes.",
+    "Do worry about minor mistakes."
+   ],
+   [
+    "She said the problem was minor.",
+    "She said the problem was serious."
+   ]
+  ]
+ },
+ {
+  "word": "vague",
+  "sentences": [
+   "Her answer was too vague to be useful.",
+   "I have only a vague memory of the trip.",
+   "The rules are vague about who can apply."
+  ],
+  "plainMeaning": "not clear or exact",
+  "everyday": "unclear",
+  "hebrew": "מעורפל",
+  "decoys": [
+   "precise",
+   "generous"
+  ],
+  "pairs": [
+   [
+    "Her answer was too unclear to be useful.",
+    "Her answer was clear enough to be useful."
+   ],
+   [
+    "I have only a faint, unclear memory of the trip.",
+    "I have a sharp, clear memory of the trip."
+   ],
+   [
+    "The rules are not clear about who can apply.",
+    "The rules are clear about who can apply."
+   ]
+  ]
+ },
+ {
+  "word": "valid",
+  "sentences": [
+   "She made a valid point about the cost.",
+   "The teacher said my objection was valid.",
+   "It is a valid concern, but the risk is small."
+  ],
+  "plainMeaning": "reasonable and correct; acceptable by logic or rules",
+  "everyday": "fair",
+  "hebrew": "תקף / מוצדק",
+  "decoys": [
+   "optional",
+   "temporary"
+  ],
+  "pairs": [
+   [
+    "She made a fair point about the cost.",
+    "She made an unfair point about the cost."
+   ],
+   [
+    "The teacher said my objection was fair.",
+    "The teacher said my objection was unfair."
+   ],
+   [
+    "It is a fair concern, but the risk is small.",
+    "It is a silly concern, and the risk is huge."
+   ]
+  ]
+ },
+ {
+  "word": "widespread",
+  "sentences": [
+   "Concern about the new law is widespread.",
+   "Colds are widespread in winter.",
+   "The practice was once widespread in rural areas."
+  ],
+  "plainMeaning": "found or happening in many places or among many people",
+  "everyday": "common",
+  "hebrew": "נפוץ",
+  "decoys": [
+   "isolated",
+   "temporary"
+  ],
+  "pairs": [
+   [
+    "Concern about the new law is common.",
+    "Concern about the new law is rare."
+   ],
+   [
+    "Colds are common in winter.",
+    "Colds are rare in winter."
+   ],
+   [
+    "The practice was once common in rural areas.",
+    "The practice was once rare in rural areas."
+   ]
+  ]
+ },
+ {
+  "word": "interfere",
+  "sentences": [
+   "Loud music can interfere with your concentration.",
+   "Noise can interfere with sleep.",
+   "Long meetings interfere with real work."
+  ],
+  "plainMeaning": "to get in the way of something, or to involve yourself where you are not wanted",
+  "everyday": "clash",
+  "hebrew": "להפריע / להתערב",
+  "decoys": [
+   "cooperate",
+   "assist"
+  ],
+  "pairs": [
+   [
+    "Loud music can get in the way of your concentration.",
+    "Loud music can improve your concentration."
+   ],
+   [
+    "Noise can get in the way of sleep.",
+    "Noise can improve sleep."
+   ],
+   [
+    "Long meetings get in the way of real work.",
+    "Long meetings make real work easier."
+   ]
+  ]
+ }
+]

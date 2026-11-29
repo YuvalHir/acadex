@@ -1868,16 +1868,38 @@
     "l1Hebrew": "ממשק"
   },
   {
-    "lemma": "interfere",
-    "level": 7,
-    "chillSentence": "Please do not interfere while I am cooking dinner tonight.",
-    "sharpSentence": "External electromagnetic radiation can interfere with sensitive scientific measuring equipment.",
-    "l2Rephrase": "To get in the way.",
-    "synonymDistractors": [
-      "Assist",
-      "Observe"
+    "word": "interfere",
+    "difficulty": 7,
+    "sentences": [
+      "Loud music can interfere with your concentration.",
+      "Noise can interfere with sleep.",
+      "Long meetings interfere with real work."
     ],
-    "l1Hebrew": "להתערב"
+    "plainMeaning": "to get in the way of something, or to involve yourself where you are not wanted",
+    "everyday": "clash",
+    "trueMeaningPair": {
+      "correct": "Loud music can get in the way of your concentration.",
+      "flippedLogic": "Loud music can improve your concentration."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Loud music can get in the way of your concentration.",
+        "flippedLogic": "Loud music can improve your concentration."
+      },
+      {
+        "correct": "Noise can get in the way of sleep.",
+        "flippedLogic": "Noise can improve sleep."
+      },
+      {
+        "correct": "Long meetings get in the way of real work.",
+        "flippedLogic": "Long meetings make real work easier."
+      }
+    ],
+    "decoys": [
+      "cooperate",
+      "assist"
+    ],
+    "hebrew": "להפריע / להתערב"
   },
   {
     "lemma": "intermediate",

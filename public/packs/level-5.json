@@ -126,16 +126,38 @@
     "l1Hebrew": "לצרף / מצרפי (כולל)"
   },
   {
-    "lemma": "amplify",
-    "level": 5,
-    "chillSentence": "Small wooden rooms naturally amplify warm acoustic guitar tones.",
-    "sharpSentence": "Positive feedback loops amplify small voltage fluctuations into oscillation.",
-    "l2Rephrase": "make stronger or louder",
-    "synonymDistractors": [
-      "quietly mute",
-      "shrink slightly"
+    "word": "amplify",
+    "difficulty": 5,
+    "sentences": [
+      "Microphones amplify the sound of a small voice.",
+      "Social media can amplify rumours within minutes.",
+      "Stress tends to amplify small worries."
     ],
-    "l1Hebrew": "להגביר / להעצים"
+    "plainMeaning": "to make something stronger, louder or more powerful",
+    "everyday": "boost",
+    "trueMeaningPair": {
+      "correct": "Microphones boost the sound of a small voice.",
+      "flippedLogic": "Microphones shrink the sound of a small voice."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Microphones boost the sound of a small voice.",
+        "flippedLogic": "Microphones shrink the sound of a small voice."
+      },
+      {
+        "correct": "Social media can boost rumours within minutes.",
+        "flippedLogic": "Social media can kill rumours within minutes."
+      },
+      {
+        "correct": "Stress tends to boost small worries.",
+        "flippedLogic": "Stress tends to remove small worries."
+      }
+    ],
+    "decoys": [
+      "silence",
+      "estimate"
+    ],
+    "hebrew": "להגביר"
   },
   {
     "lemma": "analogy",
@@ -150,16 +172,38 @@
     "l1Hebrew": "אנלוגיה / הקבלה"
   },
   {
-    "lemma": "assess",
-    "level": 5,
-    "chillSentence": "Quick quizzes help students assess what actually stuck from lecture.",
-    "sharpSentence": "Inspectors assess structural fatigue using ultrasonic pulse reflections.",
-    "l2Rephrase": "evaluate or measure quality carefully",
-    "synonymDistractors": [
-      "guess wildly",
-      "abandon early"
+    "word": "assess",
+    "difficulty": 5,
+    "sentences": [
+      "Teachers assess progress with short weekly quizzes.",
+      "Engineers must assess the risk before the bridge reopens.",
+      "It is hard to assess a new drug without long trials."
     ],
-    "l1Hebrew": "להעריך / לאמוד"
+    "plainMeaning": "to judge the quality, size or value of something carefully",
+    "everyday": "judge",
+    "trueMeaningPair": {
+      "correct": "Teachers judge progress with short weekly quizzes.",
+      "flippedLogic": "Teachers never judge progress."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Teachers judge progress with short weekly quizzes.",
+        "flippedLogic": "Teachers never judge progress."
+      },
+      {
+        "correct": "Engineers must judge the risk before the bridge reopens.",
+        "flippedLogic": "Engineers must ignore the risk before the bridge reopens."
+      },
+      {
+        "correct": "It is hard to judge a new drug without long trials.",
+        "flippedLogic": "It is easy to judge a new drug without any trials."
+      }
+    ],
+    "decoys": [
+      "ignore",
+      "reward"
+    ],
+    "hebrew": "להעריך"
   },
   {
     "lemma": "coherent",
@@ -186,28 +230,72 @@
     "l1Hebrew": "להכיל / להרכיב את"
   },
   {
-    "lemma": "constrain",
-    "level": 5,
-    "chillSentence": "Tight carry-on rules constrain how many shoes you pack.",
-    "sharpSentence": "Thermal dissipation limits constrain peak clock speeds in mobile processors.",
-    "l2Rephrase": "limit or restrict within boundaries",
-    "synonymDistractors": [
-      "expand endlessly",
-      "release freely"
+    "word": "constrain",
+    "difficulty": 5,
+    "sentences": [
+      "A tight budget will constrain what the team can build.",
+      "Old laws constrain how cities can grow.",
+      "Fear of failure can constrain creative thinking."
     ],
-    "l1Hebrew": "להגביל / לכבול"
+    "plainMeaning": "to limit or hold back someone's freedom or something's growth",
+    "everyday": "hold back",
+    "trueMeaningPair": {
+      "correct": "A tight budget will hold back what the team can build.",
+      "flippedLogic": "A tight budget will let the team build anything."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A tight budget will hold back what the team can build.",
+        "flippedLogic": "A tight budget will let the team build anything."
+      },
+      {
+        "correct": "Old laws hold back how cities can grow.",
+        "flippedLogic": "Old laws speed up how cities can grow."
+      },
+      {
+        "correct": "Fear of failure can hold back creative thinking.",
+        "flippedLogic": "Fear of failure can free creative thinking."
+      }
+    ],
+    "decoys": [
+      "encourage",
+      "announce"
+    ],
+    "hebrew": "להגביל / לרסן"
   },
   {
-    "lemma": "converge",
-    "level": 5,
-    "chillSentence": "Three hiking paths converge right beside the wooden footbridge.",
-    "sharpSentence": "Well-tuned gradient methods converge smoothly toward the global minimum.",
-    "l2Rephrase": "come together toward one point",
-    "synonymDistractors": [
-      "drift apart forever",
-      "spin sideways"
+    "word": "converge",
+    "difficulty": 5,
+    "sentences": [
+      "Several roads converge at the old market.",
+      "Opinions began to converge after a long debate.",
+      "The two rivers converge just before the sea."
     ],
-    "l1Hebrew": "להתכנס / להיפגש בנקודה"
+    "plainMeaning": "to come together at one point or become similar",
+    "everyday": "come together",
+    "trueMeaningPair": {
+      "correct": "Several roads come together at the old market.",
+      "flippedLogic": "Several roads lead away from the old market in different directions."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Several roads come together at the old market.",
+        "flippedLogic": "Several roads lead away from the old market in different directions."
+      },
+      {
+        "correct": "Opinions began to come together after a long debate.",
+        "flippedLogic": "Opinions began to move further apart after a long debate."
+      },
+      {
+        "correct": "The two rivers come together just before the sea.",
+        "flippedLogic": "The two rivers split apart just before the sea."
+      }
+    ],
+    "decoys": [
+      "diverge",
+      "separate"
+    ],
+    "hebrew": "להתכנס / להתלכד"
   },
   {
     "lemma": "absorb",
@@ -354,16 +442,38 @@
     "l1Hebrew": "בְּאֹפֶן פָּעִיל"
   },
   {
-    "lemma": "acute",
-    "level": 5,
-    "chillSentence": "She felt an acute pain in her knee while running.",
-    "sharpSentence": "The patient developed acute respiratory distress requiring immediate medical intervention in the emergency unit.",
-    "l2Rephrase": "sharp or very severe",
-    "synonymDistractors": [
-      "mild or gentle",
-      "long and chronic"
+    "word": "acute",
+    "difficulty": 5,
+    "sentences": [
+      "The region faces an acute shortage of clean water.",
+      "He felt acute pain in his lower back.",
+      "Doctors treat acute infections quickly."
     ],
-    "l1Hebrew": "חריף"
+    "plainMeaning": "very serious or sharp; intense",
+    "everyday": "severe",
+    "trueMeaningPair": {
+      "correct": "The region faces a severe shortage of clean water.",
+      "flippedLogic": "The region faces a tiny shortage of clean water."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The region faces a severe shortage of clean water.",
+        "flippedLogic": "The region faces a tiny shortage of clean water."
+      },
+      {
+        "correct": "He felt severe pain in his lower back.",
+        "flippedLogic": "He felt only a faint ache in his lower back."
+      },
+      {
+        "correct": "Doctors treat severe infections quickly.",
+        "flippedLogic": "Doctors ignore severe infections."
+      }
+    ],
+    "decoys": [
+      "mild",
+      "gradual"
+    ],
+    "hebrew": "חריף / חמור"
   },
   {
     "lemma": "adaptation",
@@ -1218,16 +1328,38 @@
     "l1Hebrew": "ביולוגיה"
   },
   {
-    "lemma": "bizarre",
-    "level": 5,
-    "chillSentence": "We saw a truly bizarre creature walking down the street.",
-    "sharpSentence": "The researchers observed bizarre behavioral anomalies in the isolated primate population.",
-    "l2Rephrase": "very strange or unusual",
-    "synonymDistractors": [
-      "totally normal",
-      "slightly boring"
+    "word": "bizarre",
+    "difficulty": 5,
+    "sentences": [
+      "The film has a bizarre ending that nobody expected.",
+      "It is bizarre that the shop closes at noon.",
+      "They made a bizarre request for green carpets."
     ],
-    "l1Hebrew": "ביזארי"
+    "plainMeaning": "very strange and unusual",
+    "everyday": "really strange",
+    "trueMeaningPair": {
+      "correct": "The film has a really strange ending that nobody expected.",
+      "flippedLogic": "The film has a normal ending that everybody expected."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The film has a really strange ending that nobody expected.",
+        "flippedLogic": "The film has a normal ending that everybody expected."
+      },
+      {
+        "correct": "It is really strange that the shop closes at noon.",
+        "flippedLogic": "It is perfectly normal that the shop closes at noon."
+      },
+      {
+        "correct": "They made a really strange request for green carpets.",
+        "flippedLogic": "They made a sensible request for plain carpets."
+      }
+    ],
+    "decoys": [
+      "ordinary",
+      "reliable"
+    ],
+    "hebrew": "מוזר"
   },
   {
     "lemma": "blank",
@@ -1626,16 +1758,38 @@
     "l1Hebrew": "כרומוזום"
   },
   {
-    "lemma": "chronic",
-    "level": 5,
-    "chillSentence": "He suffers from chronic back pain after his car accident.",
-    "sharpSentence": "Patients with chronic respiratory conditions must avoid exposure to heavy industrial air pollution.",
-    "l2Rephrase": "long-lasting and persistent medical condition",
-    "synonymDistractors": [
-      "sudden and brief",
-      "completely painless"
+    "word": "chronic",
+    "difficulty": 5,
+    "sentences": [
+      "She suffers from chronic back pain.",
+      "Chronic shortages of staff slowed the clinic.",
+      "The city has a chronic problem with traffic."
     ],
-    "l1Hebrew": "כרוני"
+    "plainMeaning": "lasting a long time or constantly returning",
+    "everyday": "long-lasting",
+    "trueMeaningPair": {
+      "correct": "She suffers from back pain that lasts a long time.",
+      "flippedLogic": "She suffers from back pain that lasts only a moment."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She suffers from back pain that lasts a long time.",
+        "flippedLogic": "She suffers from back pain that lasts only a moment."
+      },
+      {
+        "correct": "Long-lasting shortages of staff slowed the clinic.",
+        "flippedLogic": "One-day shortages of staff slowed the clinic."
+      },
+      {
+        "correct": "The city has a long-lasting problem with traffic.",
+        "flippedLogic": "The city has a brand-new problem with traffic."
+      }
+    ],
+    "decoys": [
+      "sudden",
+      "imaginary"
+    ],
+    "hebrew": "כרוני"
   },
   {
     "lemma": "chunk",
@@ -2010,16 +2164,38 @@
     "l1Hebrew": "קומפקטי"
   },
   {
-    "lemma": "comparable",
-    "level": 5,
-    "chillSentence": "Their new house is comparable in size to our old apartment.",
-    "sharpSentence": "Scientists sought to find a comparable dataset to validate the results of the experiment.",
-    "l2Rephrase": "Similar enough to be compared",
-    "synonymDistractors": [
-      "Totally different",
-      "Incompatible tech"
+    "word": "comparable",
+    "difficulty": 5,
+    "sentences": [
+      "The two phones have comparable prices.",
+      "Her results are comparable to those of the professionals.",
+      "There is no comparable case in the history of the law."
     ],
-    "l1Hebrew": "בר-השוואה"
+    "plainMeaning": "similar enough to be compared",
+    "everyday": "similar",
+    "trueMeaningPair": {
+      "correct": "The two phones have similar prices.",
+      "flippedLogic": "The two phones have very different prices."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The two phones have similar prices.",
+        "flippedLogic": "The two phones have very different prices."
+      },
+      {
+        "correct": "Her results are similar to those of the professionals.",
+        "flippedLogic": "Her results are far worse than those of the professionals."
+      },
+      {
+        "correct": "There is no similar case in the history of the law.",
+        "flippedLogic": "There are many similar cases in the history of the law."
+      }
+    ],
+    "decoys": [
+      "contradictory",
+      "remarkable"
+    ],
+    "hebrew": "דומה / בר השוואה"
   },
   {
     "lemma": "comparative",

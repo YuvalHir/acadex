@@ -1622,17 +1622,38 @@
     "l1Hebrew": "התנגדות"
   },
   {
-    "lemma": "obscure",
-    "level": 8,
-    "levelInt": 8,
-    "chillSentence": "Heavy fog began to obscure the distant mountain peaks entirely.",
-    "sharpSentence": "Researchers tried to decipher the obscure manuscript found inside the ancient vault.",
-    "l2Rephrase": "Not clearly seen or easily understood.",
-    "synonymDistractors": [
-      "Brightly illuminated",
-      "Widely popular"
+    "word": "obscure",
+    "difficulty": 8,
+    "sentences": [
+      "The author is an obscure poet from a small village.",
+      "She cited an obscure study that few people had read.",
+      "The band stayed obscure until a film used its song."
     ],
-    "l1Hebrew": "מעורפל / אלמוני"
+    "plainMeaning": "not well known; hard to notice or understand",
+    "everyday": "little known",
+    "trueMeaningPair": {
+      "correct": "The author is a little known poet from a small village.",
+      "flippedLogic": "The author is a famous poet from a small village."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The author is a little known poet from a small village.",
+        "flippedLogic": "The author is a famous poet from a small village."
+      },
+      {
+        "correct": "She cited a little known study that few people had read.",
+        "flippedLogic": "She cited a famous study that everyone had read."
+      },
+      {
+        "correct": "The band stayed little known until a film used its song.",
+        "flippedLogic": "The band was famous long before a film used its song."
+      }
+    ],
+    "decoys": [
+      "obvious",
+      "famous"
+    ],
+    "hebrew": "סתום / לא ידוע"
   },
   {
     "lemma": "observer",
@@ -1648,17 +1669,38 @@
     "l1Hebrew": "צופה / משקיף"
   },
   {
-    "lemma": "obtain",
-    "level": 8,
-    "levelInt": 8,
-    "chillSentence": "You must obtain a permit before building a backyard deck.",
-    "sharpSentence": "Scientists can reliably obtain pure samples through advanced chemical centrifugation methods.",
-    "l2Rephrase": "To get or acquire something.",
-    "synonymDistractors": [
-      "To give away",
-      "To destroy completely"
+    "word": "obtain",
+    "difficulty": 8,
+    "sentences": [
+      "You need a permit to obtain the building licence.",
+      "Researchers obtain samples from the river every week.",
+      "It is easy to obtain cheap loans, but hard to repay them."
     ],
-    "l1Hebrew": "להשיג"
+    "plainMeaning": "to get something, usually by effort",
+    "everyday": "get hold of",
+    "trueMeaningPair": {
+      "correct": "You need a permit to get hold of the building licence.",
+      "flippedLogic": "You need a permit to give away the building licence."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "You need a permit to get hold of the building licence.",
+        "flippedLogic": "You need a permit to give away the building licence."
+      },
+      {
+        "correct": "Researchers get hold of samples from the river every week.",
+        "flippedLogic": "Researchers throw samples into the river every week."
+      },
+      {
+        "correct": "It is easy to get hold of cheap loans, but hard to repay them.",
+        "flippedLogic": "It is hard to get hold of cheap loans, but easy to repay them."
+      }
+    ],
+    "decoys": [
+      "refuse",
+      "borrow"
+    ],
+    "hebrew": "להשיג"
   },
   {
     "lemma": "occupation",
@@ -1739,17 +1781,38 @@
     "l1Hebrew": "אוֹפְּטִי"
   },
   {
-    "lemma": "optimal",
-    "level": 8,
-    "lemmaLanguage": "en",
-    "chillSentence": "Eating healthy food gives your body optimal energy for daily sports.",
-    "sharpSentence": "Engineers adjusted the engine parameters to achieve optimal fuel efficiency during testing.",
-    "l2Rephrase": "Best or most favorable.",
-    "synonymDistractors": [
-      "barely acceptable",
-      "completely flawed"
+    "word": "optimal",
+    "difficulty": 8,
+    "sentences": [
+      "The optimal temperature for the experiment is twenty degrees.",
+      "This is not the optimal solution, but it works.",
+      "Sleep is optimal when the room is dark and quiet."
     ],
-    "l1Hebrew": "אוֹפְּטִימָלִי"
+    "plainMeaning": "the best possible; most favourable",
+    "everyday": "best possible",
+    "trueMeaningPair": {
+      "correct": "The best possible temperature for the experiment is twenty degrees.",
+      "flippedLogic": "The worst possible temperature for the experiment is twenty degrees."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The best possible temperature for the experiment is twenty degrees.",
+        "flippedLogic": "The worst possible temperature for the experiment is twenty degrees."
+      },
+      {
+        "correct": "This is not the best possible solution, but it works.",
+        "flippedLogic": "This is the best possible solution, and it works."
+      },
+      {
+        "correct": "Sleep is at its best when the room is dark and quiet.",
+        "flippedLogic": "Sleep is at its worst when the room is dark and quiet."
+      }
+    ],
+    "decoys": [
+      "negligible",
+      "arbitrary"
+    ],
+    "hebrew": "אופטימלי"
   },
   {
     "lemma": "optimum",
@@ -1875,16 +1938,38 @@
     "l1Hebrew": "מֵעַל הָרֹאשׁ"
   },
   {
-    "lemma": "overlap",
-    "level": 8,
-    "chillSentence": "Their vacation schedules overlap during the first week of July.",
-    "sharpSentence": "The spectral lines overlap, making precise identification of the chemical element difficult.",
-    "l2Rephrase": "to cover partly the same area",
-    "synonymDistractors": [
-      "to remain separate",
-      "to pull apart"
+    "word": "overlap",
+    "difficulty": 8,
+    "sentences": [
+      "The two courses overlap in the first month.",
+      "Our working hours overlap for only two hours.",
+      "Their roles overlap, so tasks are sometimes done twice."
     ],
-    "l1Hebrew": "חֲפִיפָה"
+    "plainMeaning": "to cover part of the same area, time or subject",
+    "everyday": "cross over",
+    "trueMeaningPair": {
+      "correct": "The two courses cover some of the same material in the first month.",
+      "flippedLogic": "The two courses have nothing in common in the first month."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The two courses cover some of the same material in the first month.",
+        "flippedLogic": "The two courses have nothing in common in the first month."
+      },
+      {
+        "correct": "Our working hours share two hours at the same time.",
+        "flippedLogic": "Our working hours never meet."
+      },
+      {
+        "correct": "Their roles share some of the same work, so tasks are sometimes done twice.",
+        "flippedLogic": "Their roles are completely separate, so tasks are never done twice."
+      }
+    ],
+    "decoys": [
+      "conflict",
+      "expire"
+    ],
+    "hebrew": "לחפוף"
   },
   {
     "lemma": "overview",
@@ -2041,17 +2126,38 @@
     "l1Hebrew": "סוגריים"
   },
   {
-    "lemma": "partial",
-    "level": 8,
-    "partOfSpeech": "adjective",
-    "chillSentence": "She only gave a partial answer to my direct question.",
-    "sharpSentence": "The researchers found a partial correlation between the two variables in the dataset.",
-    "l2Rephrase": "not complete or only existing in part",
-    "synonymDistractors": [
-      "completely broken",
-      "entirely finished"
+    "word": "partial",
+    "difficulty": 8,
+    "sentences": [
+      "The company made a partial refund.",
+      "A partial list of names was released.",
+      "The test gave only a partial answer."
     ],
-    "l1Hebrew": "חלקי"
+    "plainMeaning": "not complete; only a part of the whole",
+    "everyday": "limited",
+    "trueMeaningPair": {
+      "correct": "The company made a limited refund, not the full amount.",
+      "flippedLogic": "The company made a full refund."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The company made a limited refund, not the full amount.",
+        "flippedLogic": "The company made a full refund."
+      },
+      {
+        "correct": "A limited list of names was released, not all of them.",
+        "flippedLogic": "A full list of names was released."
+      },
+      {
+        "correct": "The test gave only a limited answer, not the whole one.",
+        "flippedLogic": "The test gave a full answer."
+      }
+    ],
+    "decoys": [
+      "generous",
+      "permanent"
+    ],
+    "hebrew": "חלקי"
   },
   {
     "lemma": "partially",
