@@ -217,16 +217,43 @@
     "l1Hebrew": "הולכה"
   },
   {
-    "lemma": "cone",
-    "level": 6,
-    "chillSentence": "An orange traffic cone blocked the entrance to the driveway.",
-    "sharpSentence": "Light rays pass through a specialized glass cone to focus the laser beam accurately.",
-    "l2Rephrase": "a geometric shape tapering to a point",
-    "synonymDistractors": [
-      "a flat square",
-      "a hollow cube"
+    "word": "cone",
+    "difficulty": 6,
+    "sentences": [
+      "The clown wore the cone on his head.",
+      "She ate ice cream from a cone.",
+      "A traffic cone blocked the road."
     ],
-    "l1Hebrew": "חרוט"
+    "plainMeaning": "a shape with a flat round bottom and a point at the top",
+    "everyday": "shape with a round bottom and a pointed top",
+    "everydays": [
+      "shape with a round bottom and a pointed top",
+      "shape with a round bottom and a pointed top",
+      "shape with a round bottom and a pointed top"
+    ],
+    "trueMeaningPair": {
+      "correct": "The clown wore the shape with a round bottom and a pointed top on his head.",
+      "flippedLogic": "The clown wore the cube on his head."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The clown wore the shape with a round bottom and a pointed top on his head.",
+        "flippedLogic": "The clown wore the cube on his head."
+      },
+      {
+        "correct": "She ate ice cream from a shape with a round bottom and a pointed top.",
+        "flippedLogic": "She ate ice cream from a cube."
+      },
+      {
+        "correct": "A traffic shape with a round bottom and a pointed top blocked the road.",
+        "flippedLogic": "A traffic cube blocked the road."
+      }
+    ],
+    "decoys": [
+      "cube",
+      "ball"
+    ],
+    "hebrew": "חרוט"
   },
   {
     "lemma": "conference",
@@ -509,16 +536,43 @@
     "l1Hebrew": "צריכה"
   },
   {
-    "lemma": "container",
-    "level": 6,
-    "chillSentence": "Put the leftover soup into a plastic container with a lid.",
-    "sharpSentence": "Docker container technology isolates software environments to ensure consistent application deployment across servers.",
-    "l2Rephrase": "Object used for holding things.",
-    "synonymDistractors": [
-      "support beam",
-      "protective shield"
+    "word": "container",
+    "difficulty": 6,
+    "sentences": [
+      "She kept the rice in the container.",
+      "The container was empty.",
+      "He put the leftovers in a container."
     ],
-    "l1Hebrew": "מיכל"
+    "plainMeaning": "a box, bottle or jar that holds things",
+    "everyday": "box or jar for holding things",
+    "everydays": [
+      "box or jar for holding things",
+      "box or jar for holding things",
+      "box or jar for holding things"
+    ],
+    "trueMeaningPair": {
+      "correct": "She kept the rice in the box or jar for holding things.",
+      "flippedLogic": "She kept the rice in the lid."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She kept the rice in the box or jar for holding things.",
+        "flippedLogic": "She kept the rice in the lid."
+      },
+      {
+        "correct": "The box or jar for holding things was empty.",
+        "flippedLogic": "The lid was empty."
+      },
+      {
+        "correct": "He put the leftovers in a box or jar for holding things.",
+        "flippedLogic": "He put the leftovers in a key."
+      }
+    ],
+    "decoys": [
+      "lid",
+      "key"
+    ],
+    "hebrew": "מכל"
   },
   {
     "word": "continent",
@@ -1199,16 +1253,43 @@
     "hebrew": "לח"
   },
   {
-    "lemma": "deadline",
-    "level": 6,
-    "chillSentence": "I need to finish this report before the Friday evening deadline.",
-    "sharpSentence": "The research team worked through the weekend to meet the strict grant submission deadline.",
-    "l2Rephrase": "The latest time to finish something.",
-    "synonymDistractors": [
-      "Starting shift time",
-      "Scheduled meeting break"
+    "word": "deadline",
+    "difficulty": 6,
+    "sentences": [
+      "The deadline for the project is Friday.",
+      "She missed the deadline.",
+      "The deadline is tomorrow."
     ],
-    "l1Hebrew": "מועד אחרון"
+    "plainMeaning": "the last time by which you must finish something",
+    "everyday": "last day or time to finish something",
+    "everydays": [
+      "last day to finish something",
+      "last time to finish something",
+      "last time to finish something"
+    ],
+    "trueMeaningPair": {
+      "correct": "The last day to finish something for the project is Friday.",
+      "flippedLogic": "The start for the project is Friday."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The last day to finish something for the project is Friday.",
+        "flippedLogic": "The start for the project is Friday."
+      },
+      {
+        "correct": "She missed the last time to finish something.",
+        "flippedLogic": "She missed the start."
+      },
+      {
+        "correct": "The last time to finish something is tomorrow.",
+        "flippedLogic": "The start is tomorrow."
+      }
+    ],
+    "decoys": [
+      "start",
+      "break"
+    ],
+    "hebrew": "מועד אחרון"
   },
   {
     "word": "decay",
@@ -2315,16 +2396,43 @@
     "l1Hebrew": "תורם"
   },
   {
-    "lemma": "dose",
-    "level": 6,
-    "chillSentence": "You need to take another dose of medicine tonight.",
-    "sharpSentence": "Researchers calculated the exact radiation dose required to treat the targeted tumor cells.",
-    "l2Rephrase": "a measured quantity of medicine",
-    "synonymDistractors": [
-      "an entire medical treatment",
-      "a harmful chemical reaction"
+    "word": "dose",
+    "difficulty": 6,
+    "sentences": [
+      "Take one dose every morning.",
+      "The doctor gave her a small dose.",
+      "The child needs a smaller dose."
     ],
-    "l1Hebrew": "מנה (תרופה)"
+    "plainMeaning": "the amount of medicine you take at one time",
+    "everyday": "amount of medicine you take at one time",
+    "everydays": [
+      "amount of medicine taken at one time",
+      "amount of medicine taken at one time",
+      "amount of medicine taken at one time"
+    ],
+    "trueMeaningPair": {
+      "correct": "Take one amount of medicine taken at one time every morning.",
+      "flippedLogic": "Take one bottle every morning."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Take one amount of medicine taken at one time every morning.",
+        "flippedLogic": "Take one bottle every morning."
+      },
+      {
+        "correct": "The doctor gave her a small amount of medicine taken at one time.",
+        "flippedLogic": "The doctor gave her a small bottle."
+      },
+      {
+        "correct": "The child needs a smaller amount of medicine taken at one time.",
+        "flippedLogic": "The child needs a smaller bottle."
+      }
+    ],
+    "decoys": [
+      "bottle",
+      "cure"
+    ],
+    "hebrew": "מנה"
   },
   {
     "word": "drain",
@@ -2412,16 +2520,43 @@
     "l1Hebrew": "משך זמן"
   },
   {
-    "lemma": "dye",
-    "level": 6,
-    "chillSentence": "She used blue dye to change her old cotton shirt.",
-    "sharpSentence": "Researchers applied a fluorescent dye to track cellular movement under the microscope.",
-    "l2Rephrase": "A substance used to color things.",
-    "synonymDistractors": [
-      "dry material",
-      "sharp tool"
+    "word": "dye",
+    "difficulty": 6,
+    "sentences": [
+      "She used the dye on the shirt.",
+      "The dye stained her hands.",
+      "He bought the dye at the store."
     ],
-    "l1Hebrew": "צבע"
+    "plainMeaning": "a substance used to change the color of cloth or hair",
+    "everyday": "color that you put on cloth or hair",
+    "everydays": [
+      "color put on cloth",
+      "color put on cloth",
+      "color put on hair"
+    ],
+    "trueMeaningPair": {
+      "correct": "She used the color put on cloth on the shirt.",
+      "flippedLogic": "She used the glue on the shirt."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She used the color put on cloth on the shirt.",
+        "flippedLogic": "She used the glue on the shirt."
+      },
+      {
+        "correct": "The color put on cloth stained her hands.",
+        "flippedLogic": "The glue stained her hands."
+      },
+      {
+        "correct": "He bought the color put on hair at the store.",
+        "flippedLogic": "He bought the soap at the store."
+      }
+    ],
+    "decoys": [
+      "glue",
+      "soap"
+    ],
+    "hebrew": "צבע"
   },
   {
     "word": "dynamic",
@@ -2976,15 +3111,42 @@
     "l1Hebrew": "אנזים"
   },
   {
-    "lemma": "epidemic",
-    "level": 6,
-    "chillSentence": "A sudden flu epidemic forced the local school to close.",
-    "sharpSentence": "Public health officials closely monitor viral mutations to prevent a widespread epidemic.",
-    "l2Rephrase": "widespread outbreak of disease",
-    "synonymDistractors": [
-      "rare allergy",
-      "chronic injury"
+    "word": "epidemic",
+    "difficulty": 6,
+    "sentences": [
+      "The epidemic spread across the country.",
+      "Doctors tried to stop the epidemic.",
+      "The epidemic closed the schools."
     ],
-    "l1Hebrew": "מגפה"
+    "plainMeaning": "a sickness that spreads quickly to many people",
+    "everyday": "sickness that spreads quickly to many people",
+    "everydays": [
+      "sickness that spreads quickly",
+      "sickness that spreads quickly",
+      "sickness that spreads quickly"
+    ],
+    "trueMeaningPair": {
+      "correct": "The sickness that spreads quickly spread across the country.",
+      "flippedLogic": "The cure spread across the country."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The sickness that spreads quickly spread across the country.",
+        "flippedLogic": "The cure spread across the country."
+      },
+      {
+        "correct": "Doctors tried to stop the sickness that spreads quickly.",
+        "flippedLogic": "Doctors tried to stop the cure."
+      },
+      {
+        "correct": "The sickness that spreads quickly closed the schools.",
+        "flippedLogic": "The cure closed the schools."
+      }
+    ],
+    "decoys": [
+      "cure",
+      "vaccine"
+    ],
+    "hebrew": "מגפה"
   }
 ]

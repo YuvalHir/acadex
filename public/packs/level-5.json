@@ -912,16 +912,43 @@
     "l1Hebrew": "אלגוריתם"
   },
   {
-    "lemma": "alien",
-    "level": 5,
-    "chillSentence": "The sci-fi movie featured a friendly alien from another planet.",
-    "sharpSentence": "Astrophysicists actively search for biosignatures that might indicate alien life in distant solar systems.",
-    "l2Rephrase": "A creature from another world",
-    "synonymDistractors": [
-      "a foreign tourist",
-      "an ancient statue"
+    "word": "alien",
+    "difficulty": 5,
+    "sentences": [
+      "The movie is about the alien who visits Earth.",
+      "The alien had green skin.",
+      "The children drew the alien."
     ],
-    "l1Hebrew": "חייזר"
+    "plainMeaning": "a creature from another planet",
+    "everyday": "creature from another planet",
+    "everydays": [
+      "creature from another planet",
+      "creature from another planet",
+      "creature from another planet"
+    ],
+    "trueMeaningPair": {
+      "correct": "The movie is about the creature from another planet who visits Earth.",
+      "flippedLogic": "The movie is about the human who visits Earth."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The movie is about the creature from another planet who visits Earth.",
+        "flippedLogic": "The movie is about the human who visits Earth."
+      },
+      {
+        "correct": "The creature from another planet had green skin.",
+        "flippedLogic": "The human had green skin."
+      },
+      {
+        "correct": "The children drew the creature from another planet.",
+        "flippedLogic": "The children drew the human."
+      }
+    ],
+    "decoys": [
+      "human",
+      "robot"
+    ],
+    "hebrew": "חייזר"
   },
   {
     "lemma": "alliance",
@@ -1047,16 +1074,43 @@
     "l1Hebrew": "משרעת"
   },
   {
-    "lemma": "ancestor",
-    "level": 5,
-    "chillSentence": "My ancestor moved to this country a long time ago.",
-    "sharpSentence": "Genetic mapping links modern domestic dogs to a common wolf ancestor from Asia.",
-    "l2Rephrase": "a relative from a past generation",
-    "synonymDistractors": [
-      "future descendant",
-      "adopted child"
+    "word": "ancestor",
+    "difficulty": 5,
+    "sentences": [
+      "My ancestor came from Poland.",
+      "She found a picture of the ancestor.",
+      "His ancestor built this house."
     ],
-    "l1Hebrew": "אבות קדמונים"
+    "plainMeaning": "a person in your family who lived a long time ago",
+    "everyday": "family member who lived long ago",
+    "everydays": [
+      "family member who lived long ago",
+      "family member who lived long ago",
+      "family member who lived long ago"
+    ],
+    "trueMeaningPair": {
+      "correct": "My family member who lived long ago came from Poland.",
+      "flippedLogic": "My neighbor came from Poland."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "My family member who lived long ago came from Poland.",
+        "flippedLogic": "My neighbor came from Poland."
+      },
+      {
+        "correct": "She found a picture of the family member who lived long ago.",
+        "flippedLogic": "She found a picture of the neighbor."
+      },
+      {
+        "correct": "His family member who lived long ago built this house.",
+        "flippedLogic": "His neighbor built this house."
+      }
+    ],
+    "decoys": [
+      "descendant",
+      "neighbor"
+    ],
+    "hebrew": "אב קדמון"
   },
   {
     "lemma": "anthropology",
@@ -1609,16 +1663,43 @@
     "l1Hebrew": "אטומי"
   },
   {
-    "lemma": "auction",
-    "level": 5,
-    "chillSentence": "We bought our old wooden dining table at a weekend charity auction.",
-    "sharpSentence": "Rare historical manuscripts are frequently put up for public auction by major international galleries.",
-    "l2Rephrase": "A public sale where items go highest",
-    "synonymDistractors": [
-      "Free giveaway",
-      "Private rental"
+    "word": "auction",
+    "difficulty": 5,
+    "sentences": [
+      "The painting was sold at the auction.",
+      "We went to the auction on Sunday.",
+      "The auction starts at noon."
     ],
-    "l1Hebrew": "מכירה פומבית"
+    "plainMeaning": "a sale where things go to the person who offers the most money",
+    "everyday": "sale where people offer more and more money",
+    "everydays": [
+      "sale where people offer more and more money",
+      "sale where people offer more and more money",
+      "sale where people offer more and more money"
+    ],
+    "trueMeaningPair": {
+      "correct": "The painting was sold at the sale where people offer more and more money.",
+      "flippedLogic": "The painting was sold at the shop."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The painting was sold at the sale where people offer more and more money.",
+        "flippedLogic": "The painting was sold at the shop."
+      },
+      {
+        "correct": "We went to the sale where people offer more and more money on Sunday.",
+        "flippedLogic": "We went to the shop on Sunday."
+      },
+      {
+        "correct": "The sale where people offer more and more money starts at noon.",
+        "flippedLogic": "The shop starts at noon."
+      }
+    ],
+    "decoys": [
+      "shop",
+      "gift"
+    ],
+    "hebrew": "מכירה פומבית"
   },
   {
     "lemma": "audio",
@@ -1780,16 +1861,43 @@
     "l1Hebrew": "מכה חזקה, פיצוץ"
   },
   {
-    "lemma": "bargain",
-    "level": 5,
-    "chillSentence": "She found a great bargain on shoes at the mall.",
-    "sharpSentence": "Consumers often search for a bargain when purchasing electronics during holiday sales.",
-    "l2Rephrase": "Something bought cheaply or good negotiation.",
-    "synonymDistractors": [
-      "expensive loss",
-      "fixed price"
+    "word": "bargain",
+    "difficulty": 5,
+    "sentences": [
+      "This jacket was a real bargain.",
+      "She loves to hunt for a bargain.",
+      "At that price, the car is a bargain."
     ],
-    "l1Hebrew": "מציאה, עסקה"
+    "plainMeaning": "something you buy for much less than its usual price",
+    "everyday": "thing you buy for less than the usual price",
+    "everydays": [
+      "thing bought for less than the usual price",
+      "thing bought for less than the usual price",
+      "thing bought for less than the usual price"
+    ],
+    "trueMeaningPair": {
+      "correct": "This jacket was a real thing bought for less than the usual price.",
+      "flippedLogic": "This jacket was a real luxury."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "This jacket was a real thing bought for less than the usual price.",
+        "flippedLogic": "This jacket was a real luxury."
+      },
+      {
+        "correct": "She loves to hunt for a thing bought for less than the usual price.",
+        "flippedLogic": "She loves to hunt for a luxury."
+      },
+      {
+        "correct": "At that price, the car is a thing bought for less than the usual price.",
+        "flippedLogic": "At that price, the car is a luxury."
+      }
+    ],
+    "decoys": [
+      "luxury",
+      "fine"
+    ],
+    "hebrew": "מציאה"
   },
   {
     "word": "barrel",
@@ -2117,16 +2225,43 @@
     "hebrew": "גופני"
   },
   {
-    "lemma": "bonus",
-    "level": 5,
-    "chillSentence": "Getting free coffee at work is a nice little bonus.",
-    "sharpSentence": "Employees received a financial bonus for meeting quarterly production targets early.",
-    "l2Rephrase": "extra reward or payment",
-    "synonymDistractors": [
-      "monthly rent",
-      "standard fee"
+    "word": "bonus",
+    "difficulty": 5,
+    "sentences": [
+      "He got the bonus at the end of the year.",
+      "The company paid everyone the bonus.",
+      "The bonus was a nice surprise."
     ],
-    "l1Hebrew": "בונוס"
+    "plainMeaning": "extra money that you get as a reward",
+    "everyday": "extra money given as a reward",
+    "everydays": [
+      "extra money given as a reward",
+      "extra money given as a reward",
+      "extra money given as a reward"
+    ],
+    "trueMeaningPair": {
+      "correct": "He got the extra money given as a reward at the end of the year.",
+      "flippedLogic": "He got the fine at the end of the year."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He got the extra money given as a reward at the end of the year.",
+        "flippedLogic": "He got the fine at the end of the year."
+      },
+      {
+        "correct": "The company paid everyone the extra money given as a reward.",
+        "flippedLogic": "The company paid everyone the tax."
+      },
+      {
+        "correct": "The extra money given as a reward was a nice surprise.",
+        "flippedLogic": "The fine was a nice surprise."
+      }
+    ],
+    "decoys": [
+      "fine",
+      "tax"
+    ],
+    "hebrew": "בונוס"
   },
   {
     "lemma": "bound",
@@ -2333,16 +2468,43 @@
     "hebrew": "כדור"
   },
   {
-    "lemma": "bundle",
-    "level": 5,
-    "chillSentence": "She carried a large bundle of old newspapers to recycling.",
-    "sharpSentence": "The operating system downloads a compressed bundle of system updates.",
-    "l2Rephrase": "collection of things tied together",
-    "synonymDistractors": [
-      "single sheet",
-      "scattered pile"
+    "word": "bundle",
+    "difficulty": 5,
+    "sentences": [
+      "He carried the bundle on his back.",
+      "She tied the letters into a bundle.",
+      "The bundle was too heavy to lift."
     ],
-    "l1Hebrew": "חבילה"
+    "plainMeaning": "a number of things tied or wrapped together",
+    "everyday": "group of things tied together",
+    "everydays": [
+      "group of things tied together",
+      "group of things tied together",
+      "group of things tied together"
+    ],
+    "trueMeaningPair": {
+      "correct": "He carried the group of things tied together on his back.",
+      "flippedLogic": "He carried the crowd on his back."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He carried the group of things tied together on his back.",
+        "flippedLogic": "He carried the crowd on his back."
+      },
+      {
+        "correct": "She tied the letters into a group of things tied together.",
+        "flippedLogic": "She tied the letters into a crowd."
+      },
+      {
+        "correct": "The group of things tied together was too heavy to lift.",
+        "flippedLogic": "The crowd was too heavy to lift."
+      }
+    ],
+    "decoys": [
+      "single item",
+      "crowd"
+    ],
+    "hebrew": "חבילה"
   },
   {
     "lemma": "calcium",
@@ -2781,16 +2943,43 @@
     "hebrew": "כרוני"
   },
   {
-    "lemma": "chunk",
-    "level": 5,
-    "chillSentence": "She cut a thick chunk of cheese for her snack.",
-    "sharpSentence": "The processing algorithm divides large data files into a manageable chunk for analysis.",
-    "l2Rephrase": "thick piece of something solid",
-    "synonymDistractors": [
-      "thin sheet",
-      "tiny particle"
+    "word": "chunk",
+    "difficulty": 5,
+    "sentences": [
+      "He cut a chunk of cheese.",
+      "A chunk of ice fell from the roof.",
+      "She ate a big chunk of bread."
     ],
-    "l1Hebrew": "נתח"
+    "plainMeaning": "a thick piece cut or broken off something",
+    "everyday": "thick piece of something",
+    "everydays": [
+      "thick piece",
+      "thick piece",
+      "thick piece"
+    ],
+    "trueMeaningPair": {
+      "correct": "He cut a thick piece of cheese.",
+      "flippedLogic": "He cut a crumb of cheese."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He cut a thick piece of cheese.",
+        "flippedLogic": "He cut a crumb of cheese."
+      },
+      {
+        "correct": "A thick piece of ice fell from the roof.",
+        "flippedLogic": "A drop of ice fell from the roof."
+      },
+      {
+        "correct": "She ate a big thick piece of bread.",
+        "flippedLogic": "She ate a big crumb of bread."
+      }
+    ],
+    "decoys": [
+      "crumb",
+      "drop"
+    ],
+    "hebrew": "חתיכה"
   },
   {
     "word": "cinema",

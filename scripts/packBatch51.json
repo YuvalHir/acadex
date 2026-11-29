@@ -1,0 +1,444 @@
+[
+ {
+  "word": "bargain",
+  "sentences": [
+   "This jacket was a real bargain.",
+   "She loves to hunt for a bargain.",
+   "At that price, the car is a bargain."
+  ],
+  "plainMeaning": "something you buy for much less than its usual price",
+  "everyday": "thing you buy for less than the usual price",
+  "everydays": [
+   "thing bought for less than the usual price",
+   "thing bought for less than the usual price",
+   "thing bought for less than the usual price"
+  ],
+  "hebrew": "מציאה",
+  "decoys": [
+   "luxury",
+   "fine"
+  ],
+  "pairs": [
+   [
+    "This jacket was a real thing bought for less than the usual price.",
+    "This jacket was a real luxury."
+   ],
+   [
+    "She loves to hunt for a thing bought for less than the usual price.",
+    "She loves to hunt for a luxury."
+   ],
+   [
+    "At that price, the car is a thing bought for less than the usual price.",
+    "At that price, the car is a luxury."
+   ]
+  ]
+ },
+ {
+  "word": "bonus",
+  "sentences": [
+   "He got the bonus at the end of the year.",
+   "The company paid everyone the bonus.",
+   "The bonus was a nice surprise."
+  ],
+  "plainMeaning": "extra money that you get as a reward",
+  "everyday": "extra money given as a reward",
+  "everydays": [
+   "extra money given as a reward",
+   "extra money given as a reward",
+   "extra money given as a reward"
+  ],
+  "hebrew": "בונוס",
+  "decoys": [
+   "fine",
+   "tax"
+  ],
+  "pairs": [
+   [
+    "He got the extra money given as a reward at the end of the year.",
+    "He got the fine at the end of the year."
+   ],
+   [
+    "The company paid everyone the extra money given as a reward.",
+    "The company paid everyone the tax."
+   ],
+   [
+    "The extra money given as a reward was a nice surprise.",
+    "The fine was a nice surprise."
+   ]
+  ]
+ },
+ {
+  "word": "bundle",
+  "sentences": [
+   "He carried the bundle on his back.",
+   "She tied the letters into a bundle.",
+   "The bundle was too heavy to lift."
+  ],
+  "plainMeaning": "a number of things tied or wrapped together",
+  "everyday": "group of things tied together",
+  "everydays": [
+   "group of things tied together",
+   "group of things tied together",
+   "group of things tied together"
+  ],
+  "hebrew": "חבילה",
+  "decoys": [
+   "single item",
+   "crowd"
+  ],
+  "pairs": [
+   [
+    "He carried the group of things tied together on his back.",
+    "He carried the crowd on his back."
+   ],
+   [
+    "She tied the letters into a group of things tied together.",
+    "She tied the letters into a crowd."
+   ],
+   [
+    "The group of things tied together was too heavy to lift.",
+    "The crowd was too heavy to lift."
+   ]
+  ]
+ },
+ {
+  "word": "chunk",
+  "sentences": [
+   "He cut a chunk of cheese.",
+   "A chunk of ice fell from the roof.",
+   "She ate a big chunk of bread."
+  ],
+  "plainMeaning": "a thick piece cut or broken off something",
+  "everyday": "thick piece of something",
+  "everydays": [
+   "thick piece",
+   "thick piece",
+   "thick piece"
+  ],
+  "hebrew": "חתיכה",
+  "decoys": [
+   "crumb",
+   "drop"
+  ],
+  "pairs": [
+   [
+    "He cut a thick piece of cheese.",
+    "He cut a crumb of cheese."
+   ],
+   [
+    "A thick piece of ice fell from the roof.",
+    "A drop of ice fell from the roof."
+   ],
+   [
+    "She ate a big thick piece of bread.",
+    "She ate a big crumb of bread."
+   ]
+  ]
+ },
+ {
+  "word": "alien",
+  "sentences": [
+   "The movie is about the alien who visits Earth.",
+   "The alien had green skin.",
+   "The children drew the alien."
+  ],
+  "plainMeaning": "a creature from another planet",
+  "everyday": "creature from another planet",
+  "everydays": [
+   "creature from another planet",
+   "creature from another planet",
+   "creature from another planet"
+  ],
+  "hebrew": "חייזר",
+  "decoys": [
+   "human",
+   "robot"
+  ],
+  "pairs": [
+   [
+    "The movie is about the creature from another planet who visits Earth.",
+    "The movie is about the human who visits Earth."
+   ],
+   [
+    "The creature from another planet had green skin.",
+    "The human had green skin."
+   ],
+   [
+    "The children drew the creature from another planet.",
+    "The children drew the human."
+   ]
+  ]
+ },
+ {
+  "word": "ancestor",
+  "sentences": [
+   "My ancestor came from Poland.",
+   "She found a picture of the ancestor.",
+   "His ancestor built this house."
+  ],
+  "plainMeaning": "a person in your family who lived a long time ago",
+  "everyday": "family member who lived long ago",
+  "everydays": [
+   "family member who lived long ago",
+   "family member who lived long ago",
+   "family member who lived long ago"
+  ],
+  "hebrew": "אב קדמון",
+  "decoys": [
+   "descendant",
+   "neighbor"
+  ],
+  "pairs": [
+   [
+    "My family member who lived long ago came from Poland.",
+    "My neighbor came from Poland."
+   ],
+   [
+    "She found a picture of the family member who lived long ago.",
+    "She found a picture of the neighbor."
+   ],
+   [
+    "His family member who lived long ago built this house.",
+    "His neighbor built this house."
+   ]
+  ]
+ },
+ {
+  "word": "auction",
+  "sentences": [
+   "The painting was sold at the auction.",
+   "We went to the auction on Sunday.",
+   "The auction starts at noon."
+  ],
+  "plainMeaning": "a sale where things go to the person who offers the most money",
+  "everyday": "sale where people offer more and more money",
+  "everydays": [
+   "sale where people offer more and more money",
+   "sale where people offer more and more money",
+   "sale where people offer more and more money"
+  ],
+  "hebrew": "מכירה פומבית",
+  "decoys": [
+   "shop",
+   "gift"
+  ],
+  "pairs": [
+   [
+    "The painting was sold at the sale where people offer more and more money.",
+    "The painting was sold at the shop."
+   ],
+   [
+    "We went to the sale where people offer more and more money on Sunday.",
+    "We went to the shop on Sunday."
+   ],
+   [
+    "The sale where people offer more and more money starts at noon.",
+    "The shop starts at noon."
+   ]
+  ]
+ },
+ {
+  "word": "cone",
+  "sentences": [
+   "The clown wore the cone on his head.",
+   "She ate ice cream from a cone.",
+   "A traffic cone blocked the road."
+  ],
+  "plainMeaning": "a shape with a flat round bottom and a point at the top",
+  "everyday": "shape with a round bottom and a pointed top",
+  "everydays": [
+   "shape with a round bottom and a pointed top",
+   "shape with a round bottom and a pointed top",
+   "shape with a round bottom and a pointed top"
+  ],
+  "hebrew": "חרוט",
+  "decoys": [
+   "cube",
+   "ball"
+  ],
+  "pairs": [
+   [
+    "The clown wore the shape with a round bottom and a pointed top on his head.",
+    "The clown wore the cube on his head."
+   ],
+   [
+    "She ate ice cream from a shape with a round bottom and a pointed top.",
+    "She ate ice cream from a cube."
+   ],
+   [
+    "A traffic shape with a round bottom and a pointed top blocked the road.",
+    "A traffic cube blocked the road."
+   ]
+  ]
+ },
+ {
+  "word": "dye",
+  "sentences": [
+   "She used the dye on the shirt.",
+   "The dye stained her hands.",
+   "He bought the dye at the store."
+  ],
+  "plainMeaning": "a substance used to change the color of cloth or hair",
+  "everyday": "color that you put on cloth or hair",
+  "everydays": [
+   "color put on cloth",
+   "color put on cloth",
+   "color put on hair"
+  ],
+  "hebrew": "צבע",
+  "decoys": [
+   "glue",
+   "soap"
+  ],
+  "pairs": [
+   [
+    "She used the color put on cloth on the shirt.",
+    "She used the glue on the shirt."
+   ],
+   [
+    "The color put on cloth stained her hands.",
+    "The glue stained her hands."
+   ],
+   [
+    "He bought the color put on hair at the store.",
+    "He bought the soap at the store."
+   ]
+  ]
+ },
+ {
+  "word": "deadline",
+  "sentences": [
+   "The deadline for the project is Friday.",
+   "She missed the deadline.",
+   "The deadline is tomorrow."
+  ],
+  "plainMeaning": "the last time by which you must finish something",
+  "everyday": "last day or time to finish something",
+  "everydays": [
+   "last day to finish something",
+   "last time to finish something",
+   "last time to finish something"
+  ],
+  "hebrew": "מועד אחרון",
+  "decoys": [
+   "start",
+   "break"
+  ],
+  "pairs": [
+   [
+    "The last day to finish something for the project is Friday.",
+    "The start for the project is Friday."
+   ],
+   [
+    "She missed the last time to finish something.",
+    "She missed the start."
+   ],
+   [
+    "The last time to finish something is tomorrow.",
+    "The start is tomorrow."
+   ]
+  ]
+ },
+ {
+  "word": "container",
+  "sentences": [
+   "She kept the rice in the container.",
+   "The container was empty.",
+   "He put the leftovers in a container."
+  ],
+  "plainMeaning": "a box, bottle or jar that holds things",
+  "everyday": "box or jar for holding things",
+  "everydays": [
+   "box or jar for holding things",
+   "box or jar for holding things",
+   "box or jar for holding things"
+  ],
+  "hebrew": "מכל",
+  "decoys": [
+   "lid",
+   "key"
+  ],
+  "pairs": [
+   [
+    "She kept the rice in the box or jar for holding things.",
+    "She kept the rice in the lid."
+   ],
+   [
+    "The box or jar for holding things was empty.",
+    "The lid was empty."
+   ],
+   [
+    "He put the leftovers in a box or jar for holding things.",
+    "He put the leftovers in a key."
+   ]
+  ]
+ },
+ {
+  "word": "dose",
+  "sentences": [
+   "Take one dose every morning.",
+   "The doctor gave her a small dose.",
+   "The child needs a smaller dose."
+  ],
+  "plainMeaning": "the amount of medicine you take at one time",
+  "everyday": "amount of medicine you take at one time",
+  "everydays": [
+   "amount of medicine taken at one time",
+   "amount of medicine taken at one time",
+   "amount of medicine taken at one time"
+  ],
+  "hebrew": "מנה",
+  "decoys": [
+   "bottle",
+   "cure"
+  ],
+  "pairs": [
+   [
+    "Take one amount of medicine taken at one time every morning.",
+    "Take one bottle every morning."
+   ],
+   [
+    "The doctor gave her a small amount of medicine taken at one time.",
+    "The doctor gave her a small bottle."
+   ],
+   [
+    "The child needs a smaller amount of medicine taken at one time.",
+    "The child needs a smaller bottle."
+   ]
+  ]
+ },
+ {
+  "word": "epidemic",
+  "sentences": [
+   "The epidemic spread across the country.",
+   "Doctors tried to stop the epidemic.",
+   "The epidemic closed the schools."
+  ],
+  "plainMeaning": "a sickness that spreads quickly to many people",
+  "everyday": "sickness that spreads quickly to many people",
+  "everydays": [
+   "sickness that spreads quickly",
+   "sickness that spreads quickly",
+   "sickness that spreads quickly"
+  ],
+  "hebrew": "מגפה",
+  "decoys": [
+   "cure",
+   "vaccine"
+  ],
+  "pairs": [
+   [
+    "The sickness that spreads quickly spread across the country.",
+    "The cure spread across the country."
+   ],
+   [
+    "Doctors tried to stop the sickness that spreads quickly.",
+    "Doctors tried to stop the cure."
+   ],
+   [
+    "The sickness that spreads quickly closed the schools.",
+    "The cure closed the schools."
+   ]
+  ]
+ }
+]
