@@ -1268,16 +1268,43 @@
     "l1Hebrew": "היסט"
   },
   {
-    "lemma": "degrade",
-    "level": 6,
-    "chillSentence": "Plastic bags take hundreds of years to degrade outside.",
-    "sharpSentence": "Exposure to ultraviolet radiation will rapidly degrade the polymer material.",
-    "l2Rephrase": "To break down or ruin.",
-    "synonymDistractors": [
-      "improve quality",
-      "grow larger"
+    "word": "degrade",
+    "difficulty": 6,
+    "sentences": [
+      "Sunlight can degrade plastic.",
+      "Noise will degrade the signal.",
+      "Pollution can degrade the soil."
     ],
-    "l1Hebrew": "להתפרק"
+    "plainMeaning": "to make something worse in quality",
+    "everyday": "wear down",
+    "everydays": [
+      "wear down",
+      "weaken",
+      "wear down"
+    ],
+    "trueMeaningPair": {
+      "correct": "Sunlight can degrade plastic.",
+      "flippedLogic": "Sunlight can improve plastic."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Sunlight can degrade plastic.",
+        "flippedLogic": "Sunlight can improve plastic."
+      },
+      {
+        "correct": "Noise will degrade the signal.",
+        "flippedLogic": "Noise will improve the signal."
+      },
+      {
+        "correct": "Pollution can degrade the soil.",
+        "flippedLogic": "Pollution can improve the soil."
+      }
+    ],
+    "decoys": [
+      "improve",
+      "clean"
+    ],
+    "hebrew": "לפגום"
   },
   {
     "word": "deliberately",
@@ -2639,16 +2666,43 @@
     "l1Hebrew": "אמפירי"
   },
   {
-    "lemma": "encode",
-    "level": 6,
-    "chillSentence": "Please encode your secret messages before sending them to friends.",
-    "sharpSentence": "Proteins encode genetic information necessary for cellular growth and biological function.",
-    "l2Rephrase": "convert into a coded form",
-    "synonymDistractors": [
-      "erase completely",
-      "translate aloud"
+    "word": "encode",
+    "difficulty": 6,
+    "sentences": [
+      "Computers encode text as numbers.",
+      "Spies encode messages.",
+      "You can encode data before sending."
     ],
-    "l1Hebrew": "לקודד"
+    "plainMeaning": "to turn information into a code",
+    "everyday": "code",
+    "everydays": [
+      "code",
+      "code",
+      "code"
+    ],
+    "trueMeaningPair": {
+      "correct": "Computers code text as numbers.",
+      "flippedLogic": "Computers erase text as numbers."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Computers code text as numbers.",
+        "flippedLogic": "Computers erase text as numbers."
+      },
+      {
+        "correct": "Spies code messages.",
+        "flippedLogic": "Spies decode messages."
+      },
+      {
+        "correct": "You can code data before sending.",
+        "flippedLogic": "You can delete data before sending."
+      }
+    ],
+    "decoys": [
+      "decode",
+      "read"
+    ],
+    "hebrew": "לקודד"
   },
   {
     "lemma": "enforcement",

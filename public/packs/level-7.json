@@ -227,16 +227,43 @@
     "l1Hebrew": "אקס (בן/בת זוג לשעבר)"
   },
   {
-    "lemma": "execute",
-    "level": 7,
-    "chillSentence": "You need to execute the game plan carefully to win.",
-    "sharpSentence": "The processor must fetch, decode, and execute instructions efficiently within strict latency parameters.",
-    "l2Rephrase": "To carry out or perform a task",
-    "synonymDistractors": [
-      "to cancel completely",
-      "to plan an idea"
+    "word": "execute",
+    "difficulty": 7,
+    "sentences": [
+      "They will execute the plan tonight.",
+      "Can the team execute the strategy?",
+      "She will execute every step."
     ],
-    "l1Hebrew": "לבצע"
+    "plainMeaning": "to do a plan or a task",
+    "everyday": "carry out",
+    "everydays": [
+      "carry out",
+      "carry out",
+      "carry out"
+    ],
+    "trueMeaningPair": {
+      "correct": "They will execute the plan tonight.",
+      "flippedLogic": "They will cancel the plan tonight."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They will execute the plan tonight.",
+        "flippedLogic": "They will cancel the plan tonight."
+      },
+      {
+        "correct": "Can the team execute the strategy?",
+        "flippedLogic": "Can the team abandon the strategy?"
+      },
+      {
+        "correct": "She will execute every step.",
+        "flippedLogic": "She will skip every step."
+      }
+    ],
+    "decoys": [
+      "cancel",
+      "plan"
+    ],
+    "hebrew": "לבצע"
   },
   {
     "lemma": "execution",
@@ -1120,16 +1147,43 @@
     "l1Hebrew": "גרף / תרשים"
   },
   {
-    "lemma": "grasp",
-    "level": 7,
-    "chillSentence": "He tried to grasp the slippery rope before falling down.",
-    "sharpSentence": "Students often struggle to grasp advanced quantum mechanics concepts initially.",
-    "l2Rephrase": "understand or hold firmly",
-    "synonymDistractors": [
-      "let go",
-      "breathe heavily"
+    "word": "grasp",
+    "difficulty": 7,
+    "sentences": [
+      "Children grasp the idea quickly.",
+      "I cannot grasp this rule.",
+      "She did not grasp the problem."
     ],
-    "l1Hebrew": "אחיזה / הבנה"
+    "plainMeaning": "to understand something fully",
+    "everyday": "understand",
+    "everydays": [
+      "understand",
+      "understand",
+      "understand"
+    ],
+    "trueMeaningPair": {
+      "correct": "Children grasp the idea quickly.",
+      "flippedLogic": "Children miss the idea quickly."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Children grasp the idea quickly.",
+        "flippedLogic": "Children miss the idea quickly."
+      },
+      {
+        "correct": "I cannot grasp this rule.",
+        "flippedLogic": "I cannot forget this rule."
+      },
+      {
+        "correct": "She did not grasp the problem.",
+        "flippedLogic": "She did not forget the problem."
+      }
+    ],
+    "decoys": [
+      "miss",
+      "forget"
+    ],
+    "hebrew": "להבין"
   },
   {
     "lemma": "gravity",
@@ -1156,16 +1210,43 @@
     "l1Hebrew": "רשת / טבלה"
   },
   {
-    "lemma": "gross",
-    "level": 7,
-    "chillSentence": "Finding a bug inside my fresh salad was totally gross.",
-    "sharpSentence": "The company reported a substantial increase in gross annual revenue.",
-    "l2Rephrase": "disgusting or total amount",
-    "synonymDistractors": [
-      "very clean",
-      "net profit"
+    "word": "gross",
+    "difficulty": 7,
+    "sentences": [
+      "The kitchen smelled gross.",
+      "That soup looks gross.",
+      "The bathroom was gross."
     ],
-    "l1Hebrew": "מגעיל / ברוטו"
+    "plainMeaning": "very unpleasant or disgusting",
+    "everyday": "disgusting",
+    "everydays": [
+      "disgusting",
+      "disgusting",
+      "disgusting"
+    ],
+    "trueMeaningPair": {
+      "correct": "The kitchen smelled gross.",
+      "flippedLogic": "The kitchen smelled lovely."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The kitchen smelled gross.",
+        "flippedLogic": "The kitchen smelled lovely."
+      },
+      {
+        "correct": "That soup looks gross.",
+        "flippedLogic": "That soup looks lovely."
+      },
+      {
+        "correct": "The bathroom was gross.",
+        "flippedLogic": "The bathroom was spotless."
+      }
+    ],
+    "decoys": [
+      "lovely",
+      "clean"
+    ],
+    "hebrew": "מגעיל"
   },
   {
     "lemma": "gut",
@@ -1360,16 +1441,43 @@
     "l1Hebrew": "מפרק הירך"
   },
   {
-    "lemma": "historically",
-    "level": 7,
-    "chillSentence": "Historically, people relied on letters to communicate across long distances.",
-    "sharpSentence": "Historically marginalized communities often face systemic barriers within modern urban planning initiatives.",
-    "l2Rephrase": "In terms of past events",
-    "synonymDistractors": [
-      "Currently now",
-      "Future predictions"
+    "word": "historically",
+    "difficulty": 7,
+    "sentences": [
+      "Historically, the town was poor.",
+      "Historically, the river has flooded often.",
+      "Historically, wool was a major export."
     ],
-    "l1Hebrew": "במבט היסטורי"
+    "plainMeaning": "in relation to history",
+    "everyday": "in the past",
+    "everydays": [
+      "In the past",
+      "In the past",
+      "In the past"
+    ],
+    "trueMeaningPair": {
+      "correct": "Historically, the town was poor.",
+      "flippedLogic": "Recently, the town was poor."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Historically, the town was poor.",
+        "flippedLogic": "Recently, the town was poor."
+      },
+      {
+        "correct": "Historically, the river has flooded often.",
+        "flippedLogic": "Recently, the river has flooded often."
+      },
+      {
+        "correct": "Historically, wool was a major export.",
+        "flippedLogic": "Recently, wool was a major export."
+      }
+    ],
+    "decoys": [
+      "recently",
+      "never"
+    ],
+    "hebrew": "היסטורית"
   },
   {
     "lemma": "homework",
@@ -1690,16 +1798,43 @@
     "hebrew": "מדהים"
   },
   {
-    "lemma": "incredibly",
-    "level": 7,
-    "chillSentence": "It was incredibly cold outside during our evening walk today.",
-    "sharpSentence": "The algorithm performed incredibly well on complex natural language processing tasks.",
-    "l2Rephrase": "to a very high degree",
-    "synonymDistractors": [
-      "barely noticeably",
-      "incorrectly measured"
+    "word": "incredibly",
+    "difficulty": 7,
+    "sentences": [
+      "The cake was incredibly sweet.",
+      "She is incredibly brave.",
+      "It was incredibly cold."
     ],
-    "l1Hebrew": "באופן לא ייאמן"
+    "plainMeaning": "to a very great degree",
+    "everyday": "extremely",
+    "everydays": [
+      "extremely",
+      "extremely",
+      "extremely"
+    ],
+    "trueMeaningPair": {
+      "correct": "The cake was incredibly sweet.",
+      "flippedLogic": "The cake was slightly sweet."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The cake was incredibly sweet.",
+        "flippedLogic": "The cake was slightly sweet."
+      },
+      {
+        "correct": "She is incredibly brave.",
+        "flippedLogic": "She is slightly brave."
+      },
+      {
+        "correct": "It was incredibly cold.",
+        "flippedLogic": "It was mildly cold."
+      }
+    ],
+    "decoys": [
+      "slightly",
+      "hardly"
+    ],
+    "hebrew": "בצורה מדהימה"
   },
   {
     "lemma": "incumbent",
@@ -1714,16 +1849,43 @@
     "l1Hebrew": "מכהן / מוטל על"
   },
   {
-    "lemma": "independently",
-    "level": 7,
-    "chillSentence": "Both scientists worked independently to solve the tricky math problem.",
-    "sharpSentence": "The software modules operate independently to prevent cascading system failures during runtime.",
-    "l2Rephrase": "without outside help or control",
-    "synonymDistractors": [
-      "under strict supervision",
-      "simultaneously coordinated"
+    "word": "independently",
+    "difficulty": 7,
+    "sentences": [
+      "The two groups worked independently.",
+      "She lives independently.",
+      "Each part runs independently."
     ],
-    "l1Hebrew": "באופן עצמאי"
+    "plainMeaning": "without help or control from others",
+    "everyday": "on their own",
+    "everydays": [
+      "on their own",
+      "on her own",
+      "on its own"
+    ],
+    "trueMeaningPair": {
+      "correct": "The two groups worked independently.",
+      "flippedLogic": "The two groups worked together."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The two groups worked independently.",
+        "flippedLogic": "The two groups worked together."
+      },
+      {
+        "correct": "She lives independently.",
+        "flippedLogic": "She lives with her parents."
+      },
+      {
+        "correct": "Each part runs independently.",
+        "flippedLogic": "Each part runs together."
+      }
+    ],
+    "decoys": [
+      "together",
+      "slowly"
+    ],
+    "hebrew": "בנפרד"
   },
   {
     "lemma": "indicator",
@@ -1796,16 +1958,43 @@
     "hebrew": "עקיף"
   },
   {
-    "lemma": "individually",
-    "level": 7,
-    "chillSentence": "Please wrap each fragile gift individually before putting it away.",
-    "sharpSentence": "Participants were evaluated individually to ensure unbiased psychological test results.",
-    "l2Rephrase": "separately, one by one",
-    "synonymDistractors": [
-      "as a group",
-      "at random intervals"
+    "word": "individually",
+    "difficulty": 7,
+    "sentences": [
+      "Each page was checked individually.",
+      "The teacher spoke to us individually.",
+      "The parts are sold individually."
     ],
-    "l1Hebrew": "פרטנית"
+    "plainMeaning": "separately, one at a time",
+    "everyday": "one by one",
+    "everydays": [
+      "one by one",
+      "one by one",
+      "one by one"
+    ],
+    "trueMeaningPair": {
+      "correct": "Each page was checked individually.",
+      "flippedLogic": "Each page was checked all at once."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Each page was checked individually.",
+        "flippedLogic": "Each page was checked all at once."
+      },
+      {
+        "correct": "The teacher spoke to us individually.",
+        "flippedLogic": "The teacher spoke to us together."
+      },
+      {
+        "correct": "The parts are sold individually.",
+        "flippedLogic": "The parts are sold as a set."
+      }
+    ],
+    "decoys": [
+      "together",
+      "all at once"
+    ],
+    "hebrew": "בנפרד"
   },
   {
     "word": "induce",
@@ -1890,16 +2079,43 @@
     "l1Hebrew": "אי-שוויון"
   },
   {
-    "lemma": "inevitably",
-    "level": 7,
-    "chillSentence": "Working late hours will inevitably make you feel quite tired.",
-    "sharpSentence": "Unchecked global temperature rises will inevitably lead to rising sea levels.",
-    "l2Rephrase": "certain to happen eventually",
-    "synonymDistractors": [
-      "perhaps sometimes",
-      "rarely occurring"
+    "word": "inevitably",
+    "difficulty": 7,
+    "sentences": [
+      "Prices inevitably rise.",
+      "Inevitably, someone complained.",
+      "The delay inevitably caused anger."
     ],
-    "l1Hebrew": "באופן בלתי נמנע"
+    "plainMeaning": "in a way that cannot be avoided",
+    "everyday": "unavoidably",
+    "everydays": [
+      "unavoidably",
+      "Unavoidably",
+      "unavoidably"
+    ],
+    "trueMeaningPair": {
+      "correct": "Prices inevitably rise.",
+      "flippedLogic": "Prices rarely rise."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Prices inevitably rise.",
+        "flippedLogic": "Prices rarely rise."
+      },
+      {
+        "correct": "Inevitably, someone complained.",
+        "flippedLogic": "Luckily, nobody complained."
+      },
+      {
+        "correct": "The delay inevitably caused anger.",
+        "flippedLogic": "The delay luckily caused calm."
+      }
+    ],
+    "decoys": [
+      "rarely",
+      "luckily"
+    ],
+    "hebrew": "בהכרח"
   },
   {
     "word": "infect",
@@ -2161,16 +2377,43 @@
     "l1Hebrew": "התחלה"
   },
   {
-    "lemma": "inject",
-    "level": 7,
-    "chillSentence": "The nurse tried to inject the medicine gently to avoid any pain.",
-    "sharpSentence": "Engineers designed a precision pump to inject fuel directly into the combustion chamber.",
-    "l2Rephrase": "to drive liquid into something",
-    "synonymDistractors": [
-      "rapidly absorb",
-      "carefully filter"
+    "word": "inject",
+    "difficulty": 7,
+    "sentences": [
+      "Nurses inject the vaccine.",
+      "Doctors inject patients with medicine.",
+      "They inject fluid into the vein."
     ],
-    "l1Hebrew": "להזריק"
+    "plainMeaning": "to put a liquid into the body with a needle",
+    "everyday": "put in with a needle",
+    "everydays": [
+      "give",
+      "treat",
+      "push"
+    ],
+    "trueMeaningPair": {
+      "correct": "Nurses give the vaccine.",
+      "flippedLogic": "Nurses spill the vaccine."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Nurses give the vaccine.",
+        "flippedLogic": "Nurses spill the vaccine."
+      },
+      {
+        "correct": "Doctors inject patients with medicine.",
+        "flippedLogic": "Doctors ignore patients with medicine."
+      },
+      {
+        "correct": "They inject fluid into the vein.",
+        "flippedLogic": "They pour fluid on the floor."
+      }
+    ],
+    "decoys": [
+      "swallow",
+      "spill"
+    ],
+    "hebrew": "להזריק"
   },
   {
     "lemma": "injection",
@@ -2231,16 +2474,43 @@
     "l1Hebrew": "חרק"
   },
   {
-    "lemma": "insert",
-    "level": 7,
-    "chillSentence": "Please insert your house key into the front door lock.",
-    "sharpSentence": "Users must securely insert the external storage drive before executing the software update.",
-    "l2Rephrase": "put something inside something else",
-    "synonymDistractors": [
-      "pull outward",
-      "throw away"
+    "word": "insert",
+    "difficulty": 7,
+    "sentences": [
+      "Insert the key and turn it.",
+      "Please insert a coin.",
+      "Insert a sentence after line three."
     ],
-    "l1Hebrew": "להכניס"
+    "plainMeaning": "to put something into something else",
+    "everyday": "put in",
+    "everydays": [
+      "Put in",
+      "put in",
+      "Add"
+    ],
+    "trueMeaningPair": {
+      "correct": "Insert the key and turn it.",
+      "flippedLogic": "Remove the key and turn it."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Insert the key and turn it.",
+        "flippedLogic": "Remove the key and turn it."
+      },
+      {
+        "correct": "Please insert a coin.",
+        "flippedLogic": "Please remove a coin."
+      },
+      {
+        "correct": "Insert a sentence after line three.",
+        "flippedLogic": "Delete a sentence after line three."
+      }
+    ],
+    "decoys": [
+      "remove",
+      "pull"
+    ],
+    "hebrew": "להכניס"
   },
   {
     "lemma": "instability",
@@ -2349,16 +2619,43 @@
     "hebrew": "ליצור אינטראקציה"
   },
   {
-    "lemma": "interestingly",
-    "level": 7,
-    "chillSentence": "Interestingly, she left the party without saying goodbye to anyone.",
-    "sharpSentence": "Interestingly, the chemical reaction accelerated significantly when exposed to ultraviolet light.",
-    "l2Rephrase": "Curiously, attracting attention or surprise.",
-    "synonymDistractors": [
-      "Boringly",
-      "Predictably"
+    "word": "interestingly",
+    "difficulty": 7,
+    "sentences": [
+      "Interestingly, the smallest team won.",
+      "The data, interestingly, show no change.",
+      "Interestingly, he never replied."
     ],
-    "l1Hebrew": "מעניין ש"
+    "plainMeaning": "in a way that is worth noticing",
+    "everyday": "curiously",
+    "everydays": [
+      "Curiously",
+      "curiously",
+      "Curiously"
+    ],
+    "trueMeaningPair": {
+      "correct": "Interestingly, the smallest team won.",
+      "flippedLogic": "Predictably, the smallest team won."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Interestingly, the smallest team won.",
+        "flippedLogic": "Predictably, the smallest team won."
+      },
+      {
+        "correct": "The data, interestingly, show no change.",
+        "flippedLogic": "The data, sadly, show no change."
+      },
+      {
+        "correct": "Interestingly, he never replied.",
+        "flippedLogic": "Sadly, he never replied."
+      }
+    ],
+    "decoys": [
+      "boringly",
+      "rarely"
+    ],
+    "hebrew": "באופן מעניין"
   },
   {
     "lemma": "interface",
@@ -2579,16 +2876,43 @@
     "l1Hebrew": "היפוך"
   },
   {
-    "lemma": "invert",
-    "level": 7,
-    "chillSentence": "Please invert the hourglass to start the board game timer.",
-    "sharpSentence": "Engineers designed the circuit to invert the incoming digital signal successfully.",
-    "l2Rephrase": "Turn upside down or reverse order.",
-    "synonymDistractors": [
-      "Stretch outward",
-      "Compress tightly"
+    "word": "invert",
+    "difficulty": 7,
+    "sentences": [
+      "Invert the bowl onto a plate.",
+      "You can invert the image.",
+      "Invert the cup to drain it."
     ],
-    "l1Hebrew": "להפוך"
+    "plainMeaning": "to turn something upside down",
+    "everyday": "turn upside down",
+    "everydays": [
+      "Flip",
+      "flip",
+      "Flip"
+    ],
+    "trueMeaningPair": {
+      "correct": "Invert the bowl onto a plate.",
+      "flippedLogic": "Place the bowl on a plate."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Invert the bowl onto a plate.",
+        "flippedLogic": "Place the bowl on a plate."
+      },
+      {
+        "correct": "You can invert the image.",
+        "flippedLogic": "You can crop the image."
+      },
+      {
+        "correct": "Invert the cup to drain it.",
+        "flippedLogic": "Fill the cup to drain it."
+      }
+    ],
+    "decoys": [
+      "straighten",
+      "lift"
+    ],
+    "hebrew": "להפוך"
   },
   {
     "lemma": "ion",

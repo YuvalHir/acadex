@@ -1,0 +1,478 @@
+[
+ {
+  "word": "inevitably",
+  "sentences": [
+   "Prices inevitably rise.",
+   "Inevitably, someone complained.",
+   "The delay inevitably caused anger."
+  ],
+  "plainMeaning": "in a way that cannot be avoided",
+  "everyday": "unavoidably",
+  "everydays": [
+   "unavoidably",
+   "Unavoidably",
+   "unavoidably"
+  ],
+  "hebrew": "בהכרח",
+  "decoys": [
+   "rarely",
+   "luckily"
+  ],
+  "pairs": [
+   [
+    "Prices inevitably rise.",
+    "Prices rarely rise."
+   ],
+   [
+    "Inevitably, someone complained.",
+    "Luckily, nobody complained."
+   ],
+   [
+    "The delay inevitably caused anger.",
+    "The delay luckily caused calm."
+   ]
+  ]
+ },
+ {
+  "word": "incredibly",
+  "sentences": [
+   "The cake was incredibly sweet.",
+   "She is incredibly brave.",
+   "It was incredibly cold."
+  ],
+  "plainMeaning": "to a very great degree",
+  "everyday": "extremely",
+  "everydays": [
+   "extremely",
+   "extremely",
+   "extremely"
+  ],
+  "hebrew": "בצורה מדהימה",
+  "decoys": [
+   "slightly",
+   "hardly"
+  ],
+  "pairs": [
+   [
+    "The cake was incredibly sweet.",
+    "The cake was slightly sweet."
+   ],
+   [
+    "She is incredibly brave.",
+    "She is slightly brave."
+   ],
+   [
+    "It was incredibly cold.",
+    "It was mildly cold."
+   ]
+  ]
+ },
+ {
+  "word": "interestingly",
+  "sentences": [
+   "Interestingly, the smallest team won.",
+   "The data, interestingly, show no change.",
+   "Interestingly, he never replied."
+  ],
+  "plainMeaning": "in a way that is worth noticing",
+  "everyday": "curiously",
+  "everydays": [
+   "Curiously",
+   "curiously",
+   "Curiously"
+  ],
+  "hebrew": "באופן מעניין",
+  "decoys": [
+   "boringly",
+   "rarely"
+  ],
+  "pairs": [
+   [
+    "Interestingly, the smallest team won.",
+    "Predictably, the smallest team won."
+   ],
+   [
+    "The data, interestingly, show no change.",
+    "The data, sadly, show no change."
+   ],
+   [
+    "Interestingly, he never replied.",
+    "Sadly, he never replied."
+   ]
+  ]
+ },
+ {
+  "word": "independently",
+  "sentences": [
+   "The two groups worked independently.",
+   "She lives independently.",
+   "Each part runs independently."
+  ],
+  "plainMeaning": "without help or control from others",
+  "everyday": "on their own",
+  "everydays": [
+   "on their own",
+   "on her own",
+   "on its own"
+  ],
+  "hebrew": "בנפרד",
+  "decoys": [
+   "together",
+   "slowly"
+  ],
+  "pairs": [
+   [
+    "The two groups worked independently.",
+    "The two groups worked together."
+   ],
+   [
+    "She lives independently.",
+    "She lives with her parents."
+   ],
+   [
+    "Each part runs independently.",
+    "Each part runs together."
+   ]
+  ]
+ },
+ {
+  "word": "individually",
+  "sentences": [
+   "Each page was checked individually.",
+   "The teacher spoke to us individually.",
+   "The parts are sold individually."
+  ],
+  "plainMeaning": "separately, one at a time",
+  "everyday": "one by one",
+  "everydays": [
+   "one by one",
+   "one by one",
+   "one by one"
+  ],
+  "hebrew": "בנפרד",
+  "decoys": [
+   "together",
+   "all at once"
+  ],
+  "pairs": [
+   [
+    "Each page was checked individually.",
+    "Each page was checked all at once."
+   ],
+   [
+    "The teacher spoke to us individually.",
+    "The teacher spoke to us together."
+   ],
+   [
+    "The parts are sold individually.",
+    "The parts are sold as a set."
+   ]
+  ]
+ },
+ {
+  "word": "historically",
+  "sentences": [
+   "Historically, the town was poor.",
+   "Historically, the river has flooded often.",
+   "Historically, wool was a major export."
+  ],
+  "plainMeaning": "in relation to history",
+  "everyday": "in the past",
+  "everydays": [
+   "In the past",
+   "In the past",
+   "In the past"
+  ],
+  "hebrew": "היסטורית",
+  "decoys": [
+   "recently",
+   "never"
+  ],
+  "pairs": [
+   [
+    "Historically, the town was poor.",
+    "Recently, the town was poor."
+   ],
+   [
+    "Historically, the river has flooded often.",
+    "Recently, the river has flooded often."
+   ],
+   [
+    "Historically, wool was a major export.",
+    "Recently, wool was a major export."
+   ]
+  ]
+ },
+ {
+  "word": "grasp",
+  "sentences": [
+   "Children grasp the idea quickly.",
+   "I cannot grasp this rule.",
+   "She did not grasp the problem."
+  ],
+  "plainMeaning": "to understand something fully",
+  "everyday": "understand",
+  "everydays": [
+   "understand",
+   "understand",
+   "understand"
+  ],
+  "hebrew": "להבין",
+  "decoys": [
+   "miss",
+   "forget"
+  ],
+  "pairs": [
+   [
+    "Children grasp the idea quickly.",
+    "Children miss the idea quickly."
+   ],
+   [
+    "I cannot grasp this rule.",
+    "I cannot forget this rule."
+   ],
+   [
+    "She did not grasp the problem.",
+    "She did not forget the problem."
+   ]
+  ]
+ },
+ {
+  "word": "insert",
+  "sentences": [
+   "Insert the key and turn it.",
+   "Please insert a coin.",
+   "Insert a sentence after line three."
+  ],
+  "plainMeaning": "to put something into something else",
+  "everyday": "put in",
+  "everydays": [
+   "Put in",
+   "put in",
+   "Add"
+  ],
+  "hebrew": "להכניס",
+  "decoys": [
+   "remove",
+   "pull"
+  ],
+  "pairs": [
+   [
+    "Insert the key and turn it.",
+    "Remove the key and turn it."
+   ],
+   [
+    "Please insert a coin.",
+    "Please remove a coin."
+   ],
+   [
+    "Insert a sentence after line three.",
+    "Delete a sentence after line three."
+   ]
+  ]
+ },
+ {
+  "word": "inject",
+  "sentences": [
+   "Nurses inject the vaccine.",
+   "Doctors inject patients with medicine.",
+   "They inject fluid into the vein."
+  ],
+  "plainMeaning": "to put a liquid into the body with a needle",
+  "everyday": "put in with a needle",
+  "everydays": [
+   "give",
+   "treat",
+   "push"
+  ],
+  "hebrew": "להזריק",
+  "decoys": [
+   "swallow",
+   "spill"
+  ],
+  "pairs": [
+   [
+    "Nurses give the vaccine.",
+    "Nurses spill the vaccine."
+   ],
+   [
+    "Doctors inject patients with medicine.",
+    "Doctors ignore patients with medicine."
+   ],
+   [
+    "They inject fluid into the vein.",
+    "They pour fluid on the floor."
+   ]
+  ]
+ },
+ {
+  "word": "invert",
+  "sentences": [
+   "Invert the bowl onto a plate.",
+   "You can invert the image.",
+   "Invert the cup to drain it."
+  ],
+  "plainMeaning": "to turn something upside down",
+  "everyday": "turn upside down",
+  "everydays": [
+   "Flip",
+   "flip",
+   "Flip"
+  ],
+  "hebrew": "להפוך",
+  "decoys": [
+   "straighten",
+   "lift"
+  ],
+  "pairs": [
+   [
+    "Invert the bowl onto a plate.",
+    "Place the bowl on a plate."
+   ],
+   [
+    "You can invert the image.",
+    "You can crop the image."
+   ],
+   [
+    "Invert the cup to drain it.",
+    "Fill the cup to drain it."
+   ]
+  ]
+ },
+ {
+  "word": "gross",
+  "sentences": [
+   "The kitchen smelled gross.",
+   "That soup looks gross.",
+   "The bathroom was gross."
+  ],
+  "plainMeaning": "very unpleasant or disgusting",
+  "everyday": "disgusting",
+  "everydays": [
+   "disgusting",
+   "disgusting",
+   "disgusting"
+  ],
+  "hebrew": "מגעיל",
+  "decoys": [
+   "lovely",
+   "clean"
+  ],
+  "pairs": [
+   [
+    "The kitchen smelled gross.",
+    "The kitchen smelled lovely."
+   ],
+   [
+    "That soup looks gross.",
+    "That soup looks lovely."
+   ],
+   [
+    "The bathroom was gross.",
+    "The bathroom was spotless."
+   ]
+  ]
+ },
+ {
+  "word": "degrade",
+  "sentences": [
+   "Sunlight can degrade plastic.",
+   "Noise will degrade the signal.",
+   "Pollution can degrade the soil."
+  ],
+  "plainMeaning": "to make something worse in quality",
+  "everyday": "wear down",
+  "everydays": [
+   "wear down",
+   "weaken",
+   "wear down"
+  ],
+  "hebrew": "לפגום",
+  "decoys": [
+   "improve",
+   "clean"
+  ],
+  "pairs": [
+   [
+    "Sunlight can degrade plastic.",
+    "Sunlight can improve plastic."
+   ],
+   [
+    "Noise will degrade the signal.",
+    "Noise will improve the signal."
+   ],
+   [
+    "Pollution can degrade the soil.",
+    "Pollution can improve the soil."
+   ]
+  ]
+ },
+ {
+  "word": "encode",
+  "sentences": [
+   "Computers encode text as numbers.",
+   "Spies encode messages.",
+   "You can encode data before sending."
+  ],
+  "plainMeaning": "to turn information into a code",
+  "everyday": "code",
+  "everydays": [
+   "code",
+   "code",
+   "code"
+  ],
+  "hebrew": "לקודד",
+  "decoys": [
+   "decode",
+   "read"
+  ],
+  "pairs": [
+   [
+    "Computers code text as numbers.",
+    "Computers erase text as numbers."
+   ],
+   [
+    "Spies code messages.",
+    "Spies decode messages."
+   ],
+   [
+    "You can code data before sending.",
+    "You can delete data before sending."
+   ]
+  ]
+ },
+ {
+  "word": "execute",
+  "sentences": [
+   "They will execute the plan tonight.",
+   "Can the team execute the strategy?",
+   "She will execute every step."
+  ],
+  "plainMeaning": "to do a plan or a task",
+  "everyday": "carry out",
+  "everydays": [
+   "carry out",
+   "carry out",
+   "carry out"
+  ],
+  "hebrew": "לבצע",
+  "decoys": [
+   "cancel",
+   "plan"
+  ],
+  "pairs": [
+   [
+    "They will execute the plan tonight.",
+    "They will cancel the plan tonight."
+   ],
+   [
+    "Can the team execute the strategy?",
+    "Can the team abandon the strategy?"
+   ],
+   [
+    "She will execute every step.",
+    "She will skip every step."
+   ]
+  ]
+ }
+]
