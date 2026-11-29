@@ -1492,16 +1492,38 @@
     "l1Hebrew": "אסיר"
   },
   {
-    "lemma": "eliminate",
-    "level": 4,
-    "chillSentence": "Regular exercise can help eliminate stress after a long workday.",
-    "sharpSentence": "The purification process aims to eliminate harmful contaminants from the drinking water.",
-    "l2Rephrase": "To completely remove or get rid of.",
-    "synonymDistractors": [
-      "bring in",
-      "grow more"
+    "word": "eliminate",
+    "difficulty": 4,
+    "sentences": [
+      "The company plans to eliminate paper forms.",
+      "Good sleep can eliminate most headaches.",
+      "The loss will eliminate them from the cup."
     ],
-    "l1Hebrew": "לסלק / להסיר"
+    "plainMeaning": "to completely remove something",
+    "everyday": "get rid of",
+    "trueMeaningPair": {
+      "correct": "The company plans to get rid of paper forms.",
+      "flippedLogic": "The company plans to print more paper forms."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The company plans to get rid of paper forms.",
+        "flippedLogic": "The company plans to print more paper forms."
+      },
+      {
+        "correct": "Good sleep can get rid of most headaches.",
+        "flippedLogic": "Poor sleep can cause most headaches."
+      },
+      {
+        "correct": "The loss will get rid of them from the cup.",
+        "flippedLogic": "The win will keep them in the cup."
+      }
+    ],
+    "decoys": [
+      "add",
+      "reduce"
+    ],
+    "hebrew": "לחסל / להסיר"
   },
   {
     "lemma": "tight",
@@ -1552,16 +1574,38 @@
     "l1Hebrew": "רווחה"
   },
   {
-    "lemma": "recruit",
-    "level": 4,
-    "chillSentence": "Our club needs to recruit more members this semester.",
-    "sharpSentence": "The laboratory aims to recruit qualified candidates for the upcoming biomedical trials.",
-    "l2Rephrase": "hire or enlist new members",
-    "synonymDistractors": [
-      "fire workers",
-      "train animals"
+    "word": "recruit",
+    "difficulty": 4,
+    "sentences": [
+      "The firm will recruit twenty engineers.",
+      "Clubs recruit new members every autumn.",
+      "The army tried to recruit more young men."
     ],
-    "l1Hebrew": "לגייס"
+    "plainMeaning": "to find new people to join a group or job",
+    "everyday": "hire",
+    "trueMeaningPair": {
+      "correct": "The firm will hire twenty engineers.",
+      "flippedLogic": "The firm will fire twenty engineers."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The firm will hire twenty engineers.",
+        "flippedLogic": "The firm will fire twenty engineers."
+      },
+      {
+        "correct": "Clubs hire new members every autumn.",
+        "flippedLogic": "Clubs lose old members every autumn."
+      },
+      {
+        "correct": "The army tried to hire more young men.",
+        "flippedLogic": "The army tried to release more young men."
+      }
+    ],
+    "decoys": [
+      "fire",
+      "train"
+    ],
+    "hebrew": "לגייס"
   },
   {
     "word": "exclude",
@@ -1634,16 +1678,38 @@
     "l1Hebrew": "לשכנע"
   },
   {
-    "lemma": "inspire",
-    "level": 4,
-    "chillSentence": "The art exhibit really inspired me to start painting again.",
-    "sharpSentence": "Great leaders inspire innovation by encouraging creative thinking among team members.",
-    "l2Rephrase": "make someone want to create",
-    "synonymDistractors": [
-      "bore deeply",
-      "frustrate easily"
+    "word": "inspire",
+    "difficulty": 4,
+    "sentences": [
+      "Great teachers inspire their students.",
+      "The speech will inspire young voters.",
+      "Her story could inspire others to try."
     ],
-    "l1Hebrew": "להשראה / לעורר השראה"
+    "plainMeaning": "to make someone want to do something",
+    "everyday": "motivate",
+    "trueMeaningPair": {
+      "correct": "Great teachers motivate their students.",
+      "flippedLogic": "Great teachers bore their students."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Great teachers motivate their students.",
+        "flippedLogic": "Great teachers bore their students."
+      },
+      {
+        "correct": "The speech will motivate young voters.",
+        "flippedLogic": "The speech will bore young voters."
+      },
+      {
+        "correct": "Her story could motivate others to try.",
+        "flippedLogic": "Her story could stop others from trying."
+      }
+    ],
+    "decoys": [
+      "bore",
+      "punish"
+    ],
+    "hebrew": "לעורר השראה"
   },
   {
     "lemma": "grand",
@@ -1730,16 +1796,38 @@
     "l1Hebrew": "לסייע"
   },
   {
-    "lemma": "restore",
-    "level": 4,
-    "chillSentence": "They plan to restore the old wooden house by next summer.",
-    "sharpSentence": "IT technicians worked overnight to restore the corrupted database from secure backups.",
-    "l2Rephrase": "to bring back to original state",
-    "synonymDistractors": [
-      "destroy",
-      "replace"
+    "word": "restore",
+    "difficulty": 4,
+    "sentences": [
+      "Workers will restore the old bridge next year.",
+      "It took hours to restore power after the storm.",
+      "She used a backup to restore her lost files."
     ],
-    "l1Hebrew": "לשחזר / לשפץ"
+    "plainMeaning": "to bring something back to its earlier condition",
+    "everyday": "bring back",
+    "trueMeaningPair": {
+      "correct": "Workers will bring back the old bridge next year.",
+      "flippedLogic": "Workers will tear down the old bridge next year."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Workers will bring back the old bridge next year.",
+        "flippedLogic": "Workers will tear down the old bridge next year."
+      },
+      {
+        "correct": "It took hours to bring back power after the storm.",
+        "flippedLogic": "It took hours to cut the power after the storm."
+      },
+      {
+        "correct": "She used a backup to bring back her lost files.",
+        "flippedLogic": "She used a backup to delete her lost files."
+      }
+    ],
+    "decoys": [
+      "bring away",
+      "hide"
+    ],
+    "hebrew": "להחזיר / לשחזר"
   },
   {
     "lemma": "formula",
@@ -2014,16 +2102,38 @@
     "l1Hebrew": "בְּכָבֵד"
   },
   {
-    "lemma": "devote",
-    "level": 4,
-    "chillSentence": "I want to devote more time to learning new hobbies.",
-    "sharpSentence": "Researchers devote significant resources to mapping the human genome.",
-    "l2Rephrase": "give time and effort to something",
-    "synonymDistractors": [
-      "take away",
-      "ignore completely"
+    "word": "devote",
+    "difficulty": 4,
+    "sentences": [
+      "She will devote her life to science.",
+      "They devote Sundays to family.",
+      "He chose to devote more time to music."
     ],
-    "l1Hebrew": "לְהַקְדִּישׁ"
+    "plainMeaning": "to give your time or effort to something",
+    "everyday": "give",
+    "trueMeaningPair": {
+      "correct": "She will give her life to science.",
+      "flippedLogic": "She will take her life away from science."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She will give her life to science.",
+        "flippedLogic": "She will take her life away from science."
+      },
+      {
+        "correct": "They give Sundays to family.",
+        "flippedLogic": "They ignore family on Sundays."
+      },
+      {
+        "correct": "He chose to give more time to music.",
+        "flippedLogic": "He chose to spend less time on music."
+      }
+    ],
+    "decoys": [
+      "take",
+      "waste"
+    ],
+    "hebrew": "להקדיש"
   },
   {
     "lemma": "terrorist",
@@ -2272,16 +2382,38 @@
     "l1Hebrew": "למזוג"
   },
   {
-    "lemma": "sweep",
-    "level": 4,
-    "chillSentence": "I need to sweep the kitchen floor before guests arrive tonight.",
-    "sharpSentence": "Data collectors sweep across the network to index newly published research articles.",
-    "l2Rephrase": "to clean debris or move smoothly",
-    "synonymDistractors": [
-      "to pile higher",
-      "to sit still"
+    "word": "sweep",
+    "difficulty": 4,
+    "sentences": [
+      "Please sweep the kitchen floor.",
+      "He used a broom to sweep the leaves.",
+      "Remember to sweep the porch."
     ],
-    "l1Hebrew": "לששט / לטאטא"
+    "plainMeaning": "to clean a floor with a broom",
+    "everyday": "brush",
+    "trueMeaningPair": {
+      "correct": "Please brush the kitchen floor.",
+      "flippedLogic": "Please leave the kitchen floor dirty."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Please brush the kitchen floor.",
+        "flippedLogic": "Please leave the kitchen floor dirty."
+      },
+      {
+        "correct": "He used a broom to brush the leaves.",
+        "flippedLogic": "He used a hose to soak the leaves."
+      },
+      {
+        "correct": "Remember to brush the porch.",
+        "flippedLogic": "Remember to paint the porch."
+      }
+    ],
+    "decoys": [
+      "wash",
+      "mop"
+    ],
+    "hebrew": "לטאטא"
   },
   {
     "lemma": "obligation",
@@ -2522,16 +2654,38 @@
     "l1Hebrew": "שריר"
   },
   {
-    "lemma": "scare",
-    "level": 4,
-    "chillSentence": "That loud noise in the dark hallway really gave me a scare.",
-    "sharpSentence": "Predator presence can scare migratory birds, altering their traditional seasonal foraging routes.",
-    "l2Rephrase": "to make someone feel sudden fear",
-    "synonymDistractors": [
-      "to comfort",
-      "to surprise"
+    "word": "scare",
+    "difficulty": 4,
+    "sentences": [
+      "Loud thunder can scare small children.",
+      "Don't scare the cat.",
+      "Horror films scare me."
     ],
-    "l1Hebrew": "להפחיד"
+    "plainMeaning": "to make someone feel afraid",
+    "everyday": "frighten",
+    "trueMeaningPair": {
+      "correct": "Loud thunder can frighten small children.",
+      "flippedLogic": "Loud thunder can comfort small children."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Loud thunder can frighten small children.",
+        "flippedLogic": "Loud thunder can comfort small children."
+      },
+      {
+        "correct": "Don't frighten the cat.",
+        "flippedLogic": "Don't pet the cat."
+      },
+      {
+        "correct": "Horror films frighten me.",
+        "flippedLogic": "Horror films make me laugh."
+      }
+    ],
+    "decoys": [
+      "calm",
+      "amuse"
+    ],
+    "hebrew": "להפחיד"
   },
   {
     "lemma": "badly",
@@ -2606,16 +2760,38 @@
     "l1Hebrew": "לצעוק"
   },
   {
-    "lemma": "withdraw",
-    "level": 4,
-    "chillSentence": "I need to withdraw some cash from the nearby ATM machine.",
-    "sharpSentence": "Chemical engineers must withdraw a sample safely to monitor the ongoing reaction rate.",
-    "l2Rephrase": "to take out or pull back",
-    "synonymDistractors": [
-      "to deposit funds",
-      "to push forward"
+    "word": "withdraw",
+    "difficulty": 4,
+    "sentences": [
+      "Several teams chose to withdraw from the race.",
+      "You can withdraw cash at any machine.",
+      "The army decided to withdraw from the town."
     ],
-    "l1Hebrew": "למשוך"
+    "plainMeaning": "to take something or yourself out of a place or activity",
+    "everyday": "pull out",
+    "trueMeaningPair": {
+      "correct": "Several teams chose to pull out from the race.",
+      "flippedLogic": "Several teams chose to join the race."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Several teams chose to pull out from the race.",
+        "flippedLogic": "Several teams chose to join the race."
+      },
+      {
+        "correct": "You can pull out cash at any machine.",
+        "flippedLogic": "You can put cash in at any machine."
+      },
+      {
+        "correct": "The army decided to pull out from the town.",
+        "flippedLogic": "The army decided to move into the town."
+      }
+    ],
+    "decoys": [
+      "enter",
+      "add"
+    ],
+    "hebrew": "לסגת / למשוך"
   },
   {
     "lemma": "pollution",
@@ -3616,17 +3792,38 @@
     "l1Hebrew": "פגיעה"
   },
   {
-    "lemma": "consult",
-    "level": 4,
-    "levelInteger": 4,
-    "chillSentence": "You should consult a doctor if your cough gets much worse.",
-    "sharpSentence": "Researchers must consult statistical archives before finalizing their experimental hypotheses.",
-    "l2Rephrase": "seek advice from an expert",
-    "synonymDistractors": [
-      "ignore advice",
-      "hide information"
+    "word": "consult",
+    "difficulty": 4,
+    "sentences": [
+      "You should consult a doctor first.",
+      "Please consult the manual before use.",
+      "The mayor will consult local residents."
     ],
-    "l1Hebrew": "להתייעץ"
+    "plainMeaning": "to ask an expert or a source for advice",
+    "everyday": "ask",
+    "trueMeaningPair": {
+      "correct": "You should ask a doctor first.",
+      "flippedLogic": "You should avoid a doctor first."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "You should ask a doctor first.",
+        "flippedLogic": "You should avoid a doctor first."
+      },
+      {
+        "correct": "Please ask the manual before use.",
+        "flippedLogic": "Please skip the manual before use."
+      },
+      {
+        "correct": "The mayor will ask local residents.",
+        "flippedLogic": "The mayor will ignore local residents."
+      }
+    ],
+    "decoys": [
+      "ignore",
+      "tell"
+    ],
+    "hebrew": "להתייעץ עם"
   },
   {
     "lemma": "pink",
@@ -4085,16 +4282,38 @@
     "l1Hebrew": "אזעקה"
   },
   {
-    "lemma": "disturb",
-    "level": 4,
-    "chillSentence": "Please do not disturb me while I am studying.",
-    "sharpSentence": "Construction noise could potentially disturb the delicate ecological balance of the wetland.",
-    "l2Rephrase": "interrupt or bother someone",
-    "synonymDistractors": [
-      "completely destroy",
-      "observe quietly"
+    "word": "disturb",
+    "difficulty": 4,
+    "sentences": [
+      "Please do not disturb him while he studies.",
+      "Loud music may disturb the neighbours.",
+      "The noise began to disturb the baby."
     ],
-    "l1Hebrew": "הפריע"
+    "plainMeaning": "to interrupt or upset someone",
+    "everyday": "bother",
+    "trueMeaningPair": {
+      "correct": "Please do not bother him while he studies.",
+      "flippedLogic": "Please leave him in peace while he studies."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Please do not bother him while he studies.",
+        "flippedLogic": "Please leave him in peace while he studies."
+      },
+      {
+        "correct": "Loud music may bother the neighbours.",
+        "flippedLogic": "Quiet music will not annoy the neighbours."
+      },
+      {
+        "correct": "The noise began to bother the baby.",
+        "flippedLogic": "The noise began to soothe the baby."
+      }
+    ],
+    "decoys": [
+      "help",
+      "calm"
+    ],
+    "hebrew": "להפריע"
   },
   {
     "lemma": "sustain",
@@ -4145,16 +4364,38 @@
     "l1Hebrew": "מטורף"
   },
   {
-    "lemma": "cite",
-    "level": 4,
-    "chillSentence": "Always remember to cite your sources when writing a school essay.",
-    "sharpSentence": "Researchers must cite relevant previous studies to support their new theoretical framework.",
-    "l2Rephrase": "reference an author or source",
-    "synonymDistractors": [
-      "ignore completely",
-      "invent a fact"
+    "word": "cite",
+    "difficulty": 4,
+    "sentences": [
+      "Always cite your sources in an essay.",
+      "The report will cite three studies.",
+      "Lawyers cite earlier cases to support their view."
     ],
-    "l1Hebrew": "לצטט"
+    "plainMeaning": "to mention something as proof or as a source",
+    "everyday": "quote",
+    "trueMeaningPair": {
+      "correct": "Always quote your sources in an essay.",
+      "flippedLogic": "Never mention your sources in an essay."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Always quote your sources in an essay.",
+        "flippedLogic": "Never mention your sources in an essay."
+      },
+      {
+        "correct": "The report will quote three studies.",
+        "flippedLogic": "The report will ignore three studies."
+      },
+      {
+        "correct": "Lawyers quote earlier cases to support their view.",
+        "flippedLogic": "Lawyers hide earlier cases that support their view."
+      }
+    ],
+    "decoys": [
+      "hide",
+      "invent"
+    ],
+    "hebrew": "לצטט"
   },
   {
     "lemma": "newly",
@@ -4455,16 +4696,38 @@
     "hebrew": "לייחס"
   },
   {
-    "lemma": "apologize",
-    "level": 4,
-    "chillSentence": "You should probably apologize to your brother for shouting.",
-    "sharpSentence": "Autonomous systems cannot easily apologize when algorithmic errors cause operational failures.",
-    "l2Rephrase": "saying sorry for a mistake",
-    "synonymDistractors": [
-      "saying hello",
-      "asking questions"
+    "word": "apologize",
+    "difficulty": 4,
+    "sentences": [
+      "He had to apologize for being late.",
+      "I want to apologize for my mistake.",
+      "She did not apologize to anyone."
     ],
-    "l1Hebrew": "להתנצל"
+    "plainMeaning": "to say you are sorry",
+    "everyday": "say sorry",
+    "trueMeaningPair": {
+      "correct": "He had to say sorry for being late.",
+      "flippedLogic": "He did not care about being late."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He had to say sorry for being late.",
+        "flippedLogic": "He did not care about being late."
+      },
+      {
+        "correct": "I want to say sorry for my mistake.",
+        "flippedLogic": "I want to deny my mistake."
+      },
+      {
+        "correct": "She did not say sorry to anyone.",
+        "flippedLogic": "She refused to say sorry to anyone."
+      }
+    ],
+    "decoys": [
+      "blame",
+      "thank"
+    ],
+    "hebrew": "להתנצל"
   },
   {
     "lemma": "approval",

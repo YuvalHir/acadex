@@ -1,0 +1,350 @@
+[
+ {
+  "word": "restore",
+  "sentences": [
+   "Workers will restore the old bridge next year.",
+   "It took hours to restore power after the storm.",
+   "She used a backup to restore her lost files."
+  ],
+  "plainMeaning": "to bring something back to its earlier condition",
+  "everyday": "bring back",
+  "hebrew": "להחזיר / לשחזר",
+  "decoys": [
+   "bring away",
+   "hide"
+  ],
+  "pairs": [
+   [
+    "Workers will bring back the old bridge next year.",
+    "Workers will tear down the old bridge next year."
+   ],
+   [
+    "It took hours to bring back power after the storm.",
+    "It took hours to cut the power after the storm."
+   ],
+   [
+    "She used a backup to bring back her lost files.",
+    "She used a backup to delete her lost files."
+   ]
+  ]
+ },
+ {
+  "word": "withdraw",
+  "sentences": [
+   "Several teams chose to withdraw from the race.",
+   "You can withdraw cash at any machine.",
+   "The army decided to withdraw from the town."
+  ],
+  "plainMeaning": "to take something or yourself out of a place or activity",
+  "everyday": "pull out",
+  "hebrew": "לסגת / למשוך",
+  "decoys": [
+   "enter",
+   "add"
+  ],
+  "pairs": [
+   [
+    "Several teams chose to pull out from the race.",
+    "Several teams chose to join the race."
+   ],
+   [
+    "You can pull out cash at any machine.",
+    "You can put cash in at any machine."
+   ],
+   [
+    "The army decided to pull out from the town.",
+    "The army decided to move into the town."
+   ]
+  ]
+ },
+ {
+  "word": "inspire",
+  "sentences": [
+   "Great teachers inspire their students.",
+   "The speech will inspire young voters.",
+   "Her story could inspire others to try."
+  ],
+  "plainMeaning": "to make someone want to do something",
+  "everyday": "motivate",
+  "hebrew": "לעורר השראה",
+  "decoys": [
+   "bore",
+   "punish"
+  ],
+  "pairs": [
+   [
+    "Great teachers motivate their students.",
+    "Great teachers bore their students."
+   ],
+   [
+    "The speech will motivate young voters.",
+    "The speech will bore young voters."
+   ],
+   [
+    "Her story could motivate others to try.",
+    "Her story could stop others from trying."
+   ]
+  ]
+ },
+ {
+  "word": "eliminate",
+  "sentences": [
+   "The company plans to eliminate paper forms.",
+   "Good sleep can eliminate most headaches.",
+   "The loss will eliminate them from the cup."
+  ],
+  "plainMeaning": "to completely remove something",
+  "everyday": "get rid of",
+  "hebrew": "לחסל / להסיר",
+  "decoys": [
+   "add",
+   "reduce"
+  ],
+  "pairs": [
+   [
+    "The company plans to get rid of paper forms.",
+    "The company plans to print more paper forms."
+   ],
+   [
+    "Good sleep can get rid of most headaches.",
+    "Poor sleep can cause most headaches."
+   ],
+   [
+    "The loss will get rid of them from the cup.",
+    "The win will keep them in the cup."
+   ]
+  ]
+ },
+ {
+  "word": "recruit",
+  "sentences": [
+   "The firm will recruit twenty engineers.",
+   "Clubs recruit new members every autumn.",
+   "The army tried to recruit more young men."
+  ],
+  "plainMeaning": "to find new people to join a group or job",
+  "everyday": "hire",
+  "hebrew": "לגייס",
+  "decoys": [
+   "fire",
+   "train"
+  ],
+  "pairs": [
+   [
+    "The firm will hire twenty engineers.",
+    "The firm will fire twenty engineers."
+   ],
+   [
+    "Clubs hire new members every autumn.",
+    "Clubs lose old members every autumn."
+   ],
+   [
+    "The army tried to hire more young men.",
+    "The army tried to release more young men."
+   ]
+  ]
+ },
+ {
+  "word": "devote",
+  "sentences": [
+   "She will devote her life to science.",
+   "They devote Sundays to family.",
+   "He chose to devote more time to music."
+  ],
+  "plainMeaning": "to give your time or effort to something",
+  "everyday": "give",
+  "hebrew": "להקדיש",
+  "decoys": [
+   "take",
+   "waste"
+  ],
+  "pairs": [
+   [
+    "She will give her life to science.",
+    "She will take her life away from science."
+   ],
+   [
+    "They give Sundays to family.",
+    "They ignore family on Sundays."
+   ],
+   [
+    "He chose to give more time to music.",
+    "He chose to spend less time on music."
+   ]
+  ]
+ },
+ {
+  "word": "consult",
+  "sentences": [
+   "You should consult a doctor first.",
+   "Please consult the manual before use.",
+   "The mayor will consult local residents."
+  ],
+  "plainMeaning": "to ask an expert or a source for advice",
+  "everyday": "ask",
+  "hebrew": "להתייעץ עם",
+  "decoys": [
+   "ignore",
+   "tell"
+  ],
+  "pairs": [
+   [
+    "You should ask a doctor first.",
+    "You should avoid a doctor first."
+   ],
+   [
+    "Please ask the manual before use.",
+    "Please skip the manual before use."
+   ],
+   [
+    "The mayor will ask local residents.",
+    "The mayor will ignore local residents."
+   ]
+  ]
+ },
+ {
+  "word": "disturb",
+  "sentences": [
+   "Please do not disturb him while he studies.",
+   "Loud music may disturb the neighbours.",
+   "The noise began to disturb the baby."
+  ],
+  "plainMeaning": "to interrupt or upset someone",
+  "everyday": "bother",
+  "hebrew": "להפריע",
+  "decoys": [
+   "help",
+   "calm"
+  ],
+  "pairs": [
+   [
+    "Please do not bother him while he studies.",
+    "Please leave him in peace while he studies."
+   ],
+   [
+    "Loud music may bother the neighbours.",
+    "Quiet music will not annoy the neighbours."
+   ],
+   [
+    "The noise began to bother the baby.",
+    "The noise began to soothe the baby."
+   ]
+  ]
+ },
+ {
+  "word": "cite",
+  "sentences": [
+   "Always cite your sources in an essay.",
+   "The report will cite three studies.",
+   "Lawyers cite earlier cases to support their view."
+  ],
+  "plainMeaning": "to mention something as proof or as a source",
+  "everyday": "quote",
+  "hebrew": "לצטט",
+  "decoys": [
+   "hide",
+   "invent"
+  ],
+  "pairs": [
+   [
+    "Always quote your sources in an essay.",
+    "Never mention your sources in an essay."
+   ],
+   [
+    "The report will quote three studies.",
+    "The report will ignore three studies."
+   ],
+   [
+    "Lawyers quote earlier cases to support their view.",
+    "Lawyers hide earlier cases that support their view."
+   ]
+  ]
+ },
+ {
+  "word": "apologize",
+  "sentences": [
+   "He had to apologize for being late.",
+   "I want to apologize for my mistake.",
+   "She did not apologize to anyone."
+  ],
+  "plainMeaning": "to say you are sorry",
+  "everyday": "say sorry",
+  "hebrew": "להתנצל",
+  "decoys": [
+   "blame",
+   "thank"
+  ],
+  "pairs": [
+   [
+    "He had to say sorry for being late.",
+    "He did not care about being late."
+   ],
+   [
+    "I want to say sorry for my mistake.",
+    "I want to deny my mistake."
+   ],
+   [
+    "She did not say sorry to anyone.",
+    "She refused to say sorry to anyone."
+   ]
+  ]
+ },
+ {
+  "word": "scare",
+  "sentences": [
+   "Loud thunder can scare small children.",
+   "Don't scare the cat.",
+   "Horror films scare me."
+  ],
+  "plainMeaning": "to make someone feel afraid",
+  "everyday": "frighten",
+  "hebrew": "להפחיד",
+  "decoys": [
+   "calm",
+   "amuse"
+  ],
+  "pairs": [
+   [
+    "Loud thunder can frighten small children.",
+    "Loud thunder can comfort small children."
+   ],
+   [
+    "Don't frighten the cat.",
+    "Don't pet the cat."
+   ],
+   [
+    "Horror films frighten me.",
+    "Horror films make me laugh."
+   ]
+  ]
+ },
+ {
+  "word": "sweep",
+  "sentences": [
+   "Please sweep the kitchen floor.",
+   "He used a broom to sweep the leaves.",
+   "Remember to sweep the porch."
+  ],
+  "plainMeaning": "to clean a floor with a broom",
+  "everyday": "brush",
+  "hebrew": "לטאטא",
+  "decoys": [
+   "wash",
+   "mop"
+  ],
+  "pairs": [
+   [
+    "Please brush the kitchen floor.",
+    "Please leave the kitchen floor dirty."
+   ],
+   [
+    "He used a broom to brush the leaves.",
+    "He used a hose to soak the leaves."
+   ],
+   [
+    "Remember to brush the porch.",
+    "Remember to paint the porch."
+   ]
+  ]
+ }
+]
