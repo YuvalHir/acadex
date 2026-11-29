@@ -1771,16 +1771,43 @@
     "hebrew": "לבודד"
   },
   {
-    "lemma": "prisoner",
-    "level": 4,
-    "chillSentence": "The escaping prisoner was quickly caught by the watchful guards.",
-    "sharpSentence": "A political prisoner often faces harsh conditions without a fair trial.",
-    "l2Rephrase": "A person kept in jail.",
-    "synonymDistractors": [
-      "free citizen",
-      "police guard"
+    "word": "prisoner",
+    "difficulty": 4,
+    "sentences": [
+      "The prisoner escaped at night.",
+      "Each prisoner has a small cell.",
+      "A prisoner may write one letter a week."
     ],
-    "l1Hebrew": "אסיר"
+    "plainMeaning": "a person kept in prison",
+    "everyday": "inmate",
+    "everydays": [
+      "inmate",
+      "inmate",
+      "inmate"
+    ],
+    "trueMeaningPair": {
+      "correct": "The prisoner escaped at night.",
+      "flippedLogic": "The guard escaped at night."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The prisoner escaped at night.",
+        "flippedLogic": "The guard escaped at night."
+      },
+      {
+        "correct": "Each prisoner has a small cell.",
+        "flippedLogic": "Each guard has a small cell."
+      },
+      {
+        "correct": "A prisoner may write one letter a week.",
+        "flippedLogic": "A judge may write one letter a week."
+      }
+    ],
+    "decoys": [
+      "guard",
+      "judge"
+    ],
+    "hebrew": "אסיר"
   },
   {
     "word": "eliminate",
@@ -2159,16 +2186,43 @@
     "l1Hebrew": "תופעה"
   },
   {
-    "lemma": "pupil",
-    "level": 4,
-    "chillSentence": "The young pupil raised his hand to answer the question.",
-    "sharpSentence": "The pupil of the human eye dilates automatically in response to low ambient light.",
-    "l2Rephrase": "a student or eye center",
-    "synonymDistractors": [
-      "teacher",
-      "vision"
+    "word": "pupil",
+    "difficulty": 4,
+    "sentences": [
+      "Every pupil received a book.",
+      "The pupil raised her hand.",
+      "A new pupil joined our class."
     ],
-    "l1Hebrew": "תלמיד / אישון"
+    "plainMeaning": "a child who is taught at school",
+    "everyday": "student",
+    "everydays": [
+      "student",
+      "student",
+      "student"
+    ],
+    "trueMeaningPair": {
+      "correct": "Every pupil received a book.",
+      "flippedLogic": "Every teacher received a book."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Every pupil received a book.",
+        "flippedLogic": "Every teacher received a book."
+      },
+      {
+        "correct": "The pupil raised her hand.",
+        "flippedLogic": "The teacher raised her hand."
+      },
+      {
+        "correct": "A new pupil joined our class.",
+        "flippedLogic": "A new teacher joined our class."
+      }
+    ],
+    "decoys": [
+      "teacher",
+      "parent"
+    ],
+    "hebrew": "תלמיד"
   },
   {
     "word": "false",
@@ -2450,16 +2504,43 @@
     "l1Hebrew": "גיבור"
   },
   {
-    "lemma": "supporter",
-    "level": 4,
-    "chillSentence": "Every loyal supporter cheered loudly when their team scored points.",
-    "sharpSentence": "Each political supporter contributed funds to advance the legislative campaign.",
-    "l2Rephrase": "Someone who backs a cause",
-    "synonymDistractors": [
-      "Active opponent",
-      "Neutral observer"
+    "word": "supporter",
+    "difficulty": 4,
+    "sentences": [
+      "Each supporter wore a red scarf.",
+      "She is a loyal supporter of the club.",
+      "The leader thanked every supporter."
     ],
-    "l1Hebrew": "תומך"
+    "plainMeaning": "a person who backs a team or cause",
+    "everyday": "fan",
+    "everydays": [
+      "fan",
+      "fan",
+      "fan"
+    ],
+    "trueMeaningPair": {
+      "correct": "Each supporter wore a red scarf.",
+      "flippedLogic": "Each rival wore a red scarf."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Each supporter wore a red scarf.",
+        "flippedLogic": "Each rival wore a red scarf."
+      },
+      {
+        "correct": "She is a loyal supporter of the club.",
+        "flippedLogic": "She is a loyal rival of the club."
+      },
+      {
+        "correct": "The leader thanked every supporter.",
+        "flippedLogic": "The leader thanked every critic."
+      }
+    ],
+    "decoys": [
+      "rival",
+      "critic"
+    ],
+    "hebrew": "תומך"
   },
   {
     "word": "convert",
@@ -2547,16 +2628,43 @@
     "l1Hebrew": "מונה"
   },
   {
-    "lemma": "truck",
-    "level": 4,
-    "chillSentence": "A large red truck delivered the new furniture to us.",
-    "sharpSentence": "Heavy transport vehicles like a truck contribute significantly to urban emissions.",
-    "l2Rephrase": "A large motor vehicle for cargo",
-    "synonymDistractors": [
-      "Small bicycle",
-      "Passenger airplane"
+    "word": "truck",
+    "difficulty": 4,
+    "sentences": [
+      "A truck blocked the road.",
+      "The truck carried bricks.",
+      "He drives a truck for a living."
     ],
-    "l1Hebrew": "משאית"
+    "plainMeaning": "a large road vehicle for carrying goods",
+    "everyday": "lorry",
+    "everydays": [
+      "lorry",
+      "lorry",
+      "lorry"
+    ],
+    "trueMeaningPair": {
+      "correct": "A truck blocked the road.",
+      "flippedLogic": "A bicycle blocked the road."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A truck blocked the road.",
+        "flippedLogic": "A bicycle blocked the road."
+      },
+      {
+        "correct": "The truck carried bricks.",
+        "flippedLogic": "The boat carried bricks."
+      },
+      {
+        "correct": "He drives a truck for a living.",
+        "flippedLogic": "He drives a taxi for a living."
+      }
+    ],
+    "decoys": [
+      "bicycle",
+      "boat"
+    ],
+    "hebrew": "משאית"
   },
   {
     "lemma": "nose",
@@ -2959,16 +3067,43 @@
     "l1Hebrew": "להוות בסיס ל־"
   },
   {
-    "lemma": "mom",
-    "level": 4,
-    "chillSentence": "My mom baked a delicious apple pie for dessert.",
-    "sharpSentence": "Developmental psychologists analyze how a child interacts with mom during infancy.",
-    "l2Rephrase": "informal word for mother",
-    "synonymDistractors": [
-      "older sister",
-      "family pet"
+    "word": "mom",
+    "difficulty": 4,
+    "sentences": [
+      "My mom cooks every night.",
+      "Her mom picked her up from school.",
+      "I called my mom today."
     ],
-    "l1Hebrew": "אמא"
+    "plainMeaning": "a person's female parent",
+    "everyday": "mother",
+    "everydays": [
+      "mother",
+      "mother",
+      "mother"
+    ],
+    "trueMeaningPair": {
+      "correct": "My mom cooks every night.",
+      "flippedLogic": "My father cooks every night."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "My mom cooks every night.",
+        "flippedLogic": "My father cooks every night."
+      },
+      {
+        "correct": "Her mom picked her up from school.",
+        "flippedLogic": "Her sister picked her up from school."
+      },
+      {
+        "correct": "I called my mom today.",
+        "flippedLogic": "I called my uncle today."
+      }
+    ],
+    "decoys": [
+      "father",
+      "sister"
+    ],
+    "hebrew": "אמא"
   },
   {
     "lemma": "distinction",
@@ -3885,16 +4020,43 @@
     "l1Hebrew": "אלבום"
   },
   {
-    "lemma": "singer",
-    "level": 4,
-    "chillSentence": "That talented street singer has a very smooth and soulful voice.",
-    "sharpSentence": "The acoustic analysis measured the professional singer's vocal pitch stability during high notes.",
-    "l2Rephrase": "a person who sings songs",
-    "synonymDistractors": [
-      "a silent listener",
-      "a guitar maker"
+    "word": "singer",
+    "difficulty": 4,
+    "sentences": [
+      "The singer forgot the words.",
+      "She wants to be a singer.",
+      "A famous singer opened the show."
     ],
-    "l1Hebrew": "זמר"
+    "plainMeaning": "a person who sings",
+    "everyday": "vocalist",
+    "everydays": [
+      "vocalist",
+      "vocalist",
+      "vocalist"
+    ],
+    "trueMeaningPair": {
+      "correct": "The singer forgot the words.",
+      "flippedLogic": "The painter forgot the words."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The singer forgot the words.",
+        "flippedLogic": "The painter forgot the words."
+      },
+      {
+        "correct": "She wants to be a singer.",
+        "flippedLogic": "She wants to be a painter."
+      },
+      {
+        "correct": "A famous singer opened the show.",
+        "flippedLogic": "A famous dancer opened the show."
+      }
+    ],
+    "decoys": [
+      "dancer",
+      "painter"
+    ],
+    "hebrew": "זמר"
   },
   {
     "lemma": "trail",
@@ -4324,16 +4486,43 @@
     "hebrew": "מבריק"
   },
   {
-    "lemma": "adviser",
-    "level": 4,
-    "chillSentence": "My academic adviser helped me choose the best classes for next semester.",
-    "sharpSentence": "The chief economic adviser presented a detailed fiscal policy report to the federal committee.",
-    "l2Rephrase": "a person who gives expert guidance",
-    "synonymDistractors": [
-      "a financial debtor",
-      "a legal opponent"
+    "word": "adviser",
+    "difficulty": 4,
+    "sentences": [
+      "She is the mayor's adviser.",
+      "Ask your adviser before you choose.",
+      "The adviser suggested a delay."
     ],
-    "l1Hebrew": "יועץ"
+    "plainMeaning": "a person who gives advice",
+    "everyday": "counsellor",
+    "everydays": [
+      "counsellor",
+      "counsellor",
+      "counsellor"
+    ],
+    "trueMeaningPair": {
+      "correct": "She is the mayor's adviser.",
+      "flippedLogic": "She is the mayor's rival."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is the mayor's adviser.",
+        "flippedLogic": "She is the mayor's rival."
+      },
+      {
+        "correct": "Ask your adviser before you choose.",
+        "flippedLogic": "Ask your rival before you choose."
+      },
+      {
+        "correct": "The adviser suggested a delay.",
+        "flippedLogic": "The student suggested a delay."
+      }
+    ],
+    "decoys": [
+      "student",
+      "rival"
+    ],
+    "hebrew": "יועץ"
   },
   {
     "lemma": "stem",
@@ -5390,16 +5579,43 @@
     "l1Hebrew": "זיהום"
   },
   {
-    "lemma": "jacket",
-    "level": 4,
-    "chillSentence": "Put on your warm jacket because the evening wind is chilly.",
-    "sharpSentence": "The insulated cable jacket protects internal fiber optic strands from moisture damage.",
-    "l2Rephrase": "A short outer coat",
-    "synonymDistractors": [
-      "long summer dress",
-      "heavy leather boots"
+    "word": "jacket",
+    "difficulty": 4,
+    "sentences": [
+      "Take a jacket, it is cold.",
+      "He hung his jacket on the hook.",
+      "The jacket has two pockets."
     ],
-    "l1Hebrew": "ז'קט, מעילון"
+    "plainMeaning": "a short coat",
+    "everyday": "short coat",
+    "everydays": [
+      "short coat",
+      "short coat",
+      "short coat"
+    ],
+    "trueMeaningPair": {
+      "correct": "Take a jacket, it is cold.",
+      "flippedLogic": "Take a swimsuit, it is cold."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Take a jacket, it is cold.",
+        "flippedLogic": "Take a swimsuit, it is cold."
+      },
+      {
+        "correct": "He hung his jacket on the hook.",
+        "flippedLogic": "He hung his sandwich on the hook."
+      },
+      {
+        "correct": "The jacket has two pockets.",
+        "flippedLogic": "The shirt has no pockets."
+      }
+    ],
+    "decoys": [
+      "shirt",
+      "scarf"
+    ],
+    "hebrew": "ז'קט"
   },
   {
     "lemma": "efficiency",
@@ -7336,16 +7552,43 @@
     "hebrew": "בדיוק"
   },
   {
-    "lemma": "rival",
-    "level": 4,
-    "chillSentence": "The two local coffee shops are fierce business rivals.",
-    "sharpSentence": "Tech companies constantly develop new algorithms to outperform every market rival.",
-    "l2Rephrase": "competitor or opposing force",
-    "synonymDistractors": [
-      "close friend",
-      "helpful partner"
+    "word": "rival",
+    "difficulty": 4,
+    "sentences": [
+      "He beat his rival in the final.",
+      "She is his oldest rival.",
+      "Her rival won the prize."
     ],
-    "l1Hebrew": "יריב"
+    "plainMeaning": "a person or team you compete against",
+    "everyday": "competitor",
+    "everydays": [
+      "competitor",
+      "competitor",
+      "competitor"
+    ],
+    "trueMeaningPair": {
+      "correct": "He beat his rival in the final.",
+      "flippedLogic": "He thanked his friend in the final."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He beat his rival in the final.",
+        "flippedLogic": "He thanked his friend in the final."
+      },
+      {
+        "correct": "She is his oldest competitor.",
+        "flippedLogic": "She is his oldest friend."
+      },
+      {
+        "correct": "Her rival won the prize.",
+        "flippedLogic": "Her friend won the prize."
+      }
+    ],
+    "decoys": [
+      "friend",
+      "partner"
+    ],
+    "hebrew": "יריב"
   },
   {
     "lemma": "offense",
@@ -7360,16 +7603,43 @@
     "l1Hebrew": "עבירה / פגיעה"
   },
   {
-    "lemma": "teenager",
-    "level": 4,
-    "chillSentence": "The teenager spent all afternoon practicing guitar in his room.",
-    "sharpSentence": "Adolescent psychologists study how a typical teenager navigates complex social dynamics online.",
-    "l2Rephrase": "A young person aged thirteen to nineteen.",
-    "synonymDistractors": [
-      "retired senior citizen",
-      "young toddler"
+    "word": "teenager",
+    "difficulty": 4,
+    "sentences": [
+      "Each teenager needs sleep.",
+      "A teenager found the wallet.",
+      "My neighbour is a teenager."
     ],
-    "l1Hebrew": "מתבגר"
+    "plainMeaning": "a person aged between thirteen and nineteen",
+    "everyday": "young person",
+    "everydays": [
+      "young person",
+      "young person",
+      "young person"
+    ],
+    "trueMeaningPair": {
+      "correct": "Each teenager needs sleep.",
+      "flippedLogic": "Each toddler needs sleep."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Each teenager needs sleep.",
+        "flippedLogic": "Each toddler needs sleep."
+      },
+      {
+        "correct": "A teenager found the wallet.",
+        "flippedLogic": "A toddler found the wallet."
+      },
+      {
+        "correct": "My neighbour is a teenager.",
+        "flippedLogic": "My neighbour is a baby."
+      }
+    ],
+    "decoys": [
+      "toddler",
+      "adult"
+    ],
+    "hebrew": "נער"
   },
   {
     "word": "admire",

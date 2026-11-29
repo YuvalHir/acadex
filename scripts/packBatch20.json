@@ -1,0 +1,342 @@
+[
+ {
+  "word": "pupil",
+  "sentences": [
+   "Every pupil received a book.",
+   "The pupil raised her hand.",
+   "A new pupil joined our class."
+  ],
+  "plainMeaning": "a child who is taught at school",
+  "everyday": "student",
+  "everydays": [
+   "student",
+   "student",
+   "student"
+  ],
+  "hebrew": "תלמיד",
+  "decoys": [
+   "teacher",
+   "parent"
+  ],
+  "pairs": [
+   [
+    "Every pupil received a book.",
+    "Every teacher received a book."
+   ],
+   [
+    "The pupil raised her hand.",
+    "The teacher raised her hand."
+   ],
+   [
+    "A new pupil joined our class.",
+    "A new teacher joined our class."
+   ]
+  ]
+ },
+ {
+  "word": "supporter",
+  "sentences": [
+   "Each supporter wore a red scarf.",
+   "She is a loyal supporter of the club.",
+   "The leader thanked every supporter."
+  ],
+  "plainMeaning": "a person who backs a team or cause",
+  "everyday": "fan",
+  "everydays": [
+   "fan",
+   "fan",
+   "fan"
+  ],
+  "hebrew": "תומך",
+  "decoys": [
+   "rival",
+   "critic"
+  ],
+  "pairs": [
+   [
+    "Each supporter wore a red scarf.",
+    "Each rival wore a red scarf."
+   ],
+   [
+    "She is a loyal supporter of the club.",
+    "She is a loyal rival of the club."
+   ],
+   [
+    "The leader thanked every supporter.",
+    "The leader thanked every critic."
+   ]
+  ]
+ },
+ {
+  "word": "truck",
+  "sentences": [
+   "A truck blocked the road.",
+   "The truck carried bricks.",
+   "He drives a truck for a living."
+  ],
+  "plainMeaning": "a large road vehicle for carrying goods",
+  "everyday": "lorry",
+  "everydays": [
+   "lorry",
+   "lorry",
+   "lorry"
+  ],
+  "hebrew": "משאית",
+  "decoys": [
+   "bicycle",
+   "boat"
+  ],
+  "pairs": [
+   [
+    "A truck blocked the road.",
+    "A bicycle blocked the road."
+   ],
+   [
+    "The truck carried bricks.",
+    "The boat carried bricks."
+   ],
+   [
+    "He drives a truck for a living.",
+    "He drives a taxi for a living."
+   ]
+  ]
+ },
+ {
+  "word": "mom",
+  "sentences": [
+   "My mom cooks every night.",
+   "Her mom picked her up from school.",
+   "I called my mom today."
+  ],
+  "plainMeaning": "a person's female parent",
+  "everyday": "mother",
+  "everydays": [
+   "mother",
+   "mother",
+   "mother"
+  ],
+  "hebrew": "אמא",
+  "decoys": [
+   "father",
+   "sister"
+  ],
+  "pairs": [
+   [
+    "My mom cooks every night.",
+    "My father cooks every night."
+   ],
+   [
+    "Her mom picked her up from school.",
+    "Her sister picked her up from school."
+   ],
+   [
+    "I called my mom today.",
+    "I called my uncle today."
+   ]
+  ]
+ },
+ {
+  "word": "jacket",
+  "sentences": [
+   "Take a jacket, it is cold.",
+   "He hung his jacket on the hook.",
+   "The jacket has two pockets."
+  ],
+  "plainMeaning": "a short coat",
+  "everyday": "short coat",
+  "everydays": [
+   "short coat",
+   "short coat",
+   "short coat"
+  ],
+  "hebrew": "ז'קט",
+  "decoys": [
+   "shirt",
+   "scarf"
+  ],
+  "pairs": [
+   [
+    "Take a jacket, it is cold.",
+    "Take a swimsuit, it is cold."
+   ],
+   [
+    "He hung his jacket on the hook.",
+    "He hung his sandwich on the hook."
+   ],
+   [
+    "The jacket has two pockets.",
+    "The shirt has no pockets."
+   ]
+  ]
+ },
+ {
+  "word": "prisoner",
+  "sentences": [
+   "The prisoner escaped at night.",
+   "Each prisoner has a small cell.",
+   "A prisoner may write one letter a week."
+  ],
+  "plainMeaning": "a person kept in prison",
+  "everyday": "inmate",
+  "everydays": [
+   "inmate",
+   "inmate",
+   "inmate"
+  ],
+  "hebrew": "אסיר",
+  "decoys": [
+   "guard",
+   "judge"
+  ],
+  "pairs": [
+   [
+    "The prisoner escaped at night.",
+    "The guard escaped at night."
+   ],
+   [
+    "Each prisoner has a small cell.",
+    "Each guard has a small cell."
+   ],
+   [
+    "A prisoner may write one letter a week.",
+    "A judge may write one letter a week."
+   ]
+  ]
+ },
+ {
+  "word": "adviser",
+  "sentences": [
+   "She is the mayor's adviser.",
+   "Ask your adviser before you choose.",
+   "The adviser suggested a delay."
+  ],
+  "plainMeaning": "a person who gives advice",
+  "everyday": "counsellor",
+  "everydays": [
+   "counsellor",
+   "counsellor",
+   "counsellor"
+  ],
+  "hebrew": "יועץ",
+  "decoys": [
+   "student",
+   "rival"
+  ],
+  "pairs": [
+   [
+    "She is the mayor's adviser.",
+    "She is the mayor's rival."
+   ],
+   [
+    "Ask your adviser before you choose.",
+    "Ask your rival before you choose."
+   ],
+   [
+    "The adviser suggested a delay.",
+    "The student suggested a delay."
+   ]
+  ]
+ },
+ {
+  "word": "teenager",
+  "sentences": [
+   "Each teenager needs sleep.",
+   "A teenager found the wallet.",
+   "My neighbour is a teenager."
+  ],
+  "plainMeaning": "a person aged between thirteen and nineteen",
+  "everyday": "young person",
+  "everydays": [
+   "young person",
+   "young person",
+   "young person"
+  ],
+  "hebrew": "נער",
+  "decoys": [
+   "toddler",
+   "adult"
+  ],
+  "pairs": [
+   [
+    "Each teenager needs sleep.",
+    "Each toddler needs sleep."
+   ],
+   [
+    "A teenager found the wallet.",
+    "A toddler found the wallet."
+   ],
+   [
+    "My neighbour is a teenager.",
+    "My neighbour is a baby."
+   ]
+  ]
+ },
+ {
+  "word": "singer",
+  "sentences": [
+   "The singer forgot the words.",
+   "She wants to be a singer.",
+   "A famous singer opened the show."
+  ],
+  "plainMeaning": "a person who sings",
+  "everyday": "vocalist",
+  "everydays": [
+   "vocalist",
+   "vocalist",
+   "vocalist"
+  ],
+  "hebrew": "זמר",
+  "decoys": [
+   "dancer",
+   "painter"
+  ],
+  "pairs": [
+   [
+    "The singer forgot the words.",
+    "The painter forgot the words."
+   ],
+   [
+    "She wants to be a singer.",
+    "She wants to be a painter."
+   ],
+   [
+    "A famous singer opened the show.",
+    "A famous dancer opened the show."
+   ]
+  ]
+ },
+ {
+  "word": "rival",
+  "sentences": [
+   "He beat his rival in the final.",
+   "She is his oldest rival.",
+   "Her rival won the prize."
+  ],
+  "plainMeaning": "a person or team you compete against",
+  "everyday": "competitor",
+  "everydays": [
+   "competitor",
+   "competitor",
+   "competitor"
+  ],
+  "hebrew": "יריב",
+  "decoys": [
+   "friend",
+   "partner"
+  ],
+  "pairs": [
+   [
+    "He beat his rival in the final.",
+    "He thanked his friend in the final."
+   ],
+   [
+    "She is his oldest competitor.",
+    "She is his oldest friend."
+   ],
+   [
+    "Her rival won the prize.",
+    "Her friend won the prize."
+   ]
+  ]
+ }
+]
