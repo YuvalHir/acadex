@@ -484,16 +484,38 @@
     "l1Hebrew": "סנפיר"
   },
   {
-    "lemma": "finite",
-    "level": 7,
-    "chillSentence": "We only have a finite amount of time to finish this project.",
-    "sharpSentence": "The algorithm operates on a finite set of discrete states to calculate the final result.",
-    "l2Rephrase": "having limits or bounds",
-    "synonymDistractors": [
-      "infinitely repeating cycle",
-      "completely random value"
+    "word": "finite",
+    "difficulty": 7,
+    "sentences": [
+      "Resources are finite.",
+      "There is only a finite number of seats.",
+      "The universe may be finite in size."
     ],
-    "l1Hebrew": "סופי"
+    "plainMeaning": "having a limit; not endless",
+    "everyday": "limited",
+    "trueMeaningPair": {
+      "correct": "Resources are limited.",
+      "flippedLogic": "Resources never run out."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Resources are limited.",
+        "flippedLogic": "Resources never run out."
+      },
+      {
+        "correct": "There is only a limited number of seats.",
+        "flippedLogic": "There are endless seats."
+      },
+      {
+        "correct": "The universe may be limited in size.",
+        "flippedLogic": "The universe may go on forever."
+      }
+    ],
+    "decoys": [
+      "infinite",
+      "unstable"
+    ],
+    "hebrew": "סופי / מוגבל"
   },
   {
     "lemma": "flesh",
@@ -532,16 +554,43 @@
     "l1Hebrew": "להפוך"
   },
   {
-    "lemma": "fluid",
-    "level": 7,
-    "chillSentence": "Make sure you drink plenty of cold fluid after your intense workout.",
-    "sharpSentence": "Hydraulic systems use pressurized fluid to transmit force efficiently throughout heavy industrial machinery.",
-    "l2Rephrase": "substance that flows freely",
-    "synonymDistractors": [
-      "dense solid block",
-      "compressed dry gas"
+    "word": "fluid",
+    "difficulty": 7,
+    "sentences": [
+      "The dancer's movements were fluid.",
+      "The report describes a fluid situation that is hard to predict.",
+      "Good writing is clear and fluid."
     ],
-    "l1Hebrew": "נוזל"
+    "plainMeaning": "smooth and flowing, or able to change easily",
+    "everyday": "smooth",
+    "everydays": [
+      "smooth",
+      "changing",
+      "smooth"
+    ],
+    "trueMeaningPair": {
+      "correct": "The dancer's movements were smooth.",
+      "flippedLogic": "The dancer's movements were stiff."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The dancer's movements were smooth.",
+        "flippedLogic": "The dancer's movements were stiff."
+      },
+      {
+        "correct": "The report describes a changing situation that is hard to predict.",
+        "flippedLogic": "The report describes a fixed situation that is easy to predict."
+      },
+      {
+        "correct": "Good writing is clear and smooth.",
+        "flippedLogic": "Good writing is clear and jerky."
+      }
+    ],
+    "decoys": [
+      "stiff",
+      "fragile"
+    ],
+    "hebrew": "זורם / משתנה"
   },
   {
     "lemma": "flux",
@@ -1222,16 +1271,38 @@
     "l1Hebrew": "מימן"
   },
   {
-    "lemma": "identical",
-    "level": 7,
-    "chillSentence": "The twins wore identical blue jackets to the birthday party today.",
-    "sharpSentence": "Forensic scientists confirmed that the DNA profiles recovered from the crime scene were identical.",
-    "l2Rephrase": "Exactly the same in every way",
-    "synonymDistractors": [
-      "Somewhat similar",
-      "Entirely different"
+    "word": "identical",
+    "difficulty": 7,
+    "sentences": [
+      "The two twins look almost identical.",
+      "The results were identical in both labs.",
+      "The shops sell identical phones at different prices."
     ],
-    "l1Hebrew": "זהה"
+    "plainMeaning": "exactly the same",
+    "everyday": "exactly the same",
+    "trueMeaningPair": {
+      "correct": "The two twins look almost exactly the same.",
+      "flippedLogic": "The two twins look completely different."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The two twins look almost exactly the same.",
+        "flippedLogic": "The two twins look completely different."
+      },
+      {
+        "correct": "The results were exactly the same in both labs.",
+        "flippedLogic": "The results were very different in both labs."
+      },
+      {
+        "correct": "The shops sell exactly the same phones at different prices.",
+        "flippedLogic": "The shops sell different phones at the same price."
+      }
+    ],
+    "decoys": [
+      "opposite",
+      "similar"
+    ],
+    "hebrew": "זהה"
   },
   {
     "lemma": "identification",
@@ -1299,17 +1370,38 @@
     "l1Hebrew": "השפעה"
   },
   {
-    "lemma": "implicit",
-    "level": 7,
-    "span": "implicit",
-    "chillSentence": "There was an implicit agreement that everyone would share chores.",
-    "sharpSentence": "The algorithm contains implicit biases derived from its training data.",
-    "l2Rephrase": "suggested without being directly stated",
-    "synonymDistractors": [
-      "explicit",
-      "literal"
+    "word": "implicit",
+    "difficulty": 7,
+    "sentences": [
+      "There was an implicit rule against interrupting.",
+      "Her silence was an implicit agreement.",
+      "Implicit trust is hard to build."
     ],
-    "l1Hebrew": "משתמע"
+    "plainMeaning": "suggested or understood without being said directly",
+    "everyday": "unspoken",
+    "trueMeaningPair": {
+      "correct": "There was an unspoken rule against interrupting.",
+      "flippedLogic": "There was a written rule against interrupting."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There was an unspoken rule against interrupting.",
+        "flippedLogic": "There was a written rule against interrupting."
+      },
+      {
+        "correct": "Her silence was an unspoken agreement.",
+        "flippedLogic": "Her silence was a loud refusal."
+      },
+      {
+        "correct": "Unspoken trust is hard to build.",
+        "flippedLogic": "Spoken promises build trust easily."
+      }
+    ],
+    "decoys": [
+      "explicit",
+      "optional"
+    ],
+    "hebrew": "משתמע"
   },
   {
     "lemma": "importantly",
@@ -1376,16 +1468,38 @@
     "l1Hebrew": "הכלה"
   },
   {
-    "lemma": "incredible",
-    "level": 7,
-    "chillSentence": "We had an incredible view of the sunset from our balcony.",
-    "sharpSentence": "The researchers made an incredible discovery regarding deep-sea hydrothermal vent ecosystems.",
-    "l2Rephrase": "hard to believe or amazing",
-    "synonymDistractors": [
-      "slightly annoying",
-      "completely ordinary"
+    "word": "incredible",
+    "difficulty": 7,
+    "sentences": [
+      "The view from the top was incredible.",
+      "It was an incredible performance by the whole team.",
+      "She made incredible progress in a month."
     ],
-    "l1Hebrew": "לא ייאמן"
+    "plainMeaning": "extremely good, large or hard to believe",
+    "everyday": "amazing",
+    "trueMeaningPair": {
+      "correct": "The view from the top was amazing.",
+      "flippedLogic": "The view from the top was dull."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The view from the top was amazing.",
+        "flippedLogic": "The view from the top was dull."
+      },
+      {
+        "correct": "It was an amazing performance by the whole team.",
+        "flippedLogic": "It was a poor performance by the whole team."
+      },
+      {
+        "correct": "She made amazing progress in a month.",
+        "flippedLogic": "She made no progress in a month."
+      }
+    ],
+    "decoys": [
+      "ordinary",
+      "reluctant"
+    ],
+    "hebrew": "מדהים"
   },
   {
     "lemma": "incredibly",
@@ -1460,16 +1574,38 @@
     "l1Hebrew": "ילידי"
   },
   {
-    "lemma": "indirect",
-    "level": 7,
-    "chillSentence": "We took an indirect route to avoid the heavy highway traffic.",
-    "sharpSentence": "The experiment measured the indirect effects of carbon emissions on local soil chemistry.",
-    "l2Rephrase": "not straight or immediate",
-    "synonymDistractors": [
-      "fully direct",
-      "completely unrelated"
+    "word": "indirect",
+    "difficulty": 7,
+    "sentences": [
+      "We took an indirect route to avoid the traffic.",
+      "She made an indirect hint about the price.",
+      "Indirect costs are easy to forget."
     ],
-    "l1Hebrew": "עקיף"
+    "plainMeaning": "not straight or not stated openly; with a middle step",
+    "everyday": "roundabout",
+    "trueMeaningPair": {
+      "correct": "We took a roundabout route to avoid the traffic.",
+      "flippedLogic": "We took the straight route through the traffic."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We took a roundabout route to avoid the traffic.",
+        "flippedLogic": "We took the straight route through the traffic."
+      },
+      {
+        "correct": "She made a roundabout hint about the price.",
+        "flippedLogic": "She stated the price openly."
+      },
+      {
+        "correct": "Roundabout costs are easy to forget.",
+        "flippedLogic": "Obvious, direct costs are easy to forget."
+      }
+    ],
+    "decoys": [
+      "direct",
+      "obvious"
+    ],
+    "hebrew": "עקיף"
   },
   {
     "lemma": "individually",
@@ -1614,16 +1750,38 @@
     "l1Hebrew": "היסק, מסקנה"
   },
   {
-    "lemma": "inferior",
-    "level": 7,
-    "chillSentence": "That cheap plastic toy felt quite inferior to the wooden one.",
-    "sharpSentence": "The newly discovered alloy displayed superior tensile strength compared to inferior metals.",
-    "l2Rephrase": "lower in quality or rank",
-    "synonymDistractors": [
-      "higher status",
-      "better quality"
+    "word": "inferior",
+    "difficulty": 7,
+    "sentences": [
+      "Cheap materials produce an inferior result.",
+      "He hated feeling inferior.",
+      "The older model is clearly inferior."
     ],
-    "l1Hebrew": "נחות"
+    "plainMeaning": "lower in quality, status or importance",
+    "everyday": "worse",
+    "trueMeaningPair": {
+      "correct": "Cheap materials produce a worse result.",
+      "flippedLogic": "Cheap materials produce a better result."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Cheap materials produce a worse result.",
+        "flippedLogic": "Cheap materials produce a better result."
+      },
+      {
+        "correct": "He hated feeling worse than others.",
+        "flippedLogic": "He loved feeling better than others."
+      },
+      {
+        "correct": "The older model is clearly worse.",
+        "flippedLogic": "The older model is clearly better."
+      }
+    ],
+    "decoys": [
+      "superior",
+      "equal"
+    ],
+    "hebrew": "נחות"
   },
   {
     "lemma": "infinite",
@@ -1662,16 +1820,38 @@
     "l1Hebrew": "משפיע"
   },
   {
-    "lemma": "informal",
-    "level": 7,
-    "chillSentence": "We wore casual clothes because the Friday evening party was quite informal.",
-    "sharpSentence": "The committee held an informal discussion before drafting the official policy proposal.",
-    "l2Rephrase": "relaxed and not strictly official",
-    "synonymDistractors": [
-      "badly organized",
-      "secretly planned"
+    "word": "informal",
+    "difficulty": 7,
+    "sentences": [
+      "The meeting was informal and friendly.",
+      "Use informal language when you write to friends.",
+      "They made an informal agreement over coffee."
     ],
-    "l1Hebrew": "לא רשמי"
+    "plainMeaning": "relaxed and not official",
+    "everyday": "relaxed",
+    "trueMeaningPair": {
+      "correct": "The meeting was relaxed and friendly.",
+      "flippedLogic": "The meeting was strict and cold."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The meeting was relaxed and friendly.",
+        "flippedLogic": "The meeting was strict and cold."
+      },
+      {
+        "correct": "Use relaxed language when you write to friends.",
+        "flippedLogic": "Use very formal language when you write to friends."
+      },
+      {
+        "correct": "They made a relaxed agreement over coffee.",
+        "flippedLogic": "They signed an official contract in a lawyer's office."
+      }
+    ],
+    "decoys": [
+      "official",
+      "strict"
+    ],
+    "hebrew": "לא רשמי"
   },
   {
     "word": "inhibit",
@@ -1790,16 +1970,38 @@
     "l1Hebrew": "הזרקה"
   },
   {
-    "lemma": "innate",
-    "level": 7,
-    "chillSentence": "Some puppies have an innate ability to catch balls easily.",
-    "sharpSentence": "Evolutionary biologists study whether certain behavioral traits are innate or acquired through environmental exposure.",
-    "l2Rephrase": "existing from birth naturally",
-    "synonymDistractors": [
-      "carefully learned",
-      "temporarily borrowed"
+    "word": "innate",
+    "difficulty": 7,
+    "sentences": [
+      "Babies have an innate ability to learn language.",
+      "Some skills are innate, others are learned.",
+      "She has an innate sense of rhythm."
     ],
-    "l1Hebrew": "מולד"
+    "plainMeaning": "present from birth; natural",
+    "everyday": "natural",
+    "trueMeaningPair": {
+      "correct": "Babies have a natural ability to learn language.",
+      "flippedLogic": "Babies cannot learn language."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Babies have a natural ability to learn language.",
+        "flippedLogic": "Babies cannot learn language."
+      },
+      {
+        "correct": "Some skills are natural, others are learned.",
+        "flippedLogic": "All skills are learned."
+      },
+      {
+        "correct": "She has a natural sense of rhythm.",
+        "flippedLogic": "She learned her sense of rhythm from lessons."
+      }
+    ],
+    "decoys": [
+      "acquired",
+      "artificial"
+    ],
+    "hebrew": "מולד"
   },
   {
     "lemma": "insect",
@@ -2132,16 +2334,38 @@
     "l1Hebrew": "יון"
   },
   {
-    "lemma": "irrelevant",
-    "level": 7,
-    "chillSentence": "His long story about cats was totally irrelevant to our meeting.",
-    "sharpSentence": "The committee dismissed the preliminary data as statistically irrelevant to the hypothesis.",
-    "l2Rephrase": "Not connected to the current topic.",
-    "synonymDistractors": [
-      "Highly accurate",
-      "Deeply confusing"
+    "word": "irrelevant",
+    "difficulty": 7,
+    "sentences": [
+      "That remark was irrelevant, so nobody answered it.",
+      "Most of the data turned out to be irrelevant.",
+      "Ignore irrelevant details when you summarise a text."
     ],
-    "l1Hebrew": "לא רלוונטי"
+    "plainMeaning": "not connected to the matter being discussed",
+    "everyday": "off-topic",
+    "trueMeaningPair": {
+      "correct": "That remark was off-topic, so nobody answered it.",
+      "flippedLogic": "That remark was the key point, so everybody answered it."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "That remark was off-topic, so nobody answered it.",
+        "flippedLogic": "That remark was the key point, so everybody answered it."
+      },
+      {
+        "correct": "Most of the data turned out to be off-topic.",
+        "flippedLogic": "Most of the data turned out to be essential."
+      },
+      {
+        "correct": "Ignore off-topic details when you summarise a text.",
+        "flippedLogic": "Include every off-topic detail when you summarise a text."
+      }
+    ],
+    "decoys": [
+      "essential",
+      "accurate"
+    ],
+    "hebrew": "לא רלוונטי"
   },
   {
     "lemma": "irrigation",

@@ -1,0 +1,587 @@
+[
+ {
+  "word": "abstract",
+  "sentences": [
+   "Justice is an abstract idea.",
+   "Abstract thinking takes practice.",
+   "The lecture was too abstract for beginners."
+  ],
+  "plainMeaning": "existing as an idea rather than as something concrete or physical",
+  "everyday": "theoretical",
+  "hebrew": "מופשט",
+  "decoys": [
+   "concrete",
+   "brief"
+  ],
+  "pairs": [
+   [
+    "Justice is a theoretical idea, not a physical thing.",
+    "Justice is a physical thing you can touch."
+   ],
+   [
+    "Theoretical thinking takes practice.",
+    "Practical, hands-on work takes no practice."
+   ],
+   [
+    "The lecture was too theoretical for beginners.",
+    "The lecture was full of hands-on examples for beginners."
+   ]
+  ]
+ },
+ {
+  "word": "approximate",
+  "sentences": [
+   "The approximate cost is fifty dollars.",
+   "Give me an approximate time of arrival.",
+   "An approximate figure is enough for now."
+  ],
+  "plainMeaning": "close to the exact amount but not exact",
+  "everyday": "rough",
+  "hebrew": "משוער",
+  "decoys": [
+   "precise",
+   "absolute"
+  ],
+  "pairs": [
+   [
+    "The rough cost is fifty dollars, give or take.",
+    "The exact cost is fifty dollars to the cent."
+   ],
+   [
+    "Give me a rough time of arrival.",
+    "Give me the exact minute of arrival."
+   ],
+   [
+    "A rough figure is enough for now.",
+    "Only an exact figure is enough."
+   ]
+  ]
+ },
+ {
+  "word": "conscious",
+  "sentences": [
+   "Many drivers are not conscious of their blind spots.",
+   "He was conscious of being watched.",
+   "Be conscious of your tone in emails."
+  ],
+  "plainMeaning": "noticing or knowing something is there",
+  "everyday": "aware",
+  "hebrew": "מודע",
+  "decoys": [
+   "ignorant",
+   "careless"
+  ],
+  "pairs": [
+   [
+    "Many drivers do not know about their blind spots.",
+    "Many drivers check their blind spots carefully."
+   ],
+   [
+    "He knew he was being watched.",
+    "He had no idea he was being watched."
+   ],
+   [
+    "Think about your tone in emails.",
+    "Do not think about your tone in emails."
+   ]
+  ]
+ },
+ {
+  "word": "crude",
+  "sentences": [
+   "A crude estimate suggests about a thousand people attended.",
+   "He drew a crude map of the village.",
+   "The tool was crude but effective."
+  ],
+  "plainMeaning": "simple and not carefully made or exact",
+  "everyday": "rough",
+  "hebrew": "גס / פשטני",
+  "decoys": [
+   "refined",
+   "elegant"
+  ],
+  "pairs": [
+   [
+    "A rough estimate suggests about a thousand people attended.",
+    "A precise count shows exactly a thousand people attended."
+   ],
+   [
+    "He drew a rough map of the village.",
+    "He drew a perfect, detailed map of the village."
+   ],
+   [
+    "The tool was rough but effective.",
+    "The tool was fine and elegant but useless."
+   ]
+  ]
+ },
+ {
+  "word": "decay",
+  "sentences": [
+   "Leaves decay slowly in the cold forest.",
+   "Old buildings decay without regular repair.",
+   "Radioactive atoms decay over time."
+  ],
+  "plainMeaning": "to slowly break down or get worse",
+  "everyday": "break down",
+  "hebrew": "להתפרק / להירקב",
+  "decoys": [
+   "flourish",
+   "expand"
+  ],
+  "pairs": [
+   [
+    "Leaves break down slowly in the cold forest.",
+    "Leaves grow stronger in the cold forest."
+   ],
+   [
+    "Old buildings break down without regular repair.",
+    "Old buildings get stronger without regular repair."
+   ],
+   [
+    "Radioactive atoms break down over time.",
+    "Radioactive atoms stay exactly the same forever."
+   ]
+  ]
+ },
+ {
+  "word": "definite",
+  "sentences": [
+   "There are no definite plans yet.",
+   "She gave me a definite answer.",
+   "The test showed a definite improvement."
+  ],
+  "plainMeaning": "clear and certain; not vague",
+  "everyday": "clear",
+  "hebrew": "ברור / מוגדר",
+  "decoys": [
+   "vague",
+   "temporary"
+  ],
+  "pairs": [
+   [
+    "There are no clear plans yet.",
+    "The plans are already clear."
+   ],
+   [
+    "She gave me a clear answer.",
+    "She gave me a vague answer."
+   ],
+   [
+    "The test showed a clear improvement.",
+    "The test showed no real improvement."
+   ]
+  ]
+ },
+ {
+  "word": "dominant",
+  "sentences": [
+   "English is the dominant language of science.",
+   "The dominant player controls the market.",
+   "A dominant feature of the city is its old wall."
+  ],
+  "plainMeaning": "most powerful, common or important",
+  "everyday": "main",
+  "hebrew": "דומיננטי",
+  "decoys": [
+   "minor",
+   "hidden"
+  ],
+  "pairs": [
+   [
+    "English is the main language of science.",
+    "English is a minor language of science."
+   ],
+   [
+    "The main player controls the market.",
+    "A small player controls the market."
+   ],
+   [
+    "A main feature of the city is its old wall.",
+    "A minor, hidden feature of the city is its old wall."
+   ]
+  ]
+ },
+ {
+  "word": "drift",
+  "sentences": [
+   "The boat began to drift away from the shore.",
+   "Clouds drift across the sky.",
+   "Conversations can drift from one topic to another."
+  ],
+  "plainMeaning": "to move slowly, without control or direction",
+  "everyday": "slowly move",
+  "hebrew": "להיסחף",
+  "decoys": [
+   "sink",
+   "race"
+  ],
+  "pairs": [
+   [
+    "The boat began to slowly move away from the shore.",
+    "The boat stayed fixed near the shore."
+   ],
+   [
+    "Clouds slowly move across the sky.",
+    "Clouds race across the sky."
+   ],
+   [
+    "Conversations can slowly move from one topic to another.",
+    "Conversations always stay on one topic."
+   ]
+  ]
+ },
+ {
+  "word": "finite",
+  "sentences": [
+   "Resources are finite.",
+   "There is only a finite number of seats.",
+   "The universe may be finite in size."
+  ],
+  "plainMeaning": "having a limit; not endless",
+  "everyday": "limited",
+  "hebrew": "סופי / מוגבל",
+  "decoys": [
+   "infinite",
+   "unstable"
+  ],
+  "pairs": [
+   [
+    "Resources are limited.",
+    "Resources never run out."
+   ],
+   [
+    "There is only a limited number of seats.",
+    "There are endless seats."
+   ],
+   [
+    "The universe may be limited in size.",
+    "The universe may go on forever."
+   ]
+  ]
+ },
+ {
+  "word": "fluid",
+  "sentences": [
+   "The dancer's movements were fluid.",
+   "The report describes a fluid situation that is hard to predict.",
+   "Good writing is clear and fluid."
+  ],
+  "plainMeaning": "smooth and flowing, or able to change easily",
+  "everyday": "smooth",
+  "everydays": [
+   "smooth",
+   "changing",
+   "smooth"
+  ],
+  "hebrew": "זורם / משתנה",
+  "decoys": [
+   "stiff",
+   "fragile"
+  ],
+  "pairs": [
+   [
+    "The dancer's movements were smooth.",
+    "The dancer's movements were stiff."
+   ],
+   [
+    "The report describes a changing situation that is hard to predict.",
+    "The report describes a fixed situation that is easy to predict."
+   ],
+   [
+    "Good writing is clear and smooth.",
+    "Good writing is clear and jerky."
+   ]
+  ]
+ },
+ {
+  "word": "identical",
+  "sentences": [
+   "The two twins look almost identical.",
+   "The results were identical in both labs.",
+   "The shops sell identical phones at different prices."
+  ],
+  "plainMeaning": "exactly the same",
+  "everyday": "exactly the same",
+  "hebrew": "זהה",
+  "decoys": [
+   "opposite",
+   "similar"
+  ],
+  "pairs": [
+   [
+    "The two twins look almost exactly the same.",
+    "The two twins look completely different."
+   ],
+   [
+    "The results were exactly the same in both labs.",
+    "The results were very different in both labs."
+   ],
+   [
+    "The shops sell exactly the same phones at different prices.",
+    "The shops sell different phones at the same price."
+   ]
+  ]
+ },
+ {
+  "word": "implicit",
+  "sentences": [
+   "There was an implicit rule against interrupting.",
+   "Her silence was an implicit agreement.",
+   "Implicit trust is hard to build."
+  ],
+  "plainMeaning": "suggested or understood without being said directly",
+  "everyday": "unspoken",
+  "hebrew": "משתמע",
+  "decoys": [
+   "explicit",
+   "optional"
+  ],
+  "pairs": [
+   [
+    "There was an unspoken rule against interrupting.",
+    "There was a written rule against interrupting."
+   ],
+   [
+    "Her silence was an unspoken agreement.",
+    "Her silence was a loud refusal."
+   ],
+   [
+    "Unspoken trust is hard to build.",
+    "Spoken promises build trust easily."
+   ]
+  ]
+ },
+ {
+  "word": "incredible",
+  "sentences": [
+   "The view from the top was incredible.",
+   "It was an incredible performance by the whole team.",
+   "She made incredible progress in a month."
+  ],
+  "plainMeaning": "extremely good, large or hard to believe",
+  "everyday": "amazing",
+  "hebrew": "מדהים",
+  "decoys": [
+   "ordinary",
+   "reluctant"
+  ],
+  "pairs": [
+   [
+    "The view from the top was amazing.",
+    "The view from the top was dull."
+   ],
+   [
+    "It was an amazing performance by the whole team.",
+    "It was a poor performance by the whole team."
+   ],
+   [
+    "She made amazing progress in a month.",
+    "She made no progress in a month."
+   ]
+  ]
+ },
+ {
+  "word": "indirect",
+  "sentences": [
+   "We took an indirect route to avoid the traffic.",
+   "She made an indirect hint about the price.",
+   "Indirect costs are easy to forget."
+  ],
+  "plainMeaning": "not straight or not stated openly; with a middle step",
+  "everyday": "roundabout",
+  "hebrew": "עקיף",
+  "decoys": [
+   "direct",
+   "obvious"
+  ],
+  "pairs": [
+   [
+    "We took a roundabout route to avoid the traffic.",
+    "We took the straight route through the traffic."
+   ],
+   [
+    "She made a roundabout hint about the price.",
+    "She stated the price openly."
+   ],
+   [
+    "Roundabout costs are easy to forget.",
+    "Obvious, direct costs are easy to forget."
+   ]
+  ]
+ },
+ {
+  "word": "inferior",
+  "sentences": [
+   "Cheap materials produce an inferior result.",
+   "He hated feeling inferior.",
+   "The older model is clearly inferior."
+  ],
+  "plainMeaning": "lower in quality, status or importance",
+  "everyday": "worse",
+  "hebrew": "נחות",
+  "decoys": [
+   "superior",
+   "equal"
+  ],
+  "pairs": [
+   [
+    "Cheap materials produce a worse result.",
+    "Cheap materials produce a better result."
+   ],
+   [
+    "He hated feeling worse than others.",
+    "He loved feeling better than others."
+   ],
+   [
+    "The older model is clearly worse.",
+    "The older model is clearly better."
+   ]
+  ]
+ },
+ {
+  "word": "informal",
+  "sentences": [
+   "The meeting was informal and friendly.",
+   "Use informal language when you write to friends.",
+   "They made an informal agreement over coffee."
+  ],
+  "plainMeaning": "relaxed and not official",
+  "everyday": "relaxed",
+  "hebrew": "לא רשמי",
+  "decoys": [
+   "official",
+   "strict"
+  ],
+  "pairs": [
+   [
+    "The meeting was relaxed and friendly.",
+    "The meeting was strict and cold."
+   ],
+   [
+    "Use relaxed language when you write to friends.",
+    "Use very formal language when you write to friends."
+   ],
+   [
+    "They made a relaxed agreement over coffee.",
+    "They signed an official contract in a lawyer's office."
+   ]
+  ]
+ },
+ {
+  "word": "innate",
+  "sentences": [
+   "Babies have an innate ability to learn language.",
+   "Some skills are innate, others are learned.",
+   "She has an innate sense of rhythm."
+  ],
+  "plainMeaning": "present from birth; natural",
+  "everyday": "natural",
+  "hebrew": "מולד",
+  "decoys": [
+   "acquired",
+   "artificial"
+  ],
+  "pairs": [
+   [
+    "Babies have a natural ability to learn language.",
+    "Babies cannot learn language."
+   ],
+   [
+    "Some skills are natural, others are learned.",
+    "All skills are learned."
+   ],
+   [
+    "She has a natural sense of rhythm.",
+    "She learned her sense of rhythm from lessons."
+   ]
+  ]
+ },
+ {
+  "word": "irrelevant",
+  "sentences": [
+   "That remark was irrelevant, so nobody answered it.",
+   "Most of the data turned out to be irrelevant.",
+   "Ignore irrelevant details when you summarise a text."
+  ],
+  "plainMeaning": "not connected to the matter being discussed",
+  "everyday": "off-topic",
+  "hebrew": "לא רלוונטי",
+  "decoys": [
+   "essential",
+   "accurate"
+  ],
+  "pairs": [
+   [
+    "That remark was off-topic, so nobody answered it.",
+    "That remark was the key point, so everybody answered it."
+   ],
+   [
+    "Most of the data turned out to be off-topic.",
+    "Most of the data turned out to be essential."
+   ],
+   [
+    "Ignore off-topic details when you summarise a text.",
+    "Include every off-topic detail when you summarise a text."
+   ]
+  ]
+ },
+ {
+  "word": "neutral",
+  "sentences": [
+   "The judge must stay neutral.",
+   "Use neutral language in a news report.",
+   "Switzerland remained neutral during the war."
+  ],
+  "plainMeaning": "not supporting either side; not taking a position",
+  "everyday": "unbiased",
+  "hebrew": "ניטרלי",
+  "decoys": [
+   "hostile",
+   "eager"
+  ],
+  "pairs": [
+   [
+    "The judge must stay unbiased.",
+    "The judge must take one side."
+   ],
+   [
+    "Use unbiased language in a news report.",
+    "Use emotional, one-sided language in a news report."
+   ],
+   [
+    "Switzerland stayed out of the war and took no side.",
+    "Switzerland joined one side in the war."
+   ]
+  ]
+ },
+ {
+  "word": "primitive",
+  "sentences": [
+   "Early humans used primitive tools.",
+   "The village had only primitive roads.",
+   "The cave paintings show primitive hunting scenes."
+  ],
+  "plainMeaning": "very simple, like something from an early stage of development",
+  "everyday": "very simple",
+  "hebrew": "פרימיטיבי",
+  "decoys": [
+   "advanced",
+   "fragile"
+  ],
+  "pairs": [
+   [
+    "Early humans used very simple tools.",
+    "Early humans used advanced machines."
+   ],
+   [
+    "The village had only very simple roads.",
+    "The village had modern highways."
+   ],
+   [
+    "The cave paintings show very simple hunting scenes.",
+    "The cave paintings show highly advanced hunting scenes."
+   ]
+  ]
+ }
+]

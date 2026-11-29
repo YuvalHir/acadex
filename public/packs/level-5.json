@@ -1,15 +1,37 @@
 [
   {
-    "lemma": "abstract",
-    "level": 5,
-    "chillSentence": "Turning abstract ideas into sketches makes design reviews much faster.",
-    "sharpSentence": "Clean software interfaces abstract hardware details away from application code.",
-    "l2Rephrase": "existing as a concept or hiding low-level detail",
-    "synonymDistractors": [
-      "physically heavy",
-      "permanently broken"
+    "word": "abstract",
+    "difficulty": 5,
+    "sentences": [
+      "Justice is an abstract idea.",
+      "Abstract thinking takes practice.",
+      "The lecture was too abstract for beginners."
     ],
-    "l1Hebrew": "מופשט / להפשיט"
+    "plainMeaning": "existing as an idea rather than as something concrete or physical",
+    "everyday": "theoretical",
+    "trueMeaningPair": {
+      "correct": "Justice is a theoretical idea, not a physical thing.",
+      "flippedLogic": "Justice is a physical thing you can touch."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Justice is a theoretical idea, not a physical thing.",
+        "flippedLogic": "Justice is a physical thing you can touch."
+      },
+      {
+        "correct": "Theoretical thinking takes practice.",
+        "flippedLogic": "Practical, hands-on work takes no practice."
+      },
+      {
+        "correct": "The lecture was too theoretical for beginners.",
+        "flippedLogic": "The lecture was full of hands-on examples for beginners."
+      }
+    ],
+    "decoys": [
+      "concrete",
+      "brief"
+    ],
+    "hebrew": "מופשט"
   },
   {
     "word": "accelerate",
@@ -836,16 +858,38 @@
     "l1Hebrew": "תַּפּוּחַ"
   },
   {
-    "lemma": "approximate",
-    "level": 5,
-    "chillSentence": "Can you approximate how many people will attend the weekend party?",
-    "sharpSentence": "Researchers used numerical methods to approximate the complex mathematical function with high precision.",
-    "l2Rephrase": "Close to the exact amount",
-    "synonymDistractors": [
-      "completely exact",
-      "random guess"
+    "word": "approximate",
+    "difficulty": 5,
+    "sentences": [
+      "The approximate cost is fifty dollars.",
+      "Give me an approximate time of arrival.",
+      "An approximate figure is enough for now."
     ],
-    "l1Hebrew": "לְהַעֲרִיךְ"
+    "plainMeaning": "close to the exact amount but not exact",
+    "everyday": "rough",
+    "trueMeaningPair": {
+      "correct": "The rough cost is fifty dollars, give or take.",
+      "flippedLogic": "The exact cost is fifty dollars to the cent."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The rough cost is fifty dollars, give or take.",
+        "flippedLogic": "The exact cost is fifty dollars to the cent."
+      },
+      {
+        "correct": "Give me a rough time of arrival.",
+        "flippedLogic": "Give me the exact minute of arrival."
+      },
+      {
+        "correct": "A rough figure is enough for now.",
+        "flippedLogic": "Only an exact figure is enough."
+      }
+    ],
+    "decoys": [
+      "precise",
+      "absolute"
+    ],
+    "hebrew": "משוער"
   },
   {
     "lemma": "approximation",

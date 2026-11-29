@@ -286,16 +286,38 @@
     "l1Hebrew": "קונוטציה, משמעות לוואי"
   },
   {
-    "lemma": "conscious",
-    "level": 6,
-    "chillSentence": "She was fully conscious during the routine medical examination procedure.",
-    "sharpSentence": "Organisms display conscious awareness when processing complex sensory inputs from their environment.",
-    "l2Rephrase": "awake and aware",
-    "synonymDistractors": [
-      "deeply asleep",
-      "totally unaware"
+    "word": "conscious",
+    "difficulty": 6,
+    "sentences": [
+      "Many drivers are not conscious of their blind spots.",
+      "He was conscious of being watched.",
+      "Be conscious of your tone in emails."
     ],
-    "l1Hebrew": "בהכרה, מודע"
+    "plainMeaning": "noticing or knowing something is there",
+    "everyday": "aware",
+    "trueMeaningPair": {
+      "correct": "Many drivers do not know about their blind spots.",
+      "flippedLogic": "Many drivers check their blind spots carefully."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Many drivers do not know about their blind spots.",
+        "flippedLogic": "Many drivers check their blind spots carefully."
+      },
+      {
+        "correct": "He knew he was being watched.",
+        "flippedLogic": "He had no idea he was being watched."
+      },
+      {
+        "correct": "Think about your tone in emails.",
+        "flippedLogic": "Do not think about your tone in emails."
+      }
+    ],
+    "decoys": [
+      "ignorant",
+      "careless"
+    ],
+    "hebrew": "מודע"
   },
   {
     "lemma": "consciousness",
@@ -762,16 +784,38 @@
     "l1Hebrew": "ביקורת / ניתוח מעמיק"
   },
   {
-    "lemma": "crude",
-    "level": 6,
-    "chillSentence": "They built a crude shelter out of branches and leaves.",
-    "sharpSentence": "Refining crude oil produces gasoline, plastics, and various industrial chemicals.",
-    "l2Rephrase": "in a natural or unrefined state",
-    "synonymDistractors": [
-      "highly polished",
-      "expertly designed"
+    "word": "crude",
+    "difficulty": 6,
+    "sentences": [
+      "A crude estimate suggests about a thousand people attended.",
+      "He drew a crude map of the village.",
+      "The tool was crude but effective."
     ],
-    "l1Hebrew": "גולמי / גס"
+    "plainMeaning": "simple and not carefully made or exact",
+    "everyday": "rough",
+    "trueMeaningPair": {
+      "correct": "A rough estimate suggests about a thousand people attended.",
+      "flippedLogic": "A precise count shows exactly a thousand people attended."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A rough estimate suggests about a thousand people attended.",
+        "flippedLogic": "A precise count shows exactly a thousand people attended."
+      },
+      {
+        "correct": "He drew a rough map of the village.",
+        "flippedLogic": "He drew a perfect, detailed map of the village."
+      },
+      {
+        "correct": "The tool was rough but effective.",
+        "flippedLogic": "The tool was fine and elegant but useless."
+      }
+    ],
+    "decoys": [
+      "refined",
+      "elegant"
+    ],
+    "hebrew": "גס / פשטני"
   },
   {
     "lemma": "crystal",
@@ -870,16 +914,38 @@
     "l1Hebrew": "מועד אחרון"
   },
   {
-    "lemma": "decay",
-    "level": 6,
-    "chillSentence": "Old wooden fences tend to decay quickly in rainy weather.",
-    "sharpSentence": "Physicists measured the radioactive decay rate of the unstable isotope over several hours.",
-    "l2Rephrase": "The process of rotting or breaking down.",
-    "synonymDistractors": [
-      "Rapid upward growth",
-      "Artificial preservation method"
+    "word": "decay",
+    "difficulty": 6,
+    "sentences": [
+      "Leaves decay slowly in the cold forest.",
+      "Old buildings decay without regular repair.",
+      "Radioactive atoms decay over time."
     ],
-    "l1Hebrew": "ריקבון"
+    "plainMeaning": "to slowly break down or get worse",
+    "everyday": "break down",
+    "trueMeaningPair": {
+      "correct": "Leaves break down slowly in the cold forest.",
+      "flippedLogic": "Leaves grow stronger in the cold forest."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Leaves break down slowly in the cold forest.",
+        "flippedLogic": "Leaves grow stronger in the cold forest."
+      },
+      {
+        "correct": "Old buildings break down without regular repair.",
+        "flippedLogic": "Old buildings get stronger without regular repair."
+      },
+      {
+        "correct": "Radioactive atoms break down over time.",
+        "flippedLogic": "Radioactive atoms stay exactly the same forever."
+      }
+    ],
+    "decoys": [
+      "flourish",
+      "expand"
+    ],
+    "hebrew": "להתפרק / להירקב"
   },
   {
     "word": "deceive",
@@ -940,16 +1006,38 @@
     "l1Hebrew": "חוסר"
   },
   {
-    "lemma": "definite",
-    "level": 6,
-    "chillSentence": "We need a definite answer by tomorrow morning.",
-    "sharpSentence": "The experiment provided definite proof supporting the primary hypothesis.",
-    "l2Rephrase": "Clear and certain.",
-    "synonymDistractors": [
-      "vague guess",
-      "temporary plan"
+    "word": "definite",
+    "difficulty": 6,
+    "sentences": [
+      "There are no definite plans yet.",
+      "She gave me a definite answer.",
+      "The test showed a definite improvement."
     ],
-    "l1Hebrew": "מוחלט"
+    "plainMeaning": "clear and certain; not vague",
+    "everyday": "clear",
+    "trueMeaningPair": {
+      "correct": "There are no clear plans yet.",
+      "flippedLogic": "The plans are already clear."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There are no clear plans yet.",
+        "flippedLogic": "The plans are already clear."
+      },
+      {
+        "correct": "She gave me a clear answer.",
+        "flippedLogic": "She gave me a vague answer."
+      },
+      {
+        "correct": "The test showed a clear improvement.",
+        "flippedLogic": "The test showed no real improvement."
+      }
+    ],
+    "decoys": [
+      "vague",
+      "temporary"
+    ],
+    "hebrew": "ברור / מוגדר"
   },
   {
     "lemma": "deflection",
@@ -1738,16 +1826,38 @@
     "l1Hebrew": "דומיננטיות"
   },
   {
-    "lemma": "dominant",
-    "level": 6,
-    "chillSentence": "Blue is usually the dominant color in my favorite painting.",
-    "sharpSentence": "Brown eyes are a dominant genetic trait compared to blue eyes.",
-    "l2Rephrase": "most important, powerful, or noticeable",
-    "synonymDistractors": [
-      "hidden from plain sight",
-      "weak and easily replaced"
+    "word": "dominant",
+    "difficulty": 6,
+    "sentences": [
+      "English is the dominant language of science.",
+      "The dominant player controls the market.",
+      "A dominant feature of the city is its old wall."
     ],
-    "l1Hebrew": "דומיננטי"
+    "plainMeaning": "most powerful, common or important",
+    "everyday": "main",
+    "trueMeaningPair": {
+      "correct": "English is the main language of science.",
+      "flippedLogic": "English is a minor language of science."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "English is the main language of science.",
+        "flippedLogic": "English is a minor language of science."
+      },
+      {
+        "correct": "The main player controls the market.",
+        "flippedLogic": "A small player controls the market."
+      },
+      {
+        "correct": "A main feature of the city is its old wall.",
+        "flippedLogic": "A minor, hidden feature of the city is its old wall."
+      }
+    ],
+    "decoys": [
+      "minor",
+      "hidden"
+    ],
+    "hebrew": "דומיננטי"
   },
   {
     "lemma": "domination",
@@ -1798,16 +1908,38 @@
     "l1Hebrew": "לרוקן / ניקוז"
   },
   {
-    "lemma": "drift",
-    "level": 6,
-    "chillSentence": "I watched the white clouds drift slowly across the sky.",
-    "sharpSentence": "Continental drift explains how Earth's landmasses slowly moved across the globe.",
-    "l2Rephrase": "move slowly without direct control",
-    "synonymDistractors": [
-      "traveling at high speed",
-      "staying fixed in one spot"
+    "word": "drift",
+    "difficulty": 6,
+    "sentences": [
+      "The boat began to drift away from the shore.",
+      "Clouds drift across the sky.",
+      "Conversations can drift from one topic to another."
     ],
-    "l1Hebrew": "לשייט / לסחף"
+    "plainMeaning": "to move slowly, without control or direction",
+    "everyday": "slowly move",
+    "trueMeaningPair": {
+      "correct": "The boat began to slowly move away from the shore.",
+      "flippedLogic": "The boat stayed fixed near the shore."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The boat began to slowly move away from the shore.",
+        "flippedLogic": "The boat stayed fixed near the shore."
+      },
+      {
+        "correct": "Clouds slowly move across the sky.",
+        "flippedLogic": "Clouds race across the sky."
+      },
+      {
+        "correct": "Conversations can slowly move from one topic to another.",
+        "flippedLogic": "Conversations always stay on one topic."
+      }
+    ],
+    "decoys": [
+      "sink",
+      "race"
+    ],
+    "hebrew": "להיסחף"
   },
   {
     "lemma": "duration",

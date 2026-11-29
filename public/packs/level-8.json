@@ -1430,16 +1430,38 @@
     "l1Hebrew": "נוירון"
   },
   {
-    "lemma": "neutral",
-    "level": 8,
-    "chillSentence": "Switzerland remained neutral during many major European military conflicts.",
-    "sharpSentence": "A neutral chemical solution has a pH level of exactly seven.",
-    "l2Rephrase": "Not taking sides or balanced.",
-    "synonymDistractors": [
-      "biased",
-      "acidic"
+    "word": "neutral",
+    "difficulty": 8,
+    "sentences": [
+      "The judge must stay neutral.",
+      "Use neutral language in a news report.",
+      "Switzerland remained neutral during the war."
     ],
-    "l1Hebrew": "ניטרלי"
+    "plainMeaning": "not supporting either side; not taking a position",
+    "everyday": "unbiased",
+    "trueMeaningPair": {
+      "correct": "The judge must stay unbiased.",
+      "flippedLogic": "The judge must take one side."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The judge must stay unbiased.",
+        "flippedLogic": "The judge must take one side."
+      },
+      {
+        "correct": "Use unbiased language in a news report.",
+        "flippedLogic": "Use emotional, one-sided language in a news report."
+      },
+      {
+        "correct": "Switzerland stayed out of the war and took no side.",
+        "flippedLogic": "Switzerland joined one side in the war."
+      }
+    ],
+    "decoys": [
+      "hostile",
+      "eager"
+    ],
+    "hebrew": "ניטרלי"
   },
   {
     "lemma": "nicely",

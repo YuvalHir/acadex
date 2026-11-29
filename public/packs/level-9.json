@@ -636,16 +636,38 @@
     "l1Hebrew": "מבוא / יסוד"
   },
   {
-    "lemma": "primitive",
-    "level": 9,
-    "chillSentence": "Early humans used primitive tools made of sharpened stone.",
-    "sharpSentence": "Anthropologists uncovered primitive artifacts that shed light on ancient survival strategies.",
-    "l2Rephrase": "very simple and ancient",
-    "synonymDistractors": [
-      "highly advanced",
-      "mass produced"
+    "word": "primitive",
+    "difficulty": 9,
+    "sentences": [
+      "Early humans used primitive tools.",
+      "The village had only primitive roads.",
+      "The cave paintings show primitive hunting scenes."
     ],
-    "l1Hebrew": "פְּרִימִיטִיבִי / קַדְמוֹן"
+    "plainMeaning": "very simple, like something from an early stage of development",
+    "everyday": "very simple",
+    "trueMeaningPair": {
+      "correct": "Early humans used very simple tools.",
+      "flippedLogic": "Early humans used advanced machines."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Early humans used very simple tools.",
+        "flippedLogic": "Early humans used advanced machines."
+      },
+      {
+        "correct": "The village had only very simple roads.",
+        "flippedLogic": "The village had modern highways."
+      },
+      {
+        "correct": "The cave paintings show very simple hunting scenes.",
+        "flippedLogic": "The cave paintings show highly advanced hunting scenes."
+      }
+    ],
+    "decoys": [
+      "advanced",
+      "fragile"
+    ],
+    "hebrew": "פרימיטיבי"
   },
   {
     "lemma": "probe",
