@@ -72,16 +72,38 @@
     ]
   },
   {
-    "lemma": "legitimate",
-    "level": 8,
-    "chillSentence": "She had a legitimate reason for missing the morning team meeting.",
-    "sharpSentence": "The defense attorney argued that the police search lacked legitimate constitutional authority.",
-    "l1Hebrew": "לגיטימי",
-    "l2Rephrase": "Valid, legal, or justifiable",
-    "synonymDistractors": [
-      "illegal action",
-      "fake copy"
-    ]
+    "word": "legitimate",
+    "difficulty": 8,
+    "sentences": [
+      "She raised a legitimate concern about safety.",
+      "The company is a legitimate business, not a scam.",
+      "Is this a legitimate way to settle the dispute?"
+    ],
+    "plainMeaning": "fair, reasonable and allowed by rules or law; genuine",
+    "everyday": "fair and genuine",
+    "trueMeaningPair": {
+      "correct": "She raised a fair and reasonable concern about safety.",
+      "flippedLogic": "She raised a false and unreasonable concern about safety."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She raised a fair and reasonable concern about safety.",
+        "flippedLogic": "She raised a false and unreasonable concern about safety."
+      },
+      {
+        "correct": "The company is a genuine business, not a scam.",
+        "flippedLogic": "The company is a scam, not a genuine business."
+      },
+      {
+        "correct": "Is this a fair and allowed way to settle the dispute?",
+        "flippedLogic": "Is this an unfair and banned way to settle the dispute?"
+      }
+    ],
+    "decoys": [
+      "temporary",
+      "reluctant"
+    ],
+    "hebrew": "לגיטימי / חוקי"
   },
   {
     "lemma": "leisure",
@@ -120,17 +142,38 @@
     ]
   },
   {
-    "lemma": "liable",
-    "level": 8,
-    "currentLevel": 8,
-    "chillSentence": "Drivers are legally liable for any damage caused during accidents.",
-    "sharpSentence": "Directors can be held personally liable for severe financial breaches within the corporation.",
-    "l2Rephrase": "legally responsible for something",
-    "synonymDistractors": [
-      "likely to happen",
-      "completely exempt"
+    "word": "liable",
+    "difficulty": 8,
+    "sentences": [
+      "The owner is liable for any damage to the car.",
+      "You may be liable to pay a fine if you park here.",
+      "Companies are liable when their products cause harm."
     ],
-    "l1Hebrew": "אחראי משפטית"
+    "plainMeaning": "legally responsible for something, or likely to have to deal with it",
+    "everyday": "responsible",
+    "trueMeaningPair": {
+      "correct": "The owner is legally responsible for any damage to the car.",
+      "flippedLogic": "The owner is not responsible for any damage to the car."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The owner is legally responsible for any damage to the car.",
+        "flippedLogic": "The owner is not responsible for any damage to the car."
+      },
+      {
+        "correct": "You may have to pay a fine if you park here.",
+        "flippedLogic": "You will never have to pay a fine if you park here."
+      },
+      {
+        "correct": "Companies are held responsible when their products cause harm.",
+        "flippedLogic": "Companies are never held responsible when their products cause harm."
+      }
+    ],
+    "decoys": [
+      "suspicious",
+      "grateful"
+    ],
+    "hebrew": "אחראי / חייב על פי חוק"
   },
   {
     "lemma": "lifestyle",
@@ -172,17 +215,38 @@
     "l1Hebrew": "הסתברות"
   },
   {
-    "lemma": "likewise",
-    "level": 8,
-    "currentLevel": 8,
-    "chillSentence": "I ordered the pasta, and my friend decided to get likewise.",
-    "sharpSentence": "Node A transmits data packets, and node B processes them in a likewise manner.",
-    "l2Rephrase": "in the same way",
-    "synonymDistractors": [
-      "likely to occur",
-      "unlike this"
+    "word": "likewise",
+    "difficulty": 8,
+    "sentences": [
+      "Some people prefer tea. Likewise, many students prefer to study at night.",
+      "He voted for the plan, and his sister did likewise.",
+      "Treat others with respect and expect them to do likewise."
     ],
-    "l1Hebrew": "באופן דומה"
+    "plainMeaning": "in the same way; also",
+    "everyday": "in the same way",
+    "trueMeaningPair": {
+      "correct": "Some people prefer tea. In the same way, many students prefer to study at night.",
+      "flippedLogic": "Some people prefer tea. In contrast, no students prefer to study at night."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Some people prefer tea. In the same way, many students prefer to study at night.",
+        "flippedLogic": "Some people prefer tea. In contrast, no students prefer to study at night."
+      },
+      {
+        "correct": "He voted for the plan, and his sister did the same.",
+        "flippedLogic": "He voted for the plan, but his sister did the opposite."
+      },
+      {
+        "correct": "Treat others with respect and expect them to do the same.",
+        "flippedLogic": "Treat others with respect and expect them to do the opposite."
+      }
+    ],
+    "decoys": [
+      "however",
+      "otherwise"
+    ],
+    "hebrew": "כמו כן"
   },
   {
     "lemma": "limb",
@@ -396,17 +460,38 @@
     "l1Hebrew": "קַנְיוֹן"
   },
   {
-    "lemma": "manipulate",
-    "level": 8,
-    "current_level": 8,
-    "chillSentence": "He tried to manipulate his friends into paying for his lunch.",
-    "sharpSentence": "Researchers used specialized robotic arms to manipulate delicate molecular structures in the lab.",
-    "l2Rephrase": "control or influence skillfully",
-    "synonymDistractors": [
-      "destroy quickly",
-      "observe passively"
+    "word": "manipulate",
+    "difficulty": 8,
+    "sentences": [
+      "Advertisers try to manipulate how we feel about a product.",
+      "The robot arm can manipulate very small objects.",
+      "He was accused of trying to manipulate the results."
     ],
-    "l1Hebrew": "תִּפְעֵל, הִפְעִיל מְנִיפּוּלַצְיָה"
+    "plainMeaning": "to handle or control something skilfully, or to influence someone in a clever, unfair way",
+    "everyday": "steer unfairly",
+    "trueMeaningPair": {
+      "correct": "Advertisers try to steer how we feel about a product in a clever, unfair way.",
+      "flippedLogic": "Advertisers try to tell us honestly how they feel about a product."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Advertisers try to steer how we feel about a product in a clever, unfair way.",
+        "flippedLogic": "Advertisers try to tell us honestly how they feel about a product."
+      },
+      {
+        "correct": "The robot arm can handle very small objects with great control.",
+        "flippedLogic": "The robot arm cannot touch very small objects."
+      },
+      {
+        "correct": "He was accused of trying to change the results in an unfair way.",
+        "flippedLogic": "He was praised for protecting the results from changes."
+      }
+    ],
+    "decoys": [
+      "recommend",
+      "admire"
+    ],
+    "hebrew": "לתמרן / להשפיע בערמומיות"
   },
   {
     "lemma": "manipulation",
@@ -461,17 +546,38 @@
     "l1Hebrew": "שַׁיִשׁ"
   },
   {
-    "lemma": "marginal",
-    "level": 8,
-    "current_level": 8,
-    "chillSentence": "There was only a marginal improvement in her final test score.",
-    "sharpSentence": "The company reported marginal profits despite launching several new marketing campaigns this quarter.",
-    "l2Rephrase": "very small or minor",
-    "synonymDistractors": [
-      "extremely large",
-      "completely certain"
+    "word": "marginal",
+    "difficulty": 8,
+    "sentences": [
+      "The new design brought only a marginal improvement.",
+      "The change had a marginal effect on sales.",
+      "Only a marginal number of voters changed their minds."
     ],
-    "l1Hebrew": "שׁוּלִי, גְּבוּלִי"
+    "plainMeaning": "very small and not important; slight",
+    "everyday": "very slight",
+    "trueMeaningPair": {
+      "correct": "The new design brought only a very slight improvement.",
+      "flippedLogic": "The new design brought a huge improvement."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The new design brought only a very slight improvement.",
+        "flippedLogic": "The new design brought a huge improvement."
+      },
+      {
+        "correct": "The change had a very slight effect on sales.",
+        "flippedLogic": "The change had a major effect on sales."
+      },
+      {
+        "correct": "Only a very small number of voters changed their minds.",
+        "flippedLogic": "A very large number of voters changed their minds."
+      }
+    ],
+    "decoys": [
+      "dramatic",
+      "visible"
+    ],
+    "hebrew": "שולי / זעום"
   },
   {
     "lemma": "marker",
@@ -656,16 +762,38 @@
     "l1Hebrew": "כספית"
   },
   {
-    "lemma": "merge",
-    "level": 8,
-    "chillSentence": "The two small coffee shops decided to merge last summer.",
-    "sharpSentence": "Developers use git commands to merge separate code branches into the main repository.",
-    "l2Rephrase": "combine into one",
-    "synonymDistractors": [
-      "split apart",
-      "delete completely"
+    "word": "merge",
+    "difficulty": 8,
+    "sentences": [
+      "The two small banks plan to merge next year.",
+      "Several streams merge into one river here.",
+      "Lanes merge just after the bridge."
     ],
-    "l1Hebrew": "להתמזג"
+    "plainMeaning": "to join together and become one",
+    "everyday": "join together",
+    "trueMeaningPair": {
+      "correct": "The two small banks plan to join together next year.",
+      "flippedLogic": "The two small banks plan to split apart next year."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The two small banks plan to join together next year.",
+        "flippedLogic": "The two small banks plan to split apart next year."
+      },
+      {
+        "correct": "Several streams join together into one river here.",
+        "flippedLogic": "One river splits into several streams here."
+      },
+      {
+        "correct": "Lanes join together just after the bridge.",
+        "flippedLogic": "Lanes split apart just after the bridge."
+      }
+    ],
+    "decoys": [
+      "compete",
+      "separate"
+    ],
+    "hebrew": "להתמזג"
   },
   {
     "lemma": "messenger",
@@ -788,28 +916,72 @@
     "l1Hebrew": "מינרל"
   },
   {
-    "lemma": "minimal",
-    "level": 8,
-    "chillSentence": "The damage to the car was minimal after the crash.",
-    "sharpSentence": "Researchers achieved successful results while maintaining a minimal operational budget.",
-    "l2Rephrase": "as small as possible",
-    "synonymDistractors": [
-      "extremely large",
-      "completely hidden"
+    "word": "minimal",
+    "difficulty": 8,
+    "sentences": [
+      "The repair caused minimal damage to the wall.",
+      "We need minimal training to use the tool.",
+      "The risk to patients is minimal."
     ],
-    "l1Hebrew": "מינימלי"
+    "plainMeaning": "the smallest possible; very little",
+    "everyday": "as small as possible",
+    "trueMeaningPair": {
+      "correct": "The repair caused hardly any damage to the wall.",
+      "flippedLogic": "The repair caused serious damage to the wall."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The repair caused hardly any damage to the wall.",
+        "flippedLogic": "The repair caused serious damage to the wall."
+      },
+      {
+        "correct": "We need hardly any training to use the tool.",
+        "flippedLogic": "We need a lot of training to use the tool."
+      },
+      {
+        "correct": "The risk to patients is very small.",
+        "flippedLogic": "The risk to patients is very large."
+      }
+    ],
+    "decoys": [
+      "considerable",
+      "unexpected"
+    ],
+    "hebrew": "מינימלי"
   },
   {
-    "lemma": "minimize",
-    "level": 8,
-    "chillSentence": "Always wear sunscreen to minimize your risk of skin damage.",
-    "sharpSentence": "Engineers designed the new cooling system to minimize thermal energy loss.",
-    "l2Rephrase": "to reduce to the lowest amount",
-    "synonymDistractors": [
-      "to expand quickly",
-      "to ignore completely"
+    "word": "minimize",
+    "difficulty": 8,
+    "sentences": [
+      "Good design helps minimize errors.",
+      "We tried to minimize the cost of the trip.",
+      "You can minimize the window to see the document behind it."
     ],
-    "l1Hebrew": "למזער"
+    "plainMeaning": "to make something as small as possible; reduce to the lowest level",
+    "everyday": "keep as low as possible",
+    "trueMeaningPair": {
+      "correct": "Good design helps keep errors as low as possible.",
+      "flippedLogic": "Good design helps make errors as common as possible."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Good design helps keep errors as low as possible.",
+        "flippedLogic": "Good design helps make errors as common as possible."
+      },
+      {
+        "correct": "We tried to keep the cost of the trip as low as possible.",
+        "flippedLogic": "We tried to make the trip as expensive as possible."
+      },
+      {
+        "correct": "You can shrink the window to see the document behind it.",
+        "flippedLogic": "You can enlarge the window to hide the document behind it."
+      }
+    ],
+    "decoys": [
+      "celebrate",
+      "postpone"
+    ],
+    "hebrew": "למזער"
   },
   {
     "lemma": "minus",

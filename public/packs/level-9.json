@@ -240,16 +240,38 @@
     "l1Hebrew": "תיק עבודות / תיק השקעות"
   },
   {
-    "lemma": "portray",
-    "level": 9,
-    "chillSentence": "The new movie will portray the famous hero.",
-    "sharpSentence": "Researchers analyze how different media outlets portray global economic crises.",
-    "l2Rephrase": "to show or describe someone",
-    "synonymDistractors": [
-      "to hide away",
-      "to build slowly"
+    "word": "portray",
+    "difficulty": 9,
+    "sentences": [
+      "The film tends to portray scientists as lonely geniuses.",
+      "Her novel will portray life in a small fishing town.",
+      "The article seems to portray the mayor as honest and hard-working."
     ],
-    "l1Hebrew": "לתאר"
+    "plainMeaning": "to show or describe someone or something in a particular way",
+    "everyday": "show",
+    "trueMeaningPair": {
+      "correct": "The film tends to show scientists as lonely geniuses.",
+      "flippedLogic": "The film never shows scientists at all."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The film tends to show scientists as lonely geniuses.",
+        "flippedLogic": "The film never shows scientists at all."
+      },
+      {
+        "correct": "Her novel describes life in a small fishing town.",
+        "flippedLogic": "Her novel avoids describing life in a small fishing town."
+      },
+      {
+        "correct": "The article presents the mayor as honest and hard-working.",
+        "flippedLogic": "The article presents the mayor as lazy and dishonest."
+      }
+    ],
+    "decoys": [
+      "measure",
+      "persuade"
+    ],
+    "hebrew": "לתאר / להציג"
   },
   {
     "lemma": "portrayal",
@@ -336,16 +358,38 @@
     "l1Hebrew": "מתרגל / עוסק במקצוע"
   },
   {
-    "lemma": "pragmatic",
-    "level": 9,
-    "chillSentence": "We need a pragmatic solution to this problem.",
-    "sharpSentence": "Engineers adopted a pragmatic approach to resolve the unexpected structural limitations.",
-    "l2Rephrase": "practical and sensible in approach",
-    "synonymDistractors": [
-      "overly emotional",
-      "strictly theoretical"
+    "word": "pragmatic",
+    "difficulty": 9,
+    "sentences": [
+      "She took a pragmatic approach to the budget problem.",
+      "A pragmatic leader looks for solutions that work.",
+      "The decision was pragmatic rather than idealistic."
     ],
-    "l1Hebrew": "פרגמטי"
+    "plainMeaning": "dealing with things in a practical, realistic way",
+    "everyday": "practical",
+    "trueMeaningPair": {
+      "correct": "She took a practical, realistic approach to the budget problem.",
+      "flippedLogic": "She took a dreamy, unrealistic approach to the budget problem."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She took a practical, realistic approach to the budget problem.",
+        "flippedLogic": "She took a dreamy, unrealistic approach to the budget problem."
+      },
+      {
+        "correct": "A practical leader looks for solutions that work.",
+        "flippedLogic": "A dreamy leader looks for ideas that sound impressive."
+      },
+      {
+        "correct": "The decision was based on what works, not on ideals.",
+        "flippedLogic": "The decision was based on ideals, not on what works."
+      }
+    ],
+    "decoys": [
+      "dramatic",
+      "automatic"
+    ],
+    "hebrew": "פרגמטי / מעשי"
   },
   {
     "lemma": "pre",
@@ -360,16 +404,38 @@
     "l1Hebrew": "קדם-"
   },
   {
-    "lemma": "precede",
-    "level": 9,
-    "chillSentence": "Dark clouds usually precede heavy afternoon rainstorms in summer.",
-    "sharpSentence": "Specific biochemical signals must precede the activation of programmed cell death.",
-    "l2Rephrase": "come before in time or order",
-    "synonymDistractors": [
-      "follow closely behind",
-      "happen at once"
+    "word": "precede",
+    "difficulty": 9,
+    "sentences": [
+      "A short introduction will precede the main talk.",
+      "Heavy rain tends to precede the flooding.",
+      "Two short chapters precede the main argument."
     ],
-    "l1Hebrew": "להקדים"
+    "plainMeaning": "to come before something in time, order or position",
+    "everyday": "come before",
+    "trueMeaningPair": {
+      "correct": "A short introduction will come before the main talk.",
+      "flippedLogic": "A short introduction will come after the main talk."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A short introduction will come before the main talk.",
+        "flippedLogic": "A short introduction will come after the main talk."
+      },
+      {
+        "correct": "Heavy rain tends to come before the flooding.",
+        "flippedLogic": "Heavy rain tends to come after the flooding."
+      },
+      {
+        "correct": "Two short chapters come before the main argument.",
+        "flippedLogic": "Two short chapters come after the main argument."
+      }
+    ],
+    "decoys": [
+      "interrupt",
+      "replace"
+    ],
+    "hebrew": "להקדים / לבוא לפני"
   },
   {
     "lemma": "precipitate",
@@ -420,16 +486,38 @@
     "l1Hebrew": "חיזוי"
   },
   {
-    "lemma": "predominantly",
-    "level": 9,
-    "chillSentence": "The local market sells predominantly fresh organic vegetables.",
-    "sharpSentence": "The sample consisted predominantly of adult male participants aged thirty.",
-    "l2Rephrase": "mostly or mainly the case",
-    "synonymDistractors": [
-      "equally divided",
-      "rarely observed"
+    "word": "predominantly",
+    "difficulty": 9,
+    "sentences": [
+      "The village is predominantly Arabic-speaking.",
+      "The audience was predominantly young.",
+      "The data come predominantly from urban areas."
     ],
-    "l1Hebrew": "בעיקרו"
+    "plainMeaning": "mostly; in the largest part",
+    "everyday": "mostly",
+    "trueMeaningPair": {
+      "correct": "Most people in the village speak Arabic.",
+      "flippedLogic": "Hardly anyone in the village speaks Arabic."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Most people in the village speak Arabic.",
+        "flippedLogic": "Hardly anyone in the village speaks Arabic."
+      },
+      {
+        "correct": "Most of the audience was young.",
+        "flippedLogic": "Hardly any of the audience was young."
+      },
+      {
+        "correct": "Most of the data come from urban areas.",
+        "flippedLogic": "Hardly any of the data come from urban areas."
+      }
+    ],
+    "decoys": [
+      "occasionally",
+      "reluctantly"
+    ],
+    "hebrew": "בעיקר / ברובו"
   },
   {
     "lemma": "prejudice",
@@ -444,28 +532,72 @@
     "l1Hebrew": "דעה קדומה"
   },
   {
-    "lemma": "preliminary",
-    "level": 9,
-    "chillSentence": "We made preliminary plans for our upcoming summer vacation.",
-    "sharpSentence": "The preliminary results suggest further clinical trials are necessary for approval.",
-    "l2Rephrase": "done as an opening preparation",
-    "synonymDistractors": [
-      "final conclusion",
-      "permanent decision"
+    "word": "preliminary",
+    "difficulty": 9,
+    "sentences": [
+      "The preliminary results look promising.",
+      "A preliminary meeting will take place on Monday.",
+      "Scientists published a preliminary report before the full study."
     ],
-    "l1Hebrew": "מבואי"
+    "plainMeaning": "coming before the main part; early and not final",
+    "everyday": "early, not final",
+    "trueMeaningPair": {
+      "correct": "The early results, which are not final, look promising.",
+      "flippedLogic": "The final results look promising."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The early results, which are not final, look promising.",
+        "flippedLogic": "The final results look promising."
+      },
+      {
+        "correct": "An early meeting before the main one will take place on Monday.",
+        "flippedLogic": "The main meeting will take place on Monday."
+      },
+      {
+        "correct": "Scientists published an early, unfinished report before the full study.",
+        "flippedLogic": "Scientists published the final report after the full study."
+      }
+    ],
+    "decoys": [
+      "conclusive",
+      "redundant"
+    ],
+    "hebrew": "ראשוני / מקדים"
   },
   {
-    "lemma": "presume",
-    "level": 9,
-    "chillSentence": "I presume you are tired after your long flight home.",
-    "sharpSentence": "Scientists presume the exoplanet contains water vapor based on spectral analysis.",
-    "l2Rephrase": "suppose something is true without proof",
-    "synonymDistractors": [
-      "know for certain",
-      "prove mathematically"
+    "word": "presume",
+    "difficulty": 9,
+    "sentences": [
+      "I presume you have already read the report.",
+      "Many people presume that expensive products are better.",
+      "Do not presume that everyone agrees with you."
     ],
-    "l1Hebrew": "להניח"
+    "plainMeaning": "to suppose that something is true without proof",
+    "everyday": "assume",
+    "trueMeaningPair": {
+      "correct": "I assume you have already read the report.",
+      "flippedLogic": "I know for sure that you have not read the report."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I assume you have already read the report.",
+        "flippedLogic": "I know for sure that you have not read the report."
+      },
+      {
+        "correct": "Many people assume that expensive products are better.",
+        "flippedLogic": "Many people check carefully whether expensive products are better."
+      },
+      {
+        "correct": "Do not take it for granted that everyone agrees with you.",
+        "flippedLogic": "Take it for granted that everyone agrees with you."
+      }
+    ],
+    "decoys": [
+      "announce",
+      "remember"
+    ],
+    "hebrew": "להניח"
   },
   {
     "lemma": "prevalence",
@@ -528,16 +660,38 @@
     "l1Hebrew": "חָקַר / גַּשָּׁשׁ"
   },
   {
-    "lemma": "problematic",
-    "level": 9,
-    "chillSentence": "Showing up late to every single meeting is quite problematic.",
-    "sharpSentence": "The reliance on outdated statistical models remains highly problematic for accurate forecasting.",
-    "l2Rephrase": "causing difficulties or hard to solve",
-    "synonymDistractors": [
-      "perfectly clear",
-      "easily fixed"
+    "word": "problematic",
+    "difficulty": 9,
+    "sentences": [
+      "The new rule is problematic for small shops.",
+      "Her explanation was problematic because it ignored key data.",
+      "Using one source for everything is problematic."
     ],
-    "l1Hebrew": "בְּעָיָתִי"
+    "plainMeaning": "causing problems or difficult to deal with",
+    "everyday": "causing problems",
+    "trueMeaningPair": {
+      "correct": "The new rule causes problems for small shops.",
+      "flippedLogic": "The new rule helps small shops."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The new rule causes problems for small shops.",
+        "flippedLogic": "The new rule helps small shops."
+      },
+      {
+        "correct": "Her explanation had a flaw because it ignored key data.",
+        "flippedLogic": "Her explanation was flawless because it used all the key data."
+      },
+      {
+        "correct": "Using one source for everything causes problems.",
+        "flippedLogic": "Using one source for everything solves problems."
+      }
+    ],
+    "decoys": [
+      "profitable",
+      "remarkable"
+    ],
+    "hebrew": "בעייתי"
   },
   {
     "lemma": "processor",
@@ -552,16 +706,38 @@
     "l1Hebrew": "מַעְבֵּד"
   },
   {
-    "lemma": "productive",
-    "level": 9,
-    "chillSentence": "Drinking a cup of coffee helped me have a productive morning.",
-    "sharpSentence": "Implementing automated workflows proved to be highly productive for corporate software development teams.",
-    "l2Rephrase": "achieving good results efficiently",
-    "synonymDistractors": [
-      "completely idle",
-      "wasteful time"
+    "word": "productive",
+    "difficulty": 9,
+    "sentences": [
+      "It was a productive meeting, and we settled three issues.",
+      "She is most productive in the early morning.",
+      "The two countries had productive talks last week."
     ],
-    "l1Hebrew": "יְעִיל / פּוֹרֶה"
+    "plainMeaning": "achieving a lot; giving good results",
+    "everyday": "getting a lot done",
+    "trueMeaningPair": {
+      "correct": "It was a meeting where a lot got done, and we settled three issues.",
+      "flippedLogic": "It was a meeting where nothing got done, and we settled no issues."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It was a meeting where a lot got done, and we settled three issues.",
+        "flippedLogic": "It was a meeting where nothing got done, and we settled no issues."
+      },
+      {
+        "correct": "She gets the most done in the early morning.",
+        "flippedLogic": "She gets the least done in the early morning."
+      },
+      {
+        "correct": "The two countries had talks that led to good results last week.",
+        "flippedLogic": "The two countries had talks that led to nothing last week."
+      }
+    ],
+    "decoys": [
+      "expensive",
+      "repetitive"
+    ],
+    "hebrew": "פורה / יעיל"
   },
   {
     "lemma": "productivity",
@@ -626,17 +802,38 @@
     "l1Hebrew": "תחזית"
   },
   {
-    "lemma": "prominent",
-    "level": 9,
-    "style": "neutral",
-    "chillSentence": "A prominent sign pointed visitors toward the main exit.",
-    "sharpSentence": "The researcher played a prominent role in discovering the new enzyme.",
-    "l2Rephrase": "important and easily noticed",
-    "synonymDistractors": [
-      "hidden from view",
-      "slightly blurred"
+    "word": "prominent",
+    "difficulty": 9,
+    "sentences": [
+      "She is a prominent member of the city council.",
+      "Her prominent role in the campaign made her a target.",
+      "A prominent feature of the region is its long, dry summer."
     ],
-    "l1Hebrew": "בולט"
+    "plainMeaning": "well known or easy to notice; important",
+    "everyday": "well known",
+    "trueMeaningPair": {
+      "correct": "She is a well-known member of the city council.",
+      "flippedLogic": "She is an unknown member of the city council."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is a well-known member of the city council.",
+        "flippedLogic": "She is an unknown member of the city council."
+      },
+      {
+        "correct": "Her well-known role in the campaign made her a target.",
+        "flippedLogic": "Her unknown role in the campaign kept her out of sight."
+      },
+      {
+        "correct": "One of the best-known features of the region is its long, dry summer.",
+        "flippedLogic": "One of the least-known features of the region is its long, dry summer."
+      }
+    ],
+    "decoys": [
+      "reluctant",
+      "negligible"
+    ],
+    "hebrew": "בולט / מוביל"
   },
   {
     "lemma": "pronounce",

@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { readFileSync } from 'node:fs';
 import { Rating, State } from 'ts-fsrs';
 import { WORD_BANK } from '../../data/wordBank';
 import {
@@ -504,5 +505,35 @@ describe('Phase 7: extraction source check and offline pack compatibility', () =
     expect(legacy.sentences!.length).toBe(2);
     expect(buildRecallPayload(legacy, legacy.sentence, seeded(1))).not.toBeNull();
     expect(buildMeaningPayload(legacy, legacy.sentence, seeded(1))).toBeNull();
+  });
+});
+
+describe('Phase 7: public packs migrated to the new schema', () => {
+  const entries = [4, 5, 6, 7, 8, 9, 10].flatMap(
+    (l) => JSON.parse(readFileSync(`public/packs/level-${l}.json`, 'utf8')) as Array<Record<string, unknown>>
+  );
+  const migrated = entries.filter((e) => 'word' in e);
+  it('reports migrated vs legacy counts (legacy remain playable as Recall and Snap)', () => {
+    expect(migrated.length).toBeGreaterThanOrEqual(20);
+    expect(entries.length).toBe(1761);
+  });
+  it('every migrated entry has 3 sentences with the target, 3 aligned pairs, 2 decoys, and a leak-free Upgrade', () => {
+    const words = convertPackEntries(migrated as never);
+    expect(words).toHaveLength(migrated.length);
+    for (const w of words) {
+      expect(w.sentences, w.targetChunk).toHaveLength(3);
+      expect(w.trueMeaningPairs, w.targetChunk).toHaveLength(3);
+      expect(w.decoys, w.targetChunk).toHaveLength(2);
+      for (let i = 0; i < 3; i++) {
+        const s = w.sentences![i];
+        expect(findTarget(s, w.targetChunk, true), `${w.targetChunk}: ${s}`).not.toBeNull();
+        const m = buildMeaningPayload(w, s, seeded(1));
+        expect(m, `${w.targetChunk} meaning ${i}`).not.toBeNull();
+        const u = buildUpgradePayload(w, s, [], seeded(2));
+        expect(u, `${w.targetChunk} upgrade ${i}`).not.toBeNull();
+        expect((u!.before + u!.phrase + u!.after).toLowerCase()).not.toContain(w.targetChunk.toLowerCase());
+        expect(buildRecallPayload(w, s, seeded(3)), `${w.targetChunk} recall ${i}`).not.toBeNull();
+      }
+    }
   });
 });

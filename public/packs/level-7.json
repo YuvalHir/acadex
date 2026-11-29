@@ -72,16 +72,38 @@
     "l1Hebrew": "מַהוּת"
   },
   {
-    "lemma": "essentially",
-    "level": 7,
-    "chillSentence": "He was essentially saying that we need to start over.",
-    "sharpSentence": "The updated software update is essentially designed to patch critical security vulnerabilities.",
-    "l2Rephrase": "Basically or primarily by nature.",
-    "synonymDistractors": [
-      "accidentally",
-      "completely wrong"
+    "word": "essentially",
+    "difficulty": 7,
+    "sentences": [
+      "The two plans are essentially the same.",
+      "Essentially, the app does one thing and does it well.",
+      "The report is essentially a list of complaints."
     ],
-    "l1Hebrew": "בְּעִיקָר"
+    "plainMeaning": "in the main; basically, ignoring small details",
+    "everyday": "basically",
+    "trueMeaningPair": {
+      "correct": "Basically, the two plans are the same.",
+      "flippedLogic": "The two plans are completely different."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Basically, the two plans are the same.",
+        "flippedLogic": "The two plans are completely different."
+      },
+      {
+        "correct": "Basically, the app does one thing and does it well.",
+        "flippedLogic": "The app does many things badly."
+      },
+      {
+        "correct": "The report is mostly a list of complaints.",
+        "flippedLogic": "The report contains no complaints at all."
+      }
+    ],
+    "decoys": [
+      "rarely",
+      "finally"
+    ],
+    "hebrew": "בעיקרו של דבר"
   },
   {
     "lemma": "estimation",
@@ -120,16 +142,38 @@
     "l1Hebrew": "אֶתִיקָה"
   },
   {
-    "lemma": "evident",
-    "level": 7,
-    "chillSentence": "Her disappointment was clearly evident when she saw her low test grade.",
-    "sharpSentence": "The correlation between rising temperatures and glacial melting is statistically evident across all regions.",
-    "l2Rephrase": "Plain or obvious to see.",
-    "synonymDistractors": [
-      "hidden away",
-      "hard to believe"
+    "word": "evident",
+    "difficulty": 7,
+    "sentences": [
+      "It was evident from her face that the news was bad.",
+      "The damage was evident as soon as we opened the door.",
+      "A clear pattern is evident in the survey results."
     ],
-    "l1Hebrew": "בָּרוּר"
+    "plainMeaning": "easy to see or understand; obvious",
+    "everyday": "easy to see",
+    "trueMeaningPair": {
+      "correct": "Her face made it easy to see that the news was bad.",
+      "flippedLogic": "Her face hid the fact that the news was bad."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Her face made it easy to see that the news was bad.",
+        "flippedLogic": "Her face hid the fact that the news was bad."
+      },
+      {
+        "correct": "The damage was easy to see as soon as we opened the door.",
+        "flippedLogic": "The damage stayed hidden when we opened the door."
+      },
+      {
+        "correct": "A clear pattern can easily be seen in the survey results.",
+        "flippedLogic": "No pattern can be seen in the survey results."
+      }
+    ],
+    "decoys": [
+      "unlikely",
+      "expensive"
+    ],
+    "hebrew": "ברור / גלוי לעין"
   },
   {
     "lemma": "evolutionary",
@@ -204,16 +248,38 @@
     "l1Hebrew": "מומחיות"
   },
   {
-    "lemma": "explicit",
-    "level": 7,
-    "chillSentence": "Mom gave explicit instructions not to eat the cake.",
-    "sharpSentence": "The research paper provides explicit guidelines for replicating the chemical synthesis in a laboratory.",
-    "l2Rephrase": "Stated clearly and leaving no doubt",
-    "synonymDistractors": [
-      "vague and hidden",
-      "implied indirectly"
+    "word": "explicit",
+    "difficulty": 7,
+    "sentences": [
+      "The contract is explicit about who pays for repairs.",
+      "Her instructions were explicit, so nobody could misunderstand them.",
+      "The study gives no explicit reason for the drop in sales."
     ],
-    "l1Hebrew": "מפורש"
+    "plainMeaning": "stated clearly and directly, leaving no doubt; clear",
+    "everyday": "stated clearly",
+    "trueMeaningPair": {
+      "correct": "The contract clearly says who pays for repairs.",
+      "flippedLogic": "The contract leaves it unclear who pays for repairs."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The contract clearly says who pays for repairs.",
+        "flippedLogic": "The contract leaves it unclear who pays for repairs."
+      },
+      {
+        "correct": "Her instructions were stated so clearly that nobody could misunderstand them.",
+        "flippedLogic": "Her instructions were so vague that everybody misunderstood them."
+      },
+      {
+        "correct": "The study does not clearly state a reason for the drop in sales.",
+        "flippedLogic": "The study clearly states the reason for the drop in sales."
+      }
+    ],
+    "decoys": [
+      "optional",
+      "temporary"
+    ],
+    "hebrew": "מפורש"
   },
   {
     "lemma": "explicitly",
@@ -228,16 +294,38 @@
     "l1Hebrew": "בפירוש"
   },
   {
-    "lemma": "exploit",
-    "level": 7,
-    "chillSentence": "Hackers always try to exploit weaknesses in outdated software.",
-    "sharpSentence": "Researchers must identify and patch security vulnerabilities before malicious actors exploit the system architecture.",
-    "l2Rephrase": "To make use of or take advantage",
-    "synonymDistractors": [
-      "to protect safely",
-      "to ignore completely"
+    "word": "exploit",
+    "difficulty": 7,
+    "sentences": [
+      "Some companies exploit loopholes in the tax law.",
+      "The team learned to exploit the new camera's strengths.",
+      "Scammers exploit people who are afraid of losing money."
     ],
-    "l1Hebrew": "לנצל"
+    "plainMeaning": "to make full use of something, often unfairly; take advantage of",
+    "everyday": "take advantage of",
+    "trueMeaningPair": {
+      "correct": "Some companies take advantage of loopholes in the tax law.",
+      "flippedLogic": "Some companies stay away from loopholes in the tax law."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Some companies take advantage of loopholes in the tax law.",
+        "flippedLogic": "Some companies stay away from loopholes in the tax law."
+      },
+      {
+        "correct": "The team learned to make full use of the new camera's strengths.",
+        "flippedLogic": "The team learned to hide the new camera's strengths."
+      },
+      {
+        "correct": "Scammers take advantage of people who are afraid of losing money.",
+        "flippedLogic": "Scammers protect people who are afraid of losing money."
+      }
+    ],
+    "decoys": [
+      "overlook",
+      "inspect"
+    ],
+    "hebrew": "לנצל"
   },
   {
     "lemma": "exponential",
@@ -600,16 +688,38 @@
     "l1Hebrew": "שוליים"
   },
   {
-    "lemma": "fundamentally",
-    "level": 7,
-    "chillSentence": "My brother and I are fundamentally different people.",
-    "sharpSentence": "The new software update fundamentally changes how the operating system handles security.",
-    "l2Rephrase": "In a basic and important way.",
-    "synonymDistractors": [
-      "Barely noticeably",
-      "Incorrectly always"
+    "word": "fundamentally",
+    "difficulty": 7,
+    "sentences": [
+      "The two theories are fundamentally different.",
+      "The new law fundamentally changed how banks operate.",
+      "She was fundamentally honest, even when it cost her."
     ],
-    "l1Hebrew": "באופן יסודי"
+    "plainMeaning": "in the most basic and important way; at the deepest level",
+    "everyday": "at the deepest level",
+    "trueMeaningPair": {
+      "correct": "At the deepest level, the two theories are not alike.",
+      "flippedLogic": "On the surface, the two theories are exactly alike."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "At the deepest level, the two theories are not alike.",
+        "flippedLogic": "On the surface, the two theories are exactly alike."
+      },
+      {
+        "correct": "The new law changed the basic way banks operate.",
+        "flippedLogic": "The new law left the way banks operate untouched."
+      },
+      {
+        "correct": "At heart she was honest, even when it cost her.",
+        "flippedLogic": "She was honest only when it cost her nothing."
+      }
+    ],
+    "decoys": [
+      "occasionally",
+      "reluctantly"
+    ],
+    "hebrew": "באופן מהותי"
   },
   {
     "lemma": "fungus",
@@ -660,16 +770,38 @@
     "l1Hebrew": "הכנלה"
   },
   {
-    "lemma": "generalize",
-    "level": 7,
-    "chillSentence": "It is unwise to generalize about people from one bad experience.",
-    "sharpSentence": "Researchers try not to generalize findings from a small sample to the entire population.",
-    "l2Rephrase": "To apply a rule more broadly",
-    "synonymDistractors": [
-      "narrow down",
-      "specify details"
+    "word": "generalize",
+    "difficulty": 7,
+    "sentences": [
+      "It is risky to generalize from a single case.",
+      "Researchers cannot generalize these results to all adults.",
+      "Try not to generalize about entire groups of people."
     ],
-    "l1Hebrew": "הכליל"
+    "plainMeaning": "to draw a broad conclusion from a few examples",
+    "everyday": "jump to a broad conclusion",
+    "trueMeaningPair": {
+      "correct": "It is risky to draw a broad conclusion from a single case.",
+      "flippedLogic": "It is safe to draw a broad conclusion from a single case."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It is risky to draw a broad conclusion from a single case.",
+        "flippedLogic": "It is safe to draw a broad conclusion from a single case."
+      },
+      {
+        "correct": "Researchers cannot say these results are true for all adults.",
+        "flippedLogic": "Researchers can say these results are true for all adults."
+      },
+      {
+        "correct": "Try not to say that all people in a group are the same.",
+        "flippedLogic": "Try to say that all people in a group are the same."
+      }
+    ],
+    "decoys": [
+      "memorize",
+      "organize"
+    ],
+    "hebrew": "להכליל"
   },
   {
     "lemma": "genetically",

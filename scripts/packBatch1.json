@@ -1,0 +1,669 @@
+[
+ {
+  "word": "explicit",
+  "sentences": [
+   "The contract is explicit about who pays for repairs.",
+   "Her instructions were explicit, so nobody could misunderstand them.",
+   "The study gives no explicit reason for the drop in sales."
+  ],
+  "plainMeaning": "stated clearly and directly, leaving no doubt; clear",
+  "everyday": "stated clearly",
+  "hebrew": "מפורש",
+  "decoys": [
+   "optional",
+   "temporary"
+  ],
+  "pairs": [
+   [
+    "The contract clearly says who pays for repairs.",
+    "The contract leaves it unclear who pays for repairs."
+   ],
+   [
+    "Her instructions were stated so clearly that nobody could misunderstand them.",
+    "Her instructions were so vague that everybody misunderstood them."
+   ],
+   [
+    "The study does not clearly state a reason for the drop in sales.",
+    "The study clearly states the reason for the drop in sales."
+   ]
+  ]
+ },
+ {
+  "word": "evident",
+  "sentences": [
+   "It was evident from her face that the news was bad.",
+   "The damage was evident as soon as we opened the door.",
+   "A clear pattern is evident in the survey results."
+  ],
+  "plainMeaning": "easy to see or understand; obvious",
+  "everyday": "easy to see",
+  "hebrew": "ברור / גלוי לעין",
+  "decoys": [
+   "unlikely",
+   "expensive"
+  ],
+  "pairs": [
+   [
+    "Her face made it easy to see that the news was bad.",
+    "Her face hid the fact that the news was bad."
+   ],
+   [
+    "The damage was easy to see as soon as we opened the door.",
+    "The damage stayed hidden when we opened the door."
+   ],
+   [
+    "A clear pattern can easily be seen in the survey results.",
+    "No pattern can be seen in the survey results."
+   ]
+  ]
+ },
+ {
+  "word": "fundamentally",
+  "sentences": [
+   "The two theories are fundamentally different.",
+   "The new law fundamentally changed how banks operate.",
+   "She was fundamentally honest, even when it cost her."
+  ],
+  "plainMeaning": "in the most basic and important way; at the deepest level",
+  "everyday": "at the deepest level",
+  "hebrew": "באופן מהותי",
+  "decoys": [
+   "occasionally",
+   "reluctantly"
+  ],
+  "pairs": [
+   [
+    "At the deepest level, the two theories are not alike.",
+    "On the surface, the two theories are exactly alike."
+   ],
+   [
+    "The new law changed the basic way banks operate.",
+    "The new law left the way banks operate untouched."
+   ],
+   [
+    "At heart she was honest, even when it cost her.",
+    "She was honest only when it cost her nothing."
+   ]
+  ]
+ },
+ {
+  "word": "essentially",
+  "sentences": [
+   "The two plans are essentially the same.",
+   "Essentially, the app does one thing and does it well.",
+   "The report is essentially a list of complaints."
+  ],
+  "plainMeaning": "in the main; basically, ignoring small details",
+  "everyday": "basically",
+  "hebrew": "בעיקרו של דבר",
+  "decoys": [
+   "rarely",
+   "finally"
+  ],
+  "pairs": [
+   [
+    "Basically, the two plans are the same.",
+    "The two plans are completely different."
+   ],
+   [
+    "Basically, the app does one thing and does it well.",
+    "The app does many things badly."
+   ],
+   [
+    "The report is mostly a list of complaints.",
+    "The report contains no complaints at all."
+   ]
+  ]
+ },
+ {
+  "word": "exploit",
+  "sentences": [
+   "Some companies exploit loopholes in the tax law.",
+   "The team learned to exploit the new camera's strengths.",
+   "Scammers exploit people who are afraid of losing money."
+  ],
+  "plainMeaning": "to make full use of something, often unfairly; take advantage of",
+  "everyday": "take advantage of",
+  "hebrew": "לנצל",
+  "decoys": [
+   "overlook",
+   "inspect"
+  ],
+  "pairs": [
+   [
+    "Some companies take advantage of loopholes in the tax law.",
+    "Some companies stay away from loopholes in the tax law."
+   ],
+   [
+    "The team learned to make full use of the new camera's strengths.",
+    "The team learned to hide the new camera's strengths."
+   ],
+   [
+    "Scammers take advantage of people who are afraid of losing money.",
+    "Scammers protect people who are afraid of losing money."
+   ]
+  ]
+ },
+ {
+  "word": "minimize",
+  "sentences": [
+   "Good design helps minimize errors.",
+   "We tried to minimize the cost of the trip.",
+   "You can minimize the window to see the document behind it."
+  ],
+  "plainMeaning": "to make something as small as possible; reduce to the lowest level",
+  "everyday": "keep as low as possible",
+  "hebrew": "למזער",
+  "decoys": [
+   "celebrate",
+   "postpone"
+  ],
+  "pairs": [
+   [
+    "Good design helps keep errors as low as possible.",
+    "Good design helps make errors as common as possible."
+   ],
+   [
+    "We tried to keep the cost of the trip as low as possible.",
+    "We tried to make the trip as expensive as possible."
+   ],
+   [
+    "You can shrink the window to see the document behind it.",
+    "You can enlarge the window to hide the document behind it."
+   ]
+  ]
+ },
+ {
+  "word": "manipulate",
+  "sentences": [
+   "Advertisers try to manipulate how we feel about a product.",
+   "The robot arm can manipulate very small objects.",
+   "He was accused of trying to manipulate the results."
+  ],
+  "plainMeaning": "to handle or control something skilfully, or to influence someone in a clever, unfair way",
+  "everyday": "steer unfairly",
+  "hebrew": "לתמרן / להשפיע בערמומיות",
+  "decoys": [
+   "recommend",
+   "admire"
+  ],
+  "pairs": [
+   [
+    "Advertisers try to steer how we feel about a product in a clever, unfair way.",
+    "Advertisers try to tell us honestly how they feel about a product."
+   ],
+   [
+    "The robot arm can handle very small objects with great control.",
+    "The robot arm cannot touch very small objects."
+   ],
+   [
+    "He was accused of trying to change the results in an unfair way.",
+    "He was praised for protecting the results from changes."
+   ]
+  ]
+ },
+ {
+  "word": "merge",
+  "sentences": [
+   "The two small banks plan to merge next year.",
+   "Several streams merge into one river here.",
+   "Lanes merge just after the bridge."
+  ],
+  "plainMeaning": "to join together and become one",
+  "everyday": "join together",
+  "hebrew": "להתמזג",
+  "decoys": [
+   "compete",
+   "separate"
+  ],
+  "pairs": [
+   [
+    "The two small banks plan to join together next year.",
+    "The two small banks plan to split apart next year."
+   ],
+   [
+    "Several streams join together into one river here.",
+    "One river splits into several streams here."
+   ],
+   [
+    "Lanes join together just after the bridge.",
+    "Lanes split apart just after the bridge."
+   ]
+  ]
+ },
+ {
+  "word": "likewise",
+  "sentences": [
+   "Some people prefer tea. Likewise, many students prefer to study at night.",
+   "He voted for the plan, and his sister did likewise.",
+   "Treat others with respect and expect them to do likewise."
+  ],
+  "plainMeaning": "in the same way; also",
+  "everyday": "in the same way",
+  "hebrew": "כמו כן",
+  "decoys": [
+   "however",
+   "otherwise"
+  ],
+  "pairs": [
+   [
+    "Some people prefer tea. In the same way, many students prefer to study at night.",
+    "Some people prefer tea. In contrast, no students prefer to study at night."
+   ],
+   [
+    "He voted for the plan, and his sister did the same.",
+    "He voted for the plan, but his sister did the opposite."
+   ],
+   [
+    "Treat others with respect and expect them to do the same.",
+    "Treat others with respect and expect them to do the opposite."
+   ]
+  ]
+ },
+ {
+  "word": "legitimate",
+  "sentences": [
+   "She raised a legitimate concern about safety.",
+   "The company is a legitimate business, not a scam.",
+   "Is this a legitimate way to settle the dispute?"
+  ],
+  "plainMeaning": "fair, reasonable and allowed by rules or law; genuine",
+  "everyday": "fair and genuine",
+  "hebrew": "לגיטימי / חוקי",
+  "decoys": [
+   "temporary",
+   "reluctant"
+  ],
+  "pairs": [
+   [
+    "She raised a fair and reasonable concern about safety.",
+    "She raised a false and unreasonable concern about safety."
+   ],
+   [
+    "The company is a genuine business, not a scam.",
+    "The company is a scam, not a genuine business."
+   ],
+   [
+    "Is this a fair and allowed way to settle the dispute?",
+    "Is this an unfair and banned way to settle the dispute?"
+   ]
+  ]
+ },
+ {
+  "word": "marginal",
+  "sentences": [
+   "The new design brought only a marginal improvement.",
+   "The change had a marginal effect on sales.",
+   "Only a marginal number of voters changed their minds."
+  ],
+  "plainMeaning": "very small and not important; slight",
+  "everyday": "very slight",
+  "hebrew": "שולי / זעום",
+  "decoys": [
+   "dramatic",
+   "visible"
+  ],
+  "pairs": [
+   [
+    "The new design brought only a very slight improvement.",
+    "The new design brought a huge improvement."
+   ],
+   [
+    "The change had a very slight effect on sales.",
+    "The change had a major effect on sales."
+   ],
+   [
+    "Only a very small number of voters changed their minds.",
+    "A very large number of voters changed their minds."
+   ]
+  ]
+ },
+ {
+  "word": "minimal",
+  "sentences": [
+   "The repair caused minimal damage to the wall.",
+   "We need minimal training to use the tool.",
+   "The risk to patients is minimal."
+  ],
+  "plainMeaning": "the smallest possible; very little",
+  "everyday": "as small as possible",
+  "hebrew": "מינימלי",
+  "decoys": [
+   "considerable",
+   "unexpected"
+  ],
+  "pairs": [
+   [
+    "The repair caused hardly any damage to the wall.",
+    "The repair caused serious damage to the wall."
+   ],
+   [
+    "We need hardly any training to use the tool.",
+    "We need a lot of training to use the tool."
+   ],
+   [
+    "The risk to patients is very small.",
+    "The risk to patients is very large."
+   ]
+  ]
+ },
+ {
+  "word": "liable",
+  "sentences": [
+   "The owner is liable for any damage to the car.",
+   "You may be liable to pay a fine if you park here.",
+   "Companies are liable when their products cause harm."
+  ],
+  "plainMeaning": "legally responsible for something, or likely to have to deal with it",
+  "everyday": "responsible",
+  "hebrew": "אחראי / חייב על פי חוק",
+  "decoys": [
+   "suspicious",
+   "grateful"
+  ],
+  "pairs": [
+   [
+    "The owner is legally responsible for any damage to the car.",
+    "The owner is not responsible for any damage to the car."
+   ],
+   [
+    "You may have to pay a fine if you park here.",
+    "You will never have to pay a fine if you park here."
+   ],
+   [
+    "Companies are held responsible when their products cause harm.",
+    "Companies are never held responsible when their products cause harm."
+   ]
+  ]
+ },
+ {
+  "word": "portray",
+  "sentences": [
+   "The film tends to portray scientists as lonely geniuses.",
+   "Her novel will portray life in a small fishing town.",
+   "The article seems to portray the mayor as honest and hard-working."
+  ],
+  "plainMeaning": "to show or describe someone or something in a particular way",
+  "everyday": "show",
+  "hebrew": "לתאר / להציג",
+  "decoys": [
+   "measure",
+   "persuade"
+  ],
+  "pairs": [
+   [
+    "The film tends to show scientists as lonely geniuses.",
+    "The film never shows scientists at all."
+   ],
+   [
+    "Her novel describes life in a small fishing town.",
+    "Her novel avoids describing life in a small fishing town."
+   ],
+   [
+    "The article presents the mayor as honest and hard-working.",
+    "The article presents the mayor as lazy and dishonest."
+   ]
+  ]
+ },
+ {
+  "word": "presume",
+  "sentences": [
+   "I presume you have already read the report.",
+   "Many people presume that expensive products are better.",
+   "Do not presume that everyone agrees with you."
+  ],
+  "plainMeaning": "to suppose that something is true without proof",
+  "everyday": "assume",
+  "hebrew": "להניח",
+  "decoys": [
+   "announce",
+   "remember"
+  ],
+  "pairs": [
+   [
+    "I assume you have already read the report.",
+    "I know for sure that you have not read the report."
+   ],
+   [
+    "Many people assume that expensive products are better.",
+    "Many people check carefully whether expensive products are better."
+   ],
+   [
+    "Do not take it for granted that everyone agrees with you.",
+    "Take it for granted that everyone agrees with you."
+   ]
+  ]
+ },
+ {
+  "word": "precede",
+  "sentences": [
+   "A short introduction will precede the main talk.",
+   "Heavy rain tends to precede the flooding.",
+   "Two short chapters precede the main argument."
+  ],
+  "plainMeaning": "to come before something in time, order or position",
+  "everyday": "come before",
+  "hebrew": "להקדים / לבוא לפני",
+  "decoys": [
+   "interrupt",
+   "replace"
+  ],
+  "pairs": [
+   [
+    "A short introduction will come before the main talk.",
+    "A short introduction will come after the main talk."
+   ],
+   [
+    "Heavy rain tends to come before the flooding.",
+    "Heavy rain tends to come after the flooding."
+   ],
+   [
+    "Two short chapters come before the main argument.",
+    "Two short chapters come after the main argument."
+   ]
+  ]
+ },
+ {
+  "word": "prominent",
+  "sentences": [
+   "She is a prominent member of the city council.",
+   "Her prominent role in the campaign made her a target.",
+   "A prominent feature of the region is its long, dry summer."
+  ],
+  "plainMeaning": "well known or easy to notice; important",
+  "everyday": "well known",
+  "hebrew": "בולט / מוביל",
+  "decoys": [
+   "reluctant",
+   "negligible"
+  ],
+  "pairs": [
+   [
+    "She is a well-known member of the city council.",
+    "She is an unknown member of the city council."
+   ],
+   [
+    "Her well-known role in the campaign made her a target.",
+    "Her unknown role in the campaign kept her out of sight."
+   ],
+   [
+    "One of the best-known features of the region is its long, dry summer.",
+    "One of the least-known features of the region is its long, dry summer."
+   ]
+  ]
+ },
+ {
+  "word": "pragmatic",
+  "sentences": [
+   "She took a pragmatic approach to the budget problem.",
+   "A pragmatic leader looks for solutions that work.",
+   "The decision was pragmatic rather than idealistic."
+  ],
+  "plainMeaning": "dealing with things in a practical, realistic way",
+  "everyday": "practical",
+  "hebrew": "פרגמטי / מעשי",
+  "decoys": [
+   "dramatic",
+   "automatic"
+  ],
+  "pairs": [
+   [
+    "She took a practical, realistic approach to the budget problem.",
+    "She took a dreamy, unrealistic approach to the budget problem."
+   ],
+   [
+    "A practical leader looks for solutions that work.",
+    "A dreamy leader looks for ideas that sound impressive."
+   ],
+   [
+    "The decision was based on what works, not on ideals.",
+    "The decision was based on ideals, not on what works."
+   ]
+  ]
+ },
+ {
+  "word": "preliminary",
+  "sentences": [
+   "The preliminary results look promising.",
+   "A preliminary meeting will take place on Monday.",
+   "Scientists published a preliminary report before the full study."
+  ],
+  "plainMeaning": "coming before the main part; early and not final",
+  "everyday": "early, not final",
+  "hebrew": "ראשוני / מקדים",
+  "decoys": [
+   "conclusive",
+   "redundant"
+  ],
+  "pairs": [
+   [
+    "The early results, which are not final, look promising.",
+    "The final results look promising."
+   ],
+   [
+    "An early meeting before the main one will take place on Monday.",
+    "The main meeting will take place on Monday."
+   ],
+   [
+    "Scientists published an early, unfinished report before the full study.",
+    "Scientists published the final report after the full study."
+   ]
+  ]
+ },
+ {
+  "word": "problematic",
+  "sentences": [
+   "The new rule is problematic for small shops.",
+   "Her explanation was problematic because it ignored key data.",
+   "Using one source for everything is problematic."
+  ],
+  "plainMeaning": "causing problems or difficult to deal with",
+  "everyday": "causing problems",
+  "hebrew": "בעייתי",
+  "decoys": [
+   "profitable",
+   "remarkable"
+  ],
+  "pairs": [
+   [
+    "The new rule causes problems for small shops.",
+    "The new rule helps small shops."
+   ],
+   [
+    "Her explanation had a flaw because it ignored key data.",
+    "Her explanation was flawless because it used all the key data."
+   ],
+   [
+    "Using one source for everything causes problems.",
+    "Using one source for everything solves problems."
+   ]
+  ]
+ },
+ {
+  "word": "productive",
+  "sentences": [
+   "It was a productive meeting, and we settled three issues.",
+   "She is most productive in the early morning.",
+   "The two countries had productive talks last week."
+  ],
+  "plainMeaning": "achieving a lot; giving good results",
+  "everyday": "getting a lot done",
+  "hebrew": "פורה / יעיל",
+  "decoys": [
+   "expensive",
+   "repetitive"
+  ],
+  "pairs": [
+   [
+    "It was a meeting where a lot got done, and we settled three issues.",
+    "It was a meeting where nothing got done, and we settled no issues."
+   ],
+   [
+    "She gets the most done in the early morning.",
+    "She gets the least done in the early morning."
+   ],
+   [
+    "The two countries had talks that led to good results last week.",
+    "The two countries had talks that led to nothing last week."
+   ]
+  ]
+ },
+ {
+  "word": "predominantly",
+  "sentences": [
+   "The village is predominantly Arabic-speaking.",
+   "The audience was predominantly young.",
+   "The data come predominantly from urban areas."
+  ],
+  "plainMeaning": "mostly; in the largest part",
+  "everyday": "mostly",
+  "hebrew": "בעיקר / ברובו",
+  "decoys": [
+   "occasionally",
+   "reluctantly"
+  ],
+  "pairs": [
+   [
+    "Most people in the village speak Arabic.",
+    "Hardly anyone in the village speaks Arabic."
+   ],
+   [
+    "Most of the audience was young.",
+    "Hardly any of the audience was young."
+   ],
+   [
+    "Most of the data come from urban areas.",
+    "Hardly any of the data come from urban areas."
+   ]
+  ]
+ },
+ {
+  "word": "generalize",
+  "sentences": [
+   "It is risky to generalize from a single case.",
+   "Researchers cannot generalize these results to all adults.",
+   "Try not to generalize about entire groups of people."
+  ],
+  "plainMeaning": "to draw a broad conclusion from a few examples",
+  "everyday": "jump to a broad conclusion",
+  "hebrew": "להכליל",
+  "decoys": [
+   "memorize",
+   "organize"
+  ],
+  "pairs": [
+   [
+    "It is risky to draw a broad conclusion from a single case.",
+    "It is safe to draw a broad conclusion from a single case."
+   ],
+   [
+    "Researchers cannot say these results are true for all adults.",
+    "Researchers can say these results are true for all adults."
+   ],
+   [
+    "Try not to say that all people in a group are the same.",
+    "Try to say that all people in a group are the same."
+   ]
+  ]
+ }
+]
