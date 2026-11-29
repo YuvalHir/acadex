@@ -15,6 +15,7 @@ import { parseWordItems } from '../llmClient';
 import {
   RETRY_GAP,
   advanceRetryQueue,
+  applyAnswerToDeck,
   buildMeaningPayload,
   buildRecallPayload,
   buildUpgradePayload,
@@ -92,7 +93,8 @@ describe('Phase 7: unified session dedup', () => {
         if (item.isRetry) {
           const first = words.get(wk);
           expect(first, 'retry must follow an earlier miss').toBeDefined();
-          expect(idx - first!).toBeGreaterThanOrEqual(RETRY_GAP);
+          // at least RETRY_GAP intervening served cards between the miss and its retry
+          expect(idx - first! - 1).toBeGreaterThanOrEqual(RETRY_GAP);
           totalRetries++;
           if ((item.card.sentences?.length ?? 1) > 1) {
             const firstSentence = [...sentences.entries()].find(([, i]) => i === first)![0];
@@ -206,11 +208,118 @@ describe('Phase 7: all four mechanics produce valid payloads', () => {
     expect(p.before + p.phrase + p.after).not.toContain(word.targetChunk);
   });
 
-  it('True Meaning: exactly one keeps the logic, only on sentences[0]', () => {
-    const p = buildMeaningPayload(word, word.sentences![0], seeded(1))!;
-    expect(p.options).toHaveLength(2);
-    expect(p.options.filter((o) => o.isCorrect)).toHaveLength(1);
-    expect(buildMeaningPayload(word, word.sentences![1], seeded(1))).toBeNull();
+  it('True Meaning: exactly one keeps the logic, and the pair follows the rotating sentence', () => {
+    for (const w of WORD_BANK) {
+      for (let i = 0; i < 3; i++) {
+        const p = buildMeaningPayload(w, w.sentences![i], seeded(1))!;
+        expect(p, `${w.targetChunk} sentence ${i}`).not.toBeNull();
+        expect(p.sentence).toBe(w.sentences![i]);
+        expect(p.options).toHaveLength(2);
+        expect(p.options.filter((o) => o.isCorrect)).toHaveLength(1);
+        const correct = p.options.find((o) => o.isCorrect)!.text;
+        expect(correct).toBe(w.trueMeaningPairs![i].correct);
+      }
+    }
+  });
+
+  it('True Meaning is served on reps 2 and 3 of a word, with its own pair', () => {
+    let card: AcadexCard = initAcadexCard(word);
+    const seen: string[] = [];
+    for (let rep = 0; rep < 3; rep++) {
+      const s = currentSentence(card);
+      const p = buildMeaningPayload(card, s, seeded(rep + 1));
+      expect(p, `rep ${rep + 1}`).not.toBeNull();
+      seen.push(p!.options.find((o) => o.isCorrect)!.text);
+      card = scheduleAcadexCard(card, Rating.Good);
+    }
+    expect(new Set(seen).size).toBe(3);
+  });
+
+  it('Upgrade pre-answer prompt never contains the target, decoys are authored and distinct', () => {
+    let checked = 0;
+    for (const w of WORD_BANK) {
+      for (const s of w.sentences!) {
+        const p = buildUpgradePayload(w, s, WORD_BANK, seeded(7));
+        expect(p, `${w.targetChunk}: ${s}`).not.toBeNull();
+        const pre = (p!.before + p!.phrase + p!.after).toLowerCase();
+        const stem = w.targetChunk.toLowerCase();
+        expect(pre, `${stem} leaks`).not.toContain(stem);
+        expect(p!.options).toHaveLength(3);
+        expect(new Set(p!.options).size).toBe(3);
+        for (const o of p!.options) {
+          if (o !== p!.correct) expect(w.decoys).toContain(o);
+        }
+        checked++;
+      }
+    }
+    expect(checked).toBe(WORD_BANK.length * 3);
+  });
+
+  it('Upgrade is not offered for a word without authored decoys', () => {
+    const bare = { ...word, decoys: undefined };
+    expect(buildUpgradePayload(bare, bare.sentence, WORD_BANK, seeded(1))).toBeNull();
+  });
+
+  it('Recall handles long words and multi-word chunks (no 13-letter cap)', () => {
+    const long = { ...word, targetChunk: 'notwithstanding', targetLemma: 'notwithstanding', l2Rephrase: 'despite' };
+    const pl = buildRecallPayload(long, 'The flight left on time, notwithstanding the storm.', seeded(2))!;
+    expect(pl).not.toBeNull();
+    expect(pl.answer).toBe('notwithstanding');
+    expect(pl.baseRevealed[0]).toBe(true);
+    expect(pl.baseRevealed[pl.answer.length - 1]).toBe(true);
+    // 15 letters, 2 revealed, 13 missing: tiles allowed
+    expect(pl.tiles.length).toBeGreaterThan(0);
+    const chunk = { ...word, targetChunk: 'on the grounds that', targetLemma: 'on the grounds that', l2Rephrase: 'because' };
+    const pc = buildRecallPayload(chunk, 'The request was rejected on the grounds that it was incomplete.', seeded(2))!;
+    expect(pc).not.toBeNull();
+    // first letter of every word is revealed
+    const starts = [...pc.answer].map((_, i) => i).filter((i) => i === 0 || pc.answer[i - 1] === ' ');
+    for (const i of starts) expect(pc.baseRevealed[i]).toBe(true);
+    // 'grounds' (7 letters) also shows its last letter
+    expect(pc.baseRevealed[pc.answer.indexOf('grounds') + 6]).toBe(true);
+    const huge = { ...word, targetChunk: 'a very long academic expression', targetLemma: 'a very long academic expression' };
+    const ph = buildRecallPayload(huge, 'It is a very long academic expression indeed.', seeded(2))!;
+    expect(ph).not.toBeNull();
+    expect(ph.tiles).toHaveLength(0); // too many gaps: typing only
+  });
+
+  it('every curated word is Recall-eligible on all three sentences', () => {
+    for (const w of WORD_BANK) {
+      for (const s of w.sentences!) {
+        expect(buildRecallPayload(w, s, seeded(3)), `${w.targetChunk}: ${s}`).not.toBeNull();
+      }
+    }
+  });
+
+  it('"I guessed": one review, one final Hard grade, retry carries the final saved card', () => {
+    const base = initAcadexCard(word);
+    const first = applyAnswerToDeck([base], { cardContent: base, grade: Rating.Easy });
+    const pre = base; // snapshot before the answer
+    const regrade = applyAnswerToDeck(first.nextCards, {
+      cardContent: pre,
+      grade: Rating.Hard,
+      overrideExistingCardId: pre.id,
+    });
+    expect(first.savedCard.fsrs.reps).toBe(1);
+    expect(regrade.nextCards).toHaveLength(1);
+    expect(regrade.savedCard.fsrs.reps).toBe(1); // not 2: replaced, not stacked
+    const expected = scheduleAcadexCard(pre, Rating.Hard);
+    expect(regrade.savedCard.fsrs.scheduled_days).toBe(expected.fsrs.scheduled_days);
+    expect(regrade.savedCard.fsrs.due.getTime()).toBeGreaterThan(0);
+    expect(regrade.nextCards[0]).toBe(regrade.savedCard);
+    // the retry queue holds the FINAL saved card
+    const session = createSession();
+    advanceRetryQueue(session, regrade.savedCard, shouldRetry(Rating.Hard, true));
+    expect(session.retryQueue.length).toBe(1);
+    expect(session.retryQueue[0].card).toBe(regrade.savedCard);
+  });
+
+  it('applyAnswerToDeck adds an unseen word and matches by lemma key', () => {
+    const r = applyAnswerToDeck([], { cardContent: word, grade: Rating.Good });
+    expect(r.nextCards).toHaveLength(1);
+    const again = applyAnswerToDeck(r.nextCards, { cardContent: { ...word, id: 'other-id' }, grade: Rating.Good });
+    expect(again.nextCards).toHaveLength(1);
+    expect(again.savedCard.fsrs.reps).toBe(2);
   });
 
   it('Recall: masked word, plain clue, first/last-letter scaffold, tiles, left-to-right hints', () => {
@@ -308,6 +417,15 @@ describe('Phase 7: LLM JSON validation', () => {
     expect(out).toHaveLength(1);
     expect(out[0].difficulty).toBe(7);
     expect(out[0].everyday).toBe('make less bad');
+  });
+  it('keeps per-sentence pairs and decoys only when complete and aligned', () => {
+    const pairs = [0, 1, 2].map((i) => ({ correct: `ok ${i}`, flippedLogic: `flip ${i}` }));
+    const rich = parseWordItems([{ ...good, trueMeaningPairs: pairs, decoys: ['Predict', 'celebrate', 'mitigate'] }]);
+    expect(rich[0].trueMeaningPairs).toHaveLength(3);
+    expect(rich[0].decoys).toEqual(['predict', 'celebrate']);
+    const partial = parseWordItems([{ ...good, trueMeaningPairs: [pairs[0], { correct: 'x' }, pairs[2]], decoys: ['one'] }]);
+    expect(partial[0].trueMeaningPairs).toBeUndefined();
+    expect(partial[0].decoys).toBeUndefined();
   });
   it('drops items missing sentences, pair, or the word inside a sentence; dedupes', () => {
     const bad1 = { ...good, word: 'alpha', sentences: ['one alpha.', 'two.'] };

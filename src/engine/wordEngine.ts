@@ -1,5 +1,4 @@
 import { Rating, State, type Grade } from 'ts-fsrs';
-import { SENTENCE_BANK } from '../data/sentenceBank';
 import { WORD_BANK } from '../data/wordBank';
 import {
   advanceDiscoveryFlow,
@@ -13,7 +12,7 @@ import {
   normalizeSentenceText,
   normalizeTargetWord,
 } from './adaptiveEngine';
-import { formatInterval, isCardDue } from './fsrsService';
+import { formatInterval, initAcadexCard, isCardDue, scheduleAcadexCard } from './fsrsService';
 import { buildChunkSnapPuzzle, type ChunkSnapPuzzle } from './chunkSnap';
 import type { AcademicCardContent, AcadexCard, ActiveGame, GameMode } from '../types';
 
@@ -99,23 +98,11 @@ export function findTarget(sentence: string, target: string, exact = false): Tar
 // Built-in universe
 // ---------------------------------------------------------------------------
 
-let legacyConverted: AcademicCardContent[] | null = null;
-
-function legacyBankWords(): AcademicCardContent[] {
-  if (legacyConverted) return legacyConverted;
-  legacyConverted = SENTENCE_BANK.filter((c) => c.kind !== 'discovery').map((c) => ({
-    ...c,
-    sentences: [c.sentence],
-    pos: c.kind === 'cloze' ? ('conn' as const) : undefined,
-  }));
-  return legacyConverted;
-}
-
 /** Built-in words, richest source first: curated bank, offline packs, legacy bank. */
 export function getBuiltInWords(): AcademicCardContent[] {
   const seen = new Set<string>();
   const out: AcademicCardContent[] = [];
-  for (const item of [...WORD_BANK, ...getLoadedPackCards(), ...legacyBankWords()]) {
+  for (const item of [...WORD_BANK, ...getLoadedPackCards()]) {
     const key = wordKey(item);
     if (!key || seen.has(key)) continue;
     seen.add(key);
@@ -200,6 +187,8 @@ export function migrateToWordCentric(cards: AcadexCard[]): MigrationResult {
         const rest = sentences.filter((s) => !biSentences.some((b) => sameSentence(b, s)));
         sentences = [...biSentences, ...rest].slice(0, 4);
         next.trueMeaningPair = bi.trueMeaningPair;
+        next.trueMeaningPairs = bi.trueMeaningPairs;
+        next.decoys = bi.decoys;
       } else {
         for (const s of biSentences) {
           if (sentences.length < 4 && !sentences.some((x) => sameSentence(x, s))) sentences.push(s);
@@ -285,36 +274,22 @@ function capitalizeLike(model: string, text: string): string {
 export function buildUpgradePayload(
   card: WordContent,
   sentence: string,
-  universe: WordContent[],
+  _universe: WordContent[],
   rand: () => number
 ): UpgradePayload | null {
   if (!card.everyday) return null;
   const match = findTarget(sentence, card.targetChunk, true);
   if (!match) return null;
 
-  const self = wordKey(card);
-  const level = card.difficultyLevel ?? 5;
-  const pool = universe.filter(
-    (u) =>
-      wordKey(u) !== self && /^[a-z][a-z' -]*$/i.test(u.targetChunk) && u.targetChunk.length <= 22
-  );
-  const near = (maxDiff: number, samePos: boolean) =>
-    pool.filter(
-      (u) =>
-        Math.abs((u.difficultyLevel ?? 5) - level) <= maxDiff &&
-        (!samePos || !card.pos || !u.pos || u.pos === card.pos)
-    );
-  let candidates = near(2.5, true);
-  if (candidates.length < 2) candidates = near(4, true);
-  if (candidates.length < 2) candidates = near(10, false);
-  // One option per distinct word, so tiles never repeat.
-  const uniq = new Map<string, WordContent>();
-  for (const c of candidates) uniq.set(c.targetChunk.toLowerCase(), c);
-  const picks = shuffle([...uniq.values()], rand).slice(0, 2);
+  // Only authored, same-form decoys are credible; no random universe picks.
+  const picks = (card.decoys ?? [])
+    .map((d) => d.trim().toLowerCase())
+    .filter((d, i, arr) => d && d !== card.targetChunk.toLowerCase() && arr.indexOf(d) === i)
+    .slice(0, 2);
   if (picks.length < 2) return null;
 
   const correct = card.targetChunk.toLowerCase();
-  const options = shuffle([correct, ...picks.map((p) => p.targetChunk.toLowerCase())], rand);
+  const options = shuffle([correct, ...picks], rand);
   return {
     before: sentence.slice(0, match.start),
     phrase: capitalizeLike(match.text, card.everyday),
@@ -329,10 +304,11 @@ export function buildMeaningPayload(
   sentence: string,
   rand: () => number
 ): MeaningPayload | null {
-  const pair = card.trueMeaningPair;
+  const sents = wordSentences(card);
+  const idx = sents.findIndex((s) => sameSentence(s, sentence));
+  if (idx < 0) return null;
+  const pair = card.trueMeaningPairs?.[idx] ?? (idx === 0 ? card.trueMeaningPair : undefined);
   if (!pair || !pair.correct || !pair.flippedLogic) return null;
-  // The pair is written for sentences[0]; only serve it on that rep.
-  if (!sameSentence(wordSentences(card)[0] ?? '', sentence)) return null;
   const options = shuffle(
     [
       { text: pair.correct, isCorrect: true },
@@ -343,6 +319,8 @@ export function buildMeaningPayload(
   return { sentence, options };
 }
 
+export const RECALL_TILE_MAX = 14;
+
 export function buildRecallPayload(
   card: WordContent,
   sentence: string,
@@ -352,12 +330,19 @@ export function buildRecallPayload(
   if (!match || !card.l2Rephrase) return null;
   const answer = match.text.toLowerCase().replace(/\s+/g, ' ');
   const letters = answer.replace(/[^a-z]/g, '');
-  if (letters.length < 3 || letters.length > 13) return null;
+  if (letters.length < 3) return null;
 
   const chars = [...answer];
-  const baseRevealed = chars.map(
-    (ch, i) => !/[a-z]/.test(ch) || i === 0 || (letters.length >= 5 && i === chars.length - 1)
-  );
+  // First letter of every word; last letter too for words of 5+ letters.
+  const baseRevealed = chars.map((ch, i) => {
+    if (!/[a-z]/.test(ch)) return true;
+    const startOfWord = i === 0 || chars[i - 1] === ' ' || chars[i - 1] === '-';
+    const endOfWord = i === chars.length - 1 || chars[i + 1] === ' ' || chars[i + 1] === '-';
+    let wlen = 0;
+    for (let j = i; j >= 0 && /[a-z']/.test(chars[j]); j--) wlen++;
+    for (let j = i + 1; j < chars.length && /[a-z']/.test(chars[j]); j++) wlen++;
+    return startOfWord || (endOfWord && wlen >= 5);
+  });
   const alphabet = 'etaoinsrhldcumfpgwybvk';
   const decoys: string[] = [];
   for (const ch of shuffle([...alphabet], rand)) {
@@ -371,7 +356,8 @@ export function buildRecallPayload(
     answer,
     clue: card.l2Rephrase,
     baseRevealed,
-    tiles: shuffle([...needed, ...decoys], rand),
+    // Tiles only while the gap is small; otherwise typing only.
+    tiles: needed.length <= RECALL_TILE_MAX ? shuffle([...needed, ...decoys], rand) : [],
   };
 }
 
@@ -680,4 +666,34 @@ export function nextItem(session: SessionState, ctx: PlayContext): PlayItem | nu
     }
   }
   return null;
+}
+
+// ---------------------------------------------------------------------------
+// Pure deck update used by the app for every answer (and tested directly)
+// ---------------------------------------------------------------------------
+
+/**
+ * Applies ONE grade to the deck. Matches the word by id or lemma key. With
+ * `overrideExistingCardId` (the "I guessed" regrade) the pre-grade snapshot in
+ * `cardContent` is rescheduled instead of the already-saved card, so the word
+ * ends with exactly one review and one final grade, never two stacked ones.
+ */
+export function applyAnswerToDeck(
+  cards: AcadexCard[],
+  params: { cardContent: AcademicCardContent; grade: Grade; overrideExistingCardId?: string },
+  now = new Date()
+): { savedCard: AcadexCard; nextCards: AcadexCard[] } {
+  const { cardContent, grade, overrideExistingCardId } = params;
+  const key = wordKey(cardContent);
+  const idx = cards.findIndex((c) => c.id === cardContent.id || wordKey(c) === key);
+  const existing = idx !== -1 ? cards[idx] : undefined;
+  const baseCard = existing
+    ? overrideExistingCardId && 'fsrs' in cardContent
+      ? (cardContent as AcadexCard)
+      : existing
+    : initAcadexCard(cardContent, now);
+  const savedCard = scheduleAcadexCard(baseCard, grade, now);
+  const nextCards =
+    idx !== -1 ? cards.map((c, i) => (i === idx ? savedCard : c)) : [...cards, savedCard];
+  return { savedCard, nextCards };
 }

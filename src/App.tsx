@@ -6,12 +6,12 @@ import { IngestView } from './components/IngestView';
 import { OnboardingView } from './components/OnboardingView';
 import { PlayView } from './components/PlayView';
 import { VaultView } from './components/VaultView';
-import { wordKey } from './engine/wordEngine';
+import { applyAnswerToDeck, wordKey } from './engine/wordEngine';
 import { SettingsView } from './components/SettingsView';
 import { adjustLevelOnAnswer, getCefrBand } from './engine/adaptiveEngine';
 import { addDiscoveryToDeck } from './engine/discovery';
 import { runHybridExtraction, type ExtractionStats } from './engine/extractor';
-import { initAcadexCard, scheduleAcadexCard } from './engine/fsrsService';
+import { initAcadexCard } from './engine/fsrsService';
 import {
   clearAllAcadexData,
   DEFAULT_ADAPTIVE_STATE,
@@ -129,22 +129,14 @@ export function App() {
 
       // Compute the saved card synchronously: callers need it immediately, and
       // React is not guaranteed to run the setCards updater eagerly.
-      const key = wordKey(cardContent);
-      const existing =
-        cards.find((c) => c.id === cardContent.id) ?? cards.find((c) => wordKey(c) === key);
-      const baseCard = existing
-        ? overrideExistingCardId && 'fsrs' in cardContent
-          ? (cardContent as AcadexCard)
-          : existing
-        : initAcadexCard(cardContent);
-      const savedCard = scheduleAcadexCard(baseCard, grade);
-
+      const { savedCard } = applyAnswerToDeck(cards, {
+        cardContent,
+        grade,
+        overrideExistingCardId,
+      });
       setCards((prev) => {
-        const existingIdx = prev.findIndex((c) => c.id === cardContent.id || wordKey(c) === key);
-        const next =
-          existingIdx !== -1
-            ? prev.map((c, idx) => (idx === existingIdx ? savedCard : c))
-            : [...prev, savedCard];
+        // Re-apply on the latest state so back-to-back answers never clobber each other.
+        const next = applyAnswerToDeck(prev, { cardContent, grade, overrideExistingCardId }).nextCards;
         saveCards(next);
         return next;
       });
@@ -282,6 +274,8 @@ export function App() {
       everyday: candidate.everyday,
       pos: candidate.pos,
       trueMeaningPair: candidate.trueMeaningPair,
+      trueMeaningPairs: candidate.trueMeaningPairs,
+      decoys: candidate.decoys,
       targetChunk: candidate.targetChunk,
       targetLemma: candidate.targetLemma,
       l2Rephrase: candidate.l2Rephrase,

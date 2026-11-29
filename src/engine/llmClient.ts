@@ -34,6 +34,10 @@ export interface LLMWordItem {
   sentences: string[];
   plainMeaning: string;
   trueMeaningPair: TrueMeaningPair;
+  /** One pair per sentence, aligned by index (index 0 equals trueMeaningPair). */
+  trueMeaningPairs?: TrueMeaningPair[];
+  /** Two same-form, wrong-meaning alternatives for the Upgrade game. */
+  decoys?: string[];
   hebrew: string;
   /** Optional extra: everyday phrase for the Upgrade game. */
   everyday?: string;
@@ -51,6 +55,8 @@ For every item return one JSON object with exactly these keys:
 - "sentences": array of exactly 3 sentences, each containing "word" in the same written form. sentences[0] MUST be copied verbatim from the TEXT. sentences[1] and sentences[2] are NEW natural sentences you write, in different contexts.
 - "plainMeaning": plain-English meaning plus one everyday synonym (e.g. "to make something less severe; ease").
 - "trueMeaningPair": {"correct": a paraphrase of sentences[0] that keeps its logic, "flippedLogic": a paraphrase that sounds similar but reverses the logic}.
+- "trueMeaningPairs": array of exactly 3 such {"correct","flippedLogic"} objects, one per sentence, in the same order as "sentences" (item 0 equals trueMeaningPair).
+- "decoys": array of exactly 2 words or phrases of the SAME grammatical form as "word" that fit grammatically in the same slot of every sentence but have a clearly different meaning.
 - "hebrew": accurate ${targetL1 || 'Hebrew'} translation of "word".
 - "everyday": a plain everyday phrase that could replace "word" in sentences[0].
 
@@ -96,12 +102,25 @@ export function parseWordItems(raw: unknown, sourceText?: string): LLMWordItem[]
     if (seen.has(word)) continue;
     seen.add(word);
     const everyday = str(o.everyday);
+    let trueMeaningPairs: TrueMeaningPair[] | undefined;
+    if (Array.isArray(o.trueMeaningPairs) && o.trueMeaningPairs.length >= 3) {
+      const ps = o.trueMeaningPairs.slice(0, 3).map((x) => {
+        const r = x as Record<string, unknown> | null;
+        return { correct: str(r?.correct), flippedLogic: str(r?.flippedLogic) };
+      });
+      if (ps.every((x) => x.correct && x.flippedLogic)) trueMeaningPairs = ps;
+    }
+    const decoyList = Array.isArray(o.decoys)
+      ? o.decoys.map((d) => str(d).toLowerCase()).filter((d, i, a) => d && d !== word && a.indexOf(d) === i)
+      : [];
     out.push({
       word,
       difficulty: Math.min(10, Math.max(1, Math.round(diff))),
       sentences: sentences.slice(0, 3),
       plainMeaning,
       trueMeaningPair: { correct, flippedLogic },
+      trueMeaningPairs: trueMeaningPairs ?? undefined,
+      decoys: decoyList.length >= 2 ? decoyList.slice(0, 2) : undefined,
       hebrew: str(o.hebrew),
       everyday: everyday && !/\s{2,}/.test(everyday) ? everyday : undefined,
     });
@@ -134,6 +153,8 @@ export function wordItemsToCandidates(
       l1Translation: item.hebrew,
       everyday: item.everyday,
       trueMeaningPair: item.trueMeaningPair,
+      trueMeaningPairs: item.trueMeaningPairs,
+      decoys: item.decoys,
       difficultyLevel: item.difficulty,
       sourceTag,
       isUserMaterial: true,

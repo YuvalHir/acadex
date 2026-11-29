@@ -1,4 +1,5 @@
 import type { AcademicCardContent } from '../types';
+import { DECOYS, EXTRA_SEEDS, PAIRS } from './wordBankExtra';
 
 /**
  * Word-centric built-in bank (Phase 7). Every entry is ONE word/concept with
@@ -562,19 +563,36 @@ const SEEDS: WordSeed[] = [
   },
 ];
 
-export const WORD_BANK: AcademicCardContent[] = SEEDS.map((seed) => ({
-  id: `wb-${seed.word.replace(/\s+/g, '-')}`,
-  kind: seed.pos === 'conn' ? 'cloze' : 'chunk',
-  track: seed.pos === 'conn' ? 'connectors' : seed.level <= 4.5 ? 'ngsl' : 'nawl',
-  difficultyLevel: seed.level,
-  sourceTag: seed.tag,
-  sentence: seed.s[0],
-  sentences: [...seed.s],
-  targetChunk: seed.word,
-  targetLemma: seed.word.toLowerCase(),
-  l2Rephrase: seed.meaning,
-  l1Translation: seed.he,
-  everyday: seed.everyday,
-  pos: seed.pos,
-  trueMeaningPair: { correct: seed.tm[0], flippedLogic: seed.tm[1] },
-}));
+function build(
+  seed: Omit<WordSeed, 'tm'>,
+  pairs: [string, string][],
+  decoys: string[]
+): AcademicCardContent {
+  const tmp = pairs.map(([correct, flippedLogic]) => ({ correct, flippedLogic }));
+  return {
+    id: `wb-${seed.word.replace(/\s+/g, '-')}`,
+    kind: seed.pos === 'conn' ? 'cloze' : 'chunk',
+    track: seed.pos === 'conn' ? 'connectors' : seed.level <= 4.5 ? 'ngsl' : 'nawl',
+    difficultyLevel: seed.level,
+    sourceTag: seed.tag,
+    sentence: seed.s[0],
+    sentences: [...seed.s],
+    targetChunk: seed.word,
+    targetLemma: seed.word.toLowerCase(),
+    l2Rephrase: seed.meaning,
+    l1Translation: seed.he,
+    everyday: seed.everyday,
+    pos: seed.pos,
+    trueMeaningPair: tmp[0],
+    trueMeaningPairs: tmp,
+    decoys: [...decoys],
+  };
+}
+
+export const WORD_BANK: AcademicCardContent[] = [
+  ...SEEDS.map((seed) => {
+    const extra = PAIRS[seed.word];
+    return build(seed, [seed.tm, ...(extra ?? [])], DECOYS[seed.word] ?? []);
+  }),
+  ...EXTRA_SEEDS.map((e) => build(e, e.pairs, e.decoys)),
+];

@@ -89,6 +89,10 @@ export interface AcademicCardContent {
   pos?: 'adj' | 'verb' | 'conn' | 'chunk';
   /** Paraphrase pair for the True Meaning game; written for `sentences[0]`. */
   trueMeaningPair?: TrueMeaningPair;
+  /** One pair per sentence, aligned by index with `sentences` (index 0 equals `trueMeaningPair`). */
+  trueMeaningPairs?: TrueMeaningPair[];
+  /** Authored same-form, wrong-meaning alternatives for the Upgrade game. */
+  decoys?: string[];
 }
 
 export interface AcadexCard extends AcademicCardContent {
