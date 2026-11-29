@@ -85,6 +85,8 @@ export interface AcademicCardContent {
   sentences?: string[];
   /** Everyday phrase that can replace the target in a sentence (Upgrade game). */
   everyday?: string;
+  /** Optional per-sentence everyday phrases, aligned with `sentences`; falls back to `everyday`. */
+  everydays?: string[];
   /** Part of speech bucket, used to pick Upgrade distractors of the same kind. */
   pos?: 'adj' | 'verb' | 'conn' | 'chunk';
   /** Paraphrase pair for the True Meaning game; written for `sentences[0]`. */

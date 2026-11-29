@@ -272,6 +272,7 @@ export interface WordPackEntry {
   sentences: string[];
   plainMeaning: string;
   everyday?: string;
+  everydays?: string[];
   trueMeaningPair?: { correct: string; flippedLogic: string };
   /** One pair per sentence, aligned by index. */
   trueMeaningPairs?: { correct: string; flippedLogic: string }[];
@@ -336,6 +337,7 @@ export function convertPackEntries(entries: OfflinePackEntry[]): AcademicCardCon
         l2Rephrase: entry.plainMeaning,
         l1Translation: entry.hebrew,
         everyday: entry.everyday,
+        everydays: entry.everydays,
         trueMeaningPair: entry.trueMeaningPairs?.[0] ?? entry.trueMeaningPair,
         trueMeaningPairs: entry.trueMeaningPairs,
         decoys: entry.decoys,

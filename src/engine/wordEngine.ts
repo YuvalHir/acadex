@@ -287,7 +287,9 @@ export function buildUpgradePayload(
   _universe: WordContent[],
   rand: () => number
 ): UpgradePayload | null {
-  if (!card.everyday) return null;
+  const sIdx = wordSentences(card).findIndex((s) => sameSentence(s, sentence));
+  const everyday = (sIdx >= 0 ? card.everydays?.[sIdx] : undefined) || card.everyday;
+  if (!everyday) return null;
   const match = findTarget(sentence, card.targetChunk, true);
   if (!match) return null;
 
@@ -301,8 +303,8 @@ export function buildUpgradePayload(
   const correct = card.targetChunk.toLowerCase();
   const options = shuffle([correct, ...picks], rand);
   return {
-    before: fixArticle(sentence.slice(0, match.start), card.everyday),
-    phrase: capitalizeLike(match.text, card.everyday),
+    before: fixArticle(sentence.slice(0, match.start), everyday),
+    phrase: capitalizeLike(match.text, everyday),
     after: sentence.slice(match.end),
     options,
     correct,

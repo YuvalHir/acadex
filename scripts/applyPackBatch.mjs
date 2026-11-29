@@ -10,7 +10,7 @@ for (const lvl of [4, 5, 6, 7, 8, 9, 10]) {
     const i = arr.findIndex((x) => (x.lemma ?? x.word) === e.word);
     if (i === -1) continue;
     const pairs = e.pairs.map(([correct, flippedLogic]) => ({ correct, flippedLogic }));
-    arr[i] = { word: e.word, difficulty: lvl, sentences: e.sentences, plainMeaning: e.plainMeaning, everyday: e.everyday,
+    arr[i] = { word: e.word, difficulty: lvl, sentences: e.sentences, plainMeaning: e.plainMeaning, everyday: e.everyday, ...(e.everydays ? { everydays: e.everydays } : {}),
       trueMeaningPair: pairs[0], trueMeaningPairs: pairs, decoys: e.decoys, hebrew: e.hebrew };
     done.add(e.word); changed = true;
   }

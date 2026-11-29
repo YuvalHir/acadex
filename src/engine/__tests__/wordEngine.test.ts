@@ -508,6 +508,19 @@ describe('Phase 7: extraction source check and offline pack compatibility', () =
   });
 });
 
+describe('Phase 7: per-sentence everyday phrases', () => {
+  it('uses everydays[i] for the sentence being served, falling back to everyday', () => {
+    const card = {
+      ...WORD_BANK[0], targetChunk: 'dismiss', targetLemma: 'dismiss', everyday: 'brush aside',
+      sentences: ['Critics dismiss the idea.', 'The judge will dismiss the case.', 'Plain dismiss here.'],
+      everydays: ['brush aside', 'throw out', ''], decoys: ['x', 'y'],
+    };
+    expect(buildUpgradePayload(card, card.sentences[0], [], seeded(1))!.phrase).toBe('brush aside');
+    expect(buildUpgradePayload(card, card.sentences[1], [], seeded(1))!.phrase).toBe('throw out');
+    expect(buildUpgradePayload(card, card.sentences[2], [], seeded(1))!.phrase).toBe('brush aside');
+  });
+});
+
 describe('Phase 7: Upgrade article agreement', () => {
   it('switches a/an to match the everyday phrase', () => {
     const card = { ...WORD_BANK[0], targetChunk: 'arbitrary', targetLemma: 'arbitrary', everyday: 'random', decoys: ['x', 'y'] };
