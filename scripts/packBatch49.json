@@ -1,0 +1,308 @@
+[
+ {
+  "word": "empire",
+  "sentences": [
+   "The empire was very large.",
+   "The empire fell after many wars.",
+   "The emperor ruled a vast empire."
+  ],
+  "plainMeaning": "a group of many countries ruled by one ruler",
+  "everyday": "group of many countries ruled by one ruler",
+  "everydays": [
+   "group of many countries ruled by one ruler",
+   "group of many countries ruled by one ruler",
+   "group of many countries"
+  ],
+  "hebrew": "אימפריה",
+  "decoys": [
+   "village",
+   "school"
+  ],
+  "pairs": [
+   [
+    "The group of many countries ruled by one ruler was very large.",
+    "The village was very large."
+   ],
+   [
+    "The group of many countries ruled by one ruler fell after many wars.",
+    "The school fell after many wars."
+   ],
+   [
+    "The emperor ruled a vast group of many countries.",
+    "The emperor ruled a vast village."
+   ]
+  ]
+ },
+ {
+  "word": "servant",
+  "sentences": [
+   "The servant brought tea to the king.",
+   "The servant cleaned the house.",
+   "She worked as a servant for ten years."
+  ],
+  "plainMeaning": "a person who works in someone else's home, cooking and cleaning",
+  "everyday": "person who works in another person's home",
+  "everydays": [
+   "person who works in a home",
+   "person who works in a home",
+   "person who works in a home"
+  ],
+  "hebrew": "משרת",
+  "decoys": [
+   "master",
+   "guest"
+  ],
+  "pairs": [
+   [
+    "The person who works in a home brought tea to the king.",
+    "The master brought tea to the king."
+   ],
+   [
+    "The person who works in a home cleaned the house.",
+    "The guest cleaned the house."
+   ],
+   [
+    "She worked as a person who works in a home for ten years.",
+    "She worked as a guest for ten years."
+   ]
+  ]
+ },
+ {
+  "word": "immigrant",
+  "sentences": [
+   "The immigrant learned a new language.",
+   "He was the only immigrant in the class.",
+   "Every immigrant has a story."
+  ],
+  "plainMeaning": "a person who comes to live in a new country",
+  "everyday": "person who moves to live in a new country",
+  "everydays": [
+   "person who moves to a new country",
+   "person who moves to a new country",
+   "person who moves to a new country"
+  ],
+  "hebrew": "מהגר",
+  "decoys": [
+   "tourist",
+   "citizen"
+  ],
+  "pairs": [
+   [
+    "The person who moves to a new country learned a new language.",
+    "The tourist learned a new language."
+   ],
+   [
+    "He was the only person who moves to a new country in the class.",
+    "He was the only tourist in the class."
+   ],
+   [
+    "Every person who moves to a new country has a story.",
+    "Every tourist has a story."
+   ]
+  ]
+ },
+ {
+  "word": "creature",
+  "sentences": [
+   "A strange creature lived in the cave.",
+   "The sea hides a strange creature.",
+   "The little creature ran away."
+  ],
+  "plainMeaning": "any living animal, or a strange being in a story",
+  "everyday": "living animal or strange being",
+  "everydays": [
+   "living being",
+   "living being",
+   "living animal"
+  ],
+  "hebrew": "יצור",
+  "decoys": [
+   "rock",
+   "machine"
+  ],
+  "pairs": [
+   [
+    "A strange living being lived in the cave.",
+    "A strange rock lived in the cave."
+   ],
+   [
+    "The sea hides a strange living being.",
+    "The sea hides a strange rock."
+   ],
+   [
+    "The little living animal ran away.",
+    "The little rock ran away."
+   ]
+  ]
+ },
+ {
+  "word": "opera",
+  "sentences": [
+   "We saw the opera in Vienna.",
+   "The opera lasted three hours.",
+   "She sings in the opera."
+  ],
+  "plainMeaning": "a play in which the actors sing all the words",
+  "everyday": "play in which the actors sing everything",
+  "everydays": [
+   "play in which the actors sing",
+   "play in which the actors sing",
+   "play in which the actors sing"
+  ],
+  "hebrew": "אופרה",
+  "decoys": [
+   "novel",
+   "comedy"
+  ],
+  "pairs": [
+   [
+    "We saw the play in which the actors sing in Vienna.",
+    "We saw the novel in Vienna."
+   ],
+   [
+    "The play in which the actors sing lasted three hours.",
+    "The novel lasted three hours."
+   ],
+   [
+    "She sings in the play in which the actors sing.",
+    "She sings in the novel."
+   ]
+  ]
+ },
+ {
+  "word": "boundary",
+  "sentences": [
+   "The river is the boundary between the two farms.",
+   "A wall marks the boundary around the garden.",
+   "Do not cross the boundary."
+  ],
+  "plainMeaning": "a line that shows where an area ends",
+  "everyday": "line that shows where an area ends",
+  "everydays": [
+   "line where an area ends",
+   "line where an area ends",
+   "line where an area ends"
+  ],
+  "hebrew": "גבול",
+  "decoys": [
+   "center",
+   "gate"
+  ],
+  "pairs": [
+   [
+    "The river is the line where an area ends between the two farms.",
+    "The river is the center between the two farms."
+   ],
+   [
+    "A wall marks the line where an area ends around the garden.",
+    "A wall marks the center around the garden."
+   ],
+   [
+    "Do not cross the line where an area ends.",
+    "Do not cross the gate."
+   ]
+  ]
+ },
+ {
+  "word": "territory",
+  "sentences": [
+   "The army entered enemy territory.",
+   "The island is French territory.",
+   "Lions protect their territory."
+  ],
+  "plainMeaning": "an area of land that belongs to a country or ruler",
+  "everyday": "area of land that belongs to a country",
+  "everydays": [
+   "land that belongs to a country",
+   "land that belongs to a country",
+   "area of land that belongs to them"
+  ],
+  "hebrew": "שטח",
+  "decoys": [
+   "ocean",
+   "sky"
+  ],
+  "pairs": [
+   [
+    "The army entered enemy land that belongs to a country.",
+    "The army entered enemy ocean."
+   ],
+   [
+    "The island is French land that belongs to a country.",
+    "The island is French sky."
+   ],
+   [
+    "Lions protect their area of land that belongs to them.",
+    "Lions protect their sky."
+   ]
+  ]
+ },
+ {
+  "word": "province",
+  "sentences": [
+   "She was born in this province.",
+   "Each province has its own laws.",
+   "The province was hit by floods."
+  ],
+  "plainMeaning": "a large part of a country with its own local government",
+  "everyday": "large part of a country with its own local government",
+  "everydays": [
+   "large part of a country",
+   "large part of a country",
+   "large part of a country"
+  ],
+  "hebrew": "מחוז",
+  "decoys": [
+   "capital",
+   "village"
+  ],
+  "pairs": [
+   [
+    "She was born in this large part of a country.",
+    "She was born in this village."
+   ],
+   [
+    "Each large part of a country has its own laws.",
+    "Each village has its own laws."
+   ],
+   [
+    "The large part of a country was hit by floods.",
+    "The village was hit by floods."
+   ]
+  ]
+ },
+ {
+  "word": "currency",
+  "sentences": [
+   "The euro is the official currency in Italy.",
+   "Which currency do they use in Japan?",
+   "The currency lost value last year."
+  ],
+  "plainMeaning": "the money used in a particular country",
+  "everyday": "money used in a country",
+  "everydays": [
+   "money",
+   "money",
+   "money used in a country"
+  ],
+  "hebrew": "מטבע",
+  "decoys": [
+   "language",
+   "flag"
+  ],
+  "pairs": [
+   [
+    "The euro is the official money in Italy.",
+    "The euro is the official language in Italy."
+   ],
+   [
+    "Which money do they use in Japan?",
+    "Which flag do they use in Japan?"
+   ],
+   [
+    "The money used in a country lost value last year.",
+    "The flag lost value last year."
+   ]
+  ]
+ }
+]

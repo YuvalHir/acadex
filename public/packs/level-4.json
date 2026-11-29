@@ -4195,16 +4195,43 @@
     "hebrew": "באופן טבעי"
   },
   {
-    "lemma": "currency",
-    "level": 4,
-    "chillSentence": "They exchanged their money for local currency at the airport.",
-    "sharpSentence": "Cryptocurrency operates independently of any centralized banking authority or governmental currency regulation.",
-    "l2Rephrase": "the money used in a country",
-    "synonymDistractors": [
-      "current news trend",
-      "speed of travel"
+    "word": "currency",
+    "difficulty": 4,
+    "sentences": [
+      "The euro is the official currency in Italy.",
+      "Which currency do they use in Japan?",
+      "The currency lost value last year."
     ],
-    "l1Hebrew": "מטבע"
+    "plainMeaning": "the money used in a particular country",
+    "everyday": "money used in a country",
+    "everydays": [
+      "money",
+      "money",
+      "money used in a country"
+    ],
+    "trueMeaningPair": {
+      "correct": "The euro is the official money in Italy.",
+      "flippedLogic": "The euro is the official language in Italy."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The euro is the official money in Italy.",
+        "flippedLogic": "The euro is the official language in Italy."
+      },
+      {
+        "correct": "Which money do they use in Japan?",
+        "flippedLogic": "Which flag do they use in Japan?"
+      },
+      {
+        "correct": "The money used in a country lost value last year.",
+        "flippedLogic": "The flag lost value last year."
+      }
+    ],
+    "decoys": [
+      "language",
+      "flag"
+    ],
+    "hebrew": "מטבע"
   },
   {
     "lemma": "database",
@@ -4258,16 +4285,43 @@
     "hebrew": "בתחילה"
   },
   {
-    "lemma": "territory",
-    "level": 4,
-    "chillSentence": "The stray cat defended its territory from other neighborhood animals.",
-    "sharpSentence": "Biologists mapped the wolves' hunting territory using advanced radio telemetry tracking collars.",
-    "l2Rephrase": "an area of land",
-    "synonymDistractors": [
-      "temporary shelter",
-      "military weapon"
+    "word": "territory",
+    "difficulty": 4,
+    "sentences": [
+      "The army entered enemy territory.",
+      "The island is French territory.",
+      "Lions protect their territory."
     ],
-    "l1Hebrew": "טריטוריה"
+    "plainMeaning": "an area of land that belongs to a country or ruler",
+    "everyday": "area of land that belongs to a country",
+    "everydays": [
+      "land that belongs to a country",
+      "land that belongs to a country",
+      "area of land that belongs to them"
+    ],
+    "trueMeaningPair": {
+      "correct": "The army entered enemy land that belongs to a country.",
+      "flippedLogic": "The army entered enemy ocean."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The army entered enemy land that belongs to a country.",
+        "flippedLogic": "The army entered enemy ocean."
+      },
+      {
+        "correct": "The island is French land that belongs to a country.",
+        "flippedLogic": "The island is French sky."
+      },
+      {
+        "correct": "Lions protect their area of land that belongs to them.",
+        "flippedLogic": "Lions protect their sky."
+      }
+    ],
+    "decoys": [
+      "ocean",
+      "sky"
+    ],
+    "hebrew": "שטח"
   },
   {
     "word": "stream",
@@ -4581,16 +4635,43 @@
     "l1Hebrew": "יומיומי"
   },
   {
-    "lemma": "boundary",
-    "level": 4,
-    "chillSentence": "We built a wooden fence to mark the boundary between yards.",
-    "sharpSentence": "Plate tectonics describes how Earth's crust moves along geological fault boundary zones.",
-    "l2Rephrase": "a line that marks the limit",
-    "synonymDistractors": [
-      "an open center",
-      "a wide highway"
+    "word": "boundary",
+    "difficulty": 4,
+    "sentences": [
+      "The river is the boundary between the two farms.",
+      "A wall marks the boundary around the garden.",
+      "Do not cross the boundary."
     ],
-    "l1Hebrew": "גבול"
+    "plainMeaning": "a line that shows where an area ends",
+    "everyday": "line that shows where an area ends",
+    "everydays": [
+      "line where an area ends",
+      "line where an area ends",
+      "line where an area ends"
+    ],
+    "trueMeaningPair": {
+      "correct": "The river is the line where an area ends between the two farms.",
+      "flippedLogic": "The river is the center between the two farms."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The river is the line where an area ends between the two farms.",
+        "flippedLogic": "The river is the center between the two farms."
+      },
+      {
+        "correct": "A wall marks the line where an area ends around the garden.",
+        "flippedLogic": "A wall marks the center around the garden."
+      },
+      {
+        "correct": "Do not cross the line where an area ends.",
+        "flippedLogic": "Do not cross the gate."
+      }
+    ],
+    "decoys": [
+      "center",
+      "gate"
+    ],
+    "hebrew": "גבול"
   },
   {
     "lemma": "ratio",
@@ -12446,16 +12527,43 @@
     "hebrew": "חצאית"
   },
   {
-    "lemma": "province",
-    "level": 4,
-    "chillSentence": "We drove across a quiet province during our road trip.",
-    "sharpSentence": "Theoretical astrophysics remains largely the province of advanced mathematical modeling.",
-    "l2Rephrase": "an administrative district or domain",
-    "synonymDistractors": [
-      "a commercial port",
-      "a military base"
+    "word": "province",
+    "difficulty": 4,
+    "sentences": [
+      "She was born in this province.",
+      "Each province has its own laws.",
+      "The province was hit by floods."
     ],
-    "l1Hebrew": "מחוז, תחום אחריות"
+    "plainMeaning": "a large part of a country with its own local government",
+    "everyday": "large part of a country with its own local government",
+    "everydays": [
+      "large part of a country",
+      "large part of a country",
+      "large part of a country"
+    ],
+    "trueMeaningPair": {
+      "correct": "She was born in this large part of a country.",
+      "flippedLogic": "She was born in this village."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She was born in this large part of a country.",
+        "flippedLogic": "She was born in this village."
+      },
+      {
+        "correct": "Each large part of a country has its own laws.",
+        "flippedLogic": "Each village has its own laws."
+      },
+      {
+        "correct": "The large part of a country was hit by floods.",
+        "flippedLogic": "The village was hit by floods."
+      }
+    ],
+    "decoys": [
+      "capital",
+      "village"
+    ],
+    "hebrew": "מחוז"
   },
   {
     "lemma": "march",
@@ -12635,16 +12743,43 @@
     "hebrew": "מבט חטוף"
   },
   {
-    "lemma": "opera",
-    "level": 4,
-    "chillSentence": "They bought tickets to see a famous Italian opera.",
-    "sharpSentence": "Classical opera combines dramatic theatrical storytelling with intricate orchestral music compositions.",
-    "l2Rephrase": "A musical theatrical drama performance",
-    "synonymDistractors": [
-      "silent movie",
-      "modern comedy"
+    "word": "opera",
+    "difficulty": 4,
+    "sentences": [
+      "We saw the opera in Vienna.",
+      "The opera lasted three hours.",
+      "She sings in the opera."
     ],
-    "l1Hebrew": "אופרה"
+    "plainMeaning": "a play in which the actors sing all the words",
+    "everyday": "play in which the actors sing everything",
+    "everydays": [
+      "play in which the actors sing",
+      "play in which the actors sing",
+      "play in which the actors sing"
+    ],
+    "trueMeaningPair": {
+      "correct": "We saw the play in which the actors sing in Vienna.",
+      "flippedLogic": "We saw the novel in Vienna."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We saw the play in which the actors sing in Vienna.",
+        "flippedLogic": "We saw the novel in Vienna."
+      },
+      {
+        "correct": "The play in which the actors sing lasted three hours.",
+        "flippedLogic": "The novel lasted three hours."
+      },
+      {
+        "correct": "She sings in the play in which the actors sing.",
+        "flippedLogic": "She sings in the novel."
+      }
+    ],
+    "decoys": [
+      "novel",
+      "comedy"
+    ],
+    "hebrew": "אופרה"
   },
   {
     "lemma": "contest",
@@ -14069,16 +14204,43 @@
     "l1Hebrew": "יתד / הימור"
   },
   {
-    "lemma": "creature",
-    "level": 4,
-    "chillSentence": "A tiny furry creature scurried quickly across the wooden floor.",
-    "sharpSentence": "Deep-sea explorers discovered an unusual bioluminescent creature living near thermal vents.",
-    "l2Rephrase": "a living animal or human being",
-    "synonymDistractors": [
-      "lifeless object",
-      "mechanical robot"
+    "word": "creature",
+    "difficulty": 4,
+    "sentences": [
+      "A strange creature lived in the cave.",
+      "The sea hides a strange creature.",
+      "The little creature ran away."
     ],
-    "l1Hebrew": "יצור"
+    "plainMeaning": "any living animal, or a strange being in a story",
+    "everyday": "living animal or strange being",
+    "everydays": [
+      "living being",
+      "living being",
+      "living animal"
+    ],
+    "trueMeaningPair": {
+      "correct": "A strange living being lived in the cave.",
+      "flippedLogic": "A strange rock lived in the cave."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A strange living being lived in the cave.",
+        "flippedLogic": "A strange rock lived in the cave."
+      },
+      {
+        "correct": "The sea hides a strange living being.",
+        "flippedLogic": "The sea hides a strange rock."
+      },
+      {
+        "correct": "The little living animal ran away.",
+        "flippedLogic": "The little rock ran away."
+      }
+    ],
+    "decoys": [
+      "rock",
+      "machine"
+    ],
+    "hebrew": "יצור"
   },
   {
     "lemma": "partnership",
@@ -16736,28 +16898,82 @@
     "l1Hebrew": "אליפות"
   },
   {
-    "lemma": "servant",
-    "level": 4,
-    "chillSentence": "The loyal servant cleaned the large house every single morning.",
-    "sharpSentence": "Artificial intelligence aims to act as a digital servant for everyday tasks.",
-    "l2Rephrase": "A person who is hired to work.",
-    "synonymDistractors": [
-      "business owner",
-      "guest speaker"
+    "word": "servant",
+    "difficulty": 4,
+    "sentences": [
+      "The servant brought tea to the king.",
+      "The servant cleaned the house.",
+      "She worked as a servant for ten years."
     ],
-    "l1Hebrew": "משרת"
+    "plainMeaning": "a person who works in someone else's home, cooking and cleaning",
+    "everyday": "person who works in another person's home",
+    "everydays": [
+      "person who works in a home",
+      "person who works in a home",
+      "person who works in a home"
+    ],
+    "trueMeaningPair": {
+      "correct": "The person who works in a home brought tea to the king.",
+      "flippedLogic": "The master brought tea to the king."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The person who works in a home brought tea to the king.",
+        "flippedLogic": "The master brought tea to the king."
+      },
+      {
+        "correct": "The person who works in a home cleaned the house.",
+        "flippedLogic": "The guest cleaned the house."
+      },
+      {
+        "correct": "She worked as a person who works in a home for ten years.",
+        "flippedLogic": "She worked as a guest for ten years."
+      }
+    ],
+    "decoys": [
+      "master",
+      "guest"
+    ],
+    "hebrew": "משרת"
   },
   {
-    "lemma": "immigrant",
-    "level": 4,
-    "chillSentence": "Every new immigrant must learn the local language and customs.",
-    "sharpSentence": "Economic policies heavily influence immigrant integration rates within urban labor markets.",
-    "l2Rephrase": "A person moving to another country.",
-    "synonymDistractors": [
-      "tourist traveler",
-      "local native"
+    "word": "immigrant",
+    "difficulty": 4,
+    "sentences": [
+      "The immigrant learned a new language.",
+      "He was the only immigrant in the class.",
+      "Every immigrant has a story."
     ],
-    "l1Hebrew": "מהגר"
+    "plainMeaning": "a person who comes to live in a new country",
+    "everyday": "person who moves to live in a new country",
+    "everydays": [
+      "person who moves to a new country",
+      "person who moves to a new country",
+      "person who moves to a new country"
+    ],
+    "trueMeaningPair": {
+      "correct": "The person who moves to a new country learned a new language.",
+      "flippedLogic": "The tourist learned a new language."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The person who moves to a new country learned a new language.",
+        "flippedLogic": "The tourist learned a new language."
+      },
+      {
+        "correct": "He was the only person who moves to a new country in the class.",
+        "flippedLogic": "He was the only tourist in the class."
+      },
+      {
+        "correct": "Every person who moves to a new country has a story.",
+        "flippedLogic": "Every tourist has a story."
+      }
+    ],
+    "decoys": [
+      "tourist",
+      "citizen"
+    ],
+    "hebrew": "מהגר"
   },
   {
     "lemma": "excess",
@@ -19263,16 +19479,43 @@
     "hebrew": "לשוטט"
   },
   {
-    "lemma": "empire",
-    "level": 4,
-    "chillSentence": "The ancient empire built massive stone temples across the valley.",
-    "sharpSentence": "Historians examine the economic factors that led to the eventual collapse of the empire.",
-    "l2Rephrase": "a vast group of territories ruled together",
-    "synonymDistractors": [
-      "small village",
-      "independent town"
+    "word": "empire",
+    "difficulty": 4,
+    "sentences": [
+      "The empire was very large.",
+      "The empire fell after many wars.",
+      "The emperor ruled a vast empire."
     ],
-    "l1Hebrew": "אימפריה"
+    "plainMeaning": "a group of many countries ruled by one ruler",
+    "everyday": "group of many countries ruled by one ruler",
+    "everydays": [
+      "group of many countries ruled by one ruler",
+      "group of many countries ruled by one ruler",
+      "group of many countries"
+    ],
+    "trueMeaningPair": {
+      "correct": "The group of many countries ruled by one ruler was very large.",
+      "flippedLogic": "The village was very large."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The group of many countries ruled by one ruler was very large.",
+        "flippedLogic": "The village was very large."
+      },
+      {
+        "correct": "The group of many countries ruled by one ruler fell after many wars.",
+        "flippedLogic": "The school fell after many wars."
+      },
+      {
+        "correct": "The emperor ruled a vast group of many countries.",
+        "flippedLogic": "The emperor ruled a vast village."
+      }
+    ],
+    "decoys": [
+      "village",
+      "school"
+    ],
+    "hebrew": "אימפריה"
   },
   {
     "lemma": "subsequently",
