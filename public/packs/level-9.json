@@ -885,17 +885,43 @@
     "hebrew": "בולט / מוביל"
   },
   {
-    "lemma": "pronounce",
-    "level": 9,
-    "style": "neutral",
-    "chillSentence": "It is hard to correctly pronounce some foreign words.",
-    "sharpSentence": "The judge will pronounce sentence on the defendant tomorrow morning.",
-    "l2Rephrase": "to make the sound of words",
-    "synonymDistractors": [
-      "to write down",
-      "to translate text"
+    "word": "pronounce",
+    "difficulty": 9,
+    "sentences": [
+      "How do you pronounce this word?",
+      "She cannot pronounce his name.",
+      "Please pronounce each letter."
     ],
-    "l1Hebrew": "להبטא"
+    "plainMeaning": "to make the sound of a word",
+    "everyday": "say",
+    "everydays": [
+      "say",
+      "say",
+      "say"
+    ],
+    "trueMeaningPair": {
+      "correct": "How do you pronounce this word?",
+      "flippedLogic": "How do you spell this word?"
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "How do you pronounce this word?",
+        "flippedLogic": "How do you spell this word?"
+      },
+      {
+        "correct": "She cannot pronounce his name.",
+        "flippedLogic": "She cannot write his name."
+      },
+      {
+        "correct": "Please pronounce each letter.",
+        "flippedLogic": "Please copy each letter."
+      }
+    ],
+    "decoys": [
+      "spell",
+      "write"
+    ],
+    "hebrew": "להגות"
   },
   {
     "lemma": "proposition",
@@ -976,16 +1002,43 @@
     "l1Hebrew": "פסיכולוגיה"
   },
   {
-    "lemma": "publish",
-    "level": 9,
-    "chillSentence": "They plan to publish their vacation photos online tomorrow morning.",
-    "sharpSentence": "Researchers often publish their groundbreaking findings in peer-reviewed scientific journals for global academic review.",
-    "l2Rephrase": "to make information generally available",
-    "synonymDistractors": [
-      "to write privately",
-      "to shred documents"
+    "word": "publish",
+    "difficulty": 9,
+    "sentences": [
+      "The firm will publish her novel.",
+      "Scientists publish their results.",
+      "They publish a weekly magazine."
     ],
-    "l1Hebrew": "לפרסם"
+    "plainMeaning": "to prepare and issue a book or article",
+    "everyday": "print",
+    "everydays": [
+      "print",
+      "share",
+      "print"
+    ],
+    "trueMeaningPair": {
+      "correct": "The firm will publish her novel.",
+      "flippedLogic": "The firm will hide her novel."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The firm will publish her novel.",
+        "flippedLogic": "The firm will hide her novel."
+      },
+      {
+        "correct": "Scientists publish their results.",
+        "flippedLogic": "Scientists hide their results."
+      },
+      {
+        "correct": "They publish a weekly magazine.",
+        "flippedLogic": "They delete a weekly magazine."
+      }
+    ],
+    "decoys": [
+      "hide",
+      "delete"
+    ],
+    "hebrew": "לפרסם"
   },
   {
     "lemma": "pulse",
@@ -1012,16 +1065,43 @@
     "l1Hebrew": "לתת אגרוף / לחורר"
   },
   {
-    "lemma": "punish",
-    "level": 9,
-    "chillSentence": "Parents should never punish children without explaining why they were wrong.",
-    "sharpSentence": "The strict legal system is designed to punish corrupt officials who abuse their public trust.",
-    "l2Rephrase": "to penalize for wrongdoing",
-    "synonymDistractors": [
-      "to reward kindly",
-      "to forgive completely"
+    "word": "punish",
+    "difficulty": 9,
+    "sentences": [
+      "Schools punish cheating.",
+      "They did not punish the child.",
+      "Judges may punish crimes with prison."
     ],
-    "l1Hebrew": "להעניש"
+    "plainMeaning": "to make someone suffer for doing wrong",
+    "everyday": "penalize",
+    "everydays": [
+      "penalize",
+      "penalize",
+      "penalize"
+    ],
+    "trueMeaningPair": {
+      "correct": "Schools punish cheating.",
+      "flippedLogic": "Schools reward cheating."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Schools punish cheating.",
+        "flippedLogic": "Schools reward cheating."
+      },
+      {
+        "correct": "They did not punish the child.",
+        "flippedLogic": "They did not praise the child."
+      },
+      {
+        "correct": "Judges may punish crimes with prison.",
+        "flippedLogic": "Judges may excuse crimes with prison."
+      }
+    ],
+    "decoys": [
+      "reward",
+      "forgive"
+    ],
+    "hebrew": "להעניש"
   },
   {
     "lemma": "punishment",
@@ -1533,16 +1613,43 @@
     "l1Hebrew": "שיקום"
   },
   {
-    "lemma": "reinforce",
-    "level": 9,
-    "chillSentence": "Steel bars were added to reinforce the weak wooden fence.",
-    "sharpSentence": "Positive feedback loops in the climate system further reinforce global warming trends.",
-    "l2Rephrase": "Strengthen or support an object or idea",
-    "synonymDistractors": [
-      "remove entirely",
-      "replace quickly"
+    "word": "reinforce",
+    "difficulty": 9,
+    "sentences": [
+      "Workers will reinforce the wall.",
+      "Practice helps reinforce learning.",
+      "Steel bars reinforce concrete."
     ],
-    "l1Hebrew": "לחזק"
+    "plainMeaning": "to make something stronger",
+    "everyday": "strengthen",
+    "everydays": [
+      "strengthen",
+      "strengthen",
+      "strengthen"
+    ],
+    "trueMeaningPair": {
+      "correct": "Workers will reinforce the wall.",
+      "flippedLogic": "Workers will weaken the wall."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Workers will reinforce the wall.",
+        "flippedLogic": "Workers will weaken the wall."
+      },
+      {
+        "correct": "Practice helps reinforce learning.",
+        "flippedLogic": "Practice helps weaken learning."
+      },
+      {
+        "correct": "Steel bars reinforce concrete.",
+        "flippedLogic": "Steel bars weaken concrete."
+      }
+    ],
+    "decoys": [
+      "weaken",
+      "remove"
+    ],
+    "hebrew": "לחזק"
   },
   {
     "lemma": "rejection",
@@ -1673,16 +1780,43 @@
     "l1Hebrew": "שכפול"
   },
   {
-    "lemma": "reproduce",
-    "level": 9,
-    "chillSentence": "Some animals can reproduce very quickly in warm and wet climates.",
-    "sharpSentence": "The microscope allowed scientists to watch single-celled organisms reproduce in real time.",
-    "l2Rephrase": "To create offspring or copy",
-    "synonymDistractors": [
-      "to expire",
-      "to dissolve"
+    "word": "reproduce",
+    "difficulty": 9,
+    "sentences": [
+      "It is hard to reproduce the result.",
+      "Artists reproduce famous paintings.",
+      "The machine can reproduce any sound."
     ],
-    "l1Hebrew": "להתרבות"
+    "plainMeaning": "to make a copy of something",
+    "everyday": "copy",
+    "everydays": [
+      "repeat",
+      "copy",
+      "copy"
+    ],
+    "trueMeaningPair": {
+      "correct": "It is hard to repeat the result.",
+      "flippedLogic": "It is easy to destroy the result."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It is hard to repeat the result.",
+        "flippedLogic": "It is easy to destroy the result."
+      },
+      {
+        "correct": "Artists reproduce famous paintings.",
+        "flippedLogic": "Artists burn famous paintings."
+      },
+      {
+        "correct": "The machine can reproduce any sound.",
+        "flippedLogic": "The machine can erase any sound."
+      }
+    ],
+    "decoys": [
+      "destroy",
+      "lose"
+    ],
+    "hebrew": "לשכפל"
   },
   {
     "lemma": "reproduction",
@@ -1955,16 +2089,43 @@
     "l1Hebrew": "חֶבֶל"
   },
   {
-    "lemma": "rotate",
-    "level": 9,
-    "chillSentence": "Please rotate the fan so it cools the whole room.",
-    "sharpSentence": "Earth must rotate on its axis once every twenty-four hours.",
-    "l2Rephrase": "Turn around a central point",
-    "synonymDistractors": [
-      "slide sideways",
-      "move forward"
+    "word": "rotate",
+    "difficulty": 9,
+    "sentences": [
+      "The Earth will rotate once a day.",
+      "Rotate the wheel slowly.",
+      "Crops rotate between fields."
     ],
-    "l1Hebrew": "לְסוֹבֵב"
+    "plainMeaning": "to move in a circle around a centre",
+    "everyday": "turn",
+    "everydays": [
+      "turn",
+      "Turn",
+      "switch"
+    ],
+    "trueMeaningPair": {
+      "correct": "The Earth will rotate once a day.",
+      "flippedLogic": "The Earth will stop once a day."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The Earth will rotate once a day.",
+        "flippedLogic": "The Earth will stop once a day."
+      },
+      {
+        "correct": "Rotate the wheel slowly.",
+        "flippedLogic": "Hold the wheel still."
+      },
+      {
+        "correct": "Crops switch between fields.",
+        "flippedLogic": "Crops stay in one field."
+      }
+    ],
+    "decoys": [
+      "freeze",
+      "stop"
+    ],
+    "hebrew": "לסובב"
   },
   {
     "lemma": "rotation",
@@ -1979,16 +2140,43 @@
     "l1Hebrew": "סִיבּוּב"
   },
   {
-    "lemma": "rub",
-    "level": 9,
-    "chillSentence": "She began to rub her tired eyes after reading.",
-    "sharpSentence": "Friction from the two surfaces will rub away the protective coating over time.",
-    "l2Rephrase": "Press and move over a surface",
-    "synonymDistractors": [
-      "lift gently",
-      "wash quickly"
+    "word": "rub",
+    "difficulty": 9,
+    "sentences": [
+      "Rub the stain with a cloth.",
+      "He began to rub his eyes.",
+      "Rub the glass until it shines."
     ],
-    "l1Hebrew": "לִשְׁפּוֹשׁ / לְשַׁפְּשֵׁף"
+    "plainMeaning": "to press and move something against a surface",
+    "everyday": "wipe",
+    "everydays": [
+      "Wipe",
+      "wipe",
+      "Polish"
+    ],
+    "trueMeaningPair": {
+      "correct": "Wipe the stain with a cloth.",
+      "flippedLogic": "Pat the stain with a cloth."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Wipe the stain with a cloth.",
+        "flippedLogic": "Pat the stain with a cloth."
+      },
+      {
+        "correct": "He began to wipe his eyes.",
+        "flippedLogic": "He began to open his eyes wide."
+      },
+      {
+        "correct": "Rub the glass until it shines.",
+        "flippedLogic": "Break the glass until it shines."
+      }
+    ],
+    "decoys": [
+      "pat",
+      "tap"
+    ],
+    "hebrew": "לשפשף"
   },
   {
     "lemma": "ruler",
@@ -2465,17 +2653,43 @@
     "hebrew": "לפשט"
   },
   {
-    "lemma": "simulate",
-    "level": 9,
-    "yomSentence": "Video games simulate real driving conditions for racing enthusiasts.",
-    "chillSentence": "Video games simulate real driving conditions for racing enthusiasts.",
-    "sharpSentence": "Meteorologists use supercomputers to simulate atmospheric changes and forecast severe weather patterns.",
-    "l2Rephrase": "imitate the conditions of",
-    "synonymDistractors": [
-      "create genuinely",
-      "record live"
+    "word": "simulate",
+    "difficulty": 9,
+    "sentences": [
+      "Pilots simulate a storm in training.",
+      "The game will simulate city life.",
+      "Computers simulate the weather."
     ],
-    "l1Hebrew": "לדמות"
+    "plainMeaning": "to copy the conditions of something",
+    "everyday": "imitate",
+    "everydays": [
+      "imitate",
+      "imitate",
+      "imitate"
+    ],
+    "trueMeaningPair": {
+      "correct": "Pilots simulate a storm in training.",
+      "flippedLogic": "Pilots ignore a storm in training."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Pilots simulate a storm in training.",
+        "flippedLogic": "Pilots ignore a storm in training."
+      },
+      {
+        "correct": "The game will simulate city life.",
+        "flippedLogic": "The game will ruin city life."
+      },
+      {
+        "correct": "Computers simulate the weather.",
+        "flippedLogic": "Computers ignore the weather."
+      }
+    ],
+    "decoys": [
+      "ignore",
+      "ruin"
+    ],
+    "hebrew": "לדמות"
   },
   {
     "lemma": "simulation",
@@ -2553,28 +2767,82 @@
     "l1Hebrew": "יחידאי / יוצא דופן"
   },
   {
-    "lemma": "sketch",
-    "level": 9,
-    "chillSentence": "The artist made a quick sketch of the dog in the park.",
-    "sharpSentence": "Engineers drew a preliminary design sketch before constructing the structural prototype.",
-    "l2Rephrase": "a quick, rough drawing",
-    "synonymDistractors": [
-      "final painting",
-      "printed text"
+    "word": "sketch",
+    "difficulty": 9,
+    "sentences": [
+      "He likes to sketch trees.",
+      "Sketch the plan on paper.",
+      "She began to sketch her friend."
     ],
-    "l1Hebrew": "סקיצה"
+    "plainMeaning": "to draw something quickly and roughly",
+    "everyday": "draw",
+    "everydays": [
+      "draw",
+      "draw",
+      "draw"
+    ],
+    "trueMeaningPair": {
+      "correct": "He likes to draw trees.",
+      "flippedLogic": "He likes to paint trees."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He likes to draw trees.",
+        "flippedLogic": "He likes to paint trees."
+      },
+      {
+        "correct": "Draw the plan on paper.",
+        "flippedLogic": "Erase the plan on paper."
+      },
+      {
+        "correct": "She began to draw her friend.",
+        "flippedLogic": "She began to hide her friend."
+      }
+    ],
+    "decoys": [
+      "paint",
+      "erase"
+    ],
+    "hebrew": "לשרטט"
   },
   {
-    "lemma": "skip",
-    "level": 9,
-    "chillSentence": "Let us skip the boring introduction and get straight to the movie.",
-    "sharpSentence": "Data processing pipelines may skip corrupted packets to maintain overall transmission integrity.",
-    "l2Rephrase": "to pass over or omit something",
-    "synonymDistractors": [
-      "to repeat loudly",
-      "to study deeply"
+    "word": "skip",
+    "difficulty": 9,
+    "sentences": [
+      "Do not skip breakfast.",
+      "You can skip this chapter.",
+      "He decided to skip the meeting."
     ],
-    "l1Hebrew": "לדלג"
+    "plainMeaning": "to leave something out or not do it",
+    "everyday": "miss out",
+    "everydays": [
+      "miss out on",
+      "leave out",
+      "miss"
+    ],
+    "trueMeaningPair": {
+      "correct": "Do not skip breakfast.",
+      "flippedLogic": "Do not enjoy breakfast."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Do not skip breakfast.",
+        "flippedLogic": "Do not enjoy breakfast."
+      },
+      {
+        "correct": "You can skip this chapter.",
+        "flippedLogic": "You can study this chapter."
+      },
+      {
+        "correct": "He decided to skip the meeting.",
+        "flippedLogic": "He decided to lead the meeting."
+      }
+    ],
+    "decoys": [
+      "read",
+      "finish"
+    ],
+    "hebrew": "לדלג"
   },
   {
     "lemma": "slab",

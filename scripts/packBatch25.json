@@ -1,0 +1,342 @@
+[
+ {
+  "word": "rub",
+  "sentences": [
+   "Rub the stain with a cloth.",
+   "He began to rub his eyes.",
+   "Rub the glass until it shines."
+  ],
+  "plainMeaning": "to press and move something against a surface",
+  "everyday": "wipe",
+  "everydays": [
+   "Wipe",
+   "wipe",
+   "Polish"
+  ],
+  "hebrew": "לשפשף",
+  "decoys": [
+   "pat",
+   "tap"
+  ],
+  "pairs": [
+   [
+    "Wipe the stain with a cloth.",
+    "Pat the stain with a cloth."
+   ],
+   [
+    "He began to wipe his eyes.",
+    "He began to open his eyes wide."
+   ],
+   [
+    "Rub the glass until it shines.",
+    "Break the glass until it shines."
+   ]
+  ]
+ },
+ {
+  "word": "rotate",
+  "sentences": [
+   "The Earth will rotate once a day.",
+   "Rotate the wheel slowly.",
+   "Crops rotate between fields."
+  ],
+  "plainMeaning": "to move in a circle around a centre",
+  "everyday": "turn",
+  "everydays": [
+   "turn",
+   "Turn",
+   "switch"
+  ],
+  "hebrew": "לסובב",
+  "decoys": [
+   "freeze",
+   "stop"
+  ],
+  "pairs": [
+   [
+    "The Earth will rotate once a day.",
+    "The Earth will stop once a day."
+   ],
+   [
+    "Rotate the wheel slowly.",
+    "Hold the wheel still."
+   ],
+   [
+    "Crops switch between fields.",
+    "Crops stay in one field."
+   ]
+  ]
+ },
+ {
+  "word": "skip",
+  "sentences": [
+   "Do not skip breakfast.",
+   "You can skip this chapter.",
+   "He decided to skip the meeting."
+  ],
+  "plainMeaning": "to leave something out or not do it",
+  "everyday": "miss out",
+  "everydays": [
+   "miss out on",
+   "leave out",
+   "miss"
+  ],
+  "hebrew": "לדלג",
+  "decoys": [
+   "read",
+   "finish"
+  ],
+  "pairs": [
+   [
+    "Do not skip breakfast.",
+    "Do not enjoy breakfast."
+   ],
+   [
+    "You can skip this chapter.",
+    "You can study this chapter."
+   ],
+   [
+    "He decided to skip the meeting.",
+    "He decided to lead the meeting."
+   ]
+  ]
+ },
+ {
+  "word": "punish",
+  "sentences": [
+   "Schools punish cheating.",
+   "They did not punish the child.",
+   "Judges may punish crimes with prison."
+  ],
+  "plainMeaning": "to make someone suffer for doing wrong",
+  "everyday": "penalize",
+  "everydays": [
+   "penalize",
+   "penalize",
+   "penalize"
+  ],
+  "hebrew": "להעניש",
+  "decoys": [
+   "reward",
+   "forgive"
+  ],
+  "pairs": [
+   [
+    "Schools punish cheating.",
+    "Schools reward cheating."
+   ],
+   [
+    "They did not punish the child.",
+    "They did not praise the child."
+   ],
+   [
+    "Judges may punish crimes with prison.",
+    "Judges may excuse crimes with prison."
+   ]
+  ]
+ },
+ {
+  "word": "publish",
+  "sentences": [
+   "The firm will publish her novel.",
+   "Scientists publish their results.",
+   "They publish a weekly magazine."
+  ],
+  "plainMeaning": "to prepare and issue a book or article",
+  "everyday": "print",
+  "everydays": [
+   "print",
+   "share",
+   "print"
+  ],
+  "hebrew": "לפרסם",
+  "decoys": [
+   "hide",
+   "delete"
+  ],
+  "pairs": [
+   [
+    "The firm will publish her novel.",
+    "The firm will hide her novel."
+   ],
+   [
+    "Scientists publish their results.",
+    "Scientists hide their results."
+   ],
+   [
+    "They publish a weekly magazine.",
+    "They delete a weekly magazine."
+   ]
+  ]
+ },
+ {
+  "word": "pronounce",
+  "sentences": [
+   "How do you pronounce this word?",
+   "She cannot pronounce his name.",
+   "Please pronounce each letter."
+  ],
+  "plainMeaning": "to make the sound of a word",
+  "everyday": "say",
+  "everydays": [
+   "say",
+   "say",
+   "say"
+  ],
+  "hebrew": "להגות",
+  "decoys": [
+   "spell",
+   "write"
+  ],
+  "pairs": [
+   [
+    "How do you pronounce this word?",
+    "How do you spell this word?"
+   ],
+   [
+    "She cannot pronounce his name.",
+    "She cannot write his name."
+   ],
+   [
+    "Please pronounce each letter.",
+    "Please copy each letter."
+   ]
+  ]
+ },
+ {
+  "word": "reinforce",
+  "sentences": [
+   "Workers will reinforce the wall.",
+   "Practice helps reinforce learning.",
+   "Steel bars reinforce concrete."
+  ],
+  "plainMeaning": "to make something stronger",
+  "everyday": "strengthen",
+  "everydays": [
+   "strengthen",
+   "strengthen",
+   "strengthen"
+  ],
+  "hebrew": "לחזק",
+  "decoys": [
+   "weaken",
+   "remove"
+  ],
+  "pairs": [
+   [
+    "Workers will reinforce the wall.",
+    "Workers will weaken the wall."
+   ],
+   [
+    "Practice helps reinforce learning.",
+    "Practice helps weaken learning."
+   ],
+   [
+    "Steel bars reinforce concrete.",
+    "Steel bars weaken concrete."
+   ]
+  ]
+ },
+ {
+  "word": "reproduce",
+  "sentences": [
+   "It is hard to reproduce the result.",
+   "Artists reproduce famous paintings.",
+   "The machine can reproduce any sound."
+  ],
+  "plainMeaning": "to make a copy of something",
+  "everyday": "copy",
+  "everydays": [
+   "repeat",
+   "copy",
+   "copy"
+  ],
+  "hebrew": "לשכפל",
+  "decoys": [
+   "destroy",
+   "lose"
+  ],
+  "pairs": [
+   [
+    "It is hard to repeat the result.",
+    "It is easy to destroy the result."
+   ],
+   [
+    "Artists reproduce famous paintings.",
+    "Artists burn famous paintings."
+   ],
+   [
+    "The machine can reproduce any sound.",
+    "The machine can erase any sound."
+   ]
+  ]
+ },
+ {
+  "word": "simulate",
+  "sentences": [
+   "Pilots simulate a storm in training.",
+   "The game will simulate city life.",
+   "Computers simulate the weather."
+  ],
+  "plainMeaning": "to copy the conditions of something",
+  "everyday": "imitate",
+  "everydays": [
+   "imitate",
+   "imitate",
+   "imitate"
+  ],
+  "hebrew": "לדמות",
+  "decoys": [
+   "ignore",
+   "ruin"
+  ],
+  "pairs": [
+   [
+    "Pilots simulate a storm in training.",
+    "Pilots ignore a storm in training."
+   ],
+   [
+    "The game will simulate city life.",
+    "The game will ruin city life."
+   ],
+   [
+    "Computers simulate the weather.",
+    "Computers ignore the weather."
+   ]
+  ]
+ },
+ {
+  "word": "sketch",
+  "sentences": [
+   "He likes to sketch trees.",
+   "Sketch the plan on paper.",
+   "She began to sketch her friend."
+  ],
+  "plainMeaning": "to draw something quickly and roughly",
+  "everyday": "draw",
+  "everydays": [
+   "draw",
+   "draw",
+   "draw"
+  ],
+  "hebrew": "לשרטט",
+  "decoys": [
+   "paint",
+   "erase"
+  ],
+  "pairs": [
+   [
+    "He likes to draw trees.",
+    "He likes to paint trees."
+   ],
+   [
+    "Draw the plan on paper.",
+    "Erase the plan on paper."
+   ],
+   [
+    "She began to draw her friend.",
+    "She began to hide her friend."
+   ]
+  ]
+ }
+]
