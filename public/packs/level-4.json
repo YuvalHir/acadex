@@ -1941,16 +1941,43 @@
     "l1Hebrew": "שקר / שגוי"
   },
   {
-    "lemma": "assist",
-    "level": 4,
-    "chillSentence": "Can you please assist me with carrying these heavy grocery bags?",
-    "sharpSentence": "Advanced neural networks can assist researchers in identifying complex genetic markers efficiently.",
-    "l2Rephrase": "to help someone do something",
-    "synonymDistractors": [
-      "observe",
-      "direct"
+    "word": "assist",
+    "difficulty": 4,
+    "sentences": [
+      "Volunteers will assist the nurses.",
+      "Can I assist you with anything?",
+      "The guide will assist visitors with maps."
     ],
-    "l1Hebrew": "לסייע"
+    "plainMeaning": "to help someone do something",
+    "everyday": "help",
+    "everydays": [
+      "help",
+      "help",
+      "help"
+    ],
+    "trueMeaningPair": {
+      "correct": "Volunteers will help the nurses.",
+      "flippedLogic": "Volunteers will hinder the nurses."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Volunteers will help the nurses.",
+        "flippedLogic": "Volunteers will hinder the nurses."
+      },
+      {
+        "correct": "Can I help you with anything?",
+        "flippedLogic": "Can I ignore you for now?"
+      },
+      {
+        "correct": "The guide will help visitors with maps.",
+        "flippedLogic": "The guide will refuse visitors maps."
+      }
+    ],
+    "decoys": [
+      "hinder",
+      "teach"
+    ],
+    "hebrew": "לסייע"
   },
   {
     "word": "restore",
@@ -6432,28 +6459,82 @@
     "l1Hebrew": "מתבגר"
   },
   {
-    "lemma": "admire",
-    "level": 4,
-    "chillSentence": "I really admire her dedication to helping local animal shelters.",
-    "sharpSentence": "Researchers often admire elegant mathematical proofs that simplify complex theoretical physics problems.",
-    "l2Rephrase": "Look at with respect and approval.",
-    "synonymDistractors": [
-      "strongly criticize",
-      "ignore completely"
+    "word": "admire",
+    "difficulty": 4,
+    "sentences": [
+      "I admire her courage.",
+      "Visitors admire the view from the hill.",
+      "Children often admire their teachers."
     ],
-    "l1Hebrew": "להעריץ"
+    "plainMeaning": "to respect and like someone or something",
+    "everyday": "look up to",
+    "everydays": [
+      "respect",
+      "enjoy",
+      "look up to"
+    ],
+    "trueMeaningPair": {
+      "correct": "I respect her courage.",
+      "flippedLogic": "I despise her courage."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I respect her courage.",
+        "flippedLogic": "I despise her courage."
+      },
+      {
+        "correct": "Visitors enjoy the view from the hill.",
+        "flippedLogic": "Visitors dislike the view from the hill."
+      },
+      {
+        "correct": "Children often look up to their teachers.",
+        "flippedLogic": "Children often dislike their teachers."
+      }
+    ],
+    "decoys": [
+      "despise",
+      "envy"
+    ],
+    "hebrew": "להעריץ"
   },
   {
-    "lemma": "moderate",
-    "level": 4,
-    "chillSentence": "We walked at a moderate pace to enjoy the scenery.",
-    "sharpSentence": "Climate scientists monitor moderate temperature fluctuations to understand broader long-term environmental patterns.",
-    "l2Rephrase": "Average in amount, intensity, or quality.",
-    "synonymDistractors": [
-      "extremely massive",
-      "totally absent"
+    "word": "moderate",
+    "difficulty": 4,
+    "sentences": [
+      "Enjoy a moderate amount of exercise.",
+      "She takes a moderate approach.",
+      "He holds moderate views on tax."
     ],
-    "l1Hebrew": "ממוצע"
+    "plainMeaning": "not extreme, of medium size or level",
+    "everyday": "medium",
+    "everydays": [
+      "medium",
+      "balanced",
+      "mild"
+    ],
+    "trueMeaningPair": {
+      "correct": "Enjoy a medium amount of exercise.",
+      "flippedLogic": "Avoid all exercise."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Enjoy a medium amount of exercise.",
+        "flippedLogic": "Avoid all exercise."
+      },
+      {
+        "correct": "She takes a balanced approach.",
+        "flippedLogic": "She takes an extreme approach."
+      },
+      {
+        "correct": "He holds mild views on tax.",
+        "flippedLogic": "He holds extreme views on tax."
+      }
+    ],
+    "decoys": [
+      "extreme",
+      "tiny"
+    ],
+    "hebrew": "מתון"
   },
   {
     "lemma": "surgery",
@@ -6504,16 +6585,43 @@
     "l1Hebrew": "מקלחת"
   },
   {
-    "lemma": "illegal",
-    "level": 4,
-    "chillSentence": "Parking in front of this specific fire hydrant is illegal.",
-    "sharpSentence": "Cybersecurity experts work constantly to trace illegal data breaches originating from foreign servers.",
-    "l2Rephrase": "Forbidden by law or rules.",
-    "synonymDistractors": [
-      "socially acceptable",
-      "fully authorized"
+    "word": "illegal",
+    "difficulty": 4,
+    "sentences": [
+      "It is illegal to park here.",
+      "The shop sold illegal goods.",
+      "Driving without a licence is illegal."
     ],
-    "l1Hebrew": "לא חוקי"
+    "plainMeaning": "not allowed by law",
+    "everyday": "against the law",
+    "everydays": [
+      "against the law",
+      "banned",
+      "a crime"
+    ],
+    "trueMeaningPair": {
+      "correct": "It is against the law to park here.",
+      "flippedLogic": "It is allowed to park here."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It is against the law to park here.",
+        "flippedLogic": "It is allowed to park here."
+      },
+      {
+        "correct": "The shop sold banned goods.",
+        "flippedLogic": "The shop sold lawful goods."
+      },
+      {
+        "correct": "Driving without a licence is a crime.",
+        "flippedLogic": "Driving without a licence is fine."
+      }
+    ],
+    "decoys": [
+      "legal",
+      "rare"
+    ],
+    "hebrew": "לא חוקי"
   },
   {
     "lemma": "charity",
@@ -6564,16 +6672,43 @@
     ]
   },
   {
-    "lemma": "adequate",
-    "level": 4,
-    "chillSentence": "We need to ensure there is adequate food for everyone.",
-    "sharpSentence": "The preliminary data provides an adequate foundation for further advanced mathematical modeling.",
-    "l2Rephrase": "Enough or good enough for needs.",
-    "synonymDistractors": [
-      "excessively large",
-      "completely broken"
+    "word": "adequate",
+    "difficulty": 4,
+    "sentences": [
+      "The room was small but adequate.",
+      "We have adequate food for the trip.",
+      "Her pay is barely adequate."
     ],
-    "l1Hebrew": "מספיק"
+    "plainMeaning": "enough in amount or quality",
+    "everyday": "good enough",
+    "everydays": [
+      "good enough",
+      "enough",
+      "enough"
+    ],
+    "trueMeaningPair": {
+      "correct": "The room was small but good enough.",
+      "flippedLogic": "The room was small and unusable."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The room was small but good enough.",
+        "flippedLogic": "The room was small and unusable."
+      },
+      {
+        "correct": "We have enough food for the trip.",
+        "flippedLogic": "We have no food for the trip."
+      },
+      {
+        "correct": "Her pay is barely enough.",
+        "flippedLogic": "Her pay is huge."
+      }
+    ],
+    "decoys": [
+      "poor",
+      "excellent"
+    ],
+    "hebrew": "מספק"
   },
   {
     "lemma": "consultant",
@@ -6624,28 +6759,82 @@
     "l1Hebrew": "חזותי"
   },
   {
-    "lemma": "stupid",
-    "level": 4,
-    "chillSentence": "It was a stupid mistake to leave the keys inside.",
-    "sharpSentence": "Algorithmic bias can sometimes yield seemingly stupid classification errors in complex datasets.",
-    "l2Rephrase": "Lacking intelligence or common sense.",
-    "synonymDistractors": [
-      "brilliantly clever",
-      "deeply emotional"
+    "word": "stupid",
+    "difficulty": 4,
+    "sentences": [
+      "That was a stupid mistake.",
+      "I felt stupid afterwards.",
+      "Don't ask stupid questions."
     ],
-    "l1Hebrew": "טיפש"
+    "plainMeaning": "showing a lack of good sense",
+    "everyday": "silly",
+    "everydays": [
+      "silly",
+      "foolish",
+      "foolish"
+    ],
+    "trueMeaningPair": {
+      "correct": "That was a silly mistake.",
+      "flippedLogic": "That was a clever move."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "That was a silly mistake.",
+        "flippedLogic": "That was a clever move."
+      },
+      {
+        "correct": "I felt foolish afterwards.",
+        "flippedLogic": "I felt proud afterwards."
+      },
+      {
+        "correct": "Don't ask foolish questions.",
+        "flippedLogic": "Don't ask clever questions."
+      }
+    ],
+    "decoys": [
+      "clever",
+      "kind"
+    ],
+    "hebrew": "טיפש"
   },
   {
-    "lemma": "keen",
-    "level": 4,
-    "chillSentence": "She is very keen on learning how to play guitar.",
-    "sharpSentence": "Predatory mammals possess a keen olfactory sense for detecting distant prey movements.",
-    "l2Rephrase": "Eager or having sharp perception.",
-    "synonymDistractors": [
-      "bluntly indifferent",
-      "extremely lazy"
+    "word": "keen",
+    "difficulty": 4,
+    "sentences": [
+      "He is keen to learn.",
+      "She has a keen interest in birds.",
+      "They were keen to start."
     ],
-    "l1Hebrew": "להוט"
+    "plainMeaning": "very interested or enthusiastic",
+    "everyday": "eager",
+    "everydays": [
+      "eager",
+      "strong",
+      "eager"
+    ],
+    "trueMeaningPair": {
+      "correct": "He is eager to learn.",
+      "flippedLogic": "He is unwilling to learn."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He is eager to learn.",
+        "flippedLogic": "He is unwilling to learn."
+      },
+      {
+        "correct": "She has a strong interest in birds.",
+        "flippedLogic": "She has no interest in birds."
+      },
+      {
+        "correct": "They were eager to start.",
+        "flippedLogic": "They were afraid to start."
+      }
+    ],
+    "decoys": [
+      "bored",
+      "afraid"
+    ],
+    "hebrew": "להוט"
   },
   {
     "lemma": "ethnic",
@@ -6732,16 +6921,43 @@
     "l1Hebrew": "מִנְהָג"
   },
   {
-    "lemma": "adapt",
-    "level": 4,
-    "chillSentence": "Animals must learn to adapt when their environment changes fast.",
-    "sharpSentence": "Species must rapidly adapt to shifting climate patterns in order to survive natural selection pressures.",
-    "l2Rephrase": "to adjust to new conditions",
-    "synonymDistractors": [
-      "to remain static",
-      "to break down"
+    "word": "adapt",
+    "difficulty": 4,
+    "sentences": [
+      "Animals must adapt to the cold.",
+      "It took her a month to adapt to the city.",
+      "Firms that cannot adapt will fail."
     ],
-    "l1Hebrew": "לְהִתְעַרְתֵּק"
+    "plainMeaning": "to change so you fit a new situation",
+    "everyday": "adjust",
+    "everydays": [
+      "adjust",
+      "get used",
+      "change"
+    ],
+    "trueMeaningPair": {
+      "correct": "Animals must adjust to the cold.",
+      "flippedLogic": "Animals must refuse to change in the cold."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Animals must adjust to the cold.",
+        "flippedLogic": "Animals must refuse to change in the cold."
+      },
+      {
+        "correct": "It took her a month to get used to the city.",
+        "flippedLogic": "It took her a month to hate the city."
+      },
+      {
+        "correct": "Firms that cannot change will fail.",
+        "flippedLogic": "Firms that never change will thrive."
+      }
+    ],
+    "decoys": [
+      "refuse",
+      "copy"
+    ],
+    "hebrew": "להסתגל"
   },
   {
     "lemma": "sand",
@@ -6793,17 +7009,43 @@
     "l1Hebrew": "קֶסֶם"
   },
   {
-    "lemma": "react",
-    "level": 4,
-    "style": "neutral",
-    "chillSentence": "Try not to overreact when you hear the surprising news.",
-    "sharpSentence": "Sodium and chlorine atoms rapidly react to form stable table salt.",
-    "l2Rephrase": "act in response to something",
-    "synonymDistractors": [
-      "remain silent",
-      "plan ahead"
+    "word": "react",
+    "difficulty": 4,
+    "sentences": [
+      "How did he react to the news?",
+      "Acid can react with metal.",
+      "Players must react quickly."
     ],
-    "l1Hebrew": "הֵגִיב"
+    "plainMeaning": "to act or feel in answer to something",
+    "everyday": "respond",
+    "everydays": [
+      "respond",
+      "combine",
+      "respond"
+    ],
+    "trueMeaningPair": {
+      "correct": "How did he respond to the news?",
+      "flippedLogic": "How did he ignore the news?"
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "How did he respond to the news?",
+        "flippedLogic": "How did he ignore the news?"
+      },
+      {
+        "correct": "Acid can combine with metal.",
+        "flippedLogic": "Acid can stay apart from metal."
+      },
+      {
+        "correct": "Players must respond quickly.",
+        "flippedLogic": "Players must wait slowly."
+      }
+    ],
+    "decoys": [
+      "ignore",
+      "start"
+    ],
+    "hebrew": "להגיב"
   },
   {
     "lemma": "lecture",
@@ -6845,17 +7087,43 @@
     "l1Hebrew": "תְּרֹכֶת"
   },
   {
-    "lemma": "rescue",
-    "level": 4,
-    "style": "neutral",
-    "chillSentence": "The brave firefighters managed to rescue the cat from the tree.",
-    "sharpSentence": "Emergency teams deployed advanced sonar technology to rescue trapped miners underground.",
-    "l2Rephrase": "save someone from a dangerous situation",
-    "synonymDistractors": [
-      "leave behind",
-      "ignore completely"
+    "word": "rescue",
+    "difficulty": 4,
+    "sentences": [
+      "Firefighters will rescue the family.",
+      "Divers helped rescue the stranded boat.",
+      "Dogs can rescue people from snow."
     ],
-    "l1Hebrew": "הַצָּלָה"
+    "plainMeaning": "to save someone from danger",
+    "everyday": "save",
+    "everydays": [
+      "save",
+      "save",
+      "save"
+    ],
+    "trueMeaningPair": {
+      "correct": "Firefighters will save the family.",
+      "flippedLogic": "Firefighters will abandon the family."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Firefighters will save the family.",
+        "flippedLogic": "Firefighters will abandon the family."
+      },
+      {
+        "correct": "Divers helped save the stranded boat.",
+        "flippedLogic": "Divers helped sink the stranded boat."
+      },
+      {
+        "correct": "Dogs can save people from snow.",
+        "flippedLogic": "Dogs can bury people in snow."
+      }
+    ],
+    "decoys": [
+      "abandon",
+      "trap"
+    ],
+    "hebrew": "להציל"
   },
   {
     "lemma": "mess",
@@ -6946,40 +7214,121 @@
     "l1Hebrew": "שמנת"
   },
   {
-    "lemma": "rapid",
-    "level": 4,
-    "chillSentence": "We noticed a rapid change in the afternoon weather pattern.",
-    "sharpSentence": "Microorganisms exhibit rapid cellular division under optimal nutritional and thermal laboratory conditions.",
-    "l2Rephrase": "Happening in a very short time",
-    "synonymDistractors": [
-      "Quiet and steady",
-      "Heavy and slow"
+    "word": "rapid",
+    "difficulty": 4,
+    "sentences": [
+      "The city saw rapid growth.",
+      "She made rapid progress in class.",
+      "A rapid change in weather surprised us."
     ],
-    "l1Hebrew": "מהיר"
+    "plainMeaning": "happening very quickly",
+    "everyday": "very fast",
+    "everydays": [
+      "very fast",
+      "quick",
+      "sudden"
+    ],
+    "trueMeaningPair": {
+      "correct": "The city saw very fast growth.",
+      "flippedLogic": "The city saw slow growth."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The city saw very fast growth.",
+        "flippedLogic": "The city saw slow growth."
+      },
+      {
+        "correct": "She made quick progress in class.",
+        "flippedLogic": "She made little progress in class."
+      },
+      {
+        "correct": "A sudden change in weather surprised us.",
+        "flippedLogic": "A gradual change in weather surprised us."
+      }
+    ],
+    "decoys": [
+      "gradual",
+      "slow"
+    ],
+    "hebrew": "מהיר"
   },
   {
-    "lemma": "cancel",
-    "level": 4,
-    "chillSentence": "They had to cancel the outdoor picnic due to rain.",
-    "sharpSentence": "Mathematical functions can sometimes cancel each other out when added together.",
-    "l2Rephrase": "Decide that something will not happen",
-    "synonymDistractors": [
-      "Approve officially",
-      "Multiply numbers"
+    "word": "cancel",
+    "difficulty": 4,
+    "sentences": [
+      "They had to cancel the match.",
+      "I want to cancel my order.",
+      "Airlines may cancel flights in a storm."
     ],
-    "l1Hebrew": "לבטל"
+    "plainMeaning": "to decide that something planned will not happen",
+    "everyday": "call off",
+    "everydays": [
+      "call off",
+      "call off",
+      "scrap"
+    ],
+    "trueMeaningPair": {
+      "correct": "They had to call off the match.",
+      "flippedLogic": "They had to hold the match."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They had to call off the match.",
+        "flippedLogic": "They had to hold the match."
+      },
+      {
+        "correct": "I want to call off my order.",
+        "flippedLogic": "I want to confirm my order."
+      },
+      {
+        "correct": "Airlines may scrap flights in a storm.",
+        "flippedLogic": "Airlines may add flights in a storm."
+      }
+    ],
+    "decoys": [
+      "confirm",
+      "delay"
+    ],
+    "hebrew": "לבטל"
   },
   {
-    "lemma": "regret",
-    "level": 4,
-    "chillSentence": "I really regret missing my best friend's birthday party last night.",
-    "sharpSentence": "Subjects often express cognitive regret when suboptimal decision-making paths yield poor experimental results.",
-    "l2Rephrase": "Feeling sorry about something you did",
-    "synonymDistractors": [
-      "Deep physical fatigue",
-      "Joyful anticipation"
+    "word": "regret",
+    "difficulty": 4,
+    "sentences": [
+      "You will regret this decision.",
+      "I do not regret my choice.",
+      "He began to regret his words."
     ],
-    "l1Hebrew": "חרטה"
+    "plainMeaning": "to feel sorry about something you did",
+    "everyday": "be sorry about",
+    "everydays": [
+      "be sorry about",
+      "feel bad about",
+      "feel bad about"
+    ],
+    "trueMeaningPair": {
+      "correct": "You will be sorry about this decision.",
+      "flippedLogic": "You will celebrate this decision."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "You will be sorry about this decision.",
+        "flippedLogic": "You will celebrate this decision."
+      },
+      {
+        "correct": "I do not feel bad about my choice.",
+        "flippedLogic": "I am proud of my choice."
+      },
+      {
+        "correct": "He began to feel bad about his words.",
+        "flippedLogic": "He began to praise his words."
+      }
+    ],
+    "decoys": [
+      "enjoy",
+      "forget"
+    ],
+    "hebrew": "לצער / להתחרט"
   },
   {
     "word": "dismiss",
@@ -7052,16 +7401,43 @@
     "l1Hebrew": "יריב"
   },
   {
-    "lemma": "resist",
-    "level": 4,
-    "chillSentence": "Try not to resist the urge to buy fresh donuts.",
-    "sharpSentence": "Certain metallic alloys can resist extreme thermal stress during atmospheric re-entry.",
-    "l2Rephrase": "to fight against or withstand something",
-    "synonymDistractors": [
-      "to accept completely",
-      "to surrender quickly"
+    "word": "resist",
+    "difficulty": 4,
+    "sentences": [
+      "I could not resist the cake.",
+      "The villagers tried to resist the army.",
+      "Some bacteria resist common drugs."
     ],
-    "l1Hebrew": "להתנגד"
+    "plainMeaning": "to refuse to accept or give in to something",
+    "everyday": "hold out against",
+    "everydays": [
+      "say no to",
+      "fight off",
+      "survive"
+    ],
+    "trueMeaningPair": {
+      "correct": "I could not say no to the cake.",
+      "flippedLogic": "I could not stop eating the cake."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I could not say no to the cake.",
+        "flippedLogic": "I could not stop eating the cake."
+      },
+      {
+        "correct": "The villagers tried to fight off the army.",
+        "flippedLogic": "The villagers tried to join the army."
+      },
+      {
+        "correct": "Some bacteria survive common drugs.",
+        "flippedLogic": "Some bacteria die from common drugs."
+      }
+    ],
+    "decoys": [
+      "accept",
+      "enjoy"
+    ],
+    "hebrew": "להתנגד"
   },
   {
     "lemma": "capability",
@@ -7134,16 +7510,43 @@
     "l1Hebrew": "שבץ / ליטוף"
   },
   {
-    "lemma": "dare",
-    "level": 4,
-    "chillSentence": "I did not dare to look down from the high cliff.",
-    "sharpSentence": "Researchers dare to challenge conventional paradigms regarding early human migration patterns.",
-    "l2Rephrase": "to have the courage to do something",
-    "synonymDistractors": [
-      "to avoid entirely",
-      "to follow blindly"
+    "word": "dare",
+    "difficulty": 4,
+    "sentences": [
+      "Nobody would dare to speak.",
+      "How dare you lie to me!",
+      "I dare you to jump."
     ],
-    "l1Hebrew": "להעז"
+    "plainMeaning": "to be brave enough to do something risky",
+    "everyday": "have the nerve",
+    "everydays": [
+      "have the nerve",
+      "how can you",
+      "challenge"
+    ],
+    "trueMeaningPair": {
+      "correct": "Nobody would have the nerve to speak.",
+      "flippedLogic": "Nobody wanted to be quiet."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Nobody would have the nerve to speak.",
+        "flippedLogic": "Nobody wanted to be quiet."
+      },
+      {
+        "correct": "How how can you you lie to me!",
+        "flippedLogic": "How can you tell me the truth!"
+      },
+      {
+        "correct": "I challenge you to jump.",
+        "flippedLogic": "I forbid you to jump."
+      }
+    ],
+    "decoys": [
+      "fear",
+      "refuse"
+    ],
+    "hebrew": "להעז"
   },
   {
     "lemma": "barrier",
@@ -7182,28 +7585,82 @@
     "l1Hebrew": "גירושין"
   },
   {
-    "lemma": "ruin",
-    "level": 4,
-    "chillSentence": "Bad weather might ruin our weekend camping trip plans.",
-    "sharpSentence": "Acid precipitation can progressively ruin vulnerable limestone structures and historical monuments.",
-    "l2Rephrase": "to damage something so badly it is destroyed",
-    "synonymDistractors": [
-      "to build up",
-      "to improve greatly"
+    "word": "ruin",
+    "difficulty": 4,
+    "sentences": [
+      "Rain can ruin a picnic.",
+      "One mistake could ruin the whole plan.",
+      "The scandal did ruin his career."
     ],
-    "l1Hebrew": "להרוס"
+    "plainMeaning": "to spoil or destroy something completely",
+    "everyday": "wreck",
+    "everydays": [
+      "spoil",
+      "wreck",
+      "wreck"
+    ],
+    "trueMeaningPair": {
+      "correct": "Rain can spoil a picnic.",
+      "flippedLogic": "Rain can improve a picnic."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Rain can spoil a picnic.",
+        "flippedLogic": "Rain can improve a picnic."
+      },
+      {
+        "correct": "One mistake could wreck the whole plan.",
+        "flippedLogic": "One mistake could save the whole plan."
+      },
+      {
+        "correct": "The scandal did wreck his career.",
+        "flippedLogic": "The scandal did boost his career."
+      }
+    ],
+    "decoys": [
+      "repair",
+      "improve"
+    ],
+    "hebrew": "לחבל"
   },
   {
-    "lemma": "bury",
-    "level": 4,
-    "chillSentence": "They had to bury their old pet cat yesterday.",
-    "sharpSentence": "Archaeologists managed to bury the recovered artifacts deep inside the protective climate chamber.",
-    "l2Rephrase": "to place a dead body underground",
-    "synonymDistractors": [
-      "to burn trash completely",
-      "to hide money secretly"
+    "word": "bury",
+    "difficulty": 4,
+    "sentences": [
+      "Dogs often bury bones in the garden.",
+      "They will bury the old pipes.",
+      "Pirates used to bury treasure."
     ],
-    "l1Hebrew": "לקבור"
+    "plainMeaning": "to put something in the ground and cover it",
+    "everyday": "cover up",
+    "everydays": [
+      "hide",
+      "cover over",
+      "hide"
+    ],
+    "trueMeaningPair": {
+      "correct": "Dogs often hide bones in the garden.",
+      "flippedLogic": "Dogs often dig up bones in the garden."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Dogs often hide bones in the garden.",
+        "flippedLogic": "Dogs often dig up bones in the garden."
+      },
+      {
+        "correct": "They will cover over the old pipes.",
+        "flippedLogic": "They will dig up the old pipes."
+      },
+      {
+        "correct": "Pirates used to hide treasure.",
+        "flippedLogic": "Pirates used to spend treasure."
+      }
+    ],
+    "decoys": [
+      "dig up",
+      "find"
+    ],
+    "hebrew": "לקבור"
   },
   {
     "lemma": "counsel",

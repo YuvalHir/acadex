@@ -1,0 +1,580 @@
+[
+ {
+  "word": "assist",
+  "sentences": [
+   "Volunteers will assist the nurses.",
+   "Can I assist you with anything?",
+   "The guide will assist visitors with maps."
+  ],
+  "plainMeaning": "to help someone do something",
+  "everyday": "help",
+  "everydays": [
+   "help",
+   "help",
+   "help"
+  ],
+  "hebrew": "לסייע",
+  "decoys": [
+   "hinder",
+   "teach"
+  ],
+  "pairs": [
+   [
+    "Volunteers will help the nurses.",
+    "Volunteers will hinder the nurses."
+   ],
+   [
+    "Can I help you with anything?",
+    "Can I ignore you for now?"
+   ],
+   [
+    "The guide will help visitors with maps.",
+    "The guide will refuse visitors maps."
+   ]
+  ]
+ },
+ {
+  "word": "adapt",
+  "sentences": [
+   "Animals must adapt to the cold.",
+   "It took her a month to adapt to the city.",
+   "Firms that cannot adapt will fail."
+  ],
+  "plainMeaning": "to change so you fit a new situation",
+  "everyday": "adjust",
+  "everydays": [
+   "adjust",
+   "get used",
+   "change"
+  ],
+  "hebrew": "להסתגל",
+  "decoys": [
+   "refuse",
+   "copy"
+  ],
+  "pairs": [
+   [
+    "Animals must adjust to the cold.",
+    "Animals must refuse to change in the cold."
+   ],
+   [
+    "It took her a month to get used to the city.",
+    "It took her a month to hate the city."
+   ],
+   [
+    "Firms that cannot change will fail.",
+    "Firms that never change will thrive."
+   ]
+  ]
+ },
+ {
+  "word": "react",
+  "sentences": [
+   "How did he react to the news?",
+   "Acid can react with metal.",
+   "Players must react quickly."
+  ],
+  "plainMeaning": "to act or feel in answer to something",
+  "everyday": "respond",
+  "everydays": [
+   "respond",
+   "combine",
+   "respond"
+  ],
+  "hebrew": "להגיב",
+  "decoys": [
+   "ignore",
+   "start"
+  ],
+  "pairs": [
+   [
+    "How did he respond to the news?",
+    "How did he ignore the news?"
+   ],
+   [
+    "Acid can combine with metal.",
+    "Acid can stay apart from metal."
+   ],
+   [
+    "Players must respond quickly.",
+    "Players must wait slowly."
+   ]
+  ]
+ },
+ {
+  "word": "rescue",
+  "sentences": [
+   "Firefighters will rescue the family.",
+   "Divers helped rescue the stranded boat.",
+   "Dogs can rescue people from snow."
+  ],
+  "plainMeaning": "to save someone from danger",
+  "everyday": "save",
+  "everydays": [
+   "save",
+   "save",
+   "save"
+  ],
+  "hebrew": "להציל",
+  "decoys": [
+   "abandon",
+   "trap"
+  ],
+  "pairs": [
+   [
+    "Firefighters will save the family.",
+    "Firefighters will abandon the family."
+   ],
+   [
+    "Divers helped save the stranded boat.",
+    "Divers helped sink the stranded boat."
+   ],
+   [
+    "Dogs can save people from snow.",
+    "Dogs can bury people in snow."
+   ]
+  ]
+ },
+ {
+  "word": "resist",
+  "sentences": [
+   "I could not resist the cake.",
+   "The villagers tried to resist the army.",
+   "Some bacteria resist common drugs."
+  ],
+  "plainMeaning": "to refuse to accept or give in to something",
+  "everyday": "hold out against",
+  "everydays": [
+   "say no to",
+   "fight off",
+   "survive"
+  ],
+  "hebrew": "להתנגד",
+  "decoys": [
+   "accept",
+   "enjoy"
+  ],
+  "pairs": [
+   [
+    "I could not say no to the cake.",
+    "I could not stop eating the cake."
+   ],
+   [
+    "The villagers tried to fight off the army.",
+    "The villagers tried to join the army."
+   ],
+   [
+    "Some bacteria survive common drugs.",
+    "Some bacteria die from common drugs."
+   ]
+  ]
+ },
+ {
+  "word": "admire",
+  "sentences": [
+   "I admire her courage.",
+   "Visitors admire the view from the hill.",
+   "Children often admire their teachers."
+  ],
+  "plainMeaning": "to respect and like someone or something",
+  "everyday": "look up to",
+  "everydays": [
+   "respect",
+   "enjoy",
+   "look up to"
+  ],
+  "hebrew": "להעריץ",
+  "decoys": [
+   "despise",
+   "envy"
+  ],
+  "pairs": [
+   [
+    "I respect her courage.",
+    "I despise her courage."
+   ],
+   [
+    "Visitors enjoy the view from the hill.",
+    "Visitors dislike the view from the hill."
+   ],
+   [
+    "Children often look up to their teachers.",
+    "Children often dislike their teachers."
+   ]
+  ]
+ },
+ {
+  "word": "ruin",
+  "sentences": [
+   "Rain can ruin a picnic.",
+   "One mistake could ruin the whole plan.",
+   "The scandal did ruin his career."
+  ],
+  "plainMeaning": "to spoil or destroy something completely",
+  "everyday": "wreck",
+  "everydays": [
+   "spoil",
+   "wreck",
+   "wreck"
+  ],
+  "hebrew": "לחבל",
+  "decoys": [
+   "repair",
+   "improve"
+  ],
+  "pairs": [
+   [
+    "Rain can spoil a picnic.",
+    "Rain can improve a picnic."
+   ],
+   [
+    "One mistake could wreck the whole plan.",
+    "One mistake could save the whole plan."
+   ],
+   [
+    "The scandal did wreck his career.",
+    "The scandal did boost his career."
+   ]
+  ]
+ },
+ {
+  "word": "bury",
+  "sentences": [
+   "Dogs often bury bones in the garden.",
+   "They will bury the old pipes.",
+   "Pirates used to bury treasure."
+  ],
+  "plainMeaning": "to put something in the ground and cover it",
+  "everyday": "cover up",
+  "everydays": [
+   "hide",
+   "cover over",
+   "hide"
+  ],
+  "hebrew": "לקבור",
+  "decoys": [
+   "dig up",
+   "find"
+  ],
+  "pairs": [
+   [
+    "Dogs often hide bones in the garden.",
+    "Dogs often dig up bones in the garden."
+   ],
+   [
+    "They will cover over the old pipes.",
+    "They will dig up the old pipes."
+   ],
+   [
+    "Pirates used to hide treasure.",
+    "Pirates used to spend treasure."
+   ]
+  ]
+ },
+ {
+  "word": "cancel",
+  "sentences": [
+   "They had to cancel the match.",
+   "I want to cancel my order.",
+   "Airlines may cancel flights in a storm."
+  ],
+  "plainMeaning": "to decide that something planned will not happen",
+  "everyday": "call off",
+  "everydays": [
+   "call off",
+   "call off",
+   "scrap"
+  ],
+  "hebrew": "לבטל",
+  "decoys": [
+   "confirm",
+   "delay"
+  ],
+  "pairs": [
+   [
+    "They had to call off the match.",
+    "They had to hold the match."
+   ],
+   [
+    "I want to call off my order.",
+    "I want to confirm my order."
+   ],
+   [
+    "Airlines may scrap flights in a storm.",
+    "Airlines may add flights in a storm."
+   ]
+  ]
+ },
+ {
+  "word": "regret",
+  "sentences": [
+   "You will regret this decision.",
+   "I do not regret my choice.",
+   "He began to regret his words."
+  ],
+  "plainMeaning": "to feel sorry about something you did",
+  "everyday": "be sorry about",
+  "everydays": [
+   "be sorry about",
+   "feel bad about",
+   "feel bad about"
+  ],
+  "hebrew": "לצער / להתחרט",
+  "decoys": [
+   "enjoy",
+   "forget"
+  ],
+  "pairs": [
+   [
+    "You will be sorry about this decision.",
+    "You will celebrate this decision."
+   ],
+   [
+    "I do not feel bad about my choice.",
+    "I am proud of my choice."
+   ],
+   [
+    "He began to feel bad about his words.",
+    "He began to praise his words."
+   ]
+  ]
+ },
+ {
+  "word": "dare",
+  "sentences": [
+   "Nobody would dare to speak.",
+   "How dare you lie to me!",
+   "I dare you to jump."
+  ],
+  "plainMeaning": "to be brave enough to do something risky",
+  "everyday": "have the nerve",
+  "everydays": [
+   "have the nerve",
+   "how can you",
+   "challenge"
+  ],
+  "hebrew": "להעז",
+  "decoys": [
+   "fear",
+   "refuse"
+  ],
+  "pairs": [
+   [
+    "Nobody would have the nerve to speak.",
+    "Nobody wanted to be quiet."
+   ],
+   [
+    "How how can you you lie to me!",
+    "How can you tell me the truth!"
+   ],
+   [
+    "I challenge you to jump.",
+    "I forbid you to jump."
+   ]
+  ]
+ },
+ {
+  "word": "rapid",
+  "sentences": [
+   "The city saw rapid growth.",
+   "She made rapid progress in class.",
+   "A rapid change in weather surprised us."
+  ],
+  "plainMeaning": "happening very quickly",
+  "everyday": "very fast",
+  "everydays": [
+   "very fast",
+   "quick",
+   "sudden"
+  ],
+  "hebrew": "מהיר",
+  "decoys": [
+   "gradual",
+   "slow"
+  ],
+  "pairs": [
+   [
+    "The city saw very fast growth.",
+    "The city saw slow growth."
+   ],
+   [
+    "She made quick progress in class.",
+    "She made little progress in class."
+   ],
+   [
+    "A sudden change in weather surprised us.",
+    "A gradual change in weather surprised us."
+   ]
+  ]
+ },
+ {
+  "word": "keen",
+  "sentences": [
+   "He is keen to learn.",
+   "She has a keen interest in birds.",
+   "They were keen to start."
+  ],
+  "plainMeaning": "very interested or enthusiastic",
+  "everyday": "eager",
+  "everydays": [
+   "eager",
+   "strong",
+   "eager"
+  ],
+  "hebrew": "להוט",
+  "decoys": [
+   "bored",
+   "afraid"
+  ],
+  "pairs": [
+   [
+    "He is eager to learn.",
+    "He is unwilling to learn."
+   ],
+   [
+    "She has a strong interest in birds.",
+    "She has no interest in birds."
+   ],
+   [
+    "They were eager to start.",
+    "They were afraid to start."
+   ]
+  ]
+ },
+ {
+  "word": "stupid",
+  "sentences": [
+   "That was a stupid mistake.",
+   "I felt stupid afterwards.",
+   "Don't ask stupid questions."
+  ],
+  "plainMeaning": "showing a lack of good sense",
+  "everyday": "silly",
+  "everydays": [
+   "silly",
+   "foolish",
+   "foolish"
+  ],
+  "hebrew": "טיפש",
+  "decoys": [
+   "clever",
+   "kind"
+  ],
+  "pairs": [
+   [
+    "That was a silly mistake.",
+    "That was a clever move."
+   ],
+   [
+    "I felt foolish afterwards.",
+    "I felt proud afterwards."
+   ],
+   [
+    "Don't ask foolish questions.",
+    "Don't ask clever questions."
+   ]
+  ]
+ },
+ {
+  "word": "illegal",
+  "sentences": [
+   "It is illegal to park here.",
+   "The shop sold illegal goods.",
+   "Driving without a licence is illegal."
+  ],
+  "plainMeaning": "not allowed by law",
+  "everyday": "against the law",
+  "everydays": [
+   "against the law",
+   "banned",
+   "a crime"
+  ],
+  "hebrew": "לא חוקי",
+  "decoys": [
+   "legal",
+   "rare"
+  ],
+  "pairs": [
+   [
+    "It is against the law to park here.",
+    "It is allowed to park here."
+   ],
+   [
+    "The shop sold banned goods.",
+    "The shop sold lawful goods."
+   ],
+   [
+    "Driving without a licence is a crime.",
+    "Driving without a licence is fine."
+   ]
+  ]
+ },
+ {
+  "word": "adequate",
+  "sentences": [
+   "The room was small but adequate.",
+   "We have adequate food for the trip.",
+   "Her pay is barely adequate."
+  ],
+  "plainMeaning": "enough in amount or quality",
+  "everyday": "good enough",
+  "everydays": [
+   "good enough",
+   "enough",
+   "enough"
+  ],
+  "hebrew": "מספק",
+  "decoys": [
+   "poor",
+   "excellent"
+  ],
+  "pairs": [
+   [
+    "The room was small but good enough.",
+    "The room was small and unusable."
+   ],
+   [
+    "We have enough food for the trip.",
+    "We have no food for the trip."
+   ],
+   [
+    "Her pay is barely enough.",
+    "Her pay is huge."
+   ]
+  ]
+ },
+ {
+  "word": "moderate",
+  "sentences": [
+   "Enjoy a moderate amount of exercise.",
+   "She takes a moderate approach.",
+   "He holds moderate views on tax."
+  ],
+  "plainMeaning": "not extreme, of medium size or level",
+  "everyday": "medium",
+  "everydays": [
+   "medium",
+   "balanced",
+   "mild"
+  ],
+  "hebrew": "מתון",
+  "decoys": [
+   "extreme",
+   "tiny"
+  ],
+  "pairs": [
+   [
+    "Enjoy a medium amount of exercise.",
+    "Avoid all exercise."
+   ],
+   [
+    "She takes a balanced approach.",
+    "She takes an extreme approach."
+   ],
+   [
+    "He holds mild views on tax.",
+    "He holds extreme views on tax."
+   ]
+  ]
+ }
+]
