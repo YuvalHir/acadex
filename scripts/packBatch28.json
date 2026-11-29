@@ -1,0 +1,376 @@
+[
+ {
+  "word": "pen",
+  "sentences": [
+   "May I borrow your pen?",
+   "He signed with a blue pen.",
+   "The pen ran out of ink."
+  ],
+  "plainMeaning": "a tool with ink for writing",
+  "everyday": "writing tool",
+  "everydays": [
+   "writing tool",
+   "ink writing tool",
+   "writing tool"
+  ],
+  "hebrew": "עט",
+  "decoys": [
+   "sword",
+   "brush"
+  ],
+  "pairs": [
+   [
+    "May I borrow your pen?",
+    "May I borrow your sword?"
+   ],
+   [
+    "He signed with a blue pen.",
+    "He signed with a blue brush."
+   ],
+   [
+    "The pen ran out of ink.",
+    "The brush ran out of ink."
+   ]
+  ]
+ },
+ {
+  "word": "bowl",
+  "sentences": [
+   "She filled the bowl with soup.",
+   "The bowl fell and broke.",
+   "A bowl of fruit sat on the table."
+  ],
+  "plainMeaning": "a round deep dish for food",
+  "everyday": "deep dish",
+  "everydays": [
+   "deep dish",
+   "deep dish",
+   "deep dish"
+  ],
+  "hebrew": "קערה",
+  "decoys": [
+   "plate",
+   "fork"
+  ],
+  "pairs": [
+   [
+    "She filled the bowl with soup.",
+    "She filled the fork with soup."
+   ],
+   [
+    "The bowl fell and broke.",
+    "The fork fell and broke."
+   ],
+   [
+    "A bowl of fruit sat on the table.",
+    "A fork of fruit sat on the table."
+   ]
+  ]
+ },
+ {
+  "word": "mirror",
+  "sentences": [
+   "She checked her hair in the mirror.",
+   "The mirror was cracked.",
+   "A big mirror hangs in the hall."
+  ],
+  "plainMeaning": "a glass surface that shows your reflection",
+  "everyday": "reflecting glass",
+  "everydays": [
+   "reflecting glass",
+   "reflecting glass",
+   "reflecting glass"
+  ],
+  "hebrew": "מראה",
+  "decoys": [
+   "window",
+   "lamp"
+  ],
+  "pairs": [
+   [
+    "She checked her hair in the mirror.",
+    "She checked her hair in the window."
+   ],
+   [
+    "The mirror was cracked.",
+    "The lamp was cracked."
+   ],
+   [
+    "A big mirror hangs in the hall.",
+    "A big lamp hangs in the hall."
+   ]
+  ]
+ },
+ {
+  "word": "roof",
+  "sentences": [
+   "The roof leaked in the rain.",
+   "Workers repaired the roof.",
+   "Snow covered the roof."
+  ],
+  "plainMeaning": "the top covering of a building",
+  "everyday": "top covering of a building",
+  "everydays": [
+   "top covering of the building",
+   "top covering of the house",
+   "top covering of the cabin"
+  ],
+  "hebrew": "גג",
+  "decoys": [
+   "floor",
+   "wall"
+  ],
+  "pairs": [
+   [
+    "The roof leaked in the rain.",
+    "The floor leaked in the rain."
+   ],
+   [
+    "Workers repaired the roof.",
+    "Workers repaired the floor."
+   ],
+   [
+    "Snow covered the roof.",
+    "Snow covered the wall."
+   ]
+  ]
+ },
+ {
+  "word": "knee",
+  "sentences": [
+   "He hurt his knee playing football.",
+   "The knee swelled up.",
+   "She bent her knee and sat down."
+  ],
+  "plainMeaning": "the joint in the middle of the leg",
+  "everyday": "leg joint",
+  "everydays": [
+   "leg joint",
+   "leg joint",
+   "leg joint"
+  ],
+  "hebrew": "ברך",
+  "decoys": [
+   "elbow",
+   "ankle"
+  ],
+  "pairs": [
+   [
+    "He hurt his knee playing football.",
+    "He hurt his elbow playing football."
+   ],
+   [
+    "The knee swelled up.",
+    "The elbow swelled up."
+   ],
+   [
+    "She bent her knee and sat down.",
+    "She bent her elbow and sat down."
+   ]
+  ]
+ },
+ {
+  "word": "nose",
+  "sentences": [
+   "A cold made her nose run.",
+   "The dog sniffed with its nose.",
+   "He broke his nose in a fall."
+  ],
+  "plainMeaning": "the part of the face used for smelling",
+  "everyday": "smelling organ",
+  "everydays": [
+   "smelling organ",
+   "smelling organ",
+   "smelling organ"
+  ],
+  "hebrew": "אף",
+  "decoys": [
+   "ear",
+   "tongue"
+  ],
+  "pairs": [
+   [
+    "A cold made her nose run.",
+    "A cold made her ear run."
+   ],
+   [
+    "The dog sniffed with its nose.",
+    "The dog sniffed with its tongue."
+   ],
+   [
+    "He broke his nose in a fall.",
+    "He broke his ear in a fall."
+   ]
+  ]
+ },
+ {
+  "word": "sugar",
+  "sentences": [
+   "Do you take sugar in your tea?",
+   "Too much sugar is bad for teeth.",
+   "She added sugar to the cake."
+  ],
+  "plainMeaning": "a sweet substance added to food and drink",
+  "everyday": "sweet crystals",
+  "everydays": [
+   "sweet crystals",
+   "sweet crystals",
+   "sweet crystals"
+  ],
+  "hebrew": "סוכר",
+  "decoys": [
+   "salt",
+   "flour"
+  ],
+  "pairs": [
+   [
+    "Do you take sugar in your tea?",
+    "Do you take salt in your tea?"
+   ],
+   [
+    "Too much sugar is bad for teeth.",
+    "Too much salt is bad for teeth."
+   ],
+   [
+    "She added sugar to the cake.",
+    "She added salt to the cake."
+   ]
+  ]
+ },
+ {
+  "word": "bread",
+  "sentences": [
+   "He bought fresh bread this morning.",
+   "She cut the bread into slices.",
+   "They ate bread and soup."
+  ],
+  "plainMeaning": "a food made by baking flour and water",
+  "everyday": "baked dough",
+  "everydays": [
+   "fresh baked dough",
+   "baked dough",
+   "baked dough"
+  ],
+  "hebrew": "לחם",
+  "decoys": [
+   "cheese",
+   "rice"
+  ],
+  "pairs": [
+   [
+    "He bought fresh bread this morning.",
+    "He bought fresh cheese this morning."
+   ],
+   [
+    "She cut the bread into slices.",
+    "She cut the cheese into slices."
+   ],
+   [
+    "They ate bread and soup.",
+    "They ate rice and soup."
+   ]
+  ]
+ },
+ {
+  "word": "chicken",
+  "sentences": [
+   "The chicken laid an egg.",
+   "We had chicken for dinner.",
+   "A chicken ran across the yard."
+  ],
+  "plainMeaning": "a bird kept on farms for its eggs and meat",
+  "everyday": "farm bird",
+  "everydays": [
+   "farm bird",
+   "farm bird meat",
+   "farm bird"
+  ],
+  "hebrew": "עוף",
+  "decoys": [
+   "duck",
+   "fish"
+  ],
+  "pairs": [
+   [
+    "The chicken laid an egg.",
+    "The fish laid an egg."
+   ],
+   [
+    "We had chicken for dinner.",
+    "We had fish for dinner."
+   ],
+   [
+    "A chicken ran across the yard.",
+    "A fish ran across the yard."
+   ]
+  ]
+ },
+ {
+  "word": "tower",
+  "sentences": [
+   "We climbed the tower for the view.",
+   "The tower is two hundred metres high.",
+   "A clock tower stands in the square."
+  ],
+  "plainMeaning": "a tall narrow building or part of a building",
+  "everyday": "tall narrow building",
+  "everydays": [
+   "tall narrow building",
+   "tall narrow building",
+   "tall narrow building"
+  ],
+  "hebrew": "מגדל",
+  "decoys": [
+   "cellar",
+   "tunnel"
+  ],
+  "pairs": [
+   [
+    "We climbed the tower for the view.",
+    "We climbed the cellar for the view."
+   ],
+   [
+    "The tower is two hundred metres high.",
+    "The tunnel is two hundred metres high."
+   ],
+   [
+    "A clock tower stands in the square.",
+    "A clock cellar stands in the square."
+   ]
+  ]
+ },
+ {
+  "word": "wire",
+  "sentences": [
+   "The fence is made of wire.",
+   "He cut the wire with pliers.",
+   "A wire connects the lamp to the socket."
+  ],
+  "plainMeaning": "a thin thread of metal",
+  "everyday": "metal thread",
+  "everydays": [
+   "metal thread",
+   "metal thread",
+   "metal thread"
+  ],
+  "hebrew": "חוט מתכת",
+  "decoys": [
+   "rope",
+   "pipe"
+  ],
+  "pairs": [
+   [
+    "The fence is made of wire.",
+    "The fence is made of rope."
+   ],
+   [
+    "He cut the wire with pliers.",
+    "He cut the rope with pliers."
+   ],
+   [
+    "A wire connects the lamp to the socket.",
+    "A pipe connects the lamp to the socket."
+   ]
+  ]
+ }
+]

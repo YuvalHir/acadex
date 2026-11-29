@@ -584,16 +584,43 @@
     "l1Hebrew": "סיוע"
   },
   {
-    "lemma": "roof",
-    "level": 4,
-    "chillSentence": "A stray cat was walking slowly across our wooden roof.",
-    "sharpSentence": "Architects designed the curved roof to maximize rainwater collection and solar efficiency.",
-    "l2Rephrase": "top outer covering of a building",
-    "synonymDistractors": [
-      "front door",
-      "stone floor"
+    "word": "roof",
+    "difficulty": 4,
+    "sentences": [
+      "The roof leaked in the rain.",
+      "Workers repaired the roof.",
+      "Snow covered the roof."
     ],
-    "l1Hebrew": "גג"
+    "plainMeaning": "the top covering of a building",
+    "everyday": "top covering of a building",
+    "everydays": [
+      "top covering of the building",
+      "top covering of the house",
+      "top covering of the cabin"
+    ],
+    "trueMeaningPair": {
+      "correct": "The roof leaked in the rain.",
+      "flippedLogic": "The floor leaked in the rain."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The roof leaked in the rain.",
+        "flippedLogic": "The floor leaked in the rain."
+      },
+      {
+        "correct": "Workers repaired the roof.",
+        "flippedLogic": "Workers repaired the floor."
+      },
+      {
+        "correct": "Snow covered the roof.",
+        "flippedLogic": "Snow covered the wall."
+      }
+    ],
+    "decoys": [
+      "floor",
+      "wall"
+    ],
+    "hebrew": "גג"
   },
   {
     "lemma": "retirement",
@@ -925,16 +952,43 @@
     "l1Hebrew": "קַמְטוֹר / מִחְרוּר"
   },
   {
-    "lemma": "wire",
-    "level": 4,
-    "chillSentence": "Please plug the lamp into the wall using its wire.",
-    "sharpSentence": "Fiber optic cables have largely replaced copper wire for high-speed data transmission networks.",
-    "l2Rephrase": "thin metal thread for electricity",
-    "synonymDistractors": [
-      "wooden board",
-      "plastic sheet"
+    "word": "wire",
+    "difficulty": 4,
+    "sentences": [
+      "The fence is made of wire.",
+      "He cut the wire with pliers.",
+      "A wire connects the lamp to the socket."
     ],
-    "l1Hebrew": "חוֹט חַשְׁמַל"
+    "plainMeaning": "a thin thread of metal",
+    "everyday": "metal thread",
+    "everydays": [
+      "metal thread",
+      "metal thread",
+      "metal thread"
+    ],
+    "trueMeaningPair": {
+      "correct": "The fence is made of wire.",
+      "flippedLogic": "The fence is made of rope."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The fence is made of wire.",
+        "flippedLogic": "The fence is made of rope."
+      },
+      {
+        "correct": "He cut the wire with pliers.",
+        "flippedLogic": "He cut the rope with pliers."
+      },
+      {
+        "correct": "A wire connects the lamp to the socket.",
+        "flippedLogic": "A pipe connects the lamp to the socket."
+      }
+    ],
+    "decoys": [
+      "rope",
+      "pipe"
+    ],
+    "hebrew": "חוט מתכת"
   },
   {
     "word": "unlikely",
@@ -2667,16 +2721,43 @@
     "hebrew": "משאית"
   },
   {
-    "lemma": "nose",
-    "level": 4,
-    "chillSentence": "She wiped her cold nose with a soft paper tissue.",
-    "sharpSentence": "The chemical sensor mimics a biological nose to detect volatile organic compounds.",
-    "l2Rephrase": "facial organ used for breathing and smelling",
-    "synonymDistractors": [
-      "human finger",
-      "mouth part"
+    "word": "nose",
+    "difficulty": 4,
+    "sentences": [
+      "A cold made her nose run.",
+      "The dog sniffed with its nose.",
+      "He broke his nose in a fall."
     ],
-    "l1Hebrew": "אַף"
+    "plainMeaning": "the part of the face used for smelling",
+    "everyday": "smelling organ",
+    "everydays": [
+      "smelling organ",
+      "smelling organ",
+      "smelling organ"
+    ],
+    "trueMeaningPair": {
+      "correct": "A cold made her nose run.",
+      "flippedLogic": "A cold made her ear run."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A cold made her nose run.",
+        "flippedLogic": "A cold made her ear run."
+      },
+      {
+        "correct": "The dog sniffed with its nose.",
+        "flippedLogic": "The dog sniffed with its tongue."
+      },
+      {
+        "correct": "He broke his nose in a fall.",
+        "flippedLogic": "He broke his ear in a fall."
+      }
+    ],
+    "decoys": [
+      "ear",
+      "tongue"
+    ],
+    "hebrew": "אף"
   },
   {
     "lemma": "beside",
@@ -4691,16 +4772,43 @@
     "l1Hebrew": "מצב"
   },
   {
-    "lemma": "mirror",
-    "level": 4,
-    "chillSentence": "She checked her hair in the hallway mirror before leaving.",
-    "sharpSentence": "These economic indicators often mirror broader trends within the global financial markets.",
-    "l2Rephrase": "To reflect or represent something accurately.",
-    "synonymDistractors": [
-      "to break",
-      "to hide"
+    "word": "mirror",
+    "difficulty": 4,
+    "sentences": [
+      "She checked her hair in the mirror.",
+      "The mirror was cracked.",
+      "A big mirror hangs in the hall."
     ],
-    "l1Hebrew": "מראה / משקף"
+    "plainMeaning": "a glass surface that shows your reflection",
+    "everyday": "reflecting glass",
+    "everydays": [
+      "reflecting glass",
+      "reflecting glass",
+      "reflecting glass"
+    ],
+    "trueMeaningPair": {
+      "correct": "She checked her hair in the mirror.",
+      "flippedLogic": "She checked her hair in the window."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She checked her hair in the mirror.",
+        "flippedLogic": "She checked her hair in the window."
+      },
+      {
+        "correct": "The mirror was cracked.",
+        "flippedLogic": "The lamp was cracked."
+      },
+      {
+        "correct": "A big mirror hangs in the hall.",
+        "flippedLogic": "A big lamp hangs in the hall."
+      }
+    ],
+    "decoys": [
+      "window",
+      "lamp"
+    ],
+    "hebrew": "מראה"
   },
   {
     "word": "awful",
@@ -5116,16 +5224,43 @@
     "l1Hebrew": "עקומה / סיבוב"
   },
   {
-    "lemma": "knee",
-    "level": 4,
-    "chillSentence": "He fell down while running and scraped his left knee badly.",
-    "sharpSentence": "The human knee joint is a complex structure involving cartilage, ligaments, and synovial fluid.",
-    "l2Rephrase": "joint between thigh and lower leg",
-    "synonymDistractors": [
-      "elbow joint",
-      "ankle bone"
+    "word": "knee",
+    "difficulty": 4,
+    "sentences": [
+      "He hurt his knee playing football.",
+      "The knee swelled up.",
+      "She bent her knee and sat down."
     ],
-    "l1Hebrew": "ברך"
+    "plainMeaning": "the joint in the middle of the leg",
+    "everyday": "leg joint",
+    "everydays": [
+      "leg joint",
+      "leg joint",
+      "leg joint"
+    ],
+    "trueMeaningPair": {
+      "correct": "He hurt his knee playing football.",
+      "flippedLogic": "He hurt his elbow playing football."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He hurt his knee playing football.",
+        "flippedLogic": "He hurt his elbow playing football."
+      },
+      {
+        "correct": "The knee swelled up.",
+        "flippedLogic": "The elbow swelled up."
+      },
+      {
+        "correct": "She bent her knee and sat down.",
+        "flippedLogic": "She bent her elbow and sat down."
+      }
+    ],
+    "decoys": [
+      "elbow",
+      "ankle"
+    ],
+    "hebrew": "ברך"
   },
   {
     "word": "overcome",
@@ -5338,17 +5473,43 @@
     "l1Hebrew": "עצמאות"
   },
   {
-    "lemma": "sugar",
-    "level": 4,
-    "levelInteger": 4,
-    "chillSentence": "Please add one spoon of sugar to my hot coffee.",
-    "sharpSentence": "Excessive sugar consumption can severely impact metabolic health and overall physical well-being.",
-    "l2Rephrase": "sweet substance used in food",
-    "synonymDistractors": [
-      "bitter herb",
-      "salty crystal"
+    "word": "sugar",
+    "difficulty": 4,
+    "sentences": [
+      "Do you take sugar in your tea?",
+      "Too much sugar is bad for teeth.",
+      "She added sugar to the cake."
     ],
-    "l1Hebrew": "סוכר"
+    "plainMeaning": "a sweet substance added to food and drink",
+    "everyday": "sweet crystals",
+    "everydays": [
+      "sweet crystals",
+      "sweet crystals",
+      "sweet crystals"
+    ],
+    "trueMeaningPair": {
+      "correct": "Do you take sugar in your tea?",
+      "flippedLogic": "Do you take salt in your tea?"
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Do you take sugar in your tea?",
+        "flippedLogic": "Do you take salt in your tea?"
+      },
+      {
+        "correct": "Too much sugar is bad for teeth.",
+        "flippedLogic": "Too much salt is bad for teeth."
+      },
+      {
+        "correct": "She added sugar to the cake.",
+        "flippedLogic": "She added salt to the cake."
+      }
+    ],
+    "decoys": [
+      "salt",
+      "flour"
+    ],
+    "hebrew": "סוכר"
   },
   {
     "word": "inner",
@@ -5984,16 +6145,43 @@
     "l1Hebrew": "חַבְרוּת"
   },
   {
-    "lemma": "bread",
-    "level": 4,
-    "chillSentence": "I bought fresh warm bread from the local corner bakery.",
-    "sharpSentence": "Whole grain bread supplies essential dietary fiber and complex carbohydrates for human nutrition.",
-    "l2Rephrase": "baked food made from flour",
-    "synonymDistractors": [
-      "fresh milk",
-      "raw meat"
+    "word": "bread",
+    "difficulty": 4,
+    "sentences": [
+      "He bought fresh bread this morning.",
+      "She cut the bread into slices.",
+      "They ate bread and soup."
     ],
-    "l1Hebrew": "לֶחֶם"
+    "plainMeaning": "a food made by baking flour and water",
+    "everyday": "baked dough",
+    "everydays": [
+      "fresh baked dough",
+      "baked dough",
+      "baked dough"
+    ],
+    "trueMeaningPair": {
+      "correct": "He bought fresh bread this morning.",
+      "flippedLogic": "He bought fresh cheese this morning."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He bought fresh bread this morning.",
+        "flippedLogic": "He bought fresh cheese this morning."
+      },
+      {
+        "correct": "She cut the bread into slices.",
+        "flippedLogic": "She cut the cheese into slices."
+      },
+      {
+        "correct": "They ate bread and soup.",
+        "flippedLogic": "They ate rice and soup."
+      }
+    ],
+    "decoys": [
+      "cheese",
+      "rice"
+    ],
+    "hebrew": "לחם"
   },
   {
     "word": "blind",
@@ -6700,16 +6888,43 @@
     "hebrew": "בעל מניות"
   },
   {
-    "lemma": "bowl",
-    "level": 4,
-    "chillSentence": "He ate a large bowl of hot vegetable soup.",
-    "sharpSentence": "The radar dish features a concave bowl shape to collect signals efficiently.",
-    "l2Rephrase": "round, deep dish for food",
-    "synonymDistractors": [
-      "flat plate",
-      "drinking cup"
+    "word": "bowl",
+    "difficulty": 4,
+    "sentences": [
+      "She filled the bowl with soup.",
+      "The bowl fell and broke.",
+      "A bowl of fruit sat on the table."
     ],
-    "l1Hebrew": "קערה"
+    "plainMeaning": "a round deep dish for food",
+    "everyday": "deep dish",
+    "everydays": [
+      "deep dish",
+      "deep dish",
+      "deep dish"
+    ],
+    "trueMeaningPair": {
+      "correct": "She filled the bowl with soup.",
+      "flippedLogic": "She filled the fork with soup."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She filled the bowl with soup.",
+        "flippedLogic": "She filled the fork with soup."
+      },
+      {
+        "correct": "The bowl fell and broke.",
+        "flippedLogic": "The fork fell and broke."
+      },
+      {
+        "correct": "A bowl of fruit sat on the table.",
+        "flippedLogic": "A fork of fruit sat on the table."
+      }
+    ],
+    "decoys": [
+      "plate",
+      "fork"
+    ],
+    "hebrew": "קערה"
   },
   {
     "lemma": "discovery",
@@ -7291,16 +7506,43 @@
     "l1Hebrew": "מחוספס / קשה"
   },
   {
-    "lemma": "pen",
-    "level": 4,
-    "chillSentence": "Do you happen to have a blue pen I could borrow?",
-    "sharpSentence": "Researchers used a specialized optical pen to record digital signatures on the tablet.",
-    "l2Rephrase": "Instrument for writing with ink.",
-    "synonymDistractors": [
-      "Heavy hammer",
-      "Glass bottle"
+    "word": "pen",
+    "difficulty": 4,
+    "sentences": [
+      "May I borrow your pen?",
+      "He signed with a blue pen.",
+      "The pen ran out of ink."
     ],
-    "l1Hebrew": "עט"
+    "plainMeaning": "a tool with ink for writing",
+    "everyday": "writing tool",
+    "everydays": [
+      "writing tool",
+      "ink writing tool",
+      "writing tool"
+    ],
+    "trueMeaningPair": {
+      "correct": "May I borrow your pen?",
+      "flippedLogic": "May I borrow your sword?"
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "May I borrow your pen?",
+        "flippedLogic": "May I borrow your sword?"
+      },
+      {
+        "correct": "He signed with a blue pen.",
+        "flippedLogic": "He signed with a blue brush."
+      },
+      {
+        "correct": "The pen ran out of ink.",
+        "flippedLogic": "The brush ran out of ink."
+      }
+    ],
+    "decoys": [
+      "sword",
+      "brush"
+    ],
+    "hebrew": "עט"
   },
   {
     "lemma": "recovery",
@@ -7366,16 +7608,43 @@
     "l1Hebrew": "צינור"
   },
   {
-    "lemma": "tower",
-    "level": 4,
-    "chillSentence": "We could see the old clock tower from our hotel window.",
-    "sharpSentence": "The cellular transmission tower extends high above the urban landscape to maximize signal coverage.",
-    "l2Rephrase": "A tall narrow building or structure.",
-    "synonymDistractors": [
-      "Low basement",
-      "Flat plain"
+    "word": "tower",
+    "difficulty": 4,
+    "sentences": [
+      "We climbed the tower for the view.",
+      "The tower is two hundred metres high.",
+      "A clock tower stands in the square."
     ],
-    "l1Hebrew": "מגדל"
+    "plainMeaning": "a tall narrow building or part of a building",
+    "everyday": "tall narrow building",
+    "everydays": [
+      "tall narrow building",
+      "tall narrow building",
+      "tall narrow building"
+    ],
+    "trueMeaningPair": {
+      "correct": "We climbed the tower for the view.",
+      "flippedLogic": "We climbed the cellar for the view."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We climbed the tower for the view.",
+        "flippedLogic": "We climbed the cellar for the view."
+      },
+      {
+        "correct": "The tower is two hundred metres high.",
+        "flippedLogic": "The tunnel is two hundred metres high."
+      },
+      {
+        "correct": "A clock tower stands in the square.",
+        "flippedLogic": "A clock cellar stands in the square."
+      }
+    ],
+    "decoys": [
+      "cellar",
+      "tunnel"
+    ],
+    "hebrew": "מגדל"
   },
   {
     "word": "characterize",
@@ -7747,16 +8016,43 @@
     "l1Hebrew": "זווית"
   },
   {
-    "lemma": "chicken",
-    "level": 4,
-    "chillSentence": "We decided to grill some chicken for dinner tonight.",
-    "sharpSentence": "The domestic chicken serves as a primary model organism in avian embryology.",
-    "l2Rephrase": "a common domesticated farm bird",
-    "synonymDistractors": [
-      "a wild mammal",
-      "reptilian species"
+    "word": "chicken",
+    "difficulty": 4,
+    "sentences": [
+      "The chicken laid an egg.",
+      "We had chicken for dinner.",
+      "A chicken ran across the yard."
     ],
-    "l1Hebrew": "עוף"
+    "plainMeaning": "a bird kept on farms for its eggs and meat",
+    "everyday": "farm bird",
+    "everydays": [
+      "farm bird",
+      "farm bird meat",
+      "farm bird"
+    ],
+    "trueMeaningPair": {
+      "correct": "The chicken laid an egg.",
+      "flippedLogic": "The fish laid an egg."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The chicken laid an egg.",
+        "flippedLogic": "The fish laid an egg."
+      },
+      {
+        "correct": "We had chicken for dinner.",
+        "flippedLogic": "We had fish for dinner."
+      },
+      {
+        "correct": "A chicken ran across the yard.",
+        "flippedLogic": "A fish ran across the yard."
+      }
+    ],
+    "decoys": [
+      "duck",
+      "fish"
+    ],
+    "hebrew": "עוף"
   },
   {
     "lemma": "anxiety",
