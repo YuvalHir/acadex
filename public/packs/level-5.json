@@ -849,16 +849,43 @@
     "l1Hebrew": "חקלאות"
   },
   {
-    "lemma": "airplane",
-    "level": 5,
-    "chillSentence": "We watched the airplane fly high across the blue sky.",
-    "sharpSentence": "Modern commercial airplane designs incorporate advanced aerodynamics to optimize fuel efficiency during long flights.",
-    "l2Rephrase": "A powered flying vehicle with wings",
-    "synonymDistractors": [
-      "a fast train",
-      "a floating boat"
+    "word": "airplane",
+    "difficulty": 5,
+    "sentences": [
+      "The airplane landed at noon.",
+      "We watched the airplane take off.",
+      "The airplane flew over the mountains."
     ],
-    "l1Hebrew": "מטוס"
+    "plainMeaning": "a flying machine with wings and engines",
+    "everyday": "flying machine with wings",
+    "everydays": [
+      "flying machine with wings",
+      "flying machine with wings",
+      "flying machine with wings"
+    ],
+    "trueMeaningPair": {
+      "correct": "The flying machine with wings landed at noon.",
+      "flippedLogic": "The train landed at noon."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The flying machine with wings landed at noon.",
+        "flippedLogic": "The train landed at noon."
+      },
+      {
+        "correct": "We watched the flying machine with wings take off.",
+        "flippedLogic": "We watched the train take off."
+      },
+      {
+        "correct": "The flying machine with wings flew over the mountains.",
+        "flippedLogic": "The boat flew over the mountains."
+      }
+    ],
+    "decoys": [
+      "train",
+      "boat"
+    ],
+    "hebrew": "מטוס"
   },
   {
     "lemma": "algebra",
@@ -1104,28 +1131,82 @@
     "l1Hebrew": "נספח"
   },
   {
-    "lemma": "applause",
-    "level": 5,
-    "chillSentence": "The loud applause filled the room after the great show.",
-    "sharpSentence": "Prolonged applause erupted across the auditorium as the keynote speaker finished the presentation.",
-    "l2Rephrase": "approval expressed by clapping hands",
-    "synonymDistractors": [
-      "angry shouting",
-      "silence response"
+    "word": "applause",
+    "difficulty": 5,
+    "sentences": [
+      "The singer received loud applause.",
+      "The room burst into applause.",
+      "The applause lasted for a minute."
     ],
-    "l1Hebrew": "מחיאות כפיים"
+    "plainMeaning": "the sound of people clapping to show they enjoyed something",
+    "everyday": "sound of clapping hands",
+    "everydays": [
+      "clapping",
+      "clapping",
+      "sound of clapping hands"
+    ],
+    "trueMeaningPair": {
+      "correct": "The singer received loud clapping.",
+      "flippedLogic": "The singer received loud silence."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The singer received loud clapping.",
+        "flippedLogic": "The singer received loud silence."
+      },
+      {
+        "correct": "The room burst into clapping.",
+        "flippedLogic": "The room burst into silence."
+      },
+      {
+        "correct": "The sound of clapping hands lasted for a minute.",
+        "flippedLogic": "The silence lasted for a minute."
+      }
+    ],
+    "decoys": [
+      "silence",
+      "shouting"
+    ],
+    "hebrew": "מחיאות כפיים"
   },
   {
-    "lemma": "apple",
-    "level": 5,
-    "chillSentence": "I ate a crisp green apple for my afternoon snack today.",
-    "sharpSentence": "Cellular respiration in a fresh apple involves breaking down glucose to release stored chemical energy.",
-    "l2Rephrase": "A round crisp edible fruit",
-    "synonymDistractors": [
-      "tropical citrus",
-      "root vegetable"
+    "word": "apple",
+    "difficulty": 5,
+    "sentences": [
+      "She ate the apple for lunch.",
+      "The apple fell from the tree.",
+      "He cut the apple in half."
     ],
-    "l1Hebrew": "תַּפּוּחַ"
+    "plainMeaning": "a round fruit that is red, green or yellow",
+    "everyday": "round red or green fruit",
+    "everydays": [
+      "round red or green fruit",
+      "round red or green fruit",
+      "round red or green fruit"
+    ],
+    "trueMeaningPair": {
+      "correct": "She ate the round red or green fruit for lunch.",
+      "flippedLogic": "She ate the potato for lunch."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She ate the round red or green fruit for lunch.",
+        "flippedLogic": "She ate the potato for lunch."
+      },
+      {
+        "correct": "The round red or green fruit fell from the tree.",
+        "flippedLogic": "The potato fell from the tree."
+      },
+      {
+        "correct": "He cut the round red or green fruit in half.",
+        "flippedLogic": "He cut the potato in half."
+      }
+    ],
+    "decoys": [
+      "potato",
+      "lemon"
+    ],
+    "hebrew": "תפוח"
   },
   {
     "word": "approximate",
@@ -2123,16 +2204,43 @@
     "hebrew": "באופן כללי"
   },
   {
-    "lemma": "bubble",
-    "level": 5,
-    "chillSentence": "A small soap bubble floated slowly across the sunny room.",
-    "sharpSentence": "Boiling water creates a bubble of steam that rises quickly.",
-    "l2Rephrase": "round ball of gas or air",
-    "synonymDistractors": [
-      "metal sphere",
-      "solid droplet"
+    "word": "bubble",
+    "difficulty": 5,
+    "sentences": [
+      "The child blew a big bubble.",
+      "The bubble floated up and popped.",
+      "A bubble rose to the top of the water."
     ],
-    "l1Hebrew": "בועה"
+    "plainMeaning": "a thin ball of liquid filled with air",
+    "everyday": "thin ball of soap or air",
+    "everydays": [
+      "thin ball of air",
+      "thin ball of air",
+      "thin ball of air"
+    ],
+    "trueMeaningPair": {
+      "correct": "The child blew a big thin ball of air.",
+      "flippedLogic": "The child blew a big stone."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The child blew a big thin ball of air.",
+        "flippedLogic": "The child blew a big stone."
+      },
+      {
+        "correct": "The thin ball of air floated up and popped.",
+        "flippedLogic": "The stone floated up and popped."
+      },
+      {
+        "correct": "A thin ball of air rose to the top of the water.",
+        "flippedLogic": "A stone rose to the top of the water."
+      }
+    ],
+    "decoys": [
+      "stone",
+      "cube"
+    ],
+    "hebrew": "בועה"
   },
   {
     "word": "bucket",
@@ -2411,16 +2519,43 @@
     "l1Hebrew": "מוביל / נשא"
   },
   {
-    "lemma": "cattle",
-    "level": 5,
-    "chillSentence": "Several brown cattle grazed peacefully in the green pasture all afternoon.",
-    "sharpSentence": "Domesticated cattle significantly contribute to global methane emissions through enteric fermentation processes.",
-    "l2Rephrase": "cows and bulls on farms",
-    "synonymDistractors": [
-      "wild horses",
-      "flock of sheep"
+    "word": "cattle",
+    "difficulty": 5,
+    "sentences": [
+      "The cattle are grazing in the field.",
+      "The farmer owns two hundred cattle.",
+      "Cattle give us milk and meat."
     ],
-    "l1Hebrew": "בקר"
+    "plainMeaning": "cows and bulls kept on a farm",
+    "everyday": "cows kept on a farm",
+    "everydays": [
+      "cows kept on a farm",
+      "cows",
+      "Cows"
+    ],
+    "trueMeaningPair": {
+      "correct": "The cows kept on a farm are grazing in the field.",
+      "flippedLogic": "The birds are grazing in the field."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The cows kept on a farm are grazing in the field.",
+        "flippedLogic": "The birds are grazing in the field."
+      },
+      {
+        "correct": "The farmer owns two hundred cows.",
+        "flippedLogic": "The farmer owns two hundred birds."
+      },
+      {
+        "correct": "Cows give us milk and meat.",
+        "flippedLogic": "Birds give us milk and meat."
+      }
+    ],
+    "decoys": [
+      "birds",
+      "fish"
+    ],
+    "hebrew": "בקר"
   },
   {
     "lemma": "censor",
@@ -2852,16 +2987,43 @@
     "hebrew": "לסווג"
   },
   {
-    "lemma": "classroom",
-    "level": 5,
-    "chillSentence": "The students walked into the classroom before the bell rang.",
-    "sharpSentence": "Modern classroom design incorporates digital tools to enhance collaborative learning.",
-    "l2Rephrase": "a room for teaching students",
-    "synonymDistractors": [
-      "an outdoor playground",
-      "a quiet library"
+    "word": "classroom",
+    "difficulty": 5,
+    "sentences": [
+      "The students were quiet in the classroom.",
+      "The teacher entered the classroom.",
+      "Our classroom has big windows."
     ],
-    "l1Hebrew": "כיתת לימוד"
+    "plainMeaning": "a room in a school where students have lessons",
+    "everyday": "room where students have lessons",
+    "everydays": [
+      "room where students have lessons",
+      "room where students have lessons",
+      "room where students have lessons"
+    ],
+    "trueMeaningPair": {
+      "correct": "The students were quiet in the room where students have lessons.",
+      "flippedLogic": "The students were quiet in the kitchen."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The students were quiet in the room where students have lessons.",
+        "flippedLogic": "The students were quiet in the kitchen."
+      },
+      {
+        "correct": "The teacher entered the room where students have lessons.",
+        "flippedLogic": "The teacher entered the stadium."
+      },
+      {
+        "correct": "Our room where students have lessons has big windows.",
+        "flippedLogic": "Our kitchen has big windows."
+      }
+    ],
+    "decoys": [
+      "kitchen",
+      "stadium"
+    ],
+    "hebrew": "כיתה"
   },
   {
     "word": "clay",
@@ -3068,16 +3230,43 @@
     "l1Hebrew": "סגירה"
   },
   {
-    "lemma": "clue",
-    "level": 5,
-    "chillSentence": "Detectives found an important clue near the back door.",
-    "sharpSentence": "Fossilized pollen grains provide a crucial evolutionary clue regarding ancient plant habitats.",
-    "l2Rephrase": "a piece of solving evidence",
-    "synonymDistractors": [
-      "random guess",
-      "final answer"
+    "word": "clue",
+    "difficulty": 5,
+    "sentences": [
+      "The police found a clue at the scene.",
+      "I have no clue where he is.",
+      "This letter may be a clue."
     ],
-    "l1Hebrew": "רמז"
+    "plainMeaning": "a small sign or fact that helps you solve a problem",
+    "everyday": "small sign that helps you solve a problem",
+    "everydays": [
+      "small sign that helps solve a problem",
+      "small sign that helps me find out",
+      "small sign that helps solve a problem"
+    ],
+    "trueMeaningPair": {
+      "correct": "The police found a small sign that helps solve a problem at the scene.",
+      "flippedLogic": "The police found an answer at the scene."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The police found a small sign that helps solve a problem at the scene.",
+        "flippedLogic": "The police found an answer at the scene."
+      },
+      {
+        "correct": "I have no small sign that helps me find out where he is.",
+        "flippedLogic": "I have no answer where he is."
+      },
+      {
+        "correct": "This letter may be a small sign that helps solve a problem.",
+        "flippedLogic": "This letter may be a lie."
+      }
+    ],
+    "decoys": [
+      "answer",
+      "lie"
+    ],
+    "hebrew": "רמז"
   },
   {
     "lemma": "coefficient",
@@ -3167,16 +3356,43 @@
     "l1Hebrew": "מושבה"
   },
   {
-    "lemma": "comma",
-    "level": 5,
-    "chillSentence": "Do not forget to place a comma before the conjunction.",
-    "sharpSentence": "The programming language requires a comma to separate items in the array.",
-    "l2Rephrase": "Punctuation mark for a brief pause",
-    "synonymDistractors": [
-      "Capital letter",
-      "Question mark"
+    "word": "comma",
+    "difficulty": 5,
+    "sentences": [
+      "You forgot a comma here.",
+      "Put a comma after the first word.",
+      "The comma is in the wrong place."
     ],
-    "l1Hebrew": "פסיק"
+    "plainMeaning": "a small mark (,) that separates parts of a sentence",
+    "everyday": "small mark like a tail that separates parts of a sentence",
+    "everydays": [
+      "small mark (,) in writing",
+      "small mark (,) in writing",
+      "small mark (,) in writing"
+    ],
+    "trueMeaningPair": {
+      "correct": "You forgot a small mark (,) in writing here.",
+      "flippedLogic": "You forgot a period here."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "You forgot a small mark (,) in writing here.",
+        "flippedLogic": "You forgot a period here."
+      },
+      {
+        "correct": "Put a small mark (,) in writing after the first word.",
+        "flippedLogic": "Put a period after the first word."
+      },
+      {
+        "correct": "The small mark (,) in writing is in the wrong place.",
+        "flippedLogic": "The period is in the wrong place."
+      }
+    ],
+    "decoys": [
+      "period",
+      "question mark"
+    ],
+    "hebrew": "פסיק"
   },
   {
     "lemma": "commentary",

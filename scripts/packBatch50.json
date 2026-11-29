@@ -1,0 +1,512 @@
+[
+ {
+  "word": "airplane",
+  "sentences": [
+   "The airplane landed at noon.",
+   "We watched the airplane take off.",
+   "The airplane flew over the mountains."
+  ],
+  "plainMeaning": "a flying machine with wings and engines",
+  "everyday": "flying machine with wings",
+  "everydays": [
+   "flying machine with wings",
+   "flying machine with wings",
+   "flying machine with wings"
+  ],
+  "hebrew": "מטוס",
+  "decoys": [
+   "train",
+   "boat"
+  ],
+  "pairs": [
+   [
+    "The flying machine with wings landed at noon.",
+    "The train landed at noon."
+   ],
+   [
+    "We watched the flying machine with wings take off.",
+    "We watched the train take off."
+   ],
+   [
+    "The flying machine with wings flew over the mountains.",
+    "The boat flew over the mountains."
+   ]
+  ]
+ },
+ {
+  "word": "apple",
+  "sentences": [
+   "She ate the apple for lunch.",
+   "The apple fell from the tree.",
+   "He cut the apple in half."
+  ],
+  "plainMeaning": "a round fruit that is red, green or yellow",
+  "everyday": "round red or green fruit",
+  "everydays": [
+   "round red or green fruit",
+   "round red or green fruit",
+   "round red or green fruit"
+  ],
+  "hebrew": "תפוח",
+  "decoys": [
+   "potato",
+   "lemon"
+  ],
+  "pairs": [
+   [
+    "She ate the round red or green fruit for lunch.",
+    "She ate the potato for lunch."
+   ],
+   [
+    "The round red or green fruit fell from the tree.",
+    "The potato fell from the tree."
+   ],
+   [
+    "He cut the round red or green fruit in half.",
+    "He cut the potato in half."
+   ]
+  ]
+ },
+ {
+  "word": "bubble",
+  "sentences": [
+   "The child blew a big bubble.",
+   "The bubble floated up and popped.",
+   "A bubble rose to the top of the water."
+  ],
+  "plainMeaning": "a thin ball of liquid filled with air",
+  "everyday": "thin ball of soap or air",
+  "everydays": [
+   "thin ball of air",
+   "thin ball of air",
+   "thin ball of air"
+  ],
+  "hebrew": "בועה",
+  "decoys": [
+   "stone",
+   "cube"
+  ],
+  "pairs": [
+   [
+    "The child blew a big thin ball of air.",
+    "The child blew a big stone."
+   ],
+   [
+    "The thin ball of air floated up and popped.",
+    "The stone floated up and popped."
+   ],
+   [
+    "A thin ball of air rose to the top of the water.",
+    "A stone rose to the top of the water."
+   ]
+  ]
+ },
+ {
+  "word": "cattle",
+  "sentences": [
+   "The cattle are grazing in the field.",
+   "The farmer owns two hundred cattle.",
+   "Cattle give us milk and meat."
+  ],
+  "plainMeaning": "cows and bulls kept on a farm",
+  "everyday": "cows kept on a farm",
+  "everydays": [
+   "cows kept on a farm",
+   "cows",
+   "Cows"
+  ],
+  "hebrew": "בקר",
+  "decoys": [
+   "birds",
+   "fish"
+  ],
+  "pairs": [
+   [
+    "The cows kept on a farm are grazing in the field.",
+    "The birds are grazing in the field."
+   ],
+   [
+    "The farmer owns two hundred cows.",
+    "The farmer owns two hundred birds."
+   ],
+   [
+    "Cows give us milk and meat.",
+    "Birds give us milk and meat."
+   ]
+  ]
+ },
+ {
+  "word": "classroom",
+  "sentences": [
+   "The students were quiet in the classroom.",
+   "The teacher entered the classroom.",
+   "Our classroom has big windows."
+  ],
+  "plainMeaning": "a room in a school where students have lessons",
+  "everyday": "room where students have lessons",
+  "everydays": [
+   "room where students have lessons",
+   "room where students have lessons",
+   "room where students have lessons"
+  ],
+  "hebrew": "כיתה",
+  "decoys": [
+   "kitchen",
+   "stadium"
+  ],
+  "pairs": [
+   [
+    "The students were quiet in the room where students have lessons.",
+    "The students were quiet in the kitchen."
+   ],
+   [
+    "The teacher entered the room where students have lessons.",
+    "The teacher entered the stadium."
+   ],
+   [
+    "Our room where students have lessons has big windows.",
+    "Our kitchen has big windows."
+   ]
+  ]
+ },
+ {
+  "word": "clue",
+  "sentences": [
+   "The police found a clue at the scene.",
+   "I have no clue where he is.",
+   "This letter may be a clue."
+  ],
+  "plainMeaning": "a small sign or fact that helps you solve a problem",
+  "everyday": "small sign that helps you solve a problem",
+  "everydays": [
+   "small sign that helps solve a problem",
+   "small sign that helps me find out",
+   "small sign that helps solve a problem"
+  ],
+  "hebrew": "רמז",
+  "decoys": [
+   "answer",
+   "lie"
+  ],
+  "pairs": [
+   [
+    "The police found a small sign that helps solve a problem at the scene.",
+    "The police found an answer at the scene."
+   ],
+   [
+    "I have no small sign that helps me find out where he is.",
+    "I have no answer where he is."
+   ],
+   [
+    "This letter may be a small sign that helps solve a problem.",
+    "This letter may be a lie."
+   ]
+  ]
+ },
+ {
+  "word": "comma",
+  "sentences": [
+   "You forgot a comma here.",
+   "Put a comma after the first word.",
+   "The comma is in the wrong place."
+  ],
+  "plainMeaning": "a small mark (,) that separates parts of a sentence",
+  "everyday": "small mark like a tail that separates parts of a sentence",
+  "everydays": [
+   "small mark (,) in writing",
+   "small mark (,) in writing",
+   "small mark (,) in writing"
+  ],
+  "hebrew": "פסיק",
+  "decoys": [
+   "period",
+   "question mark"
+  ],
+  "pairs": [
+   [
+    "You forgot a small mark (,) in writing here.",
+    "You forgot a period here."
+   ],
+   [
+    "Put a small mark (,) in writing after the first word.",
+    "Put a period after the first word."
+   ],
+   [
+    "The small mark (,) in writing is in the wrong place.",
+    "The period is in the wrong place."
+   ]
+  ]
+ },
+ {
+  "word": "continent",
+  "sentences": [
+   "Africa is a continent.",
+   "Which continent do you live on?",
+   "Antarctica is the coldest continent."
+  ],
+  "plainMeaning": "one of the seven very large areas of land on Earth",
+  "everyday": "very large area of land such as Africa",
+  "everydays": [
+   "very large area of land",
+   "very large area of land",
+   "area of land"
+  ],
+  "hebrew": "יבשת",
+  "decoys": [
+   "island",
+   "city"
+  ],
+  "pairs": [
+   [
+    "Africa is a very large area of land.",
+    "Africa is an island."
+   ],
+   [
+    "Which very large area of land do you live on?",
+    "Which island do you live on?"
+   ],
+   [
+    "Antarctica is the coldest area of land.",
+    "Antarctica is the coldest city."
+   ]
+  ]
+ },
+ {
+  "word": "cord",
+  "sentences": [
+   "He tripped on the cord.",
+   "Pull the cord to turn on the light.",
+   "The phone cord is too short."
+  ],
+  "plainMeaning": "a thick string, or a wire that carries electricity",
+  "everyday": "thick string or electric wire",
+  "everydays": [
+   "thick string or electric wire",
+   "thick string",
+   "wire"
+  ],
+  "hebrew": "חוט",
+  "decoys": [
+   "chain",
+   "button"
+  ],
+  "pairs": [
+   [
+    "He tripped on the thick string or electric wire.",
+    "He tripped on the chain."
+   ],
+   [
+    "Pull the thick string to turn on the light.",
+    "Pull the chain to turn on the light."
+   ],
+   [
+    "The phone wire is too short.",
+    "The phone chain is too short."
+   ]
+  ]
+ },
+ {
+  "word": "crystal",
+  "sentences": [
+   "The crystal sparkled in the sun.",
+   "She found a crystal in the cave.",
+   "Salt forms a crystal when it dries."
+  ],
+  "plainMeaning": "a clear, hard stone with flat sides",
+  "everyday": "clear hard stone with flat sides",
+  "everydays": [
+   "clear hard stone with flat sides",
+   "clear hard stone with flat sides",
+   "clear hard stone with flat sides"
+  ],
+  "hebrew": "גביש",
+  "decoys": [
+   "mud",
+   "feather"
+  ],
+  "pairs": [
+   [
+    "The clear hard stone with flat sides sparkled in the sun.",
+    "The mud sparkled in the sun."
+   ],
+   [
+    "She found a clear hard stone with flat sides in the cave.",
+    "She found a feather in the cave."
+   ],
+   [
+    "Salt forms a clear hard stone with flat sides when it dries.",
+    "Salt forms a feather when it dries."
+   ]
+  ]
+ },
+ {
+  "word": "diary",
+  "sentences": [
+   "She writes in her diary every night.",
+   "He kept a secret diary.",
+   "I found my old diary in the attic."
+  ],
+  "plainMeaning": "a book in which you write what happens to you each day",
+  "everyday": "daily notebook",
+  "everydays": [
+   "daily notebook",
+   "daily notebook",
+   "daily notebook"
+  ],
+  "hebrew": "יומן",
+  "decoys": [
+   "map",
+   "menu"
+  ],
+  "pairs": [
+   [
+    "She writes in her daily notebook every night.",
+    "She writes in her map every night."
+   ],
+   [
+    "He kept a secret daily notebook.",
+    "He kept a secret map."
+   ],
+   [
+    "I found my old daily notebook in the attic.",
+    "I found my old menu in the attic."
+   ]
+  ]
+ },
+ {
+  "word": "dictionary",
+  "sentences": [
+   "Look it up in the dictionary.",
+   "I bought a new English dictionary.",
+   "The dictionary is on the shelf."
+  ],
+  "plainMeaning": "a book that lists words and explains what they mean",
+  "everyday": "book that explains the meanings of words",
+  "everydays": [
+   "book that explains the meanings of words",
+   "book that explains the meanings of words",
+   "book that explains the meanings of words"
+  ],
+  "hebrew": "מילון",
+  "decoys": [
+   "atlas",
+   "novel"
+  ],
+  "pairs": [
+   [
+    "Look it up in the book that explains the meanings of words.",
+    "Look it up in the atlas."
+   ],
+   [
+    "I bought a new English book that explains the meanings of words.",
+    "I bought a new English atlas."
+   ],
+   [
+    "The book that explains the meanings of words is on the shelf.",
+    "The atlas is on the shelf."
+   ]
+  ]
+ },
+ {
+  "word": "diagram",
+  "sentences": [
+   "The teacher drew a diagram on the board.",
+   "Follow the diagram to build the shelf.",
+   "The diagram shows the parts of an engine."
+  ],
+  "plainMeaning": "a simple drawing that explains how something works",
+  "everyday": "simple drawing that explains how something works",
+  "everydays": [
+   "simple drawing that explains how something works",
+   "simple drawing that explains how something works",
+   "simple drawing that explains how something works"
+  ],
+  "hebrew": "תרשים",
+  "decoys": [
+   "photo",
+   "story"
+  ],
+  "pairs": [
+   [
+    "The teacher drew a simple drawing that explains how something works on the board.",
+    "The teacher drew a photo on the board."
+   ],
+   [
+    "Follow the simple drawing that explains how something works to build the shelf.",
+    "Follow the photo to build the shelf."
+   ],
+   [
+    "The simple drawing that explains how something works shows the parts of an engine.",
+    "The story shows the parts of an engine."
+   ]
+  ]
+ },
+ {
+  "word": "emperor",
+  "sentences": [
+   "The emperor lived in a golden palace.",
+   "The people bowed to the emperor.",
+   "The emperor rode a white horse."
+  ],
+  "plainMeaning": "a man who rules an empire",
+  "everyday": "male ruler of an empire",
+  "everydays": [
+   "male ruler of an empire",
+   "male ruler of an empire",
+   "male ruler of an empire"
+  ],
+  "hebrew": "קיסר",
+  "decoys": [
+   "servant",
+   "soldier"
+  ],
+  "pairs": [
+   [
+    "The male ruler of an empire lived in a golden palace.",
+    "The servant lived in a golden palace."
+   ],
+   [
+    "The people bowed to the male ruler of an empire.",
+    "The people bowed to the soldier."
+   ],
+   [
+    "The male ruler of an empire rode a white horse.",
+    "The soldier rode a white horse."
+   ]
+  ]
+ },
+ {
+  "word": "applause",
+  "sentences": [
+   "The singer received loud applause.",
+   "The room burst into applause.",
+   "The applause lasted for a minute."
+  ],
+  "plainMeaning": "the sound of people clapping to show they enjoyed something",
+  "everyday": "sound of clapping hands",
+  "everydays": [
+   "clapping",
+   "clapping",
+   "sound of clapping hands"
+  ],
+  "hebrew": "מחיאות כפיים",
+  "decoys": [
+   "silence",
+   "shouting"
+  ],
+  "pairs": [
+   [
+    "The singer received loud clapping.",
+    "The singer received loud silence."
+   ],
+   [
+    "The room burst into clapping.",
+    "The room burst into silence."
+   ],
+   [
+    "The sound of clapping hands lasted for a minute.",
+    "The silence lasted for a minute."
+   ]
+  ]
+ }
+]

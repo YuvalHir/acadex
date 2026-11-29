@@ -521,16 +521,43 @@
     "l1Hebrew": "מיכל"
   },
   {
-    "lemma": "continent",
-    "level": 6,
-    "chillSentence": "Asia is the largest continent in both area and population.",
-    "sharpSentence": "Plate tectonics explain how each continent drifts slowly across the molten mantle.",
-    "l2Rephrase": "One of earth's large landmasses.",
-    "synonymDistractors": [
-      "island nation",
-      "ocean trench"
+    "word": "continent",
+    "difficulty": 6,
+    "sentences": [
+      "Africa is a continent.",
+      "Which continent do you live on?",
+      "Antarctica is the coldest continent."
     ],
-    "l1Hebrew": "יבשת"
+    "plainMeaning": "one of the seven very large areas of land on Earth",
+    "everyday": "very large area of land such as Africa",
+    "everydays": [
+      "very large area of land",
+      "very large area of land",
+      "area of land"
+    ],
+    "trueMeaningPair": {
+      "correct": "Africa is a very large area of land.",
+      "flippedLogic": "Africa is an island."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Africa is a very large area of land.",
+        "flippedLogic": "Africa is an island."
+      },
+      {
+        "correct": "Which very large area of land do you live on?",
+        "flippedLogic": "Which island do you live on?"
+      },
+      {
+        "correct": "Antarctica is the coldest area of land.",
+        "flippedLogic": "Antarctica is the coldest city."
+      }
+    ],
+    "decoys": [
+      "island",
+      "city"
+    ],
+    "hebrew": "יבשת"
   },
   {
     "lemma": "continuity",
@@ -702,16 +729,43 @@
     "l1Hebrew": "תיאום"
   },
   {
-    "lemma": "cord",
-    "level": 6,
-    "chillSentence": "I need to plug my phone charger cord into the wall.",
-    "sharpSentence": "The surgical team carefully avoided cutting the spinal cord during the delicate operation.",
-    "l2Rephrase": "A thin flexible string or cable.",
-    "synonymDistractors": [
-      "Sheet",
-      "Plate"
+    "word": "cord",
+    "difficulty": 6,
+    "sentences": [
+      "He tripped on the cord.",
+      "Pull the cord to turn on the light.",
+      "The phone cord is too short."
     ],
-    "l1Hebrew": "חוט"
+    "plainMeaning": "a thick string, or a wire that carries electricity",
+    "everyday": "thick string or electric wire",
+    "everydays": [
+      "thick string or electric wire",
+      "thick string",
+      "wire"
+    ],
+    "trueMeaningPair": {
+      "correct": "He tripped on the thick string or electric wire.",
+      "flippedLogic": "He tripped on the chain."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He tripped on the thick string or electric wire.",
+        "flippedLogic": "He tripped on the chain."
+      },
+      {
+        "correct": "Pull the thick string to turn on the light.",
+        "flippedLogic": "Pull the chain to turn on the light."
+      },
+      {
+        "correct": "The phone wire is too short.",
+        "flippedLogic": "The phone chain is too short."
+      }
+    ],
+    "decoys": [
+      "chain",
+      "button"
+    ],
+    "hebrew": "חוט"
   },
   {
     "lemma": "coronary",
@@ -980,16 +1034,43 @@
     "hebrew": "גס / פשטני"
   },
   {
-    "lemma": "crystal",
-    "level": 6,
-    "chillSentence": "The window glass had a tiny crystal forming in winter.",
-    "sharpSentence": "Scientists analyzed the atomic structure of the silicon crystal using X-ray diffraction techniques.",
-    "l2Rephrase": "A clear, naturally formed solid mineral.",
-    "synonymDistractors": [
-      "Soft plastic material",
-      "Liquid metal alloy"
+    "word": "crystal",
+    "difficulty": 6,
+    "sentences": [
+      "The crystal sparkled in the sun.",
+      "She found a crystal in the cave.",
+      "Salt forms a crystal when it dries."
     ],
-    "l1Hebrew": "קריסטל"
+    "plainMeaning": "a clear, hard stone with flat sides",
+    "everyday": "clear hard stone with flat sides",
+    "everydays": [
+      "clear hard stone with flat sides",
+      "clear hard stone with flat sides",
+      "clear hard stone with flat sides"
+    ],
+    "trueMeaningPair": {
+      "correct": "The clear hard stone with flat sides sparkled in the sun.",
+      "flippedLogic": "The mud sparkled in the sun."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The clear hard stone with flat sides sparkled in the sun.",
+        "flippedLogic": "The mud sparkled in the sun."
+      },
+      {
+        "correct": "She found a clear hard stone with flat sides in the cave.",
+        "flippedLogic": "She found a feather in the cave."
+      },
+      {
+        "correct": "Salt forms a clear hard stone with flat sides when it dries.",
+        "flippedLogic": "Salt forms a feather when it dries."
+      }
+    ],
+    "decoys": [
+      "mud",
+      "feather"
+    ],
+    "hebrew": "גביש"
   },
   {
     "lemma": "cue",
@@ -1633,16 +1714,43 @@
     "l1Hebrew": "אבחוני"
   },
   {
-    "lemma": "diagram",
-    "level": 6,
-    "chillSentence": "Draw a simple diagram to show where the furniture goes.",
-    "sharpSentence": "The textbook included a detailed diagram explaining the cellular respiration process.",
-    "l2Rephrase": "a visual drawing explaining something",
-    "synonymDistractors": [
-      "a lengthy essay",
-      "a financial budget"
+    "word": "diagram",
+    "difficulty": 6,
+    "sentences": [
+      "The teacher drew a diagram on the board.",
+      "Follow the diagram to build the shelf.",
+      "The diagram shows the parts of an engine."
     ],
-    "l1Hebrew": "דיאגרמה"
+    "plainMeaning": "a simple drawing that explains how something works",
+    "everyday": "simple drawing that explains how something works",
+    "everydays": [
+      "simple drawing that explains how something works",
+      "simple drawing that explains how something works",
+      "simple drawing that explains how something works"
+    ],
+    "trueMeaningPair": {
+      "correct": "The teacher drew a simple drawing that explains how something works on the board.",
+      "flippedLogic": "The teacher drew a photo on the board."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The teacher drew a simple drawing that explains how something works on the board.",
+        "flippedLogic": "The teacher drew a photo on the board."
+      },
+      {
+        "correct": "Follow the simple drawing that explains how something works to build the shelf.",
+        "flippedLogic": "Follow the photo to build the shelf."
+      },
+      {
+        "correct": "The simple drawing that explains how something works shows the parts of an engine.",
+        "flippedLogic": "The story shows the parts of an engine."
+      }
+    ],
+    "decoys": [
+      "photo",
+      "story"
+    ],
+    "hebrew": "תרשים"
   },
   {
     "lemma": "dialect",
@@ -1669,16 +1777,43 @@
     "l1Hebrew": "קוטר"
   },
   {
-    "lemma": "diary",
-    "level": 6,
-    "chillSentence": "She writes down her daily thoughts in a secret diary.",
-    "sharpSentence": "Historians analyzed the personal diary to understand daily life during the war.",
-    "l2Rephrase": "a daily personal journal",
-    "synonymDistractors": [
-      "a business ledger",
-      "a weekly magazine"
+    "word": "diary",
+    "difficulty": 6,
+    "sentences": [
+      "She writes in her diary every night.",
+      "He kept a secret diary.",
+      "I found my old diary in the attic."
     ],
-    "l1Hebrew": "יומן"
+    "plainMeaning": "a book in which you write what happens to you each day",
+    "everyday": "daily notebook",
+    "everydays": [
+      "daily notebook",
+      "daily notebook",
+      "daily notebook"
+    ],
+    "trueMeaningPair": {
+      "correct": "She writes in her daily notebook every night.",
+      "flippedLogic": "She writes in her map every night."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She writes in her daily notebook every night.",
+        "flippedLogic": "She writes in her map every night."
+      },
+      {
+        "correct": "He kept a secret daily notebook.",
+        "flippedLogic": "He kept a secret map."
+      },
+      {
+        "correct": "I found my old daily notebook in the attic.",
+        "flippedLogic": "I found my old menu in the attic."
+      }
+    ],
+    "decoys": [
+      "map",
+      "menu"
+    ],
+    "hebrew": "יומן"
   },
   {
     "lemma": "dictate",
@@ -1693,16 +1828,43 @@
     "l1Hebrew": "להכתיב"
   },
   {
-    "lemma": "dictionary",
-    "level": 6,
-    "chillSentence": "Look up the difficult new word in a standard dictionary.",
-    "sharpSentence": "Lexicographers compile vast amounts of linguistic data to update the modern dictionary.",
-    "l2Rephrase": "a book of word meanings",
-    "synonymDistractors": [
-      "an encyclopedia of history",
-      "a grammar workbook"
+    "word": "dictionary",
+    "difficulty": 6,
+    "sentences": [
+      "Look it up in the dictionary.",
+      "I bought a new English dictionary.",
+      "The dictionary is on the shelf."
     ],
-    "l1Hebrew": "מילון"
+    "plainMeaning": "a book that lists words and explains what they mean",
+    "everyday": "book that explains the meanings of words",
+    "everydays": [
+      "book that explains the meanings of words",
+      "book that explains the meanings of words",
+      "book that explains the meanings of words"
+    ],
+    "trueMeaningPair": {
+      "correct": "Look it up in the book that explains the meanings of words.",
+      "flippedLogic": "Look it up in the atlas."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Look it up in the book that explains the meanings of words.",
+        "flippedLogic": "Look it up in the atlas."
+      },
+      {
+        "correct": "I bought a new English book that explains the meanings of words.",
+        "flippedLogic": "I bought a new English atlas."
+      },
+      {
+        "correct": "The book that explains the meanings of words is on the shelf.",
+        "flippedLogic": "The atlas is on the shelf."
+      }
+    ],
+    "decoys": [
+      "atlas",
+      "novel"
+    ],
+    "hebrew": "מילון"
   },
   {
     "lemma": "differential",
@@ -2642,16 +2804,43 @@
     "hebrew": "לפלוט"
   },
   {
-    "lemma": "emperor",
-    "level": 6,
-    "chillSentence": "The wise old emperor walked through the grand palace gardens.",
-    "sharpSentence": "Historians study how the ancient Roman emperor consolidated political power across Europe.",
-    "l2Rephrase": "supreme ruler of an empire",
-    "synonymDistractors": [
-      "elected president",
-      "military general"
+    "word": "emperor",
+    "difficulty": 6,
+    "sentences": [
+      "The emperor lived in a golden palace.",
+      "The people bowed to the emperor.",
+      "The emperor rode a white horse."
     ],
-    "l1Hebrew": "קיסר"
+    "plainMeaning": "a man who rules an empire",
+    "everyday": "male ruler of an empire",
+    "everydays": [
+      "male ruler of an empire",
+      "male ruler of an empire",
+      "male ruler of an empire"
+    ],
+    "trueMeaningPair": {
+      "correct": "The male ruler of an empire lived in a golden palace.",
+      "flippedLogic": "The servant lived in a golden palace."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The male ruler of an empire lived in a golden palace.",
+        "flippedLogic": "The servant lived in a golden palace."
+      },
+      {
+        "correct": "The people bowed to the male ruler of an empire.",
+        "flippedLogic": "The people bowed to the soldier."
+      },
+      {
+        "correct": "The male ruler of an empire rode a white horse.",
+        "flippedLogic": "The soldier rode a white horse."
+      }
+    ],
+    "decoys": [
+      "servant",
+      "soldier"
+    ],
+    "hebrew": "קיסר"
   },
   {
     "lemma": "empirical",
