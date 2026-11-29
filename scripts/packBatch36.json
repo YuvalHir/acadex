@@ -1,0 +1,682 @@
+[
+ {
+  "word": "skirt",
+  "sentences": [
+   "She wore a red skirt to the party.",
+   "The skirt was too long for her.",
+   "I bought a new skirt yesterday."
+  ],
+  "plainMeaning": "a piece of clothing that hangs from the waist",
+  "everyday": "piece of clothing that hangs from the waist",
+  "everydays": [
+   "piece of clothing that hangs from the waist",
+   "piece of clothing that hangs from the waist",
+   "piece of clothing that hangs from the waist"
+  ],
+  "hebrew": "חצאית",
+  "decoys": [
+   "helmet",
+   "glove"
+  ],
+  "pairs": [
+   [
+    "She wore a red piece of clothing that hangs from the waist to the party.",
+    "She wore a red helmet to the party."
+   ],
+   [
+    "The piece of clothing that hangs from the waist was too long for her.",
+    "The glove was too long for her."
+   ],
+   [
+    "I bought a new piece of clothing that hangs from the waist yesterday.",
+    "I bought a new helmet yesterday."
+   ]
+  ]
+ },
+ {
+  "word": "shelf",
+  "sentences": [
+   "Put the book on the shelf.",
+   "The top shelf is too high for me.",
+   "He built a shelf for his toys."
+  ],
+  "plainMeaning": "a flat board on a wall for holding things",
+  "everyday": "flat board on a wall for holding things",
+  "everydays": [
+   "flat board on a wall for holding things",
+   "flat board on a wall for holding things",
+   "flat board on a wall for holding things"
+  ],
+  "hebrew": "מדף",
+  "decoys": [
+   "drawer",
+   "ceiling"
+  ],
+  "pairs": [
+   [
+    "Put the book on the flat board on a wall for holding things.",
+    "Put the book in the drawer."
+   ],
+   [
+    "The top flat board on a wall for holding things is too high for me.",
+    "The top drawer is too high for me."
+   ],
+   [
+    "He built a flat board on a wall for holding things for his toys.",
+    "He built a drawer for his toys."
+   ]
+  ]
+ },
+ {
+  "word": "cheese",
+  "sentences": [
+   "I like cheese on my pizza.",
+   "The mouse ate the cheese.",
+   "She bought some cheese at the market."
+  ],
+  "plainMeaning": "a food made from milk, often yellow or white",
+  "everyday": "food made from milk",
+  "everydays": [
+   "food made from milk",
+   "food made from milk",
+   "food made from milk"
+  ],
+  "hebrew": "גבינה",
+  "decoys": [
+   "bread",
+   "soup"
+  ],
+  "pairs": [
+   [
+    "I like food made from milk on my pizza.",
+    "I like bread on my pizza."
+   ],
+   [
+    "The mouse ate the food made from milk.",
+    "The mouse ate the bread."
+   ],
+   [
+    "She bought some food made from milk at the market.",
+    "She bought some soup at the market."
+   ]
+  ]
+ },
+ {
+  "word": "knife",
+  "sentences": [
+   "Be careful with that knife.",
+   "He cut the bread with a knife.",
+   "The knife is on the table."
+  ],
+  "plainMeaning": "a sharp tool used for cutting",
+  "everyday": "sharp tool for cutting food",
+  "everydays": [
+   "sharp tool for cutting food",
+   "sharp tool for cutting food",
+   "sharp tool for cutting food"
+  ],
+  "hebrew": "סכין",
+  "decoys": [
+   "spoon",
+   "fork"
+  ],
+  "pairs": [
+   [
+    "Be careful with that sharp tool for cutting food.",
+    "Be careful with that spoon."
+   ],
+   [
+    "He cut the bread with a sharp tool for cutting food.",
+    "He cut the bread with a spoon."
+   ],
+   [
+    "The sharp tool for cutting food is on the table.",
+    "The fork is on the table."
+   ]
+  ]
+ },
+ {
+  "word": "castle",
+  "sentences": [
+   "Princess Anna lived in a castle.",
+   "We saw the castle from the road.",
+   "The castle has very thick walls."
+  ],
+  "plainMeaning": "a large old building with thick walls where a king or queen lived",
+  "everyday": "big old stone building where a king lived",
+  "everydays": [
+   "big old stone building with thick walls",
+   "big old stone building where a king lived",
+   "big old stone building where a king lived"
+  ],
+  "hebrew": "טירה",
+  "decoys": [
+   "cottage",
+   "bridge"
+  ],
+  "pairs": [
+   [
+    "Princess Anna lived in a big old stone building with thick walls.",
+    "Princess Anna lived in a cottage."
+   ],
+   [
+    "We saw the big old stone building where a king lived from the road.",
+    "We saw the cottage from the road."
+   ],
+   [
+    "The big old stone building where a king lived has very thick walls.",
+    "The bridge has very thick walls."
+   ]
+  ]
+ },
+ {
+  "word": "ocean",
+  "sentences": [
+   "The ship crossed the ocean.",
+   "Whales live in the ocean.",
+   "The ocean was calm this morning."
+  ],
+  "plainMeaning": "a very large area of salt water between continents",
+  "everyday": "very large area of salt water",
+  "everydays": [
+   "very large area of salt water",
+   "very large area of salt water",
+   "very large area of salt water"
+  ],
+  "hebrew": "אוקיינוס",
+  "decoys": [
+   "lake",
+   "desert"
+  ],
+  "pairs": [
+   [
+    "The ship crossed the very large area of salt water.",
+    "The ship crossed the desert."
+   ],
+   [
+    "Whales live in the very large area of salt water.",
+    "Whales live in the lake."
+   ],
+   [
+    "The very large area of salt water was calm this morning.",
+    "The desert was calm this morning."
+   ]
+  ]
+ },
+ {
+  "word": "tent",
+  "sentences": [
+   "We slept in a tent by the river.",
+   "The tent fell down in the wind.",
+   "Can you help me put up the tent?"
+  ],
+  "plainMeaning": "a shelter made of cloth that you use when camping",
+  "everyday": "shelter made of cloth that you sleep in outside",
+  "everydays": [
+   "shelter made of cloth that you sleep in outside",
+   "shelter made of cloth that you sleep in outside",
+   "shelter made of cloth that you sleep in outside"
+  ],
+  "hebrew": "אוהל",
+  "decoys": [
+   "house",
+   "boat"
+  ],
+  "pairs": [
+   [
+    "We slept in a shelter made of cloth that you sleep in outside by the river.",
+    "We slept in a house by the river."
+   ],
+   [
+    "The shelter made of cloth that you sleep in outside fell down in the wind.",
+    "The house fell down in the wind."
+   ],
+   [
+    "Can you help me put up the shelter made of cloth that you sleep in outside?",
+    "Can you help me put up the boat?"
+   ]
+  ]
+ },
+ {
+  "word": "rice",
+  "sentences": [
+   "We had chicken and rice for dinner.",
+   "She cooked a pot of rice.",
+   "Do you want more rice?"
+  ],
+  "plainMeaning": "small white grains that people cook and eat",
+  "everyday": "small white grains that people cook and eat",
+  "everydays": [
+   "small white grains that people cook and eat",
+   "small white grains that people cook and eat",
+   "small white grains that people cook and eat"
+  ],
+  "hebrew": "אורז",
+  "decoys": [
+   "pasta",
+   "potato"
+  ],
+  "pairs": [
+   [
+    "We had chicken and small white grains that people cook and eat for dinner.",
+    "We had chicken and pasta for dinner."
+   ],
+   [
+    "She cooked a pot of small white grains that people cook and eat.",
+    "She cooked a pot of pasta."
+   ],
+   [
+    "Do you want more small white grains that people cook and eat?",
+    "Do you want more pasta?"
+   ]
+  ]
+ },
+ {
+  "word": "bell",
+  "sentences": [
+   "The bell rang at noon.",
+   "Ring the bell when you arrive.",
+   "The cow has a bell around its neck."
+  ],
+  "plainMeaning": "a metal object that makes a ringing sound",
+  "everyday": "metal object that rings",
+  "everydays": [
+   "metal object that rings",
+   "metal object that rings",
+   "metal object that rings"
+  ],
+  "hebrew": "פעמון",
+  "decoys": [
+   "drum",
+   "whistle"
+  ],
+  "pairs": [
+   [
+    "The metal object that rings rang at noon.",
+    "The drum rang at noon."
+   ],
+   [
+    "Ring the metal object that rings when you arrive.",
+    "Beat the drum when you arrive."
+   ],
+   [
+    "The cow has a metal object that rings around its neck.",
+    "The cow has a whistle around its neck."
+   ]
+  ]
+ },
+ {
+  "word": "envelope",
+  "sentences": [
+   "She put the letter in the envelope.",
+   "The envelope was empty.",
+   "Write the address on the envelope."
+  ],
+  "plainMeaning": "a flat paper cover that you put a letter in",
+  "everyday": "paper cover for a letter",
+  "everydays": [
+   "paper cover for a letter",
+   "paper cover for a letter",
+   "paper cover for a letter"
+  ],
+  "hebrew": "מעטפה",
+  "decoys": [
+   "parcel",
+   "stamp"
+  ],
+  "pairs": [
+   [
+    "She put the letter in the paper cover for a letter.",
+    "She put the letter in the parcel."
+   ],
+   [
+    "The paper cover for a letter was empty.",
+    "The parcel was empty."
+   ],
+   [
+    "Write the address on the paper cover for a letter.",
+    "Write the address on the parcel."
+   ]
+  ]
+ },
+ {
+  "word": "carpet",
+  "sentences": [
+   "The baby crawled on the carpet.",
+   "We need to clean the carpet.",
+   "They bought a new carpet for the living room."
+  ],
+  "plainMeaning": "a thick soft cover for a floor",
+  "everyday": "thick cover for a floor",
+  "everydays": [
+   "thick cover for a floor",
+   "thick cover for a floor",
+   "thick cover for a floor"
+  ],
+  "hebrew": "שטיח",
+  "decoys": [
+   "curtain",
+   "ceiling"
+  ],
+  "pairs": [
+   [
+    "The baby crawled on the thick cover for a floor.",
+    "The baby crawled on the curtain."
+   ],
+   [
+    "We need to clean the thick cover for a floor.",
+    "We need to clean the curtain."
+   ],
+   [
+    "They bought a new thick cover for a floor for the living room.",
+    "They bought a new curtain for the living room."
+   ]
+  ]
+ },
+ {
+  "word": "coin",
+  "sentences": [
+   "He found a coin on the street.",
+   "She dropped a coin into the box.",
+   "The old coin was made of silver."
+  ],
+  "plainMeaning": "a small round piece of metal used as money",
+  "everyday": "small round piece of metal money",
+  "everydays": [
+   "small round piece of metal money",
+   "small round piece of metal money",
+   "small round piece of metal money"
+  ],
+  "hebrew": "מטבע",
+  "decoys": [
+   "banknote",
+   "button"
+  ],
+  "pairs": [
+   [
+    "He found a small round piece of metal money on the street.",
+    "He found a button on the street."
+   ],
+   [
+    "She dropped a small round piece of metal money into the box.",
+    "She dropped a button into the box."
+   ],
+   [
+    "The old small round piece of metal money was made of silver.",
+    "The old button was made of silver."
+   ]
+  ]
+ },
+ {
+  "word": "ugly",
+  "sentences": [
+   "The old building was ugly.",
+   "The dog looked ugly.",
+   "I think the painting is ugly."
+  ],
+  "plainMeaning": "not nice to look at",
+  "everyday": "not nice to look at",
+  "everydays": [
+   "not nice to look at",
+   "unattractive",
+   "unattractive"
+  ],
+  "hebrew": "מכוער",
+  "decoys": [
+   "beautiful",
+   "pretty"
+  ],
+  "pairs": [
+   [
+    "The old building was not nice to look at.",
+    "The old building was beautiful."
+   ],
+   [
+    "The dog looked unattractive.",
+    "The dog looked beautiful."
+   ],
+   [
+    "I think the painting is unattractive.",
+    "I think the painting is beautiful."
+   ]
+  ]
+ },
+ {
+  "word": "lazy",
+  "sentences": [
+   "He is very lazy.",
+   "My brother is lazy on weekends.",
+   "Don't be so lazy."
+  ],
+  "plainMeaning": "not wanting to work or be active",
+  "everyday": "not wanting to work",
+  "everydays": [
+   "unwilling to work",
+   "unwilling to work",
+   "unwilling to work"
+  ],
+  "hebrew": "עצלן",
+  "decoys": [
+   "active",
+   "busy"
+  ],
+  "pairs": [
+   [
+    "He is very unwilling to work.",
+    "He is very busy."
+   ],
+   [
+    "My brother is unwilling to work on weekends.",
+    "My brother is busy on weekends."
+   ],
+   [
+    "Don't be so unwilling to work.",
+    "Don't be so busy."
+   ]
+  ]
+ },
+ {
+  "word": "weird",
+  "sentences": [
+   "My dream last night was weird.",
+   "That noise is weird.",
+   "The story felt weird."
+  ],
+  "plainMeaning": "very strange and hard to explain",
+  "everyday": "very strange",
+  "everydays": [
+   "very strange",
+   "very strange",
+   "very strange"
+  ],
+  "hebrew": "מוזר",
+  "decoys": [
+   "normal",
+   "ordinary"
+  ],
+  "pairs": [
+   [
+    "My dream last night was very strange.",
+    "My dream last night was normal."
+   ],
+   [
+    "That noise is very strange.",
+    "That noise is normal."
+   ],
+   [
+    "The story felt very strange.",
+    "The story felt ordinary."
+   ]
+  ]
+ },
+ {
+  "word": "pale",
+  "sentences": [
+   "Her face was pale.",
+   "The sky looks pale today.",
+   "His skin turned pale."
+  ],
+  "plainMeaning": "light in color, with little color in it",
+  "everyday": "light in color, with little color",
+  "everydays": [
+   "light in color",
+   "light in color",
+   "light in color"
+  ],
+  "hebrew": "חיוור",
+  "decoys": [
+   "dark",
+   "bright"
+  ],
+  "pairs": [
+   [
+    "Her face was light in color.",
+    "Her face was dark."
+   ],
+   [
+    "The sky looks light in color today.",
+    "The sky looks dark today."
+   ],
+   [
+    "His skin turned light in color.",
+    "His skin turned dark."
+   ]
+  ]
+ },
+ {
+  "word": "wander",
+  "sentences": [
+   "We like to wander through the old city.",
+   "Do not wander in the forest.",
+   "He would wander along the beach for hours."
+  ],
+  "plainMeaning": "to walk around slowly with no clear goal",
+  "everyday": "walk around without a goal",
+  "everydays": [
+   "walk around without a goal",
+   "walk around without a goal",
+   "walk around without a goal"
+  ],
+  "hebrew": "לשוטט",
+  "decoys": [
+   "march",
+   "rush"
+  ],
+  "pairs": [
+   [
+    "We like to walk around without a goal through the old city.",
+    "We like to march through the old city."
+   ],
+   [
+    "Do not walk around without a goal in the forest.",
+    "Do not rush in the forest."
+   ],
+   [
+    "He would walk around without a goal along the beach for hours.",
+    "He would march along the beach for hours."
+   ]
+  ]
+ },
+ {
+  "word": "sigh",
+  "sentences": [
+   "She began to sigh with relief.",
+   "He would sigh whenever he saw the bill.",
+   "I heard him sigh loudly."
+  ],
+  "plainMeaning": "to let out a long breath, showing you are tired or sad",
+  "everyday": "let out a long breath",
+  "everydays": [
+   "let out a long breath",
+   "let out a long breath",
+   "let out a long breath"
+  ],
+  "hebrew": "לאנוח",
+  "decoys": [
+   "laugh",
+   "shout"
+  ],
+  "pairs": [
+   [
+    "She began to let out a long breath with relief.",
+    "She began to laugh with relief."
+   ],
+   [
+    "He would let out a long breath whenever he saw the bill.",
+    "He would shout whenever he saw the bill."
+   ],
+   [
+    "I heard him let out a long breath loudly.",
+    "I heard him shout loudly."
+   ]
+  ]
+ },
+ {
+  "word": "cough",
+  "sentences": [
+   "He began to cough at night.",
+   "Please cover your mouth when you cough.",
+   "I tried not to cough."
+  ],
+  "plainMeaning": "to push air out of your throat with a sudden noise",
+  "everyday": "push air out of your throat with a loud noise",
+  "everydays": [
+   "push air out of his throat with a noise",
+   "push air out of your throat with a noise",
+   "push air out of my throat with a noise"
+  ],
+  "hebrew": "להשתעל",
+  "decoys": [
+   "sneeze",
+   "yawn"
+  ],
+  "pairs": [
+   [
+    "He began to push air out of his throat with a noise at night.",
+    "He began to yawn at night."
+   ],
+   [
+    "Please cover your mouth when you push air out of your throat with a noise.",
+    "Please cover your mouth when you yawn."
+   ],
+   [
+    "I tried not to push air out of my throat with a noise.",
+    "I tried not to yawn."
+   ]
+  ]
+ },
+ {
+  "word": "grin",
+  "sentences": [
+   "He began to grin at me.",
+   "She could not help but grin.",
+   "The boy would grin when he won."
+  ],
+  "plainMeaning": "to smile widely",
+  "everyday": "smile widely",
+  "everydays": [
+   "smile widely",
+   "smile widely",
+   "smile widely"
+  ],
+  "hebrew": "לחייך חיוך רחב",
+  "decoys": [
+   "frown",
+   "cry"
+  ],
+  "pairs": [
+   [
+    "He began to smile widely at me.",
+    "He began to frown at me."
+   ],
+   [
+    "She could not help but smile widely.",
+    "She could not help but cry."
+   ],
+   [
+    "The boy would smile widely when he won.",
+    "The boy would frown when he won."
+   ]
+  ]
+ }
+]

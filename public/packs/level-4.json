@@ -11334,16 +11334,43 @@
     "hebrew": "בערך"
   },
   {
-    "lemma": "skirt",
-    "level": 4,
-    "chillSentence": "She wore a bright yellow skirt to the summer party.",
-    "sharpSentence": "The hiking trail tends to skirt the western edge of the deep canyon.",
-    "l2Rephrase": "to go along the outer edge",
-    "synonymDistractors": [
-      "to cut directly through",
-      "to build a fence"
+    "word": "skirt",
+    "difficulty": 4,
+    "sentences": [
+      "She wore a red skirt to the party.",
+      "The skirt was too long for her.",
+      "I bought a new skirt yesterday."
     ],
-    "l1Hebrew": "לעקוף, ללכת סביב"
+    "plainMeaning": "a piece of clothing that hangs from the waist",
+    "everyday": "piece of clothing that hangs from the waist",
+    "everydays": [
+      "piece of clothing that hangs from the waist",
+      "piece of clothing that hangs from the waist",
+      "piece of clothing that hangs from the waist"
+    ],
+    "trueMeaningPair": {
+      "correct": "She wore a red piece of clothing that hangs from the waist to the party.",
+      "flippedLogic": "She wore a red helmet to the party."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She wore a red piece of clothing that hangs from the waist to the party.",
+        "flippedLogic": "She wore a red helmet to the party."
+      },
+      {
+        "correct": "The piece of clothing that hangs from the waist was too long for her.",
+        "flippedLogic": "The glove was too long for her."
+      },
+      {
+        "correct": "I bought a new piece of clothing that hangs from the waist yesterday.",
+        "flippedLogic": "I bought a new helmet yesterday."
+      }
+    ],
+    "decoys": [
+      "helmet",
+      "glove"
+    ],
+    "hebrew": "חצאית"
   },
   {
     "lemma": "province",
@@ -12654,16 +12681,43 @@
     "l1Hebrew": "למען"
   },
   {
-    "lemma": "shelf",
-    "level": 4,
-    "chillSentence": "He placed the heavy ceramic mug on the top shelf.",
-    "sharpSentence": "The continental shelf holds significant scientific interest regarding marine ecosystem stability.",
-    "l2Rephrase": "a flat board for holding items",
-    "synonymDistractors": [
-      "deep drawer",
-      "hanging hook"
+    "word": "shelf",
+    "difficulty": 4,
+    "sentences": [
+      "Put the book on the shelf.",
+      "The top shelf is too high for me.",
+      "He built a shelf for his toys."
     ],
-    "l1Hebrew": "מדף"
+    "plainMeaning": "a flat board on a wall for holding things",
+    "everyday": "flat board on a wall for holding things",
+    "everydays": [
+      "flat board on a wall for holding things",
+      "flat board on a wall for holding things",
+      "flat board on a wall for holding things"
+    ],
+    "trueMeaningPair": {
+      "correct": "Put the book on the flat board on a wall for holding things.",
+      "flippedLogic": "Put the book in the drawer."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Put the book on the flat board on a wall for holding things.",
+        "flippedLogic": "Put the book in the drawer."
+      },
+      {
+        "correct": "The top flat board on a wall for holding things is too high for me.",
+        "flippedLogic": "The top drawer is too high for me."
+      },
+      {
+        "correct": "He built a flat board on a wall for holding things for his toys.",
+        "flippedLogic": "He built a drawer for his toys."
+      }
+    ],
+    "decoys": [
+      "drawer",
+      "ceiling"
+    ],
+    "hebrew": "מדף"
   },
   {
     "lemma": "boost",
@@ -13294,16 +13348,43 @@
     "l1Hebrew": "וִסֵּת, הִתְאִים"
   },
   {
-    "lemma": "cheese",
-    "level": 4,
-    "chillSentence": "I like to put melted cheese on my warm sandwich.",
-    "sharpSentence": "Lactic acid bacteria are essential for the fermentation process in cheese production.",
-    "l2Rephrase": "solid food made from milk",
-    "synonymDistractors": [
-      "sweet fruit",
-      "fresh juice"
+    "word": "cheese",
+    "difficulty": 4,
+    "sentences": [
+      "I like cheese on my pizza.",
+      "The mouse ate the cheese.",
+      "She bought some cheese at the market."
     ],
-    "l1Hebrew": "גְּבִינָה"
+    "plainMeaning": "a food made from milk, often yellow or white",
+    "everyday": "food made from milk",
+    "everydays": [
+      "food made from milk",
+      "food made from milk",
+      "food made from milk"
+    ],
+    "trueMeaningPair": {
+      "correct": "I like food made from milk on my pizza.",
+      "flippedLogic": "I like bread on my pizza."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I like food made from milk on my pizza.",
+        "flippedLogic": "I like bread on my pizza."
+      },
+      {
+        "correct": "The mouse ate the food made from milk.",
+        "flippedLogic": "The mouse ate the bread."
+      },
+      {
+        "correct": "She bought some food made from milk at the market.",
+        "flippedLogic": "She bought some soup at the market."
+      }
+    ],
+    "decoys": [
+      "bread",
+      "soup"
+    ],
+    "hebrew": "גבינה"
   },
   {
     "lemma": "trigger",
@@ -13609,16 +13690,43 @@
     "l1Hebrew": "הרכב"
   },
   {
-    "lemma": "coin",
-    "level": 4,
-    "chillSentence": "He dropped a heavy metal coin into the vending machine.",
-    "sharpSentence": "Scholars often try to determine who originally coined this specialized technical term.",
-    "l2Rephrase": "Metal money or invent a term.",
-    "synonymDistractors": [
-      "Paper bill",
-      "Credit card"
+    "word": "coin",
+    "difficulty": 4,
+    "sentences": [
+      "He found a coin on the street.",
+      "She dropped a coin into the box.",
+      "The old coin was made of silver."
     ],
-    "l1Hebrew": "מטבע"
+    "plainMeaning": "a small round piece of metal used as money",
+    "everyday": "small round piece of metal money",
+    "everydays": [
+      "small round piece of metal money",
+      "small round piece of metal money",
+      "small round piece of metal money"
+    ],
+    "trueMeaningPair": {
+      "correct": "He found a small round piece of metal money on the street.",
+      "flippedLogic": "He found a button on the street."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He found a small round piece of metal money on the street.",
+        "flippedLogic": "He found a button on the street."
+      },
+      {
+        "correct": "She dropped a small round piece of metal money into the box.",
+        "flippedLogic": "She dropped a button into the box."
+      },
+      {
+        "correct": "The old small round piece of metal money was made of silver.",
+        "flippedLogic": "The old button was made of silver."
+      }
+    ],
+    "decoys": [
+      "banknote",
+      "button"
+    ],
+    "hebrew": "מטבע"
   },
   {
     "lemma": "regardless",
@@ -14331,28 +14439,82 @@
     "l1Hebrew": "הנחיה"
   },
   {
-    "lemma": "envelope",
-    "level": 4,
-    "chillSentence": "He slid the birthday card inside a blue paper envelope.",
-    "sharpSentence": "The spacecraft successfully entered the outer atmospheric envelope of the giant planet.",
-    "l2Rephrase": "a paper container for a letter",
-    "synonymDistractors": [
-      "open package",
-      "shipping box"
+    "word": "envelope",
+    "difficulty": 4,
+    "sentences": [
+      "She put the letter in the envelope.",
+      "The envelope was empty.",
+      "Write the address on the envelope."
     ],
-    "l1Hebrew": "מעטפה"
+    "plainMeaning": "a flat paper cover that you put a letter in",
+    "everyday": "paper cover for a letter",
+    "everydays": [
+      "paper cover for a letter",
+      "paper cover for a letter",
+      "paper cover for a letter"
+    ],
+    "trueMeaningPair": {
+      "correct": "She put the letter in the paper cover for a letter.",
+      "flippedLogic": "She put the letter in the parcel."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She put the letter in the paper cover for a letter.",
+        "flippedLogic": "She put the letter in the parcel."
+      },
+      {
+        "correct": "The paper cover for a letter was empty.",
+        "flippedLogic": "The parcel was empty."
+      },
+      {
+        "correct": "Write the address on the paper cover for a letter.",
+        "flippedLogic": "Write the address on the parcel."
+      }
+    ],
+    "decoys": [
+      "parcel",
+      "stamp"
+    ],
+    "hebrew": "מעטפה"
   },
   {
-    "lemma": "knife",
-    "level": 4,
-    "chillSentence": "She used a sharp knife to slice the red apple.",
-    "sharpSentence": "Researchers used a sterile surgical knife to perform the delicate tissue biopsy.",
-    "l2Rephrase": "A sharp tool used for cutting.",
-    "synonymDistractors": [
-      "Heavy wooden spoon",
-      "Metal drinking straw"
+    "word": "knife",
+    "difficulty": 4,
+    "sentences": [
+      "Be careful with that knife.",
+      "He cut the bread with a knife.",
+      "The knife is on the table."
     ],
-    "l1Hebrew": "סכין"
+    "plainMeaning": "a sharp tool used for cutting",
+    "everyday": "sharp tool for cutting food",
+    "everydays": [
+      "sharp tool for cutting food",
+      "sharp tool for cutting food",
+      "sharp tool for cutting food"
+    ],
+    "trueMeaningPair": {
+      "correct": "Be careful with that sharp tool for cutting food.",
+      "flippedLogic": "Be careful with that spoon."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Be careful with that sharp tool for cutting food.",
+        "flippedLogic": "Be careful with that spoon."
+      },
+      {
+        "correct": "He cut the bread with a sharp tool for cutting food.",
+        "flippedLogic": "He cut the bread with a spoon."
+      },
+      {
+        "correct": "The sharp tool for cutting food is on the table.",
+        "flippedLogic": "The fork is on the table."
+      }
+    ],
+    "decoys": [
+      "spoon",
+      "fork"
+    ],
+    "hebrew": "סכין"
   },
   {
     "lemma": "biological",
@@ -14565,16 +14727,43 @@
     "l1Hebrew": "אטרקציה / משיכה"
   },
   {
-    "lemma": "ocean",
-    "level": 4,
-    "chillSentence": "We love walking along the sandy beach by the blue ocean.",
-    "sharpSentence": "The deep ocean trench contains unique biological organisms adapted to extreme pressure.",
-    "l2Rephrase": "a vast body of salt water",
-    "synonymDistractors": [
-      "a small pond",
-      "a desert basin"
+    "word": "ocean",
+    "difficulty": 4,
+    "sentences": [
+      "The ship crossed the ocean.",
+      "Whales live in the ocean.",
+      "The ocean was calm this morning."
     ],
-    "l1Hebrew": "אוקיינוס"
+    "plainMeaning": "a very large area of salt water between continents",
+    "everyday": "very large area of salt water",
+    "everydays": [
+      "very large area of salt water",
+      "very large area of salt water",
+      "very large area of salt water"
+    ],
+    "trueMeaningPair": {
+      "correct": "The ship crossed the very large area of salt water.",
+      "flippedLogic": "The ship crossed the desert."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The ship crossed the very large area of salt water.",
+        "flippedLogic": "The ship crossed the desert."
+      },
+      {
+        "correct": "Whales live in the very large area of salt water.",
+        "flippedLogic": "Whales live in the lake."
+      },
+      {
+        "correct": "The very large area of salt water was calm this morning.",
+        "flippedLogic": "The desert was calm this morning."
+      }
+    ],
+    "decoys": [
+      "lake",
+      "desert"
+    ],
+    "hebrew": "אוקיינוס"
   },
   {
     "word": "quietly",
@@ -14616,16 +14805,43 @@
     "hebrew": "בשקט"
   },
   {
-    "lemma": "castle",
-    "level": 4,
-    "chillSentence": "We visited an ancient stone castle during our holiday in Europe.",
-    "sharpSentence": "Medieval fortifications like the stone castle served strategic defense purposes.",
-    "l2Rephrase": "a large fortified medieval building",
-    "synonymDistractors": [
-      "a modern apartment",
-      "a paper tent"
+    "word": "castle",
+    "difficulty": 4,
+    "sentences": [
+      "Princess Anna lived in a castle.",
+      "We saw the castle from the road.",
+      "The castle has very thick walls."
     ],
-    "l1Hebrew": "טירה"
+    "plainMeaning": "a large old building with thick walls where a king or queen lived",
+    "everyday": "big old stone building where a king lived",
+    "everydays": [
+      "big old stone building with thick walls",
+      "big old stone building where a king lived",
+      "big old stone building where a king lived"
+    ],
+    "trueMeaningPair": {
+      "correct": "Princess Anna lived in a big old stone building with thick walls.",
+      "flippedLogic": "Princess Anna lived in a cottage."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Princess Anna lived in a big old stone building with thick walls.",
+        "flippedLogic": "Princess Anna lived in a cottage."
+      },
+      {
+        "correct": "We saw the big old stone building where a king lived from the road.",
+        "flippedLogic": "We saw the cottage from the road."
+      },
+      {
+        "correct": "The big old stone building where a king lived has very thick walls.",
+        "flippedLogic": "The bridge has very thick walls."
+      }
+    ],
+    "decoys": [
+      "cottage",
+      "bridge"
+    ],
+    "hebrew": "טירה"
   },
   {
     "lemma": "veteran",
@@ -14700,16 +14916,43 @@
     "l1Hebrew": "בדיוני"
   },
   {
-    "lemma": "carpet",
-    "level": 4,
-    "chillSentence": "We need to clean the living room carpet this weekend.",
-    "sharpSentence": "Fiber optic sensors were embedded beneath the carpet to monitor structural loads.",
-    "l2Rephrase": "thick floor covering made of fabric",
-    "synonymDistractors": [
-      "wooden tile",
-      "window blind"
+    "word": "carpet",
+    "difficulty": 4,
+    "sentences": [
+      "The baby crawled on the carpet.",
+      "We need to clean the carpet.",
+      "They bought a new carpet for the living room."
     ],
-    "l1Hebrew": "שטיח"
+    "plainMeaning": "a thick soft cover for a floor",
+    "everyday": "thick cover for a floor",
+    "everydays": [
+      "thick cover for a floor",
+      "thick cover for a floor",
+      "thick cover for a floor"
+    ],
+    "trueMeaningPair": {
+      "correct": "The baby crawled on the thick cover for a floor.",
+      "flippedLogic": "The baby crawled on the curtain."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The baby crawled on the thick cover for a floor.",
+        "flippedLogic": "The baby crawled on the curtain."
+      },
+      {
+        "correct": "We need to clean the thick cover for a floor.",
+        "flippedLogic": "We need to clean the curtain."
+      },
+      {
+        "correct": "They bought a new thick cover for a floor for the living room.",
+        "flippedLogic": "They bought a new curtain for the living room."
+      }
+    ],
+    "decoys": [
+      "curtain",
+      "ceiling"
+    ],
+    "hebrew": "שטיח"
   },
   {
     "lemma": "cluster",
@@ -14886,16 +15129,43 @@
     "l1Hebrew": "וו"
   },
   {
-    "lemma": "bell",
-    "level": 4,
-    "chillSentence": "The school bell rang loudly to signal the end of class.",
-    "sharpSentence": "Piezoelectric sensors convert mechanical stress into electrical signals similar to a bell mechanism.",
-    "l2Rephrase": "A hollow object that makes sound",
-    "synonymDistractors": [
-      "flashing light",
-      "vibrating wire"
+    "word": "bell",
+    "difficulty": 4,
+    "sentences": [
+      "The bell rang at noon.",
+      "Ring the bell when you arrive.",
+      "The cow has a bell around its neck."
     ],
-    "l1Hebrew": "פעמון"
+    "plainMeaning": "a metal object that makes a ringing sound",
+    "everyday": "metal object that rings",
+    "everydays": [
+      "metal object that rings",
+      "metal object that rings",
+      "metal object that rings"
+    ],
+    "trueMeaningPair": {
+      "correct": "The metal object that rings rang at noon.",
+      "flippedLogic": "The drum rang at noon."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The metal object that rings rang at noon.",
+        "flippedLogic": "The drum rang at noon."
+      },
+      {
+        "correct": "Ring the metal object that rings when you arrive.",
+        "flippedLogic": "Beat the drum when you arrive."
+      },
+      {
+        "correct": "The cow has a metal object that rings around its neck.",
+        "flippedLogic": "The cow has a whistle around its neck."
+      }
+    ],
+    "decoys": [
+      "drum",
+      "whistle"
+    ],
+    "hebrew": "פעמון"
   },
   {
     "lemma": "liquid",
@@ -14934,16 +15204,43 @@
     "l1Hebrew": "דוד"
   },
   {
-    "lemma": "rice",
-    "level": 4,
-    "chillSentence": "We had delicious chicken and rice for dinner last night.",
-    "sharpSentence": "Agricultural scientists study genetic modifications to increase drought resistance in rice crops.",
-    "l2Rephrase": "Small edible grain grown in water",
-    "synonymDistractors": [
-      "sweet corn",
-      "dry wheat"
+    "word": "rice",
+    "difficulty": 4,
+    "sentences": [
+      "We had chicken and rice for dinner.",
+      "She cooked a pot of rice.",
+      "Do you want more rice?"
     ],
-    "l1Hebrew": "אורז"
+    "plainMeaning": "small white grains that people cook and eat",
+    "everyday": "small white grains that people cook and eat",
+    "everydays": [
+      "small white grains that people cook and eat",
+      "small white grains that people cook and eat",
+      "small white grains that people cook and eat"
+    ],
+    "trueMeaningPair": {
+      "correct": "We had chicken and small white grains that people cook and eat for dinner.",
+      "flippedLogic": "We had chicken and pasta for dinner."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We had chicken and small white grains that people cook and eat for dinner.",
+        "flippedLogic": "We had chicken and pasta for dinner."
+      },
+      {
+        "correct": "She cooked a pot of small white grains that people cook and eat.",
+        "flippedLogic": "She cooked a pot of pasta."
+      },
+      {
+        "correct": "Do you want more small white grains that people cook and eat?",
+        "flippedLogic": "Do you want more pasta?"
+      }
+    ],
+    "decoys": [
+      "pasta",
+      "potato"
+    ],
+    "hebrew": "אורז"
   },
   {
     "lemma": "slope",
@@ -15385,17 +15682,43 @@
     "l1Hebrew": "גמיש"
   },
   {
-    "lemma": "tent",
-    "level": 4,
-    "currentLevel": 4,
-    "chillSentence": "We pitched our tent near the lake before it started raining.",
-    "sharpSentence": "Researchers erected a temporary field tent to house meteorological monitoring instruments.",
-    "l2Rephrase": "Portable shelter made of fabric and poles.",
-    "synonymDistractors": [
-      "heavy truck",
-      "wooden cabin"
+    "word": "tent",
+    "difficulty": 4,
+    "sentences": [
+      "We slept in a tent by the river.",
+      "The tent fell down in the wind.",
+      "Can you help me put up the tent?"
     ],
-    "l1Hebrew": "אוהל"
+    "plainMeaning": "a shelter made of cloth that you use when camping",
+    "everyday": "shelter made of cloth that you sleep in outside",
+    "everydays": [
+      "shelter made of cloth that you sleep in outside",
+      "shelter made of cloth that you sleep in outside",
+      "shelter made of cloth that you sleep in outside"
+    ],
+    "trueMeaningPair": {
+      "correct": "We slept in a shelter made of cloth that you sleep in outside by the river.",
+      "flippedLogic": "We slept in a house by the river."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We slept in a shelter made of cloth that you sleep in outside by the river.",
+        "flippedLogic": "We slept in a house by the river."
+      },
+      {
+        "correct": "The shelter made of cloth that you sleep in outside fell down in the wind.",
+        "flippedLogic": "The house fell down in the wind."
+      },
+      {
+        "correct": "Can you help me put up the shelter made of cloth that you sleep in outside?",
+        "flippedLogic": "Can you help me put up the boat?"
+      }
+    ],
+    "decoys": [
+      "house",
+      "boat"
+    ],
+    "hebrew": "אוהל"
   },
   {
     "lemma": "precise",
@@ -15667,16 +15990,43 @@
     "l1Hebrew": "התרגשות"
   },
   {
-    "lemma": "sigh",
-    "level": 4,
-    "chillSentence": "He let out a tired sigh after finishing his long workday.",
-    "sharpSentence": "Physiological sensors detected an audible sigh as the subject relaxed their breathing rate.",
-    "l2Rephrase": "to breathe out heavily from fatigue",
-    "synonymDistractors": [
-      "laugh loudly",
-      "gasp suddenly"
+    "word": "sigh",
+    "difficulty": 4,
+    "sentences": [
+      "She began to sigh with relief.",
+      "He would sigh whenever he saw the bill.",
+      "I heard him sigh loudly."
     ],
-    "l1Hebrew": "אנחה"
+    "plainMeaning": "to let out a long breath, showing you are tired or sad",
+    "everyday": "let out a long breath",
+    "everydays": [
+      "let out a long breath",
+      "let out a long breath",
+      "let out a long breath"
+    ],
+    "trueMeaningPair": {
+      "correct": "She began to let out a long breath with relief.",
+      "flippedLogic": "She began to laugh with relief."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She began to let out a long breath with relief.",
+        "flippedLogic": "She began to laugh with relief."
+      },
+      {
+        "correct": "He would let out a long breath whenever he saw the bill.",
+        "flippedLogic": "He would shout whenever he saw the bill."
+      },
+      {
+        "correct": "I heard him let out a long breath loudly.",
+        "flippedLogic": "I heard him shout loudly."
+      }
+    ],
+    "decoys": [
+      "laugh",
+      "shout"
+    ],
+    "hebrew": "לאנוח"
   },
   {
     "lemma": "pregnancy",
@@ -15727,16 +16077,43 @@
     "l1Hebrew": "פרוסה"
   },
   {
-    "lemma": "wander",
-    "level": 4,
-    "chillSentence": "We like to wander through the quiet streets on weekends.",
-    "sharpSentence": "Researchers track animal migration patterns to understand why certain species wander across borders.",
-    "l2Rephrase": "to walk around without definite destination",
-    "synonymDistractors": [
-      "run directly",
-      "sit still"
+    "word": "wander",
+    "difficulty": 4,
+    "sentences": [
+      "We like to wander through the old city.",
+      "Do not wander in the forest.",
+      "He would wander along the beach for hours."
     ],
-    "l1Hebrew": "לנדוד"
+    "plainMeaning": "to walk around slowly with no clear goal",
+    "everyday": "walk around without a goal",
+    "everydays": [
+      "walk around without a goal",
+      "walk around without a goal",
+      "walk around without a goal"
+    ],
+    "trueMeaningPair": {
+      "correct": "We like to walk around without a goal through the old city.",
+      "flippedLogic": "We like to march through the old city."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We like to walk around without a goal through the old city.",
+        "flippedLogic": "We like to march through the old city."
+      },
+      {
+        "correct": "Do not walk around without a goal in the forest.",
+        "flippedLogic": "Do not rush in the forest."
+      },
+      {
+        "correct": "He would walk around without a goal along the beach for hours.",
+        "flippedLogic": "He would march along the beach for hours."
+      }
+    ],
+    "decoys": [
+      "march",
+      "rush"
+    ],
+    "hebrew": "לשוטט"
   },
   {
     "lemma": "empire",
@@ -15847,16 +16224,43 @@
     "l1Hebrew": "התנדבותי"
   },
   {
-    "lemma": "pale",
-    "level": 4,
-    "chillSentence": "His face turned very pale after riding the fast rollercoaster.",
-    "sharpSentence": "Astronomers analyzed the pale light emitted by the distant dwarf galaxy.",
-    "l2Rephrase": "having a light color or skin tone",
-    "synonymDistractors": [
-      "dark vibrant",
-      "heavily tanned"
+    "word": "pale",
+    "difficulty": 4,
+    "sentences": [
+      "Her face was pale.",
+      "The sky looks pale today.",
+      "His skin turned pale."
     ],
-    "l1Hebrew": "חיוור"
+    "plainMeaning": "light in color, with little color in it",
+    "everyday": "light in color, with little color",
+    "everydays": [
+      "light in color",
+      "light in color",
+      "light in color"
+    ],
+    "trueMeaningPair": {
+      "correct": "Her face was light in color.",
+      "flippedLogic": "Her face was dark."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Her face was light in color.",
+        "flippedLogic": "Her face was dark."
+      },
+      {
+        "correct": "The sky looks light in color today.",
+        "flippedLogic": "The sky looks dark today."
+      },
+      {
+        "correct": "His skin turned light in color.",
+        "flippedLogic": "His skin turned dark."
+      }
+    ],
+    "decoys": [
+      "dark",
+      "bright"
+    ],
+    "hebrew": "חיוור"
   },
   {
     "lemma": "stain",
@@ -16003,16 +16407,43 @@
     "l1Hebrew": "לנגב"
   },
   {
-    "lemma": "weird",
-    "level": 4,
-    "chillSentence": "That strange green cat acting like a dog is really weird.",
-    "sharpSentence": "The algorithm exhibited weird behavior when processing anomalous input vectors in the neural network.",
-    "l2Rephrase": "strange and unusual",
-    "synonymDistractors": [
-      "boring",
-      "loud"
+    "word": "weird",
+    "difficulty": 4,
+    "sentences": [
+      "My dream last night was weird.",
+      "That noise is weird.",
+      "The story felt weird."
     ],
-    "l1Hebrew": "מוזר"
+    "plainMeaning": "very strange and hard to explain",
+    "everyday": "very strange",
+    "everydays": [
+      "very strange",
+      "very strange",
+      "very strange"
+    ],
+    "trueMeaningPair": {
+      "correct": "My dream last night was very strange.",
+      "flippedLogic": "My dream last night was normal."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "My dream last night was very strange.",
+        "flippedLogic": "My dream last night was normal."
+      },
+      {
+        "correct": "That noise is very strange.",
+        "flippedLogic": "That noise is normal."
+      },
+      {
+        "correct": "The story felt very strange.",
+        "flippedLogic": "The story felt ordinary."
+      }
+    ],
+    "decoys": [
+      "normal",
+      "ordinary"
+    ],
+    "hebrew": "מוזר"
   },
   {
     "lemma": "gaze",
@@ -16039,16 +16470,43 @@
     "l1Hebrew": "לדעוך"
   },
   {
-    "lemma": "cough",
-    "level": 4,
-    "chillSentence": "He covered his mouth with his hand every time he had a cough.",
-    "sharpSentence": "Persistent exposure to fine particulate matter can trigger a chronic cough in vulnerable laboratory subjects.",
-    "l2Rephrase": "expel air from lungs noisily",
-    "synonymDistractors": [
-      "sneeze",
-      "whisper"
+    "word": "cough",
+    "difficulty": 4,
+    "sentences": [
+      "He began to cough at night.",
+      "Please cover your mouth when you cough.",
+      "I tried not to cough."
     ],
-    "l1Hebrew": "שיעול"
+    "plainMeaning": "to push air out of your throat with a sudden noise",
+    "everyday": "push air out of your throat with a loud noise",
+    "everydays": [
+      "push air out of his throat with a noise",
+      "push air out of your throat with a noise",
+      "push air out of my throat with a noise"
+    ],
+    "trueMeaningPair": {
+      "correct": "He began to push air out of his throat with a noise at night.",
+      "flippedLogic": "He began to yawn at night."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He began to push air out of his throat with a noise at night.",
+        "flippedLogic": "He began to yawn at night."
+      },
+      {
+        "correct": "Please cover your mouth when you push air out of your throat with a noise.",
+        "flippedLogic": "Please cover your mouth when you yawn."
+      },
+      {
+        "correct": "I tried not to push air out of my throat with a noise.",
+        "flippedLogic": "I tried not to yawn."
+      }
+    ],
+    "decoys": [
+      "sneeze",
+      "yawn"
+    ],
+    "hebrew": "להשתעל"
   },
   {
     "lemma": "hypothesis",
@@ -16195,16 +16653,43 @@
     "l1Hebrew": "צפיפות"
   },
   {
-    "lemma": "ugly",
-    "level": 4,
-    "chillSentence": "He painted the old fence a rather ugly shade of brown.",
-    "sharpSentence": "An ugly asymmetric mutation rendered the bacterial colony unable to survive.",
-    "l2Rephrase": "unpleasant to look at",
-    "synonymDistractors": [
-      "very pretty",
-      "bright yellow"
+    "word": "ugly",
+    "difficulty": 4,
+    "sentences": [
+      "The old building was ugly.",
+      "The dog looked ugly.",
+      "I think the painting is ugly."
     ],
-    "l1Hebrew": "מכוער"
+    "plainMeaning": "not nice to look at",
+    "everyday": "not nice to look at",
+    "everydays": [
+      "not nice to look at",
+      "unattractive",
+      "unattractive"
+    ],
+    "trueMeaningPair": {
+      "correct": "The old building was not nice to look at.",
+      "flippedLogic": "The old building was beautiful."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The old building was not nice to look at.",
+        "flippedLogic": "The old building was beautiful."
+      },
+      {
+        "correct": "The dog looked unattractive.",
+        "flippedLogic": "The dog looked beautiful."
+      },
+      {
+        "correct": "I think the painting is unattractive.",
+        "flippedLogic": "I think the painting is beautiful."
+      }
+    ],
+    "decoys": [
+      "beautiful",
+      "pretty"
+    ],
+    "hebrew": "מכוער"
   },
   {
     "lemma": "module",
@@ -16279,16 +16764,43 @@
     "l1Hebrew": "מחזיק / בעל"
   },
   {
-    "lemma": "grin",
-    "level": 4,
-    "chillSentence": "He had a huge grin on his face after winning.",
-    "sharpSentence": "Behavioral analysis indicates that a social grin can sometimes mask underlying cognitive dissonance.",
-    "l2Rephrase": "a wide smile showing teeth",
-    "synonymDistractors": [
-      "frown",
-      "grimace"
+    "word": "grin",
+    "difficulty": 4,
+    "sentences": [
+      "He began to grin at me.",
+      "She could not help but grin.",
+      "The boy would grin when he won."
     ],
-    "l1Hebrew": "חיוך רחב"
+    "plainMeaning": "to smile widely",
+    "everyday": "smile widely",
+    "everydays": [
+      "smile widely",
+      "smile widely",
+      "smile widely"
+    ],
+    "trueMeaningPair": {
+      "correct": "He began to smile widely at me.",
+      "flippedLogic": "He began to frown at me."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He began to smile widely at me.",
+        "flippedLogic": "He began to frown at me."
+      },
+      {
+        "correct": "She could not help but smile widely.",
+        "flippedLogic": "She could not help but cry."
+      },
+      {
+        "correct": "The boy would smile widely when he won.",
+        "flippedLogic": "The boy would frown when he won."
+      }
+    ],
+    "decoys": [
+      "frown",
+      "cry"
+    ],
+    "hebrew": "לחייך חיוך רחב"
   },
   {
     "lemma": "noun",
@@ -16327,16 +16839,43 @@
     "l1Hebrew": "בסדר"
   },
   {
-    "lemma": "lazy",
-    "level": 4,
-    "chillSentence": "The lazy cat slept on the warm sofa all afternoon.",
-    "sharpSentence": "Lazy evaluation strategies in programming languages compute values only when explicitly required by the algorithm.",
-    "l2Rephrase": "unwilling to work or use energy",
-    "synonymDistractors": [
-      "energetic",
-      "diligent"
+    "word": "lazy",
+    "difficulty": 4,
+    "sentences": [
+      "He is very lazy.",
+      "My brother is lazy on weekends.",
+      "Don't be so lazy."
     ],
-    "l1Hebrew": "עצלן"
+    "plainMeaning": "not wanting to work or be active",
+    "everyday": "not wanting to work",
+    "everydays": [
+      "unwilling to work",
+      "unwilling to work",
+      "unwilling to work"
+    ],
+    "trueMeaningPair": {
+      "correct": "He is very unwilling to work.",
+      "flippedLogic": "He is very busy."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He is very unwilling to work.",
+        "flippedLogic": "He is very busy."
+      },
+      {
+        "correct": "My brother is unwilling to work on weekends.",
+        "flippedLogic": "My brother is busy on weekends."
+      },
+      {
+        "correct": "Don't be so unwilling to work.",
+        "flippedLogic": "Don't be so busy."
+      }
+    ],
+    "decoys": [
+      "active",
+      "busy"
+    ],
+    "hebrew": "עצלן"
   },
   {
     "lemma": "hello",
