@@ -4040,16 +4040,43 @@
     "hebrew": "להעריך"
   },
   {
-    "lemma": "anger",
-    "level": 4,
-    "chillSentence": "He felt a sudden wave of anger when his phone broke.",
-    "sharpSentence": "Neuroscientists study how chronic stress and anger impact cardiovascular health over time.",
-    "l2Rephrase": "a strong feeling of being mad",
-    "synonymDistractors": [
-      "pure joy",
-      "deep sleep"
+    "word": "anger",
+    "difficulty": 4,
+    "sentences": [
+      "He shouted in anger.",
+      "Her face was red with anger.",
+      "They could not hide their anger."
     ],
-    "l1Hebrew": "כעס"
+    "plainMeaning": "the strong feeling you have when you are very upset at someone",
+    "everyday": "strong feeling when you are very upset",
+    "everydays": [
+      "strong upset feeling",
+      "strong upset feeling",
+      "strong upset feeling"
+    ],
+    "trueMeaningPair": {
+      "correct": "He shouted in strong upset feeling.",
+      "flippedLogic": "He shouted in delight."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He shouted in strong upset feeling.",
+        "flippedLogic": "He shouted in delight."
+      },
+      {
+        "correct": "Her face was red with strong upset feeling.",
+        "flippedLogic": "Her face was red with delight."
+      },
+      {
+        "correct": "They could not hide their strong upset feeling.",
+        "flippedLogic": "They could not hide their delight."
+      }
+    ],
+    "decoys": [
+      "delight",
+      "calm"
+    ],
+    "hebrew": "כעס"
   },
   {
     "word": "pub",
@@ -7578,16 +7605,43 @@
     "hebrew": "בקצרה / לזמן קצר"
   },
   {
-    "lemma": "alarm",
-    "level": 4,
-    "chillSentence": "The loud smoke alarm started ringing early this morning.",
-    "sharpSentence": "Sensors triggered an automatic alarm when internal pressure exceeded safety thresholds.",
-    "l2Rephrase": "a warning signal",
-    "synonymDistractors": [
-      "power outage",
-      "system failure"
+    "word": "alarm",
+    "difficulty": 4,
+    "sentences": [
+      "The alarm woke everyone up.",
+      "She turned off the alarm.",
+      "The alarm went off in the night."
     ],
-    "l1Hebrew": "אזעקה"
+    "plainMeaning": "a loud sound that warns you of danger",
+    "everyday": "loud sound that warns you of danger",
+    "everydays": [
+      "loud warning sound",
+      "loud warning sound",
+      "loud warning sound"
+    ],
+    "trueMeaningPair": {
+      "correct": "The loud warning sound woke everyone up.",
+      "flippedLogic": "The whisper woke everyone up."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The loud warning sound woke everyone up.",
+        "flippedLogic": "The whisper woke everyone up."
+      },
+      {
+        "correct": "She turned off the loud warning sound.",
+        "flippedLogic": "She turned off the whisper."
+      },
+      {
+        "correct": "The loud warning sound went off in the night.",
+        "flippedLogic": "The song went off in the night."
+      }
+    ],
+    "decoys": [
+      "whisper",
+      "song"
+    ],
+    "hebrew": "אזעקה"
   },
   {
     "word": "disturb",
@@ -7663,28 +7717,82 @@
     "hebrew": "לקיים"
   },
   {
-    "lemma": "flood",
-    "level": 4,
-    "chillSentence": "Heavy rain can flood the basement if drains get blocked.",
-    "sharpSentence": "Continuous heavy rainfall may trigger a severe flood across the low-lying coastal river valley.",
-    "l2Rephrase": "overflow of water onto land",
-    "synonymDistractors": [
-      "sudden dry heat",
-      "gentle morning mist"
+    "word": "flood",
+    "difficulty": 4,
+    "sentences": [
+      "The flood destroyed many houses.",
+      "Heavy rain caused a flood.",
+      "The village was hit by a flood."
     ],
-    "l1Hebrew": "שיטפון"
+    "plainMeaning": "a large amount of water that covers dry land",
+    "everyday": "large amount of water covering dry land",
+    "everydays": [
+      "large amount of water over dry land",
+      "large amount of water over dry land",
+      "large amount of water over dry land"
+    ],
+    "trueMeaningPair": {
+      "correct": "The large amount of water over dry land destroyed many houses.",
+      "flippedLogic": "The drought destroyed many houses."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The large amount of water over dry land destroyed many houses.",
+        "flippedLogic": "The drought destroyed many houses."
+      },
+      {
+        "correct": "Heavy rain caused a large amount of water over dry land.",
+        "flippedLogic": "Heavy rain caused a drought."
+      },
+      {
+        "correct": "The village was hit by a large amount of water over dry land.",
+        "flippedLogic": "The village was hit by a drought."
+      }
+    ],
+    "decoys": [
+      "drought",
+      "fire"
+    ],
+    "hebrew": "שיטפון"
   },
   {
-    "lemma": "poverty",
-    "level": 4,
-    "chillSentence": "Many charities work hard to reduce poverty in local communities.",
-    "sharpSentence": "Socioeconomic policies aim to measure and eradicate systemic poverty within developing urban populations.",
-    "l2Rephrase": "the state of extreme financial need",
-    "synonymDistractors": [
-      "excessive wealth",
-      "urban development"
+    "word": "poverty",
+    "difficulty": 4,
+    "sentences": [
+      "Many families live in poverty.",
+      "He grew up in poverty.",
+      "The new job helped them escape poverty."
     ],
-    "l1Hebrew": "עוני"
+    "plainMeaning": "the state of having very little money",
+    "everyday": "state of being very poor",
+    "everydays": [
+      "the state of being very poor",
+      "the state of being very poor",
+      "the state of being very poor"
+    ],
+    "trueMeaningPair": {
+      "correct": "Many families live in the state of being very poor.",
+      "flippedLogic": "Many families live in wealth."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Many families live in the state of being very poor.",
+        "flippedLogic": "Many families live in wealth."
+      },
+      {
+        "correct": "He grew up in the state of being very poor.",
+        "flippedLogic": "He grew up in wealth."
+      },
+      {
+        "correct": "The new job helped them escape the state of being very poor.",
+        "flippedLogic": "The new job helped them escape wealth."
+      }
+    ],
+    "decoys": [
+      "wealth",
+      "health"
+    ],
+    "hebrew": "עוני"
   },
   {
     "word": "crazy",
@@ -7993,16 +8101,43 @@
     "l1Hebrew": "נטל"
   },
   {
-    "lemma": "desert",
-    "level": 4,
-    "chillSentence": "Nothing grows in the hot and dry sandy desert.",
-    "sharpSentence": "Extreme arid conditions define the geographical ecosystem of the Sahara desert.",
-    "l2Rephrase": "very dry, sandy region",
-    "synonymDistractors": [
-      "dense forest",
-      "tropical wetland"
+    "word": "desert",
+    "difficulty": 4,
+    "sentences": [
+      "Camels can cross the desert.",
+      "It hardly rains in the desert.",
+      "We drove through the desert all day."
     ],
-    "l1Hebrew": "מדבר"
+    "plainMeaning": "a very dry area with sand and few plants",
+    "everyday": "very dry area with sand and few plants",
+    "everydays": [
+      "very dry area with sand",
+      "very dry area with sand",
+      "very dry area with sand"
+    ],
+    "trueMeaningPair": {
+      "correct": "Camels can cross the very dry area with sand.",
+      "flippedLogic": "Camels can cross the jungle."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Camels can cross the very dry area with sand.",
+        "flippedLogic": "Camels can cross the jungle."
+      },
+      {
+        "correct": "It hardly rains in the very dry area with sand.",
+        "flippedLogic": "It hardly rains in the jungle."
+      },
+      {
+        "correct": "We drove through the very dry area with sand all day.",
+        "flippedLogic": "We drove through the jungle all day."
+      }
+    ],
+    "decoys": [
+      "jungle",
+      "meadow"
+    ],
+    "hebrew": "מדבר"
   },
   {
     "lemma": "mate",
@@ -10459,17 +10594,43 @@
     "hebrew": "להציל"
   },
   {
-    "lemma": "mess",
-    "level": 4,
-    "style": "neutral",
-    "chillSentence": "Please clean up your bedroom because it is a total mess.",
-    "sharpSentence": "Unorganized data files can create a major computational mess for analysts.",
-    "l2Rephrase": "a dirty or untidy state",
-    "synonymDistractors": [
-      "neat arrangement",
-      "clean system"
+    "word": "mess",
+    "difficulty": 4,
+    "sentences": [
+      "Your room is a total mess.",
+      "The kitchen was a complete mess.",
+      "The children left the mess on the floor."
     ],
-    "l1Hebrew": "בָּלָגָן"
+    "plainMeaning": "a place that is untidy or dirty",
+    "everyday": "untidy or dirty place",
+    "everydays": [
+      "untidy place",
+      "untidy place",
+      "untidy place"
+    ],
+    "trueMeaningPair": {
+      "correct": "Your room is a total untidy place.",
+      "flippedLogic": "Your room is a total order."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Your room is a total untidy place.",
+        "flippedLogic": "Your room is a total order."
+      },
+      {
+        "correct": "The kitchen was a complete untidy place.",
+        "flippedLogic": "The kitchen was a complete order."
+      },
+      {
+        "correct": "The children left the untidy place on the floor.",
+        "flippedLogic": "The children left the order on the floor."
+      }
+    ],
+    "decoys": [
+      "order",
+      "garden"
+    ],
+    "hebrew": "בלגן"
   },
   {
     "lemma": "preference",
@@ -11923,16 +12084,43 @@
     "l1Hebrew": "להניע"
   },
   {
-    "lemma": "laboratory",
-    "level": 4,
-    "chillSentence": "The science teacher invited us inside the school laboratory.",
-    "sharpSentence": "Researchers conducted the chemical synthesis inside a sterile, temperature-controlled laboratory.",
-    "l2Rephrase": "a room used for scientific work",
-    "synonymDistractors": [
-      "a public library",
-      "a factory floor"
+    "word": "laboratory",
+    "difficulty": 4,
+    "sentences": [
+      "The scientist works in a laboratory.",
+      "Students visited the laboratory.",
+      "The laboratory was full of test tubes."
     ],
-    "l1Hebrew": "מעבדה"
+    "plainMeaning": "a room where scientists do tests and experiments",
+    "everyday": "room where scientists do experiments",
+    "everydays": [
+      "room where scientists do experiments",
+      "room where scientists do experiments",
+      "room where scientists do experiments"
+    ],
+    "trueMeaningPair": {
+      "correct": "The scientist works in a room where scientists do experiments.",
+      "flippedLogic": "The scientist works in a library."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The scientist works in a room where scientists do experiments.",
+        "flippedLogic": "The scientist works in a library."
+      },
+      {
+        "correct": "Students visited the room where scientists do experiments.",
+        "flippedLogic": "Students visited the library."
+      },
+      {
+        "correct": "The room where scientists do experiments was full of test tubes.",
+        "flippedLogic": "The library was full of test tubes."
+      }
+    ],
+    "decoys": [
+      "library",
+      "kitchen"
+    ],
+    "hebrew": "מעבדה"
   },
   {
     "lemma": "mortgage",
@@ -11971,16 +12159,43 @@
     "l1Hebrew": "תשוקה"
   },
   {
-    "lemma": "champion",
-    "level": 4,
-    "chillSentence": "She decided to champion the local animal shelter this year.",
-    "sharpSentence": "Researchers often champion innovative methodologies to secure critical grant funding for projects.",
-    "l2Rephrase": "to publicly support a cause",
-    "synonymDistractors": [
-      "to defeat an opponent",
-      "to organize an event"
+    "word": "champion",
+    "difficulty": 4,
+    "sentences": [
+      "She is a champion.",
+      "The champion held up the cup.",
+      "He became a champion at fifteen."
     ],
-    "l1Hebrew": "להילחם עבור, לתמוך ב-"
+    "plainMeaning": "a person who has won a big contest",
+    "everyday": "person who wins a contest",
+    "everydays": [
+      "person who has won a big contest",
+      "person who has won a big contest",
+      "person who wins big contests"
+    ],
+    "trueMeaningPair": {
+      "correct": "She is a person who has won a big contest.",
+      "flippedLogic": "She is a loser."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is a person who has won a big contest.",
+        "flippedLogic": "She is a loser."
+      },
+      {
+        "correct": "The person who has won a big contest held up the cup.",
+        "flippedLogic": "The loser held up the cup."
+      },
+      {
+        "correct": "He became a person who wins big contests at fifteen.",
+        "flippedLogic": "He became a loser at fifteen."
+      }
+    ],
+    "decoys": [
+      "loser",
+      "judge"
+    ],
+    "hebrew": "אלוף"
   },
   {
     "lemma": "fulfill",
@@ -13301,16 +13516,43 @@
     "l1Hebrew": "הוצאה כספית"
   },
   {
-    "lemma": "joy",
-    "level": 4,
-    "chillSentence": "Watching my little puppy sleep brings me so much joy.",
-    "sharpSentence": "Psychological studies indicate that altruistic behavior correlates strongly with sustained personal joy.",
-    "l2Rephrase": "a feeling of great happiness",
-    "synonymDistractors": [
-      "deep sadness",
-      "mild anger"
+    "word": "joy",
+    "difficulty": 4,
+    "sentences": [
+      "She jumped for joy.",
+      "The news filled us with joy.",
+      "Children are full of joy."
     ],
-    "l1Hebrew": "שמחה"
+    "plainMeaning": "a feeling of great happiness",
+    "everyday": "great happiness",
+    "everydays": [
+      "great happiness",
+      "great happiness",
+      "great happiness"
+    ],
+    "trueMeaningPair": {
+      "correct": "She jumped for great happiness.",
+      "flippedLogic": "She jumped for sadness."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She jumped for great happiness.",
+        "flippedLogic": "She jumped for sadness."
+      },
+      {
+        "correct": "The news filled us with great happiness.",
+        "flippedLogic": "The news filled us with sadness."
+      },
+      {
+        "correct": "Children are full of great happiness.",
+        "flippedLogic": "Children are full of fear."
+      }
+    ],
+    "decoys": [
+      "sadness",
+      "fear"
+    ],
+    "hebrew": "שמחה"
   },
   {
     "lemma": "pregnant",
@@ -14711,16 +14953,43 @@
     "hebrew": "מובחן"
   },
   {
-    "lemma": "humor",
-    "level": 4,
-    "chillSentence": "His dry humor always makes everyone laugh during stressful moments.",
-    "sharpSentence": "Researchers study how a sense of humor influences psychological resilience during chronic stress.",
-    "l2Rephrase": "The quality of being funny.",
-    "synonymDistractors": [
-      "Deep sadness",
-      "Strict anger"
+    "word": "humor",
+    "difficulty": 4,
+    "sentences": [
+      "She has a great sense of humor.",
+      "The movie is full of humor.",
+      "He used humor to calm everyone down."
     ],
-    "l1Hebrew": "הומור"
+    "plainMeaning": "the quality of being funny",
+    "everyday": "quality of being funny",
+    "everydays": [
+      "being funny",
+      "jokes",
+      "jokes"
+    ],
+    "trueMeaningPair": {
+      "correct": "She has a great sense of being funny.",
+      "flippedLogic": "She has a great sense of anger."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She has a great sense of being funny.",
+        "flippedLogic": "She has a great sense of anger."
+      },
+      {
+        "correct": "The movie is full of jokes.",
+        "flippedLogic": "The movie is full of anger."
+      },
+      {
+        "correct": "He used jokes to calm everyone down.",
+        "flippedLogic": "He used anger to calm everyone down."
+      }
+    ],
+    "decoys": [
+      "anger",
+      "silence"
+    ],
+    "hebrew": "הומור"
   },
   {
     "lemma": "limitation",
@@ -15419,16 +15688,43 @@
     ]
   },
   {
-    "lemma": "jury",
-    "level": 4,
-    "chillSentence": "The jury took three hours to reach a verdict.",
-    "sharpSentence": "A sequestered jury must deliberate in isolation until reaching a unanimous decision.",
-    "l1Hebrew": "חֻבְרַת מִשְׁפָּט",
-    "l2Rephrase": "Group deciding a legal case.",
-    "synonymDistractors": [
-      "defense team",
-      "court judge"
-    ]
+    "word": "jury",
+    "difficulty": 4,
+    "sentences": [
+      "The jury found him guilty.",
+      "The jury listened to the witness.",
+      "The jury needed two days to decide."
+    ],
+    "plainMeaning": "a group of people who decide if someone is guilty in a court",
+    "everyday": "group of people who decide in a court case",
+    "everydays": [
+      "group who decide in a court case",
+      "group who decide in a court case",
+      "group who decide in a court case"
+    ],
+    "trueMeaningPair": {
+      "correct": "The group who decide in a court case found him guilty.",
+      "flippedLogic": "The audience found him guilty."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The group who decide in a court case found him guilty.",
+        "flippedLogic": "The audience found him guilty."
+      },
+      {
+        "correct": "The group who decide in a court case listened to the witness.",
+        "flippedLogic": "The audience listened to the witness."
+      },
+      {
+        "correct": "The group who decide in a court case needed two days to decide.",
+        "flippedLogic": "The audience needed two days to decide."
+      }
+    ],
+    "decoys": [
+      "audience",
+      "crowd"
+    ],
+    "hebrew": "חבר מושבעים"
   },
   {
     "lemma": "cooperation",
