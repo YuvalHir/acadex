@@ -5402,17 +5402,43 @@
     "hebrew": "מדהים / יוצא דופן"
   },
   {
-    "lemma": "tune",
-    "level": 4,
-    "allowed_level": 4,
-    "chillSentence": "I cannot get this catchy pop tune out of my head.",
-    "sharpSentence": "A professional musician must carefully tune the acoustic guitar before every performance.",
-    "l2Rephrase": "A pleasant musical melody.",
-    "synonymDistractors": [
-      "silent movie",
-      "heavy box"
+    "word": "tune",
+    "difficulty": 4,
+    "sentences": [
+      "She hummed a happy tune.",
+      "I cannot get that tune out of my head.",
+      "He played a simple tune on the flute."
     ],
-    "l1Hebrew": "מנגינה"
+    "plainMeaning": "a short pattern of notes that is easy to remember",
+    "everyday": "melody",
+    "everydays": [
+      "melody",
+      "melody",
+      "melody"
+    ],
+    "trueMeaningPair": {
+      "correct": "She hummed a happy melody.",
+      "flippedLogic": "She hummed a happy noise."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She hummed a happy melody.",
+        "flippedLogic": "She hummed a happy noise."
+      },
+      {
+        "correct": "I cannot get that melody out of my head.",
+        "flippedLogic": "I cannot get that noise out of my head."
+      },
+      {
+        "correct": "He played a simple melody on the flute.",
+        "flippedLogic": "He played a simple noise on the flute."
+      }
+    ],
+    "decoys": [
+      "noise",
+      "word"
+    ],
+    "hebrew": "מנגינה"
   },
   {
     "lemma": "grass",
@@ -10329,17 +10355,43 @@
     "hebrew": "להגיב"
   },
   {
-    "lemma": "lecture",
-    "level": 4,
-    "style": "neutral",
-    "chillSentence": "Professor Smith will deliver an interesting lecture on modern history.",
-    "sharpSentence": "The keynote lecture explored advanced neural network architectures for machine translation.",
-    "l2Rephrase": "an educational talk to an audience",
-    "synonymDistractors": [
-      "silent reading",
-      "group workout"
+    "word": "lecture",
+    "difficulty": 4,
+    "sentences": [
+      "The professor gave a lecture on space.",
+      "I fell asleep during the lecture.",
+      "The lecture lasted two hours."
     ],
-    "l1Hebrew": "הַרְצָאָה"
+    "plainMeaning": "a long talk that a teacher gives to a class",
+    "everyday": "long talk given to a class",
+    "everydays": [
+      "long talk",
+      "long talk",
+      "long talk"
+    ],
+    "trueMeaningPair": {
+      "correct": "The professor gave a long talk on space.",
+      "flippedLogic": "The professor gave an exam on space."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The professor gave a long talk on space.",
+        "flippedLogic": "The professor gave an exam on space."
+      },
+      {
+        "correct": "I fell asleep during the long talk.",
+        "flippedLogic": "I fell asleep during the party."
+      },
+      {
+        "correct": "The long talk lasted two hours.",
+        "flippedLogic": "The party lasted two hours."
+      }
+    ],
+    "decoys": [
+      "exam",
+      "party"
+    ],
+    "hebrew": "הרצאה"
   },
   {
     "lemma": "venture",
@@ -11291,16 +11343,43 @@
     "hebrew": "כועס"
   },
   {
-    "lemma": "greatly",
-    "level": 4,
-    "chillSentence": "Her helpful advice improved my cooking skills greatly today.",
-    "sharpSentence": "The new software upgrade improved data processing efficiency greatly across servers.",
-    "l2Rephrase": "by a large amount",
-    "synonymDistractors": [
-      "very slightly",
-      "only occasionally"
+    "word": "greatly",
+    "difficulty": 4,
+    "sentences": [
+      "We greatly enjoyed the trip.",
+      "Prices have greatly increased.",
+      "She was greatly surprised."
     ],
-    "l1Hebrew": "במידה רבה"
+    "plainMeaning": "very much; to a large degree",
+    "everyday": "very much",
+    "everydays": [
+      "very much",
+      "very much",
+      "very much"
+    ],
+    "trueMeaningPair": {
+      "correct": "We very much enjoyed the trip.",
+      "flippedLogic": "We slightly enjoyed the trip."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We very much enjoyed the trip.",
+        "flippedLogic": "We slightly enjoyed the trip."
+      },
+      {
+        "correct": "Prices have very much increased.",
+        "flippedLogic": "Prices have slightly increased."
+      },
+      {
+        "correct": "She was very much surprised.",
+        "flippedLogic": "She was slightly surprised."
+      }
+    ],
+    "decoys": [
+      "slightly",
+      "barely"
+    ],
+    "hebrew": "מאוד"
   },
   {
     "word": "visible",
@@ -11628,16 +11707,43 @@
     "l1Hebrew": "אקראי"
   },
   {
-    "lemma": "successfully",
-    "level": 4,
-    "chillSentence": "She successfully baked her very first loaf of sourdough bread.",
-    "sharpSentence": "The engineering team successfully deployed the software patch to all production servers.",
-    "l2Rephrase": "achieving the desired goal",
-    "synonymDistractors": [
-      "accidentally failed",
-      "partially finished"
+    "word": "successfully",
+    "difficulty": 4,
+    "sentences": [
+      "She finished the race successfully.",
+      "The doctors treated him successfully.",
+      "They launched the rocket successfully."
     ],
-    "l1Hebrew": "בהצלחה"
+    "plainMeaning": "in a way that reaches the goal",
+    "everyday": "without failing",
+    "everydays": [
+      "without failing",
+      "without failing",
+      "without failing"
+    ],
+    "trueMeaningPair": {
+      "correct": "She finished the race without failing.",
+      "flippedLogic": "She finished the race badly."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She finished the race without failing.",
+        "flippedLogic": "She finished the race badly."
+      },
+      {
+        "correct": "The doctors treated him without failing.",
+        "flippedLogic": "The doctors treated him poorly."
+      },
+      {
+        "correct": "They launched the rocket without failing.",
+        "flippedLogic": "They launched the rocket badly."
+      }
+    ],
+    "decoys": [
+      "badly",
+      "poorly"
+    ],
+    "hebrew": "בהצלחה"
   },
   {
     "lemma": "depress",
@@ -12255,16 +12361,43 @@
     "l1Hebrew": "להביך"
   },
   {
-    "lemma": "gallery",
-    "level": 4,
-    "chillSentence": "We visited an amazing art gallery downtown this afternoon.",
-    "sharpSentence": "The digital museum gallery displays interactive exhibits on evolutionary biology.",
-    "l2Rephrase": "A room displaying artwork",
-    "synonymDistractors": [
-      "storage warehouse",
-      "factory floor"
+    "word": "gallery",
+    "difficulty": 4,
+    "sentences": [
+      "We visited a gallery in Paris.",
+      "The gallery is open on Sundays.",
+      "Her paintings hang in a gallery."
     ],
-    "l1Hebrew": "גלריה"
+    "plainMeaning": "a room or building where art is shown",
+    "everyday": "room where art is shown",
+    "everydays": [
+      "room where art is shown",
+      "room where art is shown",
+      "room where art is shown"
+    ],
+    "trueMeaningPair": {
+      "correct": "We visited a room where art is shown in Paris.",
+      "flippedLogic": "We visited a kitchen in Paris."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We visited a room where art is shown in Paris.",
+        "flippedLogic": "We visited a kitchen in Paris."
+      },
+      {
+        "correct": "The room where art is shown is open on Sundays.",
+        "flippedLogic": "The kitchen is open on Sundays."
+      },
+      {
+        "correct": "Her paintings hang in a room where art is shown.",
+        "flippedLogic": "Her paintings hang in a garage."
+      }
+    ],
+    "decoys": [
+      "kitchen",
+      "garage"
+    ],
+    "hebrew": "גלריה"
   },
   {
     "lemma": "genetic",
@@ -13078,16 +13211,43 @@
     "hebrew": "להתמודד עם"
   },
   {
-    "lemma": "forever",
-    "level": 4,
-    "chillSentence": "Waiting for the bus in the rain felt like forever.",
-    "sharpSentence": "Radioactive isotopes decay slowly, remaining hazardous in the environment for almost forever.",
-    "l2Rephrase": "for all time without end",
-    "synonymDistractors": [
-      "very quickly",
-      "temporarily only"
+    "word": "forever",
+    "difficulty": 4,
+    "sentences": [
+      "I will love you forever.",
+      "The ice will not last forever.",
+      "He wants to live forever."
     ],
-    "l1Hebrew": "לנצח"
+    "plainMeaning": "for all time, without ever ending",
+    "everyday": "for all time",
+    "everydays": [
+      "for all time",
+      "for all time",
+      "for all time"
+    ],
+    "trueMeaningPair": {
+      "correct": "I will love you for all time.",
+      "flippedLogic": "I will love you briefly."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I will love you for all time.",
+        "flippedLogic": "I will love you briefly."
+      },
+      {
+        "correct": "The ice will not last for all time.",
+        "flippedLogic": "The ice will not last briefly."
+      },
+      {
+        "correct": "He wants to live for all time.",
+        "flippedLogic": "He wants to live briefly."
+      }
+    ],
+    "decoys": [
+      "briefly",
+      "yesterday"
+    ],
+    "hebrew": "לנצח"
   },
   {
     "word": "exceed",
@@ -13428,16 +13588,43 @@
     "l1Hebrew": "פסיכולוגי"
   },
   {
-    "lemma": "dramatically",
-    "level": 4,
-    "chillSentence": "The weather changed dramatically right after the afternoon picnic ended.",
-    "sharpSentence": "Global carbon emissions increased dramatically over the past three decades.",
-    "l2Rephrase": "by a large and sudden amount",
-    "synonymDistractors": [
-      "very slightly",
-      "barely noticeably"
+    "word": "dramatically",
+    "difficulty": 4,
+    "sentences": [
+      "Prices rose dramatically.",
+      "The weather changed dramatically.",
+      "Sales fell dramatically."
     ],
-    "l1Hebrew": "באופן דרמטי"
+    "plainMeaning": "in a sudden and very large way",
+    "everyday": "very quickly and by a large amount",
+    "everydays": [
+      "very quickly and by a large amount",
+      "very quickly and by a large amount",
+      "very quickly and by a large amount"
+    ],
+    "trueMeaningPair": {
+      "correct": "Prices rose very quickly and by a large amount.",
+      "flippedLogic": "Prices rose slightly."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Prices rose very quickly and by a large amount.",
+        "flippedLogic": "Prices rose slightly."
+      },
+      {
+        "correct": "The weather changed very quickly and by a large amount.",
+        "flippedLogic": "The weather changed slightly."
+      },
+      {
+        "correct": "Sales fell very quickly and by a large amount.",
+        "flippedLogic": "Sales fell slowly."
+      }
+    ],
+    "decoys": [
+      "slightly",
+      "slowly"
+    ],
+    "hebrew": "באופן דרמטי"
   },
   {
     "lemma": "stake",
@@ -15145,16 +15332,43 @@
     "hebrew": "ירח"
   },
   {
-    "lemma": "presumably",
-    "level": 4,
-    "chillSentence": "She will presumably arrive on the early morning train.",
-    "sharpSentence": "The archaeological artifact is presumably from the Bronze Age based on carbon dating.",
-    "l1Hebrew": "כְּנִרְאֶה",
-    "l2Rephrase": "Used to convey what is likely.",
-    "synonymDistractors": [
-      "proven fact",
-      "impossible outcome"
-    ]
+    "word": "presumably",
+    "difficulty": 4,
+    "sentences": [
+      "He is presumably at home.",
+      "She is presumably tired after the trip.",
+      "The shop is presumably closed."
+    ],
+    "plainMeaning": "as you would expect, without being sure",
+    "everyday": "most likely",
+    "everydays": [
+      "most likely",
+      "most likely",
+      "most likely"
+    ],
+    "trueMeaningPair": {
+      "correct": "He is most likely at home.",
+      "flippedLogic": "He is never at home."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He is most likely at home.",
+        "flippedLogic": "He is never at home."
+      },
+      {
+        "correct": "She is most likely tired after the trip.",
+        "flippedLogic": "She is never tired after the trip."
+      },
+      {
+        "correct": "The shop is most likely closed.",
+        "flippedLogic": "The shop is never closed."
+      }
+    ],
+    "decoys": [
+      "certainly",
+      "never"
+    ],
+    "hebrew": "ככל הנראה"
   },
   {
     "lemma": "bless",
@@ -16098,16 +16312,43 @@
     "l1Hebrew": "חבות / אחריות משפטית"
   },
   {
-    "lemma": "surprisingly",
-    "level": 4,
-    "chillSentence": "The old movie turned out to be surprisingly funny.",
-    "sharpSentence": "The bacterium survived under surprisingly extreme thermal conditions in the hot spring.",
-    "l2Rephrase": "In an unexpected way.",
-    "synonymDistractors": [
-      "predictably enough",
-      "boringly slow"
+    "word": "surprisingly",
+    "difficulty": 4,
+    "sentences": [
+      "The test was surprisingly easy.",
+      "She was surprisingly calm.",
+      "The soup tasted surprisingly good."
     ],
-    "l1Hebrew": "באופן מפתיע"
+    "plainMeaning": "in a way that you did not expect",
+    "everyday": "unexpectedly",
+    "everydays": [
+      "unexpectedly",
+      "unexpectedly",
+      "unexpectedly"
+    ],
+    "trueMeaningPair": {
+      "correct": "The test was unexpectedly easy.",
+      "flippedLogic": "The test was predictably easy."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The test was unexpectedly easy.",
+        "flippedLogic": "The test was predictably easy."
+      },
+      {
+        "correct": "She was unexpectedly calm.",
+        "flippedLogic": "She was predictably calm."
+      },
+      {
+        "correct": "The soup tasted unexpectedly good.",
+        "flippedLogic": "The soup tasted predictably good."
+      }
+    ],
+    "decoys": [
+      "predictably",
+      "never"
+    ],
+    "hebrew": "באופן מפתיע"
   },
   {
     "lemma": "extract",
@@ -17800,17 +18041,43 @@
     "l1Hebrew": "התאמה"
   },
   {
-    "lemma": "reasonably",
-    "level": 4,
-    "currentLevel": 4,
-    "chillSentence": "The weather today is reasonably warm for November.",
-    "sharpSentence": "The results can be reasonably expected to replicate under controlled laboratory conditions.",
-    "l2Rephrase": "To a fair or acceptable degree.",
-    "synonymDistractors": [
-      "impossible",
-      "extremely loudly"
+    "word": "reasonably",
+    "difficulty": 4,
+    "sentences": [
+      "The hotel was reasonably cheap.",
+      "He speaks English reasonably well.",
+      "The room is reasonably clean."
     ],
-    "l1Hebrew": "באופן סביר"
+    "plainMeaning": "to a fair degree",
+    "everyday": "fairly",
+    "everydays": [
+      "fairly",
+      "fairly",
+      "fairly"
+    ],
+    "trueMeaningPair": {
+      "correct": "The hotel was fairly cheap.",
+      "flippedLogic": "The hotel was extremely cheap."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The hotel was fairly cheap.",
+        "flippedLogic": "The hotel was extremely cheap."
+      },
+      {
+        "correct": "He speaks English fairly well.",
+        "flippedLogic": "He speaks English extremely well."
+      },
+      {
+        "correct": "The room is fairly clean.",
+        "flippedLogic": "The room is extremely clean."
+      }
+    ],
+    "decoys": [
+      "extremely",
+      "never"
+    ],
+    "hebrew": "סביר"
   },
   {
     "lemma": "filter",
@@ -17990,17 +18257,43 @@
     "hebrew": "זר"
   },
   {
-    "lemma": "shade",
-    "level": 4,
-    "currentLevel": 4,
-    "chillSentence": "We sat in the cool shade under the large oak tree.",
-    "sharpSentence": "Photoreceptor cells in the retina detect varying levels of light and shade.",
-    "l2Rephrase": "Area blocked from direct sunlight.",
-    "synonymDistractors": [
-      "bright light",
-      "open space"
+    "word": "shade",
+    "difficulty": 4,
+    "sentences": [
+      "We sat in the shade under a tree.",
+      "It is hot, so let's find some shade.",
+      "The dog slept in the shade."
     ],
-    "l1Hebrew": "צל"
+    "plainMeaning": "a cool area where the sun does not reach",
+    "everyday": "cool area out of the sun",
+    "everydays": [
+      "cool area out of the sun",
+      "cool area out of the sun",
+      "cool area out of the sun"
+    ],
+    "trueMeaningPair": {
+      "correct": "We sat in the cool area out of the sun under a tree.",
+      "flippedLogic": "We sat in the sunshine under a tree."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We sat in the cool area out of the sun under a tree.",
+        "flippedLogic": "We sat in the sunshine under a tree."
+      },
+      {
+        "correct": "It is hot, so let's find some cool area out of the sun.",
+        "flippedLogic": "It is hot, so let's find some sunshine."
+      },
+      {
+        "correct": "The dog slept in the cool area out of the sun.",
+        "flippedLogic": "The dog slept in the sunshine."
+      }
+    ],
+    "decoys": [
+      "sunshine",
+      "heat"
+    ],
+    "hebrew": "צל"
   },
   {
     "word": "grain",
@@ -19194,16 +19487,43 @@
     "l1Hebrew": "חושך"
   },
   {
-    "lemma": "tournament",
-    "level": 4,
-    "chillSentence": "Our school soccer team won every match in the local tournament.",
-    "sharpSentence": "The chess tournament utilized a Swiss-system format to determine the champion.",
-    "l2Rephrase": "competitive series of sports games",
-    "synonymDistractors": [
-      "casual practice",
-      "single race"
+    "word": "tournament",
+    "difficulty": 4,
+    "sentences": [
+      "Our team won the tournament.",
+      "The chess tournament starts tomorrow.",
+      "She played well in the tournament."
     ],
-    "l1Hebrew": "טורניר"
+    "plainMeaning": "a contest in which many players or teams play to find a winner",
+    "everyday": "contest with many games to find a winner",
+    "everydays": [
+      "contest with many games",
+      "contest with many games",
+      "contest with many games"
+    ],
+    "trueMeaningPair": {
+      "correct": "Our team won the contest with many games.",
+      "flippedLogic": "Our team won the lesson."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Our team won the contest with many games.",
+        "flippedLogic": "Our team won the lesson."
+      },
+      {
+        "correct": "The chess contest with many games starts tomorrow.",
+        "flippedLogic": "The chess lesson starts tomorrow."
+      },
+      {
+        "correct": "She played well in the contest with many games.",
+        "flippedLogic": "She played well in the journey."
+      }
+    ],
+    "decoys": [
+      "lesson",
+      "journey"
+    ],
+    "hebrew": "טורניר"
   },
   {
     "lemma": "registration",

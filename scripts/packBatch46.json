@@ -1,0 +1,410 @@
+[
+ {
+  "word": "forever",
+  "sentences": [
+   "I will love you forever.",
+   "The ice will not last forever.",
+   "He wants to live forever."
+  ],
+  "plainMeaning": "for all time, without ever ending",
+  "everyday": "for all time",
+  "everydays": [
+   "for all time",
+   "for all time",
+   "for all time"
+  ],
+  "hebrew": "לנצח",
+  "decoys": [
+   "briefly",
+   "yesterday"
+  ],
+  "pairs": [
+   [
+    "I will love you for all time.",
+    "I will love you briefly."
+   ],
+   [
+    "The ice will not last for all time.",
+    "The ice will not last briefly."
+   ],
+   [
+    "He wants to live for all time.",
+    "He wants to live briefly."
+   ]
+  ]
+ },
+ {
+  "word": "greatly",
+  "sentences": [
+   "We greatly enjoyed the trip.",
+   "Prices have greatly increased.",
+   "She was greatly surprised."
+  ],
+  "plainMeaning": "very much; to a large degree",
+  "everyday": "very much",
+  "everydays": [
+   "very much",
+   "very much",
+   "very much"
+  ],
+  "hebrew": "מאוד",
+  "decoys": [
+   "slightly",
+   "barely"
+  ],
+  "pairs": [
+   [
+    "We very much enjoyed the trip.",
+    "We slightly enjoyed the trip."
+   ],
+   [
+    "Prices have very much increased.",
+    "Prices have slightly increased."
+   ],
+   [
+    "She was very much surprised.",
+    "She was slightly surprised."
+   ]
+  ]
+ },
+ {
+  "word": "surprisingly",
+  "sentences": [
+   "The test was surprisingly easy.",
+   "She was surprisingly calm.",
+   "The soup tasted surprisingly good."
+  ],
+  "plainMeaning": "in a way that you did not expect",
+  "everyday": "unexpectedly",
+  "everydays": [
+   "unexpectedly",
+   "unexpectedly",
+   "unexpectedly"
+  ],
+  "hebrew": "באופן מפתיע",
+  "decoys": [
+   "predictably",
+   "never"
+  ],
+  "pairs": [
+   [
+    "The test was unexpectedly easy.",
+    "The test was predictably easy."
+   ],
+   [
+    "She was unexpectedly calm.",
+    "She was predictably calm."
+   ],
+   [
+    "The soup tasted unexpectedly good.",
+    "The soup tasted predictably good."
+   ]
+  ]
+ },
+ {
+  "word": "successfully",
+  "sentences": [
+   "She finished the race successfully.",
+   "The doctors treated him successfully.",
+   "They launched the rocket successfully."
+  ],
+  "plainMeaning": "in a way that reaches the goal",
+  "everyday": "without failing",
+  "everydays": [
+   "without failing",
+   "without failing",
+   "without failing"
+  ],
+  "hebrew": "בהצלחה",
+  "decoys": [
+   "badly",
+   "poorly"
+  ],
+  "pairs": [
+   [
+    "She finished the race without failing.",
+    "She finished the race badly."
+   ],
+   [
+    "The doctors treated him without failing.",
+    "The doctors treated him poorly."
+   ],
+   [
+    "They launched the rocket without failing.",
+    "They launched the rocket badly."
+   ]
+  ]
+ },
+ {
+  "word": "reasonably",
+  "sentences": [
+   "The hotel was reasonably cheap.",
+   "He speaks English reasonably well.",
+   "The room is reasonably clean."
+  ],
+  "plainMeaning": "to a fair degree",
+  "everyday": "fairly",
+  "everydays": [
+   "fairly",
+   "fairly",
+   "fairly"
+  ],
+  "hebrew": "סביר",
+  "decoys": [
+   "extremely",
+   "never"
+  ],
+  "pairs": [
+   [
+    "The hotel was fairly cheap.",
+    "The hotel was extremely cheap."
+   ],
+   [
+    "He speaks English fairly well.",
+    "He speaks English extremely well."
+   ],
+   [
+    "The room is fairly clean.",
+    "The room is extremely clean."
+   ]
+  ]
+ },
+ {
+  "word": "dramatically",
+  "sentences": [
+   "Prices rose dramatically.",
+   "The weather changed dramatically.",
+   "Sales fell dramatically."
+  ],
+  "plainMeaning": "in a sudden and very large way",
+  "everyday": "very quickly and by a large amount",
+  "everydays": [
+   "very quickly and by a large amount",
+   "very quickly and by a large amount",
+   "very quickly and by a large amount"
+  ],
+  "hebrew": "באופן דרמטי",
+  "decoys": [
+   "slightly",
+   "slowly"
+  ],
+  "pairs": [
+   [
+    "Prices rose very quickly and by a large amount.",
+    "Prices rose slightly."
+   ],
+   [
+    "The weather changed very quickly and by a large amount.",
+    "The weather changed slightly."
+   ],
+   [
+    "Sales fell very quickly and by a large amount.",
+    "Sales fell slowly."
+   ]
+  ]
+ },
+ {
+  "word": "presumably",
+  "sentences": [
+   "He is presumably at home.",
+   "She is presumably tired after the trip.",
+   "The shop is presumably closed."
+  ],
+  "plainMeaning": "as you would expect, without being sure",
+  "everyday": "most likely",
+  "everydays": [
+   "most likely",
+   "most likely",
+   "most likely"
+  ],
+  "hebrew": "ככל הנראה",
+  "decoys": [
+   "certainly",
+   "never"
+  ],
+  "pairs": [
+   [
+    "He is most likely at home.",
+    "He is never at home."
+   ],
+   [
+    "She is most likely tired after the trip.",
+    "She is never tired after the trip."
+   ],
+   [
+    "The shop is most likely closed.",
+    "The shop is never closed."
+   ]
+  ]
+ },
+ {
+  "word": "gallery",
+  "sentences": [
+   "We visited a gallery in Paris.",
+   "The gallery is open on Sundays.",
+   "Her paintings hang in a gallery."
+  ],
+  "plainMeaning": "a room or building where art is shown",
+  "everyday": "room where art is shown",
+  "everydays": [
+   "room where art is shown",
+   "room where art is shown",
+   "room where art is shown"
+  ],
+  "hebrew": "גלריה",
+  "decoys": [
+   "kitchen",
+   "garage"
+  ],
+  "pairs": [
+   [
+    "We visited a room where art is shown in Paris.",
+    "We visited a kitchen in Paris."
+   ],
+   [
+    "The room where art is shown is open on Sundays.",
+    "The kitchen is open on Sundays."
+   ],
+   [
+    "Her paintings hang in a room where art is shown.",
+    "Her paintings hang in a garage."
+   ]
+  ]
+ },
+ {
+  "word": "lecture",
+  "sentences": [
+   "The professor gave a lecture on space.",
+   "I fell asleep during the lecture.",
+   "The lecture lasted two hours."
+  ],
+  "plainMeaning": "a long talk that a teacher gives to a class",
+  "everyday": "long talk given to a class",
+  "everydays": [
+   "long talk",
+   "long talk",
+   "long talk"
+  ],
+  "hebrew": "הרצאה",
+  "decoys": [
+   "exam",
+   "party"
+  ],
+  "pairs": [
+   [
+    "The professor gave a long talk on space.",
+    "The professor gave an exam on space."
+   ],
+   [
+    "I fell asleep during the long talk.",
+    "I fell asleep during the party."
+   ],
+   [
+    "The long talk lasted two hours.",
+    "The party lasted two hours."
+   ]
+  ]
+ },
+ {
+  "word": "tune",
+  "sentences": [
+   "She hummed a happy tune.",
+   "I cannot get that tune out of my head.",
+   "He played a simple tune on the flute."
+  ],
+  "plainMeaning": "a short pattern of notes that is easy to remember",
+  "everyday": "melody",
+  "everydays": [
+   "melody",
+   "melody",
+   "melody"
+  ],
+  "hebrew": "מנגינה",
+  "decoys": [
+   "noise",
+   "word"
+  ],
+  "pairs": [
+   [
+    "She hummed a happy melody.",
+    "She hummed a happy noise."
+   ],
+   [
+    "I cannot get that melody out of my head.",
+    "I cannot get that noise out of my head."
+   ],
+   [
+    "He played a simple melody on the flute.",
+    "He played a simple noise on the flute."
+   ]
+  ]
+ },
+ {
+  "word": "tournament",
+  "sentences": [
+   "Our team won the tournament.",
+   "The chess tournament starts tomorrow.",
+   "She played well in the tournament."
+  ],
+  "plainMeaning": "a contest in which many players or teams play to find a winner",
+  "everyday": "contest with many games to find a winner",
+  "everydays": [
+   "contest with many games",
+   "contest with many games",
+   "contest with many games"
+  ],
+  "hebrew": "טורניר",
+  "decoys": [
+   "lesson",
+   "journey"
+  ],
+  "pairs": [
+   [
+    "Our team won the contest with many games.",
+    "Our team won the lesson."
+   ],
+   [
+    "The chess contest with many games starts tomorrow.",
+    "The chess lesson starts tomorrow."
+   ],
+   [
+    "She played well in the contest with many games.",
+    "She played well in the journey."
+   ]
+  ]
+ },
+ {
+  "word": "shade",
+  "sentences": [
+   "We sat in the shade under a tree.",
+   "It is hot, so let's find some shade.",
+   "The dog slept in the shade."
+  ],
+  "plainMeaning": "a cool area where the sun does not reach",
+  "everyday": "cool area out of the sun",
+  "everydays": [
+   "cool area out of the sun",
+   "cool area out of the sun",
+   "cool area out of the sun"
+  ],
+  "hebrew": "צל",
+  "decoys": [
+   "sunshine",
+   "heat"
+  ],
+  "pairs": [
+   [
+    "We sat in the cool area out of the sun under a tree.",
+    "We sat in the sunshine under a tree."
+   ],
+   [
+    "It is hot, so let's find some cool area out of the sun.",
+    "It is hot, so let's find some sunshine."
+   ],
+   [
+    "The dog slept in the cool area out of the sun.",
+    "The dog slept in the sunshine."
+   ]
+  ]
+ }
+]
