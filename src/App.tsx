@@ -381,7 +381,7 @@ export function App() {
 
   return (
     <div className="min-h-dvh bg-[var(--bg-canvas)] text-[var(--text-primary)]">
-      <main className="pt-safe mx-auto max-w-2xl px-4 pb-28">
+      <main className="pt-safe mx-auto max-w-2xl px-4 pb-[calc(6.5rem+env(safe-area-inset-bottom))]">
         <div className="mb-2 flex shrink-0 items-center justify-between pt-1">
           <div className="flex items-center gap-2">
             <div className="editorial-surface flex h-6 w-6 items-center justify-center rounded-md text-[11px] font-semibold text-[var(--text-primary)]">
