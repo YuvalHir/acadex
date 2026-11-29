@@ -79,6 +79,46 @@ export function SettingsView({
     }
   };
 
+  const [displayInfo, setDisplayInfo] = useState<string | null>(null);
+  // Read-only diagnostic: layout/viewport numbers only, nothing secret, nothing is stored or sent.
+  const toggleDisplayInfo = () => {
+    if (displayInfo) {
+      setDisplayInfo(null);
+      return;
+    }
+    const probe = document.createElement('div');
+    probe.style.cssText =
+      'position:fixed;visibility:hidden;pointer-events:none;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)';
+    document.body.appendChild(probe);
+    const cs = getComputedStyle(probe);
+    const insets = [cs.paddingTop, cs.paddingRight, cs.paddingBottom, cs.paddingLeft].join(' / ');
+    probe.remove();
+    const vv = window.visualViewport;
+    const nav = document.querySelector('nav')?.getBoundingClientRect();
+    const root = document.getElementById('root');
+    const standalone =
+      window.matchMedia('(display-mode: standalone)').matches ||
+      (navigator as Navigator & { standalone?: boolean }).standalone === true;
+    const iosVer = /OS (\d+[_\d]*)/.exec(navigator.userAgent)?.[1]?.replace(/_/g, '.') ?? 'n/a';
+    const statusMeta = document.querySelector('meta[name="apple-mobile-web-app-status-bar-style"]');
+    const lines = [
+      `app ${__APP_VERSION__}`,
+      `standalone: ${standalone ? 'yes' : 'no'}`,
+      `status-bar meta in page: ${statusMeta ? statusMeta.getAttribute('content') : 'absent'}`,
+      `window: ${window.innerWidth} x ${window.innerHeight}`,
+      `visualViewport: ${vv ? `${Math.round(vv.width)} x ${Math.round(vv.height)} @ ${Math.round(vv.offsetTop)}` : 'n/a'}`,
+      `screen: ${screen.width} x ${screen.height} (avail ${screen.availWidth} x ${screen.availHeight})`,
+      `pixel ratio: ${window.devicePixelRatio}`,
+      `safe insets t/r/b/l: ${insets}`,
+      `html height: ${document.documentElement.clientHeight}`,
+      `root height: ${Math.round(root?.getBoundingClientRect().height ?? 0)}`,
+      `nav bottom: ${nav ? Math.round(nav.bottom) : 'n/a'}`,
+      `scrollY: ${Math.round(window.scrollY)}`,
+      `UA iOS (may be frozen): ${iosVer}`,
+    ];
+    setDisplayInfo(lines.join('\n'));
+  };
+
   const handleProviderChange = (provider: LLMProvider) => {
     const defaultModel =
       provider === 'gemini' ? 'gemini-3.5-flash-lite' : 'llama-3.3-70b-versatile';
@@ -539,6 +579,20 @@ export function SettingsView({
       <p className="font-mono-tabular pb-2 text-center text-xs text-[var(--text-muted)]">
         Version {__APP_VERSION__}
       </p>
+      <div className="pb-2 text-center">
+        <button
+          type="button"
+          onClick={toggleDisplayInfo}
+          className="text-[11px] font-medium text-[var(--text-muted)] underline-offset-2 hover:underline"
+        >
+          {displayInfo ? 'Hide display info' : 'Display info'}
+        </button>
+        {displayInfo && (
+          <pre className="font-mono-tabular mx-auto mt-2 max-w-sm whitespace-pre-wrap rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] px-3 py-2 text-left text-[11px] leading-relaxed text-[var(--text-primary)]">
+            {displayInfo}
+          </pre>
+        )}
+      </div>
     </div>
   );
 }
