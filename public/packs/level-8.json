@@ -669,16 +669,43 @@
     "l1Hebrew": "מטריצה"
   },
   {
-    "lemma": "maximize",
-    "level": 8,
-    "chillSentence": "Try to maximize your study time before the big exam.",
-    "sharpSentence": "Engineers optimize system performance to maximize energy efficiency under heavy computational loads.",
-    "l2Rephrase": "make as large as possible",
-    "synonymDistractors": [
-      "minimize",
-      "mobilize"
+    "word": "maximize",
+    "difficulty": 8,
+    "sentences": [
+      "Firms maximize profit.",
+      "Sit near the window to maximize the view.",
+      "We want to maximize results."
     ],
-    "l1Hebrew": "למקסם"
+    "plainMeaning": "to make something as large or good as possible",
+    "everyday": "make the most of",
+    "everydays": [
+      "increase",
+      "get the most from",
+      "increase"
+    ],
+    "trueMeaningPair": {
+      "correct": "Firms maximize profit.",
+      "flippedLogic": "Firms ignore profit."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Firms maximize profit.",
+        "flippedLogic": "Firms ignore profit."
+      },
+      {
+        "correct": "Sit near the window to maximize the view.",
+        "flippedLogic": "Sit near the wall to hide the view."
+      },
+      {
+        "correct": "We want to maximize results.",
+        "flippedLogic": "We want to waste results."
+      }
+    ],
+    "decoys": [
+      "reduce",
+      "waste"
+    ],
+    "hebrew": "למקסם"
   },
   {
     "lemma": "meaningful",
@@ -753,16 +780,43 @@
     "l1Hebrew": "ממברנה"
   },
   {
-    "lemma": "memorize",
-    "level": 8,
-    "chillSentence": "I tried to memorize all the phone numbers on the fridge.",
-    "sharpSentence": "Actors must memorize vast scripts before the theatrical production begins its official run.",
-    "l2Rephrase": "commit to memory",
-    "synonymDistractors": [
-      "forget quickly",
-      "invent details"
+    "word": "memorize",
+    "difficulty": 8,
+    "sentences": [
+      "Actors memorize their lines.",
+      "I tried to memorize the poem.",
+      "You must memorize the code."
     ],
-    "l1Hebrew": "לשנן"
+    "plainMeaning": "to learn something so you can remember it exactly",
+    "everyday": "learn by heart",
+    "everydays": [
+      "learn by heart",
+      "learn by heart",
+      "learn by heart"
+    ],
+    "trueMeaningPair": {
+      "correct": "Actors memorize their lines.",
+      "flippedLogic": "Actors forget their lines."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Actors memorize their lines.",
+        "flippedLogic": "Actors forget their lines."
+      },
+      {
+        "correct": "I tried to memorize the poem.",
+        "flippedLogic": "I tried to forget the poem."
+      },
+      {
+        "correct": "You must memorize the code.",
+        "flippedLogic": "You must forget the code."
+      }
+    ],
+    "decoys": [
+      "forget",
+      "write"
+    ],
+    "hebrew": "לשנן"
   },
   {
     "lemma": "mentor",
@@ -1335,42 +1389,121 @@
     "l1Hebrew": "מיתוס"
   },
   {
-    "lemma": "naked",
-    "level": 8,
-    "qecStatus": "ready",
-    "chillSentence": "You can see many distant stars with the naked eye tonight.",
-    "sharpSentence": "The exposed electrical wires posed a serious safety hazard without proper insulation.",
-    "l2Rephrase": "Uncovered or without clothing",
-    "synonymDistractors": [
-      "Fully clothed",
-      "Well hidden"
+    "word": "naked",
+    "difficulty": 8,
+    "sentences": [
+      "The baby was naked.",
+      "The naked tree stood alone.",
+      "The statue was naked."
     ],
-    "l1Hebrew": "עירום"
+    "plainMeaning": "wearing no clothes",
+    "everyday": "bare",
+    "everydays": [
+      "bare",
+      "bare",
+      "bare"
+    ],
+    "trueMeaningPair": {
+      "correct": "The baby was naked.",
+      "flippedLogic": "The baby was dressed."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The baby was naked.",
+        "flippedLogic": "The baby was dressed."
+      },
+      {
+        "correct": "The naked tree stood alone.",
+        "flippedLogic": "The leafy tree stood alone."
+      },
+      {
+        "correct": "The statue was bare.",
+        "flippedLogic": "The statue was clothed."
+      }
+    ],
+    "decoys": [
+      "covered",
+      "dressed"
+    ],
+    "hebrew": "עירום"
   },
   {
-    "lemma": "namely",
-    "level": 8,
-    "qecStatus": "ready",
-    "chillSentence": "Only one person helped me move, namely my brother.",
-    "sharpSentence": "The laboratory achieved its primary objective, namely identifying the unknown protein sequence.",
-    "l2Rephrase": "That is to say specifically",
-    "synonymDistractors": [
-      "Usually without",
-      "Almost never"
+    "word": "namely",
+    "difficulty": 8,
+    "sentences": [
+      "One thing mattered, namely speed.",
+      "Two cities, namely Rome and Paris, joined.",
+      "He lacked one skill, namely patience."
     ],
-    "l1Hebrew": "דהיינו"
+    "plainMeaning": "used to introduce exact details",
+    "everyday": "that is",
+    "everydays": [
+      "that is",
+      "that is",
+      "that is"
+    ],
+    "trueMeaningPair": {
+      "correct": "One thing mattered, namely speed.",
+      "flippedLogic": "One thing mattered, perhaps speed."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "One thing mattered, namely speed.",
+        "flippedLogic": "One thing mattered, perhaps speed."
+      },
+      {
+        "correct": "Two cities, namely Rome and Paris, joined.",
+        "flippedLogic": "Two cities, maybe Rome and Paris, joined."
+      },
+      {
+        "correct": "He lacked one skill, namely patience.",
+        "flippedLogic": "He lacked one skill, maybe patience."
+      }
+    ],
+    "decoys": [
+      "perhaps",
+      "maybe"
+    ],
+    "hebrew": "דהיינו"
   },
   {
-    "lemma": "nasty",
-    "level": 8,
-    "chillSentence": "The stray dog gave a nasty growl when I walked by.",
-    "sharpSentence": "The laboratory equipment was contaminated with a nasty pathogen requiring immediate containment procedures.",
-    "l2Rephrase": "Very unpleasant or harmful.",
-    "synonymDistractors": [
-      "clever",
-      "tidy"
+    "word": "nasty",
+    "difficulty": 8,
+    "sentences": [
+      "That was a nasty surprise.",
+      "She has a nasty cough.",
+      "He made a nasty remark."
     ],
-    "l1Hebrew": "מגעיל"
+    "plainMeaning": "very bad or unkind",
+    "everyday": "unpleasant",
+    "everydays": [
+      "unpleasant",
+      "bad",
+      "unkind"
+    ],
+    "trueMeaningPair": {
+      "correct": "That was a nasty surprise.",
+      "flippedLogic": "That was a pleasant surprise."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "That was a nasty surprise.",
+        "flippedLogic": "That was a pleasant surprise."
+      },
+      {
+        "correct": "She has a nasty cough.",
+        "flippedLogic": "She has a mild cough."
+      },
+      {
+        "correct": "He made a nasty remark.",
+        "flippedLogic": "He made a kind remark."
+      }
+    ],
+    "decoys": [
+      "pleasant",
+      "kind"
+    ],
+    "hebrew": "מגעיל"
   },
   {
     "lemma": "nationalism",
@@ -1385,16 +1518,43 @@
     "l1Hebrew": "לאומנות"
   },
   {
-    "lemma": "neat",
-    "level": 8,
-    "chillSentence": "She keeps her desk very neat and organized every day.",
-    "sharpSentence": "The researcher found a neat solution to optimize the complex database query.",
-    "l2Rephrase": "Clean, orderly, or clever.",
-    "synonymDistractors": [
-      "messy",
-      "loud"
+    "word": "neat",
+    "difficulty": 8,
+    "sentences": [
+      "Her room is always neat.",
+      "He has neat handwriting.",
+      "Keep the desk neat."
     ],
-    "l1Hebrew": "מסודר"
+    "plainMeaning": "clean and in good order",
+    "everyday": "tidy",
+    "everydays": [
+      "tidy",
+      "tidy",
+      "tidy"
+    ],
+    "trueMeaningPair": {
+      "correct": "Her room is always neat.",
+      "flippedLogic": "Her room is always messy."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Her room is always neat.",
+        "flippedLogic": "Her room is always messy."
+      },
+      {
+        "correct": "He has neat handwriting.",
+        "flippedLogic": "He has messy handwriting."
+      },
+      {
+        "correct": "Keep the desk neat.",
+        "flippedLogic": "Keep the desk messy."
+      }
+    ],
+    "decoys": [
+      "messy",
+      "rough"
+    ],
+    "hebrew": "מסודר"
   },
   {
     "lemma": "necessity",
@@ -1491,16 +1651,43 @@
     "hebrew": "ניטרלי"
   },
   {
-    "lemma": "nicely",
-    "level": 8,
-    "chillSentence": "The new curtains match the living room sofa quite nicely.",
-    "sharpSentence": "The experimental data aligned nicely with the theoretical physics predictions.",
-    "l2Rephrase": "In a pleasing or good way.",
-    "synonymDistractors": [
-      "badly",
-      "harshly"
+    "word": "nicely",
+    "difficulty": 8,
+    "sentences": [
+      "She dresses nicely.",
+      "The plan worked out nicely.",
+      "Ask nicely."
     ],
-    "l1Hebrew": "יפה"
+    "plainMeaning": "in a pleasant or good way",
+    "everyday": "well",
+    "everydays": [
+      "well",
+      "well",
+      "politely"
+    ],
+    "trueMeaningPair": {
+      "correct": "She dresses nicely.",
+      "flippedLogic": "She dresses badly."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She dresses nicely.",
+        "flippedLogic": "She dresses badly."
+      },
+      {
+        "correct": "The plan worked out nicely.",
+        "flippedLogic": "The plan worked out badly."
+      },
+      {
+        "correct": "Ask nicely.",
+        "flippedLogic": "Ask rudely."
+      }
+    ],
+    "decoys": [
+      "badly",
+      "rudely"
+    ],
+    "hebrew": "יפה"
   },
   {
     "lemma": "niche",
@@ -1527,16 +1714,43 @@
     "l1Hebrew": "חנקן"
   },
   {
-    "lemma": "noble",
-    "level": 8,
-    "chillSentence": "Saving the stray cat was a truly noble and kind act.",
-    "sharpSentence": "Helium is classified as a noble gas due to its chemical inertness.",
-    "l2Rephrase": "Having high moral principles or unreactive chemistry.",
-    "synonymDistractors": [
-      "morally corrupt",
-      "highly reactive"
+    "word": "noble",
+    "difficulty": 8,
+    "sentences": [
+      "It was a noble act.",
+      "She had a noble aim.",
+      "He is a noble man."
     ],
-    "l1Hebrew": "אציל"
+    "plainMeaning": "having high moral qualities",
+    "everyday": "honourable",
+    "everydays": [
+      "honourable",
+      "honourable",
+      "honourable"
+    ],
+    "trueMeaningPair": {
+      "correct": "It was a noble act.",
+      "flippedLogic": "It was a selfish act."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It was a noble act.",
+        "flippedLogic": "It was a selfish act."
+      },
+      {
+        "correct": "She had a noble aim.",
+        "flippedLogic": "She had a selfish aim."
+      },
+      {
+        "correct": "He is a noble man.",
+        "flippedLogic": "He is a selfish man."
+      }
+    ],
+    "decoys": [
+      "selfish",
+      "common"
+    ],
+    "hebrew": "אציל"
   },
   {
     "lemma": "node",
@@ -1551,16 +1765,43 @@
     "l1Hebrew": "צומת"
   },
   {
-    "lemma": "noisy",
-    "level": 8,
-    "chillSentence": "The downtown street got way too noisy during morning rush hour.",
-    "sharpSentence": "The sensor data proved too noisy for reliable machine learning training.",
-    "l2Rephrase": "Making too much sound or interference.",
-    "synonymDistractors": [
-      "completely silent",
-      "perfectly smooth"
+    "word": "noisy",
+    "difficulty": 8,
+    "sentences": [
+      "The street is noisy at night.",
+      "A noisy crowd gathered.",
+      "The kids were noisy."
     ],
-    "l1Hebrew": "רועש"
+    "plainMeaning": "making a lot of sound",
+    "everyday": "loud",
+    "everydays": [
+      "loud",
+      "loud",
+      "loud"
+    ],
+    "trueMeaningPair": {
+      "correct": "The street is noisy at night.",
+      "flippedLogic": "The street is quiet at night."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The street is noisy at night.",
+        "flippedLogic": "The street is quiet at night."
+      },
+      {
+        "correct": "A noisy crowd gathered.",
+        "flippedLogic": "A silent crowd gathered."
+      },
+      {
+        "correct": "The kids were noisy.",
+        "flippedLogic": "The kids were quiet."
+      }
+    ],
+    "decoys": [
+      "quiet",
+      "calm"
+    ],
+    "hebrew": "רועש"
   },
   {
     "lemma": "nominal",
@@ -1587,16 +1828,43 @@
     "l1Hebrew": "לא-"
   },
   {
-    "lemma": "nonetheless",
-    "level": 8,
-    "chillSentence": "The hike was difficult, but we reached the summit nonetheless.",
-    "sharpSentence": "The sample size was small; nonetheless, the statistical significance remained high.",
-    "l2Rephrase": "In spite of that; however.",
-    "synonymDistractors": [
-      "consequently",
-      "furthermore"
+    "word": "nonetheless",
+    "difficulty": 8,
+    "sentences": [
+      "It was hard but she won nonetheless.",
+      "The test is short, but nonetheless useful.",
+      "He was tired and nonetheless smiled."
     ],
-    "l1Hebrew": "אף על פי כן"
+    "plainMeaning": "in spite of what was just said",
+    "everyday": "even so",
+    "everydays": [
+      "even so",
+      "still",
+      "still"
+    ],
+    "trueMeaningPair": {
+      "correct": "It was hard but she won even so.",
+      "flippedLogic": "It was hard, so she lost."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It was hard but she won even so.",
+        "flippedLogic": "It was hard, so she lost."
+      },
+      {
+        "correct": "The test is short, but nonetheless useful.",
+        "flippedLogic": "The test is short, therefore useless."
+      },
+      {
+        "correct": "He was tired and nonetheless smiled.",
+        "flippedLogic": "He was tired and therefore wept."
+      }
+    ],
+    "decoys": [
+      "therefore",
+      "because"
+    ],
+    "hebrew": "בכל זאת"
   },
   {
     "lemma": "nonlinear",
@@ -1994,16 +2262,43 @@
     "l1Hebrew": "תְּנוּדָה"
   },
   {
-    "lemma": "outer",
-    "level": 8,
-    "chillSentence": "She wore an outer jacket to block the cold wind.",
-    "sharpSentence": "The outer membrane protects the inner structures from external enzymatic degradation.",
-    "l2Rephrase": "situated on the outside",
-    "synonymDistractors": [
-      "deeply hidden",
-      "centrally located"
+    "word": "outer",
+    "difficulty": 8,
+    "sentences": [
+      "Paint the outer walls.",
+      "The outer layer is hard.",
+      "She lives in the outer suburbs."
     ],
-    "l1Hebrew": "חִיצוֹנִי"
+    "plainMeaning": "on the outside, far from the centre",
+    "everyday": "outside",
+    "everydays": [
+      "outside",
+      "outside",
+      "far-out"
+    ],
+    "trueMeaningPair": {
+      "correct": "Paint the outer walls.",
+      "flippedLogic": "Paint the inner walls."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Paint the outer walls.",
+        "flippedLogic": "Paint the inner walls."
+      },
+      {
+        "correct": "The outer layer is hard.",
+        "flippedLogic": "The inner layer is hard."
+      },
+      {
+        "correct": "She lives in the outer suburbs.",
+        "flippedLogic": "She lives in the central suburbs."
+      }
+    ],
+    "decoys": [
+      "inner",
+      "central"
+    ],
+    "hebrew": "חיצוני"
   },
   {
     "lemma": "outlet",
@@ -2018,16 +2313,43 @@
     "l1Hebrew": "שֶׁקַע"
   },
   {
-    "lemma": "overhead",
-    "level": 8,
-    "chillSentence": "Bright stars shone in the clear night sky overhead.",
-    "sharpSentence": "High operational overhead costs limited the startup company's investment in research.",
-    "l2Rephrase": "above head height or general expenses",
-    "synonymDistractors": [
-      "buried underground",
-      "personal savings"
+    "word": "overhead",
+    "difficulty": 8,
+    "sentences": [
+      "A plane flew overhead.",
+      "The lamp hangs overhead.",
+      "Birds circled overhead."
     ],
-    "l1Hebrew": "מֵעַל הָרֹאשׁ"
+    "plainMeaning": "above your head",
+    "everyday": "above",
+    "everydays": [
+      "above",
+      "above",
+      "above"
+    ],
+    "trueMeaningPair": {
+      "correct": "A plane flew overhead.",
+      "flippedLogic": "A plane flew below."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A plane flew overhead.",
+        "flippedLogic": "A plane flew below."
+      },
+      {
+        "correct": "The lamp hangs overhead.",
+        "flippedLogic": "The lamp hangs below."
+      },
+      {
+        "correct": "Birds circled overhead.",
+        "flippedLogic": "Birds circled underground."
+      }
+    ],
+    "decoys": [
+      "below",
+      "beside"
+    ],
+    "hebrew": "מעל הראש"
   },
   {
     "word": "overlap",
@@ -2101,17 +2423,43 @@
     "l1Hebrew": "חמצן"
   },
   {
-    "lemma": "painful",
-    "level": 8,
-    "levelInteger": 8,
-    "chillSentence": "Stubbing my toe on the coffee table was very painful.",
-    "sharpSentence": "Patients often experience painful inflammation following invasive orthopedic surgical procedures.",
-    "l2Rephrase": "Causing physical or emotional hurt.",
-    "synonymDistractors": [
-      "Tireless",
-      "Joyful"
+    "word": "painful",
+    "difficulty": 8,
+    "sentences": [
+      "I felt a painful sting.",
+      "It was a painful goodbye.",
+      "My knee feels painful."
     ],
-    "l1Hebrew": "כואב"
+    "plainMeaning": "causing physical or mental pain",
+    "everyday": "sore",
+    "everydays": [
+      "sharp",
+      "hard",
+      "sore"
+    ],
+    "trueMeaningPair": {
+      "correct": "I felt a sharp sting.",
+      "flippedLogic": "I felt a gentle touch."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I felt a sharp sting.",
+        "flippedLogic": "I felt a gentle touch."
+      },
+      {
+        "correct": "It was a painful goodbye.",
+        "flippedLogic": "It was a cheerful goodbye."
+      },
+      {
+        "correct": "My knee feels painful.",
+        "flippedLogic": "My knee feels fine."
+      }
+    ],
+    "decoys": [
+      "pleasant",
+      "harmless"
+    ],
+    "hebrew": "כואב"
   },
   {
     "lemma": "par",
@@ -2252,17 +2600,43 @@
     "hebrew": "חלקי"
   },
   {
-    "lemma": "partially",
-    "level": 8,
-    "partOfSpeech": "adverb",
-    "chillSentence": "The window was left partially open during the heavy rain.",
-    "sharpSentence": "The ancient manuscript was only partially deciphered due to missing fragments.",
-    "l2Rephrase": "not totally, to some degree only",
-    "synonymDistractors": [
-      "completely done",
-      "never attempted"
+    "word": "partially",
+    "difficulty": 8,
+    "sentences": [
+      "The road is partially closed.",
+      "She was partially right.",
+      "The bridge partially collapsed."
     ],
-    "l1Hebrew": "באופן חלקי"
+    "plainMeaning": "to some degree but not completely",
+    "everyday": "in part",
+    "everydays": [
+      "in part",
+      "in part",
+      "in part"
+    ],
+    "trueMeaningPair": {
+      "correct": "The road is partially closed.",
+      "flippedLogic": "The road is fully closed."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The road is partially closed.",
+        "flippedLogic": "The road is fully closed."
+      },
+      {
+        "correct": "She was partially right.",
+        "flippedLogic": "She was fully right."
+      },
+      {
+        "correct": "The bridge partially collapsed.",
+        "flippedLogic": "The bridge fully collapsed."
+      }
+    ],
+    "decoys": [
+      "fully",
+      "never"
+    ],
+    "hebrew": "חלקית"
   },
   {
     "lemma": "particle",
@@ -2317,17 +2691,43 @@
     "l1Hebrew": "איכר"
   },
   {
-    "lemma": "periodic",
-    "level": 8,
-    "partOfSpeech": "adjective",
-    "chillSentence": "We schedule periodic check-ins to ensure everything runs smoothly.",
-    "sharpSentence": "The experiment required periodic measurements taken every two hours.",
-    "l2Rephrase": "occurring at regular intervals of time",
-    "synonymDistractors": [
-      "completely random",
-      "happening once"
+    "word": "periodic",
+    "difficulty": 8,
+    "sentences": [
+      "Make periodic checks.",
+      "She gets periodic headaches.",
+      "The report has periodic updates."
     ],
-    "l1Hebrew": "מחזורי"
+    "plainMeaning": "happening again after equal periods",
+    "everyday": "regular",
+    "everydays": [
+      "regular",
+      "regular",
+      "regular"
+    ],
+    "trueMeaningPair": {
+      "correct": "Make periodic checks.",
+      "flippedLogic": "Make constant checks."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Make periodic checks.",
+        "flippedLogic": "Make constant checks."
+      },
+      {
+        "correct": "She gets periodic headaches.",
+        "flippedLogic": "She gets constant headaches."
+      },
+      {
+        "correct": "The report has periodic updates.",
+        "flippedLogic": "The report has no updates."
+      }
+    ],
+    "decoys": [
+      "constant",
+      "rare"
+    ],
+    "hebrew": "תקופתי"
   },
   {
     "lemma": "peripheral",

@@ -1,0 +1,818 @@
+[
+ {
+  "word": "naked",
+  "sentences": [
+   "The baby was naked.",
+   "The naked tree stood alone.",
+   "The statue was naked."
+  ],
+  "plainMeaning": "wearing no clothes",
+  "everyday": "bare",
+  "everydays": [
+   "bare",
+   "bare",
+   "bare"
+  ],
+  "hebrew": "עירום",
+  "decoys": [
+   "covered",
+   "dressed"
+  ],
+  "pairs": [
+   [
+    "The baby was naked.",
+    "The baby was dressed."
+   ],
+   [
+    "The naked tree stood alone.",
+    "The leafy tree stood alone."
+   ],
+   [
+    "The statue was bare.",
+    "The statue was clothed."
+   ]
+  ]
+ },
+ {
+  "word": "nasty",
+  "sentences": [
+   "That was a nasty surprise.",
+   "She has a nasty cough.",
+   "He made a nasty remark."
+  ],
+  "plainMeaning": "very bad or unkind",
+  "everyday": "unpleasant",
+  "everydays": [
+   "unpleasant",
+   "bad",
+   "unkind"
+  ],
+  "hebrew": "מגעיל",
+  "decoys": [
+   "pleasant",
+   "kind"
+  ],
+  "pairs": [
+   [
+    "That was a nasty surprise.",
+    "That was a pleasant surprise."
+   ],
+   [
+    "She has a nasty cough.",
+    "She has a mild cough."
+   ],
+   [
+    "He made a nasty remark.",
+    "He made a kind remark."
+   ]
+  ]
+ },
+ {
+  "word": "neat",
+  "sentences": [
+   "Her room is always neat.",
+   "He has neat handwriting.",
+   "Keep the desk neat."
+  ],
+  "plainMeaning": "clean and in good order",
+  "everyday": "tidy",
+  "everydays": [
+   "tidy",
+   "tidy",
+   "tidy"
+  ],
+  "hebrew": "מסודר",
+  "decoys": [
+   "messy",
+   "rough"
+  ],
+  "pairs": [
+   [
+    "Her room is always neat.",
+    "Her room is always messy."
+   ],
+   [
+    "He has neat handwriting.",
+    "He has messy handwriting."
+   ],
+   [
+    "Keep the desk neat.",
+    "Keep the desk messy."
+   ]
+  ]
+ },
+ {
+  "word": "nicely",
+  "sentences": [
+   "She dresses nicely.",
+   "The plan worked out nicely.",
+   "Ask nicely."
+  ],
+  "plainMeaning": "in a pleasant or good way",
+  "everyday": "well",
+  "everydays": [
+   "well",
+   "well",
+   "politely"
+  ],
+  "hebrew": "יפה",
+  "decoys": [
+   "badly",
+   "rudely"
+  ],
+  "pairs": [
+   [
+    "She dresses nicely.",
+    "She dresses badly."
+   ],
+   [
+    "The plan worked out nicely.",
+    "The plan worked out badly."
+   ],
+   [
+    "Ask nicely.",
+    "Ask rudely."
+   ]
+  ]
+ },
+ {
+  "word": "noble",
+  "sentences": [
+   "It was a noble act.",
+   "She had a noble aim.",
+   "He is a noble man."
+  ],
+  "plainMeaning": "having high moral qualities",
+  "everyday": "honourable",
+  "everydays": [
+   "honourable",
+   "honourable",
+   "honourable"
+  ],
+  "hebrew": "אציל",
+  "decoys": [
+   "selfish",
+   "common"
+  ],
+  "pairs": [
+   [
+    "It was a noble act.",
+    "It was a selfish act."
+   ],
+   [
+    "She had a noble aim.",
+    "She had a selfish aim."
+   ],
+   [
+    "He is a noble man.",
+    "He is a selfish man."
+   ]
+  ]
+ },
+ {
+  "word": "noisy",
+  "sentences": [
+   "The street is noisy at night.",
+   "A noisy crowd gathered.",
+   "The kids were noisy."
+  ],
+  "plainMeaning": "making a lot of sound",
+  "everyday": "loud",
+  "everydays": [
+   "loud",
+   "loud",
+   "loud"
+  ],
+  "hebrew": "רועש",
+  "decoys": [
+   "quiet",
+   "calm"
+  ],
+  "pairs": [
+   [
+    "The street is noisy at night.",
+    "The street is quiet at night."
+   ],
+   [
+    "A noisy crowd gathered.",
+    "A silent crowd gathered."
+   ],
+   [
+    "The kids were noisy.",
+    "The kids were quiet."
+   ]
+  ]
+ },
+ {
+  "word": "painful",
+  "sentences": [
+   "I felt a painful sting.",
+   "It was a painful goodbye.",
+   "My knee feels painful."
+  ],
+  "plainMeaning": "causing physical or mental pain",
+  "everyday": "sore",
+  "everydays": [
+   "sharp",
+   "hard",
+   "sore"
+  ],
+  "hebrew": "כואב",
+  "decoys": [
+   "pleasant",
+   "harmless"
+  ],
+  "pairs": [
+   [
+    "I felt a sharp sting.",
+    "I felt a gentle touch."
+   ],
+   [
+    "It was a painful goodbye.",
+    "It was a cheerful goodbye."
+   ],
+   [
+    "My knee feels painful.",
+    "My knee feels fine."
+   ]
+  ]
+ },
+ {
+  "word": "partially",
+  "sentences": [
+   "The road is partially closed.",
+   "She was partially right.",
+   "The bridge partially collapsed."
+  ],
+  "plainMeaning": "to some degree but not completely",
+  "everyday": "in part",
+  "everydays": [
+   "in part",
+   "in part",
+   "in part"
+  ],
+  "hebrew": "חלקית",
+  "decoys": [
+   "fully",
+   "never"
+  ],
+  "pairs": [
+   [
+    "The road is partially closed.",
+    "The road is fully closed."
+   ],
+   [
+    "She was partially right.",
+    "She was fully right."
+   ],
+   [
+    "The bridge partially collapsed.",
+    "The bridge fully collapsed."
+   ]
+  ]
+ },
+ {
+  "word": "periodic",
+  "sentences": [
+   "Make periodic checks.",
+   "She gets periodic headaches.",
+   "The report has periodic updates."
+  ],
+  "plainMeaning": "happening again after equal periods",
+  "everyday": "regular",
+  "everydays": [
+   "regular",
+   "regular",
+   "regular"
+  ],
+  "hebrew": "תקופתי",
+  "decoys": [
+   "constant",
+   "rare"
+  ],
+  "pairs": [
+   [
+    "Make periodic checks.",
+    "Make constant checks."
+   ],
+   [
+    "She gets periodic headaches.",
+    "She gets constant headaches."
+   ],
+   [
+    "The report has periodic updates.",
+    "The report has no updates."
+   ]
+  ]
+ },
+ {
+  "word": "outer",
+  "sentences": [
+   "Paint the outer walls.",
+   "The outer layer is hard.",
+   "She lives in the outer suburbs."
+  ],
+  "plainMeaning": "on the outside, far from the centre",
+  "everyday": "outside",
+  "everydays": [
+   "outside",
+   "outside",
+   "far-out"
+  ],
+  "hebrew": "חיצוני",
+  "decoys": [
+   "inner",
+   "central"
+  ],
+  "pairs": [
+   [
+    "Paint the outer walls.",
+    "Paint the inner walls."
+   ],
+   [
+    "The outer layer is hard.",
+    "The inner layer is hard."
+   ],
+   [
+    "She lives in the outer suburbs.",
+    "She lives in the central suburbs."
+   ]
+  ]
+ },
+ {
+  "word": "overhead",
+  "sentences": [
+   "A plane flew overhead.",
+   "The lamp hangs overhead.",
+   "Birds circled overhead."
+  ],
+  "plainMeaning": "above your head",
+  "everyday": "above",
+  "everydays": [
+   "above",
+   "above",
+   "above"
+  ],
+  "hebrew": "מעל הראש",
+  "decoys": [
+   "below",
+   "beside"
+  ],
+  "pairs": [
+   [
+    "A plane flew overhead.",
+    "A plane flew below."
+   ],
+   [
+    "The lamp hangs overhead.",
+    "The lamp hangs below."
+   ],
+   [
+    "Birds circled overhead.",
+    "Birds circled underground."
+   ]
+  ]
+ },
+ {
+  "word": "namely",
+  "sentences": [
+   "One thing mattered, namely speed.",
+   "Two cities, namely Rome and Paris, joined.",
+   "He lacked one skill, namely patience."
+  ],
+  "plainMeaning": "used to introduce exact details",
+  "everyday": "that is",
+  "everydays": [
+   "that is",
+   "that is",
+   "that is"
+  ],
+  "hebrew": "דהיינו",
+  "decoys": [
+   "perhaps",
+   "maybe"
+  ],
+  "pairs": [
+   [
+    "One thing mattered, namely speed.",
+    "One thing mattered, perhaps speed."
+   ],
+   [
+    "Two cities, namely Rome and Paris, joined.",
+    "Two cities, maybe Rome and Paris, joined."
+   ],
+   [
+    "He lacked one skill, namely patience.",
+    "He lacked one skill, maybe patience."
+   ]
+  ]
+ },
+ {
+  "word": "nonetheless",
+  "sentences": [
+   "It was hard but she won nonetheless.",
+   "The test is short, but nonetheless useful.",
+   "He was tired and nonetheless smiled."
+  ],
+  "plainMeaning": "in spite of what was just said",
+  "everyday": "even so",
+  "everydays": [
+   "even so",
+   "still",
+   "still"
+  ],
+  "hebrew": "בכל זאת",
+  "decoys": [
+   "therefore",
+   "because"
+  ],
+  "pairs": [
+   [
+    "It was hard but she won even so.",
+    "It was hard, so she lost."
+   ],
+   [
+    "The test is short, but nonetheless useful.",
+    "The test is short, therefore useless."
+   ],
+   [
+    "He was tired and nonetheless smiled.",
+    "He was tired and therefore wept."
+   ]
+  ]
+ },
+ {
+  "word": "memorize",
+  "sentences": [
+   "Actors memorize their lines.",
+   "I tried to memorize the poem.",
+   "You must memorize the code."
+  ],
+  "plainMeaning": "to learn something so you can remember it exactly",
+  "everyday": "learn by heart",
+  "everydays": [
+   "learn by heart",
+   "learn by heart",
+   "learn by heart"
+  ],
+  "hebrew": "לשנן",
+  "decoys": [
+   "forget",
+   "write"
+  ],
+  "pairs": [
+   [
+    "Actors memorize their lines.",
+    "Actors forget their lines."
+   ],
+   [
+    "I tried to memorize the poem.",
+    "I tried to forget the poem."
+   ],
+   [
+    "You must memorize the code.",
+    "You must forget the code."
+   ]
+  ]
+ },
+ {
+  "word": "maximize",
+  "sentences": [
+   "Firms maximize profit.",
+   "Sit near the window to maximize the view.",
+   "We want to maximize results."
+  ],
+  "plainMeaning": "to make something as large or good as possible",
+  "everyday": "make the most of",
+  "everydays": [
+   "increase",
+   "get the most from",
+   "increase"
+  ],
+  "hebrew": "למקסם",
+  "decoys": [
+   "reduce",
+   "waste"
+  ],
+  "pairs": [
+   [
+    "Firms maximize profit.",
+    "Firms ignore profit."
+   ],
+   [
+    "Sit near the window to maximize the view.",
+    "Sit near the wall to hide the view."
+   ],
+   [
+    "We want to maximize results.",
+    "We want to waste results."
+   ]
+  ]
+ },
+ {
+  "word": "purely",
+  "sentences": [
+   "It was purely a matter of luck.",
+   "She did it purely for fun.",
+   "The story is purely invented."
+  ],
+  "plainMeaning": "only and nothing else",
+  "everyday": "only",
+  "everydays": [
+   "only",
+   "only",
+   "only"
+  ],
+  "hebrew": "בלבד",
+  "decoys": [
+   "partly",
+   "mostly"
+  ],
+  "pairs": [
+   [
+    "It was purely a matter of luck.",
+    "It was partly a matter of luck."
+   ],
+   [
+    "She did it purely for fun.",
+    "She did it partly for fun."
+   ],
+   [
+    "The story is purely invented.",
+    "The story is partly invented."
+   ]
+  ]
+ },
+ {
+  "word": "randomly",
+  "sentences": [
+   "Names were picked randomly.",
+   "The dots appear randomly.",
+   "He randomly opened a book."
+  ],
+  "plainMeaning": "without any pattern or plan",
+  "everyday": "by chance",
+  "everydays": [
+   "by chance",
+   "by chance",
+   "by chance"
+  ],
+  "hebrew": "באקראי",
+  "decoys": [
+   "carefully",
+   "always"
+  ],
+  "pairs": [
+   [
+    "Names were picked randomly.",
+    "Names were picked carefully."
+   ],
+   [
+    "The dots appear randomly.",
+    "The dots appear in rows."
+   ],
+   [
+    "He randomly opened a book.",
+    "He carefully opened a book."
+   ]
+  ]
+ },
+ {
+  "word": "readily",
+  "sentences": [
+   "She readily agreed.",
+   "Tickets are readily available.",
+   "He readily admitted the error."
+  ],
+  "plainMeaning": "quickly and without difficulty",
+  "everyday": "easily",
+  "everydays": [
+   "gladly",
+   "easily",
+   "gladly"
+  ],
+  "hebrew": "בקלות",
+  "decoys": [
+   "reluctantly",
+   "hardly"
+  ],
+  "pairs": [
+   [
+    "She readily agreed.",
+    "She reluctantly agreed."
+   ],
+   [
+    "Tickets are readily available.",
+    "Tickets are barely available."
+   ],
+   [
+    "He readily admitted the error.",
+    "He reluctantly admitted the error."
+   ]
+  ]
+ },
+ {
+  "word": "shortly",
+  "sentences": [
+   "The show starts shortly.",
+   "She left shortly after noon.",
+   "Shortly, you will hear a bell."
+  ],
+  "plainMeaning": "in a short time",
+  "everyday": "soon",
+  "everydays": [
+   "soon",
+   "soon",
+   "Soon"
+  ],
+  "hebrew": "בקרוב",
+  "decoys": [
+   "later",
+   "never"
+  ],
+  "pairs": [
+   [
+    "The show starts shortly.",
+    "The show started long ago."
+   ],
+   [
+    "She left shortly after noon.",
+    "She left long after noon."
+   ],
+   [
+    "Shortly, you will hear a bell.",
+    "Never, you will hear a bell."
+   ]
+  ]
+ },
+ {
+  "word": "simultaneously",
+  "sentences": [
+   "They spoke simultaneously.",
+   "Two lights flashed simultaneously.",
+   "She cooks and reads simultaneously."
+  ],
+  "plainMeaning": "at exactly the same time",
+  "everyday": "at the same time",
+  "everydays": [
+   "at the same time",
+   "at the same time",
+   "at the same time"
+  ],
+  "hebrew": "בו זמנית",
+  "decoys": [
+   "separately",
+   "later"
+  ],
+  "pairs": [
+   [
+    "They spoke simultaneously.",
+    "They spoke one after another."
+   ],
+   [
+    "Two lights flashed simultaneously.",
+    "Two lights flashed one by one."
+   ],
+   [
+    "She cooks and reads simultaneously.",
+    "She cooks and reads one after the other."
+   ]
+  ]
+ },
+ {
+  "word": "separately",
+  "sentences": [
+   "The two groups travelled separately.",
+   "Please pay separately.",
+   "They live separately now."
+  ],
+  "plainMeaning": "not together",
+  "everyday": "apart",
+  "everydays": [
+   "apart",
+   "one by one",
+   "apart"
+  ],
+  "hebrew": "בנפרד",
+  "decoys": [
+   "together",
+   "jointly"
+  ],
+  "pairs": [
+   [
+    "The two groups travelled separately.",
+    "The two groups travelled together."
+   ],
+   [
+    "Please pay one by one.",
+    "Please pay together."
+   ],
+   [
+    "They live separately now.",
+    "They live together now."
+   ]
+  ]
+ },
+ {
+  "word": "shallow",
+  "sentences": [
+   "The river is shallow here.",
+   "He dug a shallow hole.",
+   "Children play in the shallow end."
+  ],
+  "plainMeaning": "having little depth",
+  "everyday": "not deep",
+  "everydays": [
+   "not deep",
+   "small",
+   "not deep"
+  ],
+  "hebrew": "רדוד",
+  "decoys": [
+   "deep",
+   "wide"
+  ],
+  "pairs": [
+   [
+    "The river is shallow here.",
+    "The river is deep here."
+   ],
+   [
+    "He dug a shallow hole.",
+    "He dug a deep hole."
+   ],
+   [
+    "Children play in the shallow end.",
+    "Children play in the deep end."
+   ]
+  ]
+ },
+ {
+  "word": "plausible",
+  "sentences": [
+   "That is a plausible excuse.",
+   "The story sounds plausible.",
+   "A plausible theory was offered."
+  ],
+  "plainMeaning": "seeming likely to be true",
+  "everyday": "believable",
+  "everydays": [
+   "believable",
+   "believable",
+   "believable"
+  ],
+  "hebrew": "סביר",
+  "decoys": [
+   "absurd",
+   "certain"
+  ],
+  "pairs": [
+   [
+    "That is a plausible excuse.",
+    "That is an absurd excuse."
+   ],
+   [
+    "The story sounds plausible.",
+    "The story sounds absurd."
+   ],
+   [
+    "A plausible theory was offered.",
+    "An absurd theory was offered."
+   ]
+  ]
+ },
+ {
+  "word": "realistic",
+  "sentences": [
+   "Set a realistic goal.",
+   "The plan is not realistic.",
+   "Be realistic about the cost."
+  ],
+  "plainMeaning": "sensible about what is possible",
+  "everyday": "practical",
+  "everydays": [
+   "practical",
+   "practical",
+   "practical"
+  ],
+  "hebrew": "ריאליסטי",
+  "decoys": [
+   "dreamy",
+   "absurd"
+  ],
+  "pairs": [
+   [
+    "Set a realistic goal.",
+    "Set a dreamy goal."
+   ],
+   [
+    "The plan is not realistic.",
+    "The plan is dreamy."
+   ],
+   [
+    "Be realistic about the cost.",
+    "Be dreamy about the cost."
+   ]
+  ]
+ }
+]

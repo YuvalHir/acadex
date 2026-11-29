@@ -156,16 +156,43 @@
     "l1Hebrew": "מטע"
   },
   {
-    "lemma": "plausible",
-    "level": 9,
-    "chillSentence": "His excuse for being late sounded completely plausible to everyone.",
-    "sharpSentence": "Researchers must provide a plausible hypothesis before conducting empirical tests in the laboratory.",
-    "l2Rephrase": "seemingly reasonable or probable",
-    "synonymDistractors": [
-      "impossible dream",
-      "proven fact"
+    "word": "plausible",
+    "difficulty": 9,
+    "sentences": [
+      "That is a plausible excuse.",
+      "The story sounds plausible.",
+      "A plausible theory was offered."
     ],
-    "l1Hebrew": "מתקבל על הדעת"
+    "plainMeaning": "seeming likely to be true",
+    "everyday": "believable",
+    "everydays": [
+      "believable",
+      "believable",
+      "believable"
+    ],
+    "trueMeaningPair": {
+      "correct": "That is a plausible excuse.",
+      "flippedLogic": "That is an absurd excuse."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "That is a plausible excuse.",
+        "flippedLogic": "That is an absurd excuse."
+      },
+      {
+        "correct": "The story sounds plausible.",
+        "flippedLogic": "The story sounds absurd."
+      },
+      {
+        "correct": "A plausible theory was offered.",
+        "flippedLogic": "An absurd theory was offered."
+      }
+    ],
+    "decoys": [
+      "absurd",
+      "certain"
+    ],
+    "hebrew": "סביר"
   },
   {
     "lemma": "plug",
@@ -1009,16 +1036,43 @@
     "l1Hebrew": "עונש"
   },
   {
-    "lemma": "purely",
-    "level": 9,
-    "chillSentence": "She bought the decorative painting purely because she liked its colors.",
-    "sharpSentence": "This scientific experiment is designed to test a purely theoretical physics concept in a vacuum.",
-    "l2Rephrase": "exclusively or entirely",
-    "synonymDistractors": [
-      "partially mixed",
-      "doubtfully true"
+    "word": "purely",
+    "difficulty": 9,
+    "sentences": [
+      "It was purely a matter of luck.",
+      "She did it purely for fun.",
+      "The story is purely invented."
     ],
-    "l1Hebrew": "אך ורק / לחלוטין"
+    "plainMeaning": "only and nothing else",
+    "everyday": "only",
+    "everydays": [
+      "only",
+      "only",
+      "only"
+    ],
+    "trueMeaningPair": {
+      "correct": "It was purely a matter of luck.",
+      "flippedLogic": "It was partly a matter of luck."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It was purely a matter of luck.",
+        "flippedLogic": "It was partly a matter of luck."
+      },
+      {
+        "correct": "She did it purely for fun.",
+        "flippedLogic": "She did it partly for fun."
+      },
+      {
+        "correct": "The story is purely invented.",
+        "flippedLogic": "The story is partly invented."
+      }
+    ],
+    "decoys": [
+      "partly",
+      "mostly"
+    ],
+    "hebrew": "בלבד"
   },
   {
     "lemma": "puzzle",
@@ -1177,16 +1231,43 @@
     "l1Hebrew": "להגדיר באקראי"
   },
   {
-    "lemma": "randomly",
-    "level": 9,
-    "chillSentence": "The teacher called names randomly from the list of students.",
-    "sharpSentence": "Samples were selected randomly from the population to ensure statistical validity of results.",
-    "l2Rephrase": "Without any specific plan or order.",
-    "synonymDistractors": [
-      "carefully and deliberately",
-      "in strict sequence"
+    "word": "randomly",
+    "difficulty": 9,
+    "sentences": [
+      "Names were picked randomly.",
+      "The dots appear randomly.",
+      "He randomly opened a book."
     ],
-    "l1Hebrew": "באקראי"
+    "plainMeaning": "without any pattern or plan",
+    "everyday": "by chance",
+    "everydays": [
+      "by chance",
+      "by chance",
+      "by chance"
+    ],
+    "trueMeaningPair": {
+      "correct": "Names were picked randomly.",
+      "flippedLogic": "Names were picked carefully."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Names were picked randomly.",
+        "flippedLogic": "Names were picked carefully."
+      },
+      {
+        "correct": "The dots appear randomly.",
+        "flippedLogic": "The dots appear in rows."
+      },
+      {
+        "correct": "He randomly opened a book.",
+        "flippedLogic": "He carefully opened a book."
+      }
+    ],
+    "decoys": [
+      "carefully",
+      "always"
+    ],
+    "hebrew": "באקראי"
   },
   {
     "word": "rational",
@@ -1275,17 +1356,43 @@
     "l1Hebrew": "כור"
   },
   {
-    "lemma": "readily",
-    "level": 9,
-    "passCode": null,
-    "chillSentence": "The helpful clerk readily agreed to exchange the broken coffee maker.",
-    "sharpSentence": "Vitamin C is readily absorbed by the human body through dietary consumption.",
-    "l2Rephrase": "without delay or difficulty",
-    "synonymDistractors": [
-      "with great reluctance",
-      "very slowly"
+    "word": "readily",
+    "difficulty": 9,
+    "sentences": [
+      "She readily agreed.",
+      "Tickets are readily available.",
+      "He readily admitted the error."
     ],
-    "l1Hebrew": "בקלות"
+    "plainMeaning": "quickly and without difficulty",
+    "everyday": "easily",
+    "everydays": [
+      "gladly",
+      "easily",
+      "gladly"
+    ],
+    "trueMeaningPair": {
+      "correct": "She readily agreed.",
+      "flippedLogic": "She reluctantly agreed."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She readily agreed.",
+        "flippedLogic": "She reluctantly agreed."
+      },
+      {
+        "correct": "Tickets are readily available.",
+        "flippedLogic": "Tickets are barely available."
+      },
+      {
+        "correct": "He readily admitted the error.",
+        "flippedLogic": "He reluctantly admitted the error."
+      }
+    ],
+    "decoys": [
+      "reluctantly",
+      "hardly"
+    ],
+    "hebrew": "בקלות"
   },
   {
     "lemma": "realism",
@@ -1301,17 +1408,43 @@
     "l1Hebrew": "ריאליזם"
   },
   {
-    "lemma": "realistic",
-    "level": 9,
-    "passCode": null,
-    "chillSentence": "We need to set realistic goals for this weekend garage project.",
-    "sharpSentence": "The flight simulator provides a realistic training environment for commercial airline pilots.",
-    "l2Rephrase": "achievable and based on reality",
-    "synonymDistractors": [
-      "purely fictional",
-      "overly ambitious"
+    "word": "realistic",
+    "difficulty": 9,
+    "sentences": [
+      "Set a realistic goal.",
+      "The plan is not realistic.",
+      "Be realistic about the cost."
     ],
-    "l1Hebrew": "ריאליסטי"
+    "plainMeaning": "sensible about what is possible",
+    "everyday": "practical",
+    "everydays": [
+      "practical",
+      "practical",
+      "practical"
+    ],
+    "trueMeaningPair": {
+      "correct": "Set a realistic goal.",
+      "flippedLogic": "Set a dreamy goal."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Set a realistic goal.",
+        "flippedLogic": "Set a dreamy goal."
+      },
+      {
+        "correct": "The plan is not realistic.",
+        "flippedLogic": "The plan is dreamy."
+      },
+      {
+        "correct": "Be realistic about the cost.",
+        "flippedLogic": "Be dreamy about the cost."
+      }
+    ],
+    "decoys": [
+      "dreamy",
+      "absurd"
+    ],
+    "hebrew": "ריאליסטי"
   },
   {
     "lemma": "realm",
@@ -2129,17 +2262,43 @@
     "l1Hebrew": "חושי"
   },
   {
-    "lemma": "separately",
-    "level": 9,
-    "yomSentence": "Please pack the fragile items separately to avoid any damage.",
-    "chillSentence": "Please pack the fragile items separately to avoid any damage.",
-    "sharpSentence": "The two chemical components must be stored separately to prevent a hazardous exothermic reaction.",
-    "l2Rephrase": "not together; independently",
-    "synonymDistractors": [
-      "completely hidden",
-      "at once"
+    "word": "separately",
+    "difficulty": 9,
+    "sentences": [
+      "The two groups travelled separately.",
+      "Please pay separately.",
+      "They live separately now."
     ],
-    "l1Hebrew": "בנפרד"
+    "plainMeaning": "not together",
+    "everyday": "apart",
+    "everydays": [
+      "apart",
+      "one by one",
+      "apart"
+    ],
+    "trueMeaningPair": {
+      "correct": "The two groups travelled separately.",
+      "flippedLogic": "The two groups travelled together."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The two groups travelled separately.",
+        "flippedLogic": "The two groups travelled together."
+      },
+      {
+        "correct": "Please pay one by one.",
+        "flippedLogic": "Please pay together."
+      },
+      {
+        "correct": "They live separately now.",
+        "flippedLogic": "They live together now."
+      }
+    ],
+    "decoys": [
+      "together",
+      "jointly"
+    ],
+    "hebrew": "בנפרד"
   },
   {
     "lemma": "separation",
@@ -2168,30 +2327,82 @@
     "l1Hebrew": "מיניות"
   },
   {
-    "lemma": "shallow",
-    "level": 9,
-    "yomSentence": "We played catch in the shallow end of the pool.",
-    "chillSentence": "We played catch in the shallow end of the pool.",
-    "sharpSentence": "Coral reefs typically thrive in warm, shallow coastal waters with abundant sunlight exposure.",
-    "l2Rephrase": "not having deep water",
-    "synonymDistractors": [
-      "very narrow",
-      "dark grey"
+    "word": "shallow",
+    "difficulty": 9,
+    "sentences": [
+      "The river is shallow here.",
+      "He dug a shallow hole.",
+      "Children play in the shallow end."
     ],
-    "l1Hebrew": "רדוד"
+    "plainMeaning": "having little depth",
+    "everyday": "not deep",
+    "everydays": [
+      "not deep",
+      "small",
+      "not deep"
+    ],
+    "trueMeaningPair": {
+      "correct": "The river is shallow here.",
+      "flippedLogic": "The river is deep here."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The river is shallow here.",
+        "flippedLogic": "The river is deep here."
+      },
+      {
+        "correct": "He dug a shallow hole.",
+        "flippedLogic": "He dug a deep hole."
+      },
+      {
+        "correct": "Children play in the shallow end.",
+        "flippedLogic": "Children play in the deep end."
+      }
+    ],
+    "decoys": [
+      "deep",
+      "wide"
+    ],
+    "hebrew": "רדוד"
   },
   {
-    "lemma": "shortly",
-    "level": 9,
-    "yomSentence": "The train will arrive at the main station shortly.",
-    "chillSentence": "The train will arrive at the main station shortly.",
-    "sharpSentence": "The research team expects to publish their preliminary findings shortly after peer review.",
-    "l2Rephrase": "in a short time",
-    "synonymDistractors": [
-      "very briefly",
-      "abruptly ended"
+    "word": "shortly",
+    "difficulty": 9,
+    "sentences": [
+      "The show starts shortly.",
+      "She left shortly after noon.",
+      "Shortly, you will hear a bell."
     ],
-    "l1Hebrew": "בקרוב"
+    "plainMeaning": "in a short time",
+    "everyday": "soon",
+    "everydays": [
+      "soon",
+      "soon",
+      "Soon"
+    ],
+    "trueMeaningPair": {
+      "correct": "The show starts shortly.",
+      "flippedLogic": "The show started long ago."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The show starts shortly.",
+        "flippedLogic": "The show started long ago."
+      },
+      {
+        "correct": "She left shortly after noon.",
+        "flippedLogic": "She left long after noon."
+      },
+      {
+        "correct": "Shortly, you will hear a bell.",
+        "flippedLogic": "Never, you will hear a bell."
+      }
+    ],
+    "decoys": [
+      "later",
+      "never"
+    ],
+    "hebrew": "בקרוב"
   },
   {
     "lemma": "shuttle",
@@ -2279,16 +2490,43 @@
     "l1Hebrew": "סימולציה"
   },
   {
-    "lemma": "simultaneously",
-    "level": 9,
-    "chillSentence": "Both speakers started talking simultaneously, making it hard to hear.",
-    "sharpSentence": "The distributed processors executed multiple algorithms simultaneously to optimize computational efficiency.",
-    "l2Rephrase": "happening at the exact same time",
-    "synonymDistractors": [
-      "taking turns",
-      "very slowly"
+    "word": "simultaneously",
+    "difficulty": 9,
+    "sentences": [
+      "They spoke simultaneously.",
+      "Two lights flashed simultaneously.",
+      "She cooks and reads simultaneously."
     ],
-    "l1Hebrew": "בו זמנית"
+    "plainMeaning": "at exactly the same time",
+    "everyday": "at the same time",
+    "everydays": [
+      "at the same time",
+      "at the same time",
+      "at the same time"
+    ],
+    "trueMeaningPair": {
+      "correct": "They spoke simultaneously.",
+      "flippedLogic": "They spoke one after another."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They spoke simultaneously.",
+        "flippedLogic": "They spoke one after another."
+      },
+      {
+        "correct": "Two lights flashed simultaneously.",
+        "flippedLogic": "Two lights flashed one by one."
+      },
+      {
+        "correct": "She cooks and reads simultaneously.",
+        "flippedLogic": "She cooks and reads one after the other."
+      }
+    ],
+    "decoys": [
+      "separately",
+      "later"
+    ],
+    "hebrew": "בו זמנית"
   },
   {
     "lemma": "sin",
