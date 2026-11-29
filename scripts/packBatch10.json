@@ -1,0 +1,408 @@
+[
+ {
+  "word": "exact",
+  "sentences": [
+   "The exact time was 4:07.",
+   "Please give the exact address.",
+   "I need the exact amount, not a guess."
+  ],
+  "plainMeaning": "completely correct in every detail",
+  "everyday": "precise",
+  "hebrew": "מדויק",
+  "decoys": [
+   "rough",
+   "likely"
+  ],
+  "pairs": [
+   [
+    "The precise time was 4:07.",
+    "The rough time was around four."
+   ],
+   [
+    "Please give the precise address.",
+    "Please give a vague address."
+   ],
+   [
+    "I need the precise amount, not a guess.",
+    "I need a guess, not the amount."
+   ]
+  ]
+ },
+ {
+  "word": "accurate",
+  "sentences": [
+   "The map is accurate and up to date.",
+   "Her description was accurate.",
+   "An accurate scale is vital in a lab."
+  ],
+  "plainMeaning": "correct and without mistakes",
+  "everyday": "correct",
+  "hebrew": "מדויק / נכון",
+  "decoys": [
+   "fast",
+   "vague"
+  ],
+  "pairs": [
+   [
+    "The map is correct and up to date.",
+    "The map is wrong and out of date."
+   ],
+   [
+    "Her description was correct.",
+    "Her description was full of errors."
+   ],
+   [
+    "An correct scale is vital in a lab.",
+    "A faulty scale is fine in a lab."
+   ]
+  ]
+ },
+ {
+  "word": "steady",
+  "sentences": [
+   "He kept a steady pace all day.",
+   "Hold the ladder steady.",
+   "Prices showed a steady rise."
+  ],
+  "plainMeaning": "not changing or shaking",
+  "everyday": "stable",
+  "hebrew": "יציב",
+  "decoys": [
+   "rapid",
+   "weak"
+  ],
+  "pairs": [
+   [
+    "He kept a stable pace all day.",
+    "He kept an uneven pace all day."
+   ],
+   [
+    "Hold the ladder stable.",
+    "Let the ladder wobble."
+   ],
+   [
+    "Prices showed a stable rise.",
+    "Prices showed a wild jump."
+   ]
+  ]
+ },
+ {
+  "word": "extensive",
+  "sentences": [
+   "The library has an extensive collection.",
+   "The storm caused extensive damage.",
+   "She did extensive research before writing."
+  ],
+  "plainMeaning": "covering a large area or many things",
+  "everyday": "wide-ranging",
+  "hebrew": "נרחב",
+  "decoys": [
+   "limited",
+   "short"
+  ],
+  "pairs": [
+   [
+    "The library has an wide-ranging collection.",
+    "The library has a tiny collection."
+   ],
+   [
+    "The storm caused wide-ranging damage.",
+    "The storm caused little damage."
+   ],
+   [
+    "She did wide-ranging research before writing.",
+    "She did almost no research before writing."
+   ]
+  ]
+ },
+ {
+  "word": "extraordinary",
+  "sentences": [
+   "She showed extraordinary courage.",
+   "It was an extraordinary sight.",
+   "The team made an extraordinary comeback."
+  ],
+  "plainMeaning": "very unusual or remarkable",
+  "everyday": "very unusual",
+  "hebrew": "יוצא דופן",
+  "decoys": [
+   "ordinary",
+   "strange"
+  ],
+  "pairs": [
+   [
+    "She showed very unusual courage.",
+    "She showed ordinary courage."
+   ],
+   [
+    "It was an very unusual sight.",
+    "It was a dull sight."
+   ],
+   [
+    "The team made an very unusual comeback.",
+    "The team made a typical comeback."
+   ]
+  ]
+ },
+ {
+  "word": "awful",
+  "sentences": [
+   "The weather was awful all week.",
+   "I had an awful night's sleep.",
+   "The food tasted awful."
+  ],
+  "plainMeaning": "very bad or unpleasant",
+  "everyday": "very bad",
+  "hebrew": "נורא",
+  "decoys": [
+   "awesome",
+   "boring"
+  ],
+  "pairs": [
+   [
+    "The weather was very bad all week.",
+    "The weather was perfect all week."
+   ],
+   [
+    "I had an very bad night's sleep.",
+    "I had a great night's sleep."
+   ],
+   [
+    "The food tasted very bad.",
+    "The food tasted delicious."
+   ]
+  ]
+ },
+ {
+  "word": "radical",
+  "sentences": [
+   "They proposed a radical change to the tax system.",
+   "The new design is a radical departure from the old one.",
+   "Doctors tried a radical treatment."
+  ],
+  "plainMeaning": "very different from what is usual or expected",
+  "everyday": "extreme",
+  "hebrew": "קיצוני / יסודי",
+  "decoys": [
+   "minor",
+   "slight"
+  ],
+  "pairs": [
+   [
+    "They proposed a extreme change to the tax system.",
+    "They proposed a tiny change to the tax system."
+   ],
+   [
+    "The new design is a extreme departure from the old one.",
+    "The new design is a copy of the old one."
+   ],
+   [
+    "Doctors tried a extreme treatment.",
+    "Doctors tried a mild treatment."
+   ]
+  ]
+ },
+ {
+  "word": "pleasant",
+  "sentences": [
+   "We had a pleasant evening.",
+   "The staff were pleasant and helpful.",
+   "It was a pleasant surprise."
+  ],
+  "plainMeaning": "enjoyable and friendly",
+  "everyday": "nice",
+  "hebrew": "נעים",
+  "decoys": [
+   "rude",
+   "busy"
+  ],
+  "pairs": [
+   [
+    "We had a nice evening.",
+    "We had a miserable evening."
+   ],
+   [
+    "The staff were nice and helpful.",
+    "The staff were rude and unhelpful."
+   ],
+   [
+    "It was a nice surprise.",
+    "It was a nasty surprise."
+   ]
+  ]
+ },
+ {
+  "word": "apparent",
+  "sentences": [
+   "The problem soon became apparent.",
+   "For no apparent reason, he left.",
+   "It was apparent that she was tired."
+  ],
+  "plainMeaning": "easy to see or understand",
+  "everyday": "clear",
+  "hebrew": "ברור / נראה לעין",
+  "decoys": [
+   "hidden",
+   "false"
+  ],
+  "pairs": [
+   [
+    "The problem soon became clear.",
+    "The problem stayed hidden."
+   ],
+   [
+    "For no clear reason, he left.",
+    "For a clear reason, he left."
+   ],
+   [
+    "It was clear that she was tired.",
+    "It was impossible to tell that she was tired."
+   ]
+  ]
+ },
+ {
+  "word": "subsequent",
+  "sentences": [
+   "The subsequent chapters are easier.",
+   "In subsequent years, he moved abroad.",
+   "The first test failed, and subsequent tests did too."
+  ],
+  "plainMeaning": "coming after something else",
+  "everyday": "later",
+  "hebrew": "שלאחר מכן",
+  "decoys": [
+   "earlier",
+   "previous"
+  ],
+  "pairs": [
+   [
+    "The later chapters are easier.",
+    "The earlier chapters are easier."
+   ],
+   [
+    "In later years, he moved abroad.",
+    "In previous years, he lived at home."
+   ],
+   [
+    "The first test failed, and later tests did too.",
+    "The first test failed, but the other tests passed."
+   ]
+  ]
+ },
+ {
+  "word": "mature",
+  "sentences": [
+   "She is very mature for her age.",
+   "A mature tree gives plenty of shade.",
+   "He gave a mature answer."
+  ],
+  "plainMeaning": "fully grown or sensible like an adult",
+  "everyday": "grown-up",
+  "hebrew": "בוגר",
+  "decoys": [
+   "childish",
+   "old"
+  ],
+  "pairs": [
+   [
+    "She is very grown-up for her age.",
+    "She is very childish for her age."
+   ],
+   [
+    "A grown-up tree gives plenty of shade.",
+    "A young seedling gives no shade."
+   ],
+   [
+    "He gave a grown-up answer.",
+    "He gave a silly answer."
+   ]
+  ]
+ },
+ {
+  "word": "nervous",
+  "sentences": [
+   "She felt nervous before the interview.",
+   "He gave a nervous laugh.",
+   "Flying makes me nervous."
+  ],
+  "plainMeaning": "worried or a little afraid",
+  "everyday": "anxious",
+  "hebrew": "עצבני / חרד",
+  "decoys": [
+   "calm",
+   "angry"
+  ],
+  "pairs": [
+   [
+    "She felt anxious before the interview.",
+    "She felt relaxed before the interview."
+   ],
+   [
+    "He gave a anxious laugh.",
+    "He gave a relaxed laugh."
+   ],
+   [
+    "Flying makes me anxious.",
+    "Flying keeps me calm."
+   ]
+  ]
+ },
+ {
+  "word": "crazy",
+  "sentences": [
+   "That is a crazy idea.",
+   "The traffic was crazy today.",
+   "He drove like a crazy person."
+  ],
+  "plainMeaning": "very foolish or wild",
+  "everyday": "mad",
+  "hebrew": "מטורף",
+  "decoys": [
+   "lazy",
+   "smart"
+  ],
+  "pairs": [
+   [
+    "That is a mad idea.",
+    "That is a sensible idea."
+   ],
+   [
+    "The traffic was mad today.",
+    "The traffic was calm today."
+   ],
+   [
+    "He drove like a mad person.",
+    "He drove like a careful person."
+   ]
+  ]
+ },
+ {
+  "word": "loud",
+  "sentences": [
+   "The music was too loud.",
+   "She has a loud voice.",
+   "A loud bang woke everyone."
+  ],
+  "plainMeaning": "making a lot of sound",
+  "everyday": "noisy",
+  "hebrew": "רועש",
+  "decoys": [
+   "quiet",
+   "fast"
+  ],
+  "pairs": [
+   [
+    "The music was too noisy.",
+    "The music was too quiet."
+   ],
+   [
+    "She has a noisy voice.",
+    "She has a soft voice."
+   ],
+   [
+    "A noisy bang woke everyone.",
+    "A faint tap woke everyone."
+   ]
+  ]
+ }
+]

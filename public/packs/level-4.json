@@ -1417,16 +1417,38 @@
     "l1Hebrew": "רגיש"
   },
   {
-    "lemma": "nervous",
-    "level": 4,
-    "chillSentence": "Mark felt quite nervous before giving his big presentation today.",
-    "sharpSentence": "The sympathetic nervous system controls the body's rapid involuntary response to danger.",
-    "l2Rephrase": "Anxious or relating to nerves.",
-    "synonymDistractors": [
-      "calm spirit",
-      "lazy mind"
+    "word": "nervous",
+    "difficulty": 4,
+    "sentences": [
+      "She felt nervous before the interview.",
+      "He gave a nervous laugh.",
+      "Flying makes me nervous."
     ],
-    "l1Hebrew": "נורוזי / עָצבָּנִי"
+    "plainMeaning": "worried or a little afraid",
+    "everyday": "anxious",
+    "trueMeaningPair": {
+      "correct": "She felt anxious before the interview.",
+      "flippedLogic": "She felt relaxed before the interview."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She felt anxious before the interview.",
+        "flippedLogic": "She felt relaxed before the interview."
+      },
+      {
+        "correct": "He gave a anxious laugh.",
+        "flippedLogic": "He gave a relaxed laugh."
+      },
+      {
+        "correct": "Flying makes me anxious.",
+        "flippedLogic": "Flying keeps me calm."
+      }
+    ],
+    "decoys": [
+      "calm",
+      "angry"
+    ],
+    "hebrew": "עצבני / חרד"
   },
   {
     "lemma": "input",
@@ -1994,16 +2016,38 @@
     "l1Hebrew": "להמיר"
   },
   {
-    "lemma": "steady",
-    "level": 4,
-    "chillSentence": "Hold the camera steady so the picture is not blurry.",
-    "sharpSentence": "The economic model predicts steady growth over the upcoming fiscal quarters.",
-    "l2Rephrase": "Firm and not shaking",
-    "synonymDistractors": [
-      "Wobbly motion",
-      "Erratic change"
+    "word": "steady",
+    "difficulty": 4,
+    "sentences": [
+      "He kept a steady pace all day.",
+      "Hold the ladder steady.",
+      "Prices showed a steady rise."
     ],
-    "l1Hebrew": "יציב"
+    "plainMeaning": "not changing or shaking",
+    "everyday": "stable",
+    "trueMeaningPair": {
+      "correct": "He kept a stable pace all day.",
+      "flippedLogic": "He kept an uneven pace all day."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He kept a stable pace all day.",
+        "flippedLogic": "He kept an uneven pace all day."
+      },
+      {
+        "correct": "Hold the ladder stable.",
+        "flippedLogic": "Let the ladder wobble."
+      },
+      {
+        "correct": "Prices showed a stable rise.",
+        "flippedLogic": "Prices showed a wild jump."
+      }
+    ],
+    "decoys": [
+      "rapid",
+      "weak"
+    ],
+    "hebrew": "יציב"
   },
   {
     "lemma": "meter",
@@ -2594,16 +2638,38 @@
     "l1Hebrew": "גובה"
   },
   {
-    "lemma": "apparent",
-    "level": 4,
-    "chillSentence": "It became apparent that she forgot her keys at home.",
-    "sharpSentence": "The mathematical error became apparent only after executing the secondary verification algorithm.",
-    "l2Rephrase": "easy to see or understand",
-    "synonymDistractors": [
-      "hidden away",
-      "completely false"
+    "word": "apparent",
+    "difficulty": 4,
+    "sentences": [
+      "The problem soon became apparent.",
+      "For no apparent reason, he left.",
+      "It was apparent that she was tired."
     ],
-    "l1Hebrew": "גלוי / ברור"
+    "plainMeaning": "easy to see or understand",
+    "everyday": "clear",
+    "trueMeaningPair": {
+      "correct": "The problem soon became clear.",
+      "flippedLogic": "The problem stayed hidden."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The problem soon became clear.",
+        "flippedLogic": "The problem stayed hidden."
+      },
+      {
+        "correct": "For no clear reason, he left.",
+        "flippedLogic": "For a clear reason, he left."
+      },
+      {
+        "correct": "It was clear that she was tired.",
+        "flippedLogic": "It was impossible to tell that she was tired."
+      }
+    ],
+    "decoys": [
+      "hidden",
+      "false"
+    ],
+    "hebrew": "ברור / נראה לעין"
   },
   {
     "lemma": "western",
@@ -3245,16 +3311,38 @@
     "l1Hebrew": "גזע (בעלי חיים) / להרביע"
   },
   {
-    "lemma": "extraordinary",
-    "level": 4,
-    "chillSentence": "We witnessed an extraordinary sunset with bright purple and orange colors.",
-    "sharpSentence": "The archaeological excavation revealed an extraordinary collection of intact bronze age artifacts.",
-    "l2Rephrase": "very unusual or remarkably good",
-    "synonymDistractors": [
-      "completely ordinary",
-      "somewhat disappointing"
+    "word": "extraordinary",
+    "difficulty": 4,
+    "sentences": [
+      "She showed extraordinary courage.",
+      "It was an extraordinary sight.",
+      "The team made an extraordinary comeback."
     ],
-    "l1Hebrew": "יוצא דופן"
+    "plainMeaning": "very unusual or remarkable",
+    "everyday": "very unusual",
+    "trueMeaningPair": {
+      "correct": "She showed very unusual courage.",
+      "flippedLogic": "She showed ordinary courage."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She showed very unusual courage.",
+        "flippedLogic": "She showed ordinary courage."
+      },
+      {
+        "correct": "It was an very unusual sight.",
+        "flippedLogic": "It was a dull sight."
+      },
+      {
+        "correct": "The team made an very unusual comeback.",
+        "flippedLogic": "The team made a typical comeback."
+      }
+    ],
+    "decoys": [
+      "ordinary",
+      "strange"
+    ],
+    "hebrew": "יוצא דופן"
   },
   {
     "lemma": "brilliant",
@@ -3351,16 +3439,38 @@
     "l1Hebrew": "מראה / משקף"
   },
   {
-    "lemma": "awful",
-    "level": 4,
-    "chillSentence": "We had awful weather during our camping trip last weekend.",
-    "sharpSentence": "The patient experienced an awful reaction to the experimental pharmaceutical compound.",
-    "l2Rephrase": "Extremely bad or unpleasant in quality.",
-    "synonymDistractors": [
-      "slightly warm",
-      "very small"
+    "word": "awful",
+    "difficulty": 4,
+    "sentences": [
+      "The weather was awful all week.",
+      "I had an awful night's sleep.",
+      "The food tasted awful."
     ],
-    "l1Hebrew": "נורא"
+    "plainMeaning": "very bad or unpleasant",
+    "everyday": "very bad",
+    "trueMeaningPair": {
+      "correct": "The weather was very bad all week.",
+      "flippedLogic": "The weather was perfect all week."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The weather was very bad all week.",
+        "flippedLogic": "The weather was perfect all week."
+      },
+      {
+        "correct": "I had an very bad night's sleep.",
+        "flippedLogic": "I had a great night's sleep."
+      },
+      {
+        "correct": "The food tasted very bad.",
+        "flippedLogic": "The food tasted delicious."
+      }
+    ],
+    "decoys": [
+      "awesome",
+      "boring"
+    ],
+    "hebrew": "נורא"
   },
   {
     "lemma": "pose",
@@ -3695,16 +3805,38 @@
     "l1Hebrew": "חומר"
   },
   {
-    "lemma": "extensive",
-    "level": 4,
-    "chillSentence": "The old house required extensive repairs before we moved in.",
-    "sharpSentence": "The archaeological team conducted extensive surveys across the entire valley.",
-    "l2Rephrase": "Covering a large area.",
-    "synonymDistractors": [
-      "very brief",
-      "narrowly focused"
+    "word": "extensive",
+    "difficulty": 4,
+    "sentences": [
+      "The library has an extensive collection.",
+      "The storm caused extensive damage.",
+      "She did extensive research before writing."
     ],
-    "l1Hebrew": "רחב היקף"
+    "plainMeaning": "covering a large area or many things",
+    "everyday": "wide-ranging",
+    "trueMeaningPair": {
+      "correct": "The library has an wide-ranging collection.",
+      "flippedLogic": "The library has a tiny collection."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The library has an wide-ranging collection.",
+        "flippedLogic": "The library has a tiny collection."
+      },
+      {
+        "correct": "The storm caused wide-ranging damage.",
+        "flippedLogic": "The storm caused little damage."
+      },
+      {
+        "correct": "She did wide-ranging research before writing.",
+        "flippedLogic": "She did almost no research before writing."
+      }
+    ],
+    "decoys": [
+      "limited",
+      "short"
+    ],
+    "hebrew": "נרחב"
   },
   {
     "word": "interpret",
@@ -3928,16 +4060,38 @@
     "l1Hebrew": "חולשה, מנהג רע"
   },
   {
-    "lemma": "radical",
-    "level": 4,
-    "chillSentence": "They made radical changes to the living room layout.",
-    "sharpSentence": "A radical shift in renewable energy policy is required to mitigate global climate change.",
-    "l2Rephrase": "Extremely thorough or completely new",
-    "synonymDistractors": [
-      "slightly modified version",
-      "slow traditional method"
+    "word": "radical",
+    "difficulty": 4,
+    "sentences": [
+      "They proposed a radical change to the tax system.",
+      "The new design is a radical departure from the old one.",
+      "Doctors tried a radical treatment."
     ],
-    "l1Hebrew": "רדיקלי, קיצוני"
+    "plainMeaning": "very different from what is usual or expected",
+    "everyday": "extreme",
+    "trueMeaningPair": {
+      "correct": "They proposed a extreme change to the tax system.",
+      "flippedLogic": "They proposed a tiny change to the tax system."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They proposed a extreme change to the tax system.",
+        "flippedLogic": "They proposed a tiny change to the tax system."
+      },
+      {
+        "correct": "The new design is a extreme departure from the old one.",
+        "flippedLogic": "The new design is a copy of the old one."
+      },
+      {
+        "correct": "Doctors tried a extreme treatment.",
+        "flippedLogic": "Doctors tried a mild treatment."
+      }
+    ],
+    "decoys": [
+      "minor",
+      "slight"
+    ],
+    "hebrew": "קיצוני / יסודי"
   },
   {
     "lemma": "similarly",
@@ -3964,16 +4118,38 @@
     "l1Hebrew": "להתנהג"
   },
   {
-    "lemma": "loud",
-    "level": 4,
-    "chillSentence": "The music was so loud that we could not talk.",
-    "sharpSentence": "A loud acoustic signal triggered the automated emergency response mechanism in the laboratory.",
-    "l2Rephrase": "Making a strong sound",
-    "synonymDistractors": [
-      "barely audible whisper",
-      "completely silent room"
+    "word": "loud",
+    "difficulty": 4,
+    "sentences": [
+      "The music was too loud.",
+      "She has a loud voice.",
+      "A loud bang woke everyone."
     ],
-    "l1Hebrew": "רועש"
+    "plainMeaning": "making a lot of sound",
+    "everyday": "noisy",
+    "trueMeaningPair": {
+      "correct": "The music was too noisy.",
+      "flippedLogic": "The music was too quiet."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The music was too noisy.",
+        "flippedLogic": "The music was too quiet."
+      },
+      {
+        "correct": "She has a noisy voice.",
+        "flippedLogic": "She has a soft voice."
+      },
+      {
+        "correct": "A noisy bang woke everyone.",
+        "flippedLogic": "A faint tap woke everyone."
+      }
+    ],
+    "decoys": [
+      "quiet",
+      "fast"
+    ],
+    "hebrew": "רועש"
   },
   {
     "lemma": "dimension",
@@ -3988,16 +4164,38 @@
     "l1Hebrew": "ממד"
   },
   {
-    "lemma": "subsequent",
-    "level": 4,
-    "chillSentence": "We missed the bus, and subsequent attempts to catch one failed.",
-    "sharpSentence": "Initial data collection was flawed, but subsequent trials yielded statistically significant results.",
-    "l2Rephrase": "Coming after something else",
-    "synonymDistractors": [
-      "completely random event",
-      "previous historical record"
+    "word": "subsequent",
+    "difficulty": 4,
+    "sentences": [
+      "The subsequent chapters are easier.",
+      "In subsequent years, he moved abroad.",
+      "The first test failed, and subsequent tests did too."
     ],
-    "l1Hebrew": "עוקב, שלאחר מכן"
+    "plainMeaning": "coming after something else",
+    "everyday": "later",
+    "trueMeaningPair": {
+      "correct": "The later chapters are easier.",
+      "flippedLogic": "The earlier chapters are easier."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The later chapters are easier.",
+        "flippedLogic": "The earlier chapters are easier."
+      },
+      {
+        "correct": "In later years, he moved abroad.",
+        "flippedLogic": "In previous years, he lived at home."
+      },
+      {
+        "correct": "The first test failed, and later tests did too.",
+        "flippedLogic": "The first test failed, but the other tests passed."
+      }
+    ],
+    "decoys": [
+      "earlier",
+      "previous"
+    ],
+    "hebrew": "שלאחר מכן"
   },
   {
     "lemma": "infection",
@@ -4219,16 +4417,38 @@
     "l1Hebrew": "כופף"
   },
   {
-    "lemma": "mature",
-    "level": 4,
-    "chillSentence": "He showed a very mature attitude in handling the problem.",
-    "sharpSentence": "The oak trees take several decades to fully mature in this temperate climate.",
-    "l2Rephrase": "fully grown or developed",
-    "synonymDistractors": [
-      "rapidly growing",
-      "elderly adult"
+    "word": "mature",
+    "difficulty": 4,
+    "sentences": [
+      "She is very mature for her age.",
+      "A mature tree gives plenty of shade.",
+      "He gave a mature answer."
     ],
-    "l1Hebrew": "בוגר"
+    "plainMeaning": "fully grown or sensible like an adult",
+    "everyday": "grown-up",
+    "trueMeaningPair": {
+      "correct": "She is very grown-up for her age.",
+      "flippedLogic": "She is very childish for her age."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is very grown-up for her age.",
+        "flippedLogic": "She is very childish for her age."
+      },
+      {
+        "correct": "A grown-up tree gives plenty of shade.",
+        "flippedLogic": "A young seedling gives no shade."
+      },
+      {
+        "correct": "He gave a grown-up answer.",
+        "flippedLogic": "He gave a silly answer."
+      }
+    ],
+    "decoys": [
+      "childish",
+      "old"
+    ],
+    "hebrew": "בוגר"
   },
   {
     "word": "briefly",
@@ -4352,16 +4572,38 @@
     "l1Hebrew": "עוני"
   },
   {
-    "lemma": "crazy",
-    "level": 4,
-    "chillSentence": "It sounds crazy, but I actually finished all my homework early.",
-    "sharpSentence": "The hypothesis initially seemed crazy, yet empirical testing eventually confirmed its validity.",
-    "l2Rephrase": "extremely foolish or wildly eccentric",
-    "synonymDistractors": [
-      "calm and logical",
-      "neatly organized"
+    "word": "crazy",
+    "difficulty": 4,
+    "sentences": [
+      "That is a crazy idea.",
+      "The traffic was crazy today.",
+      "He drove like a crazy person."
     ],
-    "l1Hebrew": "מטורף"
+    "plainMeaning": "very foolish or wild",
+    "everyday": "mad",
+    "trueMeaningPair": {
+      "correct": "That is a mad idea.",
+      "flippedLogic": "That is a sensible idea."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "That is a mad idea.",
+        "flippedLogic": "That is a sensible idea."
+      },
+      {
+        "correct": "The traffic was mad today.",
+        "flippedLogic": "The traffic was calm today."
+      },
+      {
+        "correct": "He drove like a mad person.",
+        "flippedLogic": "He drove like a careful person."
+      }
+    ],
+    "decoys": [
+      "lazy",
+      "smart"
+    ],
+    "hebrew": "מטורף"
   },
   {
     "word": "cite",
@@ -4458,16 +4700,38 @@
     "l1Hebrew": "מגף"
   },
   {
-    "lemma": "accurate",
-    "level": 4,
-    "chillSentence": "Make sure your watch is accurate before you leave the house.",
-    "sharpSentence": "Scientists require highly accurate instruments to measure microscopic changes in atmospheric pressure.",
-    "l2Rephrase": "correct without any errors",
-    "synonymDistractors": [
-      "vague and blurry",
-      "completely false"
+    "word": "accurate",
+    "difficulty": 4,
+    "sentences": [
+      "The map is accurate and up to date.",
+      "Her description was accurate.",
+      "An accurate scale is vital in a lab."
     ],
-    "l1Hebrew": "מדויק"
+    "plainMeaning": "correct and without mistakes",
+    "everyday": "correct",
+    "trueMeaningPair": {
+      "correct": "The map is correct and up to date.",
+      "flippedLogic": "The map is wrong and out of date."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The map is correct and up to date.",
+        "flippedLogic": "The map is wrong and out of date."
+      },
+      {
+        "correct": "Her description was correct.",
+        "flippedLogic": "Her description was full of errors."
+      },
+      {
+        "correct": "An correct scale is vital in a lab.",
+        "flippedLogic": "A faulty scale is fine in a lab."
+      }
+    ],
+    "decoys": [
+      "fast",
+      "vague"
+    ],
+    "hebrew": "מדויק / נכון"
   },
   {
     "lemma": "dealer",
@@ -4874,16 +5138,38 @@
     "l1Hebrew": "להפקיד"
   },
   {
-    "lemma": "pleasant",
-    "level": 4,
-    "chillSentence": "We had a very pleasant afternoon walking in the quiet park.",
-    "sharpSentence": "The localized thermal conditions created a pleasant environment for the biological sample to thrive.",
-    "l2Rephrase": "Giving a sense of happy satisfaction.",
-    "synonymDistractors": [
-      "Extremely loud",
-      "Very dangerous"
+    "word": "pleasant",
+    "difficulty": 4,
+    "sentences": [
+      "We had a pleasant evening.",
+      "The staff were pleasant and helpful.",
+      "It was a pleasant surprise."
     ],
-    "l1Hebrew": "נעים"
+    "plainMeaning": "enjoyable and friendly",
+    "everyday": "nice",
+    "trueMeaningPair": {
+      "correct": "We had a nice evening.",
+      "flippedLogic": "We had a miserable evening."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We had a nice evening.",
+        "flippedLogic": "We had a miserable evening."
+      },
+      {
+        "correct": "The staff were nice and helpful.",
+        "flippedLogic": "The staff were rude and unhelpful."
+      },
+      {
+        "correct": "It was a nice surprise.",
+        "flippedLogic": "It was a nasty surprise."
+      }
+    ],
+    "decoys": [
+      "rude",
+      "busy"
+    ],
+    "hebrew": "נעים"
   },
   {
     "lemma": "overseas",
@@ -5040,16 +5326,38 @@
     "l1Hebrew": "פירט"
   },
   {
-    "lemma": "exact",
-    "level": 4,
-    "chillSentence": "Can you give me the exact number of people coming?",
-    "sharpSentence": "The experiment requires exact measurements to yield reliable and reproducible data.",
-    "l2Rephrase": "completely correct and without error",
-    "synonymDistractors": [
-      "roughly around",
-      "fairly large"
+    "word": "exact",
+    "difficulty": 4,
+    "sentences": [
+      "The exact time was 4:07.",
+      "Please give the exact address.",
+      "I need the exact amount, not a guess."
     ],
-    "l1Hebrew": "מדויק"
+    "plainMeaning": "completely correct in every detail",
+    "everyday": "precise",
+    "trueMeaningPair": {
+      "correct": "The precise time was 4:07.",
+      "flippedLogic": "The rough time was around four."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The precise time was 4:07.",
+        "flippedLogic": "The rough time was around four."
+      },
+      {
+        "correct": "Please give the precise address.",
+        "flippedLogic": "Please give a vague address."
+      },
+      {
+        "correct": "I need the precise amount, not a guess.",
+        "flippedLogic": "I need a guess, not the amount."
+      }
+    ],
+    "decoys": [
+      "rough",
+      "likely"
+    ],
+    "hebrew": "מדויק"
   },
   {
     "lemma": "spin",
