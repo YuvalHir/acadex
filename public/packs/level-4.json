@@ -759,16 +759,43 @@
     "l1Hebrew": "בִּדּוּר"
   },
   {
-    "lemma": "honest",
-    "level": 4,
-    "chillSentence": "It is always best to be honest with your close friends.",
-    "sharpSentence": "Researchers must maintain honest reporting standards to ensure the reproducibility of scientific experiments.",
-    "l2Rephrase": "telling the truth and acting fairly",
-    "synonymDistractors": [
-      "hidden securely",
-      "quick thinking"
+    "word": "honest",
+    "difficulty": 4,
+    "sentences": [
+      "Be honest with me.",
+      "She is an honest person.",
+      "To be honest, I did not like it."
     ],
-    "l1Hebrew": "יָשָׁר"
+    "plainMeaning": "telling the truth and not cheating",
+    "everyday": "truthful",
+    "everydays": [
+      "straight",
+      "truthful",
+      "frank"
+    ],
+    "trueMeaningPair": {
+      "correct": "Be straight with me.",
+      "flippedLogic": "Be false with me."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Be straight with me.",
+        "flippedLogic": "Be false with me."
+      },
+      {
+        "correct": "She is an truthful person.",
+        "flippedLogic": "She is a lying person."
+      },
+      {
+        "correct": "To be frank, I did not like it.",
+        "flippedLogic": "To lie, I did not like it."
+      }
+    ],
+    "decoys": [
+      "rude",
+      "kind"
+    ],
+    "hebrew": "כן"
   },
   {
     "word": "undertake",
@@ -1614,16 +1641,43 @@
     "hebrew": "צמוד"
   },
   {
-    "lemma": "wet",
-    "level": 4,
-    "chillSentence": "My shoes got totally wet walking in the heavy rain.",
-    "sharpSentence": "Scientists use specialized coatings to keep the electronic sensors completely dry, not wet.",
-    "l2Rephrase": "covered or soaked in liquid",
-    "synonymDistractors": [
-      "rough surface",
-      "frozen solid"
+    "word": "wet",
+    "difficulty": 4,
+    "sentences": [
+      "My socks are wet.",
+      "The grass was wet after the rain.",
+      "Do not touch it with wet hands."
     ],
-    "l1Hebrew": "רטוב"
+    "plainMeaning": "covered with water or another liquid",
+    "everyday": "soaked",
+    "everydays": [
+      "soaked",
+      "damp",
+      "damp"
+    ],
+    "trueMeaningPair": {
+      "correct": "My socks are soaked.",
+      "flippedLogic": "My socks are dry."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "My socks are soaked.",
+        "flippedLogic": "My socks are dry."
+      },
+      {
+        "correct": "The grass was damp after the rain.",
+        "flippedLogic": "The grass was dry after the rain."
+      },
+      {
+        "correct": "Do not touch it with damp hands.",
+        "flippedLogic": "Do not touch it with dry hands."
+      }
+    ],
+    "decoys": [
+      "dry",
+      "cold"
+    ],
+    "hebrew": "רטוב"
   },
   {
     "lemma": "secondary",
@@ -2037,16 +2091,43 @@
     "l1Hebrew": "לשקוע"
   },
   {
-    "lemma": "stare",
-    "level": 4,
-    "chillSentence": "It is not very polite to stare at strangers.",
-    "sharpSentence": "Prolonged visual stare patterns can indicate cognitive fatigue in subjects.",
-    "l2Rephrase": "To look fixedly for long",
-    "synonymDistractors": [
-      "Quick glance",
-      "Blink rapidly"
+    "word": "stare",
+    "difficulty": 4,
+    "sentences": [
+      "It is rude to stare at people.",
+      "She began to stare out of the window.",
+      "The children would stare at the strange car."
     ],
-    "l1Hebrew": "לנעוץ מבט"
+    "plainMeaning": "to look at something for a long time without looking away",
+    "everyday": "gaze",
+    "everydays": [
+      "gaze",
+      "gaze",
+      "gaze"
+    ],
+    "trueMeaningPair": {
+      "correct": "It is rude to gaze at people.",
+      "flippedLogic": "It is polite to glance at people."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It is rude to gaze at people.",
+        "flippedLogic": "It is polite to glance at people."
+      },
+      {
+        "correct": "She began to gaze out of the window.",
+        "flippedLogic": "She began to hurry out of the room."
+      },
+      {
+        "correct": "The children would gaze at the strange car.",
+        "flippedLogic": "The children would ignore the strange car."
+      }
+    ],
+    "decoys": [
+      "glance",
+      "blink"
+    ],
+    "hebrew": "לבהות"
   },
   {
     "lemma": "anymore",
@@ -3262,17 +3343,43 @@
     "l1Hebrew": "שביל"
   },
   {
-    "lemma": "trap",
-    "level": 4,
-    "allowed_level": 4,
-    "chillSentence": "Do not let the clever mouse escape this wooden trap tonight.",
-    "sharpSentence": "The software engineer discovered a critical memory trap hidden deep inside the system.",
-    "l2Rephrase": "A device or situation for catching.",
-    "synonymDistractors": [
-      "open space",
-      "fast vehicle"
+    "word": "trap",
+    "difficulty": 4,
+    "sentences": [
+      "Hunters trap foxes for fur.",
+      "The snow could trap hikers in the valley.",
+      "Glass can trap heat inside a room."
     ],
-    "l1Hebrew": "מלכודת"
+    "plainMeaning": "to catch an animal or person so they cannot escape",
+    "everyday": "catch",
+    "everydays": [
+      "catch",
+      "strand",
+      "hold in"
+    ],
+    "trueMeaningPair": {
+      "correct": "Hunters catch foxes for fur.",
+      "flippedLogic": "Hunters free foxes from fur traps."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Hunters catch foxes for fur.",
+        "flippedLogic": "Hunters free foxes from fur traps."
+      },
+      {
+        "correct": "The snow could strand hikers in the valley.",
+        "flippedLogic": "The snow could free hikers in the valley."
+      },
+      {
+        "correct": "Glass can hold in heat inside a room.",
+        "flippedLogic": "Glass can let heat out of a room."
+      }
+    ],
+    "decoys": [
+      "free",
+      "lose"
+    ],
+    "hebrew": "ללכוד"
   },
   {
     "word": "loose",
@@ -3533,16 +3640,43 @@
     "hebrew": "יוצא דופן"
   },
   {
-    "lemma": "brilliant",
-    "level": 4,
-    "chillSentence": "The brilliant scientist explained the complex physics concept very clearly today.",
-    "sharpSentence": "The physicist proposed a brilliant theoretical framework that unified quantum mechanics with general relativity.",
-    "l2Rephrase": "extremely clever or very bright",
-    "synonymDistractors": [
-      "quite dull",
-      "slightly damaged"
+    "word": "brilliant",
+    "difficulty": 4,
+    "sentences": [
+      "She is a brilliant scientist.",
+      "That was a brilliant idea.",
+      "He gave a brilliant performance."
     ],
-    "l1Hebrew": "מבריק"
+    "plainMeaning": "extremely clever or impressive",
+    "everyday": "very clever",
+    "everydays": [
+      "very clever",
+      "great",
+      "superb"
+    ],
+    "trueMeaningPair": {
+      "correct": "She is a very clever scientist.",
+      "flippedLogic": "She is a poor scientist."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is a very clever scientist.",
+        "flippedLogic": "She is a poor scientist."
+      },
+      {
+        "correct": "That was a great idea.",
+        "flippedLogic": "That was a terrible idea."
+      },
+      {
+        "correct": "He gave a superb performance.",
+        "flippedLogic": "He gave a weak performance."
+      }
+    ],
+    "decoys": [
+      "foolish",
+      "bright"
+    ],
+    "hebrew": "מבריק"
   },
   {
     "lemma": "adviser",
@@ -3707,16 +3841,43 @@
     "hebrew": "להתאים"
   },
   {
-    "lemma": "creative",
-    "level": 4,
-    "chillSentence": "She used creative colors to paint her bedroom walls.",
-    "sharpSentence": "The software encourages creative problem-solving through interactive visual programming modules.",
-    "l2Rephrase": "Involving the use of imagination and ideas.",
-    "synonymDistractors": [
-      "boring routine",
-      "strict logic"
+    "word": "creative",
+    "difficulty": 4,
+    "sentences": [
+      "She is a creative writer.",
+      "We need a creative solution.",
+      "Children are naturally creative."
     ],
-    "l1Hebrew": "יצירתי"
+    "plainMeaning": "using imagination to make new ideas",
+    "everyday": "imaginative",
+    "everydays": [
+      "imaginative",
+      "clever new",
+      "inventive"
+    ],
+    "trueMeaningPair": {
+      "correct": "She is a imaginative writer.",
+      "flippedLogic": "She is a dull writer."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is a imaginative writer.",
+        "flippedLogic": "She is a dull writer."
+      },
+      {
+        "correct": "We need a clever new solution.",
+        "flippedLogic": "We need a copied solution."
+      },
+      {
+        "correct": "Children are naturally inventive.",
+        "flippedLogic": "Children are naturally dull."
+      }
+    ],
+    "decoys": [
+      "lazy",
+      "careful"
+    ],
+    "hebrew": "יצירתי"
   },
   {
     "lemma": "nowadays",
@@ -4113,17 +4274,43 @@
     "l1Hebrew": "סוכר"
   },
   {
-    "lemma": "inner",
-    "level": 4,
-    "levelInteger": 4,
-    "chillSentence": "She kept her inner thoughts hidden from everyone at work.",
-    "sharpSentence": "The inner workings of the complex cellular mechanism remain largely unknown.",
-    "l2Rephrase": "located inside or further in",
-    "synonymDistractors": [
-      "outer surface",
-      "distant border"
+    "word": "inner",
+    "difficulty": 4,
+    "sentences": [
+      "The room has an inner courtyard.",
+      "He felt an inner peace.",
+      "The inner circle of friends met weekly."
     ],
-    "l1Hebrew": "פנימי"
+    "plainMeaning": "inside or closer to the centre",
+    "everyday": "inside",
+    "everydays": [
+      "inside",
+      "deep",
+      "closest"
+    ],
+    "trueMeaningPair": {
+      "correct": "The room has an inside courtyard.",
+      "flippedLogic": "The room has an outer courtyard."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The room has an inside courtyard.",
+        "flippedLogic": "The room has an outer courtyard."
+      },
+      {
+        "correct": "He felt an deep peace.",
+        "flippedLogic": "He felt an outer peace."
+      },
+      {
+        "correct": "The closest circle of friends met weekly.",
+        "flippedLogic": "The outer circle of friends met weekly."
+      }
+    ],
+    "decoys": [
+      "outer",
+      "upper"
+    ],
+    "hebrew": "פנימי"
   },
   {
     "lemma": "harm",
@@ -4321,16 +4508,43 @@
     "l1Hebrew": "באופן דומה"
   },
   {
-    "lemma": "behave",
-    "level": 4,
-    "chillSentence": "The children promised to behave well during the museum tour.",
-    "sharpSentence": "Algorithms dictate how autonomous robotic systems perceive environments and behave under uncertainty.",
-    "l2Rephrase": "To act in a specific way",
-    "synonymDistractors": [
-      "to speak loudly",
-      "to move quickly"
+    "word": "behave",
+    "difficulty": 4,
+    "sentences": [
+      "Please behave politely at the table.",
+      "Cats behave differently at night.",
+      "He did not behave like a friend."
     ],
-    "l1Hebrew": "להתנהג"
+    "plainMeaning": "to act in a particular way",
+    "everyday": "act",
+    "everydays": [
+      "act",
+      "act",
+      "act"
+    ],
+    "trueMeaningPair": {
+      "correct": "Please act politely at the table.",
+      "flippedLogic": "Please shout at the table."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Please act politely at the table.",
+        "flippedLogic": "Please shout at the table."
+      },
+      {
+        "correct": "Cats act differently at night.",
+        "flippedLogic": "Cats sleep the same at night."
+      },
+      {
+        "correct": "He did not act like a friend.",
+        "flippedLogic": "He did not help like a friend."
+      }
+    ],
+    "decoys": [
+      "break",
+      "move"
+    ],
+    "hebrew": "להתנהג"
   },
   {
     "word": "loud",
@@ -4975,16 +5189,43 @@
     "l1Hebrew": "ממש לאחרונה"
   },
   {
-    "lemma": "parallel",
-    "level": 4,
-    "chillSentence": "These two running paths run parallel all the way to the lake.",
-    "sharpSentence": "The two computational processes run in parallel to significantly reduce execution time.",
-    "l2Rephrase": "side by side and never meeting",
-    "synonymDistractors": [
-      "crossing each other",
-      "moving in circles"
+    "word": "parallel",
+    "difficulty": 4,
+    "sentences": [
+      "The two roads run parallel.",
+      "Draw two parallel lines.",
+      "The study found a parallel trend in other countries."
     ],
-    "l1Hebrew": "מקביל"
+    "plainMeaning": "going in the same direction at the same distance",
+    "everyday": "side by side",
+    "everydays": [
+      "side by side",
+      "side-by-side",
+      "matching"
+    ],
+    "trueMeaningPair": {
+      "correct": "The two roads run side by side.",
+      "flippedLogic": "The two roads cross."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The two roads run side by side.",
+        "flippedLogic": "The two roads cross."
+      },
+      {
+        "correct": "Draw two side-by-side lines.",
+        "flippedLogic": "Draw two crossing lines."
+      },
+      {
+        "correct": "The study found a matching trend in other countries.",
+        "flippedLogic": "The study found an opposite trend in other countries."
+      }
+    ],
+    "decoys": [
+      "crossing",
+      "equal"
+    ],
+    "hebrew": "מקביל"
   },
   {
     "lemma": "gender",
@@ -5201,16 +5442,43 @@
     "l1Hebrew": "תדירות"
   },
   {
-    "lemma": "criticize",
-    "level": 4,
-    "chillSentence": "It is not very nice to criticize your friends.",
-    "sharpSentence": "Peer reviewers tend to critically evaluate and criticize flawed experimental methodologies.",
-    "l2Rephrase": "saying what is wrong with something",
-    "synonymDistractors": [
-      "praising openly",
-      "ignoring completely"
+    "word": "criticize",
+    "difficulty": 4,
+    "sentences": [
+      "Reviewers criticize the film for being too long.",
+      "It is easy to criticize others.",
+      "Parents should not criticize every mistake."
     ],
-    "l1Hebrew": "לפגוע / לבקר"
+    "plainMeaning": "to say what is wrong with someone or something",
+    "everyday": "find fault with",
+    "everydays": [
+      "find fault with",
+      "find fault with",
+      "pick on"
+    ],
+    "trueMeaningPair": {
+      "correct": "Reviewers find fault with the film for being too long.",
+      "flippedLogic": "Reviewers praise the film for being short."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Reviewers find fault with the film for being too long.",
+        "flippedLogic": "Reviewers praise the film for being short."
+      },
+      {
+        "correct": "It is easy to find fault with others.",
+        "flippedLogic": "It is easy to praise others."
+      },
+      {
+        "correct": "Parents should not pick on every mistake.",
+        "flippedLogic": "Parents should not applaud every mistake."
+      }
+    ],
+    "decoys": [
+      "praise",
+      "thank"
+    ],
+    "hebrew": "לבקר"
   },
   {
     "word": "tap",
@@ -5455,16 +5723,43 @@
     "l1Hebrew": "קונבנציונלי"
   },
   {
-    "lemma": "digital",
-    "level": 4,
-    "chillSentence": "Most teenagers prefer reading books on a digital device.",
-    "sharpSentence": "Digital transformation requires organizations to modernize their legacy infrastructure and cloud data storage.",
-    "l2Rephrase": "using computer technology",
-    "synonymDistractors": [
-      "made of paper",
-      "analog device"
+    "word": "digital",
+    "difficulty": 4,
+    "sentences": [
+      "She bought a digital camera.",
+      "Many people prefer digital books.",
+      "The clock has a digital display."
     ],
-    "l1Hebrew": "דיגיטלי"
+    "plainMeaning": "using electronic technology and numbers",
+    "everyday": "electronic",
+    "everydays": [
+      "electronic",
+      "electronic",
+      "number"
+    ],
+    "trueMeaningPair": {
+      "correct": "She bought a electronic camera.",
+      "flippedLogic": "She bought a film camera."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She bought a electronic camera.",
+        "flippedLogic": "She bought a film camera."
+      },
+      {
+        "correct": "Many people prefer electronic books.",
+        "flippedLogic": "Many people prefer paper books."
+      },
+      {
+        "correct": "The clock has a number display.",
+        "flippedLogic": "The clock has a hand display."
+      }
+    ],
+    "decoys": [
+      "analogue",
+      "manual"
+    ],
+    "hebrew": "דיגיטלי"
   },
   {
     "lemma": "translate",
@@ -5621,16 +5916,43 @@
     "l1Hebrew": "התאוששות / התאמה"
   },
   {
-    "lemma": "seal",
-    "level": 4,
-    "chillSentence": "Make sure to seal the plastic bag tightly to keep food fresh.",
-    "sharpSentence": "The hermetic seal prevents atmospheric gases from contaminating the sensitive chemical reagents inside.",
-    "l2Rephrase": "To close tightly and securely.",
-    "synonymDistractors": [
-      "To open wide",
-      "To break apart"
+    "word": "seal",
+    "difficulty": 4,
+    "sentences": [
+      "Please seal the envelope before you post it.",
+      "Workers will seal the cracks in the wall.",
+      "You must seal the jar to keep it fresh."
     ],
-    "l1Hebrew": "לחתום / אטימה"
+    "plainMeaning": "to close something tightly so nothing gets in or out",
+    "everyday": "close up",
+    "everydays": [
+      "stick down",
+      "close up",
+      "close"
+    ],
+    "trueMeaningPair": {
+      "correct": "Please stick down the envelope before you post it.",
+      "flippedLogic": "Please open the envelope before you post it."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Please stick down the envelope before you post it.",
+        "flippedLogic": "Please open the envelope before you post it."
+      },
+      {
+        "correct": "Workers will close up the cracks in the wall.",
+        "flippedLogic": "Workers will open the cracks in the wall."
+      },
+      {
+        "correct": "You must close the jar to keep it fresh.",
+        "flippedLogic": "You must leave the jar open to keep it fresh."
+      }
+    ],
+    "decoys": [
+      "open",
+      "cut"
+    ],
+    "hebrew": "לאטום"
   },
   {
     "lemma": "tube",
@@ -5800,28 +6122,82 @@
     "l1Hebrew": "תינוק"
   },
   {
-    "lemma": "dig",
-    "level": 4,
-    "chillSentence": "The playful dog loves to dig holes in the yard.",
-    "sharpSentence": "Archaeologists carefully dig through sediment layers to uncover ancient historical artifacts.",
-    "l2Rephrase": "break up and move earth",
-    "synonymDistractors": [
-      "build high",
-      "paint over"
+    "word": "dig",
+    "difficulty": 4,
+    "sentences": [
+      "The children like to dig in the sand.",
+      "Workers will dig a trench along the road.",
+      "Dogs often dig holes in the garden."
     ],
-    "l1Hebrew": "חפר"
+    "plainMeaning": "to make a hole in the ground",
+    "everyday": "dig up",
+    "everydays": [
+      "scoop",
+      "cut",
+      "scratch out"
+    ],
+    "trueMeaningPair": {
+      "correct": "The children like to scoop in the sand.",
+      "flippedLogic": "The children like to jump on the sand."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The children like to scoop in the sand.",
+        "flippedLogic": "The children like to jump on the sand."
+      },
+      {
+        "correct": "Workers will cut a trench along the road.",
+        "flippedLogic": "Workers will fill a trench along the road."
+      },
+      {
+        "correct": "Dogs often scratch out holes in the garden.",
+        "flippedLogic": "Dogs often fill holes in the garden."
+      }
+    ],
+    "decoys": [
+      "fill",
+      "plant"
+    ],
+    "hebrew": "לחפור"
   },
   {
-    "lemma": "drag",
-    "level": 4,
-    "chillSentence": "Help me drag this heavy sofa across the living room.",
-    "sharpSentence": "Aerodynamic drag reduces the maximum velocity achieved by the racing vehicle.",
-    "l2Rephrase": "pull something heavily along the ground",
-    "synonymDistractors": [
-      "lift upward",
-      "push forward"
+    "word": "drag",
+    "difficulty": 4,
+    "sentences": [
+      "They had to drag the sofa up the stairs.",
+      "He tried to drag the sack across the yard.",
+      "Do not drag your feet when you walk."
     ],
-    "l1Hebrew": "גרר"
+    "plainMeaning": "to pull something heavy along the ground",
+    "everyday": "pull",
+    "everydays": [
+      "pull",
+      "pull",
+      "scrape"
+    ],
+    "trueMeaningPair": {
+      "correct": "They had to pull the sofa up the stairs.",
+      "flippedLogic": "They had to carry the sofa down the stairs."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They had to pull the sofa up the stairs.",
+        "flippedLogic": "They had to carry the sofa down the stairs."
+      },
+      {
+        "correct": "He tried to pull the sack across the yard.",
+        "flippedLogic": "He tried to leave the sack in the yard."
+      },
+      {
+        "correct": "Do not scrape your feet when you walk.",
+        "flippedLogic": "Do not lift your feet when you walk."
+      }
+    ],
+    "decoys": [
+      "lift",
+      "push"
+    ],
+    "hebrew": "לגרור"
   },
   {
     "lemma": "mount",
@@ -5836,16 +6212,43 @@
     "l1Hebrew": "הרכיב"
   },
   {
-    "lemma": "wrap",
-    "level": 4,
-    "chillSentence": "Please wrap that fragile birthday present in shiny blue paper.",
-    "sharpSentence": "Researchers wrap the sensitive electronic components in foil to prevent interference.",
-    "l2Rephrase": "cover something by enclosing it",
-    "synonymDistractors": [
-      "unwrap completely",
-      "tear apart"
+    "word": "wrap",
+    "difficulty": 4,
+    "sentences": [
+      "I need to wrap the gift before the party.",
+      "She will wrap the sandwich in foil.",
+      "Please wrap the glasses carefully."
     ],
-    "l1Hebrew": "עטף"
+    "plainMeaning": "to cover something by folding paper or cloth around it",
+    "everyday": "cover",
+    "everydays": [
+      "cover",
+      "cover",
+      "pack"
+    ],
+    "trueMeaningPair": {
+      "correct": "I need to cover the gift before the party.",
+      "flippedLogic": "I need to open the gift before the party."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I need to cover the gift before the party.",
+        "flippedLogic": "I need to open the gift before the party."
+      },
+      {
+        "correct": "She will cover the sandwich in foil.",
+        "flippedLogic": "She will unwrap the sandwich from foil."
+      },
+      {
+        "correct": "Please pack the glasses carefully.",
+        "flippedLogic": "Please break the glasses carelessly."
+      }
+    ],
+    "decoys": [
+      "open",
+      "unwrap"
+    ],
+    "hebrew": "לעטוף"
   },
   {
     "word": "anticipate",

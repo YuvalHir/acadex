@@ -1,0 +1,512 @@
+[
+ {
+  "word": "stare",
+  "sentences": [
+   "It is rude to stare at people.",
+   "She began to stare out of the window.",
+   "The children would stare at the strange car."
+  ],
+  "plainMeaning": "to look at something for a long time without looking away",
+  "everyday": "gaze",
+  "everydays": [
+   "gaze",
+   "gaze",
+   "gaze"
+  ],
+  "hebrew": "לבהות",
+  "decoys": [
+   "glance",
+   "blink"
+  ],
+  "pairs": [
+   [
+    "It is rude to gaze at people.",
+    "It is polite to glance at people."
+   ],
+   [
+    "She began to gaze out of the window.",
+    "She began to hurry out of the room."
+   ],
+   [
+    "The children would gaze at the strange car.",
+    "The children would ignore the strange car."
+   ]
+  ]
+ },
+ {
+  "word": "criticize",
+  "sentences": [
+   "Reviewers criticize the film for being too long.",
+   "It is easy to criticize others.",
+   "Parents should not criticize every mistake."
+  ],
+  "plainMeaning": "to say what is wrong with someone or something",
+  "everyday": "find fault with",
+  "everydays": [
+   "find fault with",
+   "find fault with",
+   "pick on"
+  ],
+  "hebrew": "לבקר",
+  "decoys": [
+   "praise",
+   "thank"
+  ],
+  "pairs": [
+   [
+    "Reviewers find fault with the film for being too long.",
+    "Reviewers praise the film for being short."
+   ],
+   [
+    "It is easy to find fault with others.",
+    "It is easy to praise others."
+   ],
+   [
+    "Parents should not pick on every mistake.",
+    "Parents should not applaud every mistake."
+   ]
+  ]
+ },
+ {
+  "word": "behave",
+  "sentences": [
+   "Please behave politely at the table.",
+   "Cats behave differently at night.",
+   "He did not behave like a friend."
+  ],
+  "plainMeaning": "to act in a particular way",
+  "everyday": "act",
+  "everydays": [
+   "act",
+   "act",
+   "act"
+  ],
+  "hebrew": "להתנהג",
+  "decoys": [
+   "break",
+   "move"
+  ],
+  "pairs": [
+   [
+    "Please act politely at the table.",
+    "Please shout at the table."
+   ],
+   [
+    "Cats act differently at night.",
+    "Cats sleep the same at night."
+   ],
+   [
+    "He did not act like a friend.",
+    "He did not help like a friend."
+   ]
+  ]
+ },
+ {
+  "word": "wrap",
+  "sentences": [
+   "I need to wrap the gift before the party.",
+   "She will wrap the sandwich in foil.",
+   "Please wrap the glasses carefully."
+  ],
+  "plainMeaning": "to cover something by folding paper or cloth around it",
+  "everyday": "cover",
+  "everydays": [
+   "cover",
+   "cover",
+   "pack"
+  ],
+  "hebrew": "לעטוף",
+  "decoys": [
+   "open",
+   "unwrap"
+  ],
+  "pairs": [
+   [
+    "I need to cover the gift before the party.",
+    "I need to open the gift before the party."
+   ],
+   [
+    "She will cover the sandwich in foil.",
+    "She will unwrap the sandwich from foil."
+   ],
+   [
+    "Please pack the glasses carefully.",
+    "Please break the glasses carelessly."
+   ]
+  ]
+ },
+ {
+  "word": "drag",
+  "sentences": [
+   "They had to drag the sofa up the stairs.",
+   "He tried to drag the sack across the yard.",
+   "Do not drag your feet when you walk."
+  ],
+  "plainMeaning": "to pull something heavy along the ground",
+  "everyday": "pull",
+  "everydays": [
+   "pull",
+   "pull",
+   "scrape"
+  ],
+  "hebrew": "לגרור",
+  "decoys": [
+   "lift",
+   "push"
+  ],
+  "pairs": [
+   [
+    "They had to pull the sofa up the stairs.",
+    "They had to carry the sofa down the stairs."
+   ],
+   [
+    "He tried to pull the sack across the yard.",
+    "He tried to leave the sack in the yard."
+   ],
+   [
+    "Do not scrape your feet when you walk.",
+    "Do not lift your feet when you walk."
+   ]
+  ]
+ },
+ {
+  "word": "dig",
+  "sentences": [
+   "The children like to dig in the sand.",
+   "Workers will dig a trench along the road.",
+   "Dogs often dig holes in the garden."
+  ],
+  "plainMeaning": "to make a hole in the ground",
+  "everyday": "dig up",
+  "everydays": [
+   "scoop",
+   "cut",
+   "scratch out"
+  ],
+  "hebrew": "לחפור",
+  "decoys": [
+   "fill",
+   "plant"
+  ],
+  "pairs": [
+   [
+    "The children like to scoop in the sand.",
+    "The children like to jump on the sand."
+   ],
+   [
+    "Workers will cut a trench along the road.",
+    "Workers will fill a trench along the road."
+   ],
+   [
+    "Dogs often scratch out holes in the garden.",
+    "Dogs often fill holes in the garden."
+   ]
+  ]
+ },
+ {
+  "word": "trap",
+  "sentences": [
+   "Hunters trap foxes for fur.",
+   "The snow could trap hikers in the valley.",
+   "Glass can trap heat inside a room."
+  ],
+  "plainMeaning": "to catch an animal or person so they cannot escape",
+  "everyday": "catch",
+  "everydays": [
+   "catch",
+   "strand",
+   "hold in"
+  ],
+  "hebrew": "ללכוד",
+  "decoys": [
+   "free",
+   "lose"
+  ],
+  "pairs": [
+   [
+    "Hunters catch foxes for fur.",
+    "Hunters free foxes from fur traps."
+   ],
+   [
+    "The snow could strand hikers in the valley.",
+    "The snow could free hikers in the valley."
+   ],
+   [
+    "Glass can hold in heat inside a room.",
+    "Glass can let heat out of a room."
+   ]
+  ]
+ },
+ {
+  "word": "seal",
+  "sentences": [
+   "Please seal the envelope before you post it.",
+   "Workers will seal the cracks in the wall.",
+   "You must seal the jar to keep it fresh."
+  ],
+  "plainMeaning": "to close something tightly so nothing gets in or out",
+  "everyday": "close up",
+  "everydays": [
+   "stick down",
+   "close up",
+   "close"
+  ],
+  "hebrew": "לאטום",
+  "decoys": [
+   "open",
+   "cut"
+  ],
+  "pairs": [
+   [
+    "Please stick down the envelope before you post it.",
+    "Please open the envelope before you post it."
+   ],
+   [
+    "Workers will close up the cracks in the wall.",
+    "Workers will open the cracks in the wall."
+   ],
+   [
+    "You must close the jar to keep it fresh.",
+    "You must leave the jar open to keep it fresh."
+   ]
+  ]
+ },
+ {
+  "word": "honest",
+  "sentences": [
+   "Be honest with me.",
+   "She is an honest person.",
+   "To be honest, I did not like it."
+  ],
+  "plainMeaning": "telling the truth and not cheating",
+  "everyday": "truthful",
+  "everydays": [
+   "straight",
+   "truthful",
+   "frank"
+  ],
+  "hebrew": "כן",
+  "decoys": [
+   "rude",
+   "kind"
+  ],
+  "pairs": [
+   [
+    "Be straight with me.",
+    "Be false with me."
+   ],
+   [
+    "She is an truthful person.",
+    "She is a lying person."
+   ],
+   [
+    "To be frank, I did not like it.",
+    "To lie, I did not like it."
+   ]
+  ]
+ },
+ {
+  "word": "wet",
+  "sentences": [
+   "My socks are wet.",
+   "The grass was wet after the rain.",
+   "Do not touch it with wet hands."
+  ],
+  "plainMeaning": "covered with water or another liquid",
+  "everyday": "soaked",
+  "everydays": [
+   "soaked",
+   "damp",
+   "damp"
+  ],
+  "hebrew": "רטוב",
+  "decoys": [
+   "dry",
+   "cold"
+  ],
+  "pairs": [
+   [
+    "My socks are soaked.",
+    "My socks are dry."
+   ],
+   [
+    "The grass was damp after the rain.",
+    "The grass was dry after the rain."
+   ],
+   [
+    "Do not touch it with damp hands.",
+    "Do not touch it with dry hands."
+   ]
+  ]
+ },
+ {
+  "word": "inner",
+  "sentences": [
+   "The room has an inner courtyard.",
+   "He felt an inner peace.",
+   "The inner circle of friends met weekly."
+  ],
+  "plainMeaning": "inside or closer to the centre",
+  "everyday": "inside",
+  "everydays": [
+   "inside",
+   "deep",
+   "closest"
+  ],
+  "hebrew": "פנימי",
+  "decoys": [
+   "outer",
+   "upper"
+  ],
+  "pairs": [
+   [
+    "The room has an inside courtyard.",
+    "The room has an outer courtyard."
+   ],
+   [
+    "He felt an deep peace.",
+    "He felt an outer peace."
+   ],
+   [
+    "The closest circle of friends met weekly.",
+    "The outer circle of friends met weekly."
+   ]
+  ]
+ },
+ {
+  "word": "creative",
+  "sentences": [
+   "She is a creative writer.",
+   "We need a creative solution.",
+   "Children are naturally creative."
+  ],
+  "plainMeaning": "using imagination to make new ideas",
+  "everyday": "imaginative",
+  "everydays": [
+   "imaginative",
+   "clever new",
+   "inventive"
+  ],
+  "hebrew": "יצירתי",
+  "decoys": [
+   "lazy",
+   "careful"
+  ],
+  "pairs": [
+   [
+    "She is a imaginative writer.",
+    "She is a dull writer."
+   ],
+   [
+    "We need a clever new solution.",
+    "We need a copied solution."
+   ],
+   [
+    "Children are naturally inventive.",
+    "Children are naturally dull."
+   ]
+  ]
+ },
+ {
+  "word": "brilliant",
+  "sentences": [
+   "She is a brilliant scientist.",
+   "That was a brilliant idea.",
+   "He gave a brilliant performance."
+  ],
+  "plainMeaning": "extremely clever or impressive",
+  "everyday": "very clever",
+  "everydays": [
+   "very clever",
+   "great",
+   "superb"
+  ],
+  "hebrew": "מבריק",
+  "decoys": [
+   "foolish",
+   "bright"
+  ],
+  "pairs": [
+   [
+    "She is a very clever scientist.",
+    "She is a poor scientist."
+   ],
+   [
+    "That was a great idea.",
+    "That was a terrible idea."
+   ],
+   [
+    "He gave a superb performance.",
+    "He gave a weak performance."
+   ]
+  ]
+ },
+ {
+  "word": "parallel",
+  "sentences": [
+   "The two roads run parallel.",
+   "Draw two parallel lines.",
+   "The study found a parallel trend in other countries."
+  ],
+  "plainMeaning": "going in the same direction at the same distance",
+  "everyday": "side by side",
+  "everydays": [
+   "side by side",
+   "side-by-side",
+   "matching"
+  ],
+  "hebrew": "מקביל",
+  "decoys": [
+   "crossing",
+   "equal"
+  ],
+  "pairs": [
+   [
+    "The two roads run side by side.",
+    "The two roads cross."
+   ],
+   [
+    "Draw two side-by-side lines.",
+    "Draw two crossing lines."
+   ],
+   [
+    "The study found a matching trend in other countries.",
+    "The study found an opposite trend in other countries."
+   ]
+  ]
+ },
+ {
+  "word": "digital",
+  "sentences": [
+   "She bought a digital camera.",
+   "Many people prefer digital books.",
+   "The clock has a digital display."
+  ],
+  "plainMeaning": "using electronic technology and numbers",
+  "everyday": "electronic",
+  "everydays": [
+   "electronic",
+   "electronic",
+   "number"
+  ],
+  "hebrew": "דיגיטלי",
+  "decoys": [
+   "analogue",
+   "manual"
+  ],
+  "pairs": [
+   [
+    "She bought a electronic camera.",
+    "She bought a film camera."
+   ],
+   [
+    "Many people prefer electronic books.",
+    "Many people prefer paper books."
+   ],
+   [
+    "The clock has a number display.",
+    "The clock has a hand display."
+   ]
+  ]
+ }
+]
