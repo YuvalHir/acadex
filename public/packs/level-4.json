@@ -3396,16 +3396,43 @@
     "l1Hebrew": "נְתוּן סְטָטִיסְטִי"
   },
   {
-    "lemma": "regularly",
-    "level": 4,
-    "chillSentence": "She practices the piano regularly to improve her skills.",
-    "sharpSentence": "The system administrators must back up all cloud databases regularly to prevent data loss.",
-    "l2Rephrase": "happening often and on a schedule",
-    "synonymDistractors": [
-      "rarely ever",
-      "completely randomly"
+    "word": "regularly",
+    "difficulty": 4,
+    "sentences": [
+      "Check your backups regularly.",
+      "She visits her grandmother regularly on Sundays.",
+      "Trains here run regularly, every ten minutes."
     ],
-    "l1Hebrew": "בְּאוֹפֶן קָבוּעַ"
+    "plainMeaning": "often and at fixed times; again and again",
+    "everyday": "on a regular basis",
+    "everydays": [
+      "on a regular basis",
+      "on a regular basis",
+      "on a regular basis"
+    ],
+    "trueMeaningPair": {
+      "correct": "Check your backups on a regular basis.",
+      "flippedLogic": "Check your backups only once."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Check your backups on a regular basis.",
+        "flippedLogic": "Check your backups only once."
+      },
+      {
+        "correct": "She visits her grandmother on a regular basis on Sundays.",
+        "flippedLogic": "She almost never visits her grandmother on Sundays."
+      },
+      {
+        "correct": "Trains here run on a regular basis, every ten minutes.",
+        "flippedLogic": "Trains here run only now and then."
+      }
+    ],
+    "decoys": [
+      "rarely",
+      "suddenly"
+    ],
+    "hebrew": "באופן קבוע"
   },
   {
     "lemma": "resort",
@@ -3540,16 +3567,43 @@
     "l1Hebrew": "בוגר"
   },
   {
-    "lemma": "briefly",
-    "level": 4,
-    "chillSentence": "The teacher spoke briefly about the upcoming holiday plans.",
-    "sharpSentence": "The principal investigator discussed the methodology briefly during the morning symposium.",
-    "l2Rephrase": "for a short time",
-    "synonymDistractors": [
-      "in great detail",
-      "rather slowly"
+    "word": "briefly",
+    "difficulty": 4,
+    "sentences": [
+      "She paused briefly before answering.",
+      "The sun appeared briefly between the clouds.",
+      "Let me briefly explain the main idea."
     ],
-    "l1Hebrew": "בקצרה"
+    "plainMeaning": "for a short time; in a few words",
+    "everyday": "for a short time",
+    "everydays": [
+      "for a short time",
+      "for a short time",
+      "quickly"
+    ],
+    "trueMeaningPair": {
+      "correct": "She paused for a short time before answering.",
+      "flippedLogic": "She paused for a very long time before answering."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She paused for a short time before answering.",
+        "flippedLogic": "She paused for a very long time before answering."
+      },
+      {
+        "correct": "The sun appeared for a short time between the clouds.",
+        "flippedLogic": "The sun stayed out all afternoon between the clouds."
+      },
+      {
+        "correct": "Let me explain the main idea in a few words.",
+        "flippedLogic": "Let me explain the main idea in great detail."
+      }
+    ],
+    "decoys": [
+      "gradually",
+      "carefully"
+    ],
+    "hebrew": "בקצרה / לזמן קצר"
   },
   {
     "lemma": "alarm",

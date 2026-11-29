@@ -954,16 +954,38 @@
     "l1Hebrew": "להתפרק"
   },
   {
-    "lemma": "deliberately",
-    "level": 6,
-    "chillSentence": "She deliberately ignored his text message all afternoon.",
-    "sharpSentence": "The researchers deliberately altered the temperature to test thermal stability.",
-    "l2Rephrase": "Done on purpose.",
-    "synonymDistractors": [
-      "happened accidentally",
-      "acted blindly"
+    "word": "deliberately",
+    "difficulty": 6,
+    "sentences": [
+      "He broke the rule deliberately.",
+      "The door was left open deliberately.",
+      "They misled us deliberately."
     ],
-    "l1Hebrew": "במתכוון"
+    "plainMeaning": "on purpose; not by accident",
+    "everyday": "on purpose",
+    "trueMeaningPair": {
+      "correct": "He broke the rule on purpose.",
+      "flippedLogic": "He broke the rule by accident."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He broke the rule on purpose.",
+        "flippedLogic": "He broke the rule by accident."
+      },
+      {
+        "correct": "The door was left open on purpose.",
+        "flippedLogic": "The door was left open by mistake."
+      },
+      {
+        "correct": "They misled us on purpose.",
+        "flippedLogic": "They misled us by accident."
+      }
+    ],
+    "decoys": [
+      "accidentally",
+      "reluctantly"
+    ],
+    "hebrew": "במכוון"
   },
   {
     "lemma": "delta",
@@ -1368,16 +1390,38 @@
     "l1Hebrew": "דילמה"
   },
   {
-    "lemma": "dilute",
-    "level": 6,
-    "chillSentence": "Add some water to dilute the strong fruit juice.",
-    "sharpSentence": "Chemists dilute the concentrated acid solution before performing the titration experiment.",
-    "l2Rephrase": "To make a liquid weaker",
-    "synonymDistractors": [
-      "to make thicker",
-      "to heat up"
+    "word": "dilute",
+    "difficulty": 6,
+    "sentences": [
+      "Dilute the juice with water before serving.",
+      "The acid is safe once you dilute it.",
+      "Too many sources can dilute a strong argument."
     ],
-    "l1Hebrew": "למהול"
+    "plainMeaning": "to make a liquid weaker by adding water, or to make something less strong",
+    "everyday": "water down",
+    "trueMeaningPair": {
+      "correct": "Water down the juice before serving.",
+      "flippedLogic": "Make the juice stronger before serving."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Water down the juice before serving.",
+        "flippedLogic": "Make the juice stronger before serving."
+      },
+      {
+        "correct": "The acid is safe once you water it down.",
+        "flippedLogic": "The acid is only safe if you make it stronger."
+      },
+      {
+        "correct": "Too many sources can water down a strong argument.",
+        "flippedLogic": "Too many sources can make an argument much stronger."
+      }
+    ],
+    "decoys": [
+      "strengthen",
+      "freeze"
+    ],
+    "hebrew": "לדלל"
   },
   {
     "lemma": "dimensional",
@@ -2022,16 +2066,38 @@
     "l1Hebrew": "אכיפה"
   },
   {
-    "lemma": "enormously",
-    "level": 6,
-    "chillSentence": "Her helpful advice helped me enormously with my school project.",
-    "sharpSentence": "Global temperatures have increased enormously over the past several decades.",
-    "l2Rephrase": "to a very great extent",
-    "synonymDistractors": [
-      "slightly varied",
-      "barely noticeable"
+    "word": "enormously",
+    "difficulty": 6,
+    "sentences": [
+      "The app has grown enormously in two years.",
+      "She was enormously proud of her team.",
+      "Prices differ enormously between shops."
     ],
-    "l1Hebrew": "באופן עצום"
+    "plainMeaning": "to a very great degree; extremely",
+    "everyday": "hugely",
+    "trueMeaningPair": {
+      "correct": "The app has grown hugely in two years.",
+      "flippedLogic": "The app has grown only slightly in two years."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The app has grown hugely in two years.",
+        "flippedLogic": "The app has grown only slightly in two years."
+      },
+      {
+        "correct": "She was hugely proud of her team.",
+        "flippedLogic": "She was only a little proud of her team."
+      },
+      {
+        "correct": "Prices differ hugely between shops.",
+        "flippedLogic": "Prices hardly differ between shops."
+      }
+    ],
+    "decoys": [
+      "slightly",
+      "rarely"
+    ],
+    "hebrew": "באופן עצום"
   },
   {
     "lemma": "entity",

@@ -1,0 +1,244 @@
+[
+ {
+  "word": "simplify",
+  "sentences": [
+   "The new form will simplify the process.",
+   "Good icons simplify menus for new users.",
+   "We tried to simplify the instructions."
+  ],
+  "plainMeaning": "to make something easier to do or understand",
+  "everyday": "reduce the complexity of",
+  "hebrew": "לפשט",
+  "decoys": [
+   "complicate",
+   "measure"
+  ],
+  "pairs": [
+   [
+    "The new form will reduce the complexity of the process.",
+    "The new form will add complexity to the process."
+   ],
+   [
+    "Good icons reduce the complexity of menus for new users.",
+    "Good icons make menus harder for new users."
+   ],
+   [
+    "We tried to reduce the complexity of the instructions.",
+    "We tried to make the instructions more complicated."
+   ]
+  ]
+ },
+ {
+  "word": "dilute",
+  "sentences": [
+   "Dilute the juice with water before serving.",
+   "The acid is safe once you dilute it.",
+   "Too many sources can dilute a strong argument."
+  ],
+  "plainMeaning": "to make a liquid weaker by adding water, or to make something less strong",
+  "everyday": "water down",
+  "hebrew": "לדלל",
+  "decoys": [
+   "strengthen",
+   "freeze"
+  ],
+  "pairs": [
+   [
+    "Water down the juice before serving.",
+    "Make the juice stronger before serving."
+   ],
+   [
+    "The acid is safe once you water it down.",
+    "The acid is only safe if you make it stronger."
+   ],
+   [
+    "Too many sources can water down a strong argument.",
+    "Too many sources can make an argument much stronger."
+   ]
+  ]
+ },
+ {
+  "word": "inhibit",
+  "sentences": [
+   "Cold weather can inhibit plant growth.",
+   "Some drugs inhibit the spread of bacteria.",
+   "Fear can inhibit people from speaking up."
+  ],
+  "plainMeaning": "to slow down, hold back or prevent something",
+  "everyday": "hold back",
+  "hebrew": "לעכב / לדכא",
+  "decoys": [
+   "encourage",
+   "reward"
+  ],
+  "pairs": [
+   [
+    "Cold weather can hold back plant growth.",
+    "Cold weather can speed up plant growth."
+   ],
+   [
+    "Some drugs hold back the spread of bacteria.",
+    "Some drugs speed up the spread of bacteria."
+   ],
+   [
+    "Fear can hold people back from speaking up.",
+    "Fear can push people to speak up."
+   ]
+  ]
+ },
+ {
+  "word": "intervene",
+  "sentences": [
+   "Police had to intervene when the argument turned violent.",
+   "The teacher chose not to intervene.",
+   "Governments may intervene to stop prices from rising too fast."
+  ],
+  "plainMeaning": "to step in to change or stop something",
+  "everyday": "step in",
+  "hebrew": "להתערב",
+  "decoys": [
+   "resign",
+   "observe"
+  ],
+  "pairs": [
+   [
+    "Police had to step in when the argument turned violent.",
+    "Police stayed away when the argument turned violent."
+   ],
+   [
+    "The teacher chose not to step in.",
+    "The teacher chose to step in at once."
+   ],
+   [
+    "Governments may step in to stop prices from rising too fast.",
+    "Governments may stay out when prices rise too fast."
+   ]
+  ]
+ },
+ {
+  "word": "deliberately",
+  "sentences": [
+   "He broke the rule deliberately.",
+   "The door was left open deliberately.",
+   "They misled us deliberately."
+  ],
+  "plainMeaning": "on purpose; not by accident",
+  "everyday": "on purpose",
+  "hebrew": "במכוון",
+  "decoys": [
+   "accidentally",
+   "reluctantly"
+  ],
+  "pairs": [
+   [
+    "He broke the rule on purpose.",
+    "He broke the rule by accident."
+   ],
+   [
+    "The door was left open on purpose.",
+    "The door was left open by mistake."
+   ],
+   [
+    "They misled us on purpose.",
+    "They misled us by accident."
+   ]
+  ]
+ },
+ {
+  "word": "enormously",
+  "sentences": [
+   "The app has grown enormously in two years.",
+   "She was enormously proud of her team.",
+   "Prices differ enormously between shops."
+  ],
+  "plainMeaning": "to a very great degree; extremely",
+  "everyday": "hugely",
+  "hebrew": "באופן עצום",
+  "decoys": [
+   "slightly",
+   "rarely"
+  ],
+  "pairs": [
+   [
+    "The app has grown hugely in two years.",
+    "The app has grown only slightly in two years."
+   ],
+   [
+    "She was hugely proud of her team.",
+    "She was only a little proud of her team."
+   ],
+   [
+    "Prices differ hugely between shops.",
+    "Prices hardly differ between shops."
+   ]
+  ]
+ },
+ {
+  "word": "regularly",
+  "sentences": [
+   "Check your backups regularly.",
+   "She visits her grandmother regularly on Sundays.",
+   "Trains here run regularly, every ten minutes."
+  ],
+  "plainMeaning": "often and at fixed times; again and again",
+  "everyday": "on a regular basis",
+  "hebrew": "באופן קבוע",
+  "decoys": [
+   "rarely",
+   "suddenly"
+  ],
+  "pairs": [
+   [
+    "Check your backups on a regular basis.",
+    "Check your backups only once."
+   ],
+   [
+    "She visits her grandmother on a regular basis on Sundays.",
+    "She almost never visits her grandmother on Sundays."
+   ],
+   [
+    "Trains here run on a regular basis, every ten minutes.",
+    "Trains here run only now and then."
+   ]
+  ],
+  "everydays": [
+   "on a regular basis",
+   "on a regular basis",
+   "on a regular basis"
+  ]
+ },
+ {
+  "word": "briefly",
+  "sentences": [
+   "She paused briefly before answering.",
+   "The sun appeared briefly between the clouds.",
+   "Let me briefly explain the main idea."
+  ],
+  "plainMeaning": "for a short time; in a few words",
+  "everyday": "for a short time",
+  "hebrew": "בקצרה / לזמן קצר",
+  "decoys": [
+   "gradually",
+   "carefully"
+  ],
+  "pairs": [
+   [
+    "She paused for a short time before answering.",
+    "She paused for a very long time before answering."
+   ],
+   [
+    "The sun appeared for a short time between the clouds.",
+    "The sun stayed out all afternoon between the clouds."
+   ],
+   [
+    "Let me explain the main idea in a few words.",
+    "Let me explain the main idea in great detail."
+   ]
+  ],
+  "everydays": [
+   "for a short time",
+   "for a short time",
+   "quickly"
+  ]
+ }
+]

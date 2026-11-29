@@ -1652,16 +1652,38 @@
     "l1Hebrew": "לא רשמי"
   },
   {
-    "lemma": "inhibit",
-    "level": 7,
-    "chillSentence": "Cold weather can sometimes inhibit plant growth in your backyard garden.",
-    "sharpSentence": "Certain enzyme blockers can successfully inhibit the replication of viral pathogens.",
-    "l2Rephrase": "to hinder, restrain, or prevent",
-    "synonymDistractors": [
-      "slowly digest",
-      "completely destroy"
+    "word": "inhibit",
+    "difficulty": 7,
+    "sentences": [
+      "Cold weather can inhibit plant growth.",
+      "Some drugs inhibit the spread of bacteria.",
+      "Fear can inhibit people from speaking up."
     ],
-    "l1Hebrew": "לבלום"
+    "plainMeaning": "to slow down, hold back or prevent something",
+    "everyday": "hold back",
+    "trueMeaningPair": {
+      "correct": "Cold weather can hold back plant growth.",
+      "flippedLogic": "Cold weather can speed up plant growth."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Cold weather can hold back plant growth.",
+        "flippedLogic": "Cold weather can speed up plant growth."
+      },
+      {
+        "correct": "Some drugs hold back the spread of bacteria.",
+        "flippedLogic": "Some drugs speed up the spread of bacteria."
+      },
+      {
+        "correct": "Fear can hold people back from speaking up.",
+        "flippedLogic": "Fear can push people to speak up."
+      }
+    ],
+    "decoys": [
+      "encourage",
+      "reward"
+    ],
+    "hebrew": "לעכב / לדכא"
   },
   {
     "lemma": "inhibition",
@@ -1938,16 +1960,38 @@
     "l1Hebrew": "מרווח"
   },
   {
-    "lemma": "intervene",
-    "level": 7,
-    "chillSentence": "The teacher had to intervene when the kids started fighting.",
-    "sharpSentence": "Diplomats tried to intervene before the political conflict escalated into violence.",
-    "l2Rephrase": "To step in to help.",
-    "synonymDistractors": [
-      "Ignore",
-      "Watch"
+    "word": "intervene",
+    "difficulty": 7,
+    "sentences": [
+      "Police had to intervene when the argument turned violent.",
+      "The teacher chose not to intervene.",
+      "Governments may intervene to stop prices from rising too fast."
     ],
-    "l1Hebrew": "להתערב"
+    "plainMeaning": "to step in to change or stop something",
+    "everyday": "step in",
+    "trueMeaningPair": {
+      "correct": "Police had to step in when the argument turned violent.",
+      "flippedLogic": "Police stayed away when the argument turned violent."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Police had to step in when the argument turned violent.",
+        "flippedLogic": "Police stayed away when the argument turned violent."
+      },
+      {
+        "correct": "The teacher chose not to step in.",
+        "flippedLogic": "The teacher chose to step in at once."
+      },
+      {
+        "correct": "Governments may step in to stop prices from rising too fast.",
+        "flippedLogic": "Governments may stay out when prices rise too fast."
+      }
+    ],
+    "decoys": [
+      "resign",
+      "observe"
+    ],
+    "hebrew": "להתערב"
   },
   {
     "lemma": "interviewer",

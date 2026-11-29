@@ -2176,17 +2176,38 @@
     "l1Hebrew": "דמיון"
   },
   {
-    "lemma": "simplify",
-    "level": 9,
-    "yomSentence": "Try to simplify your explanation so everyone can understand easily.",
-    "chillSentence": "Try to simplify your explanation so everyone can understand easily.",
-    "sharpSentence": "Engineers often refactor legacy code to simplify complex algorithms and improve performance.",
-    "l2Rephrase": "make something easier to understand",
-    "synonymDistractors": [
-      "make complex",
-      "delete fully"
+    "word": "simplify",
+    "difficulty": 9,
+    "sentences": [
+      "The new form will simplify the process.",
+      "Good icons simplify menus for new users.",
+      "We tried to simplify the instructions."
     ],
-    "l1Hebrew": "לפשט"
+    "plainMeaning": "to make something easier to do or understand",
+    "everyday": "reduce the complexity of",
+    "trueMeaningPair": {
+      "correct": "The new form will reduce the complexity of the process.",
+      "flippedLogic": "The new form will add complexity to the process."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The new form will reduce the complexity of the process.",
+        "flippedLogic": "The new form will add complexity to the process."
+      },
+      {
+        "correct": "Good icons reduce the complexity of menus for new users.",
+        "flippedLogic": "Good icons make menus harder for new users."
+      },
+      {
+        "correct": "We tried to reduce the complexity of the instructions.",
+        "flippedLogic": "We tried to make the instructions more complicated."
+      }
+    ],
+    "decoys": [
+      "complicate",
+      "measure"
+    ],
+    "hebrew": "לפשט"
   },
   {
     "lemma": "simulate",
