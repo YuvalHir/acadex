@@ -228,28 +228,82 @@
     "hebrew": "להעריך"
   },
   {
-    "lemma": "coherent",
-    "level": 5,
-    "chillSentence": "Even tired speakers stay coherent when using short bullet notes.",
-    "sharpSentence": "Coherent laser beams stay tightly focused across kilometer-scale optical links.",
-    "l2Rephrase": "clear, logical, and unified",
-    "synonymDistractors": [
-      "scattered and chaotic",
-      "silent and empty"
+    "word": "coherent",
+    "difficulty": 5,
+    "sentences": [
+      "She gave a coherent account of the crash.",
+      "The plan is coherent and well organised.",
+      "He was too tired to be coherent."
     ],
-    "l1Hebrew": "קוהרנטי / עקבי וברור"
+    "plainMeaning": "clear, logical and easy to follow",
+    "everyday": "logical",
+    "everydays": [
+      "clear",
+      "logical",
+      "make sense"
+    ],
+    "trueMeaningPair": {
+      "correct": "She gave a clear account of the crash.",
+      "flippedLogic": "She gave a muddled account of the crash."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She gave a clear account of the crash.",
+        "flippedLogic": "She gave a muddled account of the crash."
+      },
+      {
+        "correct": "The plan is logical and well organised.",
+        "flippedLogic": "The plan is confused and badly organised."
+      },
+      {
+        "correct": "He was too tired to be make sense.",
+        "flippedLogic": "He was alert enough to ramble."
+      }
+    ],
+    "decoys": [
+      "messy",
+      "vague"
+    ],
+    "hebrew": "קוהרנטי"
   },
   {
-    "lemma": "comprise",
-    "level": 5,
-    "chillSentence": "Three short chapters comprise the entire beginner field guide.",
-    "sharpSentence": "Nitrogen and oxygen comprise nearly ninety-nine percent of dry air.",
-    "l2Rephrase": "consist of or make up the parts of",
-    "synonymDistractors": [
-      "exclude completely",
-      "destroy gradually"
+    "word": "comprise",
+    "difficulty": 5,
+    "sentences": [
+      "The team will comprise five students.",
+      "A deck of cards will comprise fifty-two cards.",
+      "Water will comprise most of the mixture."
     ],
-    "l1Hebrew": "להכיל / להרכיב את"
+    "plainMeaning": "to be made up of particular parts",
+    "everyday": "be made up of",
+    "everydays": [
+      "include",
+      "contain",
+      "form"
+    ],
+    "trueMeaningPair": {
+      "correct": "The team will include five students.",
+      "flippedLogic": "The team will exclude five students."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The team will include five students.",
+        "flippedLogic": "The team will exclude five students."
+      },
+      {
+        "correct": "A deck of cards will contain fifty-two cards.",
+        "flippedLogic": "A deck of cards will lack fifty-two cards."
+      },
+      {
+        "correct": "Water will form most of the mixture.",
+        "flippedLogic": "Water will leave out most of the mixture."
+      }
+    ],
+    "decoys": [
+      "exclude",
+      "delete"
+    ],
+    "hebrew": "להכיל"
   },
   {
     "word": "constrain",
@@ -320,16 +374,43 @@
     "hebrew": "להתכנס / להתלכד"
   },
   {
-    "lemma": "absorb",
-    "level": 5,
-    "chillSentence": "A thick sponge can absorb a lot of spilled water.",
-    "sharpSentence": "Porous building materials absorb moisture easily, which can lead to structural mold growth over time.",
-    "l2Rephrase": "To take in liquid or information",
-    "synonymDistractors": [
-      "To push away forcefully",
-      "To reflect light completely"
+    "word": "absorb",
+    "difficulty": 5,
+    "sentences": [
+      "Paper towels absorb spills quickly.",
+      "Plants absorb sunlight to make food.",
+      "Children absorb new words very fast."
     ],
-    "l1Hebrew": "לספוג"
+    "plainMeaning": "to take in a liquid, light or information",
+    "everyday": "soak up",
+    "everydays": [
+      "soak up",
+      "take in",
+      "pick up"
+    ],
+    "trueMeaningPair": {
+      "correct": "Paper towels soak up spills quickly.",
+      "flippedLogic": "Paper towels repel spills quickly."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Paper towels soak up spills quickly.",
+        "flippedLogic": "Paper towels repel spills quickly."
+      },
+      {
+        "correct": "Plants take in sunlight to make food.",
+        "flippedLogic": "Plants reflect sunlight and make no food."
+      },
+      {
+        "correct": "Children pick up new words very fast.",
+        "flippedLogic": "Children forget new words very fast."
+      }
+    ],
+    "decoys": [
+      "release",
+      "repel"
+    ],
+    "hebrew": "לספוג"
   },
   {
     "lemma": "absorption",
@@ -368,16 +449,43 @@
     "l1Hebrew": "מִבְטָא"
   },
   {
-    "lemma": "accumulate",
-    "level": 5,
-    "chillSentence": "Dust tends to accumulate quickly on top of the bookshelf.",
-    "sharpSentence": "Greenhouse gases continue to accumulate in the atmosphere, driving global temperature increases.",
-    "l2Rephrase": "to gather or collect over time",
-    "synonymDistractors": [
-      "to scatter widely",
-      "to destroy completely"
+    "word": "accumulate",
+    "difficulty": 5,
+    "sentences": [
+      "Dust will accumulate if you never clean.",
+      "Interest helps savings accumulate over time.",
+      "Snow began to accumulate on the roof."
     ],
-    "l1Hebrew": "לְצָבֵר"
+    "plainMeaning": "to gradually collect more and more of something",
+    "everyday": "pile up",
+    "everydays": [
+      "pile up",
+      "build up",
+      "pile up"
+    ],
+    "trueMeaningPair": {
+      "correct": "Dust will pile up if you never clean.",
+      "flippedLogic": "Dust will vanish if you never clean."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Dust will pile up if you never clean.",
+        "flippedLogic": "Dust will vanish if you never clean."
+      },
+      {
+        "correct": "Interest helps savings build up over time.",
+        "flippedLogic": "Interest helps savings disappear over time."
+      },
+      {
+        "correct": "Snow began to pile up on the roof.",
+        "flippedLogic": "Snow began to melt off the roof."
+      }
+    ],
+    "decoys": [
+      "spend",
+      "lose"
+    ],
+    "hebrew": "לצבור"
   },
   {
     "lemma": "accumulation",
@@ -440,16 +548,43 @@
     "l1Hebrew": "חוּמְצִי"
   },
   {
-    "lemma": "activate",
-    "level": 5,
-    "chillSentence": "You need a password to activate your new phone safely.",
-    "sharpSentence": "Specific signaling molecules bind to cell receptors to activate downstream genetic transcription pathways.",
-    "l2Rephrase": "to make operational or functional",
-    "synonymDistractors": [
-      "to turn off",
-      "to break apart"
+    "word": "activate",
+    "difficulty": 5,
+    "sentences": [
+      "Press this button to activate the alarm.",
+      "You must activate your card before use.",
+      "Heat can activate the sensor."
     ],
-    "l1Hebrew": "לְהַפְעִיל"
+    "plainMeaning": "to make a device or process start working",
+    "everyday": "switch on",
+    "everydays": [
+      "switch on",
+      "switch on",
+      "set off"
+    ],
+    "trueMeaningPair": {
+      "correct": "Press this button to switch on the alarm.",
+      "flippedLogic": "Press this button to silence the alarm."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Press this button to switch on the alarm.",
+        "flippedLogic": "Press this button to silence the alarm."
+      },
+      {
+        "correct": "You must switch on your card before use.",
+        "flippedLogic": "You must cancel your card before use."
+      },
+      {
+        "correct": "Heat can set off the sensor.",
+        "flippedLogic": "Heat can break the sensor."
+      }
+    ],
+    "decoys": [
+      "disable",
+      "delete"
+    ],
+    "hebrew": "להפעיל"
   },
   {
     "lemma": "actively",
@@ -570,16 +705,43 @@
     "l1Hebrew": "אסתטי"
   },
   {
-    "lemma": "affirm",
-    "level": 5,
-    "chillSentence": "The teacher nodded to affirm that my answer was correct.",
-    "sharpSentence": "The appellate court decided to affirm the lower court's ruling on intellectual property.",
-    "l2Rephrase": "state clearly as true",
-    "synonymDistractors": [
-      "deny firmly",
-      "question deeply"
+    "word": "affirm",
+    "difficulty": 5,
+    "sentences": [
+      "The court will affirm the decision.",
+      "She said it again to affirm her loyalty.",
+      "Leaders should affirm these values."
     ],
-    "l1Hebrew": "לאשר"
+    "plainMeaning": "to state firmly that something is true",
+    "everyday": "confirm",
+    "everydays": [
+      "confirm",
+      "confirm",
+      "stand by"
+    ],
+    "trueMeaningPair": {
+      "correct": "The court will confirm the decision.",
+      "flippedLogic": "The court will overturn the decision."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The court will confirm the decision.",
+        "flippedLogic": "The court will overturn the decision."
+      },
+      {
+        "correct": "She said it again to confirm her loyalty.",
+        "flippedLogic": "She said it again to question her loyalty."
+      },
+      {
+        "correct": "Leaders should stand by these values.",
+        "flippedLogic": "Leaders should abandon these values."
+      }
+    ],
+    "decoys": [
+      "deny",
+      "doubt"
+    ],
+    "hebrew": "לאשר"
   },
   {
     "lemma": "afterward",
@@ -666,16 +828,43 @@
     "l1Hebrew": "ברית"
   },
   {
-    "lemma": "allocate",
-    "level": 5,
-    "chillSentence": "Teachers allocate extra time for students who need more help.",
-    "sharpSentence": "Project managers must carefully allocate limited financial resources to maximize overall operational efficiency.",
-    "l2Rephrase": "To distribute resources for a purpose",
-    "synonymDistractors": [
-      "to hide money",
-      "to waste time"
+    "word": "allocate",
+    "difficulty": 5,
+    "sentences": [
+      "The school will allocate funds to each class.",
+      "We must allocate time for revision.",
+      "They allocate one room per family."
     ],
-    "l1Hebrew": "להקצות"
+    "plainMeaning": "to give out a share of something for a particular use",
+    "everyday": "hand out",
+    "everydays": [
+      "hand out",
+      "set aside",
+      "give"
+    ],
+    "trueMeaningPair": {
+      "correct": "The school will hand out funds to each class.",
+      "flippedLogic": "The school will take funds from each class."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The school will hand out funds to each class.",
+        "flippedLogic": "The school will take funds from each class."
+      },
+      {
+        "correct": "We must set aside time for revision.",
+        "flippedLogic": "We must waste time on revision."
+      },
+      {
+        "correct": "They give one room per family.",
+        "flippedLogic": "They remove one room per family."
+      }
+    ],
+    "decoys": [
+      "save",
+      "take"
+    ],
+    "hebrew": "להקצות"
   },
   {
     "lemma": "allocation",

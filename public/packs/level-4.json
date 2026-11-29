@@ -4813,16 +4813,43 @@
     "l1Hebrew": "לֶחֶם"
   },
   {
-    "lemma": "blind",
-    "level": 4,
-    "chillSentence": "The helpful guide dog assisted the blind man crossing the street.",
-    "sharpSentence": "Researchers conducted a double-blind clinical trial to evaluate the new medication objectively.",
-    "l2Rephrase": "unable to see anything at all",
-    "synonymDistractors": [
-      "very loud",
-      "color blind"
+    "word": "blind",
+    "difficulty": 4,
+    "sentences": [
+      "He was born blind.",
+      "The blind man crossed the street with a cane.",
+      "She is blind in one eye."
     ],
-    "l1Hebrew": "עִוֵּר"
+    "plainMeaning": "unable to see",
+    "everyday": "unable to see",
+    "everydays": [
+      "unable to see",
+      "sightless",
+      "unable to see"
+    ],
+    "trueMeaningPair": {
+      "correct": "He was born unable to see.",
+      "flippedLogic": "He was born able to see."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He was born unable to see.",
+        "flippedLogic": "He was born able to see."
+      },
+      {
+        "correct": "The sightless man crossed the street with a cane.",
+        "flippedLogic": "The sighted man crossed the street with a cane."
+      },
+      {
+        "correct": "She is unable to see in one eye.",
+        "flippedLogic": "She can see well with both eyes."
+      }
+    ],
+    "decoys": [
+      "deaf",
+      "lost"
+    ],
+    "hebrew": "עיוור"
   },
   {
     "word": "pure",

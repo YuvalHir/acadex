@@ -1,0 +1,274 @@
+[
+ {
+  "word": "blind",
+  "sentences": [
+   "He was born blind.",
+   "The blind man crossed the street with a cane.",
+   "She is blind in one eye."
+  ],
+  "plainMeaning": "unable to see",
+  "everyday": "unable to see",
+  "everydays": [
+   "unable to see",
+   "sightless",
+   "unable to see"
+  ],
+  "hebrew": "עיוור",
+  "decoys": [
+   "deaf",
+   "lost"
+  ],
+  "pairs": [
+   [
+    "He was born unable to see.",
+    "He was born able to see."
+   ],
+   [
+    "The sightless man crossed the street with a cane.",
+    "The sighted man crossed the street with a cane."
+   ],
+   [
+    "She is unable to see in one eye.",
+    "She can see well with both eyes."
+   ]
+  ]
+ },
+ {
+  "word": "absorb",
+  "sentences": [
+   "Paper towels absorb spills quickly.",
+   "Plants absorb sunlight to make food.",
+   "Children absorb new words very fast."
+  ],
+  "plainMeaning": "to take in a liquid, light or information",
+  "everyday": "soak up",
+  "everydays": [
+   "soak up",
+   "take in",
+   "pick up"
+  ],
+  "hebrew": "לספוג",
+  "decoys": [
+   "release",
+   "repel"
+  ],
+  "pairs": [
+   [
+    "Paper towels soak up spills quickly.",
+    "Paper towels repel spills quickly."
+   ],
+   [
+    "Plants take in sunlight to make food.",
+    "Plants reflect sunlight and make no food."
+   ],
+   [
+    "Children pick up new words very fast.",
+    "Children forget new words very fast."
+   ]
+  ]
+ },
+ {
+  "word": "accumulate",
+  "sentences": [
+   "Dust will accumulate if you never clean.",
+   "Interest helps savings accumulate over time.",
+   "Snow began to accumulate on the roof."
+  ],
+  "plainMeaning": "to gradually collect more and more of something",
+  "everyday": "pile up",
+  "everydays": [
+   "pile up",
+   "build up",
+   "pile up"
+  ],
+  "hebrew": "לצבור",
+  "decoys": [
+   "spend",
+   "lose"
+  ],
+  "pairs": [
+   [
+    "Dust will pile up if you never clean.",
+    "Dust will vanish if you never clean."
+   ],
+   [
+    "Interest helps savings build up over time.",
+    "Interest helps savings disappear over time."
+   ],
+   [
+    "Snow began to pile up on the roof.",
+    "Snow began to melt off the roof."
+   ]
+  ]
+ },
+ {
+  "word": "activate",
+  "sentences": [
+   "Press this button to activate the alarm.",
+   "You must activate your card before use.",
+   "Heat can activate the sensor."
+  ],
+  "plainMeaning": "to make a device or process start working",
+  "everyday": "switch on",
+  "everydays": [
+   "switch on",
+   "switch on",
+   "set off"
+  ],
+  "hebrew": "להפעיל",
+  "decoys": [
+   "disable",
+   "delete"
+  ],
+  "pairs": [
+   [
+    "Press this button to switch on the alarm.",
+    "Press this button to silence the alarm."
+   ],
+   [
+    "You must switch on your card before use.",
+    "You must cancel your card before use."
+   ],
+   [
+    "Heat can set off the sensor.",
+    "Heat can break the sensor."
+   ]
+  ]
+ },
+ {
+  "word": "affirm",
+  "sentences": [
+   "The court will affirm the decision.",
+   "She said it again to affirm her loyalty.",
+   "Leaders should affirm these values."
+  ],
+  "plainMeaning": "to state firmly that something is true",
+  "everyday": "confirm",
+  "everydays": [
+   "confirm",
+   "confirm",
+   "stand by"
+  ],
+  "hebrew": "לאשר",
+  "decoys": [
+   "deny",
+   "doubt"
+  ],
+  "pairs": [
+   [
+    "The court will confirm the decision.",
+    "The court will overturn the decision."
+   ],
+   [
+    "She said it again to confirm her loyalty.",
+    "She said it again to question her loyalty."
+   ],
+   [
+    "Leaders should stand by these values.",
+    "Leaders should abandon these values."
+   ]
+  ]
+ },
+ {
+  "word": "allocate",
+  "sentences": [
+   "The school will allocate funds to each class.",
+   "We must allocate time for revision.",
+   "They allocate one room per family."
+  ],
+  "plainMeaning": "to give out a share of something for a particular use",
+  "everyday": "hand out",
+  "everydays": [
+   "hand out",
+   "set aside",
+   "give"
+  ],
+  "hebrew": "להקצות",
+  "decoys": [
+   "save",
+   "take"
+  ],
+  "pairs": [
+   [
+    "The school will hand out funds to each class.",
+    "The school will take funds from each class."
+   ],
+   [
+    "We must set aside time for revision.",
+    "We must waste time on revision."
+   ],
+   [
+    "They give one room per family.",
+    "They remove one room per family."
+   ]
+  ]
+ },
+ {
+  "word": "coherent",
+  "sentences": [
+   "She gave a coherent account of the crash.",
+   "The plan is coherent and well organised.",
+   "He was too tired to be coherent."
+  ],
+  "plainMeaning": "clear, logical and easy to follow",
+  "everyday": "logical",
+  "everydays": [
+   "clear",
+   "logical",
+   "make sense"
+  ],
+  "hebrew": "קוהרנטי",
+  "decoys": [
+   "messy",
+   "vague"
+  ],
+  "pairs": [
+   [
+    "She gave a clear account of the crash.",
+    "She gave a muddled account of the crash."
+   ],
+   [
+    "The plan is logical and well organised.",
+    "The plan is confused and badly organised."
+   ],
+   [
+    "He was too tired to be make sense.",
+    "He was alert enough to ramble."
+   ]
+  ]
+ },
+ {
+  "word": "comprise",
+  "sentences": [
+   "The team will comprise five students.",
+   "A deck of cards will comprise fifty-two cards.",
+   "Water will comprise most of the mixture."
+  ],
+  "plainMeaning": "to be made up of particular parts",
+  "everyday": "be made up of",
+  "everydays": [
+   "include",
+   "contain",
+   "form"
+  ],
+  "hebrew": "להכיל",
+  "decoys": [
+   "exclude",
+   "delete"
+  ],
+  "pairs": [
+   [
+    "The team will include five students.",
+    "The team will exclude five students."
+   ],
+   [
+    "A deck of cards will contain fifty-two cards.",
+    "A deck of cards will lack fifty-two cards."
+   ],
+   [
+    "Water will form most of the mixture.",
+    "Water will leave out most of the mixture."
+   ]
+  ]
+ }
+]
