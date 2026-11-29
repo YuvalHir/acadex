@@ -1,0 +1,444 @@
+[
+ {
+  "word": "tail",
+  "sentences": [
+   "The dog wagged its tail.",
+   "The cat has a long tail.",
+   "The monkey hung by its tail."
+  ],
+  "plainMeaning": "the part that sticks out at the back of an animal's body",
+  "everyday": "part at the back of an animal's body",
+  "everydays": [
+   "part at the back of its body",
+   "part at the back of its body",
+   "part at the back of its body"
+  ],
+  "hebrew": "זנב",
+  "decoys": [
+   "ear",
+   "paw"
+  ],
+  "pairs": [
+   [
+    "The dog wagged its part at the back of its body.",
+    "The dog wagged its ear."
+   ],
+   [
+    "The cat has a long part at the back of its body.",
+    "The cat has a long ear."
+   ],
+   [
+    "The monkey hung by its part at the back of its body.",
+    "The monkey hung by its paw."
+   ]
+  ]
+ },
+ {
+  "word": "menu",
+  "sentences": [
+   "The waiter brought us the menu.",
+   "I read the menu twice.",
+   "There are many fish dishes on the menu."
+  ],
+  "plainMeaning": "a list of the food you can order in a restaurant",
+  "everyday": "list of food you can order",
+  "everydays": [
+   "list of food you can order",
+   "list of food you can order",
+   "list of food you can order"
+  ],
+  "hebrew": "תפריט",
+  "decoys": [
+   "receipt",
+   "recipe"
+  ],
+  "pairs": [
+   [
+    "The waiter brought us the list of food you can order.",
+    "The waiter brought us the receipt."
+   ],
+   [
+    "I read the list of food you can order twice.",
+    "I read the receipt twice."
+   ],
+   [
+    "There are many fish dishes on the list of food you can order.",
+    "There are many fish dishes on the receipt."
+   ]
+  ]
+ },
+ {
+  "word": "hook",
+  "sentences": [
+   "Hang your coat on the hook.",
+   "The fish caught on the hook.",
+   "There is a hook behind the door."
+  ],
+  "plainMeaning": "a bent piece of metal that you hang things on",
+  "everyday": "bent piece of metal for hanging things",
+  "everydays": [
+   "bent piece of metal for hanging things",
+   "bent piece of metal for catching fish",
+   "bent piece of metal for hanging things"
+  ],
+  "hebrew": "וו",
+  "decoys": [
+   "nail",
+   "needle"
+  ],
+  "pairs": [
+   [
+    "Hang your coat on the bent piece of metal for hanging things.",
+    "Hang your coat on the needle."
+   ],
+   [
+    "The fish caught on the bent piece of metal for catching fish.",
+    "The fish caught on the needle."
+   ],
+   [
+    "There is a bent piece of metal for hanging things behind the door.",
+    "There is a needle behind the door."
+   ]
+  ]
+ },
+ {
+  "word": "slope",
+  "sentences": [
+   "We walked up the steep slope.",
+   "The children ran down the slope.",
+   "Snow covered the whole slope."
+  ],
+  "plainMeaning": "the side of a hill that goes up or down",
+  "everyday": "side of a hill that goes up or down",
+  "everydays": [
+   "side of a hill",
+   "side of a hill",
+   "side of a hill"
+  ],
+  "hebrew": "מדרון",
+  "decoys": [
+   "valley",
+   "road"
+  ],
+  "pairs": [
+   [
+    "We walked up the steep side of a hill.",
+    "We walked up the steep valley."
+   ],
+   [
+    "The children ran down the side of a hill.",
+    "The children ran down the valley."
+   ],
+   [
+    "Snow covered the whole side of a hill.",
+    "Snow covered the whole valley."
+   ]
+  ]
+ },
+ {
+  "word": "panic",
+  "sentences": [
+   "There was panic in the crowd.",
+   "She felt panic when she lost her bag.",
+   "Loud noises caused panic."
+  ],
+  "plainMeaning": "a sudden feeling of very strong fear",
+  "everyday": "sudden feeling of great fear",
+  "everydays": [
+   "sudden strong fear",
+   "sudden strong fear",
+   "sudden strong fear"
+  ],
+  "hebrew": "פאניקה",
+  "decoys": [
+   "calm",
+   "joy"
+  ],
+  "pairs": [
+   [
+    "There was sudden strong fear in the crowd.",
+    "There was calm in the crowd."
+   ],
+   [
+    "She felt sudden strong fear when she lost her bag.",
+    "She felt calm when she lost her bag."
+   ],
+   [
+    "Loud noises caused sudden strong fear.",
+    "Loud noises caused calm."
+   ]
+  ]
+ },
+ {
+  "word": "tissue",
+  "sentences": [
+   "Can I have a tissue?",
+   "She dried her tears with a tissue.",
+   "There is a box of tissue on the desk."
+  ],
+  "plainMeaning": "a piece of soft thin paper for wiping your nose",
+  "everyday": "soft thin paper for wiping your nose",
+  "everydays": [
+   "piece of soft thin paper for wiping your nose",
+   "piece of soft thin paper for wiping your nose",
+   "soft thin paper for wiping your nose"
+  ],
+  "hebrew": "ממחטת נייר",
+  "decoys": [
+   "towel",
+   "napkin"
+  ],
+  "pairs": [
+   [
+    "Can I have a piece of soft thin paper for wiping your nose?",
+    "Can I have a towel?"
+   ],
+   [
+    "She dried her tears with a piece of soft thin paper for wiping your nose.",
+    "She dried her tears with a towel."
+   ],
+   [
+    "There is a box of soft thin paper for wiping your nose on the desk.",
+    "There is a box of towel on the desk."
+   ]
+  ]
+ },
+ {
+  "word": "printer",
+  "sentences": [
+   "The printer is out of paper.",
+   "I sent the file to the printer.",
+   "We need a new printer for the office."
+  ],
+  "plainMeaning": "a machine that prints words and pictures on paper",
+  "everyday": "machine that puts words on paper",
+  "everydays": [
+   "machine that puts words on paper",
+   "machine that puts words on paper",
+   "machine that puts words on paper"
+  ],
+  "hebrew": "מדפסת",
+  "decoys": [
+   "scanner",
+   "keyboard"
+  ],
+  "pairs": [
+   [
+    "The machine that puts words on paper is out of paper.",
+    "The scanner is out of paper."
+   ],
+   [
+    "I sent the file to the machine that puts words on paper.",
+    "I sent the file to the scanner."
+   ],
+   [
+    "We need a new machine that puts words on paper for the office.",
+    "We need a new scanner for the office."
+   ]
+  ]
+ },
+ {
+  "word": "tale",
+  "sentences": [
+   "Grandma told us a tale about a dragon.",
+   "It is an old tale from Japan.",
+   "The children loved the tale."
+  ],
+  "plainMeaning": "a story, often an old or made-up one",
+  "everyday": "story, often an old one",
+  "everydays": [
+   "story",
+   "story",
+   "story"
+  ],
+  "hebrew": "סיפור",
+  "decoys": [
+   "map",
+   "song"
+  ],
+  "pairs": [
+   [
+    "Grandma told us a story about a dragon.",
+    "Grandma told us a map about a dragon."
+   ],
+   [
+    "It is an old story from Japan.",
+    "It is an old song from Japan."
+   ],
+   [
+    "The children loved the story.",
+    "The children loved the song."
+   ]
+  ]
+ },
+ {
+  "word": "fancy",
+  "sentences": [
+   "They ate at a fancy restaurant.",
+   "She wore a fancy dress to the wedding.",
+   "He lives in a fancy hotel."
+  ],
+  "plainMeaning": "very fine and costly-looking",
+  "everyday": "very fine and expensive-looking",
+  "everydays": [
+   "very fine and expensive-looking",
+   "very fine and expensive-looking",
+   "very fine and expensive-looking"
+  ],
+  "hebrew": "מפואר",
+  "decoys": [
+   "plain",
+   "cheap"
+  ],
+  "pairs": [
+   [
+    "They ate at a very fine and expensive-looking restaurant.",
+    "They ate at a plain restaurant."
+   ],
+   [
+    "She wore a very fine and expensive-looking dress to the wedding.",
+    "She wore a plain dress to the wedding."
+   ],
+   [
+    "He lives in a very fine and expensive-looking hotel.",
+    "He lives in a cheap hotel."
+   ]
+  ]
+ },
+ {
+  "word": "wooden",
+  "sentences": [
+   "He sat on a wooden chair.",
+   "The wooden bridge was old.",
+   "She bought a wooden spoon."
+  ],
+  "plainMeaning": "made of wood",
+  "everyday": "made of wood",
+  "everydays": [
+   "wood",
+   "wood",
+   "wood"
+  ],
+  "hebrew": "עשוי עץ",
+  "decoys": [
+   "metal",
+   "plastic"
+  ],
+  "pairs": [
+   [
+    "He sat on a wood chair.",
+    "He sat on a metal chair."
+   ],
+   [
+    "The wood bridge was old.",
+    "The metal bridge was old."
+   ],
+   [
+    "She bought a wood spoon.",
+    "She bought a plastic spoon."
+   ]
+  ]
+ },
+ {
+  "word": "weekly",
+  "sentences": [
+   "We have a weekly meeting on Monday.",
+   "She reads a weekly magazine.",
+   "The team has a weekly practice."
+  ],
+  "plainMeaning": "happening once every week",
+  "everyday": "once every week",
+  "everydays": [
+   "once-a-week",
+   "once-a-week",
+   "once-a-week"
+  ],
+  "hebrew": "שבועי",
+  "decoys": [
+   "daily",
+   "yearly"
+  ],
+  "pairs": [
+   [
+    "We have a once-a-week meeting on Monday.",
+    "We have a daily meeting on Monday."
+   ],
+   [
+    "She reads a once-a-week magazine.",
+    "She reads a yearly magazine."
+   ],
+   [
+    "The team has a once-a-week practice.",
+    "The team has a yearly practice."
+   ]
+  ]
+ },
+ {
+  "word": "monthly",
+  "sentences": [
+   "I pay a monthly fee for the gym.",
+   "The club holds a monthly meeting.",
+   "We get a monthly newsletter."
+  ],
+  "plainMeaning": "happening once every month",
+  "everyday": "once every month",
+  "everydays": [
+   "once-a-month",
+   "once-a-month",
+   "once-a-month"
+  ],
+  "hebrew": "חודשי",
+  "decoys": [
+   "weekly",
+   "yearly"
+  ],
+  "pairs": [
+   [
+    "I pay a once-a-month fee for the gym.",
+    "I pay a yearly fee for the gym."
+   ],
+   [
+    "The club holds a once-a-month meeting.",
+    "The club holds a weekly meeting."
+   ],
+   [
+    "We get a once-a-month newsletter.",
+    "We get a yearly newsletter."
+   ]
+  ]
+ },
+ {
+  "word": "golden",
+  "sentences": [
+   "She wore a golden ring.",
+   "The field was golden in the sun.",
+   "He won a golden medal."
+  ],
+  "plainMeaning": "made of gold or having the shiny yellow color of gold",
+  "everyday": "made of gold or the color of gold",
+  "everydays": [
+   "gold",
+   "shiny yellow",
+   "gold"
+  ],
+  "hebrew": "זהוב",
+  "decoys": [
+   "silver",
+   "pale"
+  ],
+  "pairs": [
+   [
+    "She wore a gold ring.",
+    "She wore a silver ring."
+   ],
+   [
+    "The field was shiny yellow in the sun.",
+    "The field was silver in the sun."
+   ],
+   [
+    "He won a gold medal.",
+    "He won a silver medal."
+   ]
+  ]
+ }
+]

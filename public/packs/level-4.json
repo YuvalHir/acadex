@@ -12825,16 +12825,43 @@
     "l1Hebrew": "תָּא / חֶדֶר"
   },
   {
-    "lemma": "fancy",
-    "level": 4,
-    "chillSentence": "He wore a fancy suit to his sister's weekend wedding.",
-    "sharpSentence": "Neural networks utilize fancy algorithms to recognize complex patterns in high-dimensional data.",
-    "l2Rephrase": "Elaborate, decorative, or very appealing.",
-    "synonymDistractors": [
-      "plain and boring",
-      "broken completely"
+    "word": "fancy",
+    "difficulty": 4,
+    "sentences": [
+      "They ate at a fancy restaurant.",
+      "She wore a fancy dress to the wedding.",
+      "He lives in a fancy hotel."
     ],
-    "l1Hebrew": "מְהוּדָר / מְעוּצָב"
+    "plainMeaning": "very fine and costly-looking",
+    "everyday": "very fine and expensive-looking",
+    "everydays": [
+      "very fine and expensive-looking",
+      "very fine and expensive-looking",
+      "very fine and expensive-looking"
+    ],
+    "trueMeaningPair": {
+      "correct": "They ate at a very fine and expensive-looking restaurant.",
+      "flippedLogic": "They ate at a plain restaurant."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They ate at a very fine and expensive-looking restaurant.",
+        "flippedLogic": "They ate at a plain restaurant."
+      },
+      {
+        "correct": "She wore a very fine and expensive-looking dress to the wedding.",
+        "flippedLogic": "She wore a plain dress to the wedding."
+      },
+      {
+        "correct": "He lives in a very fine and expensive-looking hotel.",
+        "flippedLogic": "He lives in a cheap hotel."
+      }
+    ],
+    "decoys": [
+      "plain",
+      "cheap"
+    ],
+    "hebrew": "מפואר"
   },
   {
     "lemma": "poetry",
@@ -12975,16 +13002,43 @@
     "l1Hebrew": "דחיפה, הגברה"
   },
   {
-    "lemma": "tail",
-    "level": 4,
-    "chillSentence": "The playful puppy wagged its long furry tail all afternoon.",
-    "sharpSentence": "Comet trajectories are characterized by the solar wind pushing dust into a long tail.",
-    "l2Rephrase": "the rear appendage of an animal",
-    "synonymDistractors": [
-      "front paw",
-      "sharp claw"
+    "word": "tail",
+    "difficulty": 4,
+    "sentences": [
+      "The dog wagged its tail.",
+      "The cat has a long tail.",
+      "The monkey hung by its tail."
     ],
-    "l1Hebrew": "זנב"
+    "plainMeaning": "the part that sticks out at the back of an animal's body",
+    "everyday": "part at the back of an animal's body",
+    "everydays": [
+      "part at the back of its body",
+      "part at the back of its body",
+      "part at the back of its body"
+    ],
+    "trueMeaningPair": {
+      "correct": "The dog wagged its part at the back of its body.",
+      "flippedLogic": "The dog wagged its ear."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The dog wagged its part at the back of its body.",
+        "flippedLogic": "The dog wagged its ear."
+      },
+      {
+        "correct": "The cat has a long part at the back of its body.",
+        "flippedLogic": "The cat has a long ear."
+      },
+      {
+        "correct": "The monkey hung by its part at the back of its body.",
+        "flippedLogic": "The monkey hung by its paw."
+      }
+    ],
+    "decoys": [
+      "ear",
+      "paw"
+    ],
+    "hebrew": "זנב"
   },
   {
     "lemma": "possession",
@@ -13045,16 +13099,43 @@
     "hebrew": "סקרן"
   },
   {
-    "lemma": "wooden",
-    "level": 4,
-    "chillSentence": "They sat around a sturdy wooden table eating dinner together.",
-    "sharpSentence": "The artifact was crafted from dense wooden material dating back several centuries.",
-    "l2Rephrase": "made entirely or partly of wood",
-    "synonymDistractors": [
-      "cast iron",
-      "hard plastic"
+    "word": "wooden",
+    "difficulty": 4,
+    "sentences": [
+      "He sat on a wooden chair.",
+      "The wooden bridge was old.",
+      "She bought a wooden spoon."
     ],
-    "l1Hebrew": "עשוי עץ"
+    "plainMeaning": "made of wood",
+    "everyday": "made of wood",
+    "everydays": [
+      "wood",
+      "wood",
+      "wood"
+    ],
+    "trueMeaningPair": {
+      "correct": "He sat on a wood chair.",
+      "flippedLogic": "He sat on a metal chair."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He sat on a wood chair.",
+        "flippedLogic": "He sat on a metal chair."
+      },
+      {
+        "correct": "The wood bridge was old.",
+        "flippedLogic": "The metal bridge was old."
+      },
+      {
+        "correct": "She bought a wood spoon.",
+        "flippedLogic": "She bought a plastic spoon."
+      }
+    ],
+    "decoys": [
+      "metal",
+      "plastic"
+    ],
+    "hebrew": "עשוי עץ"
   },
   {
     "lemma": "boom",
@@ -13069,16 +13150,43 @@
     "l1Hebrew": "שגשוג פתאומי, בום"
   },
   {
-    "lemma": "tale",
-    "level": 4,
-    "chillSentence": "Grandfather told us an exciting bedtime tale about brave pirates.",
-    "sharpSentence": "Oral traditions often preserve historical information through an engaging narrative tale.",
-    "l2Rephrase": "a story about imaginary or real events",
-    "synonymDistractors": [
-      "dry manual",
-      "legal contract"
+    "word": "tale",
+    "difficulty": 4,
+    "sentences": [
+      "Grandma told us a tale about a dragon.",
+      "It is an old tale from Japan.",
+      "The children loved the tale."
     ],
-    "l1Hebrew": "מעשייה, סיפור"
+    "plainMeaning": "a story, often an old or made-up one",
+    "everyday": "story, often an old one",
+    "everydays": [
+      "story",
+      "story",
+      "story"
+    ],
+    "trueMeaningPair": {
+      "correct": "Grandma told us a story about a dragon.",
+      "flippedLogic": "Grandma told us a map about a dragon."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Grandma told us a story about a dragon.",
+        "flippedLogic": "Grandma told us a map about a dragon."
+      },
+      {
+        "correct": "It is an old story from Japan.",
+        "flippedLogic": "It is an old song from Japan."
+      },
+      {
+        "correct": "The children loved the story.",
+        "flippedLogic": "The children loved the song."
+      }
+    ],
+    "decoys": [
+      "map",
+      "song"
+    ],
+    "hebrew": "סיפור"
   },
   {
     "lemma": "democratic",
@@ -14032,16 +14140,43 @@
     "l1Hebrew": "חלק אחורי"
   },
   {
-    "lemma": "menu",
-    "level": 4,
-    "chillSentence": "Please look at the menu before deciding what to order.",
-    "sharpSentence": "The software interface features a drop-down menu for accessing advanced system settings.",
-    "l2Rephrase": "A list of food or options.",
-    "synonymDistractors": [
-      "kitchen recipe",
-      "payment bill"
+    "word": "menu",
+    "difficulty": 4,
+    "sentences": [
+      "The waiter brought us the menu.",
+      "I read the menu twice.",
+      "There are many fish dishes on the menu."
     ],
-    "l1Hebrew": "תַּפְרִיט"
+    "plainMeaning": "a list of the food you can order in a restaurant",
+    "everyday": "list of food you can order",
+    "everydays": [
+      "list of food you can order",
+      "list of food you can order",
+      "list of food you can order"
+    ],
+    "trueMeaningPair": {
+      "correct": "The waiter brought us the list of food you can order.",
+      "flippedLogic": "The waiter brought us the receipt."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The waiter brought us the list of food you can order.",
+        "flippedLogic": "The waiter brought us the receipt."
+      },
+      {
+        "correct": "I read the list of food you can order twice.",
+        "flippedLogic": "I read the receipt twice."
+      },
+      {
+        "correct": "There are many fish dishes on the list of food you can order.",
+        "flippedLogic": "There are many fish dishes on the receipt."
+      }
+    ],
+    "decoys": [
+      "receipt",
+      "recipe"
+    ],
+    "hebrew": "תפריט"
   },
   {
     "lemma": "species",
@@ -14526,16 +14661,43 @@
     "l1Hebrew": "נָרָטִיב"
   },
   {
-    "lemma": "tissue",
-    "level": 4,
-    "chillSentence": "She wiped her running nose with a soft paper tissue.",
-    "sharpSentence": "Muscle tissue responds to physical training by increasing in mass and strength.",
-    "l2Rephrase": "Cells forming body parts or soft paper",
-    "synonymDistractors": [
-      "hard metal",
-      "dry stone"
+    "word": "tissue",
+    "difficulty": 4,
+    "sentences": [
+      "Can I have a tissue?",
+      "She dried her tears with a tissue.",
+      "There is a box of tissue on the desk."
     ],
-    "l1Hebrew": "רְקִמָה"
+    "plainMeaning": "a piece of soft thin paper for wiping your nose",
+    "everyday": "soft thin paper for wiping your nose",
+    "everydays": [
+      "piece of soft thin paper for wiping your nose",
+      "piece of soft thin paper for wiping your nose",
+      "soft thin paper for wiping your nose"
+    ],
+    "trueMeaningPair": {
+      "correct": "Can I have a piece of soft thin paper for wiping your nose?",
+      "flippedLogic": "Can I have a towel?"
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Can I have a piece of soft thin paper for wiping your nose?",
+        "flippedLogic": "Can I have a towel?"
+      },
+      {
+        "correct": "She dried her tears with a piece of soft thin paper for wiping your nose.",
+        "flippedLogic": "She dried her tears with a towel."
+      },
+      {
+        "correct": "There is a box of soft thin paper for wiping your nose on the desk.",
+        "flippedLogic": "There is a box of towel on the desk."
+      }
+    ],
+    "decoys": [
+      "towel",
+      "napkin"
+    ],
+    "hebrew": "ממחטת נייר"
   },
   {
     "word": "barely",
@@ -15051,16 +15213,43 @@
     "l1Hebrew": "רציף"
   },
   {
-    "lemma": "golden",
-    "level": 4,
-    "chillSentence": "They watched the golden sun set slowly behind the mountains.",
-    "sharpSentence": "This discovery represents a golden opportunity for advancing renewable energy technology.",
-    "l2Rephrase": "made of gold or very valuable",
-    "synonymDistractors": [
-      "dark grey",
-      "pure silver"
+    "word": "golden",
+    "difficulty": 4,
+    "sentences": [
+      "She wore a golden ring.",
+      "The field was golden in the sun.",
+      "He won a golden medal."
     ],
-    "l1Hebrew": "מוזהב"
+    "plainMeaning": "made of gold or having the shiny yellow color of gold",
+    "everyday": "made of gold or the color of gold",
+    "everydays": [
+      "gold",
+      "shiny yellow",
+      "gold"
+    ],
+    "trueMeaningPair": {
+      "correct": "She wore a gold ring.",
+      "flippedLogic": "She wore a silver ring."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She wore a gold ring.",
+        "flippedLogic": "She wore a silver ring."
+      },
+      {
+        "correct": "The field was shiny yellow in the sun.",
+        "flippedLogic": "The field was silver in the sun."
+      },
+      {
+        "correct": "He won a gold medal.",
+        "flippedLogic": "He won a silver medal."
+      }
+    ],
+    "decoys": [
+      "silver",
+      "pale"
+    ],
+    "hebrew": "זהוב"
   },
   {
     "lemma": "stamp",
@@ -15201,16 +15390,43 @@
     "l1Hebrew": "מותרות"
   },
   {
-    "lemma": "weekly",
-    "level": 4,
-    "chillSentence": "My father buys a weekly magazine about cars every Friday.",
-    "sharpSentence": "The research team holds a weekly meeting to review project milestones.",
-    "l2Rephrase": "Happening once every single week.",
-    "synonymDistractors": [
-      "Occurring every month",
-      "Done once yearly"
+    "word": "weekly",
+    "difficulty": 4,
+    "sentences": [
+      "We have a weekly meeting on Monday.",
+      "She reads a weekly magazine.",
+      "The team has a weekly practice."
     ],
-    "l1Hebrew": "שבועי"
+    "plainMeaning": "happening once every week",
+    "everyday": "once every week",
+    "everydays": [
+      "once-a-week",
+      "once-a-week",
+      "once-a-week"
+    ],
+    "trueMeaningPair": {
+      "correct": "We have a once-a-week meeting on Monday.",
+      "flippedLogic": "We have a daily meeting on Monday."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We have a once-a-week meeting on Monday.",
+        "flippedLogic": "We have a daily meeting on Monday."
+      },
+      {
+        "correct": "She reads a once-a-week magazine.",
+        "flippedLogic": "She reads a yearly magazine."
+      },
+      {
+        "correct": "The team has a once-a-week practice.",
+        "flippedLogic": "The team has a yearly practice."
+      }
+    ],
+    "decoys": [
+      "daily",
+      "yearly"
+    ],
+    "hebrew": "שבועי"
   },
   {
     "lemma": "wherever",
@@ -15264,16 +15480,43 @@
     "hebrew": "לנשוך"
   },
   {
-    "lemma": "printer",
-    "level": 4,
-    "chillSentence": "I need to buy more black ink for my printer.",
-    "sharpSentence": "The 3D printer constructed a complex geometric prototype using polymer filament.",
-    "l2Rephrase": "Machine that puts text on paper.",
-    "synonymDistractors": [
-      "Digital scanning device",
-      "Audio speaker system"
+    "word": "printer",
+    "difficulty": 4,
+    "sentences": [
+      "The printer is out of paper.",
+      "I sent the file to the printer.",
+      "We need a new printer for the office."
     ],
-    "l1Hebrew": "מדפסת"
+    "plainMeaning": "a machine that prints words and pictures on paper",
+    "everyday": "machine that puts words on paper",
+    "everydays": [
+      "machine that puts words on paper",
+      "machine that puts words on paper",
+      "machine that puts words on paper"
+    ],
+    "trueMeaningPair": {
+      "correct": "The machine that puts words on paper is out of paper.",
+      "flippedLogic": "The scanner is out of paper."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The machine that puts words on paper is out of paper.",
+        "flippedLogic": "The scanner is out of paper."
+      },
+      {
+        "correct": "I sent the file to the machine that puts words on paper.",
+        "flippedLogic": "I sent the file to the scanner."
+      },
+      {
+        "correct": "We need a new machine that puts words on paper for the office.",
+        "flippedLogic": "We need a new scanner for the office."
+      }
+    ],
+    "decoys": [
+      "scanner",
+      "keyboard"
+    ],
+    "hebrew": "מדפסת"
   },
   {
     "lemma": "firstly",
@@ -15792,16 +16035,43 @@
     "l1Hebrew": "רמז"
   },
   {
-    "lemma": "hook",
-    "level": 4,
-    "chillSentence": "Hang your heavy coat on the metal hook by the door.",
-    "sharpSentence": "Biochemists study how molecular structures hook onto specific cellular receptor sites.",
-    "l2Rephrase": "A curved piece for catching things",
-    "synonymDistractors": [
-      "flat surface",
-      "straight line"
+    "word": "hook",
+    "difficulty": 4,
+    "sentences": [
+      "Hang your coat on the hook.",
+      "The fish caught on the hook.",
+      "There is a hook behind the door."
     ],
-    "l1Hebrew": "וו"
+    "plainMeaning": "a bent piece of metal that you hang things on",
+    "everyday": "bent piece of metal for hanging things",
+    "everydays": [
+      "bent piece of metal for hanging things",
+      "bent piece of metal for catching fish",
+      "bent piece of metal for hanging things"
+    ],
+    "trueMeaningPair": {
+      "correct": "Hang your coat on the bent piece of metal for hanging things.",
+      "flippedLogic": "Hang your coat on the needle."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Hang your coat on the bent piece of metal for hanging things.",
+        "flippedLogic": "Hang your coat on the needle."
+      },
+      {
+        "correct": "The fish caught on the bent piece of metal for catching fish.",
+        "flippedLogic": "The fish caught on the needle."
+      },
+      {
+        "correct": "There is a bent piece of metal for hanging things behind the door.",
+        "flippedLogic": "There is a needle behind the door."
+      }
+    ],
+    "decoys": [
+      "nail",
+      "needle"
+    ],
+    "hebrew": "וו"
   },
   {
     "word": "bell",
@@ -15855,16 +16125,43 @@
     "l1Hebrew": "נוזל"
   },
   {
-    "lemma": "panic",
-    "level": 4,
-    "chillSentence": "Try not to panic if you lose your wallet in town.",
-    "sharpSentence": "Acute stress responses can trigger sudden panic attacks and physiological instability.",
-    "l2Rephrase": "Sudden overwhelming fear and anxiety",
-    "synonymDistractors": [
-      "calm focus",
-      "deep sleep"
+    "word": "panic",
+    "difficulty": 4,
+    "sentences": [
+      "There was panic in the crowd.",
+      "She felt panic when she lost her bag.",
+      "Loud noises caused panic."
     ],
-    "l1Hebrew": "פאניקה"
+    "plainMeaning": "a sudden feeling of very strong fear",
+    "everyday": "sudden feeling of great fear",
+    "everydays": [
+      "sudden strong fear",
+      "sudden strong fear",
+      "sudden strong fear"
+    ],
+    "trueMeaningPair": {
+      "correct": "There was sudden strong fear in the crowd.",
+      "flippedLogic": "There was calm in the crowd."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There was sudden strong fear in the crowd.",
+        "flippedLogic": "There was calm in the crowd."
+      },
+      {
+        "correct": "She felt sudden strong fear when she lost her bag.",
+        "flippedLogic": "She felt calm when she lost her bag."
+      },
+      {
+        "correct": "Loud noises caused sudden strong fear.",
+        "flippedLogic": "Loud noises caused calm."
+      }
+    ],
+    "decoys": [
+      "calm",
+      "joy"
+    ],
+    "hebrew": "פאניקה"
   },
   {
     "lemma": "uncle",
@@ -15918,16 +16215,43 @@
     "hebrew": "אורז"
   },
   {
-    "lemma": "slope",
-    "level": 4,
-    "chillSentence": "The children love to sled down that snowy hill slope.",
-    "sharpSentence": "Topographical maps use contour lines to represent the steepness of a slope.",
-    "l2Rephrase": "An inclined surface or ground",
-    "synonymDistractors": [
-      "flat plateau",
-      "deep pit"
+    "word": "slope",
+    "difficulty": 4,
+    "sentences": [
+      "We walked up the steep slope.",
+      "The children ran down the slope.",
+      "Snow covered the whole slope."
     ],
-    "l1Hebrew": "מדרון"
+    "plainMeaning": "the side of a hill that goes up or down",
+    "everyday": "side of a hill that goes up or down",
+    "everydays": [
+      "side of a hill",
+      "side of a hill",
+      "side of a hill"
+    ],
+    "trueMeaningPair": {
+      "correct": "We walked up the steep side of a hill.",
+      "flippedLogic": "We walked up the steep valley."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We walked up the steep side of a hill.",
+        "flippedLogic": "We walked up the steep valley."
+      },
+      {
+        "correct": "The children ran down the side of a hill.",
+        "flippedLogic": "The children ran down the valley."
+      },
+      {
+        "correct": "Snow covered the whole side of a hill.",
+        "flippedLogic": "Snow covered the whole valley."
+      }
+    ],
+    "decoys": [
+      "valley",
+      "road"
+    ],
+    "hebrew": "מדרון"
   },
   {
     "lemma": "happiness",
@@ -16763,16 +17087,43 @@
     "l1Hebrew": "חוף"
   },
   {
-    "lemma": "monthly",
-    "level": 4,
-    "chillSentence": "She receives her monthly magazine subscription in the mail.",
-    "sharpSentence": "The financial analyst reviewed the monthly performance metrics for the technology startup.",
-    "l2Rephrase": "occurring or appearing every single month",
-    "synonymDistractors": [
-      "daily routine",
-      "yearly review"
+    "word": "monthly",
+    "difficulty": 4,
+    "sentences": [
+      "I pay a monthly fee for the gym.",
+      "The club holds a monthly meeting.",
+      "We get a monthly newsletter."
     ],
-    "l1Hebrew": "חודשי"
+    "plainMeaning": "happening once every month",
+    "everyday": "once every month",
+    "everydays": [
+      "once-a-month",
+      "once-a-month",
+      "once-a-month"
+    ],
+    "trueMeaningPair": {
+      "correct": "I pay a once-a-month fee for the gym.",
+      "flippedLogic": "I pay a yearly fee for the gym."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I pay a once-a-month fee for the gym.",
+        "flippedLogic": "I pay a yearly fee for the gym."
+      },
+      {
+        "correct": "The club holds a once-a-month meeting.",
+        "flippedLogic": "The club holds a weekly meeting."
+      },
+      {
+        "correct": "We get a once-a-month newsletter.",
+        "flippedLogic": "We get a yearly newsletter."
+      }
+    ],
+    "decoys": [
+      "weekly",
+      "yearly"
+    ],
+    "hebrew": "חודשי"
   },
   {
     "lemma": "stir",
