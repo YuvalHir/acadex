@@ -868,16 +868,38 @@
     "l1Hebrew": "אמצע"
   },
   {
-    "lemma": "migrate",
-    "level": 8,
-    "chillSentence": "Many birds migrate south for the warm winter months.",
-    "sharpSentence": "Some animal populations migrate across vast continents to find abundant seasonal food sources.",
-    "l2Rephrase": "to move to another place",
-    "synonymDistractors": [
-      "to sleep deeply",
-      "to grow rapidly"
+    "word": "migrate",
+    "difficulty": 8,
+    "sentences": [
+      "Many birds migrate south in autumn.",
+      "Workers often migrate to cities for jobs.",
+      "Whales migrate thousands of kilometres each year."
     ],
-    "l1Hebrew": "להגר"
+    "plainMeaning": "to move from one place to another, often with the seasons",
+    "everyday": "move",
+    "trueMeaningPair": {
+      "correct": "Many birds move south in autumn.",
+      "flippedLogic": "Many birds stay in the north in autumn."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Many birds move south in autumn.",
+        "flippedLogic": "Many birds stay in the north in autumn."
+      },
+      {
+        "correct": "Workers often move to cities for jobs.",
+        "flippedLogic": "Workers often stay in villages and refuse jobs in cities."
+      },
+      {
+        "correct": "Whales move thousands of kilometres each year.",
+        "flippedLogic": "Whales never leave one small area."
+      }
+    ],
+    "decoys": [
+      "hibernate",
+      "settle"
+    ],
+    "hebrew": "לנדוד / להגר"
   },
   {
     "lemma": "migration",
@@ -1226,17 +1248,38 @@
     "l1Hebrew": "רב-לאומי"
   },
   {
-    "lemma": "multiply",
-    "level": 8,
-    "qecStatus": "ready",
-    "chillSentence": "Children learn to multiply numbers before moving on to basic division.",
-    "sharpSentence": "Under optimal nutrient conditions, bacteria populations can multiply exponentially within hours.",
-    "l2Rephrase": "Increase greatly or do math multiplication",
-    "synonymDistractors": [
-      "Divide evenly",
-      "Subtract parts"
+    "word": "multiply",
+    "difficulty": 8,
+    "sentences": [
+      "Bacteria multiply quickly in warm water.",
+      "Problems multiply when nobody takes charge.",
+      "Rabbits multiply fast without predators."
     ],
-    "l1Hebrew": "להכפיל"
+    "plainMeaning": "to increase greatly in number",
+    "everyday": "grow in number",
+    "trueMeaningPair": {
+      "correct": "Bacteria grow in number quickly in warm water.",
+      "flippedLogic": "Bacteria die off quickly in warm water."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Bacteria grow in number quickly in warm water.",
+        "flippedLogic": "Bacteria die off quickly in warm water."
+      },
+      {
+        "correct": "Problems grow in number when nobody takes charge.",
+        "flippedLogic": "Problems disappear when nobody takes charge."
+      },
+      {
+        "correct": "Rabbits grow in number fast without predators.",
+        "flippedLogic": "Rabbits die out fast without predators."
+      }
+    ],
+    "decoys": [
+      "vanish",
+      "shrink"
+    ],
+    "hebrew": "להתרבות"
   },
   {
     "lemma": "mutation",

@@ -3954,16 +3954,38 @@
     "l1Hebrew": "שפה"
   },
   {
-    "lemma": "attribute",
-    "level": 4,
-    "chillSentence": "Kindness is a great attribute for a team leader.",
-    "sharpSentence": "Scientists attribute the recent climate shifts to increased greenhouse gas emissions.",
-    "l2Rephrase": "quality or connect to a cause",
-    "synonymDistractors": [
-      "random guess",
-      "physical object"
+    "word": "attribute",
+    "difficulty": 4,
+    "sentences": [
+      "Experts attribute the delay to bad weather.",
+      "Many people attribute their success to luck.",
+      "Scientists attribute the change to rising temperatures."
     ],
-    "l1Hebrew": "תכונה / ייחס ל-"
+    "plainMeaning": "to say that something is caused by or belongs to someone or something",
+    "everyday": "put down",
+    "trueMeaningPair": {
+      "correct": "Experts put the delay down to bad weather.",
+      "flippedLogic": "Experts rule out bad weather as a cause of the delay."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Experts put the delay down to bad weather.",
+        "flippedLogic": "Experts rule out bad weather as a cause of the delay."
+      },
+      {
+        "correct": "Many people put their success down to luck.",
+        "flippedLogic": "Many people say their success had nothing to do with luck."
+      },
+      {
+        "correct": "Scientists put the change down to rising temperatures.",
+        "flippedLogic": "Scientists say rising temperatures had nothing to do with the change."
+      }
+    ],
+    "decoys": [
+      "subtract",
+      "oppose"
+    ],
+    "hebrew": "לייחס"
   },
   {
     "lemma": "apologize",
@@ -4242,16 +4264,38 @@
     "l1Hebrew": "מגדל"
   },
   {
-    "lemma": "characterize",
-    "level": 4,
-    "chillSentence": "Her bright yellow coat helps to characterize her unique style.",
-    "sharpSentence": "Scientists use specific biomarkers to characterize the progression of the disease.",
-    "l2Rephrase": "describe the distinctive features of something",
-    "synonymDistractors": [
-      "destroy completely",
-      "measure weight accurately"
+    "word": "characterize",
+    "difficulty": 4,
+    "sentences": [
+      "Critics characterize the film as slow but honest.",
+      "Long dry summers characterize the region.",
+      "How would you characterize her leadership?"
     ],
-    "l1Hebrew": "אפיין"
+    "plainMeaning": "to describe the special qualities of someone or something",
+    "everyday": "describe",
+    "trueMeaningPair": {
+      "correct": "Critics describe the film as slow but honest.",
+      "flippedLogic": "Critics describe the film as fast and dishonest."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Critics describe the film as slow but honest.",
+        "flippedLogic": "Critics describe the film as fast and dishonest."
+      },
+      {
+        "correct": "Long dry summers describe the region.",
+        "flippedLogic": "Long wet winters mark the region."
+      },
+      {
+        "correct": "How would you describe her leadership?",
+        "flippedLogic": "How would you hide her leadership?"
+      }
+    ],
+    "decoys": [
+      "ignore",
+      "delay"
+    ],
+    "hebrew": "לאפיין"
   },
   {
     "lemma": "specify",

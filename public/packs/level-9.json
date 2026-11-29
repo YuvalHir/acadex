@@ -1414,16 +1414,38 @@
     "l1Hebrew": "מהימנות"
   },
   {
-    "lemma": "render",
-    "level": 9,
-    "chillSentence": "Bad weather could render the dirt roads completely impassable tonight.",
-    "sharpSentence": "Powerful rendering software allows architects to visualize complex structures in photorealistic detail.",
-    "l2Rephrase": "Cause to become or make",
-    "synonymDistractors": [
-      "surrender immediately",
-      "remember clearly"
+    "word": "render",
+    "difficulty": 9,
+    "sentences": [
+      "Dust can render the sensor useless.",
+      "The new rule may render older cars illegal.",
+      "Heavy snow can render the road impassable."
     ],
-    "l1Hebrew": "להפוך ל-"
+    "plainMeaning": "to cause something to be in a certain state",
+    "everyday": "make",
+    "trueMeaningPair": {
+      "correct": "Dust can make the sensor useless.",
+      "flippedLogic": "Dust can make the sensor work better."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Dust can make the sensor useless.",
+        "flippedLogic": "Dust can make the sensor work better."
+      },
+      {
+        "correct": "The new rule may make older cars illegal.",
+        "flippedLogic": "The new rule may make older cars legal."
+      },
+      {
+        "correct": "Heavy snow can make the road impassable.",
+        "flippedLogic": "Heavy snow can make the road easy to drive on."
+      }
+    ],
+    "decoys": [
+      "observe",
+      "borrow"
+    ],
+    "hebrew": "להפוך ל"
   },
   {
     "lemma": "repertoire",

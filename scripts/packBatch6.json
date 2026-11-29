@@ -1,0 +1,558 @@
+[
+ {
+  "word": "attribute",
+  "sentences": [
+   "Experts attribute the delay to bad weather.",
+   "Many people attribute their success to luck.",
+   "Scientists attribute the change to rising temperatures."
+  ],
+  "plainMeaning": "to say that something is caused by or belongs to someone or something",
+  "everyday": "put down",
+  "hebrew": "לייחס",
+  "decoys": [
+   "subtract",
+   "oppose"
+  ],
+  "pairs": [
+   [
+    "Experts put the delay down to bad weather.",
+    "Experts rule out bad weather as a cause of the delay."
+   ],
+   [
+    "Many people put their success down to luck.",
+    "Many people say their success had nothing to do with luck."
+   ],
+   [
+    "Scientists put the change down to rising temperatures.",
+    "Scientists say rising temperatures had nothing to do with the change."
+   ]
+  ]
+ },
+ {
+  "word": "characterize",
+  "sentences": [
+   "Critics characterize the film as slow but honest.",
+   "Long dry summers characterize the region.",
+   "How would you characterize her leadership?"
+  ],
+  "plainMeaning": "to describe the special qualities of someone or something",
+  "everyday": "describe",
+  "hebrew": "לאפיין",
+  "decoys": [
+   "ignore",
+   "delay"
+  ],
+  "pairs": [
+   [
+    "Critics describe the film as slow but honest.",
+    "Critics describe the film as fast and dishonest."
+   ],
+   [
+    "Long dry summers describe the region.",
+    "Long wet winters mark the region."
+   ],
+   [
+    "How would you describe her leadership?",
+    "How would you hide her leadership?"
+   ]
+  ]
+ },
+ {
+  "word": "circulate",
+  "sentences": [
+   "Rumours circulate quickly in small towns.",
+   "Open windows let fresh air circulate.",
+   "Blood must circulate through the whole body."
+  ],
+  "plainMeaning": "to move around freely or spread among people",
+  "everyday": "go around",
+  "hebrew": "להסתובב / לזרום",
+  "decoys": [
+   "evaporate",
+   "stagnate"
+  ],
+  "pairs": [
+   [
+    "Rumours go around quickly in small towns.",
+    "Rumours stay in one place in small towns."
+   ],
+   [
+    "Open windows let fresh air go around.",
+    "Open windows keep fresh air out."
+   ],
+   [
+    "Blood must go around the whole body.",
+    "Blood must stay in one part of the body."
+   ]
+  ]
+ },
+ {
+  "word": "classify",
+  "sentences": [
+   "Biologists classify animals into groups.",
+   "Libraries classify books by subject.",
+   "The software can classify emails as spam."
+  ],
+  "plainMeaning": "to put things into groups based on shared features",
+  "everyday": "sort",
+  "hebrew": "לסווג",
+  "decoys": [
+   "destroy",
+   "predict"
+  ],
+  "pairs": [
+   [
+    "Biologists sort animals into groups.",
+    "Biologists mix animals together with no groups."
+   ],
+   [
+    "Libraries sort books by subject.",
+    "Libraries leave books in random piles."
+   ],
+   [
+    "The software can sort emails as spam.",
+    "The software cannot tell which emails are spam."
+   ]
+  ]
+ },
+ {
+  "word": "correlate",
+  "sentences": [
+   "Height and weight tend to correlate.",
+   "Sleep and exam scores correlate in the study.",
+   "The two measures do not correlate."
+  ],
+  "plainMeaning": "to be connected so that a change in one goes with a change in the other",
+  "everyday": "go together",
+  "hebrew": "להיות מתואם",
+  "decoys": [
+   "compete",
+   "contradict"
+  ],
+  "pairs": [
+   [
+    "Height and weight tend to go together.",
+    "Height and weight tend to move in opposite ways."
+   ],
+   [
+    "Sleep and exam scores go together in the study.",
+    "Sleep and exam scores have no link in the study."
+   ],
+   [
+    "The two measures do not go together.",
+    "The two measures always go together."
+   ]
+  ]
+ },
+ {
+  "word": "denote",
+  "sentences": [
+   "Red lights denote danger.",
+   "In this chart, dotted lines denote estimates.",
+   "The letters on the map denote different districts."
+  ],
+  "plainMeaning": "to be a sign of something; to mean",
+  "everyday": "stand for",
+  "hebrew": "לציין / לסמן",
+  "decoys": [
+   "conceal",
+   "replace"
+  ],
+  "pairs": [
+   [
+    "Red lights stand for danger.",
+    "Red lights stand for safety."
+   ],
+   [
+    "In this chart, dotted lines stand for estimates.",
+    "In this chart, dotted lines stand for exact measurements."
+   ],
+   [
+    "The letters on the map stand for different districts.",
+    "The letters on the map mean nothing."
+   ]
+  ]
+ },
+ {
+  "word": "differentiate",
+  "sentences": [
+   "It is hard to differentiate between the twins.",
+   "Children learn to differentiate between real and pretend.",
+   "Taste tests cannot differentiate between the two brands."
+  ],
+  "plainMeaning": "to see or show the difference between things",
+  "everyday": "tell the difference",
+  "hebrew": "להבחין",
+  "decoys": [
+   "combine",
+   "compare"
+  ],
+  "pairs": [
+   [
+    "It is hard to tell the difference between the twins.",
+    "It is easy to tell the difference between the twins."
+   ],
+   [
+    "Children learn to tell the difference between real and pretend.",
+    "Children never learn to tell real from pretend."
+   ],
+   [
+    "Taste tests cannot tell the difference between the two brands.",
+    "Taste tests easily tell the difference between the two brands."
+   ]
+  ]
+ },
+ {
+  "word": "embed",
+  "sentences": [
+   "Engineers embed sensors in the bridge.",
+   "Teachers try to embed good habits early.",
+   "The company will embed a camera in each lamp."
+  ],
+  "plainMeaning": "to fix something firmly inside something else",
+  "everyday": "build in",
+  "hebrew": "להטמיע",
+  "decoys": [
+   "remove",
+   "display"
+  ],
+  "pairs": [
+   [
+    "Engineers build in sensors in the bridge.",
+    "Engineers take sensors out of the bridge."
+   ],
+   [
+    "Teachers try to build in good habits early.",
+    "Teachers try to remove good habits early."
+   ],
+   [
+    "The company will build a camera into each lamp.",
+    "The company will take the camera out of each lamp."
+   ]
+  ],
+  "everydays": [
+   "build in",
+   "build in",
+   "build in"
+  ]
+ },
+ {
+  "word": "emit",
+  "sentences": [
+   "Old engines emit a lot of smoke.",
+   "Stars emit light across many wavelengths.",
+   "The device will emit a signal when it is ready."
+  ],
+  "plainMeaning": "to send out light, sound, heat or gas",
+  "everyday": "give off",
+  "hebrew": "לפלוט",
+  "decoys": [
+   "absorb",
+   "collect"
+  ],
+  "pairs": [
+   [
+    "Old engines give off a lot of smoke.",
+    "Old engines take in a lot of smoke."
+   ],
+   [
+    "Stars give off light across many wavelengths.",
+    "Stars soak up light across many wavelengths."
+   ],
+   [
+    "The device will give off a signal when it is ready.",
+    "The device will wait for a signal when it is ready."
+   ]
+  ]
+ },
+ {
+  "word": "induce",
+  "sentences": [
+   "Stress can induce headaches.",
+   "The drug may induce sleep.",
+   "Doctors sometimes induce labour."
+  ],
+  "plainMeaning": "to cause something to happen",
+  "everyday": "bring on",
+  "hebrew": "לגרום / לעורר",
+  "decoys": [
+   "prevent",
+   "cure"
+  ],
+  "pairs": [
+   [
+    "Stress can bring on headaches.",
+    "Stress can stop headaches."
+   ],
+   [
+    "The drug may bring on sleep.",
+    "The drug may keep you awake."
+   ],
+   [
+    "Doctors sometimes bring on labour.",
+    "Doctors always wait for labour to start by itself."
+   ]
+  ]
+ },
+ {
+  "word": "initiate",
+  "sentences": [
+   "The council will initiate a new recycling scheme.",
+   "Either side can initiate the talks.",
+   "Who will initiate the project?"
+  ],
+  "plainMeaning": "to start something, especially a process or plan",
+  "everyday": "start",
+  "hebrew": "ליזום",
+  "decoys": [
+   "finish",
+   "cancel"
+  ],
+  "pairs": [
+   [
+    "The council will start a new recycling scheme.",
+    "The council will end a recycling scheme."
+   ],
+   [
+    "Either side can start the talks.",
+    "Neither side can start the talks."
+   ],
+   [
+    "Who will start the project?",
+    "Who will finish the project?"
+   ]
+  ]
+ },
+ {
+  "word": "interact",
+  "sentences": [
+   "Students interact with the software through a touch screen.",
+   "Children learn when they interact with others.",
+   "The two drugs may interact with each other in the body."
+  ],
+  "plainMeaning": "to act together or affect each other",
+  "everyday": "engage",
+  "hebrew": "ליצור אינטראקציה",
+  "decoys": [
+   "isolate",
+   "avoid"
+  ],
+  "pairs": [
+   [
+    "Students work with the software through a touch screen.",
+    "Students never touch the software."
+   ],
+   [
+    "Children learn when they take part with others.",
+    "Children learn when they stay alone."
+   ],
+   [
+    "The two drugs may affect each other in the body.",
+    "The two drugs never affect each other in the body."
+   ]
+  ]
+ },
+ {
+  "word": "migrate",
+  "sentences": [
+   "Many birds migrate south in autumn.",
+   "Workers often migrate to cities for jobs.",
+   "Whales migrate thousands of kilometres each year."
+  ],
+  "plainMeaning": "to move from one place to another, often with the seasons",
+  "everyday": "move",
+  "hebrew": "לנדוד / להגר",
+  "decoys": [
+   "hibernate",
+   "settle"
+  ],
+  "pairs": [
+   [
+    "Many birds move south in autumn.",
+    "Many birds stay in the north in autumn."
+   ],
+   [
+    "Workers often move to cities for jobs.",
+    "Workers often stay in villages and refuse jobs in cities."
+   ],
+   [
+    "Whales move thousands of kilometres each year.",
+    "Whales never leave one small area."
+   ]
+  ]
+ },
+ {
+  "word": "multiply",
+  "sentences": [
+   "Bacteria multiply quickly in warm water.",
+   "Problems multiply when nobody takes charge.",
+   "Rabbits multiply fast without predators."
+  ],
+  "plainMeaning": "to increase greatly in number",
+  "everyday": "grow in number",
+  "hebrew": "להתרבות",
+  "decoys": [
+   "vanish",
+   "shrink"
+  ],
+  "pairs": [
+   [
+    "Bacteria grow in number quickly in warm water.",
+    "Bacteria die off quickly in warm water."
+   ],
+   [
+    "Problems grow in number when nobody takes charge.",
+    "Problems disappear when nobody takes charge."
+   ],
+   [
+    "Rabbits grow in number fast without predators.",
+    "Rabbits die out fast without predators."
+   ]
+  ]
+ },
+ {
+  "word": "render",
+  "sentences": [
+   "Dust can render the sensor useless.",
+   "The new rule may render older cars illegal.",
+   "Heavy snow can render the road impassable."
+  ],
+  "plainMeaning": "to cause something to be in a certain state",
+  "everyday": "make",
+  "hebrew": "להפוך ל",
+  "decoys": [
+   "observe",
+   "borrow"
+  ],
+  "pairs": [
+   [
+    "Dust can make the sensor useless.",
+    "Dust can make the sensor work better."
+   ],
+   [
+    "The new rule may make older cars illegal.",
+    "The new rule may make older cars legal."
+   ],
+   [
+    "Heavy snow can make the road impassable.",
+    "Heavy snow can make the road easy to drive on."
+   ]
+  ]
+ },
+ {
+  "word": "utilize",
+  "sentences": [
+   "Farmers utilize drones to check their fields.",
+   "The study did not utilize any new data.",
+   "Schools should utilize local libraries."
+  ],
+  "plainMeaning": "to use something for a practical purpose",
+  "everyday": "use",
+  "hebrew": "לנצל / להשתמש ב",
+  "decoys": [
+   "waste",
+   "inspect"
+  ],
+  "pairs": [
+   [
+    "Farmers use drones to check their fields.",
+    "Farmers avoid drones when they check their fields."
+   ],
+   [
+    "The study did not use any new data.",
+    "The study used only new data."
+   ],
+   [
+    "Schools should use local libraries.",
+    "Schools should stay away from local libraries."
+   ]
+  ]
+ },
+ {
+  "word": "unify",
+  "sentences": [
+   "The new law aims to unify the education system.",
+   "A shared goal can unify a divided team.",
+   "Leaders tried to unify the country after the war."
+  ],
+  "plainMeaning": "to bring separate things or people together as one",
+  "everyday": "bring together",
+  "hebrew": "לאחד",
+  "decoys": [
+   "divide",
+   "dismiss"
+  ],
+  "pairs": [
+   [
+    "The new law aims to bring the education system together as one.",
+    "The new law aims to split the education system into parts."
+   ],
+   [
+    "A shared goal can bring a divided team together.",
+    "A shared goal can split a team further."
+   ],
+   [
+    "Leaders tried to bring the country together after the war.",
+    "Leaders tried to divide the country after the war."
+   ]
+  ]
+ },
+ {
+  "word": "swap",
+  "sentences": [
+   "Students swap notes before the exam.",
+   "You can swap seats with a friend.",
+   "Some shops let you swap an item within a week."
+  ],
+  "plainMeaning": "to give one thing and receive another in exchange",
+  "everyday": "trade",
+  "hebrew": "להחליף",
+  "decoys": [
+   "steal",
+   "borrow"
+  ],
+  "pairs": [
+   [
+    "Students trade notes before the exam.",
+    "Students keep their notes private before the exam."
+   ],
+   [
+    "You can trade seats with a friend.",
+    "You must keep your seat and cannot move."
+   ],
+   [
+    "Some shops let you trade an item within a week.",
+    "Some shops never let you return an item."
+   ]
+  ]
+ },
+ {
+  "word": "subtract",
+  "sentences": [
+   "Subtract the cost from the total.",
+   "You must subtract tax before you compare prices.",
+   "Computers subtract numbers in a fraction of a second."
+  ],
+  "plainMeaning": "to take one number or amount away from another",
+  "everyday": "take away",
+  "hebrew": "לחסר",
+  "decoys": [
+   "multiply",
+   "estimate"
+  ],
+  "pairs": [
+   [
+    "Take away the cost from the total.",
+    "Add the cost to the total."
+   ],
+   [
+    "You must take away tax before you compare prices.",
+    "You must add tax before you compare prices."
+   ],
+   [
+    "Computers take away numbers in a fraction of a second.",
+    "Computers need a long time to take away numbers."
+   ]
+  ]
+ }
+]

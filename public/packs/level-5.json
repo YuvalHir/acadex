@@ -1828,16 +1828,38 @@
     "l1Hebrew": "בערך (בזמן)"
   },
   {
-    "lemma": "circulate",
-    "level": 5,
-    "chillSentence": "Fresh air needs to circulate through the hot room.",
-    "sharpSentence": "Blood must circulate properly to deliver oxygen and nutrients to tissues.",
-    "l2Rephrase": "to move around in a continuous path",
-    "synonymDistractors": [
-      "to freeze completely",
-      "to hide away"
+    "word": "circulate",
+    "difficulty": 5,
+    "sentences": [
+      "Rumours circulate quickly in small towns.",
+      "Open windows let fresh air circulate.",
+      "Blood must circulate through the whole body."
     ],
-    "l1Hebrew": "להסתובב, מחזוריות"
+    "plainMeaning": "to move around freely or spread among people",
+    "everyday": "go around",
+    "trueMeaningPair": {
+      "correct": "Rumours go around quickly in small towns.",
+      "flippedLogic": "Rumours stay in one place in small towns."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Rumours go around quickly in small towns.",
+        "flippedLogic": "Rumours stay in one place in small towns."
+      },
+      {
+        "correct": "Open windows let fresh air go around.",
+        "flippedLogic": "Open windows keep fresh air out."
+      },
+      {
+        "correct": "Blood must go around the whole body.",
+        "flippedLogic": "Blood must stay in one part of the body."
+      }
+    ],
+    "decoys": [
+      "evaporate",
+      "stagnate"
+    ],
+    "hebrew": "להסתובב / לזרום"
   },
   {
     "lemma": "circulation",
@@ -1888,16 +1910,38 @@
     "l1Hebrew": "סיווג"
   },
   {
-    "lemma": "classify",
-    "level": 5,
-    "chillSentence": "Scientists classify animals based on their genetic traits.",
-    "sharpSentence": "Libraries use specific systems to classify books by subject matter.",
-    "l2Rephrase": "to arrange in categories",
-    "synonymDistractors": [
-      "to scatter around",
-      "to mix together"
+    "word": "classify",
+    "difficulty": 5,
+    "sentences": [
+      "Biologists classify animals into groups.",
+      "Libraries classify books by subject.",
+      "The software can classify emails as spam."
     ],
-    "l1Hebrew": "לסוג"
+    "plainMeaning": "to put things into groups based on shared features",
+    "everyday": "sort",
+    "trueMeaningPair": {
+      "correct": "Biologists sort animals into groups.",
+      "flippedLogic": "Biologists mix animals together with no groups."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Biologists sort animals into groups.",
+        "flippedLogic": "Biologists mix animals together with no groups."
+      },
+      {
+        "correct": "Libraries sort books by subject.",
+        "flippedLogic": "Libraries leave books in random piles."
+      },
+      {
+        "correct": "The software can sort emails as spam.",
+        "flippedLogic": "The software cannot tell which emails are spam."
+      }
+    ],
+    "decoys": [
+      "destroy",
+      "predict"
+    ],
+    "hebrew": "לסווג"
   },
   {
     "lemma": "classroom",

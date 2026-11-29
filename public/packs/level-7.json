@@ -1484,16 +1484,38 @@
     "l1Hebrew": "פרטנית"
   },
   {
-    "lemma": "induce",
-    "level": 7,
-    "chillSentence": "The loud noise might induce a sudden headache today.",
-    "sharpSentence": "Certain chemical compounds can induce cellular mutations during the replication phase of DNA.",
-    "l2Rephrase": "to cause something to happen",
-    "synonymDistractors": [
-      "prevent an action",
-      "reduce the size"
+    "word": "induce",
+    "difficulty": 7,
+    "sentences": [
+      "Stress can induce headaches.",
+      "The drug may induce sleep.",
+      "Doctors sometimes induce labour."
     ],
-    "l1Hebrew": "לגרום, לשרות"
+    "plainMeaning": "to cause something to happen",
+    "everyday": "bring on",
+    "trueMeaningPair": {
+      "correct": "Stress can bring on headaches.",
+      "flippedLogic": "Stress can stop headaches."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Stress can bring on headaches.",
+        "flippedLogic": "Stress can stop headaches."
+      },
+      {
+        "correct": "The drug may bring on sleep.",
+        "flippedLogic": "The drug may keep you awake."
+      },
+      {
+        "correct": "Doctors sometimes bring on labour.",
+        "flippedLogic": "Doctors always wait for labour to start by itself."
+      }
+    ],
+    "decoys": [
+      "prevent",
+      "cure"
+    ],
+    "hebrew": "לגרום / לעורר"
   },
   {
     "lemma": "induction",
@@ -1698,16 +1720,38 @@
     "l1Hebrew": "עכבה"
   },
   {
-    "lemma": "initiate",
-    "level": 7,
-    "chillSentence": "The school will initiate a new recycling program starting next Monday morning.",
-    "sharpSentence": "Scientists use specialized triggers to initiate the chemical reaction inside the test tube.",
-    "l2Rephrase": "to cause a process to begin",
-    "synonymDistractors": [
-      "carefully study",
-      "suddenly delay"
+    "word": "initiate",
+    "difficulty": 7,
+    "sentences": [
+      "The council will initiate a new recycling scheme.",
+      "Either side can initiate the talks.",
+      "Who will initiate the project?"
     ],
-    "l1Hebrew": "להתחיל"
+    "plainMeaning": "to start something, especially a process or plan",
+    "everyday": "start",
+    "trueMeaningPair": {
+      "correct": "The council will start a new recycling scheme.",
+      "flippedLogic": "The council will end a recycling scheme."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The council will start a new recycling scheme.",
+        "flippedLogic": "The council will end a recycling scheme."
+      },
+      {
+        "correct": "Either side can start the talks.",
+        "flippedLogic": "Neither side can start the talks."
+      },
+      {
+        "correct": "Who will start the project?",
+        "flippedLogic": "Who will finish the project?"
+      }
+    ],
+    "decoys": [
+      "finish",
+      "cancel"
+    ],
+    "hebrew": "ליזום"
   },
   {
     "lemma": "initiation",
@@ -1854,16 +1898,38 @@
     "l1Hebrew": "אינטנסיבי"
   },
   {
-    "lemma": "interact",
-    "level": 7,
-    "chillSentence": "Friendly dogs love to interact with people at the park.",
-    "sharpSentence": "Pharmacologists must analyze how different molecular compounds interact within the human bloodstream.",
-    "l2Rephrase": "act together and affect each other",
-    "synonymDistractors": [
-      "ignore completely",
-      "stand alone"
+    "word": "interact",
+    "difficulty": 7,
+    "sentences": [
+      "Students interact with the software through a touch screen.",
+      "Children learn when they interact with others.",
+      "The two drugs may interact with each other in the body."
     ],
-    "l1Hebrew": "לפעול הדדית"
+    "plainMeaning": "to act together or affect each other",
+    "everyday": "engage",
+    "trueMeaningPair": {
+      "correct": "Students work with the software through a touch screen.",
+      "flippedLogic": "Students never touch the software."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Students work with the software through a touch screen.",
+        "flippedLogic": "Students never touch the software."
+      },
+      {
+        "correct": "Children learn when they take part with others.",
+        "flippedLogic": "Children learn when they stay alone."
+      },
+      {
+        "correct": "The two drugs may affect each other in the body.",
+        "flippedLogic": "The two drugs never affect each other in the body."
+      }
+    ],
+    "decoys": [
+      "isolate",
+      "avoid"
+    ],
+    "hebrew": "ליצור אינטראקציה"
   },
   {
     "lemma": "interestingly",

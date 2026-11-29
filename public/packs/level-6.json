@@ -632,16 +632,38 @@
     "l1Hebrew": "בצורה נכונה"
   },
   {
-    "lemma": "correlate",
-    "level": 6,
-    "chillSentence": "Higher ice cream sales often correlate with hotter summer weather.",
-    "sharpSentence": "Researchers study how gene expression levels correlate with clinical treatment outcomes.",
-    "l2Rephrase": "show a mutual connection",
-    "synonymDistractors": [
-      "cause directly",
-      "completely ignore"
+    "word": "correlate",
+    "difficulty": 6,
+    "sentences": [
+      "Height and weight tend to correlate.",
+      "Sleep and exam scores correlate in the study.",
+      "The two measures do not correlate."
     ],
-    "l1Hebrew": "לתאם / להתאים"
+    "plainMeaning": "to be connected so that a change in one goes with a change in the other",
+    "everyday": "go together",
+    "trueMeaningPair": {
+      "correct": "Height and weight tend to go together.",
+      "flippedLogic": "Height and weight tend to move in opposite ways."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Height and weight tend to go together.",
+        "flippedLogic": "Height and weight tend to move in opposite ways."
+      },
+      {
+        "correct": "Sleep and exam scores go together in the study.",
+        "flippedLogic": "Sleep and exam scores have no link in the study."
+      },
+      {
+        "correct": "The two measures do not go together.",
+        "flippedLogic": "The two measures always go together."
+      }
+    ],
+    "decoys": [
+      "compete",
+      "contradict"
+    ],
+    "hebrew": "להיות מתואם"
   },
   {
     "lemma": "correlation",
@@ -1024,16 +1046,38 @@
     "l1Hebrew": "מכנה"
   },
   {
-    "lemma": "denote",
-    "level": 6,
-    "chillSentence": "Red traffic lights denote that drivers must stop immediately.",
-    "sharpSentence": "In chemical formulas, specific symbols denote particular elements and their isotopes.",
-    "l2Rephrase": "To stand for or mean.",
-    "synonymDistractors": [
-      "hide meaning",
-      "cause confusion"
+    "word": "denote",
+    "difficulty": 6,
+    "sentences": [
+      "Red lights denote danger.",
+      "In this chart, dotted lines denote estimates.",
+      "The letters on the map denote different districts."
     ],
-    "l1Hebrew": "לציין"
+    "plainMeaning": "to be a sign of something; to mean",
+    "everyday": "stand for",
+    "trueMeaningPair": {
+      "correct": "Red lights stand for danger.",
+      "flippedLogic": "Red lights stand for safety."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Red lights stand for danger.",
+        "flippedLogic": "Red lights stand for safety."
+      },
+      {
+        "correct": "In this chart, dotted lines stand for estimates.",
+        "flippedLogic": "In this chart, dotted lines stand for exact measurements."
+      },
+      {
+        "correct": "The letters on the map stand for different districts.",
+        "flippedLogic": "The letters on the map mean nothing."
+      }
+    ],
+    "decoys": [
+      "conceal",
+      "replace"
+    ],
+    "hebrew": "לציין / לסמן"
   },
   {
     "word": "dense",
@@ -1342,16 +1386,38 @@
     "l1Hebrew": "הפרשי"
   },
   {
-    "lemma": "differentiate",
-    "level": 6,
-    "chillSentence": "It is hard to differentiate the fake coins from real ones.",
-    "sharpSentence": "Biologists study how stem cells differentiate into specialized tissues during embryonic development.",
-    "l2Rephrase": "To recognize or show the difference",
-    "synonymDistractors": [
-      "to combine things",
-      "to ignore details"
+    "word": "differentiate",
+    "difficulty": 6,
+    "sentences": [
+      "It is hard to differentiate between the twins.",
+      "Children learn to differentiate between real and pretend.",
+      "Taste tests cannot differentiate between the two brands."
     ],
-    "l1Hebrew": "להבדיל"
+    "plainMeaning": "to see or show the difference between things",
+    "everyday": "tell the difference",
+    "trueMeaningPair": {
+      "correct": "It is hard to tell the difference between the twins.",
+      "flippedLogic": "It is easy to tell the difference between the twins."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It is hard to tell the difference between the twins.",
+        "flippedLogic": "It is easy to tell the difference between the twins."
+      },
+      {
+        "correct": "Children learn to tell the difference between real and pretend.",
+        "flippedLogic": "Children never learn to tell real from pretend."
+      },
+      {
+        "correct": "Taste tests cannot tell the difference between the two brands.",
+        "flippedLogic": "Taste tests easily tell the difference between the two brands."
+      }
+    ],
+    "decoys": [
+      "combine",
+      "compare"
+    ],
+    "hebrew": "להבחין"
   },
   {
     "lemma": "differentiation",
@@ -1970,16 +2036,43 @@
     "l1Hebrew": "עילית"
   },
   {
-    "lemma": "embed",
-    "level": 6,
-    "chillSentence": "You can easily embed a video link into your presentation.",
-    "sharpSentence": "Pathologists found a metal fragment safely embedded inside the muscle tissue.",
-    "l2Rephrase": "fix firmly within something",
-    "synonymDistractors": [
-      "pull loose",
-      "paint over"
+    "word": "embed",
+    "difficulty": 6,
+    "sentences": [
+      "Engineers embed sensors in the bridge.",
+      "Teachers try to embed good habits early.",
+      "The company will embed a camera in each lamp."
     ],
-    "l1Hebrew": "להטמיע"
+    "plainMeaning": "to fix something firmly inside something else",
+    "everyday": "build in",
+    "everydays": [
+      "build in",
+      "build in",
+      "build in"
+    ],
+    "trueMeaningPair": {
+      "correct": "Engineers build in sensors in the bridge.",
+      "flippedLogic": "Engineers take sensors out of the bridge."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Engineers build in sensors in the bridge.",
+        "flippedLogic": "Engineers take sensors out of the bridge."
+      },
+      {
+        "correct": "Teachers try to build in good habits early.",
+        "flippedLogic": "Teachers try to remove good habits early."
+      },
+      {
+        "correct": "The company will build a camera into each lamp.",
+        "flippedLogic": "The company will take the camera out of each lamp."
+      }
+    ],
+    "decoys": [
+      "remove",
+      "display"
+    ],
+    "hebrew": "להטמיע"
   },
   {
     "lemma": "emergence",
@@ -2006,16 +2099,38 @@
     "l1Hebrew": "פליטה"
   },
   {
-    "lemma": "emit",
-    "level": 6,
-    "chillSentence": "Some special mushrooms glow in the dark and emit green light.",
-    "sharpSentence": "Radioactive isotopes emit harmful radiation as they undergo steady nuclear decay.",
-    "l2Rephrase": "send out light or gas",
-    "synonymDistractors": [
-      "suck inward",
-      "block completely"
+    "word": "emit",
+    "difficulty": 6,
+    "sentences": [
+      "Old engines emit a lot of smoke.",
+      "Stars emit light across many wavelengths.",
+      "The device will emit a signal when it is ready."
     ],
-    "l1Hebrew": "לפלוט"
+    "plainMeaning": "to send out light, sound, heat or gas",
+    "everyday": "give off",
+    "trueMeaningPair": {
+      "correct": "Old engines give off a lot of smoke.",
+      "flippedLogic": "Old engines take in a lot of smoke."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Old engines give off a lot of smoke.",
+        "flippedLogic": "Old engines take in a lot of smoke."
+      },
+      {
+        "correct": "Stars give off light across many wavelengths.",
+        "flippedLogic": "Stars soak up light across many wavelengths."
+      },
+      {
+        "correct": "The device will give off a signal when it is ready.",
+        "flippedLogic": "The device will wait for a signal when it is ready."
+      }
+    ],
+    "decoys": [
+      "absorb",
+      "collect"
+    ],
+    "hebrew": "לפלוט"
   },
   {
     "lemma": "emperor",

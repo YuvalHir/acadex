@@ -485,16 +485,38 @@
     "l1Hebrew": "מעודן / עדין"
   },
   {
-    "lemma": "subtract",
-    "level": 10,
-    "chillSentence": "If you subtract five from ten, you get a remainder of five.",
-    "sharpSentence": "Astronomers subtract background stellar noise to isolate the signals from distant galaxies.",
-    "l2Rephrase": "To take away a number.",
-    "synonymDistractors": [
-      "add together",
-      "multiply heavily"
+    "word": "subtract",
+    "difficulty": 10,
+    "sentences": [
+      "Subtract the cost from the total.",
+      "You must subtract tax before you compare prices.",
+      "Computers subtract numbers in a fraction of a second."
     ],
-    "l1Hebrew": "לפחות / להחסיר"
+    "plainMeaning": "to take one number or amount away from another",
+    "everyday": "take away",
+    "trueMeaningPair": {
+      "correct": "Take away the cost from the total.",
+      "flippedLogic": "Add the cost to the total."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Take away the cost from the total.",
+        "flippedLogic": "Add the cost to the total."
+      },
+      {
+        "correct": "You must take away tax before you compare prices.",
+        "flippedLogic": "You must add tax before you compare prices."
+      },
+      {
+        "correct": "Computers take away numbers in a fraction of a second.",
+        "flippedLogic": "Computers need a long time to take away numbers."
+      }
+    ],
+    "decoys": [
+      "multiply",
+      "estimate"
+    ],
+    "hebrew": "לחסר"
   },
   {
     "lemma": "sufficiently",
@@ -645,17 +667,38 @@
     "l1Hebrew": "בר-קיימא"
   },
   {
-    "lemma": "swap",
-    "level": 10,
-    "selectedMeaning": "An act of exchanging one thing for another.",
-    "chillSentence": "Can we swap seats so I can sit near the sunny window?",
-    "sharpSentence": "The operating system performs a memory swap when physical RAM capacity reaches maximum utilization thresholds.",
-    "l2Rephrase": "exchange items or roles",
-    "synonymDistractors": [
-      "keep",
-      "destroy"
+    "word": "swap",
+    "difficulty": 10,
+    "sentences": [
+      "Students swap notes before the exam.",
+      "You can swap seats with a friend.",
+      "Some shops let you swap an item within a week."
     ],
-    "l1Hebrew": "החלפה"
+    "plainMeaning": "to give one thing and receive another in exchange",
+    "everyday": "trade",
+    "trueMeaningPair": {
+      "correct": "Students trade notes before the exam.",
+      "flippedLogic": "Students keep their notes private before the exam."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Students trade notes before the exam.",
+        "flippedLogic": "Students keep their notes private before the exam."
+      },
+      {
+        "correct": "You can trade seats with a friend.",
+        "flippedLogic": "You must keep your seat and cannot move."
+      },
+      {
+        "correct": "Some shops let you trade an item within a week.",
+        "flippedLogic": "Some shops never let you return an item."
+      }
+    ],
+    "decoys": [
+      "steal",
+      "borrow"
+    ],
+    "hebrew": "להחליף"
   },
   {
     "lemma": "swell",
@@ -1467,16 +1510,38 @@
     "l1Hebrew": "מובטל"
   },
   {
-    "lemma": "unify",
-    "level": 10,
-    "chillSentence": "The new music project aims to unify all local artists.",
-    "sharpSentence": "Successful leaders often try to unify diverse political factions under one shared national vision.",
-    "l2Rephrase": "Bring together into a single unit.",
-    "synonymDistractors": [
-      "Divide apart",
-      "Confuse completely"
+    "word": "unify",
+    "difficulty": 10,
+    "sentences": [
+      "The new law aims to unify the education system.",
+      "A shared goal can unify a divided team.",
+      "Leaders tried to unify the country after the war."
     ],
-    "l1Hebrew": "לאחד"
+    "plainMeaning": "to bring separate things or people together as one",
+    "everyday": "bring together",
+    "trueMeaningPair": {
+      "correct": "The new law aims to bring the education system together as one.",
+      "flippedLogic": "The new law aims to split the education system into parts."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The new law aims to bring the education system together as one.",
+        "flippedLogic": "The new law aims to split the education system into parts."
+      },
+      {
+        "correct": "A shared goal can bring a divided team together.",
+        "flippedLogic": "A shared goal can split a team further."
+      },
+      {
+        "correct": "Leaders tried to bring the country together after the war.",
+        "flippedLogic": "Leaders tried to divide the country after the war."
+      }
+    ],
+    "decoys": [
+      "divide",
+      "dismiss"
+    ],
+    "hebrew": "לאחד"
   },
   {
     "lemma": "unintelligible",
@@ -1575,16 +1640,38 @@
     "l1Hebrew": "תועלת / שירות ציבורי"
   },
   {
-    "lemma": "utilize",
-    "level": 10,
-    "chillSentence": "We should utilize leftover vegetables to make a tasty soup.",
-    "sharpSentence": "Researchers must utilize advanced spectroscopic techniques to analyze the molecular structure accurately.",
-    "l2Rephrase": "Make practical use of something.",
-    "synonymDistractors": [
-      "Throw away",
-      "Ignore completely"
+    "word": "utilize",
+    "difficulty": 10,
+    "sentences": [
+      "Farmers utilize drones to check their fields.",
+      "The study did not utilize any new data.",
+      "Schools should utilize local libraries."
     ],
-    "l1Hebrew": "להשתמש"
+    "plainMeaning": "to use something for a practical purpose",
+    "everyday": "use",
+    "trueMeaningPair": {
+      "correct": "Farmers use drones to check their fields.",
+      "flippedLogic": "Farmers avoid drones when they check their fields."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Farmers use drones to check their fields.",
+        "flippedLogic": "Farmers avoid drones when they check their fields."
+      },
+      {
+        "correct": "The study did not use any new data.",
+        "flippedLogic": "The study used only new data."
+      },
+      {
+        "correct": "Schools should use local libraries.",
+        "flippedLogic": "Schools should stay away from local libraries."
+      }
+    ],
+    "decoys": [
+      "waste",
+      "inspect"
+    ],
+    "hebrew": "לנצל / להשתמש ב"
   },
   {
     "lemma": "utterance",
