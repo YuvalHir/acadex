@@ -382,19 +382,24 @@ export function App() {
   return (
     <div className="min-h-dvh bg-[var(--bg-canvas)] text-[var(--text-primary)]">
       <main className="pt-safe mx-auto max-w-2xl px-4 pb-[calc(6.5rem+env(safe-area-inset-bottom))]">
-        <div className="mb-2 flex shrink-0 items-center justify-between pt-1">
-          <div className="flex items-center gap-2">
-            <div className="editorial-surface flex h-6 w-6 items-center justify-center rounded-md text-[11px] font-semibold text-[var(--text-primary)]">
-              A<span className="text-[var(--accent)]">.</span>
+        {/* In-flow spacer keeps the original header position (pt-1 + h-6 row + mb-2). */}
+        <div aria-hidden="true" className="h-[calc(0.25rem+1.5rem+0.5rem)]" />
+        {/* Fixed, full-width, opaque header flush with the top edge (WebKit fixed-edge experiment). */}
+        <header className="pt-safe fixed inset-x-0 top-0 z-20 bg-[var(--bg-canvas)] pb-2">
+          <div className="mx-auto flex max-w-2xl items-center justify-between px-4 pt-1">
+            <div className="flex h-6 items-center gap-2">
+              <div className="editorial-surface flex h-6 w-6 items-center justify-center rounded-md text-[11px] font-semibold text-[var(--text-primary)]">
+                A<span className="text-[var(--accent)]">.</span>
+              </div>
+              <span className="text-sm font-medium tracking-tight text-[var(--text-primary)]">
+                Acadex
+              </span>
             </div>
-            <span className="text-sm font-medium tracking-tight text-[var(--text-primary)]">
-              Acadex
+            <span className="font-mono-tabular text-[11px] text-[var(--text-muted)]">
+              {cards.length} saved
             </span>
           </div>
-          <span className="font-mono-tabular text-[11px] text-[var(--text-muted)]">
-            {cards.length} saved
-          </span>
-        </div>
+        </header>
 
         {!onboarded ? (
           <OnboardingView onComplete={handleCompleteOnboarding} onRestore={handleImportAll} />
