@@ -1250,16 +1250,43 @@
     "hebrew": "קל"
   },
   {
-    "lemma": "unknown",
-    "level": 4,
-    "chillSentence": "The box contained a strange and completely unknown metal object.",
-    "sharpSentence": "The archaeological site yielded several artifacts originating from a previously unknown civilization.",
-    "l2Rephrase": "not known or familiar",
-    "synonymDistractors": [
-      "fully recognized",
-      "widely popular"
+    "word": "unknown",
+    "difficulty": 4,
+    "sentences": [
+      "The cause of the fire is unknown.",
+      "His name is unknown.",
+      "The writer is still unknown."
     ],
-    "l1Hebrew": "לֹא יָדוּעַ"
+    "plainMeaning": "not known by anyone",
+    "everyday": "not known",
+    "everydays": [
+      "not known",
+      "not known",
+      "not known"
+    ],
+    "trueMeaningPair": {
+      "correct": "The cause of the fire is not known.",
+      "flippedLogic": "The cause of the fire is clear."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The cause of the fire is not known.",
+        "flippedLogic": "The cause of the fire is clear."
+      },
+      {
+        "correct": "His name is not known.",
+        "flippedLogic": "His name is famous."
+      },
+      {
+        "correct": "The writer is still not known.",
+        "flippedLogic": "The writer is still famous."
+      }
+    ],
+    "decoys": [
+      "famous",
+      "clear"
+    ],
+    "hebrew": "לא ידוע"
   },
   {
     "lemma": "framework",
@@ -12240,16 +12267,43 @@
     "l1Hebrew": "אִינְפְלַצְיָה (הַתְיָקְרוּת)"
   },
   {
-    "lemma": "historic",
-    "level": 4,
-    "chillSentence": "We visited a historic castle built hundreds of years ago.",
-    "sharpSentence": "Archaeologists uncovered historic artifacts buried beneath the ancient roman settlement layers.",
-    "l2Rephrase": "Famous or important in history.",
-    "synonymDistractors": [
-      "brand new invention",
-      "futuristic concept"
+    "word": "historic",
+    "difficulty": 4,
+    "sentences": [
+      "The old bridge is historic.",
+      "That day was historic.",
+      "The town center is historic."
     ],
-    "l1Hebrew": "הִיסְטוֹרִי"
+    "plainMeaning": "important in the history of a place or people",
+    "everyday": "important in history",
+    "everydays": [
+      "important in history",
+      "important in history",
+      "important in history"
+    ],
+    "trueMeaningPair": {
+      "correct": "The old bridge is important in history.",
+      "flippedLogic": "The old bridge is modern."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The old bridge is important in history.",
+        "flippedLogic": "The old bridge is modern."
+      },
+      {
+        "correct": "That day was important in history.",
+        "flippedLogic": "That day was ordinary."
+      },
+      {
+        "correct": "The town center is important in history.",
+        "flippedLogic": "The town center is modern."
+      }
+    ],
+    "decoys": [
+      "modern",
+      "ordinary"
+    ],
+    "hebrew": "היסטורי"
   },
   {
     "word": "injure",
@@ -13035,16 +13089,43 @@
     "l1Hebrew": "בְּגָדִים"
   },
   {
-    "lemma": "evolve",
-    "level": 4,
-    "chillSentence": "Small family businesses must evolve to survive in modern markets.",
-    "sharpSentence": "Software architectures must evolve continuously to address emerging cybersecurity vulnerabilities.",
-    "l2Rephrase": "To develop gradually over time.",
-    "synonymDistractors": [
-      "remain frozen",
-      "suddenly vanish"
+    "word": "evolve",
+    "difficulty": 4,
+    "sentences": [
+      "Animals evolve over millions of years.",
+      "The language will evolve.",
+      "Her ideas began to evolve."
     ],
-    "l1Hebrew": "הִתְפַּתֵּחַ"
+    "plainMeaning": "to change slowly over a long time",
+    "everyday": "change slowly over time",
+    "everydays": [
+      "change little by little",
+      "change slowly over time",
+      "change slowly over time"
+    ],
+    "trueMeaningPair": {
+      "correct": "Animals change little by little over millions of years.",
+      "flippedLogic": "Animals freeze over millions of years."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Animals change little by little over millions of years.",
+        "flippedLogic": "Animals freeze over millions of years."
+      },
+      {
+        "correct": "The language will change slowly over time.",
+        "flippedLogic": "The language will vanish."
+      },
+      {
+        "correct": "Her ideas began to change slowly over time.",
+        "flippedLogic": "Her ideas began to vanish."
+      }
+    ],
+    "decoys": [
+      "freeze",
+      "vanish"
+    ],
+    "hebrew": "להתפתח"
   },
   {
     "lemma": "sake",
@@ -13098,16 +13179,43 @@
     "hebrew": "מדף"
   },
   {
-    "lemma": "boost",
-    "level": 4,
-    "chillSentence": "Morning exercise gives my daily energy a really nice boost.",
-    "sharpSentence": "Implementing renewable energy subsidies can significantly boost regional economic development.",
-    "l2Rephrase": "to increase or improve something",
-    "synonymDistractors": [
-      "slow down",
-      "gently lower"
+    "word": "boost",
+    "difficulty": 4,
+    "sentences": [
+      "Sleep can boost your energy.",
+      "This will boost sales.",
+      "Good news can boost your mood."
     ],
-    "l1Hebrew": "דחיפה, הגברה"
+    "plainMeaning": "to make something bigger or stronger",
+    "everyday": "make bigger or stronger",
+    "everydays": [
+      "raise",
+      "raise",
+      "raise"
+    ],
+    "trueMeaningPair": {
+      "correct": "Sleep can raise your energy.",
+      "flippedLogic": "Sleep can lower your energy."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Sleep can raise your energy.",
+        "flippedLogic": "Sleep can lower your energy."
+      },
+      {
+        "correct": "This will raise sales.",
+        "flippedLogic": "This will lower sales."
+      },
+      {
+        "correct": "Good news can raise your mood.",
+        "flippedLogic": "Good news can lower your mood."
+      }
+    ],
+    "decoys": [
+      "lower",
+      "stop"
+    ],
+    "hebrew": "להגביר"
   },
   {
     "word": "tail",
@@ -13297,16 +13405,43 @@
     "hebrew": "סיפור"
   },
   {
-    "lemma": "democratic",
-    "level": 4,
-    "chillSentence": "The club held a democratic vote to choose the new leader.",
-    "sharpSentence": "Modern political science examines how democratic institutions ensure citizen participation and representation.",
-    "l2Rephrase": "based on equal voting rights",
-    "synonymDistractors": [
-      "monarchical",
-      "autocratic"
+    "word": "democratic",
+    "difficulty": 4,
+    "sentences": [
+      "The country is democratic.",
+      "Our school council is democratic.",
+      "The new government is democratic."
     ],
-    "l1Hebrew": "דמוקרטי"
+    "plainMeaning": "ruled by the votes of the people",
+    "everyday": "ruled by the people's votes",
+    "everydays": [
+      "ruled by the people's votes",
+      "ruled by votes",
+      "ruled by the people's votes"
+    ],
+    "trueMeaningPair": {
+      "correct": "The country is ruled by the people's votes.",
+      "flippedLogic": "The country is royal."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The country is ruled by the people's votes.",
+        "flippedLogic": "The country is royal."
+      },
+      {
+        "correct": "Our school council is ruled by votes.",
+        "flippedLogic": "Our school council is strict."
+      },
+      {
+        "correct": "The new government is ruled by the people's votes.",
+        "flippedLogic": "The new government is royal."
+      }
+    ],
+    "decoys": [
+      "royal",
+      "strict"
+    ],
+    "hebrew": "דמוקרטי"
   },
   {
     "lemma": "maintenance",
@@ -15147,16 +15282,43 @@
     "l1Hebrew": "מוטיבציה"
   },
   {
-    "lemma": "romantic",
-    "level": 4,
-    "chillSentence": "They had a romantic dinner by the quiet lake.",
-    "sharpSentence": "Nineteenth-century poets often embraced romantic ideals that prioritized intense emotion over rigid classical structure.",
-    "l2Rephrase": "relating to love and affection",
-    "synonymDistractors": [
-      "strictly mathematical",
-      "coldly pragmatic"
+    "word": "romantic",
+    "difficulty": 4,
+    "sentences": [
+      "The dinner was very romantic.",
+      "The movie is romantic.",
+      "The evening felt romantic."
     ],
-    "l1Hebrew": "רומנטי"
+    "plainMeaning": "full of love and strong feelings",
+    "everyday": "full of love",
+    "everydays": [
+      "full of love",
+      "full of love",
+      "full of love"
+    ],
+    "trueMeaningPair": {
+      "correct": "The dinner was very full of love.",
+      "flippedLogic": "The dinner was very boring."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The dinner was very full of love.",
+        "flippedLogic": "The dinner was very boring."
+      },
+      {
+        "correct": "The movie is full of love.",
+        "flippedLogic": "The movie is boring."
+      },
+      {
+        "correct": "The evening felt full of love.",
+        "flippedLogic": "The evening felt boring."
+      }
+    ],
+    "decoys": [
+      "boring",
+      "angry"
+    ],
+    "hebrew": "רומנטי"
   },
   {
     "word": "firmly",
@@ -15471,16 +15633,43 @@
     "l1Hebrew": "קטלוג"
   },
   {
-    "lemma": "continuous",
-    "level": 4,
-    "chillSentence": "The loud noise outside was a continuous distraction all afternoon.",
-    "sharpSentence": "The sensor provides continuous monitoring of atmospheric pressure and temperature levels.",
-    "l2Rephrase": "happening without any pause or break",
-    "synonymDistractors": [
-      "stopping occasionally",
-      "starting once"
+    "word": "continuous",
+    "difficulty": 4,
+    "sentences": [
+      "The noise was continuous.",
+      "The rain was continuous all night.",
+      "The line of cars looked continuous."
     ],
-    "l1Hebrew": "רציף"
+    "plainMeaning": "going on without any break",
+    "everyday": "never stopping",
+    "everydays": [
+      "never stopping",
+      "never stopping",
+      "endless"
+    ],
+    "trueMeaningPair": {
+      "correct": "The noise was never stopping.",
+      "flippedLogic": "The noise was brief."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The noise was never stopping.",
+        "flippedLogic": "The noise was brief."
+      },
+      {
+        "correct": "The rain was never stopping all night.",
+        "flippedLogic": "The rain was brief all night."
+      },
+      {
+        "correct": "The line of cars looked endless.",
+        "flippedLogic": "The line of cars looked broken."
+      }
+    ],
+    "decoys": [
+      "brief",
+      "broken"
+    ],
+    "hebrew": "רצוף"
   },
   {
     "word": "golden",
@@ -17802,16 +17991,43 @@
     "l1Hebrew": "תפקודי"
   },
   {
-    "lemma": "voluntary",
-    "level": 4,
-    "chillSentence": "Many people joined the voluntary cleanup group at the beach.",
-    "sharpSentence": "The clinical trial relies entirely on voluntary participant enrollment without financial compensation.",
-    "l2Rephrase": "done by choice without being forced",
-    "synonymDistractors": [
-      "legally mandated",
-      "randomly selected"
+    "word": "voluntary",
+    "difficulty": 4,
+    "sentences": [
+      "The class is voluntary.",
+      "Joining the club is voluntary.",
+      "The extra work is voluntary."
     ],
-    "l1Hebrew": "התנדבותי"
+    "plainMeaning": "done by choice, not because someone forces you",
+    "everyday": "done by choice, not forced",
+    "everydays": [
+      "done by choice",
+      "done by choice",
+      "done by choice"
+    ],
+    "trueMeaningPair": {
+      "correct": "The class is done by choice.",
+      "flippedLogic": "The class is compulsory."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The class is done by choice.",
+        "flippedLogic": "The class is compulsory."
+      },
+      {
+        "correct": "Joining the club is done by choice.",
+        "flippedLogic": "Joining the club is compulsory."
+      },
+      {
+        "correct": "The extra work is done by choice.",
+        "flippedLogic": "The extra work is compulsory."
+      }
+    ],
+    "decoys": [
+      "compulsory",
+      "paid"
+    ],
+    "hebrew": "מרצון"
   },
   {
     "word": "pale",
@@ -17904,16 +18120,43 @@
     "hebrew": "ספורטאי"
   },
   {
-    "lemma": "organic",
-    "level": 4,
-    "chillSentence": "We buy fresh organic vegetables from the local farmers market.",
-    "sharpSentence": "Organic chemistry focuses on the covalent bonding and complex reactions of carbon-based molecules.",
-    "l2Rephrase": "Natural food or carbon-based science.",
-    "synonymDistractors": [
-      "Manufactured plastic",
-      "Digital computer"
+    "word": "organic",
+    "difficulty": 4,
+    "sentences": [
+      "These apples are organic.",
+      "The milk is organic.",
+      "Is the cotton organic?"
     ],
-    "l1Hebrew": "אורגני"
+    "plainMeaning": "grown without chemicals",
+    "everyday": "grown without chemicals",
+    "everydays": [
+      "grown without chemicals",
+      "from farms without chemicals",
+      "grown without chemicals"
+    ],
+    "trueMeaningPair": {
+      "correct": "These apples are grown without chemicals.",
+      "flippedLogic": "These apples are artificial."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "These apples are grown without chemicals.",
+        "flippedLogic": "These apples are artificial."
+      },
+      {
+        "correct": "The milk is from farms without chemicals.",
+        "flippedLogic": "The milk is artificial."
+      },
+      {
+        "correct": "Is the cotton grown without chemicals?",
+        "flippedLogic": "Is the cotton artificial?"
+      }
+    ],
+    "decoys": [
+      "frozen",
+      "artificial"
+    ],
+    "hebrew": "אורגני"
   },
   {
     "word": "tongue",
@@ -18219,16 +18462,43 @@
     "l1Hebrew": "השערה"
   },
   {
-    "lemma": "royal",
-    "level": 4,
-    "chillSentence": "Many tourists visit the old castle to see where the royal family lived.",
-    "sharpSentence": "Historical archives document the complex diplomatic protocols maintained by the royal court during the seventeenth century.",
-    "l2Rephrase": "relating to a king or queen",
-    "synonymDistractors": [
-      "common",
-      "military"
+    "word": "royal",
+    "difficulty": 4,
+    "sentences": [
+      "The palace is royal.",
+      "The wedding was royal.",
+      "The family is royal."
     ],
-    "l1Hebrew": "מלכותי"
+    "plainMeaning": "connected with a king or queen",
+    "everyday": "of a king or queen",
+    "everydays": [
+      "of a king or queen",
+      "of a king or queen",
+      "of a king or queen"
+    ],
+    "trueMeaningPair": {
+      "correct": "The palace is of a king or queen.",
+      "flippedLogic": "The palace is common."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The palace is of a king or queen.",
+        "flippedLogic": "The palace is common."
+      },
+      {
+        "correct": "The wedding was of a king or queen.",
+        "flippedLogic": "The wedding was common."
+      },
+      {
+        "correct": "The family is of a king or queen.",
+        "flippedLogic": "The family is poor."
+      }
+    ],
+    "decoys": [
+      "common",
+      "poor"
+    ],
+    "hebrew": "מלכותי"
   },
   {
     "lemma": "theoretical",
