@@ -6,7 +6,7 @@ import {
   useTransform,
   type PanInfo,
 } from 'framer-motion';
-import { ArrowRight, BookOpen, Check, Sparkles, Upload, Volume2, X } from 'lucide-react';
+import { ArrowRight, BookOpen, Check, Upload, Volume2, X } from 'lucide-react';
 import {
   CALIBRATION_STEP_COUNT,
   getCefrBand,
@@ -226,35 +226,21 @@ export function OnboardingView({ onComplete, onRestore }: OnboardingViewProps) {
             className="editorial-surface rounded-2xl p-6 sm:p-8"
           >
             <h1 className="font-editorial text-2xl font-medium tracking-tight text-[var(--text-primary)] sm:text-3xl">
-              Pick your starting pace
+              Find your level
             </h1>
 
             <div className="mt-5 space-y-2.5">
               <button
                 type="button"
-                onClick={() => handleVibePick('chill')}
-                className="editorial-inset flex w-full items-center justify-between rounded-xl p-4 text-left transition hover:border-[var(--accent-border)] active:scale-[0.98]"
-              >
-                <div className="flex items-center gap-3">
-                  <Sparkles className="h-4 w-4 shrink-0 text-[var(--accent)]" />
-                  <div>
-                    <div className="text-sm font-medium text-[var(--text-primary)]">Chill</div>
-                    <div className="text-xs text-[var(--text-muted)]">Everyday fluency</div>
-                  </div>
-                </div>
-                <ArrowRight className="h-4 w-4 shrink-0 text-[var(--text-muted)]" />
-              </button>
-
-              <button
-                type="button"
                 onClick={() => handleVibePick('sharp')}
+                data-testid="onboarding-start"
                 className="editorial-inset flex w-full items-center justify-between rounded-xl p-4 text-left transition hover:border-[var(--accent-border)] active:scale-[0.98]"
               >
                 <div className="flex items-center gap-3">
                   <BookOpen className="h-4 w-4 shrink-0 text-[var(--accent)]" />
                   <div>
-                    <div className="text-sm font-medium text-[var(--text-primary)]">Sharp</div>
-                    <div className="text-xs text-[var(--text-muted)]">Academic &amp; tech</div>
+                    <div className="text-sm font-medium text-[var(--text-primary)]">Start</div>
+                    <div className="text-xs text-[var(--text-muted)]">A quick check sets your level</div>
                   </div>
                 </div>
                 <ArrowRight className="h-4 w-4 shrink-0 text-[var(--text-muted)]" />
@@ -268,7 +254,7 @@ export function OnboardingView({ onComplete, onRestore }: OnboardingViewProps) {
                 <div className="flex items-center gap-3">
                   <Upload className="h-4 w-4 shrink-0 text-[var(--text-muted)]" />
                   <div>
-                    <div className="text-sm font-medium text-[var(--text-primary)]">My Material</div>
+                    <div className="text-sm font-medium text-[var(--text-primary)]">Add my own text</div>
                     <div className="text-xs text-[var(--text-muted)]">Upload PDF or text</div>
                   </div>
                 </div>

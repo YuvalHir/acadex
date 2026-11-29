@@ -287,7 +287,7 @@ const SEEDS: WordSeed[] = [
     tm: ['The first test failed, but the tests that came after it worked.', 'The first test worked, but the tests that came after it failed.'],
   },
   {
-    word: 'hence', level: 6, pos: 'conn', everyday: 'that is why', tag: 'Connectors · Cause',
+    word: 'hence', level: 6, pos: 'conn', everyday: 'which explains', tag: 'Connectors · Cause',
     meaning: 'shows that the next thing is a result of what was just said',
     he: 'מכאן / לכן',
     s: [
