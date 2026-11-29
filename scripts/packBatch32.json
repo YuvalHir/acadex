@@ -1,0 +1,376 @@
+[
+ {
+  "word": "wing",
+  "sentences": [
+   "The bird hurt its wing.",
+   "A wing of the plane was damaged.",
+   "The wing flapped in the wind."
+  ],
+  "plainMeaning": "the part of a bird or plane that it uses to fly",
+  "everyday": "flying limb",
+  "everydays": [
+   "flying limb",
+   "flying limb",
+   "flying limb"
+  ],
+  "hebrew": "כנף",
+  "decoys": [
+   "leg",
+   "tail"
+  ],
+  "pairs": [
+   [
+    "The bird hurt its wing.",
+    "The bird hurt its leg."
+   ],
+   [
+    "A wing of the plane was damaged.",
+    "A tail of the plane was damaged."
+   ],
+   [
+    "The wing flapped in the wind.",
+    "The tail flapped in the wind."
+   ]
+  ]
+ },
+ {
+  "word": "gate",
+  "sentences": [
+   "He opened the gate and walked in.",
+   "The gate was locked.",
+   "A gate stands at the end of the lane."
+  ],
+  "plainMeaning": "a door in a fence or wall outside",
+  "everyday": "entrance barrier",
+  "everydays": [
+   "entrance barrier",
+   "entrance barrier",
+   "entrance barrier"
+  ],
+  "hebrew": "שער",
+  "decoys": [
+   "window",
+   "roof"
+  ],
+  "pairs": [
+   [
+    "He opened the gate and walked in.",
+    "He opened the window and walked in."
+   ],
+   [
+    "The gate was locked.",
+    "The window was locked."
+   ],
+   [
+    "A gate stands at the end of the lane.",
+    "A roof stands at the end of the lane."
+   ]
+  ]
+ },
+ {
+  "word": "cable",
+  "sentences": [
+   "A cable connects the two buildings.",
+   "The cable was cut by accident.",
+   "He plugged in the cable."
+  ],
+  "plainMeaning": "a thick strong wire that carries electricity or signals",
+  "everyday": "thick wire",
+  "everydays": [
+   "thick wire",
+   "thick wire",
+   "thick wire"
+  ],
+  "hebrew": "כבל",
+  "decoys": [
+   "string",
+   "thread"
+  ],
+  "pairs": [
+   [
+    "A cable connects the two buildings.",
+    "A string connects the two buildings."
+   ],
+   [
+    "The cable was cut by accident.",
+    "The string was cut by accident."
+   ],
+   [
+    "He plugged in the cable.",
+    "He plugged in the string."
+   ]
+  ]
+ },
+ {
+  "word": "tank",
+  "sentences": [
+   "The tank holds fifty litres of water.",
+   "A tank leaked on the roof.",
+   "He filled the tank with petrol."
+  ],
+  "plainMeaning": "a large container for liquid or gas",
+  "everyday": "large container",
+  "everydays": [
+   "large container",
+   "large container",
+   "large container"
+  ],
+  "hebrew": "מיכל",
+  "decoys": [
+   "cup",
+   "spoon"
+  ],
+  "pairs": [
+   [
+    "The tank holds fifty litres of water.",
+    "The cup holds fifty litres of water."
+   ],
+   [
+    "A tank leaked on the roof.",
+    "A cup leaked on the roof."
+   ],
+   [
+    "He filled the tank with petrol.",
+    "He filled the cup with petrol."
+   ]
+  ]
+ },
+ {
+  "word": "button",
+  "sentences": [
+   "A button fell off her coat.",
+   "He pushed the button.",
+   "The button was loose."
+  ],
+  "plainMeaning": "a small round object used to fasten clothes",
+  "everyday": "small fastener",
+  "everydays": [
+   "small fastener",
+   "small fastener",
+   "small fastener"
+  ],
+  "hebrew": "כפתור",
+  "decoys": [
+   "zip",
+   "belt"
+  ],
+  "pairs": [
+   [
+    "A button fell off her coat.",
+    "A zip fell off her coat."
+   ],
+   [
+    "He pushed the button.",
+    "He pushed the zip."
+   ],
+   [
+    "The button was loose.",
+    "The belt was loose."
+   ]
+  ]
+ },
+ {
+  "word": "hero",
+  "sentences": [
+   "The firefighter became a hero.",
+   "Every child needs a hero.",
+   "The hero saved the village."
+  ],
+  "plainMeaning": "a person admired for brave or great acts",
+  "everyday": "brave person",
+  "everydays": [
+   "brave person",
+   "brave person",
+   "brave person"
+  ],
+  "hebrew": "גיבור",
+  "decoys": [
+   "coward",
+   "villain"
+  ],
+  "pairs": [
+   [
+    "The firefighter became a hero.",
+    "The firefighter became a coward."
+   ],
+   [
+    "Every child needs a hero.",
+    "Every child needs a villain."
+   ],
+   [
+    "The hero saved the village.",
+    "The villain saved the village."
+   ]
+  ]
+ },
+ {
+  "word": "crew",
+  "sentences": [
+   "The crew prepared for take-off.",
+   "The crew was tired after the storm.",
+   "The film crew arrived early."
+  ],
+  "plainMeaning": "a group of people who work together on a ship or plane",
+  "everyday": "team of workers",
+  "everydays": [
+   "team of workers",
+   "team of workers",
+   "team of workers"
+  ],
+  "hebrew": "צוות",
+  "decoys": [
+   "audience",
+   "passenger"
+  ],
+  "pairs": [
+   [
+    "The crew prepared for take-off.",
+    "The audience prepared for take-off."
+   ],
+   [
+    "The team of workers was tired after the storm.",
+    "The audience was tired after the storm."
+   ],
+   [
+    "The film crew arrived early.",
+    "The film audience arrived early."
+   ]
+  ]
+ },
+ {
+  "word": "alcohol",
+  "sentences": [
+   "He does not drink alcohol.",
+   "Alcohol is banned at the school.",
+   "They sell alcohol in the shop."
+  ],
+  "plainMeaning": "a drink such as wine or beer that can make people drunk",
+  "everyday": "strong drink",
+  "everydays": [
+   "strong drink",
+   "Strong drink",
+   "strong drink"
+  ],
+  "hebrew": "אלכוהול",
+  "decoys": [
+   "water",
+   "milk"
+  ],
+  "pairs": [
+   [
+    "He does not drink alcohol.",
+    "He does not drink milk."
+   ],
+   [
+    "Alcohol is banned at the school.",
+    "Milk is banned at the school."
+   ],
+   [
+    "They sell alcohol in the shop.",
+    "They sell milk in the shop."
+   ]
+  ]
+ },
+ {
+  "word": "vegetable",
+  "sentences": [
+   "She cooked a vegetable for dinner.",
+   "Each vegetable was washed twice.",
+   "The vegetable was fresh."
+  ],
+  "plainMeaning": "a plant or part of a plant eaten as food",
+  "everyday": "plant food",
+  "everydays": [
+   "plant food",
+   "plant food",
+   "plant food"
+  ],
+  "hebrew": "ירק",
+  "decoys": [
+   "meat",
+   "fruit"
+  ],
+  "pairs": [
+   [
+    "She cooked a vegetable for dinner.",
+    "She cooked a meat for dinner."
+   ],
+   [
+    "Each vegetable was washed twice.",
+    "Each meat was washed twice."
+   ],
+   [
+    "The vegetable was fresh.",
+    "The meat was fresh."
+   ]
+  ]
+ },
+ {
+  "word": "furniture",
+  "sentences": [
+   "They bought new furniture for the flat.",
+   "He cannot afford any furniture.",
+   "She sells old furniture."
+  ],
+  "plainMeaning": "things such as tables, chairs and beds in a room",
+  "everyday": "tables and chairs",
+  "everydays": [
+   "tables and chairs",
+   "tables and chairs",
+   "tables and chairs"
+  ],
+  "hebrew": "רהיטים",
+  "decoys": [
+   "clothes",
+   "tools"
+  ],
+  "pairs": [
+   [
+    "They bought new furniture for the flat.",
+    "They bought new clothes for the flat."
+   ],
+   [
+    "He cannot afford any tables and chairs.",
+    "He cannot afford any clothes."
+   ],
+   [
+    "She sells old furniture.",
+    "She sells old clothes."
+   ]
+  ]
+ },
+ {
+  "word": "cousin",
+  "sentences": [
+   "My cousin lives in Haifa.",
+   "I visited my cousin last week.",
+   "Her cousin came to the wedding."
+  ],
+  "plainMeaning": "a child of your aunt or uncle",
+  "everyday": "aunt's child",
+  "everydays": [
+   "aunt's child",
+   "aunt's child",
+   "aunt's child"
+  ],
+  "hebrew": "בן דוד",
+  "decoys": [
+   "niece",
+   "grandfather"
+  ],
+  "pairs": [
+   [
+    "My cousin lives in Haifa.",
+    "My grandfather lives in Haifa."
+   ],
+   [
+    "I visited my cousin last week.",
+    "I visited my grandfather last week."
+   ],
+   [
+    "Her cousin came to the wedding.",
+    "Her grandfather came to the wedding."
+   ]
+  ]
+ }
+]

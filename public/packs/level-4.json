@@ -473,16 +473,43 @@
     "l1Hebrew": "פנסיה"
   },
   {
-    "lemma": "wing",
-    "level": 4,
-    "chillSentence": "A small bird broke its wing during the heavy storm.",
-    "sharpSentence": "The aerodynamic design of the swept-back wing reduces drag at supersonic cruising speeds.",
-    "l2Rephrase": "A limb used for flying by birds.",
-    "synonymDistractors": [
-      "ground wheel",
-      "metal engine"
+    "word": "wing",
+    "difficulty": 4,
+    "sentences": [
+      "The bird hurt its wing.",
+      "A wing of the plane was damaged.",
+      "The wing flapped in the wind."
     ],
-    "l1Hebrew": "כנף"
+    "plainMeaning": "the part of a bird or plane that it uses to fly",
+    "everyday": "flying limb",
+    "everydays": [
+      "flying limb",
+      "flying limb",
+      "flying limb"
+    ],
+    "trueMeaningPair": {
+      "correct": "The bird hurt its wing.",
+      "flippedLogic": "The bird hurt its leg."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The bird hurt its wing.",
+        "flippedLogic": "The bird hurt its leg."
+      },
+      {
+        "correct": "A wing of the plane was damaged.",
+        "flippedLogic": "A tail of the plane was damaged."
+      },
+      {
+        "correct": "The wing flapped in the wind.",
+        "flippedLogic": "The tail flapped in the wind."
+      }
+    ],
+    "decoys": [
+      "leg",
+      "tail"
+    ],
+    "hebrew": "כנף"
   },
   {
     "lemma": "acquisition",
@@ -1427,17 +1454,43 @@
     "hebrew": "עכשווי"
   },
   {
-    "lemma": "gate",
-    "level": 4,
-    "current_level": 4,
-    "chillSentence": "Please remember to close the wooden garden gate behind you.",
-    "sharpSentence": "The microscopic logic gate performs basic binary operations within the microchip processor.",
-    "l2Rephrase": "A movable barrier or entry point.",
-    "synonymDistractors": [
-      "high fence",
-      "stone wall"
+    "word": "gate",
+    "difficulty": 4,
+    "sentences": [
+      "He opened the gate and walked in.",
+      "The gate was locked.",
+      "A gate stands at the end of the lane."
     ],
-    "l1Hebrew": "שער"
+    "plainMeaning": "a door in a fence or wall outside",
+    "everyday": "entrance barrier",
+    "everydays": [
+      "entrance barrier",
+      "entrance barrier",
+      "entrance barrier"
+    ],
+    "trueMeaningPair": {
+      "correct": "He opened the gate and walked in.",
+      "flippedLogic": "He opened the window and walked in."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He opened the gate and walked in.",
+        "flippedLogic": "He opened the window and walked in."
+      },
+      {
+        "correct": "The gate was locked.",
+        "flippedLogic": "The window was locked."
+      },
+      {
+        "correct": "A gate stands at the end of the lane.",
+        "flippedLogic": "A roof stands at the end of the lane."
+      }
+    ],
+    "decoys": [
+      "window",
+      "roof"
+    ],
+    "hebrew": "שער"
   },
   {
     "lemma": "ease",
@@ -1742,16 +1795,43 @@
     "l1Hebrew": "מתח"
   },
   {
-    "lemma": "cable",
-    "level": 4,
-    "chillSentence": "I need to plug my phone charging cable into the wall.",
-    "sharpSentence": "Submarine fiber optic cables transmit most of the global internet traffic.",
-    "l2Rephrase": "A thick wire used for power.",
-    "synonymDistractors": [
-      "wooden board",
-      "plastic bottle"
+    "word": "cable",
+    "difficulty": 4,
+    "sentences": [
+      "A cable connects the two buildings.",
+      "The cable was cut by accident.",
+      "He plugged in the cable."
     ],
-    "l1Hebrew": "כבל"
+    "plainMeaning": "a thick strong wire that carries electricity or signals",
+    "everyday": "thick wire",
+    "everydays": [
+      "thick wire",
+      "thick wire",
+      "thick wire"
+    ],
+    "trueMeaningPair": {
+      "correct": "A cable connects the two buildings.",
+      "flippedLogic": "A string connects the two buildings."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A cable connects the two buildings.",
+        "flippedLogic": "A string connects the two buildings."
+      },
+      {
+        "correct": "The cable was cut by accident.",
+        "flippedLogic": "The string was cut by accident."
+      },
+      {
+        "correct": "He plugged in the cable.",
+        "flippedLogic": "He plugged in the string."
+      }
+    ],
+    "decoys": [
+      "string",
+      "thread"
+    ],
+    "hebrew": "כבל"
   },
   {
     "word": "sensitive",
@@ -2269,16 +2349,43 @@
     "l1Hebrew": "לפיכך"
   },
   {
-    "lemma": "crew",
-    "level": 4,
-    "chillSentence": "The film crew set up their cameras on the beach.",
-    "sharpSentence": "The research vessel maintained a specialized crew to manage the deep-sea submersible equipment.",
-    "l2Rephrase": "a group working together",
-    "synonymDistractors": [
-      "audience",
-      "passengers"
+    "word": "crew",
+    "difficulty": 4,
+    "sentences": [
+      "The crew prepared for take-off.",
+      "The crew was tired after the storm.",
+      "The film crew arrived early."
     ],
-    "l1Hebrew": "צוות"
+    "plainMeaning": "a group of people who work together on a ship or plane",
+    "everyday": "team of workers",
+    "everydays": [
+      "team of workers",
+      "team of workers",
+      "team of workers"
+    ],
+    "trueMeaningPair": {
+      "correct": "The crew prepared for take-off.",
+      "flippedLogic": "The audience prepared for take-off."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The crew prepared for take-off.",
+        "flippedLogic": "The audience prepared for take-off."
+      },
+      {
+        "correct": "The team of workers was tired after the storm.",
+        "flippedLogic": "The audience was tired after the storm."
+      },
+      {
+        "correct": "The film crew arrived early.",
+        "flippedLogic": "The film audience arrived early."
+      }
+    ],
+    "decoys": [
+      "audience",
+      "passenger"
+    ],
+    "hebrew": "צוות"
   },
   {
     "lemma": "phenomenon",
@@ -2599,16 +2706,43 @@
     "l1Hebrew": "יותר (במשפט שלילי)"
   },
   {
-    "lemma": "hero",
-    "level": 4,
-    "chillSentence": "The brave firefighter became a local hero after the rescue.",
-    "sharpSentence": "The protagonist acts as the central hero within classical narrative structures.",
-    "l2Rephrase": "An admired brave person",
-    "synonymDistractors": [
-      "Silent victim",
-      "Common bystander"
+    "word": "hero",
+    "difficulty": 4,
+    "sentences": [
+      "The firefighter became a hero.",
+      "Every child needs a hero.",
+      "The hero saved the village."
     ],
-    "l1Hebrew": "גיבור"
+    "plainMeaning": "a person admired for brave or great acts",
+    "everyday": "brave person",
+    "everydays": [
+      "brave person",
+      "brave person",
+      "brave person"
+    ],
+    "trueMeaningPair": {
+      "correct": "The firefighter became a hero.",
+      "flippedLogic": "The firefighter became a coward."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The firefighter became a hero.",
+        "flippedLogic": "The firefighter became a coward."
+      },
+      {
+        "correct": "Every child needs a hero.",
+        "flippedLogic": "Every child needs a villain."
+      },
+      {
+        "correct": "The hero saved the village.",
+        "flippedLogic": "The villain saved the village."
+      }
+    ],
+    "decoys": [
+      "coward",
+      "villain"
+    ],
+    "hebrew": "גיבור"
   },
   {
     "word": "supporter",
@@ -3989,16 +4123,43 @@
     "l1Hebrew": "הפרעה / אי-סדר"
   },
   {
-    "lemma": "furniture",
-    "level": 4,
-    "chillSentence": "They bought new wooden furniture for their living room today.",
-    "sharpSentence": "Ergonomic furniture design minimizes musculoskeletal stress during prolonged periods of office work.",
-    "l2Rephrase": "movable items inside a home",
-    "synonymDistractors": [
-      "farm machinery",
-      "factory structure"
+    "word": "furniture",
+    "difficulty": 4,
+    "sentences": [
+      "They bought new furniture for the flat.",
+      "He cannot afford any furniture.",
+      "She sells old furniture."
     ],
-    "l1Hebrew": "ריהוט"
+    "plainMeaning": "things such as tables, chairs and beds in a room",
+    "everyday": "tables and chairs",
+    "everydays": [
+      "tables and chairs",
+      "tables and chairs",
+      "tables and chairs"
+    ],
+    "trueMeaningPair": {
+      "correct": "They bought new furniture for the flat.",
+      "flippedLogic": "They bought new clothes for the flat."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They bought new furniture for the flat.",
+        "flippedLogic": "They bought new clothes for the flat."
+      },
+      {
+        "correct": "He cannot afford any tables and chairs.",
+        "flippedLogic": "He cannot afford any clothes."
+      },
+      {
+        "correct": "She sells old furniture.",
+        "flippedLogic": "She sells old clothes."
+      }
+    ],
+    "decoys": [
+      "clothes",
+      "tools"
+    ],
+    "hebrew": "רהיטים"
   },
   {
     "lemma": "symbol",
@@ -4510,17 +4671,43 @@
     "hebrew": "בהדרגה"
   },
   {
-    "lemma": "tank",
-    "level": 4,
-    "allowed_level": 4,
-    "chillSentence": "We need to fill up the car tank before driving.",
-    "sharpSentence": "Marine biologists monitor the oxygen levels inside the large aquarium tank every hour.",
-    "l2Rephrase": "A large container for liquid.",
-    "synonymDistractors": [
-      "small spoon",
-      "paper bag"
+    "word": "tank",
+    "difficulty": 4,
+    "sentences": [
+      "The tank holds fifty litres of water.",
+      "A tank leaked on the roof.",
+      "He filled the tank with petrol."
     ],
-    "l1Hebrew": "מיכל"
+    "plainMeaning": "a large container for liquid or gas",
+    "everyday": "large container",
+    "everydays": [
+      "large container",
+      "large container",
+      "large container"
+    ],
+    "trueMeaningPair": {
+      "correct": "The tank holds fifty litres of water.",
+      "flippedLogic": "The cup holds fifty litres of water."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The tank holds fifty litres of water.",
+        "flippedLogic": "The cup holds fifty litres of water."
+      },
+      {
+        "correct": "A tank leaked on the roof.",
+        "flippedLogic": "A cup leaked on the roof."
+      },
+      {
+        "correct": "He filled the tank with petrol.",
+        "flippedLogic": "He filled the cup with petrol."
+      }
+    ],
+    "decoys": [
+      "cup",
+      "spoon"
+    ],
+    "hebrew": "מיכל"
   },
   {
     "word": "evil",
@@ -5139,16 +5326,43 @@
     "l1Hebrew": "מתחרה"
   },
   {
-    "lemma": "alcohol",
-    "level": 4,
-    "chillSentence": "He decided to avoid drinking any alcohol during the party tonight.",
-    "sharpSentence": "Ethanol is a common type of alcohol widely used in industrial and medical applications.",
-    "l2Rephrase": "intoxicating liquid found in certain drinks",
-    "synonymDistractors": [
-      "sweet syrup",
-      "salty liquid"
+    "word": "alcohol",
+    "difficulty": 4,
+    "sentences": [
+      "He does not drink alcohol.",
+      "Alcohol is banned at the school.",
+      "They sell alcohol in the shop."
     ],
-    "l1Hebrew": "אלכוהול"
+    "plainMeaning": "a drink such as wine or beer that can make people drunk",
+    "everyday": "strong drink",
+    "everydays": [
+      "strong drink",
+      "Strong drink",
+      "strong drink"
+    ],
+    "trueMeaningPair": {
+      "correct": "He does not drink alcohol.",
+      "flippedLogic": "He does not drink milk."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He does not drink alcohol.",
+        "flippedLogic": "He does not drink milk."
+      },
+      {
+        "correct": "Alcohol is banned at the school.",
+        "flippedLogic": "Milk is banned at the school."
+      },
+      {
+        "correct": "They sell alcohol in the shop.",
+        "flippedLogic": "They sell milk in the shop."
+      }
+    ],
+    "decoys": [
+      "water",
+      "milk"
+    ],
+    "hebrew": "אלכוהול"
   },
   {
     "word": "festival",
@@ -5190,16 +5404,43 @@
     "hebrew": "פסטיבל"
   },
   {
-    "lemma": "vegetable",
-    "level": 4,
-    "chillSentence": "My mother always tells me to eat every vegetable on my plate.",
-    "sharpSentence": "Nutritional science emphasizes the importance of consuming a diverse array of fresh vegetable matter daily.",
-    "l2Rephrase": "plant eaten as food",
-    "synonymDistractors": [
-      "dairy product",
-      "animal protein"
+    "word": "vegetable",
+    "difficulty": 4,
+    "sentences": [
+      "She cooked a vegetable for dinner.",
+      "Each vegetable was washed twice.",
+      "The vegetable was fresh."
     ],
-    "l1Hebrew": "ירק"
+    "plainMeaning": "a plant or part of a plant eaten as food",
+    "everyday": "plant food",
+    "everydays": [
+      "plant food",
+      "plant food",
+      "plant food"
+    ],
+    "trueMeaningPair": {
+      "correct": "She cooked a vegetable for dinner.",
+      "flippedLogic": "She cooked a meat for dinner."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She cooked a vegetable for dinner.",
+        "flippedLogic": "She cooked a meat for dinner."
+      },
+      {
+        "correct": "Each vegetable was washed twice.",
+        "flippedLogic": "Each meat was washed twice."
+      },
+      {
+        "correct": "The vegetable was fresh.",
+        "flippedLogic": "The meat was fresh."
+      }
+    ],
+    "decoys": [
+      "meat",
+      "fruit"
+    ],
+    "hebrew": "ירק"
   },
   {
     "word": "van",
@@ -6896,16 +7137,43 @@
     "l1Hebrew": "סוחר"
   },
   {
-    "lemma": "button",
-    "level": 4,
-    "chillSentence": "She lost a button on her favorite winter coat.",
-    "sharpSentence": "Press the power button to initiate the system diagnostic sequence.",
-    "l2Rephrase": "small fastener or interface control",
-    "synonymDistractors": [
-      "zipper track",
-      "fabric patch"
+    "word": "button",
+    "difficulty": 4,
+    "sentences": [
+      "A button fell off her coat.",
+      "He pushed the button.",
+      "The button was loose."
     ],
-    "l1Hebrew": "כפתור"
+    "plainMeaning": "a small round object used to fasten clothes",
+    "everyday": "small fastener",
+    "everydays": [
+      "small fastener",
+      "small fastener",
+      "small fastener"
+    ],
+    "trueMeaningPair": {
+      "correct": "A button fell off her coat.",
+      "flippedLogic": "A zip fell off her coat."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A button fell off her coat.",
+        "flippedLogic": "A zip fell off her coat."
+      },
+      {
+        "correct": "He pushed the button.",
+        "flippedLogic": "He pushed the zip."
+      },
+      {
+        "correct": "The button was loose.",
+        "flippedLogic": "The belt was loose."
+      }
+    ],
+    "decoys": [
+      "zip",
+      "belt"
+    ],
+    "hebrew": "כפתור"
   },
   {
     "lemma": "burden",
@@ -8726,16 +8994,43 @@
     "hebrew": "היסטוריון"
   },
   {
-    "lemma": "cousin",
-    "level": 4,
-    "chillSentence": "My favorite cousin is visiting us from another country today.",
-    "sharpSentence": "Genetic analysis revealed the evolutionary divergence between the species and its common cousin.",
-    "l2Rephrase": "Child of an aunt or uncle.",
-    "synonymDistractors": [
-      "direct sibling",
-      "family neighbor"
+    "word": "cousin",
+    "difficulty": 4,
+    "sentences": [
+      "My cousin lives in Haifa.",
+      "I visited my cousin last week.",
+      "Her cousin came to the wedding."
     ],
-    "l1Hebrew": "בן דוד"
+    "plainMeaning": "a child of your aunt or uncle",
+    "everyday": "aunt's child",
+    "everydays": [
+      "aunt's child",
+      "aunt's child",
+      "aunt's child"
+    ],
+    "trueMeaningPair": {
+      "correct": "My cousin lives in Haifa.",
+      "flippedLogic": "My grandfather lives in Haifa."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "My cousin lives in Haifa.",
+        "flippedLogic": "My grandfather lives in Haifa."
+      },
+      {
+        "correct": "I visited my cousin last week.",
+        "flippedLogic": "I visited my grandfather last week."
+      },
+      {
+        "correct": "Her cousin came to the wedding.",
+        "flippedLogic": "Her grandfather came to the wedding."
+      }
+    ],
+    "decoys": [
+      "niece",
+      "grandfather"
+    ],
+    "hebrew": "בן דוד"
   },
   {
     "word": "visual",
