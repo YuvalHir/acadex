@@ -268,16 +268,43 @@
     "hebrew": "לערום"
   },
   {
-    "lemma": "stadium",
-    "level": 10,
-    "chillSentence": "Thousands of excited fans filled the stadium for the concert.",
-    "sharpSentence": "The new multi-purpose stadium features advanced acoustic engineering for optimal sound distribution.",
-    "l2Rephrase": "large arena for sports and concerts",
-    "synonymDistractors": [
-      "small theater",
-      "outdoor market"
+    "word": "stadium",
+    "difficulty": 10,
+    "sentences": [
+      "The team walked into the stadium.",
+      "The stadium holds fifty thousand fans.",
+      "A new stadium opened last year."
     ],
-    "l1Hebrew": "אצטדיון"
+    "plainMeaning": "a large place with seats where sports are played",
+    "everyday": "sports arena",
+    "everydays": [
+      "sports arena",
+      "sports arena",
+      "sports arena"
+    ],
+    "trueMeaningPair": {
+      "correct": "The team walked into the stadium.",
+      "flippedLogic": "The team walked into the kitchen."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The team walked into the stadium.",
+        "flippedLogic": "The team walked into the kitchen."
+      },
+      {
+        "correct": "The stadium holds fifty thousand fans.",
+        "flippedLogic": "The market holds fifty thousand fans."
+      },
+      {
+        "correct": "A new stadium opened last year.",
+        "flippedLogic": "A new market opened last year."
+      }
+    ],
+    "decoys": [
+      "kitchen",
+      "market"
+    ],
+    "hebrew": "אצטדיון"
   },
   {
     "lemma": "stance",
@@ -847,17 +874,43 @@
     "hebrew": "להתנפח"
   },
   {
-    "lemma": "sword",
-    "level": 10,
-    "selectedMeaning": "A weapon with a long metal blade and a hilt.",
-    "chillSentence": "The actor carried a shiny prop sword for the pirate play.",
-    "sharpSentence": "Archaeologists uncovered an ornate bronze sword buried alongside ancient artifacts in the royal tomb.",
-    "l2Rephrase": "long sharp metal weapon",
-    "synonymDistractors": [
-      "shield",
-      "hammer"
+    "word": "sword",
+    "difficulty": 10,
+    "sentences": [
+      "The knight drew his sword.",
+      "A sword hung on the wall.",
+      "The sword was sharp."
     ],
-    "l1Hebrew": "חרב"
+    "plainMeaning": "a weapon with a long sharp blade",
+    "everyday": "long blade",
+    "everydays": [
+      "long blade",
+      "long blade",
+      "long blade"
+    ],
+    "trueMeaningPair": {
+      "correct": "The knight drew his sword.",
+      "flippedLogic": "The knight drew his shield."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The knight drew his sword.",
+        "flippedLogic": "The knight drew his shield."
+      },
+      {
+        "correct": "A sword hung on the wall.",
+        "flippedLogic": "A shield hung on the wall."
+      },
+      {
+        "correct": "The sword was sharp.",
+        "flippedLogic": "The shield was sharp."
+      }
+    ],
+    "decoys": [
+      "shield",
+      "spear"
+    ],
+    "hebrew": "חרב"
   },
   {
     "lemma": "syllable",
@@ -1209,16 +1262,43 @@
     "l1Hebrew": "סַף"
   },
   {
-    "lemma": "thumb",
-    "level": 10,
-    "chillSentence": "He accidentally hit his thumb with a hammer while building shelves.",
-    "sharpSentence": "The ergonomic controller design includes a dedicated sensor for precise thumb positioning.",
-    "l2Rephrase": "The short thick inner finger",
-    "synonymDistractors": [
-      "palm",
+    "word": "thumb",
+    "difficulty": 10,
+    "sentences": [
+      "She hurt her thumb in the door.",
+      "The thumb was swollen.",
+      "He pressed it with his thumb."
+    ],
+    "plainMeaning": "the short thick finger beside the other four",
+    "everyday": "short thick finger",
+    "everydays": [
+      "short thick finger",
+      "short thick finger",
+      "short thick finger"
+    ],
+    "trueMeaningPair": {
+      "correct": "She hurt her thumb in the door.",
+      "flippedLogic": "She hurt her toe in the door."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She hurt her thumb in the door.",
+        "flippedLogic": "She hurt her toe in the door."
+      },
+      {
+        "correct": "The thumb was swollen.",
+        "flippedLogic": "The toe was swollen."
+      },
+      {
+        "correct": "He pressed it with his thumb.",
+        "flippedLogic": "He pressed it with his wrist."
+      }
+    ],
+    "decoys": [
+      "toe",
       "wrist"
     ],
-    "l1Hebrew": "אֶגֶדֶל"
+    "hebrew": "אגודל"
   },
   {
     "lemma": "tolerance",
@@ -2284,16 +2364,43 @@
     "l1Hebrew": "מעלה"
   },
   {
-    "lemma": "vitamin",
-    "level": 10,
-    "chillSentence": "She takes a daily vitamin to stay healthy all winter.",
-    "sharpSentence": "Human metabolism requires exogenous intake of vitamin C because the body cannot synthesize it.",
-    "l2Rephrase": "Essential nutrient for bodily health.",
-    "synonymDistractors": [
-      "protein molecule",
-      "fatty acid"
+    "word": "vitamin",
+    "difficulty": 10,
+    "sentences": [
+      "She takes a vitamin every day.",
+      "Her diet lacks a vitamin.",
+      "The doctor suggested a vitamin."
     ],
-    "l1Hebrew": "ויטמין"
+    "plainMeaning": "a substance in food that the body needs to stay healthy",
+    "everyday": "health nutrient",
+    "everydays": [
+      "health nutrient",
+      "health nutrient",
+      "health nutrient"
+    ],
+    "trueMeaningPair": {
+      "correct": "She takes a health nutrient every day.",
+      "flippedLogic": "She takes a metal every day."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She takes a health nutrient every day.",
+        "flippedLogic": "She takes a metal every day."
+      },
+      {
+        "correct": "Her diet lacks a vitamin.",
+        "flippedLogic": "Her diet lacks a metal."
+      },
+      {
+        "correct": "The doctor suggested a vitamin.",
+        "flippedLogic": "The doctor suggested a fuel."
+      }
+    ],
+    "decoys": [
+      "metal",
+      "fuel"
+    ],
+    "hebrew": "ויטמין"
   },
   {
     "lemma": "vocabulary",
@@ -2395,16 +2502,43 @@
     "hebrew": "לארוג"
   },
   {
-    "lemma": "wheat",
-    "level": 10,
-    "chillSentence": "Farmers harvested the golden wheat just before the autumn rains started.",
-    "sharpSentence": "Genetic modification of wheat aims to increase resistance against severe fungal pathogens.",
-    "l2Rephrase": "A cereal grain used for flour.",
-    "synonymDistractors": [
-      "Barley stalk",
-      "Corn kernel"
+    "word": "wheat",
+    "difficulty": 10,
+    "sentences": [
+      "Farmers sow wheat in autumn.",
+      "The wheat was ready to cut.",
+      "They ground the wheat into flour."
     ],
-    "l1Hebrew": "חיטה"
+    "plainMeaning": "a grain plant used to make flour",
+    "everyday": "bread grain",
+    "everydays": [
+      "bread grain",
+      "bread grain",
+      "bread grain"
+    ],
+    "trueMeaningPair": {
+      "correct": "Farmers sow wheat in autumn.",
+      "flippedLogic": "Farmers sow rice in autumn."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Farmers sow wheat in autumn.",
+        "flippedLogic": "Farmers sow rice in autumn."
+      },
+      {
+        "correct": "The wheat was ready to cut.",
+        "flippedLogic": "The rice was ready to cut."
+      },
+      {
+        "correct": "They ground the wheat into flour.",
+        "flippedLogic": "They ground the rice into flour."
+      }
+    ],
+    "decoys": [
+      "rice",
+      "corn"
+    ],
+    "hebrew": "חיטה"
   },
   {
     "lemma": "whereby",
@@ -2501,15 +2635,42 @@
     "l1Hebrew": "סדנה"
   },
   {
-    "lemma": "yeast",
-    "level": 10,
-    "chillSentence": "We need fresh yeast to make this tasty homemade bread dough.",
-    "sharpSentence": "Biochemists use yeast as a model organism for studying eukaryotic cell cycle regulation.",
-    "l2Rephrase": "microscopic fungus used in baking and brewing",
-    "synonymDistractors": [
-      "sticky plant resin",
-      "fermented fruit juice"
+    "word": "yeast",
+    "difficulty": 10,
+    "sentences": [
+      "Add yeast to the dough.",
+      "The yeast made the bread rise.",
+      "She bought fresh yeast."
     ],
-    "l1Hebrew": "שמרים"
+    "plainMeaning": "a tiny fungus used to make bread rise",
+    "everyday": "rising agent",
+    "everydays": [
+      "rising agent",
+      "rising agent",
+      "rising agent"
+    ],
+    "trueMeaningPair": {
+      "correct": "Add yeast to the dough.",
+      "flippedLogic": "Add salt to the dough."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Add yeast to the dough.",
+        "flippedLogic": "Add salt to the dough."
+      },
+      {
+        "correct": "The yeast made the bread rise.",
+        "flippedLogic": "The salt made the bread rise."
+      },
+      {
+        "correct": "She bought fresh rising agent.",
+        "flippedLogic": "She bought fresh salt."
+      }
+    ],
+    "decoys": [
+      "salt",
+      "sugar"
+    ],
+    "hebrew": "שמרים"
   }
 ]

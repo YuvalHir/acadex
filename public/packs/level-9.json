@@ -1251,16 +1251,43 @@
     "l1Hebrew": "מתלה"
   },
   {
-    "lemma": "radar",
-    "level": 9,
-    "chillSentence": "The pilot used the radar to track the approaching storm clouds.",
-    "sharpSentence": "Air traffic controllers rely on advanced radar technology to monitor aircraft trajectories safely.",
-    "l2Rephrase": "Detecting objects using radio waves.",
-    "synonymDistractors": [
-      "optical telescope lens",
-      "acoustic sound sensor"
+    "word": "radar",
+    "difficulty": 9,
+    "sentences": [
+      "The radar showed a plane.",
+      "The ship has a radar.",
+      "The radar was switched off."
     ],
-    "l1Hebrew": "רדאר"
+    "plainMeaning": "a system that finds objects using radio waves",
+    "everyday": "echo detector",
+    "everydays": [
+      "echo detector",
+      "echo detector",
+      "echo detector"
+    ],
+    "trueMeaningPair": {
+      "correct": "The radar showed a plane.",
+      "flippedLogic": "The compass showed a plane."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The radar showed a plane.",
+        "flippedLogic": "The compass showed a plane."
+      },
+      {
+        "correct": "The ship has a radar.",
+        "flippedLogic": "The ship has a compass."
+      },
+      {
+        "correct": "The echo detector was switched off.",
+        "flippedLogic": "The compass was switched off."
+      }
+    ],
+    "decoys": [
+      "compass",
+      "telescope"
+    ],
+    "hebrew": "מכ\"ם"
   },
   {
     "lemma": "radiation",
@@ -1553,16 +1580,43 @@
     "l1Hebrew": "קולטן"
   },
   {
-    "lemma": "recipe",
-    "level": 9,
-    "chillSentence": "My grandmother shared her famous secret recipe for apple pie.",
-    "sharpSentence": "This experimental protocol serves as a reliable recipe for synthesizing complex organic molecules.",
-    "l2Rephrase": "A set of instructions for making something",
-    "synonymDistractors": [
-      "financial receipt",
-      "prescription drug"
+    "word": "recipe",
+    "difficulty": 9,
+    "sentences": [
+      "She followed the recipe carefully.",
+      "My grandmother gave me the recipe.",
+      "The recipe needs three eggs."
     ],
-    "l1Hebrew": "מתכון"
+    "plainMeaning": "a set of instructions for making a dish",
+    "everyday": "cooking instructions",
+    "everydays": [
+      "cooking instructions",
+      "cooking instructions",
+      "cooking instructions"
+    ],
+    "trueMeaningPair": {
+      "correct": "She followed the recipe carefully.",
+      "flippedLogic": "She followed the map carefully."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She followed the recipe carefully.",
+        "flippedLogic": "She followed the map carefully."
+      },
+      {
+        "correct": "My grandmother gave me the recipe.",
+        "flippedLogic": "My grandmother gave me the bill."
+      },
+      {
+        "correct": "The recipe needs three eggs.",
+        "flippedLogic": "The bill needs three eggs."
+      }
+    ],
+    "decoys": [
+      "bill",
+      "map"
+    ],
+    "hebrew": "מתכון"
   },
   {
     "lemma": "reconstruct",
@@ -2065,28 +2119,82 @@
     "l1Hebrew": "טקס"
   },
   {
-    "lemma": "robot",
-    "level": 9,
-    "chillSentence": "A tiny toy robot walked across the living room floor.",
-    "sharpSentence": "Engineers programmed the industrial robot to weld car parts with high precision.",
-    "l2Rephrase": "automated machine that performs tasks",
-    "synonymDistractors": [
-      "organic creature",
-      "manual tool"
+    "word": "robot",
+    "difficulty": 9,
+    "sentences": [
+      "A robot cleaned the floor.",
+      "The robot moved its arm.",
+      "They built a robot for the factory."
     ],
-    "l1Hebrew": "רובוט"
+    "plainMeaning": "a machine that can do tasks by itself",
+    "everyday": "machine worker",
+    "everydays": [
+      "machine worker",
+      "machine worker",
+      "machine worker"
+    ],
+    "trueMeaningPair": {
+      "correct": "A robot cleaned the floor.",
+      "flippedLogic": "A statue cleaned the floor."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A robot cleaned the floor.",
+        "flippedLogic": "A statue cleaned the floor."
+      },
+      {
+        "correct": "The robot moved its arm.",
+        "flippedLogic": "The statue moved its arm."
+      },
+      {
+        "correct": "They built a robot for the factory.",
+        "flippedLogic": "They built a statue for the factory."
+      }
+    ],
+    "decoys": [
+      "insect",
+      "statue"
+    ],
+    "hebrew": "רובוט"
   },
   {
-    "lemma": "rope",
-    "level": 9,
-    "chillSentence": "He used a thick rope to secure the heavy luggage.",
-    "sharpSentence": "Climbers rely on a durable nylon rope to prevent fatal falls during ascents.",
-    "l2Rephrase": "Strong thick cord made of fibers",
-    "synonymDistractors": [
-      "metal chain",
-      "rubber band"
+    "word": "rope",
+    "difficulty": 9,
+    "sentences": [
+      "He tied the boat with a rope.",
+      "The rope snapped.",
+      "They climbed up a rope."
     ],
-    "l1Hebrew": "חֶבֶל"
+    "plainMeaning": "a thick strong cord made of twisted fibres",
+    "everyday": "thick cord",
+    "everydays": [
+      "thick cord",
+      "thick cord",
+      "thick cord"
+    ],
+    "trueMeaningPair": {
+      "correct": "He tied the boat with a rope.",
+      "flippedLogic": "He tied the boat with a ribbon."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He tied the boat with a rope.",
+        "flippedLogic": "He tied the boat with a ribbon."
+      },
+      {
+        "correct": "The rope snapped.",
+        "flippedLogic": "The chain snapped."
+      },
+      {
+        "correct": "They climbed up a rope.",
+        "flippedLogic": "They climbed up a ribbon."
+      }
+    ],
+    "decoys": [
+      "chain",
+      "ribbon"
+    ],
+    "hebrew": "חבל"
   },
   {
     "word": "rotate",
@@ -2893,15 +3001,42 @@
     "l1Hebrew": "חריץ / משבצת זמן"
   },
   {
-    "lemma": "snake",
-    "level": 9,
-    "chillSentence": "A long green snake slithered quickly across the sunny garden path.",
-    "sharpSentence": "Biologists classify the venomous snake as an apex predator within its arid native ecosystem.",
-    "l2Rephrase": "Legless reptile that crawls on ground",
-    "synonymDistractors": [
-      "small river",
-      "twisted rope"
+    "word": "snake",
+    "difficulty": 9,
+    "sentences": [
+      "A snake slid under the rock.",
+      "The snake shed its skin.",
+      "She saw a snake in the grass."
     ],
-    "l1Hebrew": "נחש"
+    "plainMeaning": "a long reptile with no legs",
+    "everyday": "long legless reptile",
+    "everydays": [
+      "long legless reptile",
+      "long legless reptile",
+      "long legless reptile"
+    ],
+    "trueMeaningPair": {
+      "correct": "A snake slid under the rock.",
+      "flippedLogic": "A lizard slid under the rock."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A snake slid under the rock.",
+        "flippedLogic": "A lizard slid under the rock."
+      },
+      {
+        "correct": "The snake shed its skin.",
+        "flippedLogic": "The worm shed its skin."
+      },
+      {
+        "correct": "She saw a snake in the grass.",
+        "flippedLogic": "She saw a worm in the grass."
+      }
+    ],
+    "decoys": [
+      "lizard",
+      "worm"
+    ],
+    "hebrew": "נחש"
   }
 ]

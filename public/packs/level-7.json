@@ -556,16 +556,43 @@
     "l1Hebrew": "עֻבָּרִי"
   },
   {
-    "lemma": "fever",
-    "level": 7,
-    "chillSentence": "He had a high fever and stayed in bed all day.",
-    "sharpSentence": "A persistent high fever often indicates an underlying bacterial or viral infection.",
-    "l2Rephrase": "abnormally high body temperature",
-    "synonymDistractors": [
-      "frozen state",
-      "fast pulse"
+    "word": "fever",
+    "difficulty": 7,
+    "sentences": [
+      "The child had a fever all night.",
+      "A fever made her shiver.",
+      "The fever finally broke."
     ],
-    "l1Hebrew": "חֹם (קָדַחַת)"
+    "plainMeaning": "a body temperature that is higher than normal",
+    "everyday": "high temperature",
+    "everydays": [
+      "high temperature",
+      "high temperature",
+      "high temperature"
+    ],
+    "trueMeaningPair": {
+      "correct": "The child had a fever all night.",
+      "flippedLogic": "The child had a rash all night."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The child had a fever all night.",
+        "flippedLogic": "The child had a rash all night."
+      },
+      {
+        "correct": "A fever made her shiver.",
+        "flippedLogic": "A rash made her shiver."
+      },
+      {
+        "correct": "The fever finally broke.",
+        "flippedLogic": "The rash finally broke."
+      }
+    ],
+    "decoys": [
+      "cough",
+      "rash"
+    ],
+    "hebrew": "חום"
   },
   {
     "lemma": "fiber",
@@ -3063,16 +3090,43 @@
     "l1Hebrew": "הצדקה"
   },
   {
-    "lemma": "kidney",
-    "level": 7,
-    "chillSentence": "Drinking plenty of water everyday helps keep your kidney healthy.",
-    "sharpSentence": "Each human kidney contains millions of nephrons filtering waste from the blood.",
-    "l2Rephrase": "An organ that filters blood.",
-    "synonymDistractors": [
-      "Digestive stomach",
-      "Breathing lung"
+    "word": "kidney",
+    "difficulty": 7,
+    "sentences": [
+      "The kidney filters the blood.",
+      "She donated a kidney.",
+      "A kidney can stop working."
     ],
-    "l1Hebrew": "כליה"
+    "plainMeaning": "an organ that cleans the blood and makes urine",
+    "everyday": "bean-shaped organ",
+    "everydays": [
+      "bean-shaped organ",
+      "bean-shaped organ",
+      "bean-shaped organ"
+    ],
+    "trueMeaningPair": {
+      "correct": "The kidney filters the blood.",
+      "flippedLogic": "The lung filters the blood."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The kidney filters the blood.",
+        "flippedLogic": "The lung filters the blood."
+      },
+      {
+        "correct": "She donated a kidney.",
+        "flippedLogic": "She donated a lung."
+      },
+      {
+        "correct": "A kidney can stop working.",
+        "flippedLogic": "A heart can stop working."
+      }
+    ],
+    "decoys": [
+      "heart",
+      "lung"
+    ],
+    "hebrew": "כליה"
   },
   {
     "lemma": "kilometer",

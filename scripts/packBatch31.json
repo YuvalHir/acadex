@@ -1,0 +1,444 @@
+[
+ {
+  "word": "sword",
+  "sentences": [
+   "The knight drew his sword.",
+   "A sword hung on the wall.",
+   "The sword was sharp."
+  ],
+  "plainMeaning": "a weapon with a long sharp blade",
+  "everyday": "long blade",
+  "everydays": [
+   "long blade",
+   "long blade",
+   "long blade"
+  ],
+  "hebrew": "חרב",
+  "decoys": [
+   "shield",
+   "spear"
+  ],
+  "pairs": [
+   [
+    "The knight drew his sword.",
+    "The knight drew his shield."
+   ],
+   [
+    "A sword hung on the wall.",
+    "A shield hung on the wall."
+   ],
+   [
+    "The sword was sharp.",
+    "The shield was sharp."
+   ]
+  ]
+ },
+ {
+  "word": "stadium",
+  "sentences": [
+   "The team walked into the stadium.",
+   "The stadium holds fifty thousand fans.",
+   "A new stadium opened last year."
+  ],
+  "plainMeaning": "a large place with seats where sports are played",
+  "everyday": "sports arena",
+  "everydays": [
+   "sports arena",
+   "sports arena",
+   "sports arena"
+  ],
+  "hebrew": "אצטדיון",
+  "decoys": [
+   "kitchen",
+   "market"
+  ],
+  "pairs": [
+   [
+    "The team walked into the stadium.",
+    "The team walked into the kitchen."
+   ],
+   [
+    "The stadium holds fifty thousand fans.",
+    "The market holds fifty thousand fans."
+   ],
+   [
+    "A new stadium opened last year.",
+    "A new market opened last year."
+   ]
+  ]
+ },
+ {
+  "word": "robot",
+  "sentences": [
+   "A robot cleaned the floor.",
+   "The robot moved its arm.",
+   "They built a robot for the factory."
+  ],
+  "plainMeaning": "a machine that can do tasks by itself",
+  "everyday": "machine worker",
+  "everydays": [
+   "machine worker",
+   "machine worker",
+   "machine worker"
+  ],
+  "hebrew": "רובוט",
+  "decoys": [
+   "insect",
+   "statue"
+  ],
+  "pairs": [
+   [
+    "A robot cleaned the floor.",
+    "A statue cleaned the floor."
+   ],
+   [
+    "The robot moved its arm.",
+    "The statue moved its arm."
+   ],
+   [
+    "They built a robot for the factory.",
+    "They built a statue for the factory."
+   ]
+  ]
+ },
+ {
+  "word": "snake",
+  "sentences": [
+   "A snake slid under the rock.",
+   "The snake shed its skin.",
+   "She saw a snake in the grass."
+  ],
+  "plainMeaning": "a long reptile with no legs",
+  "everyday": "long legless reptile",
+  "everydays": [
+   "long legless reptile",
+   "long legless reptile",
+   "long legless reptile"
+  ],
+  "hebrew": "נחש",
+  "decoys": [
+   "lizard",
+   "worm"
+  ],
+  "pairs": [
+   [
+    "A snake slid under the rock.",
+    "A lizard slid under the rock."
+   ],
+   [
+    "The snake shed its skin.",
+    "The worm shed its skin."
+   ],
+   [
+    "She saw a snake in the grass.",
+    "She saw a worm in the grass."
+   ]
+  ]
+ },
+ {
+  "word": "rope",
+  "sentences": [
+   "He tied the boat with a rope.",
+   "The rope snapped.",
+   "They climbed up a rope."
+  ],
+  "plainMeaning": "a thick strong cord made of twisted fibres",
+  "everyday": "thick cord",
+  "everydays": [
+   "thick cord",
+   "thick cord",
+   "thick cord"
+  ],
+  "hebrew": "חבל",
+  "decoys": [
+   "chain",
+   "ribbon"
+  ],
+  "pairs": [
+   [
+    "He tied the boat with a rope.",
+    "He tied the boat with a ribbon."
+   ],
+   [
+    "The rope snapped.",
+    "The chain snapped."
+   ],
+   [
+    "They climbed up a rope.",
+    "They climbed up a ribbon."
+   ]
+  ]
+ },
+ {
+  "word": "thumb",
+  "sentences": [
+   "She hurt her thumb in the door.",
+   "The thumb was swollen.",
+   "He pressed it with his thumb."
+  ],
+  "plainMeaning": "the short thick finger beside the other four",
+  "everyday": "short thick finger",
+  "everydays": [
+   "short thick finger",
+   "short thick finger",
+   "short thick finger"
+  ],
+  "hebrew": "אגודל",
+  "decoys": [
+   "toe",
+   "wrist"
+  ],
+  "pairs": [
+   [
+    "She hurt her thumb in the door.",
+    "She hurt her toe in the door."
+   ],
+   [
+    "The thumb was swollen.",
+    "The toe was swollen."
+   ],
+   [
+    "He pressed it with his thumb.",
+    "He pressed it with his wrist."
+   ]
+  ]
+ },
+ {
+  "word": "wheat",
+  "sentences": [
+   "Farmers sow wheat in autumn.",
+   "The wheat was ready to cut.",
+   "They ground the wheat into flour."
+  ],
+  "plainMeaning": "a grain plant used to make flour",
+  "everyday": "bread grain",
+  "everydays": [
+   "bread grain",
+   "bread grain",
+   "bread grain"
+  ],
+  "hebrew": "חיטה",
+  "decoys": [
+   "rice",
+   "corn"
+  ],
+  "pairs": [
+   [
+    "Farmers sow wheat in autumn.",
+    "Farmers sow rice in autumn."
+   ],
+   [
+    "The wheat was ready to cut.",
+    "The rice was ready to cut."
+   ],
+   [
+    "They ground the wheat into flour.",
+    "They ground the rice into flour."
+   ]
+  ]
+ },
+ {
+  "word": "recipe",
+  "sentences": [
+   "She followed the recipe carefully.",
+   "My grandmother gave me the recipe.",
+   "The recipe needs three eggs."
+  ],
+  "plainMeaning": "a set of instructions for making a dish",
+  "everyday": "cooking instructions",
+  "everydays": [
+   "cooking instructions",
+   "cooking instructions",
+   "cooking instructions"
+  ],
+  "hebrew": "מתכון",
+  "decoys": [
+   "bill",
+   "map"
+  ],
+  "pairs": [
+   [
+    "She followed the recipe carefully.",
+    "She followed the map carefully."
+   ],
+   [
+    "My grandmother gave me the recipe.",
+    "My grandmother gave me the bill."
+   ],
+   [
+    "The recipe needs three eggs.",
+    "The bill needs three eggs."
+   ]
+  ]
+ },
+ {
+  "word": "kidney",
+  "sentences": [
+   "The kidney filters the blood.",
+   "She donated a kidney.",
+   "A kidney can stop working."
+  ],
+  "plainMeaning": "an organ that cleans the blood and makes urine",
+  "everyday": "bean-shaped organ",
+  "everydays": [
+   "bean-shaped organ",
+   "bean-shaped organ",
+   "bean-shaped organ"
+  ],
+  "hebrew": "כליה",
+  "decoys": [
+   "heart",
+   "lung"
+  ],
+  "pairs": [
+   [
+    "The kidney filters the blood.",
+    "The lung filters the blood."
+   ],
+   [
+    "She donated a kidney.",
+    "She donated a lung."
+   ],
+   [
+    "A kidney can stop working.",
+    "A heart can stop working."
+   ]
+  ]
+ },
+ {
+  "word": "fever",
+  "sentences": [
+   "The child had a fever all night.",
+   "A fever made her shiver.",
+   "The fever finally broke."
+  ],
+  "plainMeaning": "a body temperature that is higher than normal",
+  "everyday": "high temperature",
+  "everydays": [
+   "high temperature",
+   "high temperature",
+   "high temperature"
+  ],
+  "hebrew": "חום",
+  "decoys": [
+   "cough",
+   "rash"
+  ],
+  "pairs": [
+   [
+    "The child had a fever all night.",
+    "The child had a rash all night."
+   ],
+   [
+    "A fever made her shiver.",
+    "A rash made her shiver."
+   ],
+   [
+    "The fever finally broke.",
+    "The rash finally broke."
+   ]
+  ]
+ },
+ {
+  "word": "vitamin",
+  "sentences": [
+   "She takes a vitamin every day.",
+   "Her diet lacks a vitamin.",
+   "The doctor suggested a vitamin."
+  ],
+  "plainMeaning": "a substance in food that the body needs to stay healthy",
+  "everyday": "health nutrient",
+  "everydays": [
+   "health nutrient",
+   "health nutrient",
+   "health nutrient"
+  ],
+  "hebrew": "ויטמין",
+  "decoys": [
+   "metal",
+   "fuel"
+  ],
+  "pairs": [
+   [
+    "She takes a health nutrient every day.",
+    "She takes a metal every day."
+   ],
+   [
+    "Her diet lacks a vitamin.",
+    "Her diet lacks a metal."
+   ],
+   [
+    "The doctor suggested a vitamin.",
+    "The doctor suggested a fuel."
+   ]
+  ]
+ },
+ {
+  "word": "yeast",
+  "sentences": [
+   "Add yeast to the dough.",
+   "The yeast made the bread rise.",
+   "She bought fresh yeast."
+  ],
+  "plainMeaning": "a tiny fungus used to make bread rise",
+  "everyday": "rising agent",
+  "everydays": [
+   "rising agent",
+   "rising agent",
+   "rising agent"
+  ],
+  "hebrew": "שמרים",
+  "decoys": [
+   "salt",
+   "sugar"
+  ],
+  "pairs": [
+   [
+    "Add yeast to the dough.",
+    "Add salt to the dough."
+   ],
+   [
+    "The yeast made the bread rise.",
+    "The salt made the bread rise."
+   ],
+   [
+    "She bought fresh rising agent.",
+    "She bought fresh salt."
+   ]
+  ]
+ },
+ {
+  "word": "radar",
+  "sentences": [
+   "The radar showed a plane.",
+   "The ship has a radar.",
+   "The radar was switched off."
+  ],
+  "plainMeaning": "a system that finds objects using radio waves",
+  "everyday": "echo detector",
+  "everydays": [
+   "echo detector",
+   "echo detector",
+   "echo detector"
+  ],
+  "hebrew": "מכ\"ם",
+  "decoys": [
+   "compass",
+   "telescope"
+  ],
+  "pairs": [
+   [
+    "The radar showed a plane.",
+    "The compass showed a plane."
+   ],
+   [
+    "The ship has a radar.",
+    "The ship has a compass."
+   ],
+   [
+    "The echo detector was switched off.",
+    "The compass was switched off."
+   ]
+  ]
+ }
+]
