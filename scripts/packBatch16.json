@@ -1,0 +1,512 @@
+[
+ {
+  "word": "typically",
+  "sentences": [
+   "Winters here are typically mild.",
+   "She typically wakes at six.",
+   "Prices typically rise in summer."
+  ],
+  "plainMeaning": "in most cases",
+  "everyday": "usually",
+  "everydays": [
+   "usually",
+   "usually",
+   "usually"
+  ],
+  "hebrew": "בדרך כלל",
+  "decoys": [
+   "rarely",
+   "never"
+  ],
+  "pairs": [
+   [
+    "Winters here are typically mild.",
+    "Winters here are never mild."
+   ],
+   [
+    "She typically wakes at six.",
+    "She rarely wakes at six."
+   ],
+   [
+    "Prices typically rise in summer.",
+    "Prices never rise in summer."
+   ]
+  ]
+ },
+ {
+  "word": "deeply",
+  "sentences": [
+   "She was deeply moved by the film.",
+   "He breathed deeply.",
+   "They are deeply in debt."
+  ],
+  "plainMeaning": "to a great degree or far down",
+  "everyday": "very much",
+  "everydays": [
+   "very much",
+   "fully",
+   "badly"
+  ],
+  "hebrew": "מאוד",
+  "decoys": [
+   "lightly",
+   "barely"
+  ],
+  "pairs": [
+   [
+    "She was deeply moved by the film.",
+    "She was barely moved by the film."
+   ],
+   [
+    "He breathed deeply.",
+    "He breathed lightly."
+   ],
+   [
+    "They are deeply in debt.",
+    "They are free of debt."
+   ]
+  ]
+ },
+ {
+  "word": "ultimately",
+  "sentences": [
+   "Ultimately, the choice is yours.",
+   "The plan ultimately failed.",
+   "He ultimately agreed to help."
+  ],
+  "plainMeaning": "after everything has happened",
+  "everyday": "in the end",
+  "everydays": [
+   "in the end",
+   "in the end",
+   "in the end"
+  ],
+  "hebrew": "בסופו של דבר",
+  "decoys": [
+   "at first",
+   "never"
+  ],
+  "pairs": [
+   [
+    "Ultimately, the choice is yours.",
+    "At first, the choice is yours."
+   ],
+   [
+    "The plan ultimately failed.",
+    "The plan quickly succeeded."
+   ],
+   [
+    "He ultimately agreed to help.",
+    "He never agreed to help."
+   ]
+  ]
+ },
+ {
+  "word": "virtually",
+  "sentences": [
+   "The room was virtually empty.",
+   "It is virtually impossible to win.",
+   "Virtually everyone came to the party."
+  ],
+  "plainMeaning": "almost but not completely",
+  "everyday": "almost",
+  "everydays": [
+   "almost",
+   "almost",
+   "almost"
+  ],
+  "hebrew": "כמעט",
+  "decoys": [
+   "fully",
+   "never"
+  ],
+  "pairs": [
+   [
+    "The room was virtually empty.",
+    "The room was totally full."
+   ],
+   [
+    "It is virtually impossible to win.",
+    "It is easy to win."
+   ],
+   [
+    "Virtually everyone came to the party.",
+    "Nobody came to the party."
+   ]
+  ]
+ },
+ {
+  "word": "heavily",
+  "sentences": [
+   "It rained heavily all night.",
+   "The firm relies heavily on tourists.",
+   "He leaned heavily on the table."
+  ],
+  "plainMeaning": "to a large degree or with great weight",
+  "everyday": "a great deal",
+  "everydays": [
+   "hard",
+   "a great deal",
+   "hard"
+  ],
+  "hebrew": "בכבדות",
+  "decoys": [
+   "lightly",
+   "rarely"
+  ],
+  "pairs": [
+   [
+    "It rained heavily all night.",
+    "It rained lightly all night."
+   ],
+   [
+    "The firm relies heavily on tourists.",
+    "The firm hardly relies on tourists."
+   ],
+   [
+    "He leaned heavily on the table.",
+    "He leaned lightly on the table."
+   ]
+  ]
+ },
+ {
+  "word": "naturally",
+  "sentences": [
+   "Naturally, we were upset.",
+   "Some people are naturally shy.",
+   "She smiled naturally."
+  ],
+  "plainMeaning": "as you would expect",
+  "everyday": "of course",
+  "everydays": [
+   "of course",
+   "by nature",
+   "easily"
+  ],
+  "hebrew": "באופן טבעי",
+  "decoys": [
+   "rarely",
+   "strangely"
+  ],
+  "pairs": [
+   [
+    "Naturally, we were upset.",
+    "Strangely, we were happy."
+   ],
+   [
+    "Some people are naturally shy.",
+    "Some people are shy after training."
+   ],
+   [
+    "She smiled naturally.",
+    "She smiled with effort."
+   ]
+  ]
+ },
+ {
+  "word": "initially",
+  "sentences": [
+   "I was initially afraid of dogs.",
+   "The plan initially seemed easy.",
+   "Prices were initially low."
+  ],
+  "plainMeaning": "at the beginning",
+  "everyday": "at first",
+  "everydays": [
+   "at first",
+   "at first",
+   "at first"
+  ],
+  "hebrew": "בתחילה",
+  "decoys": [
+   "finally",
+   "later"
+  ],
+  "pairs": [
+   [
+    "I was initially afraid of dogs.",
+    "I was finally afraid of dogs."
+   ],
+   [
+    "The plan initially seemed easy.",
+    "The plan later seemed easy."
+   ],
+   [
+    "Prices were initially low.",
+    "Prices were finally low."
+   ]
+  ]
+ },
+ {
+  "word": "rarely",
+  "sentences": [
+   "He rarely eats meat.",
+   "It rarely snows here.",
+   "She rarely complains."
+  ],
+  "plainMeaning": "not often",
+  "everyday": "hardly ever",
+  "everydays": [
+   "hardly ever",
+   "hardly ever",
+   "hardly ever"
+  ],
+  "hebrew": "לעיתים רחוקות",
+  "decoys": [
+   "often",
+   "always"
+  ],
+  "pairs": [
+   [
+    "He rarely eats meat.",
+    "He often eats meat."
+   ],
+   [
+    "It rarely snows here.",
+    "It often snows here."
+   ],
+   [
+    "She rarely complains.",
+    "She always complains."
+   ]
+  ]
+ },
+ {
+  "word": "constantly",
+  "sentences": [
+   "The phone constantly rings.",
+   "He constantly checks his email.",
+   "Prices change constantly."
+  ],
+  "plainMeaning": "again and again without stopping",
+  "everyday": "all the time",
+  "everydays": [
+   "all the time",
+   "all the time",
+   "all the time"
+  ],
+  "hebrew": "כל הזמן",
+  "decoys": [
+   "rarely",
+   "once"
+  ],
+  "pairs": [
+   [
+    "The phone constantly rings.",
+    "The phone rarely rings."
+   ],
+   [
+    "He constantly checks his email.",
+    "He rarely checks his email."
+   ],
+   [
+    "Prices change constantly.",
+    "Prices never change."
+   ]
+  ]
+ },
+ {
+  "word": "badly",
+  "sentences": [
+   "He slept badly.",
+   "The team played badly.",
+   "The roof was badly damaged."
+  ],
+  "plainMeaning": "in a way that is not good",
+  "everyday": "poorly",
+  "everydays": [
+   "poorly",
+   "poorly",
+   "seriously"
+  ],
+  "hebrew": "רע",
+  "decoys": [
+   "well",
+   "softly"
+  ],
+  "pairs": [
+   [
+    "He slept badly.",
+    "He slept well."
+   ],
+   [
+    "The team played badly.",
+    "The team played well."
+   ],
+   [
+    "The roof was badly damaged.",
+    "The roof was slightly damaged."
+   ]
+  ]
+ },
+ {
+  "word": "gradually",
+  "sentences": [
+   "The sky gradually cleared.",
+   "Prices gradually rose.",
+   "She gradually got better."
+  ],
+  "plainMeaning": "slowly over time",
+  "everyday": "bit by bit",
+  "everydays": [
+   "bit by bit",
+   "bit by bit",
+   "bit by bit"
+  ],
+  "hebrew": "בהדרגה",
+  "decoys": [
+   "suddenly",
+   "quickly"
+  ],
+  "pairs": [
+   [
+    "The sky gradually cleared.",
+    "The sky suddenly cleared."
+   ],
+   [
+    "Prices gradually rose.",
+    "Prices suddenly rose."
+   ],
+   [
+    "She gradually got better.",
+    "She suddenly got better."
+   ]
+  ]
+ },
+ {
+  "word": "occasionally",
+  "sentences": [
+   "We occasionally eat out.",
+   "He occasionally visits.",
+   "It occasionally rains in July."
+  ],
+  "plainMeaning": "sometimes but not often",
+  "everyday": "now and then",
+  "everydays": [
+   "now and then",
+   "now and then",
+   "now and then"
+  ],
+  "hebrew": "מדי פעם",
+  "decoys": [
+   "daily",
+   "never"
+  ],
+  "pairs": [
+   [
+    "We occasionally eat out.",
+    "We always eat out."
+   ],
+   [
+    "He occasionally visits.",
+    "He visits every day."
+   ],
+   [
+    "It occasionally rains in July.",
+    "It rains daily in July."
+   ]
+  ]
+ },
+ {
+  "word": "newly",
+  "sentences": [
+   "The newly built bridge opened.",
+   "A newly married couple arrived.",
+   "She is newly appointed."
+  ],
+  "plainMeaning": "very recently",
+  "everyday": "recently",
+  "everydays": [
+   "recently",
+   "recently",
+   "recently"
+  ],
+  "hebrew": "לאחרונה",
+  "decoys": [
+   "long ago",
+   "nearly"
+  ],
+  "pairs": [
+   [
+    "The newly built bridge opened.",
+    "The long-ruined bridge opened."
+   ],
+   [
+    "A newly married couple arrived.",
+    "A long married couple arrived."
+   ],
+   [
+    "She is newly appointed.",
+    "She was appointed long ago."
+   ]
+  ]
+ },
+ {
+  "word": "precisely",
+  "sentences": [
+   "It is precisely noon.",
+   "Measure it precisely.",
+   "That is precisely what I meant."
+  ],
+  "plainMeaning": "exactly and without any error",
+  "everyday": "exactly",
+  "everydays": [
+   "exactly",
+   "exactly",
+   "exactly"
+  ],
+  "hebrew": "בדיוק",
+  "decoys": [
+   "roughly",
+   "almost"
+  ],
+  "pairs": [
+   [
+    "It is precisely noon.",
+    "It is roughly noon."
+   ],
+   [
+    "Measure it precisely.",
+    "Measure it roughly."
+   ],
+   [
+    "That is precisely what I meant.",
+    "That is nearly what I meant."
+   ]
+  ]
+ },
+ {
+  "word": "nowadays",
+  "sentences": [
+   "Nowadays most people use phones.",
+   "Nowadays it is easy to travel.",
+   "Few write letters nowadays."
+  ],
+  "plainMeaning": "at the present time, compared with the past",
+  "everyday": "these days",
+  "everydays": [
+   "these days",
+   "these days",
+   "these days"
+  ],
+  "hebrew": "בימינו",
+  "decoys": [
+   "formerly",
+   "tomorrow"
+  ],
+  "pairs": [
+   [
+    "Nowadays most people use phones.",
+    "Long ago most people used phones."
+   ],
+   [
+    "Nowadays it is easy to travel.",
+    "In the past it was easy to travel."
+   ],
+   [
+    "Few write letters nowadays.",
+    "Few wrote letters long ago."
+   ]
+  ]
+ }
+]

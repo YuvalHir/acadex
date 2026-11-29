@@ -410,16 +410,43 @@
     "l1Hebrew": "פרס"
   },
   {
-    "lemma": "typically",
-    "level": 4,
-    "chillSentence": "Cats typically sleep for many hours during the warm afternoon.",
-    "sharpSentence": "Microprocessor efficiency typically improves with each successive iteration of the silicon architecture.",
-    "l2Rephrase": "Usually or in most common cases.",
-    "synonymDistractors": [
-      "rarely observed",
-      "accidentally found"
+    "word": "typically",
+    "difficulty": 4,
+    "sentences": [
+      "Winters here are typically mild.",
+      "She typically wakes at six.",
+      "Prices typically rise in summer."
     ],
-    "l1Hebrew": "בדרך כלל"
+    "plainMeaning": "in most cases",
+    "everyday": "usually",
+    "everydays": [
+      "usually",
+      "usually",
+      "usually"
+    ],
+    "trueMeaningPair": {
+      "correct": "Winters here are typically mild.",
+      "flippedLogic": "Winters here are never mild."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Winters here are typically mild.",
+        "flippedLogic": "Winters here are never mild."
+      },
+      {
+        "correct": "She typically wakes at six.",
+        "flippedLogic": "She rarely wakes at six."
+      },
+      {
+        "correct": "Prices typically rise in summer.",
+        "flippedLogic": "Prices never rise in summer."
+      }
+    ],
+    "decoys": [
+      "rarely",
+      "never"
+    ],
+    "hebrew": "בדרך כלל"
   },
   {
     "lemma": "peer",
@@ -482,16 +509,43 @@
     "l1Hebrew": "צחוק"
   },
   {
-    "lemma": "deeply",
-    "level": 4,
-    "chillSentence": "Everyone was deeply moved by her heartfelt farewell speech.",
-    "sharpSentence": "The research team remains deeply committed to uncovering the molecular mechanisms of the disease.",
-    "l2Rephrase": "Very much or to a great extent.",
-    "synonymDistractors": [
-      "barely touched",
-      "surface level"
+    "word": "deeply",
+    "difficulty": 4,
+    "sentences": [
+      "She was deeply moved by the film.",
+      "He breathed deeply.",
+      "They are deeply in debt."
     ],
-    "l1Hebrew": "עמוקות"
+    "plainMeaning": "to a great degree or far down",
+    "everyday": "very much",
+    "everydays": [
+      "very much",
+      "fully",
+      "badly"
+    ],
+    "trueMeaningPair": {
+      "correct": "She was deeply moved by the film.",
+      "flippedLogic": "She was barely moved by the film."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She was deeply moved by the film.",
+        "flippedLogic": "She was barely moved by the film."
+      },
+      {
+        "correct": "He breathed deeply.",
+        "flippedLogic": "He breathed lightly."
+      },
+      {
+        "correct": "They are deeply in debt.",
+        "flippedLogic": "They are free of debt."
+      }
+    ],
+    "decoys": [
+      "lightly",
+      "barely"
+    ],
+    "hebrew": "מאוד"
   },
   {
     "lemma": "recognition",
@@ -578,16 +632,43 @@
     "l1Hebrew": "שונות / וריאציה"
   },
   {
-    "lemma": "ultimately",
-    "level": 4,
-    "chillSentence": "We ultimately decided to stay home and watch a movie.",
-    "sharpSentence": "Global carbon emissions will ultimately determine the severity of future climate disruption.",
-    "l2Rephrase": "finally after a long process",
-    "synonymDistractors": [
-      "initially planned",
-      "suddenly stopped"
+    "word": "ultimately",
+    "difficulty": 4,
+    "sentences": [
+      "Ultimately, the choice is yours.",
+      "The plan ultimately failed.",
+      "He ultimately agreed to help."
     ],
-    "l1Hebrew": "בסופו של דבר"
+    "plainMeaning": "after everything has happened",
+    "everyday": "in the end",
+    "everydays": [
+      "in the end",
+      "in the end",
+      "in the end"
+    ],
+    "trueMeaningPair": {
+      "correct": "Ultimately, the choice is yours.",
+      "flippedLogic": "At first, the choice is yours."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Ultimately, the choice is yours.",
+        "flippedLogic": "At first, the choice is yours."
+      },
+      {
+        "correct": "The plan ultimately failed.",
+        "flippedLogic": "The plan quickly succeeded."
+      },
+      {
+        "correct": "He ultimately agreed to help.",
+        "flippedLogic": "He never agreed to help."
+      }
+    ],
+    "decoys": [
+      "at first",
+      "never"
+    ],
+    "hebrew": "בסופו של דבר"
   },
   {
     "lemma": "proof",
@@ -1399,16 +1480,43 @@
     "l1Hebrew": "תסמין"
   },
   {
-    "lemma": "virtually",
-    "level": 4,
-    "chillSentence": "The kitchen was virtually empty after the big party last night.",
-    "sharpSentence": "Modern algorithms can virtually reconstruct damaged historical documents using scans.",
-    "l2Rephrase": "very nearly or almost",
-    "synonymDistractors": [
-      "completely false",
-      "physically strong"
+    "word": "virtually",
+    "difficulty": 4,
+    "sentences": [
+      "The room was virtually empty.",
+      "It is virtually impossible to win.",
+      "Virtually everyone came to the party."
     ],
-    "l1Hebrew": "למעשה / כמעט לחלוטין"
+    "plainMeaning": "almost but not completely",
+    "everyday": "almost",
+    "everydays": [
+      "almost",
+      "almost",
+      "almost"
+    ],
+    "trueMeaningPair": {
+      "correct": "The room was virtually empty.",
+      "flippedLogic": "The room was totally full."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The room was virtually empty.",
+        "flippedLogic": "The room was totally full."
+      },
+      {
+        "correct": "It is virtually impossible to win.",
+        "flippedLogic": "It is easy to win."
+      },
+      {
+        "correct": "Virtually everyone came to the party.",
+        "flippedLogic": "Nobody came to the party."
+      }
+    ],
+    "decoys": [
+      "fully",
+      "never"
+    ],
+    "hebrew": "כמעט"
   },
   {
     "lemma": "era",
@@ -2404,16 +2512,43 @@
     "l1Hebrew": "קֶצֶב"
   },
   {
-    "lemma": "heavily",
-    "level": 4,
-    "chillSentence": "It started to rain heavily just as we left home.",
-    "sharpSentence": "Modern industrial agriculture relies heavily on synthetic nitrogen fertilizers.",
-    "l2Rephrase": "to a great degree or amount",
-    "synonymDistractors": [
-      "very lightly",
-      "barely at all"
+    "word": "heavily",
+    "difficulty": 4,
+    "sentences": [
+      "It rained heavily all night.",
+      "The firm relies heavily on tourists.",
+      "He leaned heavily on the table."
     ],
-    "l1Hebrew": "בְּכָבֵד"
+    "plainMeaning": "to a large degree or with great weight",
+    "everyday": "a great deal",
+    "everydays": [
+      "hard",
+      "a great deal",
+      "hard"
+    ],
+    "trueMeaningPair": {
+      "correct": "It rained heavily all night.",
+      "flippedLogic": "It rained lightly all night."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It rained heavily all night.",
+        "flippedLogic": "It rained lightly all night."
+      },
+      {
+        "correct": "The firm relies heavily on tourists.",
+        "flippedLogic": "The firm hardly relies on tourists."
+      },
+      {
+        "correct": "He leaned heavily on the table.",
+        "flippedLogic": "He leaned lightly on the table."
+      }
+    ],
+    "decoys": [
+      "lightly",
+      "rarely"
+    ],
+    "hebrew": "בכבדות"
   },
   {
     "word": "devote",
@@ -2866,16 +3001,43 @@
     "l1Hebrew": "תפיسה"
   },
   {
-    "lemma": "naturally",
-    "level": 4,
-    "chillSentence": "The flowers in the garden grow naturally without chemical fertilizers.",
-    "sharpSentence": "Bioluminescence occurs naturally in several marine species as a defense or mating mechanism.",
-    "l2Rephrase": "happening by nature or without force",
-    "synonymDistractors": [
-      "artificially built",
-      "forced manually"
+    "word": "naturally",
+    "difficulty": 4,
+    "sentences": [
+      "Naturally, we were upset.",
+      "Some people are naturally shy.",
+      "She smiled naturally."
     ],
-    "l1Hebrew": "באופן טבעי"
+    "plainMeaning": "as you would expect",
+    "everyday": "of course",
+    "everydays": [
+      "of course",
+      "by nature",
+      "easily"
+    ],
+    "trueMeaningPair": {
+      "correct": "Naturally, we were upset.",
+      "flippedLogic": "Strangely, we were happy."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Naturally, we were upset.",
+        "flippedLogic": "Strangely, we were happy."
+      },
+      {
+        "correct": "Some people are naturally shy.",
+        "flippedLogic": "Some people are shy after training."
+      },
+      {
+        "correct": "She smiled naturally.",
+        "flippedLogic": "She smiled with effort."
+      }
+    ],
+    "decoys": [
+      "rarely",
+      "strangely"
+    ],
+    "hebrew": "באופן טבעי"
   },
   {
     "lemma": "currency",
@@ -2902,16 +3064,43 @@
     "l1Hebrew": "מסד נתונים"
   },
   {
-    "lemma": "initially",
-    "level": 4,
-    "chillSentence": "We initially planned to go camping, but it started raining.",
-    "sharpSentence": "The organism was initially classified as a fungus before genetic sequencing proved otherwise.",
-    "l2Rephrase": "at the very beginning",
-    "synonymDistractors": [
-      "finally ending",
-      "smartly thinking"
+    "word": "initially",
+    "difficulty": 4,
+    "sentences": [
+      "I was initially afraid of dogs.",
+      "The plan initially seemed easy.",
+      "Prices were initially low."
     ],
-    "l1Hebrew": "בהתחלה"
+    "plainMeaning": "at the beginning",
+    "everyday": "at first",
+    "everydays": [
+      "at first",
+      "at first",
+      "at first"
+    ],
+    "trueMeaningPair": {
+      "correct": "I was initially afraid of dogs.",
+      "flippedLogic": "I was finally afraid of dogs."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I was initially afraid of dogs.",
+        "flippedLogic": "I was finally afraid of dogs."
+      },
+      {
+        "correct": "The plan initially seemed easy.",
+        "flippedLogic": "The plan later seemed easy."
+      },
+      {
+        "correct": "Prices were initially low.",
+        "flippedLogic": "Prices were finally low."
+      }
+    ],
+    "decoys": [
+      "finally",
+      "later"
+    ],
+    "hebrew": "בתחילה"
   },
   {
     "lemma": "territory",
@@ -2938,16 +3127,43 @@
     "l1Hebrew": "נחל / זרם"
   },
   {
-    "lemma": "rarely",
-    "level": 4,
-    "chillSentence": "He rarely eats dessert because he prefers eating fresh fruit.",
-    "sharpSentence": "Such severe geological anomalies are rarely observed outside active tectonic plate boundaries.",
-    "l2Rephrase": "not very often",
-    "synonymDistractors": [
-      "always happening",
-      "very quickly"
+    "word": "rarely",
+    "difficulty": 4,
+    "sentences": [
+      "He rarely eats meat.",
+      "It rarely snows here.",
+      "She rarely complains."
     ],
-    "l1Hebrew": "לעיתים רחוקות"
+    "plainMeaning": "not often",
+    "everyday": "hardly ever",
+    "everydays": [
+      "hardly ever",
+      "hardly ever",
+      "hardly ever"
+    ],
+    "trueMeaningPair": {
+      "correct": "He rarely eats meat.",
+      "flippedLogic": "He often eats meat."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He rarely eats meat.",
+        "flippedLogic": "He often eats meat."
+      },
+      {
+        "correct": "It rarely snows here.",
+        "flippedLogic": "It often snows here."
+      },
+      {
+        "correct": "She rarely complains.",
+        "flippedLogic": "She always complains."
+      }
+    ],
+    "decoys": [
+      "often",
+      "always"
+    ],
+    "hebrew": "לעיתים רחוקות"
   },
   {
     "lemma": "height",
@@ -3020,16 +3236,43 @@
     "l1Hebrew": "התרחבות"
   },
   {
-    "lemma": "constantly",
-    "level": 4,
-    "chillSentence": "My little brother is constantly asking me annoying questions.",
-    "sharpSentence": "The background radiation level fluctuates constantly throughout the deep space observation period.",
-    "l2Rephrase": "happening all the time without stopping",
-    "synonymDistractors": [
-      "rarely happening",
-      "suddenly changing"
+    "word": "constantly",
+    "difficulty": 4,
+    "sentences": [
+      "The phone constantly rings.",
+      "He constantly checks his email.",
+      "Prices change constantly."
     ],
-    "l1Hebrew": "בצורה עקבית"
+    "plainMeaning": "again and again without stopping",
+    "everyday": "all the time",
+    "everydays": [
+      "all the time",
+      "all the time",
+      "all the time"
+    ],
+    "trueMeaningPair": {
+      "correct": "The phone constantly rings.",
+      "flippedLogic": "The phone rarely rings."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The phone constantly rings.",
+        "flippedLogic": "The phone rarely rings."
+      },
+      {
+        "correct": "He constantly checks his email.",
+        "flippedLogic": "He rarely checks his email."
+      },
+      {
+        "correct": "Prices change constantly.",
+        "flippedLogic": "Prices never change."
+      }
+    ],
+    "decoys": [
+      "rarely",
+      "once"
+    ],
+    "hebrew": "כל הזמן"
   },
   {
     "lemma": "muscle",
@@ -3078,16 +3321,43 @@
     "hebrew": "להפחיד"
   },
   {
-    "lemma": "badly",
-    "level": 4,
-    "chillSentence": "She wanted to win the tennis match very badly today.",
-    "sharpSentence": "The historical artifact was damaged badly due to improper temperature and humidity controls.",
-    "l2Rephrase": "in a severe or poor way",
-    "synonymDistractors": [
-      "excellently",
-      "slightly"
+    "word": "badly",
+    "difficulty": 4,
+    "sentences": [
+      "He slept badly.",
+      "The team played badly.",
+      "The roof was badly damaged."
     ],
-    "l1Hebrew": "באופן גרוע"
+    "plainMeaning": "in a way that is not good",
+    "everyday": "poorly",
+    "everydays": [
+      "poorly",
+      "poorly",
+      "seriously"
+    ],
+    "trueMeaningPair": {
+      "correct": "He slept badly.",
+      "flippedLogic": "He slept well."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He slept badly.",
+        "flippedLogic": "He slept well."
+      },
+      {
+        "correct": "The team played badly.",
+        "flippedLogic": "The team played well."
+      },
+      {
+        "correct": "The roof was badly damaged.",
+        "flippedLogic": "The roof was slightly damaged."
+      }
+    ],
+    "decoys": [
+      "well",
+      "softly"
+    ],
+    "hebrew": "רע"
   },
   {
     "lemma": "everyday",
@@ -3555,17 +3825,43 @@
     "l1Hebrew": "עושר"
   },
   {
-    "lemma": "gradually",
-    "level": 4,
-    "allowed_level": 4,
-    "chillSentence": "The dark night sky gradually turned into a lovely pink morning.",
-    "sharpSentence": "Global temperatures have risen gradually over the past several decades of industrial growth.",
-    "l2Rephrase": "Happening slowly over a time.",
-    "synonymDistractors": [
-      "suddenly stopping",
-      "very loudly"
+    "word": "gradually",
+    "difficulty": 4,
+    "sentences": [
+      "The sky gradually cleared.",
+      "Prices gradually rose.",
+      "She gradually got better."
     ],
-    "l1Hebrew": "בהדרגה"
+    "plainMeaning": "slowly over time",
+    "everyday": "bit by bit",
+    "everydays": [
+      "bit by bit",
+      "bit by bit",
+      "bit by bit"
+    ],
+    "trueMeaningPair": {
+      "correct": "The sky gradually cleared.",
+      "flippedLogic": "The sky suddenly cleared."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The sky gradually cleared.",
+        "flippedLogic": "The sky suddenly cleared."
+      },
+      {
+        "correct": "Prices gradually rose.",
+        "flippedLogic": "Prices suddenly rose."
+      },
+      {
+        "correct": "She gradually got better.",
+        "flippedLogic": "She suddenly got better."
+      }
+    ],
+    "decoys": [
+      "suddenly",
+      "quickly"
+    ],
+    "hebrew": "בהדרגה"
   },
   {
     "lemma": "tank",
@@ -4015,16 +4311,43 @@
     "hebrew": "יצירתי"
   },
   {
-    "lemma": "nowadays",
-    "level": 4,
-    "chillSentence": "Most people stream movies online nowadays instead of buying DVDs.",
-    "sharpSentence": "Energy conservation is prioritized nowadays in architectural design due to climate concerns.",
-    "l2Rephrase": "At the present time; currently.",
-    "synonymDistractors": [
-      "in the past",
-      "very soon"
+    "word": "nowadays",
+    "difficulty": 4,
+    "sentences": [
+      "Nowadays most people use phones.",
+      "Nowadays it is easy to travel.",
+      "Few write letters nowadays."
     ],
-    "l1Hebrew": "כיום"
+    "plainMeaning": "at the present time, compared with the past",
+    "everyday": "these days",
+    "everydays": [
+      "these days",
+      "these days",
+      "these days"
+    ],
+    "trueMeaningPair": {
+      "correct": "Nowadays most people use phones.",
+      "flippedLogic": "Long ago most people used phones."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Nowadays most people use phones.",
+        "flippedLogic": "Long ago most people used phones."
+      },
+      {
+        "correct": "Nowadays it is easy to travel.",
+        "flippedLogic": "In the past it was easy to travel."
+      },
+      {
+        "correct": "Few write letters nowadays.",
+        "flippedLogic": "Few wrote letters long ago."
+      }
+    ],
+    "decoys": [
+      "formerly",
+      "tomorrow"
+    ],
+    "hebrew": "בימינו"
   },
   {
     "lemma": "poem",
@@ -5365,16 +5688,43 @@
     "hebrew": "לצטט"
   },
   {
-    "lemma": "newly",
-    "level": 4,
-    "chillSentence": "They planted flowers in the newly painted wooden garden boxes.",
-    "sharpSentence": "The astronomer analyzed data from a newly discovered exoplanet orbiting a distant star.",
-    "l2Rephrase": "recently or for the first time",
-    "synonymDistractors": [
-      "very ancient",
-      "poorly constructed"
+    "word": "newly",
+    "difficulty": 4,
+    "sentences": [
+      "The newly built bridge opened.",
+      "A newly married couple arrived.",
+      "She is newly appointed."
     ],
-    "l1Hebrew": "ממש לאחרונה"
+    "plainMeaning": "very recently",
+    "everyday": "recently",
+    "everydays": [
+      "recently",
+      "recently",
+      "recently"
+    ],
+    "trueMeaningPair": {
+      "correct": "The newly built bridge opened.",
+      "flippedLogic": "The long-ruined bridge opened."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The newly built bridge opened.",
+        "flippedLogic": "The long-ruined bridge opened."
+      },
+      {
+        "correct": "A newly married couple arrived.",
+        "flippedLogic": "A long married couple arrived."
+      },
+      {
+        "correct": "She is newly appointed.",
+        "flippedLogic": "She was appointed long ago."
+      }
+    ],
+    "decoys": [
+      "long ago",
+      "nearly"
+    ],
+    "hebrew": "לאחרונה"
   },
   {
     "word": "parallel",
@@ -5546,16 +5896,43 @@
     "l1Hebrew": "בן זוג"
   },
   {
-    "lemma": "occasionally",
-    "level": 4,
-    "chillSentence": "We occasionally go out for dinner on Friday nights.",
-    "sharpSentence": "The automated sensor will occasionally recalibrate to ensure measurement precision.",
-    "l2Rephrase": "sometimes, but not very often",
-    "synonymDistractors": [
-      "always",
+    "word": "occasionally",
+    "difficulty": 4,
+    "sentences": [
+      "We occasionally eat out.",
+      "He occasionally visits.",
+      "It occasionally rains in July."
+    ],
+    "plainMeaning": "sometimes but not often",
+    "everyday": "now and then",
+    "everydays": [
+      "now and then",
+      "now and then",
+      "now and then"
+    ],
+    "trueMeaningPair": {
+      "correct": "We occasionally eat out.",
+      "flippedLogic": "We always eat out."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We occasionally eat out.",
+        "flippedLogic": "We always eat out."
+      },
+      {
+        "correct": "He occasionally visits.",
+        "flippedLogic": "He visits every day."
+      },
+      {
+        "correct": "It occasionally rains in July.",
+        "flippedLogic": "It rains daily in July."
+      }
+    ],
+    "decoys": [
+      "daily",
       "never"
     ],
-    "l1Hebrew": "לעיתים קרובות"
+    "hebrew": "מדי פעם"
   },
   {
     "lemma": "shareholder",
@@ -6653,16 +7030,43 @@
     "l1Hebrew": "וירוס"
   },
   {
-    "lemma": "precisely",
-    "level": 4,
-    "chillSentence": "The train arrived at the station at precisely noon.",
-    "sharpSentence": "The instrument measures temperature changes precisely to four decimal places.",
-    "l2Rephrase": "exactly and accurately",
-    "synonymDistractors": [
-      "roughly around",
-      "incorrectly guessed"
+    "word": "precisely",
+    "difficulty": 4,
+    "sentences": [
+      "It is precisely noon.",
+      "Measure it precisely.",
+      "That is precisely what I meant."
     ],
-    "l1Hebrew": "במדויק"
+    "plainMeaning": "exactly and without any error",
+    "everyday": "exactly",
+    "everydays": [
+      "exactly",
+      "exactly",
+      "exactly"
+    ],
+    "trueMeaningPair": {
+      "correct": "It is precisely noon.",
+      "flippedLogic": "It is roughly noon."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It is precisely noon.",
+        "flippedLogic": "It is roughly noon."
+      },
+      {
+        "correct": "Measure it precisely.",
+        "flippedLogic": "Measure it roughly."
+      },
+      {
+        "correct": "That is precisely what I meant.",
+        "flippedLogic": "That is nearly what I meant."
+      }
+    ],
+    "decoys": [
+      "roughly",
+      "almost"
+    ],
+    "hebrew": "בדיוק"
   },
   {
     "lemma": "rival",
