@@ -1,0 +1,410 @@
+[
+ {
+  "word": "clarify",
+  "sentences": [
+   "Can you clarify what you mean?",
+   "The teacher will clarify the rules.",
+   "A diagram may clarify the idea."
+  ],
+  "plainMeaning": "to make something easier to understand",
+  "everyday": "explain",
+  "everydays": [
+   "explain",
+   "explain",
+   "explain"
+  ],
+  "hebrew": "להבהיר",
+  "decoys": [
+   "confuse",
+   "hide"
+  ],
+  "pairs": [
+   [
+    "Can you clarify what you mean?",
+    "Can you confuse what you mean?"
+   ],
+   [
+    "The teacher will clarify the rules.",
+    "The teacher will hide the rules."
+   ],
+   [
+    "A diagram may explain the idea.",
+    "A diagram may cloud the idea."
+   ]
+  ]
+ },
+ {
+  "word": "compensate",
+  "sentences": [
+   "The firm will compensate the victims.",
+   "Extra effort cannot compensate for poor planning.",
+   "Strong lenses compensate for weak eyesight."
+  ],
+  "plainMeaning": "to give something to balance a loss or harm",
+  "everyday": "make up",
+  "everydays": [
+   "pay back",
+   "make up",
+   "make up"
+  ],
+  "hebrew": "לפצות",
+  "decoys": [
+   "punish",
+   "ignore"
+  ],
+  "pairs": [
+   [
+    "The firm will compensate the victims.",
+    "The firm will blame the victims."
+   ],
+   [
+    "Extra effort cannot compensate for poor planning.",
+    "Extra effort cannot cause poor planning."
+   ],
+   [
+    "Strong lenses compensate for weak eyesight.",
+    "Strong lenses cause weak eyesight."
+   ]
+  ]
+ },
+ {
+  "word": "cheat",
+  "sentences": [
+   "He was caught trying to cheat.",
+   "Do not cheat your customers.",
+   "Some players cheat at cards."
+  ],
+  "plainMeaning": "to act dishonestly to get an advantage",
+  "everyday": "trick",
+  "everydays": [
+   "play unfairly",
+   "trick",
+   "play unfairly"
+  ],
+  "hebrew": "לרמות",
+  "decoys": [
+   "help",
+   "pay"
+  ],
+  "pairs": [
+   [
+    "He was caught trying to play unfairly.",
+    "He was caught trying to win fairly."
+   ],
+   [
+    "Do not cheat your customers.",
+    "Do not thank your customers."
+   ],
+   [
+    "Some players cheat at cards.",
+    "Some players always win at cards."
+   ]
+  ]
+ },
+ {
+  "word": "cheer",
+  "sentences": [
+   "Fans cheer when the team scores.",
+   "The crowd began to cheer.",
+   "Nothing could cheer him up."
+  ],
+  "plainMeaning": "to shout in support or happiness",
+  "everyday": "shout for",
+  "everydays": [
+   "shout",
+   "shout with joy",
+   "lift"
+  ],
+  "hebrew": "לעודד",
+  "decoys": [
+   "boo",
+   "mourn"
+  ],
+  "pairs": [
+   [
+    "Fans cheer when the team scores.",
+    "Fans boo when the team scores."
+   ],
+   [
+    "The crowd began to cheer.",
+    "The crowd began to boo."
+   ],
+   [
+    "Nothing could cheer him up.",
+    "Nothing could ruin him."
+   ]
+  ]
+ },
+ {
+  "word": "clever",
+  "sentences": [
+   "She is a clever student.",
+   "That was a clever trick.",
+   "The fox is a clever animal."
+  ],
+  "plainMeaning": "quick at learning and understanding",
+  "everyday": "smart",
+  "everydays": [
+   "smart",
+   "smart",
+   "smart"
+  ],
+  "hebrew": "חכם",
+  "decoys": [
+   "foolish",
+   "slow"
+  ],
+  "pairs": [
+   [
+    "She is a clever student.",
+    "She is a foolish student."
+   ],
+   [
+    "That was a clever trick.",
+    "That was a silly trick."
+   ],
+   [
+    "The fox is a clever animal.",
+    "The fox is a slow animal."
+   ]
+  ]
+ },
+ {
+  "word": "artificial",
+  "sentences": [
+   "The lake is artificial.",
+   "They use artificial flowers.",
+   "Many drinks contain artificial sweeteners."
+  ],
+  "plainMeaning": "made by people, not natural",
+  "everyday": "man-made",
+  "everydays": [
+   "man-made",
+   "fake",
+   "man-made"
+  ],
+  "hebrew": "מלאכותי",
+  "decoys": [
+   "natural",
+   "real"
+  ],
+  "pairs": [
+   [
+    "The lake is artificial.",
+    "The lake is natural."
+   ],
+   [
+    "They use artificial flowers.",
+    "They use fresh flowers."
+   ],
+   [
+    "Many drinks contain artificial sweeteners.",
+    "Many drinks contain natural sweeteners."
+   ]
+  ]
+ },
+ {
+  "word": "arbitrary",
+  "sentences": [
+   "The choice seemed arbitrary.",
+   "An arbitrary rule is hard to accept.",
+   "The judge made an arbitrary decision."
+  ],
+  "plainMeaning": "based on chance, not on a reason",
+  "everyday": "random",
+  "everydays": [
+   "random",
+   "random",
+   "random"
+  ],
+  "hebrew": "שרירותי",
+  "decoys": [
+   "planned",
+   "fair"
+  ],
+  "pairs": [
+   [
+    "The choice seemed arbitrary.",
+    "The choice seemed planned."
+   ],
+   [
+    "An random rule is hard to accept.",
+    "A clear rule is easy to accept."
+   ],
+   [
+    "The judge made an arbitrary decision.",
+    "The judge made a careful decision."
+   ]
+  ]
+ },
+ {
+  "word": "artistic",
+  "sentences": [
+   "She has real artistic talent.",
+   "He comes from an artistic family.",
+   "The room has an artistic feel."
+  ],
+  "plainMeaning": "showing skill in art",
+  "everyday": "creative",
+  "everydays": [
+   "creative",
+   "creative",
+   "creative"
+  ],
+  "hebrew": "אמנותי",
+  "decoys": [
+   "dull",
+   "careless"
+  ],
+  "pairs": [
+   [
+    "She has real artistic talent.",
+    "She has real athletic talent."
+   ],
+   [
+    "He comes from an artistic family.",
+    "He comes from a dull family."
+   ],
+   [
+    "The room has an artistic feel.",
+    "The room has a plain feel."
+   ]
+  ]
+ },
+ {
+  "word": "athletic",
+  "sentences": [
+   "He has an athletic build.",
+   "She is tall and athletic.",
+   "The school has an athletic club."
+  ],
+  "plainMeaning": "strong and good at sport",
+  "everyday": "sporty",
+  "everydays": [
+   "sporty",
+   "sporty",
+   "sports"
+  ],
+  "hebrew": "אתלטי",
+  "decoys": [
+   "weak",
+   "lazy"
+  ],
+  "pairs": [
+   [
+    "He has an athletic build.",
+    "He has a frail build."
+   ],
+   [
+    "She is tall and athletic.",
+    "She is tall and frail."
+   ],
+   [
+    "The school has an athletic club.",
+    "The school has a chess club."
+   ]
+  ]
+ },
+ {
+  "word": "blank",
+  "sentences": [
+   "Leave the last page blank.",
+   "He handed in a blank sheet.",
+   "My mind went blank."
+  ],
+  "plainMeaning": "with nothing written or printed on it",
+  "everyday": "empty",
+  "everydays": [
+   "empty",
+   "empty",
+   "empty"
+  ],
+  "hebrew": "ריק",
+  "decoys": [
+   "full",
+   "dark"
+  ],
+  "pairs": [
+   [
+    "Leave the last page blank.",
+    "Fill the last page."
+   ],
+   [
+    "He handed in a blank sheet.",
+    "He handed in a full sheet."
+   ],
+   [
+    "My mind went blank.",
+    "My mind filled up."
+   ]
+  ]
+ },
+ {
+  "word": "broadly",
+  "sentences": [
+   "I broadly agree with you.",
+   "The term is broadly used.",
+   "She smiled broadly."
+  ],
+  "plainMeaning": "in a general way",
+  "everyday": "in general",
+  "everydays": [
+   "mostly",
+   "widely",
+   "widely"
+  ],
+  "hebrew": "באופן כללי",
+  "decoys": [
+   "narrowly",
+   "exactly"
+  ],
+  "pairs": [
+   [
+    "I broadly agree with you.",
+    "I narrowly disagree with you."
+   ],
+   [
+    "The term is broadly used.",
+    "The term is rarely used."
+   ],
+   [
+    "She smiled broadly.",
+    "She frowned."
+   ]
+  ]
+ },
+ {
+  "word": "commonly",
+  "sentences": [
+   "The plant is commonly found here.",
+   "The word is commonly misspelled.",
+   "This illness commonly affects children."
+  ],
+  "plainMeaning": "in many cases or by many people",
+  "everyday": "often",
+  "everydays": [
+   "often",
+   "often",
+   "often"
+  ],
+  "hebrew": "בדרך כלל",
+  "decoys": [
+   "rarely",
+   "never"
+  ],
+  "pairs": [
+   [
+    "The plant is commonly found here.",
+    "The plant is rarely found here."
+   ],
+   [
+    "The word is commonly misspelled.",
+    "The word is never misspelled."
+   ],
+   [
+    "This illness commonly affects children.",
+    "This illness rarely affects children."
+   ]
+  ]
+ }
+]

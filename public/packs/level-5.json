@@ -1093,16 +1093,43 @@
     "l1Hebrew": "קֵרוּב"
   },
   {
-    "lemma": "arbitrary",
-    "level": 5,
-    "chillSentence": "Selecting a winner based on shoe size seems totally arbitrary.",
-    "sharpSentence": "The algorithm assigns arbitrary values to missing data points before running the main analysis.",
-    "l2Rephrase": "Based on random choice",
-    "synonymDistractors": [
-      "strictly logical",
-      "carefully planned"
+    "word": "arbitrary",
+    "difficulty": 5,
+    "sentences": [
+      "The choice seemed arbitrary.",
+      "An arbitrary rule is hard to accept.",
+      "The judge made an arbitrary decision."
     ],
-    "l1Hebrew": "שִׂרְטֻטִי"
+    "plainMeaning": "based on chance, not on a reason",
+    "everyday": "random",
+    "everydays": [
+      "random",
+      "random",
+      "random"
+    ],
+    "trueMeaningPair": {
+      "correct": "The choice seemed arbitrary.",
+      "flippedLogic": "The choice seemed planned."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The choice seemed arbitrary.",
+        "flippedLogic": "The choice seemed planned."
+      },
+      {
+        "correct": "An random rule is hard to accept.",
+        "flippedLogic": "A clear rule is easy to accept."
+      },
+      {
+        "correct": "The judge made an arbitrary decision.",
+        "flippedLogic": "The judge made a careful decision."
+      }
+    ],
+    "decoys": [
+      "planned",
+      "fair"
+    ],
+    "hebrew": "שרירותי"
   },
   {
     "lemma": "archaeology",
@@ -1177,28 +1204,82 @@
     "l1Hebrew": "מַצְאֵף עַתִּיק"
   },
   {
-    "lemma": "artificial",
-    "level": 5,
-    "chillSentence": "The flowers in the vase are completely artificial and made of plastic.",
-    "sharpSentence": "Modern artificial intelligence algorithms process vast datasets to recognize complex patterns and drive autonomous systems.",
-    "l2Rephrase": "Made by humans rather than nature",
-    "synonymDistractors": [
-      "Extremely rare",
-      "Very colorful"
+    "word": "artificial",
+    "difficulty": 5,
+    "sentences": [
+      "The lake is artificial.",
+      "They use artificial flowers.",
+      "Many drinks contain artificial sweeteners."
     ],
-    "l1Hebrew": "מלאכותי"
+    "plainMeaning": "made by people, not natural",
+    "everyday": "man-made",
+    "everydays": [
+      "man-made",
+      "fake",
+      "man-made"
+    ],
+    "trueMeaningPair": {
+      "correct": "The lake is artificial.",
+      "flippedLogic": "The lake is natural."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The lake is artificial.",
+        "flippedLogic": "The lake is natural."
+      },
+      {
+        "correct": "They use artificial flowers.",
+        "flippedLogic": "They use fresh flowers."
+      },
+      {
+        "correct": "Many drinks contain artificial sweeteners.",
+        "flippedLogic": "Many drinks contain natural sweeteners."
+      }
+    ],
+    "decoys": [
+      "natural",
+      "real"
+    ],
+    "hebrew": "מלאכותי"
   },
   {
-    "lemma": "artistic",
-    "level": 5,
-    "chillSentence": "She showed great artistic skill when painting the portrait of her cat.",
-    "sharpSentence": "The artistic movement emphasized individual expression and broke away from traditional academic painting standards.",
-    "l2Rephrase": "Showing creative skill and imagination",
-    "synonymDistractors": [
-      "Strictly scientific",
-      "Mathematically precise"
+    "word": "artistic",
+    "difficulty": 5,
+    "sentences": [
+      "She has real artistic talent.",
+      "He comes from an artistic family.",
+      "The room has an artistic feel."
     ],
-    "l1Hebrew": "אמנותי"
+    "plainMeaning": "showing skill in art",
+    "everyday": "creative",
+    "everydays": [
+      "creative",
+      "creative",
+      "creative"
+    ],
+    "trueMeaningPair": {
+      "correct": "She has real artistic talent.",
+      "flippedLogic": "She has real athletic talent."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She has real artistic talent.",
+        "flippedLogic": "She has real athletic talent."
+      },
+      {
+        "correct": "He comes from an artistic family.",
+        "flippedLogic": "He comes from a dull family."
+      },
+      {
+        "correct": "The room has an artistic feel.",
+        "flippedLogic": "The room has a plain feel."
+      }
+    ],
+    "decoys": [
+      "dull",
+      "careless"
+    ],
+    "hebrew": "אמנותי"
   },
   {
     "lemma": "artwork",
@@ -1249,16 +1330,43 @@
     "l1Hebrew": "מטלה"
   },
   {
-    "lemma": "athletic",
-    "level": 5,
-    "chillSentence": "My younger brother is very athletic and plays soccer every single afternoon.",
-    "sharpSentence": "Regular physical training improves cardiovascular endurance and enhances overall athletic performance in competitive sports.",
-    "l2Rephrase": "Good at sports and physically active",
-    "synonymDistractors": [
-      "Deeply artistic",
-      "Mentally exhausted"
+    "word": "athletic",
+    "difficulty": 5,
+    "sentences": [
+      "He has an athletic build.",
+      "She is tall and athletic.",
+      "The school has an athletic club."
     ],
-    "l1Hebrew": "אתלטי"
+    "plainMeaning": "strong and good at sport",
+    "everyday": "sporty",
+    "everydays": [
+      "sporty",
+      "sporty",
+      "sports"
+    ],
+    "trueMeaningPair": {
+      "correct": "He has an athletic build.",
+      "flippedLogic": "He has a frail build."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He has an athletic build.",
+        "flippedLogic": "He has a frail build."
+      },
+      {
+        "correct": "She is tall and athletic.",
+        "flippedLogic": "She is tall and frail."
+      },
+      {
+        "correct": "The school has an athletic club.",
+        "flippedLogic": "The school has a chess club."
+      }
+    ],
+    "decoys": [
+      "weak",
+      "lazy"
+    ],
+    "hebrew": "אתלטי"
   },
   {
     "lemma": "atom",
@@ -1595,16 +1703,43 @@
     "hebrew": "מוזר"
   },
   {
-    "lemma": "blank",
-    "level": 5,
-    "chillSentence": "My mind went completely blank during the history quiz.",
-    "sharpSentence": "The database query returned a blank field where the timestamp should be.",
-    "l2Rephrase": "empty with nothing inside",
-    "synonymDistractors": [
-      "fully packed",
-      "brightly colored"
+    "word": "blank",
+    "difficulty": 5,
+    "sentences": [
+      "Leave the last page blank.",
+      "He handed in a blank sheet.",
+      "My mind went blank."
     ],
-    "l1Hebrew": "ריק"
+    "plainMeaning": "with nothing written or printed on it",
+    "everyday": "empty",
+    "everydays": [
+      "empty",
+      "empty",
+      "empty"
+    ],
+    "trueMeaningPair": {
+      "correct": "Leave the last page blank.",
+      "flippedLogic": "Fill the last page."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Leave the last page blank.",
+        "flippedLogic": "Fill the last page."
+      },
+      {
+        "correct": "He handed in a blank sheet.",
+        "flippedLogic": "He handed in a full sheet."
+      },
+      {
+        "correct": "My mind went blank.",
+        "flippedLogic": "My mind filled up."
+      }
+    ],
+    "decoys": [
+      "full",
+      "dark"
+    ],
+    "hebrew": "ריק"
   },
   {
     "lemma": "bleed",
@@ -1679,16 +1814,43 @@
     "l1Hebrew": "תקלה / פירוט"
   },
   {
-    "lemma": "broadly",
-    "level": 5,
-    "chillSentence": "She spoke broadly about her future career plans at dinner.",
-    "sharpSentence": "The new policy applies broadly across all departments within the organization.",
-    "l2Rephrase": "in general terms without details",
-    "synonymDistractors": [
-      "very quietly",
-      "strictly speaking"
+    "word": "broadly",
+    "difficulty": 5,
+    "sentences": [
+      "I broadly agree with you.",
+      "The term is broadly used.",
+      "She smiled broadly."
     ],
-    "l1Hebrew": "באופן כללי"
+    "plainMeaning": "in a general way",
+    "everyday": "in general",
+    "everydays": [
+      "mostly",
+      "widely",
+      "widely"
+    ],
+    "trueMeaningPair": {
+      "correct": "I broadly agree with you.",
+      "flippedLogic": "I narrowly disagree with you."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I broadly agree with you.",
+        "flippedLogic": "I narrowly disagree with you."
+      },
+      {
+        "correct": "The term is broadly used.",
+        "flippedLogic": "The term is rarely used."
+      },
+      {
+        "correct": "She smiled broadly.",
+        "flippedLogic": "She frowned."
+      }
+    ],
+    "decoys": [
+      "narrowly",
+      "exactly"
+    ],
+    "hebrew": "באופן כללי"
   },
   {
     "lemma": "bubble",
@@ -1907,28 +2069,82 @@
     "l1Hebrew": "אפיון"
   },
   {
-    "lemma": "cheat",
-    "level": 5,
-    "chillSentence": "He tried to cheat on the difficult history vocabulary test.",
-    "sharpSentence": "Advanced algorithms can easily detect attempts to cheat the automated online proctoring system.",
-    "l2Rephrase": "act dishonestly to gain advantage",
-    "synonymDistractors": [
-      "study hard",
-      "follow rules"
+    "word": "cheat",
+    "difficulty": 5,
+    "sentences": [
+      "He was caught trying to cheat.",
+      "Do not cheat your customers.",
+      "Some players cheat at cards."
     ],
-    "l1Hebrew": "לרמות"
+    "plainMeaning": "to act dishonestly to get an advantage",
+    "everyday": "trick",
+    "everydays": [
+      "play unfairly",
+      "trick",
+      "play unfairly"
+    ],
+    "trueMeaningPair": {
+      "correct": "He was caught trying to play unfairly.",
+      "flippedLogic": "He was caught trying to win fairly."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He was caught trying to play unfairly.",
+        "flippedLogic": "He was caught trying to win fairly."
+      },
+      {
+        "correct": "Do not cheat your customers.",
+        "flippedLogic": "Do not thank your customers."
+      },
+      {
+        "correct": "Some players cheat at cards.",
+        "flippedLogic": "Some players always win at cards."
+      }
+    ],
+    "decoys": [
+      "help",
+      "pay"
+    ],
+    "hebrew": "לרמות"
   },
   {
-    "lemma": "cheer",
-    "level": 5,
-    "chillSentence": "The loud crowd let out a huge cheer for the team.",
-    "sharpSentence": "Supporters began to cheer wildly as the players finally entered the packed stadium.",
-    "l2Rephrase": "shout out of joy or praise",
-    "synonymDistractors": [
-      "whisper quietly",
-      "sigh deeply"
+    "word": "cheer",
+    "difficulty": 5,
+    "sentences": [
+      "Fans cheer when the team scores.",
+      "The crowd began to cheer.",
+      "Nothing could cheer him up."
     ],
-    "l1Hebrew": "לעודד"
+    "plainMeaning": "to shout in support or happiness",
+    "everyday": "shout for",
+    "everydays": [
+      "shout",
+      "shout with joy",
+      "lift"
+    ],
+    "trueMeaningPair": {
+      "correct": "Fans cheer when the team scores.",
+      "flippedLogic": "Fans boo when the team scores."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Fans cheer when the team scores.",
+        "flippedLogic": "Fans boo when the team scores."
+      },
+      {
+        "correct": "The crowd began to cheer.",
+        "flippedLogic": "The crowd began to boo."
+      },
+      {
+        "correct": "Nothing could cheer him up.",
+        "flippedLogic": "Nothing could ruin him."
+      }
+    ],
+    "decoys": [
+      "boo",
+      "mourn"
+    ],
+    "hebrew": "לעודד"
   },
   {
     "lemma": "chemistry",
@@ -2119,16 +2335,43 @@
     "l1Hebrew": "ציוויליזציה"
   },
   {
-    "lemma": "clarify",
-    "level": 5,
-    "chillSentence": "Can you clarify what time we are meeting tomorrow?",
-    "sharpSentence": "The researcher conducted further tests to clarify the ambiguous experimental results.",
-    "l2Rephrase": "to make something easier to understand",
-    "synonymDistractors": [
-      "to make dark",
-      "to confuse further"
+    "word": "clarify",
+    "difficulty": 5,
+    "sentences": [
+      "Can you clarify what you mean?",
+      "The teacher will clarify the rules.",
+      "A diagram may clarify the idea."
     ],
-    "l1Hebrew": "להבהיר"
+    "plainMeaning": "to make something easier to understand",
+    "everyday": "explain",
+    "everydays": [
+      "explain",
+      "explain",
+      "explain"
+    ],
+    "trueMeaningPair": {
+      "correct": "Can you clarify what you mean?",
+      "flippedLogic": "Can you confuse what you mean?"
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Can you clarify what you mean?",
+        "flippedLogic": "Can you confuse what you mean?"
+      },
+      {
+        "correct": "The teacher will clarify the rules.",
+        "flippedLogic": "The teacher will hide the rules."
+      },
+      {
+        "correct": "A diagram may explain the idea.",
+        "flippedLogic": "A diagram may cloud the idea."
+      }
+    ],
+    "decoys": [
+      "confuse",
+      "hide"
+    ],
+    "hebrew": "להבהיר"
   },
   {
     "lemma": "classification",
@@ -2201,16 +2444,43 @@
     "l1Hebrew": "חימר"
   },
   {
-    "lemma": "clever",
-    "level": 5,
-    "chillSentence": "The clever boy solved the puzzle in under a minute.",
-    "sharpSentence": "Engineers devised a clever algorithm to optimize database query performance.",
-    "l2Rephrase": "smart and quick at learning",
-    "synonymDistractors": [
-      "slow and clumsy",
-      "bored and tired"
+    "word": "clever",
+    "difficulty": 5,
+    "sentences": [
+      "She is a clever student.",
+      "That was a clever trick.",
+      "The fox is a clever animal."
     ],
-    "l1Hebrew": "פיקח, חכם"
+    "plainMeaning": "quick at learning and understanding",
+    "everyday": "smart",
+    "everydays": [
+      "smart",
+      "smart",
+      "smart"
+    ],
+    "trueMeaningPair": {
+      "correct": "She is a clever student.",
+      "flippedLogic": "She is a foolish student."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is a clever student.",
+        "flippedLogic": "She is a foolish student."
+      },
+      {
+        "correct": "That was a clever trick.",
+        "flippedLogic": "That was a silly trick."
+      },
+      {
+        "correct": "The fox is a clever animal.",
+        "flippedLogic": "The fox is a slow animal."
+      }
+    ],
+    "decoys": [
+      "foolish",
+      "slow"
+    ],
+    "hebrew": "חכם"
   },
   {
     "lemma": "click",
@@ -2393,16 +2663,43 @@
     "l1Hebrew": "סחורה"
   },
   {
-    "lemma": "commonly",
-    "level": 5,
-    "chillSentence": "Cats are commonly known for sleeping most of the afternoon.",
-    "sharpSentence": "This specific genetic mutation is commonly found in populations of northern European descent.",
-    "l2Rephrase": "In most cases or usually",
-    "synonymDistractors": [
-      "Rarely ever",
-      "With difficulty"
+    "word": "commonly",
+    "difficulty": 5,
+    "sentences": [
+      "The plant is commonly found here.",
+      "The word is commonly misspelled.",
+      "This illness commonly affects children."
     ],
-    "l1Hebrew": "באופן נפוץ"
+    "plainMeaning": "in many cases or by many people",
+    "everyday": "often",
+    "everydays": [
+      "often",
+      "often",
+      "often"
+    ],
+    "trueMeaningPair": {
+      "correct": "The plant is commonly found here.",
+      "flippedLogic": "The plant is rarely found here."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The plant is commonly found here.",
+        "flippedLogic": "The plant is rarely found here."
+      },
+      {
+        "correct": "The word is commonly misspelled.",
+        "flippedLogic": "The word is never misspelled."
+      },
+      {
+        "correct": "This illness commonly affects children.",
+        "flippedLogic": "This illness rarely affects children."
+      }
+    ],
+    "decoys": [
+      "rarely",
+      "never"
+    ],
+    "hebrew": "בדרך כלל"
   },
   {
     "lemma": "communicative",
@@ -2487,15 +2784,42 @@
     "l1Hebrew": "השוואתי"
   },
   {
-    "lemma": "compensate",
-    "level": 5,
-    "chillSentence": "My boss promised to compensate me for working extra hours today.",
-    "sharpSentence": "Engineers added a special ballast weight to compensate for the sudden structural imbalance.",
-    "l2Rephrase": "to make up for something",
-    "synonymDistractors": [
-      "to complicate matters",
-      "to complete a task"
+    "word": "compensate",
+    "difficulty": 5,
+    "sentences": [
+      "The firm will compensate the victims.",
+      "Extra effort cannot compensate for poor planning.",
+      "Strong lenses compensate for weak eyesight."
     ],
-    "l1Hebrew": "לפצות"
+    "plainMeaning": "to give something to balance a loss or harm",
+    "everyday": "make up",
+    "everydays": [
+      "pay back",
+      "make up",
+      "make up"
+    ],
+    "trueMeaningPair": {
+      "correct": "The firm will compensate the victims.",
+      "flippedLogic": "The firm will blame the victims."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The firm will compensate the victims.",
+        "flippedLogic": "The firm will blame the victims."
+      },
+      {
+        "correct": "Extra effort cannot compensate for poor planning.",
+        "flippedLogic": "Extra effort cannot cause poor planning."
+      },
+      {
+        "correct": "Strong lenses compensate for weak eyesight.",
+        "flippedLogic": "Strong lenses cause weak eyesight."
+      }
+    ],
+    "decoys": [
+      "punish",
+      "ignore"
+    ],
+    "hebrew": "לפצות"
   }
 ]
