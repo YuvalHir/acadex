@@ -372,6 +372,7 @@ export function App() {
 
   return (
     <div className="min-h-dvh bg-[var(--bg-canvas)] text-[var(--text-primary)]">
+      <div className="status-bar-solid" aria-hidden="true" />
       <main className="pt-safe mx-auto max-w-2xl px-4 pb-28">
         <div className="mb-2 flex shrink-0 items-center justify-between pt-1">
           <div className="flex items-center gap-2">
