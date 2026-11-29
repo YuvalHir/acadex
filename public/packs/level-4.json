@@ -1473,16 +1473,43 @@
     "hebrew": "קשיש"
   },
   {
-    "lemma": "owe",
-    "level": 4,
-    "chillSentence": "I owe my best friend five dollars for lunch today.",
-    "sharpSentence": "Modern corporations often owe significant financial debts to international banking institutions.",
-    "l2Rephrase": "to need to pay someone",
-    "synonymDistractors": [
-      "to gift freely",
-      "to steal away"
+    "word": "owe",
+    "difficulty": 4,
+    "sentences": [
+      "I owe you ten shekels.",
+      "They owe the bank a lot of money.",
+      "How much do we owe?"
     ],
-    "l1Hebrew": "להיות חייב"
+    "plainMeaning": "to have to pay money back to someone",
+    "everyday": "have to pay",
+    "everydays": [
+      "have to pay you",
+      "have to pay the bank",
+      "have to pay"
+    ],
+    "trueMeaningPair": {
+      "correct": "I owe you ten shekels.",
+      "flippedLogic": "I lend you ten shekels."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I owe you ten shekels.",
+        "flippedLogic": "I lend you ten shekels."
+      },
+      {
+        "correct": "They owe the bank a lot of money.",
+        "flippedLogic": "They lend the bank a lot of money."
+      },
+      {
+        "correct": "How much do we owe?",
+        "flippedLogic": "How much do we earn?"
+      }
+    ],
+    "decoys": [
+      "lend",
+      "earn"
+    ],
+    "hebrew": "חייב"
   },
   {
     "lemma": "governor",
@@ -10568,28 +10595,82 @@
     "l1Hebrew": "עמק"
   },
   {
-    "lemma": "float",
-    "level": 4,
-    "chillSentence": "The empty plastic bottle started to float down the river.",
-    "sharpSentence": "Satellites float in a stable orbit above the Earth's atmosphere.",
-    "l2Rephrase": "to stay on top of liquid",
-    "synonymDistractors": [
-      "to sink quickly",
-      "to freeze solid"
+    "word": "float",
+    "difficulty": 4,
+    "sentences": [
+      "Wood will float.",
+      "The boat began to float away.",
+      "Can you float?"
     ],
-    "l1Hebrew": "לצוף"
+    "plainMeaning": "to stay on the top of water without sinking",
+    "everyday": "rest on water",
+    "everydays": [
+      "stay on top of the water",
+      "drift",
+      "stay up on the water"
+    ],
+    "trueMeaningPair": {
+      "correct": "Wood will float.",
+      "flippedLogic": "Wood will sink."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Wood will float.",
+        "flippedLogic": "Wood will sink."
+      },
+      {
+        "correct": "The boat began to float away.",
+        "flippedLogic": "The boat began to sink down."
+      },
+      {
+        "correct": "Can you float?",
+        "flippedLogic": "Can you sink?"
+      }
+    ],
+    "decoys": [
+      "sink",
+      "melt"
+    ],
+    "hebrew": "לצוף"
   },
   {
-    "lemma": "mad",
-    "level": 4,
-    "chillSentence": "My older brother got mad when I broke his guitar.",
-    "sharpSentence": "Researchers observed unusual behavior that suggested the animals had gone mad.",
-    "l2Rephrase": "feeling very angry or insane",
-    "synonymDistractors": [
-      "extremely joyful",
-      "slightly tired"
+    "word": "mad",
+    "difficulty": 4,
+    "sentences": [
+      "She is mad at her brother.",
+      "He got mad and shouted.",
+      "Don't be mad at me."
     ],
-    "l1Hebrew": "כועס"
+    "plainMeaning": "very angry",
+    "everyday": "angry",
+    "everydays": [
+      "angry",
+      "angry",
+      "angry"
+    ],
+    "trueMeaningPair": {
+      "correct": "She is mad at her brother.",
+      "flippedLogic": "She is happy with her brother."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is mad at her brother.",
+        "flippedLogic": "She is happy with her brother."
+      },
+      {
+        "correct": "He got mad and shouted.",
+        "flippedLogic": "He got calm and smiled."
+      },
+      {
+        "correct": "Don't be mad at me.",
+        "flippedLogic": "Don't be kind to me."
+      }
+    ],
+    "decoys": [
+      "happy",
+      "calm"
+    ],
+    "hebrew": "כועס"
   },
   {
     "lemma": "greatly",
@@ -10604,16 +10685,43 @@
     "l1Hebrew": "במידה רבה"
   },
   {
-    "lemma": "visible",
-    "level": 4,
-    "chillSentence": "The distant mountain peaks were clearly visible this bright morning.",
-    "sharpSentence": "Microscopic cellular structures become visible only under high magnification lenses.",
-    "l2Rephrase": "able to be seen easily",
-    "synonymDistractors": [
-      "totally invisible",
-      "audible clearly"
+    "word": "visible",
+    "difficulty": 4,
+    "sentences": [
+      "The mountain is visible from here.",
+      "The stain was clearly visible.",
+      "Stars are visible tonight."
     ],
-    "l1Hebrew": "נראה"
+    "plainMeaning": "able to be seen",
+    "everyday": "able to be seen",
+    "everydays": [
+      "able to be seen",
+      "able to be seen",
+      "able to be seen"
+    ],
+    "trueMeaningPair": {
+      "correct": "The mountain is visible from here.",
+      "flippedLogic": "The mountain is hidden from here."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The mountain is visible from here.",
+        "flippedLogic": "The mountain is hidden from here."
+      },
+      {
+        "correct": "The stain was clearly visible.",
+        "flippedLogic": "The stain was clearly hidden."
+      },
+      {
+        "correct": "Stars are visible tonight.",
+        "flippedLogic": "Stars are hidden tonight."
+      }
+    ],
+    "decoys": [
+      "hidden",
+      "distant"
+    ],
+    "hebrew": "נראה"
   },
   {
     "lemma": "electric",
@@ -10689,16 +10797,43 @@
     "l1Hebrew": "עבד"
   },
   {
-    "lemma": "wealthy",
-    "level": 4,
-    "chillSentence": "The wealthy family bought a massive beach house last summer.",
-    "sharpSentence": "Economic policies often widen the widening gap between wealthy nations and developing states.",
-    "l2Rephrase": "having a lot of money",
-    "synonymDistractors": [
-      "emotionally stable",
-      "chronically tired"
+    "word": "wealthy",
+    "difficulty": 4,
+    "sentences": [
+      "She comes from a wealthy family.",
+      "The wealthy man gave to charity.",
+      "They live in a wealthy suburb."
     ],
-    "l1Hebrew": "עשיר"
+    "plainMeaning": "having a lot of money",
+    "everyday": "rich",
+    "everydays": [
+      "rich",
+      "rich",
+      "rich"
+    ],
+    "trueMeaningPair": {
+      "correct": "She comes from a wealthy family.",
+      "flippedLogic": "She comes from a poor family."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She comes from a wealthy family.",
+        "flippedLogic": "She comes from a poor family."
+      },
+      {
+        "correct": "The wealthy man gave to charity.",
+        "flippedLogic": "The poor man gave to charity."
+      },
+      {
+        "correct": "They live in a wealthy suburb.",
+        "flippedLogic": "They live in a poor suburb."
+      }
+    ],
+    "decoys": [
+      "poor",
+      "hungry"
+    ],
+    "hebrew": "עשיר"
   },
   {
     "lemma": "architecture",
@@ -10831,16 +10966,43 @@
     "l1Hebrew": "איור"
   },
   {
-    "lemma": "burst",
-    "level": 4,
-    "chillSentence": "The old water pipe will likely burst this freezing winter.",
-    "sharpSentence": "The high-pressure container began to burst when subjected to extreme thermal stress.",
-    "l2Rephrase": "to break open or apart suddenly",
-    "synonymDistractors": [
-      "to glue together securely",
-      "to stretch very slowly"
+    "word": "burst",
+    "difficulty": 4,
+    "sentences": [
+      "The balloon will burst.",
+      "A pipe can burst in winter.",
+      "The bubble began to burst."
     ],
-    "l1Hebrew": "להתפקע"
+    "plainMeaning": "to break open suddenly because of pressure",
+    "everyday": "split open",
+    "everydays": [
+      "split open",
+      "split open",
+      "split open"
+    ],
+    "trueMeaningPair": {
+      "correct": "The balloon will burst.",
+      "flippedLogic": "The balloon will inflate."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The balloon will burst.",
+        "flippedLogic": "The balloon will inflate."
+      },
+      {
+        "correct": "A pipe can burst in winter.",
+        "flippedLogic": "A pipe can melt in winter."
+      },
+      {
+        "correct": "The bubble began to burst.",
+        "flippedLogic": "The bubble began to grow."
+      }
+    ],
+    "decoys": [
+      "inflate",
+      "melt"
+    ],
+    "hebrew": "להתפוצץ"
   },
   {
     "lemma": "privilege",
@@ -11119,16 +11281,43 @@
     "l1Hebrew": "מלח"
   },
   {
-    "lemma": "glance",
-    "level": 4,
-    "chillSentence": "She took a quick glance at her shiny watch.",
-    "sharpSentence": "A brief glance through the telescope revealed distant celestial phenomena.",
-    "l2Rephrase": "A quick look at something",
-    "synonymDistractors": [
-      "a long stare",
-      "a blind touch"
+    "word": "glance",
+    "difficulty": 4,
+    "sentences": [
+      "She tried to glance at the clock.",
+      "He did not even glance at me.",
+      "I will glance at the report."
     ],
-    "l1Hebrew": "מבט חטוף"
+    "plainMeaning": "to look at something quickly",
+    "everyday": "take a quick look",
+    "everydays": [
+      "take a quick look",
+      "take a quick look",
+      "take a quick look"
+    ],
+    "trueMeaningPair": {
+      "correct": "She tried to glance at the clock.",
+      "flippedLogic": "She tried to stare at the clock."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She tried to glance at the clock.",
+        "flippedLogic": "She tried to stare at the clock."
+      },
+      {
+        "correct": "He did not even glance at me.",
+        "flippedLogic": "He did not even stare at me."
+      },
+      {
+        "correct": "I will glance at the report.",
+        "flippedLogic": "I will study the report."
+      }
+    ],
+    "decoys": [
+      "stare",
+      "study"
+    ],
+    "hebrew": "מבט חטוף"
   },
   {
     "lemma": "opera",
@@ -11275,28 +11464,82 @@
     "l1Hebrew": "לחבק"
   },
   {
-    "lemma": "praise",
-    "level": 4,
-    "chillSentence": "The teacher gave the students a lot of praise today.",
-    "sharpSentence": "The scientific community offered high praise for her groundbreaking discovery.",
-    "l2Rephrase": "expressing strong approval or admiration",
-    "synonymDistractors": [
-      "harsh criticism",
-      "silent ignoring"
+    "word": "praise",
+    "difficulty": 4,
+    "sentences": [
+      "Teachers praise hard work.",
+      "The critics will praise the film.",
+      "She did not praise anyone."
     ],
-    "l1Hebrew": "שבח"
+    "plainMeaning": "to say that someone or something is very good",
+    "everyday": "say good things about",
+    "everydays": [
+      "say good things about",
+      "say good things about",
+      "say good things about"
+    ],
+    "trueMeaningPair": {
+      "correct": "Teachers praise hard work.",
+      "flippedLogic": "Teachers blame hard work."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Teachers praise hard work.",
+        "flippedLogic": "Teachers blame hard work."
+      },
+      {
+        "correct": "The critics will praise the film.",
+        "flippedLogic": "The critics will blame the film."
+      },
+      {
+        "correct": "She did not praise anyone.",
+        "flippedLogic": "She did not blame anyone."
+      }
+    ],
+    "decoys": [
+      "blame",
+      "ignore"
+    ],
+    "hebrew": "לשבח"
   },
   {
-    "lemma": "silent",
-    "level": 4,
-    "chillSentence": "The library was completely silent while everyone studied hard.",
-    "sharpSentence": "The software runs a silent update in the background without user intervention.",
-    "l2Rephrase": "making no sound at all",
-    "synonymDistractors": [
-      "very loud",
-      "constantly noisy"
+    "word": "silent",
+    "difficulty": 4,
+    "sentences": [
+      "The room fell silent.",
+      "He stayed silent during dinner.",
+      "The streets were silent at dawn."
     ],
-    "l1Hebrew": "שקט"
+    "plainMeaning": "making no sound",
+    "everyday": "quiet",
+    "everydays": [
+      "quiet",
+      "quiet",
+      "quiet"
+    ],
+    "trueMeaningPair": {
+      "correct": "The room fell silent.",
+      "flippedLogic": "The room fell noisy."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The room fell silent.",
+        "flippedLogic": "The room fell noisy."
+      },
+      {
+        "correct": "He stayed silent during dinner.",
+        "flippedLogic": "He stayed noisy during dinner."
+      },
+      {
+        "correct": "The streets were silent at dawn.",
+        "flippedLogic": "The streets were noisy at dawn."
+      }
+    ],
+    "decoys": [
+      "noisy",
+      "busy"
+    ],
+    "hebrew": "שקט"
   },
   {
     "lemma": "pump",
@@ -11503,16 +11746,43 @@
     "l1Hebrew": "לְהַשְׁעֵשׁ / לְהִתְחַשֵּׁב בְּ-"
   },
   {
-    "lemma": "fantastic",
-    "level": 4,
-    "chillSentence": "We had a fantastic time exploring the city during our vacation.",
-    "sharpSentence": "The simulation generated fantastic visual artifacts due to rendering pipeline memory overflows.",
-    "l2Rephrase": "Extremely good or remarkably imaginative.",
-    "synonymDistractors": [
-      "completely mediocre",
-      "boring and predictable"
+    "word": "fantastic",
+    "difficulty": 4,
+    "sentences": [
+      "We had a fantastic holiday.",
+      "The food was fantastic.",
+      "It was a fantastic goal."
     ],
-    "l1Hebrew": "פַּנְטַסְטִי / נֶהֱדָר"
+    "plainMeaning": "extremely good",
+    "everyday": "wonderful",
+    "everydays": [
+      "wonderful",
+      "wonderful",
+      "wonderful"
+    ],
+    "trueMeaningPair": {
+      "correct": "We had a fantastic holiday.",
+      "flippedLogic": "We had a terrible holiday."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We had a fantastic holiday.",
+        "flippedLogic": "We had a terrible holiday."
+      },
+      {
+        "correct": "The food was fantastic.",
+        "flippedLogic": "The food was terrible."
+      },
+      {
+        "correct": "It was a fantastic goal.",
+        "flippedLogic": "It was an average goal."
+      }
+    ],
+    "decoys": [
+      "terrible",
+      "average"
+    ],
+    "hebrew": "נפלא"
   },
   {
     "lemma": "assign",
@@ -11551,16 +11821,43 @@
     "l1Hebrew": "הִיסְטוֹרִי"
   },
   {
-    "lemma": "injure",
-    "level": 4,
-    "chillSentence": "Be careful on the stairs so you do not injure yourself.",
-    "sharpSentence": "Athletes must warm up thoroughly to avoid muscle tears and other ways to injure tissue.",
-    "l2Rephrase": "to cause physical harm or damage",
-    "synonymDistractors": [
-      "to heal completely",
-      "to evaluate risk"
+    "word": "injure",
+    "difficulty": 4,
+    "sentences": [
+      "Falling can injure your back.",
+      "The crash did injure three people.",
+      "Be careful not to injure yourself."
     ],
-    "l1Hebrew": "לפצוע"
+    "plainMeaning": "to harm a person or animal physically",
+    "everyday": "hurt",
+    "everydays": [
+      "hurt",
+      "hurt",
+      "hurt"
+    ],
+    "trueMeaningPair": {
+      "correct": "Falling can injure your back.",
+      "flippedLogic": "Falling can heal your back."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Falling can injure your back.",
+        "flippedLogic": "Falling can heal your back."
+      },
+      {
+        "correct": "The crash did injure three people.",
+        "flippedLogic": "The crash did heal three people."
+      },
+      {
+        "correct": "Be careful not to injure yourself.",
+        "flippedLogic": "Be careful not to heal yourself."
+      }
+    ],
+    "decoys": [
+      "heal",
+      "protect"
+    ],
+    "hebrew": "לפצוע"
   },
   {
     "lemma": "remote",
@@ -11717,16 +12014,43 @@
     "l1Hebrew": "לנצח"
   },
   {
-    "lemma": "exceed",
-    "level": 4,
-    "chillSentence": "Our weekend road trip sales might exceed last month's total.",
-    "sharpSentence": "The processing speed of the new quantum chip can exceed traditional binary limits.",
-    "l2Rephrase": "be greater than a number",
-    "synonymDistractors": [
-      "fall below",
-      "stay equal"
+    "word": "exceed",
+    "difficulty": 4,
+    "sentences": [
+      "Costs may exceed the budget.",
+      "Do not exceed the speed limit.",
+      "The results exceed our hopes."
     ],
-    "l1Hebrew": "לעבור, לחרוג"
+    "plainMeaning": "to be more than a number or limit",
+    "everyday": "go beyond",
+    "everydays": [
+      "go beyond",
+      "go beyond",
+      "go beyond"
+    ],
+    "trueMeaningPair": {
+      "correct": "Costs may exceed the budget.",
+      "flippedLogic": "Costs may fall short of the budget."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Costs may exceed the budget.",
+        "flippedLogic": "Costs may fall short of the budget."
+      },
+      {
+        "correct": "Do not exceed the speed limit.",
+        "flippedLogic": "Do not reach the speed limit."
+      },
+      {
+        "correct": "The results exceed our hopes.",
+        "flippedLogic": "The results fall short of our hopes."
+      }
+    ],
+    "decoys": [
+      "reach",
+      "fall short of"
+    ],
+    "hebrew": "לחרוג"
   },
   {
     "lemma": "expenditure",
@@ -12374,16 +12698,43 @@
     "l1Hebrew": "היקף, טווח"
   },
   {
-    "lemma": "pretend",
-    "level": 4,
-    "chillSentence": "The kids like to pretend they are brave pirates on a ship.",
-    "sharpSentence": "Advanced biometric models can sometimes pretend to be genuine human authentication inputs.",
-    "l2Rephrase": "act as if something is true",
-    "synonymDistractors": [
-      "reveal honestly",
-      "understand clearly"
+    "word": "pretend",
+    "difficulty": 4,
+    "sentences": [
+      "Children like to pretend they are pirates.",
+      "Do not pretend you did not hear.",
+      "He tried to pretend he was asleep."
     ],
-    "l1Hebrew": "להעמיד פנים"
+    "plainMeaning": "to behave as if something is true when it is not",
+    "everyday": "act as if",
+    "everydays": [
+      "act as if",
+      "act as if",
+      "act as if"
+    ],
+    "trueMeaningPair": {
+      "correct": "Children like to pretend they are pirates.",
+      "flippedLogic": "Children like to admit they are pirates."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Children like to pretend they are pirates.",
+        "flippedLogic": "Children like to admit they are pirates."
+      },
+      {
+        "correct": "Do not pretend you did not hear.",
+        "flippedLogic": "Do not admit you did not hear."
+      },
+      {
+        "correct": "He tried to pretend he was asleep.",
+        "flippedLogic": "He tried to admit he was asleep."
+      }
+    ],
+    "decoys": [
+      "admit",
+      "believe"
+    ],
+    "hebrew": "להעמיד פנים"
   },
   {
     "lemma": "diversity",
@@ -12590,16 +12941,43 @@
     "l1Hebrew": "חָכָם"
   },
   {
-    "lemma": "neglect",
-    "level": 4,
-    "chillSentence": "Do not neglect your daily chores around the house.",
-    "sharpSentence": "Researchers found that prolonged cognitive neglect significantly reduces overall neural plasticity.",
-    "l2Rephrase": "fail to care for properly",
-    "synonymDistractors": [
-      "celebrate loudly",
-      "study carefully"
+    "word": "neglect",
+    "difficulty": 4,
+    "sentences": [
+      "Do not neglect your teeth.",
+      "They neglect the garden.",
+      "She would never neglect her duty."
     ],
-    "l1Hebrew": "הִזְנִיחַ"
+    "plainMeaning": "to not give enough care or attention to something",
+    "everyday": "fail to look after",
+    "everydays": [
+      "fail to look after",
+      "fail to look after",
+      "fail in"
+    ],
+    "trueMeaningPair": {
+      "correct": "Do not neglect your teeth.",
+      "flippedLogic": "Do not protect your teeth."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Do not neglect your teeth.",
+        "flippedLogic": "Do not protect your teeth."
+      },
+      {
+        "correct": "They neglect the garden.",
+        "flippedLogic": "They protect the garden."
+      },
+      {
+        "correct": "She would never neglect her duty.",
+        "flippedLogic": "She would never guard her duty."
+      }
+    ],
+    "decoys": [
+      "protect",
+      "guard"
+    ],
+    "hebrew": "להזניח"
   },
   {
     "lemma": "compose",
@@ -12794,16 +13172,43 @@
     "l1Hebrew": "מגלש סקי"
   },
   {
-    "lemma": "whisper",
-    "level": 4,
-    "chillSentence": "She shared a quiet whisper with her best friend at lunch.",
-    "sharpSentence": "Acoustic attenuation allows a low-amplitude whisper to remain private over short spatial distances.",
-    "l2Rephrase": "To speak very softly in breath.",
-    "synonymDistractors": [
-      "loud shout",
-      "heavy sigh"
+    "word": "whisper",
+    "difficulty": 4,
+    "sentences": [
+      "Please whisper in the library.",
+      "He began to whisper a secret.",
+      "The children whisper during the film."
     ],
-    "l1Hebrew": "לחש"
+    "plainMeaning": "to speak very quietly so others cannot hear",
+    "everyday": "speak very softly",
+    "everydays": [
+      "speak very softly",
+      "speak very softly",
+      "speak very softly"
+    ],
+    "trueMeaningPair": {
+      "correct": "Please whisper in the library.",
+      "flippedLogic": "Please shout in the library."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Please whisper in the library.",
+        "flippedLogic": "Please shout in the library."
+      },
+      {
+        "correct": "He began to whisper a secret.",
+        "flippedLogic": "He began to shout a secret."
+      },
+      {
+        "correct": "The children whisper during the film.",
+        "flippedLogic": "The children shout during the film."
+      }
+    ],
+    "decoys": [
+      "shout",
+      "sing"
+    ],
+    "hebrew": "ללחוש"
   },
   {
     "lemma": "rear",
@@ -13022,16 +13427,43 @@
     "l1Hebrew": "גזעי"
   },
   {
-    "lemma": "greet",
-    "level": 4,
-    "chillSentence": "Our friendly dog always runs to greet me at the door.",
-    "sharpSentence": "Diplomats traditionally greet foreign dignitaries with formal handshakes at the summit.",
-    "l2Rephrase": "Say hello to someone.",
-    "synonymDistractors": [
-      "Ignore completely",
-      "Drive away"
+    "word": "greet",
+    "difficulty": 4,
+    "sentences": [
+      "The host will greet the guests.",
+      "She went to greet her uncle.",
+      "Dogs greet their owners with joy."
     ],
-    "l1Hebrew": "לברך לשלום"
+    "plainMeaning": "to say hello to someone",
+    "everyday": "say hello to",
+    "everydays": [
+      "say hello to",
+      "say hello to",
+      "say hello to"
+    ],
+    "trueMeaningPair": {
+      "correct": "The host will greet the guests.",
+      "flippedLogic": "The host will ignore the guests."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The host will greet the guests.",
+        "flippedLogic": "The host will ignore the guests."
+      },
+      {
+        "correct": "She went to greet her uncle.",
+        "flippedLogic": "She went to ignore her uncle."
+      },
+      {
+        "correct": "Dogs greet their owners with joy.",
+        "flippedLogic": "Dogs ignore their owners with joy."
+      }
+    ],
+    "decoys": [
+      "ignore",
+      "chase"
+    ],
+    "hebrew": "לברך"
   },
   {
     "lemma": "hopefully",
@@ -13249,28 +13681,82 @@
     "l1Hebrew": "מדרגה"
   },
   {
-    "lemma": "hesitate",
-    "level": 4,
-    "chillSentence": "Do not hesitate to call if you need help.",
-    "sharpSentence": "Subjects tended to hesitate longer before choosing high-risk options in the decision-making experiment.",
-    "l2Rephrase": "pause before acting or speaking",
-    "synonymDistractors": [
-      "rush forward eagerly",
-      "decide instantly"
+    "word": "hesitate",
+    "difficulty": 4,
+    "sentences": [
+      "Do not hesitate to call.",
+      "She did not hesitate for a second.",
+      "He began to hesitate at the door."
     ],
-    "l1Hebrew": "להסס"
+    "plainMeaning": "to stop for a moment before doing something",
+    "everyday": "pause",
+    "everydays": [
+      "pause",
+      "pause",
+      "pause"
+    ],
+    "trueMeaningPair": {
+      "correct": "Do not hesitate to call.",
+      "flippedLogic": "Do not rush to call."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Do not hesitate to call.",
+        "flippedLogic": "Do not rush to call."
+      },
+      {
+        "correct": "She did not hesitate for a second.",
+        "flippedLogic": "She did not rush for a second."
+      },
+      {
+        "correct": "He began to hesitate at the door.",
+        "flippedLogic": "He began to rush at the door."
+      }
+    ],
+    "decoys": [
+      "rush",
+      "agree"
+    ],
+    "hebrew": "להסס"
   },
   {
-    "lemma": "shine",
-    "level": 4,
-    "chillSentence": "The sun began to shine through the heavy clouds.",
-    "sharpSentence": "Polished metallic surfaces tend to shine brightly when exposed to direct ultraviolet radiation.",
-    "l2Rephrase": "give off bright light",
-    "synonymDistractors": [
-      "absorb all color",
-      "produce loud sounds"
+    "word": "shine",
+    "difficulty": 4,
+    "sentences": [
+      "The sun began to shine.",
+      "Stars shine at night.",
+      "Her shoes shine like glass."
     ],
-    "l1Hebrew": "לזרוח"
+    "plainMeaning": "to give out or reflect bright light",
+    "everyday": "give out light",
+    "everydays": [
+      "give out light",
+      "give out light",
+      "gleam"
+    ],
+    "trueMeaningPair": {
+      "correct": "The sun began to shine.",
+      "flippedLogic": "The sun began to fade."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The sun began to shine.",
+        "flippedLogic": "The sun began to fade."
+      },
+      {
+        "correct": "Stars shine at night.",
+        "flippedLogic": "Stars fade at night."
+      },
+      {
+        "correct": "Her shoes shine like glass.",
+        "flippedLogic": "Her shoes fade like glass."
+      }
+    ],
+    "decoys": [
+      "fade",
+      "rain"
+    ],
+    "hebrew": "לזהור"
   },
   {
     "lemma": "motivation",
@@ -13633,16 +14119,43 @@
     "l1Hebrew": "בכל מקום בו"
   },
   {
-    "lemma": "bite",
-    "level": 4,
-    "chillSentence": "The hungry puppy took a big bite of the biscuit.",
-    "sharpSentence": "Certain spiders deliver a venomous bite that requires immediate medical intervention.",
-    "l2Rephrase": "To cut or grip with teeth.",
-    "synonymDistractors": [
-      "To wash gently",
-      "To speak loudly"
+    "word": "bite",
+    "difficulty": 4,
+    "sentences": [
+      "The dog did not bite me.",
+      "Do not bite your nails.",
+      "Mosquitoes bite at night."
     ],
-    "l1Hebrew": "נשיכה"
+    "plainMeaning": "to cut or hold something with your teeth",
+    "everyday": "cut with the teeth",
+    "everydays": [
+      "nip",
+      "chew",
+      "sting"
+    ],
+    "trueMeaningPair": {
+      "correct": "The dog did not bite me.",
+      "flippedLogic": "The dog did not lick me."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The dog did not bite me.",
+        "flippedLogic": "The dog did not lick me."
+      },
+      {
+        "correct": "Do not bite your nails.",
+        "flippedLogic": "Do not kiss your nails."
+      },
+      {
+        "correct": "Mosquitoes bite at night.",
+        "flippedLogic": "Mosquitoes sleep at night."
+      }
+    ],
+    "decoys": [
+      "lick",
+      "kiss"
+    ],
+    "hebrew": "לנשוך"
   },
   {
     "lemma": "printer",
@@ -13669,16 +14182,43 @@
     "l1Hebrew": "בראש ובראשונה"
   },
   {
-    "lemma": "anxious",
-    "level": 4,
-    "chillSentence": "She felt a bit anxious before her big singing audition.",
-    "sharpSentence": "Patients often report feeling anxious prior to undergoing magnetic resonance imaging.",
-    "l2Rephrase": "Worried and nervous about something.",
-    "synonymDistractors": [
-      "Calm and relaxed",
-      "Deeply bored"
+    "word": "anxious",
+    "difficulty": 4,
+    "sentences": [
+      "She felt anxious before the exam.",
+      "The anxious parents waited.",
+      "I am anxious about the result."
     ],
-    "l1Hebrew": "חרד"
+    "plainMeaning": "feeling nervous about what might happen",
+    "everyday": "worried",
+    "everydays": [
+      "worried",
+      "worried",
+      "worried"
+    ],
+    "trueMeaningPair": {
+      "correct": "She felt anxious before the exam.",
+      "flippedLogic": "She felt calm before the exam."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She felt anxious before the exam.",
+        "flippedLogic": "She felt calm before the exam."
+      },
+      {
+        "correct": "The anxious parents waited.",
+        "flippedLogic": "The calm parents waited."
+      },
+      {
+        "correct": "I am anxious about the result.",
+        "flippedLogic": "I am calm about the result."
+      }
+    ],
+    "decoys": [
+      "calm",
+      "bored"
+    ],
+    "hebrew": "חרד"
   },
   {
     "lemma": "adventure",
@@ -13873,16 +14413,43 @@
     "l1Hebrew": "בלבול"
   },
   {
-    "lemma": "hurry",
-    "level": 4,
-    "chillSentence": "Please hurry up or we will miss the bus.",
-    "sharpSentence": "Undue haste and a needless hurry often compromise the quality of experimental results.",
-    "l2Rephrase": "moving or acting with great speed",
-    "synonymDistractors": [
-      "slow pause",
-      "careful delay"
+    "word": "hurry",
+    "difficulty": 4,
+    "sentences": [
+      "We have to hurry to catch the bus.",
+      "There is no need to hurry.",
+      "She began to hurry down the stairs."
     ],
-    "l1Hebrew": "למהר"
+    "plainMeaning": "to move or act fast because there is little time",
+    "everyday": "move quickly",
+    "everydays": [
+      "move quickly",
+      "move quickly",
+      "move quickly"
+    ],
+    "trueMeaningPair": {
+      "correct": "We have to hurry to catch the bus.",
+      "flippedLogic": "We have to stroll to catch the bus."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We have to hurry to catch the bus.",
+        "flippedLogic": "We have to stroll to catch the bus."
+      },
+      {
+        "correct": "There is no need to hurry.",
+        "flippedLogic": "There is no need to stroll."
+      },
+      {
+        "correct": "She began to hurry down the stairs.",
+        "flippedLogic": "She began to stroll down the stairs."
+      }
+    ],
+    "decoys": [
+      "stroll",
+      "wait"
+    ],
+    "hebrew": "למהר"
   },
   {
     "lemma": "logic",
@@ -13909,16 +14476,43 @@
     "l1Hebrew": "שנוי במחלוקת"
   },
   {
-    "lemma": "raw",
-    "level": 4,
-    "chillSentence": "Sushi is made with raw fish and fresh rice.",
-    "sharpSentence": "Scientists processed the raw telemetry data to eliminate background noise and anomalies.",
-    "l2Rephrase": "unprocessed or in its natural state",
-    "synonymDistractors": [
-      "fully cooked",
-      "heavily filtered"
+    "word": "raw",
+    "difficulty": 4,
+    "sentences": [
+      "Do not eat raw chicken.",
+      "She likes raw carrots.",
+      "The meat was still raw."
     ],
-    "l1Hebrew": "גולמי"
+    "plainMeaning": "not cooked",
+    "everyday": "uncooked",
+    "everydays": [
+      "uncooked",
+      "uncooked",
+      "uncooked"
+    ],
+    "trueMeaningPair": {
+      "correct": "Do not eat raw chicken.",
+      "flippedLogic": "Do not eat cooked chicken."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Do not eat raw chicken.",
+        "flippedLogic": "Do not eat cooked chicken."
+      },
+      {
+        "correct": "She likes raw carrots.",
+        "flippedLogic": "She likes boiled carrots."
+      },
+      {
+        "correct": "The meat was still raw.",
+        "flippedLogic": "The meat was still hot."
+      }
+    ],
+    "decoys": [
+      "cooked",
+      "fried"
+    ],
+    "hebrew": "גולמי"
   },
   {
     "lemma": "grammar",
@@ -14053,16 +14647,43 @@
     "l1Hebrew": "אושר"
   },
   {
-    "lemma": "genuine",
-    "level": 4,
-    "chillSentence": "She wore a genuine smile when thanking her good friends.",
-    "sharpSentence": "Scientists tested the artifact to confirm it was a genuine historical specimen.",
-    "l2Rephrase": "Truly what something is said to be.",
-    "synonymDistractors": [
-      "clever copy",
-      "bright color"
+    "word": "genuine",
+    "difficulty": 4,
+    "sentences": [
+      "It is a genuine diamond.",
+      "She showed genuine concern.",
+      "Is the signature genuine?"
     ],
-    "l1Hebrew": "אמיתי"
+    "plainMeaning": "truly what it is said to be",
+    "everyday": "real",
+    "everydays": [
+      "real",
+      "real",
+      "real"
+    ],
+    "trueMeaningPair": {
+      "correct": "It is a genuine diamond.",
+      "flippedLogic": "It is a fake diamond."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It is a genuine diamond.",
+        "flippedLogic": "It is a fake diamond."
+      },
+      {
+        "correct": "She showed genuine concern.",
+        "flippedLogic": "She showed false concern."
+      },
+      {
+        "correct": "Is the signature genuine?",
+        "flippedLogic": "Is the signature fake?"
+      }
+    ],
+    "decoys": [
+      "fake",
+      "false"
+    ],
+    "hebrew": "אמיתי"
   },
   {
     "lemma": "vessel",
@@ -14101,16 +14722,43 @@
     "l1Hebrew": "לחשוב / להעריך"
   },
   {
-    "lemma": "silly",
-    "level": 4,
-    "chillSentence": "The puppy made a silly mistake while chasing its tail.",
-    "sharpSentence": "Participants often dismiss cognitive biases as silly errors until examined closely.",
-    "l2Rephrase": "Showing a lack of serious thought.",
-    "synonymDistractors": [
-      "dangerous threat",
-      "complex puzzle"
+    "word": "silly",
+    "difficulty": 4,
+    "sentences": [
+      "That was a silly mistake.",
+      "Don't be silly.",
+      "He wore a silly hat."
     ],
-    "l1Hebrew": "טיפשי"
+    "plainMeaning": "showing a lack of good sense",
+    "everyday": "foolish",
+    "everydays": [
+      "foolish",
+      "foolish",
+      "foolish"
+    ],
+    "trueMeaningPair": {
+      "correct": "That was a silly mistake.",
+      "flippedLogic": "That was a wise mistake."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "That was a silly mistake.",
+        "flippedLogic": "That was a wise mistake."
+      },
+      {
+        "correct": "Don't be silly.",
+        "flippedLogic": "Don't be wise."
+      },
+      {
+        "correct": "He wore a silly hat.",
+        "flippedLogic": "He wore a clever hat."
+      }
+    ],
+    "decoys": [
+      "wise",
+      "clever"
+    ],
+    "hebrew": "מטופש"
   },
   {
     "lemma": "transportation",
@@ -14149,16 +14797,43 @@
     "l1Hebrew": "קומדיה"
   },
   {
-    "lemma": "chase",
-    "level": 4,
-    "chillSentence": "The playful dog loved to chase cats up the tree.",
-    "sharpSentence": "Predator species typically chase fleeing prey across open savanna grassland terrain.",
-    "l2Rephrase": "To run after someone quickly.",
-    "synonymDistractors": [
-      "run away",
-      "wait quietly"
+    "word": "chase",
+    "difficulty": 4,
+    "sentences": [
+      "The dog will chase the ball.",
+      "Police chase the thief.",
+      "Children chase each other."
     ],
-    "l1Hebrew": "לרדוף"
+    "plainMeaning": "to run after someone or something to catch it",
+    "everyday": "run after",
+    "everydays": [
+      "run after",
+      "run after",
+      "run after"
+    ],
+    "trueMeaningPair": {
+      "correct": "The dog will chase the ball.",
+      "flippedLogic": "The dog will flee the ball."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The dog will chase the ball.",
+        "flippedLogic": "The dog will flee the ball."
+      },
+      {
+        "correct": "Police chase the thief.",
+        "flippedLogic": "Police wait for the thief."
+      },
+      {
+        "correct": "Children chase each other.",
+        "flippedLogic": "Children flee each other."
+      }
+    ],
+    "decoys": [
+      "flee",
+      "wait"
+    ],
+    "hebrew": "לרדוף"
   },
   {
     "lemma": "storage",
@@ -14185,16 +14860,43 @@
     "l1Hebrew": "יקום"
   },
   {
-    "lemma": "horrible",
-    "level": 4,
-    "chillSentence": "The weather outside was absolutely horrible this entire weekend.",
-    "sharpSentence": "Patients exposed to the toxin experienced horrible neurological side effects within hours.",
-    "l2Rephrase": "very bad or unpleasant",
-    "synonymDistractors": [
-      "slightly warm",
-      "quite helpful"
+    "word": "horrible",
+    "difficulty": 4,
+    "sentences": [
+      "The smell was horrible.",
+      "He had a horrible dream.",
+      "The weather was horrible."
     ],
-    "l1Hebrew": "נורא"
+    "plainMeaning": "very unpleasant or shocking",
+    "everyday": "dreadful",
+    "everydays": [
+      "dreadful",
+      "dreadful",
+      "dreadful"
+    ],
+    "trueMeaningPair": {
+      "correct": "The smell was horrible.",
+      "flippedLogic": "The smell was lovely."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The smell was horrible.",
+        "flippedLogic": "The smell was lovely."
+      },
+      {
+        "correct": "He had a horrible dream.",
+        "flippedLogic": "He had a lovely dream."
+      },
+      {
+        "correct": "The weather was horrible.",
+        "flippedLogic": "The weather was lovely."
+      }
+    ],
+    "decoys": [
+      "lovely",
+      "dull"
+    ],
+    "hebrew": "נורא"
   },
   {
     "lemma": "sheep",
@@ -14245,16 +14947,43 @@
     "l1Hebrew": "דיוקן"
   },
   {
-    "lemma": "innocent",
-    "level": 4,
-    "chillSentence": "The jury decided the young man was completely innocent of charges.",
-    "sharpSentence": "Biochemical markers confirmed the cellular tissue remained innocent of any pathological changes.",
-    "l2Rephrase": "not guilty or doing no harm",
-    "synonymDistractors": [
-      "legally liable",
-      "proven guilty"
+    "word": "innocent",
+    "difficulty": 4,
+    "sentences": [
+      "The jury found her innocent.",
+      "An innocent man went to prison.",
+      "He claims he is innocent."
     ],
-    "l1Hebrew": "חף מפשע"
+    "plainMeaning": "not having done anything wrong",
+    "everyday": "not guilty",
+    "everydays": [
+      "not guilty",
+      "not guilty",
+      "not guilty"
+    ],
+    "trueMeaningPair": {
+      "correct": "The jury found her innocent.",
+      "flippedLogic": "The jury found her guilty."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The jury found her innocent.",
+        "flippedLogic": "The jury found her guilty."
+      },
+      {
+        "correct": "An innocent man went to prison.",
+        "flippedLogic": "A guilty man went to prison."
+      },
+      {
+        "correct": "He claims he is innocent.",
+        "flippedLogic": "He claims he is guilty."
+      }
+    ],
+    "decoys": [
+      "guilty",
+      "careless"
+    ],
+    "hebrew": "חף מפשע"
   },
   {
     "lemma": "substitute",
@@ -14456,16 +15185,43 @@
     "l1Hebrew": "לסכם"
   },
   {
-    "lemma": "leap",
-    "level": 4,
-    "chillSentence": "Watch the happy dog leap over the garden fence.",
-    "sharpSentence": "Technological innovations often represent a major leap forward in data processing efficiency.",
-    "l2Rephrase": "to jump across a distance",
-    "synonymDistractors": [
-      "to crawl slowly",
-      "to sleep deeply"
+    "word": "leap",
+    "difficulty": 4,
+    "sentences": [
+      "The cat can leap onto the roof.",
+      "He was ready to leap into the pool.",
+      "Frogs leap from stone to stone."
     ],
-    "l1Hebrew": "לקפוץ"
+    "plainMeaning": "to jump a long way or high",
+    "everyday": "jump high",
+    "everydays": [
+      "jump high",
+      "jump",
+      "jump"
+    ],
+    "trueMeaningPair": {
+      "correct": "The cat can leap onto the roof.",
+      "flippedLogic": "The cat can crawl onto the roof."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The cat can leap onto the roof.",
+        "flippedLogic": "The cat can crawl onto the roof."
+      },
+      {
+        "correct": "He was ready to leap into the pool.",
+        "flippedLogic": "He was ready to crawl into the pool."
+      },
+      {
+        "correct": "Frogs leap from stone to stone.",
+        "flippedLogic": "Frogs crawl from stone to stone."
+      }
+    ],
+    "decoys": [
+      "crawl",
+      "sink"
+    ],
+    "hebrew": "לקפוץ"
   },
   {
     "lemma": "snap",

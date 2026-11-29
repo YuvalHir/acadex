@@ -1,0 +1,954 @@
+[
+ {
+  "word": "owe",
+  "sentences": [
+   "I owe you ten shekels.",
+   "They owe the bank a lot of money.",
+   "How much do we owe?"
+  ],
+  "plainMeaning": "to have to pay money back to someone",
+  "everyday": "have to pay",
+  "everydays": [
+   "have to pay you",
+   "have to pay the bank",
+   "have to pay"
+  ],
+  "hebrew": "חייב",
+  "decoys": [
+   "lend",
+   "earn"
+  ],
+  "pairs": [
+   [
+    "I owe you ten shekels.",
+    "I lend you ten shekels."
+   ],
+   [
+    "They owe the bank a lot of money.",
+    "They lend the bank a lot of money."
+   ],
+   [
+    "How much do we owe?",
+    "How much do we earn?"
+   ]
+  ]
+ },
+ {
+  "word": "float",
+  "sentences": [
+   "Wood will float.",
+   "The boat began to float away.",
+   "Can you float?"
+  ],
+  "plainMeaning": "to stay on the top of water without sinking",
+  "everyday": "rest on water",
+  "everydays": [
+   "stay on top of the water",
+   "drift",
+   "stay up on the water"
+  ],
+  "hebrew": "לצוף",
+  "decoys": [
+   "sink",
+   "melt"
+  ],
+  "pairs": [
+   [
+    "Wood will float.",
+    "Wood will sink."
+   ],
+   [
+    "The boat began to float away.",
+    "The boat began to sink down."
+   ],
+   [
+    "Can you float?",
+    "Can you sink?"
+   ]
+  ]
+ },
+ {
+  "word": "burst",
+  "sentences": [
+   "The balloon will burst.",
+   "A pipe can burst in winter.",
+   "The bubble began to burst."
+  ],
+  "plainMeaning": "to break open suddenly because of pressure",
+  "everyday": "split open",
+  "everydays": [
+   "split open",
+   "split open",
+   "split open"
+  ],
+  "hebrew": "להתפוצץ",
+  "decoys": [
+   "inflate",
+   "melt"
+  ],
+  "pairs": [
+   [
+    "The balloon will burst.",
+    "The balloon will inflate."
+   ],
+   [
+    "A pipe can burst in winter.",
+    "A pipe can melt in winter."
+   ],
+   [
+    "The bubble began to burst.",
+    "The bubble began to grow."
+   ]
+  ]
+ },
+ {
+  "word": "praise",
+  "sentences": [
+   "Teachers praise hard work.",
+   "The critics will praise the film.",
+   "She did not praise anyone."
+  ],
+  "plainMeaning": "to say that someone or something is very good",
+  "everyday": "say good things about",
+  "everydays": [
+   "say good things about",
+   "say good things about",
+   "say good things about"
+  ],
+  "hebrew": "לשבח",
+  "decoys": [
+   "blame",
+   "ignore"
+  ],
+  "pairs": [
+   [
+    "Teachers praise hard work.",
+    "Teachers blame hard work."
+   ],
+   [
+    "The critics will praise the film.",
+    "The critics will blame the film."
+   ],
+   [
+    "She did not praise anyone.",
+    "She did not blame anyone."
+   ]
+  ]
+ },
+ {
+  "word": "whisper",
+  "sentences": [
+   "Please whisper in the library.",
+   "He began to whisper a secret.",
+   "The children whisper during the film."
+  ],
+  "plainMeaning": "to speak very quietly so others cannot hear",
+  "everyday": "speak very softly",
+  "everydays": [
+   "speak very softly",
+   "speak very softly",
+   "speak very softly"
+  ],
+  "hebrew": "ללחוש",
+  "decoys": [
+   "shout",
+   "sing"
+  ],
+  "pairs": [
+   [
+    "Please whisper in the library.",
+    "Please shout in the library."
+   ],
+   [
+    "He began to whisper a secret.",
+    "He began to shout a secret."
+   ],
+   [
+    "The children whisper during the film.",
+    "The children shout during the film."
+   ]
+  ]
+ },
+ {
+  "word": "hesitate",
+  "sentences": [
+   "Do not hesitate to call.",
+   "She did not hesitate for a second.",
+   "He began to hesitate at the door."
+  ],
+  "plainMeaning": "to stop for a moment before doing something",
+  "everyday": "pause",
+  "everydays": [
+   "pause",
+   "pause",
+   "pause"
+  ],
+  "hebrew": "להסס",
+  "decoys": [
+   "rush",
+   "agree"
+  ],
+  "pairs": [
+   [
+    "Do not hesitate to call.",
+    "Do not rush to call."
+   ],
+   [
+    "She did not hesitate for a second.",
+    "She did not rush for a second."
+   ],
+   [
+    "He began to hesitate at the door.",
+    "He began to rush at the door."
+   ]
+  ]
+ },
+ {
+  "word": "greet",
+  "sentences": [
+   "The host will greet the guests.",
+   "She went to greet her uncle.",
+   "Dogs greet their owners with joy."
+  ],
+  "plainMeaning": "to say hello to someone",
+  "everyday": "say hello to",
+  "everydays": [
+   "say hello to",
+   "say hello to",
+   "say hello to"
+  ],
+  "hebrew": "לברך",
+  "decoys": [
+   "ignore",
+   "chase"
+  ],
+  "pairs": [
+   [
+    "The host will greet the guests.",
+    "The host will ignore the guests."
+   ],
+   [
+    "She went to greet her uncle.",
+    "She went to ignore her uncle."
+   ],
+   [
+    "Dogs greet their owners with joy.",
+    "Dogs ignore their owners with joy."
+   ]
+  ]
+ },
+ {
+  "word": "shine",
+  "sentences": [
+   "The sun began to shine.",
+   "Stars shine at night.",
+   "Her shoes shine like glass."
+  ],
+  "plainMeaning": "to give out or reflect bright light",
+  "everyday": "give out light",
+  "everydays": [
+   "give out light",
+   "give out light",
+   "gleam"
+  ],
+  "hebrew": "לזהור",
+  "decoys": [
+   "fade",
+   "rain"
+  ],
+  "pairs": [
+   [
+    "The sun began to shine.",
+    "The sun began to fade."
+   ],
+   [
+    "Stars shine at night.",
+    "Stars fade at night."
+   ],
+   [
+    "Her shoes shine like glass.",
+    "Her shoes fade like glass."
+   ]
+  ]
+ },
+ {
+  "word": "glance",
+  "sentences": [
+   "She tried to glance at the clock.",
+   "He did not even glance at me.",
+   "I will glance at the report."
+  ],
+  "plainMeaning": "to look at something quickly",
+  "everyday": "take a quick look",
+  "everydays": [
+   "take a quick look",
+   "take a quick look",
+   "take a quick look"
+  ],
+  "hebrew": "מבט חטוף",
+  "decoys": [
+   "stare",
+   "study"
+  ],
+  "pairs": [
+   [
+    "She tried to glance at the clock.",
+    "She tried to stare at the clock."
+   ],
+   [
+    "He did not even glance at me.",
+    "He did not even stare at me."
+   ],
+   [
+    "I will glance at the report.",
+    "I will study the report."
+   ]
+  ]
+ },
+ {
+  "word": "bite",
+  "sentences": [
+   "The dog did not bite me.",
+   "Do not bite your nails.",
+   "Mosquitoes bite at night."
+  ],
+  "plainMeaning": "to cut or hold something with your teeth",
+  "everyday": "cut with the teeth",
+  "everydays": [
+   "nip",
+   "chew",
+   "sting"
+  ],
+  "hebrew": "לנשוך",
+  "decoys": [
+   "lick",
+   "kiss"
+  ],
+  "pairs": [
+   [
+    "The dog did not bite me.",
+    "The dog did not lick me."
+   ],
+   [
+    "Do not bite your nails.",
+    "Do not kiss your nails."
+   ],
+   [
+    "Mosquitoes bite at night.",
+    "Mosquitoes sleep at night."
+   ]
+  ]
+ },
+ {
+  "word": "hurry",
+  "sentences": [
+   "We have to hurry to catch the bus.",
+   "There is no need to hurry.",
+   "She began to hurry down the stairs."
+  ],
+  "plainMeaning": "to move or act fast because there is little time",
+  "everyday": "move quickly",
+  "everydays": [
+   "move quickly",
+   "move quickly",
+   "move quickly"
+  ],
+  "hebrew": "למהר",
+  "decoys": [
+   "stroll",
+   "wait"
+  ],
+  "pairs": [
+   [
+    "We have to hurry to catch the bus.",
+    "We have to stroll to catch the bus."
+   ],
+   [
+    "There is no need to hurry.",
+    "There is no need to stroll."
+   ],
+   [
+    "She began to hurry down the stairs.",
+    "She began to stroll down the stairs."
+   ]
+  ]
+ },
+ {
+  "word": "chase",
+  "sentences": [
+   "The dog will chase the ball.",
+   "Police chase the thief.",
+   "Children chase each other."
+  ],
+  "plainMeaning": "to run after someone or something to catch it",
+  "everyday": "run after",
+  "everydays": [
+   "run after",
+   "run after",
+   "run after"
+  ],
+  "hebrew": "לרדוף",
+  "decoys": [
+   "flee",
+   "wait"
+  ],
+  "pairs": [
+   [
+    "The dog will chase the ball.",
+    "The dog will flee the ball."
+   ],
+   [
+    "Police chase the thief.",
+    "Police wait for the thief."
+   ],
+   [
+    "Children chase each other.",
+    "Children flee each other."
+   ]
+  ]
+ },
+ {
+  "word": "leap",
+  "sentences": [
+   "The cat can leap onto the roof.",
+   "He was ready to leap into the pool.",
+   "Frogs leap from stone to stone."
+  ],
+  "plainMeaning": "to jump a long way or high",
+  "everyday": "jump high",
+  "everydays": [
+   "jump high",
+   "jump",
+   "jump"
+  ],
+  "hebrew": "לקפוץ",
+  "decoys": [
+   "crawl",
+   "sink"
+  ],
+  "pairs": [
+   [
+    "The cat can leap onto the roof.",
+    "The cat can crawl onto the roof."
+   ],
+   [
+    "He was ready to leap into the pool.",
+    "He was ready to crawl into the pool."
+   ],
+   [
+    "Frogs leap from stone to stone.",
+    "Frogs crawl from stone to stone."
+   ]
+  ]
+ },
+ {
+  "word": "pretend",
+  "sentences": [
+   "Children like to pretend they are pirates.",
+   "Do not pretend you did not hear.",
+   "He tried to pretend he was asleep."
+  ],
+  "plainMeaning": "to behave as if something is true when it is not",
+  "everyday": "act as if",
+  "everydays": [
+   "act as if",
+   "act as if",
+   "act as if"
+  ],
+  "hebrew": "להעמיד פנים",
+  "decoys": [
+   "admit",
+   "believe"
+  ],
+  "pairs": [
+   [
+    "Children like to pretend they are pirates.",
+    "Children like to admit they are pirates."
+   ],
+   [
+    "Do not pretend you did not hear.",
+    "Do not admit you did not hear."
+   ],
+   [
+    "He tried to pretend he was asleep.",
+    "He tried to admit he was asleep."
+   ]
+  ]
+ },
+ {
+  "word": "neglect",
+  "sentences": [
+   "Do not neglect your teeth.",
+   "They neglect the garden.",
+   "She would never neglect her duty."
+  ],
+  "plainMeaning": "to not give enough care or attention to something",
+  "everyday": "fail to look after",
+  "everydays": [
+   "fail to look after",
+   "fail to look after",
+   "fail in"
+  ],
+  "hebrew": "להזניח",
+  "decoys": [
+   "protect",
+   "guard"
+  ],
+  "pairs": [
+   [
+    "Do not neglect your teeth.",
+    "Do not protect your teeth."
+   ],
+   [
+    "They neglect the garden.",
+    "They protect the garden."
+   ],
+   [
+    "She would never neglect her duty.",
+    "She would never guard her duty."
+   ]
+  ]
+ },
+ {
+  "word": "injure",
+  "sentences": [
+   "Falling can injure your back.",
+   "The crash did injure three people.",
+   "Be careful not to injure yourself."
+  ],
+  "plainMeaning": "to harm a person or animal physically",
+  "everyday": "hurt",
+  "everydays": [
+   "hurt",
+   "hurt",
+   "hurt"
+  ],
+  "hebrew": "לפצוע",
+  "decoys": [
+   "heal",
+   "protect"
+  ],
+  "pairs": [
+   [
+    "Falling can injure your back.",
+    "Falling can heal your back."
+   ],
+   [
+    "The crash did injure three people.",
+    "The crash did heal three people."
+   ],
+   [
+    "Be careful not to injure yourself.",
+    "Be careful not to heal yourself."
+   ]
+  ]
+ },
+ {
+  "word": "exceed",
+  "sentences": [
+   "Costs may exceed the budget.",
+   "Do not exceed the speed limit.",
+   "The results exceed our hopes."
+  ],
+  "plainMeaning": "to be more than a number or limit",
+  "everyday": "go beyond",
+  "everydays": [
+   "go beyond",
+   "go beyond",
+   "go beyond"
+  ],
+  "hebrew": "לחרוג",
+  "decoys": [
+   "reach",
+   "fall short of"
+  ],
+  "pairs": [
+   [
+    "Costs may exceed the budget.",
+    "Costs may fall short of the budget."
+   ],
+   [
+    "Do not exceed the speed limit.",
+    "Do not reach the speed limit."
+   ],
+   [
+    "The results exceed our hopes.",
+    "The results fall short of our hopes."
+   ]
+  ]
+ },
+ {
+  "word": "mad",
+  "sentences": [
+   "She is mad at her brother.",
+   "He got mad and shouted.",
+   "Don't be mad at me."
+  ],
+  "plainMeaning": "very angry",
+  "everyday": "angry",
+  "everydays": [
+   "angry",
+   "angry",
+   "angry"
+  ],
+  "hebrew": "כועס",
+  "decoys": [
+   "happy",
+   "calm"
+  ],
+  "pairs": [
+   [
+    "She is mad at her brother.",
+    "She is happy with her brother."
+   ],
+   [
+    "He got mad and shouted.",
+    "He got calm and smiled."
+   ],
+   [
+    "Don't be mad at me.",
+    "Don't be kind to me."
+   ]
+  ]
+ },
+ {
+  "word": "silly",
+  "sentences": [
+   "That was a silly mistake.",
+   "Don't be silly.",
+   "He wore a silly hat."
+  ],
+  "plainMeaning": "showing a lack of good sense",
+  "everyday": "foolish",
+  "everydays": [
+   "foolish",
+   "foolish",
+   "foolish"
+  ],
+  "hebrew": "מטופש",
+  "decoys": [
+   "wise",
+   "clever"
+  ],
+  "pairs": [
+   [
+    "That was a silly mistake.",
+    "That was a wise mistake."
+   ],
+   [
+    "Don't be silly.",
+    "Don't be wise."
+   ],
+   [
+    "He wore a silly hat.",
+    "He wore a clever hat."
+   ]
+  ]
+ },
+ {
+  "word": "wealthy",
+  "sentences": [
+   "She comes from a wealthy family.",
+   "The wealthy man gave to charity.",
+   "They live in a wealthy suburb."
+  ],
+  "plainMeaning": "having a lot of money",
+  "everyday": "rich",
+  "everydays": [
+   "rich",
+   "rich",
+   "rich"
+  ],
+  "hebrew": "עשיר",
+  "decoys": [
+   "poor",
+   "hungry"
+  ],
+  "pairs": [
+   [
+    "She comes from a wealthy family.",
+    "She comes from a poor family."
+   ],
+   [
+    "The wealthy man gave to charity.",
+    "The poor man gave to charity."
+   ],
+   [
+    "They live in a wealthy suburb.",
+    "They live in a poor suburb."
+   ]
+  ]
+ },
+ {
+  "word": "silent",
+  "sentences": [
+   "The room fell silent.",
+   "He stayed silent during dinner.",
+   "The streets were silent at dawn."
+  ],
+  "plainMeaning": "making no sound",
+  "everyday": "quiet",
+  "everydays": [
+   "quiet",
+   "quiet",
+   "quiet"
+  ],
+  "hebrew": "שקט",
+  "decoys": [
+   "noisy",
+   "busy"
+  ],
+  "pairs": [
+   [
+    "The room fell silent.",
+    "The room fell noisy."
+   ],
+   [
+    "He stayed silent during dinner.",
+    "He stayed noisy during dinner."
+   ],
+   [
+    "The streets were silent at dawn.",
+    "The streets were noisy at dawn."
+   ]
+  ]
+ },
+ {
+  "word": "horrible",
+  "sentences": [
+   "The smell was horrible.",
+   "He had a horrible dream.",
+   "The weather was horrible."
+  ],
+  "plainMeaning": "very unpleasant or shocking",
+  "everyday": "dreadful",
+  "everydays": [
+   "dreadful",
+   "dreadful",
+   "dreadful"
+  ],
+  "hebrew": "נורא",
+  "decoys": [
+   "lovely",
+   "dull"
+  ],
+  "pairs": [
+   [
+    "The smell was horrible.",
+    "The smell was lovely."
+   ],
+   [
+    "He had a horrible dream.",
+    "He had a lovely dream."
+   ],
+   [
+    "The weather was horrible.",
+    "The weather was lovely."
+   ]
+  ]
+ },
+ {
+  "word": "innocent",
+  "sentences": [
+   "The jury found her innocent.",
+   "An innocent man went to prison.",
+   "He claims he is innocent."
+  ],
+  "plainMeaning": "not having done anything wrong",
+  "everyday": "not guilty",
+  "everydays": [
+   "not guilty",
+   "not guilty",
+   "not guilty"
+  ],
+  "hebrew": "חף מפשע",
+  "decoys": [
+   "guilty",
+   "careless"
+  ],
+  "pairs": [
+   [
+    "The jury found her innocent.",
+    "The jury found her guilty."
+   ],
+   [
+    "An innocent man went to prison.",
+    "A guilty man went to prison."
+   ],
+   [
+    "He claims he is innocent.",
+    "He claims he is guilty."
+   ]
+  ]
+ },
+ {
+  "word": "raw",
+  "sentences": [
+   "Do not eat raw chicken.",
+   "She likes raw carrots.",
+   "The meat was still raw."
+  ],
+  "plainMeaning": "not cooked",
+  "everyday": "uncooked",
+  "everydays": [
+   "uncooked",
+   "uncooked",
+   "uncooked"
+  ],
+  "hebrew": "גולמי",
+  "decoys": [
+   "cooked",
+   "fried"
+  ],
+  "pairs": [
+   [
+    "Do not eat raw chicken.",
+    "Do not eat cooked chicken."
+   ],
+   [
+    "She likes raw carrots.",
+    "She likes boiled carrots."
+   ],
+   [
+    "The meat was still raw.",
+    "The meat was still hot."
+   ]
+  ]
+ },
+ {
+  "word": "genuine",
+  "sentences": [
+   "It is a genuine diamond.",
+   "She showed genuine concern.",
+   "Is the signature genuine?"
+  ],
+  "plainMeaning": "truly what it is said to be",
+  "everyday": "real",
+  "everydays": [
+   "real",
+   "real",
+   "real"
+  ],
+  "hebrew": "אמיתי",
+  "decoys": [
+   "fake",
+   "false"
+  ],
+  "pairs": [
+   [
+    "It is a genuine diamond.",
+    "It is a fake diamond."
+   ],
+   [
+    "She showed genuine concern.",
+    "She showed false concern."
+   ],
+   [
+    "Is the signature genuine?",
+    "Is the signature fake?"
+   ]
+  ]
+ },
+ {
+  "word": "anxious",
+  "sentences": [
+   "She felt anxious before the exam.",
+   "The anxious parents waited.",
+   "I am anxious about the result."
+  ],
+  "plainMeaning": "feeling nervous about what might happen",
+  "everyday": "worried",
+  "everydays": [
+   "worried",
+   "worried",
+   "worried"
+  ],
+  "hebrew": "חרד",
+  "decoys": [
+   "calm",
+   "bored"
+  ],
+  "pairs": [
+   [
+    "She felt anxious before the exam.",
+    "She felt calm before the exam."
+   ],
+   [
+    "The anxious parents waited.",
+    "The calm parents waited."
+   ],
+   [
+    "I am anxious about the result.",
+    "I am calm about the result."
+   ]
+  ]
+ },
+ {
+  "word": "fantastic",
+  "sentences": [
+   "We had a fantastic holiday.",
+   "The food was fantastic.",
+   "It was a fantastic goal."
+  ],
+  "plainMeaning": "extremely good",
+  "everyday": "wonderful",
+  "everydays": [
+   "wonderful",
+   "wonderful",
+   "wonderful"
+  ],
+  "hebrew": "נפלא",
+  "decoys": [
+   "terrible",
+   "average"
+  ],
+  "pairs": [
+   [
+    "We had a fantastic holiday.",
+    "We had a terrible holiday."
+   ],
+   [
+    "The food was fantastic.",
+    "The food was terrible."
+   ],
+   [
+    "It was a fantastic goal.",
+    "It was an average goal."
+   ]
+  ]
+ },
+ {
+  "word": "visible",
+  "sentences": [
+   "The mountain is visible from here.",
+   "The stain was clearly visible.",
+   "Stars are visible tonight."
+  ],
+  "plainMeaning": "able to be seen",
+  "everyday": "able to be seen",
+  "everydays": [
+   "able to be seen",
+   "able to be seen",
+   "able to be seen"
+  ],
+  "hebrew": "נראה",
+  "decoys": [
+   "hidden",
+   "distant"
+  ],
+  "pairs": [
+   [
+    "The mountain is visible from here.",
+    "The mountain is hidden from here."
+   ],
+   [
+    "The stain was clearly visible.",
+    "The stain was clearly hidden."
+   ],
+   [
+    "Stars are visible tonight.",
+    "Stars are hidden tonight."
+   ]
+  ]
+ }
+]
