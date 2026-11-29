@@ -937,16 +937,43 @@
     "l1Hebrew": "חוֹט חַשְׁמַל"
   },
   {
-    "lemma": "unlikely",
-    "level": 4,
-    "chillSentence": "It is unlikely that it will rain this sunny afternoon.",
-    "sharpSentence": "Current meteorological models indicate that severe storms are highly unlikely during this period.",
-    "l2Rephrase": "not expected to happen",
-    "synonymDistractors": [
-      "certainly true",
-      "frequently occurring"
+    "word": "unlikely",
+    "difficulty": 4,
+    "sentences": [
+      "Rain is unlikely today.",
+      "It is unlikely that he will come.",
+      "An unlikely hero saved the day."
     ],
-    "l1Hebrew": "לֹא סָבִיר"
+    "plainMeaning": "not likely to happen or be true",
+    "everyday": "improbable",
+    "everydays": [
+      "improbable",
+      "improbable",
+      "surprising"
+    ],
+    "trueMeaningPair": {
+      "correct": "Rain is unlikely today.",
+      "flippedLogic": "Rain is certain today."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Rain is unlikely today.",
+        "flippedLogic": "Rain is certain today."
+      },
+      {
+        "correct": "It is unlikely that he will come.",
+        "flippedLogic": "It is certain that he will come."
+      },
+      {
+        "correct": "An unlikely hero saved the day.",
+        "flippedLogic": "An obvious hero saved the day."
+      }
+    ],
+    "decoys": [
+      "certain",
+      "possible"
+    ],
+    "hebrew": "לא סביר"
   },
   {
     "lemma": "gay",
@@ -1164,16 +1191,43 @@
     "l1Hebrew": "מיזם / עסק"
   },
   {
-    "lemma": "elderly",
-    "level": 4,
-    "chillSentence": "The kind elderly man always feeds birds in the park.",
-    "sharpSentence": "Geriatric researchers study cognitive decline patterns among the elderly population.",
-    "l2Rephrase": "old in age",
-    "synonymDistractors": [
-      "newborn baby",
-      "young teenager"
+    "word": "elderly",
+    "difficulty": 4,
+    "sentences": [
+      "An elderly man helped us.",
+      "The clinic cares for elderly patients.",
+      "She visits her elderly aunt weekly."
     ],
-    "l1Hebrew": "קשיש / מבוגר מאוד"
+    "plainMeaning": "old, used politely about people",
+    "everyday": "old",
+    "everydays": [
+      "old",
+      "older",
+      "old"
+    ],
+    "trueMeaningPair": {
+      "correct": "An elderly man helped us.",
+      "flippedLogic": "A young man helped us."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "An elderly man helped us.",
+        "flippedLogic": "A young man helped us."
+      },
+      {
+        "correct": "The clinic cares for elderly patients.",
+        "flippedLogic": "The clinic cares for young patients."
+      },
+      {
+        "correct": "She visits her elderly aunt weekly.",
+        "flippedLogic": "She visits her young aunt weekly."
+      }
+    ],
+    "decoys": [
+      "young",
+      "sick"
+    ],
+    "hebrew": "קשיש"
   },
   {
     "lemma": "owe",
@@ -1253,17 +1307,43 @@
     "l1Hebrew": "הגעה"
   },
   {
-    "lemma": "contemporary",
-    "level": 4,
-    "current_level": 4,
-    "chillSentence": "She loves visiting art museums to see interesting contemporary paintings.",
-    "sharpSentence": "Historians study contemporary letters to understand the daily life of medieval merchants.",
-    "l2Rephrase": "Modern or from the same time.",
-    "synonymDistractors": [
-      "ancient ruin",
-      "temporary plan"
+    "word": "contemporary",
+    "difficulty": 4,
+    "sentences": [
+      "She likes contemporary art.",
+      "The museum shows contemporary design.",
+      "He writes contemporary music."
     ],
-    "l1Hebrew": "עכשווי"
+    "plainMeaning": "belonging to the present time",
+    "everyday": "modern",
+    "everydays": [
+      "modern",
+      "modern",
+      "modern"
+    ],
+    "trueMeaningPair": {
+      "correct": "She likes contemporary art.",
+      "flippedLogic": "She likes ancient art."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She likes contemporary art.",
+        "flippedLogic": "She likes ancient art."
+      },
+      {
+        "correct": "The museum shows contemporary design.",
+        "flippedLogic": "The museum shows ancient design."
+      },
+      {
+        "correct": "He writes contemporary music.",
+        "flippedLogic": "He writes medieval music."
+      }
+    ],
+    "decoys": [
+      "ancient",
+      "old"
+    ],
+    "hebrew": "עכשווי"
   },
   {
     "lemma": "gate",
@@ -1815,16 +1895,43 @@
     "hebrew": "רטוב"
   },
   {
-    "lemma": "secondary",
-    "level": 4,
-    "chillSentence": "Learning to cook is a secondary goal for me right now.",
-    "sharpSentence": "Secondary data analysis is crucial for validating the primary research hypotheses efficiently.",
-    "l2Rephrase": "less important or coming after",
-    "synonymDistractors": [
-      "brand new",
-      "completely false"
+    "word": "secondary",
+    "difficulty": 4,
+    "sentences": [
+      "Cost is a secondary concern.",
+      "The road is a secondary route.",
+      "Looks are secondary to skill."
     ],
-    "l1Hebrew": "משני"
+    "plainMeaning": "coming second in importance",
+    "everyday": "less important",
+    "everydays": [
+      "less important",
+      "less important",
+      "less important"
+    ],
+    "trueMeaningPair": {
+      "correct": "Cost is a secondary concern.",
+      "flippedLogic": "Cost is the main concern."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Cost is a secondary concern.",
+        "flippedLogic": "Cost is the main concern."
+      },
+      {
+        "correct": "The road is a secondary route.",
+        "flippedLogic": "The road is the main route."
+      },
+      {
+        "correct": "Looks are secondary to skill.",
+        "flippedLogic": "Looks come before skill."
+      }
+    ],
+    "decoys": [
+      "main",
+      "first"
+    ],
+    "hebrew": "משני"
   },
   {
     "lemma": "welfare",
@@ -2699,28 +2806,82 @@
     "hebrew": "לרתק"
   },
   {
-    "lemma": "external",
-    "level": 4,
-    "chillSentence": "The external walls of the old house need new paint.",
-    "sharpSentence": "External factors significantly influence the outcome of the biological experiment.",
-    "l2Rephrase": "situated on the outside",
-    "synonymDistractors": [
-      "hidden inside",
-      "completely artificial"
+    "word": "external",
+    "difficulty": 4,
+    "sentences": [
+      "Check the external walls.",
+      "We hired an external consultant.",
+      "External noise kept us awake."
     ],
-    "l1Hebrew": "חיצוני"
+    "plainMeaning": "on or from the outside",
+    "everyday": "outside",
+    "everydays": [
+      "outside",
+      "outside",
+      "Outside"
+    ],
+    "trueMeaningPair": {
+      "correct": "Check the external walls.",
+      "flippedLogic": "Check the internal walls."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Check the external walls.",
+        "flippedLogic": "Check the internal walls."
+      },
+      {
+        "correct": "We hired an external consultant.",
+        "flippedLogic": "We hired an internal consultant."
+      },
+      {
+        "correct": "External noise kept us awake.",
+        "flippedLogic": "Internal noise kept us awake."
+      }
+    ],
+    "decoys": [
+      "internal",
+      "inner"
+    ],
+    "hebrew": "חיצוני"
   },
   {
-    "lemma": "spare",
-    "level": 4,
-    "chillSentence": "Do you have a spare key I can borrow?",
-    "sharpSentence": "Researchers needed to spare extra computational resources for the simulation.",
-    "l2Rephrase": "kept in reserve or extra",
-    "synonymDistractors": [
-      "broken completely",
-      "heavy and dense"
+    "word": "spare",
+    "difficulty": 4,
+    "sentences": [
+      "Do you have a spare key?",
+      "He keeps a spare tyre in the boot.",
+      "I use my spare time to read."
     ],
-    "l1Hebrew": "מיותר / חילופי"
+    "plainMeaning": "kept for use when needed",
+    "everyday": "extra",
+    "everydays": [
+      "extra",
+      "extra",
+      "free"
+    ],
+    "trueMeaningPair": {
+      "correct": "Do you have a spare key?",
+      "flippedLogic": "Do you have the only key?"
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Do you have a spare key?",
+        "flippedLogic": "Do you have the only key?"
+      },
+      {
+        "correct": "He keeps a spare tyre in the boot.",
+        "flippedLogic": "He keeps the main tyre in the boot."
+      },
+      {
+        "correct": "I use my spare time to read.",
+        "flippedLogic": "I use my busy time to read."
+      }
+    ],
+    "decoys": [
+      "main",
+      "broken"
+    ],
+    "hebrew": "רזרבי"
   },
   {
     "lemma": "whenever",
@@ -2747,16 +2908,43 @@
     "l1Hebrew": "דיכאון / שקע"
   },
   {
-    "lemma": "guilty",
-    "level": 4,
-    "chillSentence": "He felt guilty after eating all the chocolate cookies.",
-    "sharpSentence": "The jury found the defendant guilty of financial fraud charges.",
-    "l2Rephrase": "responsible for wrongdoing",
-    "synonymDistractors": [
-      "proven innocent",
-      "completely unaware"
+    "word": "guilty",
+    "difficulty": 4,
+    "sentences": [
+      "The jury found him guilty.",
+      "I feel guilty about lying.",
+      "She is guilty of theft."
     ],
-    "l1Hebrew": "אשם"
+    "plainMeaning": "having done something wrong",
+    "everyday": "at fault",
+    "everydays": [
+      "at fault",
+      "bad",
+      "at fault"
+    ],
+    "trueMeaningPair": {
+      "correct": "The jury found him guilty.",
+      "flippedLogic": "The jury found him innocent."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The jury found him guilty.",
+        "flippedLogic": "The jury found him innocent."
+      },
+      {
+        "correct": "I feel guilty about lying.",
+        "flippedLogic": "I feel proud about lying."
+      },
+      {
+        "correct": "She is guilty of theft.",
+        "flippedLogic": "She is innocent of theft."
+      }
+    ],
+    "decoys": [
+      "innocent",
+      "proud"
+    ],
+    "hebrew": "אשם"
   },
   {
     "lemma": "underlie",
@@ -3877,17 +4065,43 @@
     "l1Hebrew": "מיכל"
   },
   {
-    "lemma": "evil",
-    "level": 4,
-    "allowed_level": 4,
-    "chillSentence": "The brave hero finally defeated the evil wizard in battle.",
-    "sharpSentence": "Philosophers often debate whether human beings are born with an inherent capacity for evil.",
-    "l2Rephrase": "Deeply immoral and very bad.",
-    "synonymDistractors": [
-      "pure joy",
-      "smart choice"
+    "word": "evil",
+    "difficulty": 4,
+    "sentences": [
+      "The film has an evil villain.",
+      "It was an evil plan.",
+      "He had an evil laugh."
     ],
-    "l1Hebrew": "רע"
+    "plainMeaning": "very bad and cruel",
+    "everyday": "wicked",
+    "everydays": [
+      "wicked",
+      "wicked",
+      "wicked"
+    ],
+    "trueMeaningPair": {
+      "correct": "The film has an evil villain.",
+      "flippedLogic": "The film has a kind villain."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The film has an evil villain.",
+        "flippedLogic": "The film has a kind villain."
+      },
+      {
+        "correct": "It was an evil plan.",
+        "flippedLogic": "It was a noble plan."
+      },
+      {
+        "correct": "He had an evil laugh.",
+        "flippedLogic": "He had a warm laugh."
+      }
+    ],
+    "decoys": [
+      "good",
+      "kind"
+    ],
+    "hebrew": "רשע"
   },
   {
     "word": "remarkable",
@@ -4857,17 +5071,43 @@
     "l1Hebrew": "רצועה"
   },
   {
-    "lemma": "smooth",
-    "level": 4,
-    "levelInteger": 4,
-    "chillSentence": "The baby has very soft and smooth skin.",
-    "sharpSentence": "Engineers polished the metal surface until it was completely smooth.",
-    "l2Rephrase": "even surface without rough parts",
-    "synonymDistractors": [
-      "rough texture",
-      "bumpy ground"
+    "word": "smooth",
+    "difficulty": 4,
+    "sentences": [
+      "The road is smooth.",
+      "Her skin felt smooth.",
+      "Stir until the sauce is smooth."
     ],
-    "l1Hebrew": "חלק"
+    "plainMeaning": "with no lumps, bumps or roughness",
+    "everyday": "even",
+    "everydays": [
+      "even",
+      "soft",
+      "lump-free"
+    ],
+    "trueMeaningPair": {
+      "correct": "The road is smooth.",
+      "flippedLogic": "The road is bumpy."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The road is smooth.",
+        "flippedLogic": "The road is bumpy."
+      },
+      {
+        "correct": "Her skin felt smooth.",
+        "flippedLogic": "Her skin felt rough."
+      },
+      {
+        "correct": "Stir until the sauce is smooth.",
+        "flippedLogic": "Stir until the sauce is lumpy."
+      }
+    ],
+    "decoys": [
+      "rough",
+      "sharp"
+    ],
+    "hebrew": "חלק"
   },
   {
     "lemma": "intervention",
@@ -4980,16 +5220,43 @@
     "hebrew": "קיצוני / יסודי"
   },
   {
-    "lemma": "similarly",
-    "level": 4,
-    "chillSentence": "I love painting, and my sister feels similarly about art.",
-    "sharpSentence": "Mitochondria generate cellular energy; similarly, chloroplasts convert sunlight into usable chemical compounds.",
-    "l2Rephrase": "In a very similar way",
-    "synonymDistractors": [
-      "on the contrary",
-      "for this reason"
+    "word": "similarly",
+    "difficulty": 4,
+    "sentences": [
+      "Twins often dress similarly.",
+      "Similarly, the second test failed.",
+      "The two cases were treated similarly."
     ],
-    "l1Hebrew": "באופן דומה"
+    "plainMeaning": "in a way that is alike",
+    "everyday": "in the same way",
+    "everydays": [
+      "in the same way",
+      "In the same way",
+      "in the same way"
+    ],
+    "trueMeaningPair": {
+      "correct": "Twins often dress similarly.",
+      "flippedLogic": "Twins often dress differently."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Twins often dress similarly.",
+        "flippedLogic": "Twins often dress differently."
+      },
+      {
+        "correct": "Similarly, the second test failed.",
+        "flippedLogic": "However, the second test passed."
+      },
+      {
+        "correct": "The two cases were treated similarly.",
+        "flippedLogic": "The two cases were treated differently."
+      }
+    ],
+    "decoys": [
+      "differently",
+      "never"
+    ],
+    "hebrew": "באופן דומה"
   },
   {
     "word": "behave",
@@ -7537,16 +7804,43 @@
     "hebrew": "להוט"
   },
   {
-    "lemma": "ethnic",
-    "level": 4,
-    "chillSentence": "Our neighborhood features many different ethnic restaurants and food shops.",
-    "sharpSentence": "Demographic surveys track population shifts across various ethnic categories in urban areas.",
-    "l2Rephrase": "Relating to a population group's culture.",
-    "synonymDistractors": [
-      "strictly financial",
-      "globally universal"
+    "word": "ethnic",
+    "difficulty": 4,
+    "sentences": [
+      "The city has many ethnic restaurants.",
+      "They celebrate their ethnic traditions.",
+      "The country has several ethnic groups."
     ],
-    "l1Hebrew": "אתני"
+    "plainMeaning": "connected with a particular people or culture",
+    "everyday": "cultural",
+    "everydays": [
+      "cultural",
+      "cultural",
+      "cultural"
+    ],
+    "trueMeaningPair": {
+      "correct": "The city has many ethnic restaurants.",
+      "flippedLogic": "The city has many chain restaurants."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The city has many ethnic restaurants.",
+        "flippedLogic": "The city has many chain restaurants."
+      },
+      {
+        "correct": "They celebrate their ethnic traditions.",
+        "flippedLogic": "They celebrate their school traditions."
+      },
+      {
+        "correct": "The country has several ethnic groups.",
+        "flippedLogic": "The country has several sports groups."
+      }
+    ],
+    "decoys": [
+      "foreign",
+      "racial"
+    ],
+    "hebrew": "אתני"
   },
   {
     "lemma": "twin",
@@ -7561,16 +7855,43 @@
     "l1Hebrew": "תְּאוֹם"
   },
   {
-    "lemma": "clinical",
-    "level": 4,
-    "chillSentence": "The doctor's office had a very cold and clinical look.",
-    "sharpSentence": "The new vaccine is currently undergoing rigorous clinical trials to ensure human safety and efficacy.",
-    "l2Rephrase": "relating to medical treatment and tests",
-    "synonymDistractors": [
-      "warm and artistic",
-      "completely natural"
+    "word": "clinical",
+    "difficulty": 4,
+    "sentences": [
+      "The drug is in clinical trials.",
+      "She works in clinical research.",
+      "He has clinical training."
     ],
-    "l1Hebrew": "קְלִינִי"
+    "plainMeaning": "connected with treating patients",
+    "everyday": "medical",
+    "everydays": [
+      "medical",
+      "medical",
+      "medical"
+    ],
+    "trueMeaningPair": {
+      "correct": "The drug is in clinical trials.",
+      "flippedLogic": "The drug is in legal trials."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The drug is in clinical trials.",
+        "flippedLogic": "The drug is in legal trials."
+      },
+      {
+        "correct": "She works in clinical research.",
+        "flippedLogic": "She works in artistic research."
+      },
+      {
+        "correct": "He has clinical training.",
+        "flippedLogic": "He has artistic training."
+      }
+    ],
+    "decoys": [
+      "artistic",
+      "legal"
+    ],
+    "hebrew": "קליני"
   },
   {
     "lemma": "eastern",
@@ -8077,16 +8398,43 @@
     "l1Hebrew": "שוליים"
   },
   {
-    "lemma": "beneath",
-    "level": 4,
-    "chillSentence": "The stray cat hid safely beneath the wooden garden shed.",
-    "sharpSentence": "Geologists discovered valuable mineral deposits buried deep beneath the primary tectonic plates.",
-    "l2Rephrase": "At a lower level or position",
-    "synonymDistractors": [
-      "Directly on top",
-      "Far to the side"
+    "word": "beneath",
+    "difficulty": 4,
+    "sentences": [
+      "The cat slept beneath the table.",
+      "A river runs beneath the bridge.",
+      "He hid it beneath his coat."
     ],
-    "l1Hebrew": "מתחת"
+    "plainMeaning": "in a lower place than something",
+    "everyday": "under",
+    "everydays": [
+      "under",
+      "under",
+      "under"
+    ],
+    "trueMeaningPair": {
+      "correct": "The cat slept beneath the table.",
+      "flippedLogic": "The cat slept on the table."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The cat slept beneath the table.",
+        "flippedLogic": "The cat slept on the table."
+      },
+      {
+        "correct": "A river runs beneath the bridge.",
+        "flippedLogic": "A river runs above the bridge."
+      },
+      {
+        "correct": "He hid it beneath his coat.",
+        "flippedLogic": "He hid it on his coat."
+      }
+    ],
+    "decoys": [
+      "above",
+      "beside"
+    ],
+    "hebrew": "מתחת"
   },
   {
     "lemma": "opponent",

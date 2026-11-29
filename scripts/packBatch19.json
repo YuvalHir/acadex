@@ -1,0 +1,444 @@
+[
+ {
+  "word": "elderly",
+  "sentences": [
+   "An elderly man helped us.",
+   "The clinic cares for elderly patients.",
+   "She visits her elderly aunt weekly."
+  ],
+  "plainMeaning": "old, used politely about people",
+  "everyday": "old",
+  "everydays": [
+   "old",
+   "older",
+   "old"
+  ],
+  "hebrew": "קשיש",
+  "decoys": [
+   "young",
+   "sick"
+  ],
+  "pairs": [
+   [
+    "An elderly man helped us.",
+    "A young man helped us."
+   ],
+   [
+    "The clinic cares for elderly patients.",
+    "The clinic cares for young patients."
+   ],
+   [
+    "She visits her elderly aunt weekly.",
+    "She visits her young aunt weekly."
+   ]
+  ]
+ },
+ {
+  "word": "unlikely",
+  "sentences": [
+   "Rain is unlikely today.",
+   "It is unlikely that he will come.",
+   "An unlikely hero saved the day."
+  ],
+  "plainMeaning": "not likely to happen or be true",
+  "everyday": "improbable",
+  "everydays": [
+   "improbable",
+   "improbable",
+   "surprising"
+  ],
+  "hebrew": "לא סביר",
+  "decoys": [
+   "certain",
+   "possible"
+  ],
+  "pairs": [
+   [
+    "Rain is unlikely today.",
+    "Rain is certain today."
+   ],
+   [
+    "It is unlikely that he will come.",
+    "It is certain that he will come."
+   ],
+   [
+    "An unlikely hero saved the day.",
+    "An obvious hero saved the day."
+   ]
+  ]
+ },
+ {
+  "word": "secondary",
+  "sentences": [
+   "Cost is a secondary concern.",
+   "The road is a secondary route.",
+   "Looks are secondary to skill."
+  ],
+  "plainMeaning": "coming second in importance",
+  "everyday": "less important",
+  "everydays": [
+   "less important",
+   "less important",
+   "less important"
+  ],
+  "hebrew": "משני",
+  "decoys": [
+   "main",
+   "first"
+  ],
+  "pairs": [
+   [
+    "Cost is a secondary concern.",
+    "Cost is the main concern."
+   ],
+   [
+    "The road is a secondary route.",
+    "The road is the main route."
+   ],
+   [
+    "Looks are secondary to skill.",
+    "Looks come before skill."
+   ]
+  ]
+ },
+ {
+  "word": "external",
+  "sentences": [
+   "Check the external walls.",
+   "We hired an external consultant.",
+   "External noise kept us awake."
+  ],
+  "plainMeaning": "on or from the outside",
+  "everyday": "outside",
+  "everydays": [
+   "outside",
+   "outside",
+   "Outside"
+  ],
+  "hebrew": "חיצוני",
+  "decoys": [
+   "internal",
+   "inner"
+  ],
+  "pairs": [
+   [
+    "Check the external walls.",
+    "Check the internal walls."
+   ],
+   [
+    "We hired an external consultant.",
+    "We hired an internal consultant."
+   ],
+   [
+    "External noise kept us awake.",
+    "Internal noise kept us awake."
+   ]
+  ]
+ },
+ {
+  "word": "spare",
+  "sentences": [
+   "Do you have a spare key?",
+   "He keeps a spare tyre in the boot.",
+   "I use my spare time to read."
+  ],
+  "plainMeaning": "kept for use when needed",
+  "everyday": "extra",
+  "everydays": [
+   "extra",
+   "extra",
+   "free"
+  ],
+  "hebrew": "רזרבי",
+  "decoys": [
+   "main",
+   "broken"
+  ],
+  "pairs": [
+   [
+    "Do you have a spare key?",
+    "Do you have the only key?"
+   ],
+   [
+    "He keeps a spare tyre in the boot.",
+    "He keeps the main tyre in the boot."
+   ],
+   [
+    "I use my spare time to read.",
+    "I use my busy time to read."
+   ]
+  ]
+ },
+ {
+  "word": "guilty",
+  "sentences": [
+   "The jury found him guilty.",
+   "I feel guilty about lying.",
+   "She is guilty of theft."
+  ],
+  "plainMeaning": "having done something wrong",
+  "everyday": "at fault",
+  "everydays": [
+   "at fault",
+   "bad",
+   "at fault"
+  ],
+  "hebrew": "אשם",
+  "decoys": [
+   "innocent",
+   "proud"
+  ],
+  "pairs": [
+   [
+    "The jury found him guilty.",
+    "The jury found him innocent."
+   ],
+   [
+    "I feel guilty about lying.",
+    "I feel proud about lying."
+   ],
+   [
+    "She is guilty of theft.",
+    "She is innocent of theft."
+   ]
+  ]
+ },
+ {
+  "word": "evil",
+  "sentences": [
+   "The film has an evil villain.",
+   "It was an evil plan.",
+   "He had an evil laugh."
+  ],
+  "plainMeaning": "very bad and cruel",
+  "everyday": "wicked",
+  "everydays": [
+   "wicked",
+   "wicked",
+   "wicked"
+  ],
+  "hebrew": "רשע",
+  "decoys": [
+   "good",
+   "kind"
+  ],
+  "pairs": [
+   [
+    "The film has an evil villain.",
+    "The film has a kind villain."
+   ],
+   [
+    "It was an evil plan.",
+    "It was a noble plan."
+   ],
+   [
+    "He had an evil laugh.",
+    "He had a warm laugh."
+   ]
+  ]
+ },
+ {
+  "word": "ethnic",
+  "sentences": [
+   "The city has many ethnic restaurants.",
+   "They celebrate their ethnic traditions.",
+   "The country has several ethnic groups."
+  ],
+  "plainMeaning": "connected with a particular people or culture",
+  "everyday": "cultural",
+  "everydays": [
+   "cultural",
+   "cultural",
+   "cultural"
+  ],
+  "hebrew": "אתני",
+  "decoys": [
+   "foreign",
+   "racial"
+  ],
+  "pairs": [
+   [
+    "The city has many ethnic restaurants.",
+    "The city has many chain restaurants."
+   ],
+   [
+    "They celebrate their ethnic traditions.",
+    "They celebrate their school traditions."
+   ],
+   [
+    "The country has several ethnic groups.",
+    "The country has several sports groups."
+   ]
+  ]
+ },
+ {
+  "word": "clinical",
+  "sentences": [
+   "The drug is in clinical trials.",
+   "She works in clinical research.",
+   "He has clinical training."
+  ],
+  "plainMeaning": "connected with treating patients",
+  "everyday": "medical",
+  "everydays": [
+   "medical",
+   "medical",
+   "medical"
+  ],
+  "hebrew": "קליני",
+  "decoys": [
+   "artistic",
+   "legal"
+  ],
+  "pairs": [
+   [
+    "The drug is in clinical trials.",
+    "The drug is in legal trials."
+   ],
+   [
+    "She works in clinical research.",
+    "She works in artistic research."
+   ],
+   [
+    "He has clinical training.",
+    "He has artistic training."
+   ]
+  ]
+ },
+ {
+  "word": "contemporary",
+  "sentences": [
+   "She likes contemporary art.",
+   "The museum shows contemporary design.",
+   "He writes contemporary music."
+  ],
+  "plainMeaning": "belonging to the present time",
+  "everyday": "modern",
+  "everydays": [
+   "modern",
+   "modern",
+   "modern"
+  ],
+  "hebrew": "עכשווי",
+  "decoys": [
+   "ancient",
+   "old"
+  ],
+  "pairs": [
+   [
+    "She likes contemporary art.",
+    "She likes ancient art."
+   ],
+   [
+    "The museum shows contemporary design.",
+    "The museum shows ancient design."
+   ],
+   [
+    "He writes contemporary music.",
+    "He writes medieval music."
+   ]
+  ]
+ },
+ {
+  "word": "smooth",
+  "sentences": [
+   "The road is smooth.",
+   "Her skin felt smooth.",
+   "Stir until the sauce is smooth."
+  ],
+  "plainMeaning": "with no lumps, bumps or roughness",
+  "everyday": "even",
+  "everydays": [
+   "even",
+   "soft",
+   "lump-free"
+  ],
+  "hebrew": "חלק",
+  "decoys": [
+   "rough",
+   "sharp"
+  ],
+  "pairs": [
+   [
+    "The road is smooth.",
+    "The road is bumpy."
+   ],
+   [
+    "Her skin felt smooth.",
+    "Her skin felt rough."
+   ],
+   [
+    "Stir until the sauce is smooth.",
+    "Stir until the sauce is lumpy."
+   ]
+  ]
+ },
+ {
+  "word": "similarly",
+  "sentences": [
+   "Twins often dress similarly.",
+   "Similarly, the second test failed.",
+   "The two cases were treated similarly."
+  ],
+  "plainMeaning": "in a way that is alike",
+  "everyday": "in the same way",
+  "everydays": [
+   "in the same way",
+   "In the same way",
+   "in the same way"
+  ],
+  "hebrew": "באופן דומה",
+  "decoys": [
+   "differently",
+   "never"
+  ],
+  "pairs": [
+   [
+    "Twins often dress similarly.",
+    "Twins often dress differently."
+   ],
+   [
+    "Similarly, the second test failed.",
+    "However, the second test passed."
+   ],
+   [
+    "The two cases were treated similarly.",
+    "The two cases were treated differently."
+   ]
+  ]
+ },
+ {
+  "word": "beneath",
+  "sentences": [
+   "The cat slept beneath the table.",
+   "A river runs beneath the bridge.",
+   "He hid it beneath his coat."
+  ],
+  "plainMeaning": "in a lower place than something",
+  "everyday": "under",
+  "everydays": [
+   "under",
+   "under",
+   "under"
+  ],
+  "hebrew": "מתחת",
+  "decoys": [
+   "above",
+   "beside"
+  ],
+  "pairs": [
+   [
+    "The cat slept beneath the table.",
+    "The cat slept on the table."
+   ],
+   [
+    "A river runs beneath the bridge.",
+    "A river runs above the bridge."
+   ],
+   [
+    "He hid it beneath his coat.",
+    "He hid it on his coat."
+   ]
+  ]
+ }
+]
