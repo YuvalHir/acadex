@@ -4429,16 +4429,43 @@
     "hebrew": "חיבור"
   },
   {
-    "lemma": "scream",
-    "level": 4,
-    "chillSentence": "The frightened toddler began to scream when the fire alarm rang.",
-    "sharpSentence": "Certain marine mammals emit high-frequency acoustic signals that resemble a sharp scream underwater.",
-    "l2Rephrase": "to cry out loudly in fear",
-    "synonymDistractors": [
-      "to whisper softly",
-      "to hum quietly"
+    "word": "scream",
+    "difficulty": 4,
+    "sentences": [
+      "She began to scream when she saw the mouse.",
+      "Do not scream at the baby.",
+      "I heard someone scream outside."
     ],
-    "l1Hebrew": "לצעוק"
+    "plainMeaning": "to shout in a loud, high voice",
+    "everyday": "shout in a very loud high voice",
+    "everydays": [
+      "shout in a loud high voice",
+      "shout in a loud high voice",
+      "shout in a loud high voice"
+    ],
+    "trueMeaningPair": {
+      "correct": "She began to shout in a loud high voice when she saw the mouse.",
+      "flippedLogic": "She began to whisper when she saw the mouse."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She began to shout in a loud high voice when she saw the mouse.",
+        "flippedLogic": "She began to whisper when she saw the mouse."
+      },
+      {
+        "correct": "Do not shout in a loud high voice at the baby.",
+        "flippedLogic": "Do not whisper at the baby."
+      },
+      {
+        "correct": "I heard someone shout in a loud high voice outside.",
+        "flippedLogic": "I heard someone whisper outside."
+      }
+    ],
+    "decoys": [
+      "whisper",
+      "hum"
+    ],
+    "hebrew": "לצרוח"
   },
   {
     "word": "withdraw",
@@ -8559,16 +8586,43 @@
     "hebrew": "מדויק"
   },
   {
-    "lemma": "spin",
-    "level": 4,
-    "chillSentence": "Watch the colorful top spin quickly on the wooden table.",
-    "sharpSentence": "The electron possesses an intrinsic angular momentum known as quantum spin.",
-    "l2Rephrase": "turn around rapidly on an axis",
-    "synonymDistractors": [
-      "fall straight down",
-      "freeze solid"
+    "word": "spin",
+    "difficulty": 4,
+    "sentences": [
+      "The wheel began to spin.",
+      "The dancer started to spin.",
+      "Watch the top spin."
     ],
-    "l1Hebrew": "סיבוב"
+    "plainMeaning": "to turn around and around quickly",
+    "everyday": "turn around quickly",
+    "everydays": [
+      "turn around quickly",
+      "turn around quickly",
+      "turn around quickly"
+    ],
+    "trueMeaningPair": {
+      "correct": "The wheel began to turn around quickly.",
+      "flippedLogic": "The wheel began to stop."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The wheel began to turn around quickly.",
+        "flippedLogic": "The wheel began to stop."
+      },
+      {
+        "correct": "The dancer started to turn around quickly.",
+        "flippedLogic": "The dancer started to freeze."
+      },
+      {
+        "correct": "Watch the top turn around quickly.",
+        "flippedLogic": "Watch the top stop."
+      }
+    ],
+    "decoys": [
+      "stop",
+      "freeze"
+    ],
+    "hebrew": "להסתובב"
   },
   {
     "lemma": "operator",
@@ -9999,16 +10053,43 @@
     "l1Hebrew": "דו-שיח"
   },
   {
-    "lemma": "cream",
-    "level": 4,
-    "chillSentence": "I love adding fresh strawberries and whipped cream to waffles.",
-    "sharpSentence": "Centrifugation separates whole milk into skim milk and a concentrated lipid cream.",
-    "l2Rephrase": "The thick fatty part of milk",
-    "synonymDistractors": [
-      "Hard solid shell",
-      "Transparent glass surface"
+    "word": "cream",
+    "difficulty": 4,
+    "sentences": [
+      "She put cream in her coffee.",
+      "We had strawberries and cream.",
+      "The cake is covered with cream."
     ],
-    "l1Hebrew": "שמנת"
+    "plainMeaning": "the thick, soft, white part of milk",
+    "everyday": "thick white liquid from milk",
+    "everydays": [
+      "thick white liquid from milk",
+      "thick white liquid from milk",
+      "thick white liquid from milk"
+    ],
+    "trueMeaningPair": {
+      "correct": "She put thick white liquid from milk in her coffee.",
+      "flippedLogic": "She put juice in her coffee."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She put thick white liquid from milk in her coffee.",
+        "flippedLogic": "She put juice in her coffee."
+      },
+      {
+        "correct": "We had strawberries and thick white liquid from milk.",
+        "flippedLogic": "We had strawberries and juice."
+      },
+      {
+        "correct": "The cake is covered with thick white liquid from milk.",
+        "flippedLogic": "The cake is covered with juice."
+      }
+    ],
+    "decoys": [
+      "butter",
+      "juice"
+    ],
+    "hebrew": "שמנת"
   },
   {
     "word": "rapid",
@@ -11271,16 +11352,43 @@
     "l1Hebrew": "למלא, להגשים"
   },
   {
-    "lemma": "dust",
-    "level": 4,
-    "chillSentence": "Please wipe the thick layer of dust off the shelf.",
-    "sharpSentence": "Interstellar dust clouds absorb visible light while emitting infrared radiation across the galaxy.",
-    "l2Rephrase": "fine dry particles of matter",
-    "synonymDistractors": [
-      "solid stone debris",
-      "moisture in air"
+    "word": "dust",
+    "difficulty": 4,
+    "sentences": [
+      "The shelf was covered in dust.",
+      "The wind blew dust into my eyes.",
+      "He wiped the dust off the table."
     ],
-    "l1Hebrew": "אבק"
+    "plainMeaning": "very small pieces of dry dirt that lie on things",
+    "everyday": "dry dirt in tiny pieces",
+    "everydays": [
+      "tiny pieces of dry dirt",
+      "tiny pieces of dry dirt",
+      "tiny pieces of dry dirt"
+    ],
+    "trueMeaningPair": {
+      "correct": "The shelf was covered in tiny pieces of dry dirt.",
+      "flippedLogic": "The shelf was covered in mud."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The shelf was covered in tiny pieces of dry dirt.",
+        "flippedLogic": "The shelf was covered in mud."
+      },
+      {
+        "correct": "The wind blew tiny pieces of dry dirt into my eyes.",
+        "flippedLogic": "The wind blew mud into my eyes."
+      },
+      {
+        "correct": "He wiped the tiny pieces of dry dirt off the table.",
+        "flippedLogic": "He wiped the mud off the table."
+      }
+    ],
+    "decoys": [
+      "mud",
+      "snow"
+    ],
+    "hebrew": "אבק"
   },
   {
     "lemma": "dedicate",
@@ -11457,16 +11565,43 @@
     "l1Hebrew": "הודעה, הכרזה"
   },
   {
-    "lemma": "salt",
-    "level": 4,
-    "chillSentence": "Please pass the salt to flavor your warm soup.",
-    "sharpSentence": "Sodium chloride functions as a common salt utilized in numerous chemical reactions.",
-    "l2Rephrase": "A white mineral used in cooking",
-    "synonymDistractors": [
-      "sweet sugar",
-      "bitter poison"
+    "word": "salt",
+    "difficulty": 4,
+    "sentences": [
+      "Please pass the salt.",
+      "This soup needs more salt.",
+      "The sea is full of salt."
     ],
-    "l1Hebrew": "מלח"
+    "plainMeaning": "a white powder that you add to food to give it taste",
+    "everyday": "white powder that makes food taste better",
+    "everydays": [
+      "white powder that makes food taste better",
+      "white powder that makes food taste better",
+      "white powder that makes food taste better"
+    ],
+    "trueMeaningPair": {
+      "correct": "Please pass the white powder that makes food taste better.",
+      "flippedLogic": "Please pass the sugar."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Please pass the white powder that makes food taste better.",
+        "flippedLogic": "Please pass the sugar."
+      },
+      {
+        "correct": "This soup needs more white powder that makes food taste better.",
+        "flippedLogic": "This soup needs more sugar."
+      },
+      {
+        "correct": "The sea is full of white powder that makes food taste better.",
+        "flippedLogic": "The sea is full of sugar."
+      }
+    ],
+    "decoys": [
+      "sugar",
+      "pepper"
+    ],
+    "hebrew": "מלח"
   },
   {
     "word": "glance",
@@ -12714,16 +12849,43 @@
     "l1Hebrew": "שִׁירָה"
   },
   {
-    "lemma": "chat",
-    "level": 4,
-    "chillSentence": "We had a nice chat over coffee before the movie started.",
-    "sharpSentence": "Customer support agents utilize an automated chat system to triage incoming technical inquiries.",
-    "l2Rephrase": "An informal conversation between people.",
-    "synonymDistractors": [
-      "silent argument",
-      "formal lecture"
+    "word": "chat",
+    "difficulty": 4,
+    "sentences": [
+      "We like to chat over coffee.",
+      "They stopped to chat in the street.",
+      "Can we chat for a minute?"
     ],
-    "l1Hebrew": "שִׂיחָה"
+    "plainMeaning": "to talk in a friendly and relaxed way",
+    "everyday": "talk in a friendly way",
+    "everydays": [
+      "talk in a friendly way",
+      "talk in a friendly way",
+      "talk in a friendly way"
+    ],
+    "trueMeaningPair": {
+      "correct": "We like to talk in a friendly way over coffee.",
+      "flippedLogic": "We like to argue over coffee."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We like to talk in a friendly way over coffee.",
+        "flippedLogic": "We like to argue over coffee."
+      },
+      {
+        "correct": "They stopped to talk in a friendly way in the street.",
+        "flippedLogic": "They stopped to argue in the street."
+      },
+      {
+        "correct": "Can we talk in a friendly way for a minute?",
+        "flippedLogic": "Can we argue for a minute?"
+      }
+    ],
+    "decoys": [
+      "argue",
+      "shout"
+    ],
+    "hebrew": "לשוחח"
   },
   {
     "lemma": "clothing",
@@ -13225,16 +13387,43 @@
     "l1Hebrew": "מלאכת יד"
   },
   {
-    "lemma": "strict",
-    "level": 4,
-    "chillSentence": "My parents have very strict rules about coming home early.",
-    "sharpSentence": "The laboratory maintains strict protocols to prevent any potential contamination of the samples.",
-    "l2Rephrase": "Rigid, demanding exact obedience or rules.",
-    "synonymDistractors": [
-      "Loose fitting",
-      "Very gentle"
+    "word": "strict",
+    "difficulty": 4,
+    "sentences": [
+      "Our teacher is very strict.",
+      "His parents are strict about homework.",
+      "The school has strict rules."
     ],
-    "l1Hebrew": "קפדני"
+    "plainMeaning": "very firm about rules and behavior",
+    "everyday": "very firm about rules",
+    "everydays": [
+      "firm about rules",
+      "very firm",
+      "very firm"
+    ],
+    "trueMeaningPair": {
+      "correct": "Our teacher is very firm about rules.",
+      "flippedLogic": "Our teacher is very relaxed."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Our teacher is very firm about rules.",
+        "flippedLogic": "Our teacher is very relaxed."
+      },
+      {
+        "correct": "His parents are very firm about homework.",
+        "flippedLogic": "His parents are relaxed about homework."
+      },
+      {
+        "correct": "The school has very firm rules.",
+        "flippedLogic": "The school has relaxed rules."
+      }
+    ],
+    "decoys": [
+      "relaxed",
+      "gentle"
+    ],
+    "hebrew": "קפדן"
   },
   {
     "lemma": "concrete",
@@ -13360,16 +13549,43 @@
     "l1Hebrew": "יציבות"
   },
   {
-    "lemma": "wise",
-    "level": 4,
-    "chillSentence": "It is always wise to listen to your parents.",
-    "sharpSentence": "Experienced leaders make wise decisions that benefit the entire research organization over time.",
-    "l2Rephrase": "having good judgment and deep understanding",
-    "synonymDistractors": [
-      "loud and noisy",
-      "fast and sudden"
+    "word": "wise",
+    "difficulty": 4,
+    "sentences": [
+      "My grandfather is very wise.",
+      "That was a wise choice.",
+      "She gave me wise advice."
     ],
-    "l1Hebrew": "חָכָם"
+    "plainMeaning": "having good judgment because of experience",
+    "everyday": "able to make good choices because of experience",
+    "everydays": [
+      "sensible",
+      "good and sensible",
+      "sensible"
+    ],
+    "trueMeaningPair": {
+      "correct": "My grandfather is very sensible.",
+      "flippedLogic": "My grandfather is very foolish."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "My grandfather is very sensible.",
+        "flippedLogic": "My grandfather is very foolish."
+      },
+      {
+        "correct": "That was a good and sensible choice.",
+        "flippedLogic": "That was a foolish choice."
+      },
+      {
+        "correct": "She gave me sensible advice.",
+        "flippedLogic": "She gave me foolish advice."
+      }
+    ],
+    "decoys": [
+      "foolish",
+      "silly"
+    ],
+    "hebrew": "חכם"
   },
   {
     "word": "neglect",
@@ -14640,16 +14856,43 @@
     "l1Hebrew": "שום מקום"
   },
   {
-    "lemma": "pray",
-    "level": 4,
-    "chillSentence": "They always pray for good health and safe travels home.",
-    "sharpSentence": "Anthropologists study how ancient societies use ritual to pray for successful harvests.",
-    "l2Rephrase": "Speak to God or ask for help.",
-    "synonymDistractors": [
-      "demand loudly",
-      "complain bitterly"
+    "word": "pray",
+    "difficulty": 4,
+    "sentences": [
+      "They pray every morning.",
+      "She went to the church to pray.",
+      "We will pray for rain."
     ],
-    "l1Hebrew": "להתפלל"
+    "plainMeaning": "to speak to God",
+    "everyday": "speak to God",
+    "everydays": [
+      "speak to God",
+      "speak to God",
+      "speak to God"
+    ],
+    "trueMeaningPair": {
+      "correct": "They speak to God every morning.",
+      "flippedLogic": "They sing every morning."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They speak to God every morning.",
+        "flippedLogic": "They sing every morning."
+      },
+      {
+        "correct": "She went to the church to speak to God.",
+        "flippedLogic": "She went to the church to dance."
+      },
+      {
+        "correct": "We will speak to God for rain.",
+        "flippedLogic": "We will dance for rain."
+      }
+    ],
+    "decoys": [
+      "sing",
+      "dance"
+    ],
+    "hebrew": "להתפלל"
   },
   {
     "lemma": "championship",
@@ -17570,16 +17813,43 @@
     "l1Hebrew": "שם עצם"
   },
   {
-    "lemma": "fortunate",
-    "level": 4,
-    "chillSentence": "We were very fortunate to catch the last train home.",
-    "sharpSentence": "The archaeological site survived the construction project due to fortunate topographical anomalies.",
-    "l2Rephrase": "having good luck or favorable circumstances",
-    "synonymDistractors": [
-      "miserable",
-      "unfortunate"
+    "word": "fortunate",
+    "difficulty": 4,
+    "sentences": [
+      "We are fortunate to have a good teacher.",
+      "He was fortunate to find a job.",
+      "She is fortunate to be alive."
     ],
-    "l1Hebrew": "בר מזל"
+    "plainMeaning": "having good luck",
+    "everyday": "having good luck",
+    "everydays": [
+      "lucky",
+      "lucky",
+      "lucky"
+    ],
+    "trueMeaningPair": {
+      "correct": "We are lucky to have a good teacher.",
+      "flippedLogic": "We are unlucky to have a good teacher."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We are lucky to have a good teacher.",
+        "flippedLogic": "We are unlucky to have a good teacher."
+      },
+      {
+        "correct": "He was lucky to find a job.",
+        "flippedLogic": "He was unlucky to find a job."
+      },
+      {
+        "correct": "She is lucky to be alive.",
+        "flippedLogic": "She is unlucky to be alive."
+      }
+    ],
+    "decoys": [
+      "unlucky",
+      "sad"
+    ],
+    "hebrew": "בר מזל"
   },
   {
     "lemma": "alright",
@@ -17669,16 +17939,43 @@
     "l1Hebrew": "לבטח"
   },
   {
-    "lemma": "ashamed",
-    "level": 4,
-    "chillSentence": "He felt ashamed after forgetting his best friend's birthday.",
-    "sharpSentence": "Subjects often feel deeply ashamed when their deceptive behaviors are exposed in public forums.",
-    "l2Rephrase": "Feeling guilty or embarrassed",
-    "synonymDistractors": [
-      "Proud and confident",
-      "Extremely tired"
+    "word": "ashamed",
+    "difficulty": 4,
+    "sentences": [
+      "He felt ashamed about his behavior.",
+      "She was ashamed after she lied.",
+      "She looked ashamed."
     ],
-    "l1Hebrew": "מתבייש"
+    "plainMeaning": "feeling bad because you did something wrong",
+    "everyday": "feeling bad about something you did",
+    "everydays": [
+      "full of shame",
+      "full of shame",
+      "full of shame"
+    ],
+    "trueMeaningPair": {
+      "correct": "He felt full of shame about his behavior.",
+      "flippedLogic": "He felt proud about his behavior."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He felt full of shame about his behavior.",
+        "flippedLogic": "He felt proud about his behavior."
+      },
+      {
+        "correct": "She was full of shame after she lied.",
+        "flippedLogic": "She was proud after she lied."
+      },
+      {
+        "correct": "She looked full of shame.",
+        "flippedLogic": "She looked proud."
+      }
+    ],
+    "decoys": [
+      "proud",
+      "happy"
+    ],
+    "hebrew": "מתבייש"
   },
   {
     "lemma": "found",

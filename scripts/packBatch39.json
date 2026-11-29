@@ -1,0 +1,376 @@
+[
+ {
+  "word": "wise",
+  "sentences": [
+   "My grandfather is very wise.",
+   "That was a wise choice.",
+   "She gave me wise advice."
+  ],
+  "plainMeaning": "having good judgment because of experience",
+  "everyday": "able to make good choices because of experience",
+  "everydays": [
+   "sensible",
+   "good and sensible",
+   "sensible"
+  ],
+  "hebrew": "חכם",
+  "decoys": [
+   "foolish",
+   "silly"
+  ],
+  "pairs": [
+   [
+    "My grandfather is very sensible.",
+    "My grandfather is very foolish."
+   ],
+   [
+    "That was a good and sensible choice.",
+    "That was a foolish choice."
+   ],
+   [
+    "She gave me sensible advice.",
+    "She gave me foolish advice."
+   ]
+  ]
+ },
+ {
+  "word": "strict",
+  "sentences": [
+   "Our teacher is very strict.",
+   "His parents are strict about homework.",
+   "The school has strict rules."
+  ],
+  "plainMeaning": "very firm about rules and behavior",
+  "everyday": "very firm about rules",
+  "everydays": [
+   "firm about rules",
+   "very firm",
+   "very firm"
+  ],
+  "hebrew": "קפדן",
+  "decoys": [
+   "relaxed",
+   "gentle"
+  ],
+  "pairs": [
+   [
+    "Our teacher is very firm about rules.",
+    "Our teacher is very relaxed."
+   ],
+   [
+    "His parents are very firm about homework.",
+    "His parents are relaxed about homework."
+   ],
+   [
+    "The school has very firm rules.",
+    "The school has relaxed rules."
+   ]
+  ]
+ },
+ {
+  "word": "ashamed",
+  "sentences": [
+   "He felt ashamed about his behavior.",
+   "She was ashamed after she lied.",
+   "She looked ashamed."
+  ],
+  "plainMeaning": "feeling bad because you did something wrong",
+  "everyday": "feeling bad about something you did",
+  "everydays": [
+   "full of shame",
+   "full of shame",
+   "full of shame"
+  ],
+  "hebrew": "מתבייש",
+  "decoys": [
+   "proud",
+   "happy"
+  ],
+  "pairs": [
+   [
+    "He felt full of shame about his behavior.",
+    "He felt proud about his behavior."
+   ],
+   [
+    "She was full of shame after she lied.",
+    "She was proud after she lied."
+   ],
+   [
+    "She looked full of shame.",
+    "She looked proud."
+   ]
+  ]
+ },
+ {
+  "word": "fortunate",
+  "sentences": [
+   "We are fortunate to have a good teacher.",
+   "He was fortunate to find a job.",
+   "She is fortunate to be alive."
+  ],
+  "plainMeaning": "having good luck",
+  "everyday": "having good luck",
+  "everydays": [
+   "lucky",
+   "lucky",
+   "lucky"
+  ],
+  "hebrew": "בר מזל",
+  "decoys": [
+   "unlucky",
+   "sad"
+  ],
+  "pairs": [
+   [
+    "We are lucky to have a good teacher.",
+    "We are unlucky to have a good teacher."
+   ],
+   [
+    "He was lucky to find a job.",
+    "He was unlucky to find a job."
+   ],
+   [
+    "She is lucky to be alive.",
+    "She is unlucky to be alive."
+   ]
+  ]
+ },
+ {
+  "word": "spin",
+  "sentences": [
+   "The wheel began to spin.",
+   "The dancer started to spin.",
+   "Watch the top spin."
+  ],
+  "plainMeaning": "to turn around and around quickly",
+  "everyday": "turn around quickly",
+  "everydays": [
+   "turn around quickly",
+   "turn around quickly",
+   "turn around quickly"
+  ],
+  "hebrew": "להסתובב",
+  "decoys": [
+   "stop",
+   "freeze"
+  ],
+  "pairs": [
+   [
+    "The wheel began to turn around quickly.",
+    "The wheel began to stop."
+   ],
+   [
+    "The dancer started to turn around quickly.",
+    "The dancer started to freeze."
+   ],
+   [
+    "Watch the top turn around quickly.",
+    "Watch the top stop."
+   ]
+  ]
+ },
+ {
+  "word": "scream",
+  "sentences": [
+   "She began to scream when she saw the mouse.",
+   "Do not scream at the baby.",
+   "I heard someone scream outside."
+  ],
+  "plainMeaning": "to shout in a loud, high voice",
+  "everyday": "shout in a very loud high voice",
+  "everydays": [
+   "shout in a loud high voice",
+   "shout in a loud high voice",
+   "shout in a loud high voice"
+  ],
+  "hebrew": "לצרוח",
+  "decoys": [
+   "whisper",
+   "hum"
+  ],
+  "pairs": [
+   [
+    "She began to shout in a loud high voice when she saw the mouse.",
+    "She began to whisper when she saw the mouse."
+   ],
+   [
+    "Do not shout in a loud high voice at the baby.",
+    "Do not whisper at the baby."
+   ],
+   [
+    "I heard someone shout in a loud high voice outside.",
+    "I heard someone whisper outside."
+   ]
+  ]
+ },
+ {
+  "word": "chat",
+  "sentences": [
+   "We like to chat over coffee.",
+   "They stopped to chat in the street.",
+   "Can we chat for a minute?"
+  ],
+  "plainMeaning": "to talk in a friendly and relaxed way",
+  "everyday": "talk in a friendly way",
+  "everydays": [
+   "talk in a friendly way",
+   "talk in a friendly way",
+   "talk in a friendly way"
+  ],
+  "hebrew": "לשוחח",
+  "decoys": [
+   "argue",
+   "shout"
+  ],
+  "pairs": [
+   [
+    "We like to talk in a friendly way over coffee.",
+    "We like to argue over coffee."
+   ],
+   [
+    "They stopped to talk in a friendly way in the street.",
+    "They stopped to argue in the street."
+   ],
+   [
+    "Can we talk in a friendly way for a minute?",
+    "Can we argue for a minute?"
+   ]
+  ]
+ },
+ {
+  "word": "pray",
+  "sentences": [
+   "They pray every morning.",
+   "She went to the church to pray.",
+   "We will pray for rain."
+  ],
+  "plainMeaning": "to speak to God",
+  "everyday": "speak to God",
+  "everydays": [
+   "speak to God",
+   "speak to God",
+   "speak to God"
+  ],
+  "hebrew": "להתפלל",
+  "decoys": [
+   "sing",
+   "dance"
+  ],
+  "pairs": [
+   [
+    "They speak to God every morning.",
+    "They sing every morning."
+   ],
+   [
+    "She went to the church to speak to God.",
+    "She went to the church to dance."
+   ],
+   [
+    "We will speak to God for rain.",
+    "We will dance for rain."
+   ]
+  ]
+ },
+ {
+  "word": "dust",
+  "sentences": [
+   "The shelf was covered in dust.",
+   "The wind blew dust into my eyes.",
+   "He wiped the dust off the table."
+  ],
+  "plainMeaning": "very small pieces of dry dirt that lie on things",
+  "everyday": "dry dirt in tiny pieces",
+  "everydays": [
+   "tiny pieces of dry dirt",
+   "tiny pieces of dry dirt",
+   "tiny pieces of dry dirt"
+  ],
+  "hebrew": "אבק",
+  "decoys": [
+   "mud",
+   "snow"
+  ],
+  "pairs": [
+   [
+    "The shelf was covered in tiny pieces of dry dirt.",
+    "The shelf was covered in mud."
+   ],
+   [
+    "The wind blew tiny pieces of dry dirt into my eyes.",
+    "The wind blew mud into my eyes."
+   ],
+   [
+    "He wiped the tiny pieces of dry dirt off the table.",
+    "He wiped the mud off the table."
+   ]
+  ]
+ },
+ {
+  "word": "salt",
+  "sentences": [
+   "Please pass the salt.",
+   "This soup needs more salt.",
+   "The sea is full of salt."
+  ],
+  "plainMeaning": "a white powder that you add to food to give it taste",
+  "everyday": "white powder that makes food taste better",
+  "everydays": [
+   "white powder that makes food taste better",
+   "white powder that makes food taste better",
+   "white powder that makes food taste better"
+  ],
+  "hebrew": "מלח",
+  "decoys": [
+   "sugar",
+   "pepper"
+  ],
+  "pairs": [
+   [
+    "Please pass the white powder that makes food taste better.",
+    "Please pass the sugar."
+   ],
+   [
+    "This soup needs more white powder that makes food taste better.",
+    "This soup needs more sugar."
+   ],
+   [
+    "The sea is full of white powder that makes food taste better.",
+    "The sea is full of sugar."
+   ]
+  ]
+ },
+ {
+  "word": "cream",
+  "sentences": [
+   "She put cream in her coffee.",
+   "We had strawberries and cream.",
+   "The cake is covered with cream."
+  ],
+  "plainMeaning": "the thick, soft, white part of milk",
+  "everyday": "thick white liquid from milk",
+  "everydays": [
+   "thick white liquid from milk",
+   "thick white liquid from milk",
+   "thick white liquid from milk"
+  ],
+  "hebrew": "שמנת",
+  "decoys": [
+   "butter",
+   "juice"
+  ],
+  "pairs": [
+   [
+    "She put thick white liquid from milk in her coffee.",
+    "She put juice in her coffee."
+   ],
+   [
+    "We had strawberries and thick white liquid from milk.",
+    "We had strawberries and juice."
+   ],
+   [
+    "The cake is covered with thick white liquid from milk.",
+    "The cake is covered with juice."
+   ]
+  ]
+ }
+]
