@@ -11256,16 +11256,43 @@
     "hebrew": "הדדי"
   },
   {
-    "lemma": "rail",
-    "level": 4,
-    "chillSentence": "He held onto the wooden rail while climbing the stairs.",
-    "sharpSentence": "The high-speed train derailed after a structural failure in the primary rail.",
-    "l2Rephrase": "a metal or wooden bar",
-    "synonymDistractors": [
-      "a flexible rope",
-      "a flat ceiling"
+    "word": "rail",
+    "difficulty": 4,
+    "sentences": [
+      "The train left the rail.",
+      "A worker fixed the rail.",
+      "The old rail goes through the forest."
     ],
-    "l1Hebrew": "מעקה"
+    "plainMeaning": "a long metal bar that a train runs on",
+    "everyday": "metal bar that a train runs on",
+    "everydays": [
+      "metal track",
+      "metal track",
+      "metal track"
+    ],
+    "trueMeaningPair": {
+      "correct": "The train left the metal track.",
+      "flippedLogic": "The train left the road."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The train left the metal track.",
+        "flippedLogic": "The train left the road."
+      },
+      {
+        "correct": "A worker fixed the metal track.",
+        "flippedLogic": "A worker fixed the road."
+      },
+      {
+        "correct": "The old metal track goes through the forest.",
+        "flippedLogic": "The old road goes through the forest."
+      }
+    ],
+    "decoys": [
+      "road",
+      "bridge"
+    ],
+    "hebrew": "מסילה"
   },
   {
     "lemma": "motivate",
@@ -16548,16 +16575,43 @@
     "hebrew": "אמיתי"
   },
   {
-    "lemma": "vessel",
-    "level": 4,
-    "chillSentence": "A large cargo vessel sailed slowly across the calm bay.",
-    "sharpSentence": "Blood flows through every single vessel within the human cardiovascular system.",
-    "l2Rephrase": "A ship or a hollow container.",
-    "synonymDistractors": [
-      "heavy anchor",
-      "ocean wave"
+    "word": "vessel",
+    "difficulty": 4,
+    "sentences": [
+      "The vessel left the port at dawn.",
+      "A huge vessel sailed past us.",
+      "The vessel carried oil across the sea."
     ],
-    "l1Hebrew": "כלי שיט / כלי דם"
+    "plainMeaning": "a large boat or ship",
+    "everyday": "large boat or ship",
+    "everydays": [
+      "large boat",
+      "ship",
+      "large boat"
+    ],
+    "trueMeaningPair": {
+      "correct": "The large boat left the port at dawn.",
+      "flippedLogic": "The plane left the port at dawn."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The large boat left the port at dawn.",
+        "flippedLogic": "The plane left the port at dawn."
+      },
+      {
+        "correct": "A huge ship sailed past us.",
+        "flippedLogic": "A huge plane sailed past us."
+      },
+      {
+        "correct": "The large boat carried oil across the sea.",
+        "flippedLogic": "The plane carried oil across the sea."
+      }
+    ],
+    "decoys": [
+      "car",
+      "plane"
+    ],
+    "hebrew": "ספינה"
   },
   {
     "lemma": "verb",
@@ -16791,9 +16845,9 @@
     "word": "sheep",
     "difficulty": 4,
     "sentences": [
-      "The shepherd counted every sheep.",
-      "We saw a sheep on the hill.",
-      "Wool comes from a sheep."
+      "A sheep was eating grass.",
+      "The sheep has soft white wool.",
+      "We saw a sheep in the field."
     ],
     "plainMeaning": "a farm animal with thick wool",
     "everyday": "farm animal with thick wool",
@@ -16803,21 +16857,21 @@
       "farm animal with thick wool"
     ],
     "trueMeaningPair": {
-      "correct": "The shepherd counted every farm animal with thick wool.",
-      "flippedLogic": "The shepherd counted every goat."
+      "correct": "A farm animal with thick wool was eating grass.",
+      "flippedLogic": "A goat was eating grass."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The shepherd counted every farm animal with thick wool.",
-        "flippedLogic": "The shepherd counted every goat."
+        "correct": "A farm animal with thick wool was eating grass.",
+        "flippedLogic": "A goat was eating grass."
       },
       {
-        "correct": "We saw a farm animal with thick wool on the hill.",
-        "flippedLogic": "We saw a goat on the hill."
+        "correct": "The farm animal with thick wool has soft white wool.",
+        "flippedLogic": "The goat has soft white wool."
       },
       {
-        "correct": "Wool comes from a farm animal with thick wool.",
-        "flippedLogic": "Wool comes from a goat."
+        "correct": "We saw a farm animal with thick wool in the field.",
+        "flippedLogic": "We saw a goat in the field."
       }
     ],
     "decoys": [
@@ -17169,17 +17223,43 @@
     "l1Hebrew": "צל"
   },
   {
-    "lemma": "grain",
-    "level": 4,
-    "currentLevel": 4,
-    "chillSentence": "Whole grain bread is usually much healthier than white bread.",
-    "sharpSentence": "Each individual grain of sand contains mineral traces from ancient rock formations.",
-    "l2Rephrase": "Small hard seed of a food plant.",
-    "synonymDistractors": [
-      "liquid drop",
-      "metal pipe"
+    "word": "grain",
+    "difficulty": 4,
+    "sentences": [
+      "There was not a grain of rice left.",
+      "The farmer stores every grain of wheat.",
+      "A single grain fell on the floor."
     ],
-    "l1Hebrew": "דגן"
+    "plainMeaning": "a tiny hard seed of wheat, rice or corn",
+    "everyday": "single tiny seed of wheat or rice",
+    "everydays": [
+      "tiny seed",
+      "tiny seed",
+      "tiny seed"
+    ],
+    "trueMeaningPair": {
+      "correct": "There was not a tiny seed of rice left.",
+      "flippedLogic": "There was not a leaf of rice left."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There was not a tiny seed of rice left.",
+        "flippedLogic": "There was not a leaf of rice left."
+      },
+      {
+        "correct": "The farmer stores every tiny seed of wheat.",
+        "flippedLogic": "The farmer stores every leaf of wheat."
+      },
+      {
+        "correct": "A single tiny seed fell on the floor.",
+        "flippedLogic": "A single leaf fell on the floor."
+      }
+    ],
+    "decoys": [
+      "leaf",
+      "root"
+    ],
+    "hebrew": "גרגר"
   },
   {
     "lemma": "situate",
@@ -17344,16 +17424,43 @@
     "l1Hebrew": "פליט"
   },
   {
-    "lemma": "shore",
-    "level": 4,
-    "chillSentence": "We walked along the rocky shore collecting pretty seashells together.",
-    "sharpSentence": "Coastal erosion threatens infrastructure built too close to the high tide shore line.",
-    "l2Rephrase": "land bordering water",
-    "synonymDistractors": [
-      "deep ocean floor",
-      "mountain summit"
+    "word": "shore",
+    "difficulty": 4,
+    "sentences": [
+      "The boat reached the shore.",
+      "We walked along the shore.",
+      "Waves washed up on the shore."
     ],
-    "l1Hebrew": "חוף"
+    "plainMeaning": "the land at the edge of the sea or a lake",
+    "everyday": "land at the edge of the sea",
+    "everydays": [
+      "land at the edge of the sea",
+      "land at the edge of the sea",
+      "land at the edge of the sea"
+    ],
+    "trueMeaningPair": {
+      "correct": "The boat reached the land at the edge of the sea.",
+      "flippedLogic": "The boat reached the mountain."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The boat reached the land at the edge of the sea.",
+        "flippedLogic": "The boat reached the mountain."
+      },
+      {
+        "correct": "We walked along the land at the edge of the sea.",
+        "flippedLogic": "We walked along the mountain."
+      },
+      {
+        "correct": "Waves washed up on the land at the edge of the sea.",
+        "flippedLogic": "Waves washed up on the mountain."
+      }
+    ],
+    "decoys": [
+      "mountain",
+      "island"
+    ],
+    "hebrew": "חוף"
   },
   {
     "word": "monthly",
@@ -17494,16 +17601,43 @@
     "l1Hebrew": "מוסדי"
   },
   {
-    "lemma": "slice",
-    "level": 4,
-    "chillSentence": "Can you cut me a thick slice of warm bread?",
-    "sharpSentence": "The microtome is designed to slice biological specimens into remarkably thin layers.",
-    "l2Rephrase": "a flat piece cut from something",
-    "synonymDistractors": [
-      "whole block",
-      "crushed ball"
+    "word": "slice",
+    "difficulty": 4,
+    "sentences": [
+      "She ate a slice of bread.",
+      "Can I have a slice of cake?",
+      "He cut a slice of cheese."
     ],
-    "l1Hebrew": "פרוסה"
+    "plainMeaning": "a thin piece cut from something",
+    "everyday": "thin piece cut from something",
+    "everydays": [
+      "thin piece",
+      "thin piece",
+      "thin piece"
+    ],
+    "trueMeaningPair": {
+      "correct": "She ate a thin piece of bread.",
+      "flippedLogic": "She ate a crumb of bread."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She ate a thin piece of bread.",
+        "flippedLogic": "She ate a crumb of bread."
+      },
+      {
+        "correct": "Can I have a thin piece of cake?",
+        "flippedLogic": "Can I have a crumb of cake?"
+      },
+      {
+        "correct": "He cut a thin piece of cheese.",
+        "flippedLogic": "He cut a crumb of cheese."
+      }
+    ],
+    "decoys": [
+      "crumb",
+      "whole"
+    ],
+    "hebrew": "פרוסה"
   },
   {
     "word": "wander",
@@ -18361,16 +18495,43 @@
     "l1Hebrew": "בנאמנות"
   },
   {
-    "lemma": "autumn",
-    "level": 4,
-    "chillSentence": "The leaves turn bright orange and red during the cool autumn.",
-    "sharpSentence": "Phenological shifts in temperate forests often alter the duration of the autumn season.",
-    "l2Rephrase": "the season between summer and winter",
-    "synonymDistractors": [
-      "springtime",
-      "midday"
+    "word": "autumn",
+    "difficulty": 4,
+    "sentences": [
+      "The leaves fall in autumn.",
+      "We go back to school in autumn.",
+      "I like autumn best."
     ],
-    "l1Hebrew": "סתיו"
+    "plainMeaning": "the season of the year between summer and winter",
+    "everyday": "season between summer and winter",
+    "everydays": [
+      "the season between summer and winter",
+      "the season between summer and winter",
+      "the season between summer and winter"
+    ],
+    "trueMeaningPair": {
+      "correct": "The leaves fall in the season between summer and winter.",
+      "flippedLogic": "The leaves fall in spring."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The leaves fall in the season between summer and winter.",
+        "flippedLogic": "The leaves fall in spring."
+      },
+      {
+        "correct": "We go back to school in the season between summer and winter.",
+        "flippedLogic": "We go back to school in spring."
+      },
+      {
+        "correct": "I like the season between summer and winter best.",
+        "flippedLogic": "I like spring best."
+      }
+    ],
+    "decoys": [
+      "spring",
+      "winter"
+    ],
+    "hebrew": "סתיו"
   },
   {
     "lemma": "cheek",
@@ -18562,16 +18723,43 @@
     "l1Hebrew": "שלום"
   },
   {
-    "lemma": "hunger",
-    "level": 4,
-    "chillSentence": "The long hike gave everyone a massive hunger for lunch.",
-    "sharpSentence": "Severe global hunger presents an ongoing crisis that requires coordinated international intervention strategies.",
-    "l2Rephrase": "A strong need for food",
-    "synonymDistractors": [
-      "A feeling of fullness",
-      "Extreme physical fatigue"
+    "word": "hunger",
+    "difficulty": 4,
+    "sentences": [
+      "He could not sleep because of hunger.",
+      "Millions of people suffer from hunger.",
+      "She felt hunger after the long walk."
     ],
-    "l1Hebrew": "רעב"
+    "plainMeaning": "the feeling that you need to eat",
+    "everyday": "feeling that you need food",
+    "everydays": [
+      "needing food",
+      "a lack of food",
+      "the need to eat"
+    ],
+    "trueMeaningPair": {
+      "correct": "He could not sleep because of needing food.",
+      "flippedLogic": "He could not sleep because of thirst."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He could not sleep because of needing food.",
+        "flippedLogic": "He could not sleep because of thirst."
+      },
+      {
+        "correct": "Millions of people suffer from a lack of food.",
+        "flippedLogic": "Millions of people suffer from thirst."
+      },
+      {
+        "correct": "She felt the need to eat after the long walk.",
+        "flippedLogic": "She felt thirst after the long walk."
+      }
+    ],
+    "decoys": [
+      "thirst",
+      "sleep"
+    ],
+    "hebrew": "רעב"
   },
   {
     "lemma": "insure",
@@ -18637,16 +18825,43 @@
     "l1Hebrew": "מצא / ייסד"
   },
   {
-    "lemma": "thirst",
-    "level": 4,
-    "chillSentence": "Working under the hot sun caused an intense thirst.",
-    "sharpSentence": "Prolonged physical exertion without hydration triggers an acute physiological thirst response.",
-    "l2Rephrase": "A strong need for water",
-    "synonymDistractors": [
-      "A desire for sleep",
-      "Sudden muscle weakness"
+    "word": "thirst",
+    "difficulty": 4,
+    "sentences": [
+      "The hot sun gave us a great thirst.",
+      "He drank water to stop his thirst.",
+      "She felt thirst in the desert."
     ],
-    "l1Hebrew": "צמא"
+    "plainMeaning": "the feeling that you need to drink",
+    "everyday": "feeling that you need to drink",
+    "everydays": [
+      "need to drink",
+      "need to drink",
+      "the need to drink"
+    ],
+    "trueMeaningPair": {
+      "correct": "The hot sun gave us a great need to drink.",
+      "flippedLogic": "The hot sun gave us a great hunger."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The hot sun gave us a great need to drink.",
+        "flippedLogic": "The hot sun gave us a great hunger."
+      },
+      {
+        "correct": "He drank water to stop his need to drink.",
+        "flippedLogic": "He drank water to stop his hunger."
+      },
+      {
+        "correct": "She felt the need to drink in the desert.",
+        "flippedLogic": "She felt hunger in the desert."
+      }
+    ],
+    "decoys": [
+      "hunger",
+      "sleep"
+    ],
+    "hebrew": "צמא"
   },
   {
     "lemma": "dominate",

@@ -1,0 +1,308 @@
+[
+ {
+  "word": "rail",
+  "sentences": [
+   "The train left the rail.",
+   "A worker fixed the rail.",
+   "The old rail goes through the forest."
+  ],
+  "plainMeaning": "a long metal bar that a train runs on",
+  "everyday": "metal bar that a train runs on",
+  "everydays": [
+   "metal track",
+   "metal track",
+   "metal track"
+  ],
+  "hebrew": "מסילה",
+  "decoys": [
+   "road",
+   "bridge"
+  ],
+  "pairs": [
+   [
+    "The train left the metal track.",
+    "The train left the road."
+   ],
+   [
+    "A worker fixed the metal track.",
+    "A worker fixed the road."
+   ],
+   [
+    "The old metal track goes through the forest.",
+    "The old road goes through the forest."
+   ]
+  ]
+ },
+ {
+  "word": "vessel",
+  "sentences": [
+   "The vessel left the port at dawn.",
+   "A huge vessel sailed past us.",
+   "The vessel carried oil across the sea."
+  ],
+  "plainMeaning": "a large boat or ship",
+  "everyday": "large boat or ship",
+  "everydays": [
+   "large boat",
+   "ship",
+   "large boat"
+  ],
+  "hebrew": "ספינה",
+  "decoys": [
+   "car",
+   "plane"
+  ],
+  "pairs": [
+   [
+    "The large boat left the port at dawn.",
+    "The plane left the port at dawn."
+   ],
+   [
+    "A huge ship sailed past us.",
+    "A huge plane sailed past us."
+   ],
+   [
+    "The large boat carried oil across the sea.",
+    "The plane carried oil across the sea."
+   ]
+  ]
+ },
+ {
+  "word": "sheep",
+  "sentences": [
+   "A sheep was eating grass.",
+   "The sheep has soft white wool.",
+   "We saw a sheep in the field."
+  ],
+  "plainMeaning": "a farm animal with thick wool",
+  "everyday": "farm animal with thick wool",
+  "everydays": [
+   "farm animal with thick wool",
+   "farm animal with thick wool",
+   "farm animal with thick wool"
+  ],
+  "hebrew": "כבשה",
+  "decoys": [
+   "cow",
+   "goat"
+  ],
+  "pairs": [
+   [
+    "A farm animal with thick wool was eating grass.",
+    "A goat was eating grass."
+   ],
+   [
+    "The farm animal with thick wool has soft white wool.",
+    "The goat has soft white wool."
+   ],
+   [
+    "We saw a farm animal with thick wool in the field.",
+    "We saw a goat in the field."
+   ]
+  ]
+ },
+ {
+  "word": "slice",
+  "sentences": [
+   "She ate a slice of bread.",
+   "Can I have a slice of cake?",
+   "He cut a slice of cheese."
+  ],
+  "plainMeaning": "a thin piece cut from something",
+  "everyday": "thin piece cut from something",
+  "everydays": [
+   "thin piece",
+   "thin piece",
+   "thin piece"
+  ],
+  "hebrew": "פרוסה",
+  "decoys": [
+   "crumb",
+   "whole"
+  ],
+  "pairs": [
+   [
+    "She ate a thin piece of bread.",
+    "She ate a crumb of bread."
+   ],
+   [
+    "Can I have a thin piece of cake?",
+    "Can I have a crumb of cake?"
+   ],
+   [
+    "He cut a thin piece of cheese.",
+    "He cut a crumb of cheese."
+   ]
+  ]
+ },
+ {
+  "word": "grain",
+  "sentences": [
+   "There was not a grain of rice left.",
+   "The farmer stores every grain of wheat.",
+   "A single grain fell on the floor."
+  ],
+  "plainMeaning": "a tiny hard seed of wheat, rice or corn",
+  "everyday": "single tiny seed of wheat or rice",
+  "everydays": [
+   "tiny seed",
+   "tiny seed",
+   "tiny seed"
+  ],
+  "hebrew": "גרגר",
+  "decoys": [
+   "leaf",
+   "root"
+  ],
+  "pairs": [
+   [
+    "There was not a tiny seed of rice left.",
+    "There was not a leaf of rice left."
+   ],
+   [
+    "The farmer stores every tiny seed of wheat.",
+    "The farmer stores every leaf of wheat."
+   ],
+   [
+    "A single tiny seed fell on the floor.",
+    "A single leaf fell on the floor."
+   ]
+  ]
+ },
+ {
+  "word": "shore",
+  "sentences": [
+   "The boat reached the shore.",
+   "We walked along the shore.",
+   "Waves washed up on the shore."
+  ],
+  "plainMeaning": "the land at the edge of the sea or a lake",
+  "everyday": "land at the edge of the sea",
+  "everydays": [
+   "land at the edge of the sea",
+   "land at the edge of the sea",
+   "land at the edge of the sea"
+  ],
+  "hebrew": "חוף",
+  "decoys": [
+   "mountain",
+   "island"
+  ],
+  "pairs": [
+   [
+    "The boat reached the land at the edge of the sea.",
+    "The boat reached the mountain."
+   ],
+   [
+    "We walked along the land at the edge of the sea.",
+    "We walked along the mountain."
+   ],
+   [
+    "Waves washed up on the land at the edge of the sea.",
+    "Waves washed up on the mountain."
+   ]
+  ]
+ },
+ {
+  "word": "autumn",
+  "sentences": [
+   "The leaves fall in autumn.",
+   "We go back to school in autumn.",
+   "I like autumn best."
+  ],
+  "plainMeaning": "the season of the year between summer and winter",
+  "everyday": "season between summer and winter",
+  "everydays": [
+   "the season between summer and winter",
+   "the season between summer and winter",
+   "the season between summer and winter"
+  ],
+  "hebrew": "סתיו",
+  "decoys": [
+   "spring",
+   "winter"
+  ],
+  "pairs": [
+   [
+    "The leaves fall in the season between summer and winter.",
+    "The leaves fall in spring."
+   ],
+   [
+    "We go back to school in the season between summer and winter.",
+    "We go back to school in spring."
+   ],
+   [
+    "I like the season between summer and winter best.",
+    "I like spring best."
+   ]
+  ]
+ },
+ {
+  "word": "hunger",
+  "sentences": [
+   "He could not sleep because of hunger.",
+   "Millions of people suffer from hunger.",
+   "She felt hunger after the long walk."
+  ],
+  "plainMeaning": "the feeling that you need to eat",
+  "everyday": "feeling that you need food",
+  "everydays": [
+   "needing food",
+   "a lack of food",
+   "the need to eat"
+  ],
+  "hebrew": "רעב",
+  "decoys": [
+   "thirst",
+   "sleep"
+  ],
+  "pairs": [
+   [
+    "He could not sleep because of needing food.",
+    "He could not sleep because of thirst."
+   ],
+   [
+    "Millions of people suffer from a lack of food.",
+    "Millions of people suffer from thirst."
+   ],
+   [
+    "She felt the need to eat after the long walk.",
+    "She felt thirst after the long walk."
+   ]
+  ]
+ },
+ {
+  "word": "thirst",
+  "sentences": [
+   "The hot sun gave us a great thirst.",
+   "He drank water to stop his thirst.",
+   "She felt thirst in the desert."
+  ],
+  "plainMeaning": "the feeling that you need to drink",
+  "everyday": "feeling that you need to drink",
+  "everydays": [
+   "need to drink",
+   "need to drink",
+   "the need to drink"
+  ],
+  "hebrew": "צמא",
+  "decoys": [
+   "hunger",
+   "sleep"
+  ],
+  "pairs": [
+   [
+    "The hot sun gave us a great need to drink.",
+    "The hot sun gave us a great hunger."
+   ],
+   [
+    "He drank water to stop his need to drink.",
+    "He drank water to stop his hunger."
+   ],
+   [
+    "She felt the need to drink in the desert.",
+    "She felt hunger in the desert."
+   ]
+  ]
+ }
+]
