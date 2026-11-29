@@ -126,10 +126,12 @@ export interface MicroStory {
 }
 
 export interface ExportPayload {
-  version: 1;
+  version: 1 | 2;
   exportedAt: string;
   cards: AcadexCard[];
   knownWords: string[];
   settings: AcadexSettings;
   adaptive?: AdaptiveState;
+  /** v2: streak and daily review counters. */
+  reviewStats?: { lastReviewDate: string; reviewedToday: number; streakDays: number };
 }

@@ -151,6 +151,10 @@ export function loadReviewStats(now = new Date()): ReviewStats {
   }
 }
 
+export function saveReviewStats(stats: ReviewStats): void {
+  localStorage.setItem(STORAGE_KEYS.STREAK, JSON.stringify(stats));
+}
+
 export function recordReviewCompletion(now = new Date()): ReviewStats {
   const current = loadReviewStats(now);
   const next: ReviewStats = {
@@ -166,15 +170,17 @@ export function buildExportPayload(
   cards: AcadexCard[],
   knownWords: Set<string>,
   settings: AcadexSettings,
-  adaptive?: AdaptiveState
+  adaptive?: AdaptiveState,
+  reviewStats?: ReviewStats
 ): ExportPayload {
   return {
-    version: 1,
+    version: 2,
     exportedAt: new Date().toISOString(),
     cards,
     knownWords: [...knownWords].sort(),
     settings,
     adaptive,
+    reviewStats,
   };
 }
 
@@ -183,6 +189,7 @@ export function parseImportPayload(jsonText: string): {
   knownWords: Set<string>;
   settings: AcadexSettings;
   adaptive?: AdaptiveState;
+  reviewStats?: ReviewStats;
 } {
   const data = JSON.parse(jsonText) as Partial<ExportPayload>;
   if (!data || !Array.isArray(data.cards) || !Array.isArray(data.knownWords)) {
@@ -193,6 +200,17 @@ export function parseImportPayload(jsonText: string): {
     knownWords: new Set(data.knownWords.map((w) => String(w).toLowerCase())),
     settings: { ...DEFAULT_SETTINGS, ...(data.settings ?? {}) },
     adaptive: data.adaptive ? { ...DEFAULT_ADAPTIVE_STATE, ...data.adaptive } : undefined,
+    reviewStats:
+      data.reviewStats &&
+      typeof data.reviewStats.lastReviewDate === 'string' &&
+      Number.isFinite(data.reviewStats.reviewedToday) &&
+      Number.isFinite(data.reviewStats.streakDays)
+        ? {
+            lastReviewDate: data.reviewStats.lastReviewDate,
+            reviewedToday: data.reviewStats.reviewedToday,
+            streakDays: data.reviewStats.streakDays,
+          }
+        : undefined,
   };
 }
 

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import {
   AnimatePresence,
   motion,
@@ -15,9 +15,19 @@ import {
   type CalibrationItem,
 } from '../engine/adaptiveEngine';
 import { useSpeechSynthesis } from '../engine/ttsService';
-import type { PlayMood } from '../types';
+import { parseImportPayload, type ReviewStats } from '../storage/acadexStorage';
+import type { AcadexCard, AcadexSettings, AdaptiveState, PlayMood } from '../types';
+
+export interface RestoredBackup {
+  cards: AcadexCard[];
+  knownWords: Set<string>;
+  settings: AcadexSettings;
+  adaptive?: AdaptiveState;
+  reviewStats?: ReviewStats;
+}
 
 interface OnboardingViewProps {
+  onRestore?: (data: RestoredBackup) => void;
   onComplete: (result: {
     mood: PlayMood;
     calibratedLevel: number;
@@ -122,7 +132,17 @@ function TinderCalibrationCard({
   );
 }
 
-export function OnboardingView({ onComplete }: OnboardingViewProps) {
+export function OnboardingView({ onComplete, onRestore }: OnboardingViewProps) {
+  const restoreInputRef = useRef<HTMLInputElement>(null);
+  const [restoreError, setRestoreError] = useState<string | null>(null);
+  const handleRestoreFile = async (file: File | undefined) => {
+    if (!file || !onRestore) return;
+    try {
+      onRestore(parseImportPayload(await file.text()));
+    } catch (err) {
+      setRestoreError(err instanceof Error ? err.message : 'Restore failed.');
+    }
+  };
   const [step, setStep] = useState<'vibe' | 'calibrate'>('vibe');
   const [selectedMood, setSelectedMood] = useState<PlayMood>('sharp');
   const [liveLevel, setLiveLevel] = useState<number>(4.0);
@@ -255,6 +275,28 @@ export function OnboardingView({ onComplete }: OnboardingViewProps) {
                 <ArrowRight className="h-4 w-4 shrink-0 text-[var(--text-muted)]" />
               </button>
             </div>
+
+            {onRestore && (
+              <div className="mt-4 border-t border-[var(--border-hairline)] pt-4">
+                <button
+                  type="button"
+                  onClick={() => restoreInputRef.current?.click()}
+                  className="w-full rounded-xl py-2 text-center text-xs font-medium text-[var(--text-muted)] transition hover:text-[var(--text-primary)]"
+                >
+                  Restore from backup file
+                </button>
+                <input
+                  ref={restoreInputRef}
+                  type="file"
+                  accept="application/json,.json"
+                  onChange={(e) => handleRestoreFile(e.target.files?.[0])}
+                  className="hidden"
+                />
+                {restoreError && (
+                  <div className="mt-2 text-center text-xs text-[var(--danger)]">{restoreError}</div>
+                )}
+              </div>
+            )}
           </motion.div>
         ) : (
           <motion.div

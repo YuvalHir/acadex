@@ -19,6 +19,7 @@ import {
   loadKnownWords,
   loadOnboarded,
   loadReviewStats,
+  saveReviewStats,
   loadSettings,
   recordReviewCompletion,
   saveAdaptiveState,
@@ -327,6 +328,7 @@ export function App() {
       knownWords: Set<string>;
       settings: AcadexSettings;
       adaptive?: AdaptiveState;
+      reviewStats?: ReviewStats;
     }) => {
       setCards(data.cards);
       setKnownWords(data.knownWords);
@@ -338,6 +340,13 @@ export function App() {
         setAdaptive(data.adaptive);
         saveAdaptiveState(data.adaptive);
       }
+      if (data.reviewStats) {
+        saveReviewStats(data.reviewStats);
+        setStats(loadReviewStats());
+      }
+      // A restored backup means the user already onboarded: skip the calibration screen.
+      saveOnboarded(true);
+      setOnboarded(true);
     },
     []
   );
@@ -372,7 +381,6 @@ export function App() {
 
   return (
     <div className="min-h-dvh bg-[var(--bg-canvas)] text-[var(--text-primary)]">
-      <div className="status-bar-solid" aria-hidden="true" />
       <main className="pt-safe mx-auto max-w-2xl px-4 pb-28">
         <div className="mb-2 flex shrink-0 items-center justify-between pt-1">
           <div className="flex items-center gap-2">
@@ -389,7 +397,7 @@ export function App() {
         </div>
 
         {!onboarded ? (
-          <OnboardingView onComplete={handleCompleteOnboarding} />
+          <OnboardingView onComplete={handleCompleteOnboarding} onRestore={handleImportAll} />
         ) : (
           <>
             {activeTab === 'home' && (

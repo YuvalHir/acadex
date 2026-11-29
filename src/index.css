@@ -134,15 +134,3 @@ html.light .accent-discovery {
   --accent-tint: rgba(139, 92, 246, 0.12);
   --accent-border: rgba(139, 92, 246, 0.42);
 }
-
-/* Installed iOS PWA: a solid fixed strip at the very top makes iOS paint the status bar in the page colour instead of a blur/scrim. */
-.status-bar-solid {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: max(8px, env(safe-area-inset-top));
-  background-color: var(--bg-canvas);
-  pointer-events: none;
-  z-index: 60;
-}

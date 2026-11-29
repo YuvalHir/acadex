@@ -16,7 +16,12 @@ import {
   XCircle,
 } from 'lucide-react';
 import { testLLMConnection } from '../engine/llmClient';
-import { buildExportPayload, parseImportPayload } from '../storage/acadexStorage';
+import {
+  buildExportPayload,
+  loadReviewStats,
+  parseImportPayload,
+  type ReviewStats,
+} from '../storage/acadexStorage';
 import type { AcadexCard, AcadexSettings, AdaptiveState, LLMProvider, ThemeMode } from '../types';
 
 interface SettingsViewProps {
@@ -32,6 +37,7 @@ interface SettingsViewProps {
     knownWords: Set<string>;
     settings: AcadexSettings;
     adaptive?: AdaptiveState;
+    reviewStats?: ReviewStats;
   }) => void;
   onResetAll: () => void;
 }
@@ -83,7 +89,7 @@ export function SettingsView({
   };
 
   const handleExport = () => {
-    const payload = buildExportPayload(cards, knownWords, settings, adaptive);
+    const payload = buildExportPayload(cards, knownWords, settings, adaptive, loadReviewStats());
     const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
