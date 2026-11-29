@@ -1276,16 +1276,43 @@
     "l1Hebrew": "מַעֲרָךְ"
   },
   {
-    "lemma": "arrow",
-    "level": 5,
-    "chillSentence": "Follow the blue arrow on the floor to find the exit.",
-    "sharpSentence": "A directional vector can be represented graphically as an arrow pointing in three-dimensional space.",
-    "l2Rephrase": "A pointer showing direction",
-    "synonymDistractors": [
-      "target circle",
-      "curved line"
+    "word": "arrow",
+    "difficulty": 5,
+    "sentences": [
+      "The archer shot an arrow.",
+      "An arrow hit the target.",
+      "He pulled the arrow from his bag."
     ],
-    "l1Hebrew": "חֵץ"
+    "plainMeaning": "a thin stick with a point that is shot from a bow",
+    "everyday": "pointed shot stick",
+    "everydays": [
+      "pointed shot stick",
+      "pointed shot stick",
+      "pointed shot stick"
+    ],
+    "trueMeaningPair": {
+      "correct": "The archer shot an arrow.",
+      "flippedLogic": "The archer shot a stone."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The archer shot an arrow.",
+        "flippedLogic": "The archer shot a stone."
+      },
+      {
+        "correct": "An arrow hit the target.",
+        "flippedLogic": "A stone hit the target."
+      },
+      {
+        "correct": "He pulled the arrow from his bag.",
+        "flippedLogic": "He pulled the spear from his bag."
+      }
+    ],
+    "decoys": [
+      "spear",
+      "stone"
+    ],
+    "hebrew": "חץ"
   },
   {
     "lemma": "articulate",
@@ -1684,16 +1711,43 @@
     "l1Hebrew": "מציאה, עסקה"
   },
   {
-    "lemma": "barrel",
-    "level": 5,
-    "chillSentence": "The old wooden barrel was filled with fresh rainwater.",
-    "sharpSentence": "Crude oil is typically measured and traded globally by the standard barrel.",
-    "l2Rephrase": "A large cylindrical storage container.",
-    "synonymDistractors": [
-      "flat tray",
-      "square box"
+    "word": "barrel",
+    "difficulty": 5,
+    "sentences": [
+      "The wine is stored in a barrel.",
+      "The barrel rolled down the hill.",
+      "They filled the barrel with oil."
     ],
-    "l1Hebrew": "חבית"
+    "plainMeaning": "a round container with a flat top and bottom, used to store liquid",
+    "everyday": "round wooden cask",
+    "everydays": [
+      "round wooden cask",
+      "round wooden cask",
+      "round wooden cask"
+    ],
+    "trueMeaningPair": {
+      "correct": "The wine is stored in a barrel.",
+      "flippedLogic": "The wine is stored in a bag."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The wine is stored in a barrel.",
+        "flippedLogic": "The wine is stored in a bag."
+      },
+      {
+        "correct": "The barrel rolled down the hill.",
+        "flippedLogic": "The box rolled down the hill."
+      },
+      {
+        "correct": "They filled the barrel with oil.",
+        "flippedLogic": "They filled the bag with oil."
+      }
+    ],
+    "decoys": [
+      "box",
+      "bag"
+    ],
+    "hebrew": "חבית"
   },
   {
     "lemma": "basin",
@@ -2081,16 +2135,43 @@
     "l1Hebrew": "בועה"
   },
   {
-    "lemma": "bucket",
-    "level": 5,
-    "chillSentence": "He filled the plastic bucket with water to wash his car.",
-    "sharpSentence": "The automated excavator lifted a heavy bucket filled with loose soil.",
-    "l2Rephrase": "open container with a handle",
-    "synonymDistractors": [
-      "shallow plate",
-      "glass bottle"
+    "word": "bucket",
+    "difficulty": 5,
+    "sentences": [
+      "She filled the bucket with water.",
+      "The bucket was full of sand.",
+      "He carried a bucket to the well."
     ],
-    "l1Hebrew": "דלי"
+    "plainMeaning": "a round open container with a handle",
+    "everyday": "open pail",
+    "everydays": [
+      "open pail",
+      "open pail",
+      "open pail"
+    ],
+    "trueMeaningPair": {
+      "correct": "She filled the bucket with water.",
+      "flippedLogic": "She filled the bottle with water."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She filled the bucket with water.",
+        "flippedLogic": "She filled the bottle with water."
+      },
+      {
+        "correct": "The bucket was full of sand.",
+        "flippedLogic": "The lid was full of sand."
+      },
+      {
+        "correct": "He carried a bucket to the well.",
+        "flippedLogic": "He carried a lid to the well."
+      }
+    ],
+    "decoys": [
+      "bottle",
+      "lid"
+    ],
+    "hebrew": "דלי"
   },
   {
     "lemma": "bulk",
@@ -2105,16 +2186,43 @@
     "l1Hebrew": "נפח, רוב"
   },
   {
-    "lemma": "bullet",
-    "level": 5,
-    "chillSentence": "The action movie hero dodged every flying bullet with ease.",
-    "sharpSentence": "A high-velocity bullet leaves the rifle barrel within milliseconds.",
-    "l2Rephrase": "small metal projectile for guns",
-    "synonymDistractors": [
-      "sharp arrow",
-      "explosive shell"
+    "word": "bullet",
+    "difficulty": 5,
+    "sentences": [
+      "The bullet missed him.",
+      "A bullet hit the wall.",
+      "The police found a bullet."
     ],
-    "l1Hebrew": "קליע"
+    "plainMeaning": "a small piece of metal fired from a gun",
+    "everyday": "gun projectile",
+    "everydays": [
+      "gun projectile",
+      "gun projectile",
+      "gun projectile"
+    ],
+    "trueMeaningPair": {
+      "correct": "The bullet missed him.",
+      "flippedLogic": "The arrow missed him."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The bullet missed him.",
+        "flippedLogic": "The arrow missed him."
+      },
+      {
+        "correct": "A bullet hit the wall.",
+        "flippedLogic": "A stone hit the wall."
+      },
+      {
+        "correct": "The police found a bullet.",
+        "flippedLogic": "The police found a stone."
+      }
+    ],
+    "decoys": [
+      "arrow",
+      "stone"
+    ],
+    "hebrew": "כדור"
   },
   {
     "lemma": "bundle",
@@ -2177,16 +2285,43 @@
     "l1Hebrew": "חשבון אינפיניטסימלי"
   },
   {
-    "lemma": "campus",
-    "level": 5,
-    "chillSentence": "Students walked across the sunny campus to reach their afternoon class.",
-    "sharpSentence": "The university expanded its research campus to accommodate new biotechnology laboratories and facilities.",
-    "l2Rephrase": "grounds of a university or college",
-    "synonymDistractors": [
-      "city park",
-      "shopping mall"
+    "word": "campus",
+    "difficulty": 5,
+    "sentences": [
+      "Students walk across the campus.",
+      "The campus has a large library.",
+      "She lives on campus."
     ],
-    "l1Hebrew": "קמפוס"
+    "plainMeaning": "the land and buildings of a university",
+    "everyday": "university grounds",
+    "everydays": [
+      "university grounds",
+      "university grounds",
+      "university grounds"
+    ],
+    "trueMeaningPair": {
+      "correct": "Students walk across the campus.",
+      "flippedLogic": "Students walk across the airport."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Students walk across the campus.",
+        "flippedLogic": "Students walk across the airport."
+      },
+      {
+        "correct": "The campus has a large library.",
+        "flippedLogic": "The factory has a large library."
+      },
+      {
+        "correct": "She lives on campus.",
+        "flippedLogic": "She lives on the airport."
+      }
+    ],
+    "decoys": [
+      "airport",
+      "factory"
+    ],
+    "hebrew": "קמפוס"
   },
   {
     "word": "candidate",
@@ -2414,16 +2549,43 @@
     "l1Hebrew": "כימותרפיה"
   },
   {
-    "lemma": "chess",
-    "level": 5,
-    "chillSentence": "My grandfather taught me how to play chess on weekends.",
-    "sharpSentence": "Grandmasters spend years analyzing complex chess strategies to defeat international opponents.",
-    "l2Rephrase": "strategic board game for two players",
-    "synonymDistractors": [
-      "card game",
-      "running race"
+    "word": "chess",
+    "difficulty": 5,
+    "sentences": [
+      "We played chess all afternoon.",
+      "Chess takes years to master.",
+      "She learned chess at six."
     ],
-    "l1Hebrew": "שחמט"
+    "plainMeaning": "a game for two played on a board with sixty-four squares",
+    "everyday": "board game of kings",
+    "everydays": [
+      "board game of kings",
+      "The board game of kings",
+      "the board game of kings"
+    ],
+    "trueMeaningPair": {
+      "correct": "We played chess all afternoon.",
+      "flippedLogic": "We played football all afternoon."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We played chess all afternoon.",
+        "flippedLogic": "We played football all afternoon."
+      },
+      {
+        "correct": "Chess takes years to master.",
+        "flippedLogic": "Football takes years to master."
+      },
+      {
+        "correct": "She learned the board game of kings at six.",
+        "flippedLogic": "She learned football at six."
+      }
+    ],
+    "decoys": [
+      "football",
+      "poker"
+    ],
+    "hebrew": "שחמט"
   },
   {
     "lemma": "chloride",
@@ -2496,16 +2658,43 @@
     "l1Hebrew": "נתח"
   },
   {
-    "lemma": "cinema",
-    "level": 5,
-    "chillSentence": "We went to the local cinema to watch a movie.",
-    "sharpSentence": "French cinema of the 1960s revolutionized modern narrative film techniques globally.",
-    "l2Rephrase": "theater showing movies or film art",
-    "synonymDistractors": [
-      "theatrical stage",
-      "art gallery"
+    "word": "cinema",
+    "difficulty": 5,
+    "sentences": [
+      "We went to the cinema on Friday.",
+      "The cinema was full.",
+      "A new cinema opened downtown."
     ],
-    "l1Hebrew": "קולנוע"
+    "plainMeaning": "a place where films are shown",
+    "everyday": "film theatre",
+    "everydays": [
+      "film theatre",
+      "film theatre",
+      "film theatre"
+    ],
+    "trueMeaningPair": {
+      "correct": "We went to the cinema on Friday.",
+      "flippedLogic": "We went to the library on Friday."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We went to the cinema on Friday.",
+        "flippedLogic": "We went to the library on Friday."
+      },
+      {
+        "correct": "The cinema was full.",
+        "flippedLogic": "The museum was full."
+      },
+      {
+        "correct": "A new cinema opened downtown.",
+        "flippedLogic": "A new museum opened downtown."
+      }
+    ],
+    "decoys": [
+      "library",
+      "museum"
+    ],
+    "hebrew": "קולנוע"
   },
   {
     "lemma": "circa",
@@ -2675,16 +2864,43 @@
     "l1Hebrew": "כיתת לימוד"
   },
   {
-    "lemma": "clay",
-    "level": 5,
-    "chillSentence": "She used soft clay to sculpt a small vase.",
-    "sharpSentence": "Certain types of clay can retain moisture and support dense mineral structures.",
-    "l2Rephrase": "heavy sticky earth for pottery",
-    "synonymDistractors": [
-      "hard solid steel",
-      "dry loose sand"
+    "word": "clay",
+    "difficulty": 5,
+    "sentences": [
+      "The potter shaped the clay.",
+      "The clay was wet and soft.",
+      "They made a bowl from clay."
     ],
-    "l1Hebrew": "חימר"
+    "plainMeaning": "a heavy soft earth used to make pots",
+    "everyday": "sticky earth",
+    "everydays": [
+      "sticky earth",
+      "sticky earth",
+      "sticky earth"
+    ],
+    "trueMeaningPair": {
+      "correct": "The potter shaped the clay.",
+      "flippedLogic": "The potter shaped the glass."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The potter shaped the clay.",
+        "flippedLogic": "The potter shaped the glass."
+      },
+      {
+        "correct": "The clay was wet and soft.",
+        "flippedLogic": "The glass was wet and soft."
+      },
+      {
+        "correct": "They made a bowl from clay.",
+        "flippedLogic": "They made a bowl from gravel."
+      }
+    ],
+    "decoys": [
+      "gravel",
+      "glass"
+    ],
+    "hebrew": "חימר"
   },
   {
     "word": "clever",
@@ -2777,16 +2993,43 @@
     "hebrew": "לקוח"
   },
   {
-    "lemma": "clinic",
-    "level": 5,
-    "chillSentence": "My brother went to the local clinic for his checkup.",
-    "sharpSentence": "The university medical clinic conducted a clinical trial for the new vaccine.",
-    "l2Rephrase": "a small medical treatment facility",
-    "synonymDistractors": [
-      "pharmacy shelf",
-      "hospital ward"
+    "word": "clinic",
+    "difficulty": 5,
+    "sentences": [
+      "She works at a clinic near the station.",
+      "The clinic opens at eight.",
+      "He visited the clinic for a check-up."
     ],
-    "l1Hebrew": "מרפאה"
+    "plainMeaning": "a place where patients get medical care",
+    "everyday": "small medical centre",
+    "everydays": [
+      "small medical centre",
+      "small medical centre",
+      "small medical centre"
+    ],
+    "trueMeaningPair": {
+      "correct": "She works at a clinic near the station.",
+      "flippedLogic": "She works at a bank near the station."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She works at a clinic near the station.",
+        "flippedLogic": "She works at a bank near the station."
+      },
+      {
+        "correct": "The clinic opens at eight.",
+        "flippedLogic": "The bank opens at eight."
+      },
+      {
+        "correct": "He visited the clinic for a check-up.",
+        "flippedLogic": "He visited the school for a check-up."
+      }
+    ],
+    "decoys": [
+      "school",
+      "bank"
+    ],
+    "hebrew": "מרפאה"
   },
   {
     "lemma": "clip",

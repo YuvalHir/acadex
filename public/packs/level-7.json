@@ -1063,16 +1063,43 @@
     "l1Hebrew": "גלוֹבָּלִיזַצְיָה"
   },
   {
-    "lemma": "goat",
-    "level": 7,
-    "chillSentence": "A cute little goat jumped around happily on the green hill.",
-    "sharpSentence": "The domestic goat was one of the earliest animals to be farmed by humans.",
-    "l2Rephrase": "A horned farm animal related to sheep",
-    "synonymDistractors": [
-      "wild deer",
-      "small horse"
+    "word": "goat",
+    "difficulty": 7,
+    "sentences": [
+      "The goat ate the grass.",
+      "A goat gave birth in spring.",
+      "They keep a goat for milk."
     ],
-    "l1Hebrew": "עז"
+    "plainMeaning": "a farm animal with horns that gives milk",
+    "everyday": "horned farm animal",
+    "everydays": [
+      "horned farm animal",
+      "horned farm animal",
+      "horned farm animal"
+    ],
+    "trueMeaningPair": {
+      "correct": "The goat ate the grass.",
+      "flippedLogic": "The pig ate the grass."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The goat ate the grass.",
+        "flippedLogic": "The pig ate the grass."
+      },
+      {
+        "correct": "A goat gave birth in spring.",
+        "flippedLogic": "A pig gave birth in spring."
+      },
+      {
+        "correct": "They keep a goat for milk.",
+        "flippedLogic": "They keep a pig for milk."
+      }
+    ],
+    "decoys": [
+      "horse",
+      "pig"
+    ],
+    "hebrew": "עז"
   },
   {
     "lemma": "goodness",
@@ -2973,16 +3000,43 @@
     "l1Hebrew": "השקיה"
   },
   {
-    "lemma": "jazz",
-    "level": 7,
-    "chillSentence": "We listened to smooth jazz while eating dinner last night.",
-    "sharpSentence": "Improvisation remains the defining characteristic of traditional American jazz performance.",
-    "l2Rephrase": "A genre of improvised music.",
-    "synonymDistractors": [
-      "Classical opera",
-      "Choral melody"
+    "word": "jazz",
+    "difficulty": 7,
+    "sentences": [
+      "She listens to jazz in the evening.",
+      "The band plays jazz on Fridays.",
+      "He studied jazz at college."
     ],
-    "l1Hebrew": "ג'אז"
+    "plainMeaning": "a kind of music with improvised solos and a strong beat",
+    "everyday": "improvised music",
+    "everydays": [
+      "improvised music",
+      "improvised music",
+      "improvised music"
+    ],
+    "trueMeaningPair": {
+      "correct": "She listens to jazz in the evening.",
+      "flippedLogic": "She listens to opera in the evening."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She listens to jazz in the evening.",
+        "flippedLogic": "She listens to opera in the evening."
+      },
+      {
+        "correct": "The band plays jazz on Fridays.",
+        "flippedLogic": "The band plays opera on Fridays."
+      },
+      {
+        "correct": "He studied jazz at college.",
+        "flippedLogic": "He studied opera at college."
+      }
+    ],
+    "decoys": [
+      "opera",
+      "rock"
+    ],
+    "hebrew": "ג'אז"
   },
   {
     "lemma": "junior",

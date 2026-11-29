@@ -1,0 +1,376 @@
+[
+ {
+  "word": "cinema",
+  "sentences": [
+   "We went to the cinema on Friday.",
+   "The cinema was full.",
+   "A new cinema opened downtown."
+  ],
+  "plainMeaning": "a place where films are shown",
+  "everyday": "film theatre",
+  "everydays": [
+   "film theatre",
+   "film theatre",
+   "film theatre"
+  ],
+  "hebrew": "קולנוע",
+  "decoys": [
+   "library",
+   "museum"
+  ],
+  "pairs": [
+   [
+    "We went to the cinema on Friday.",
+    "We went to the library on Friday."
+   ],
+   [
+    "The cinema was full.",
+    "The museum was full."
+   ],
+   [
+    "A new cinema opened downtown.",
+    "A new museum opened downtown."
+   ]
+  ]
+ },
+ {
+  "word": "clinic",
+  "sentences": [
+   "She works at a clinic near the station.",
+   "The clinic opens at eight.",
+   "He visited the clinic for a check-up."
+  ],
+  "plainMeaning": "a place where patients get medical care",
+  "everyday": "small medical centre",
+  "everydays": [
+   "small medical centre",
+   "small medical centre",
+   "small medical centre"
+  ],
+  "hebrew": "מרפאה",
+  "decoys": [
+   "school",
+   "bank"
+  ],
+  "pairs": [
+   [
+    "She works at a clinic near the station.",
+    "She works at a bank near the station."
+   ],
+   [
+    "The clinic opens at eight.",
+    "The bank opens at eight."
+   ],
+   [
+    "He visited the clinic for a check-up.",
+    "He visited the school for a check-up."
+   ]
+  ]
+ },
+ {
+  "word": "campus",
+  "sentences": [
+   "Students walk across the campus.",
+   "The campus has a large library.",
+   "She lives on campus."
+  ],
+  "plainMeaning": "the land and buildings of a university",
+  "everyday": "university grounds",
+  "everydays": [
+   "university grounds",
+   "university grounds",
+   "university grounds"
+  ],
+  "hebrew": "קמפוס",
+  "decoys": [
+   "airport",
+   "factory"
+  ],
+  "pairs": [
+   [
+    "Students walk across the campus.",
+    "Students walk across the airport."
+   ],
+   [
+    "The campus has a large library.",
+    "The factory has a large library."
+   ],
+   [
+    "She lives on campus.",
+    "She lives on the airport."
+   ]
+  ]
+ },
+ {
+  "word": "bucket",
+  "sentences": [
+   "She filled the bucket with water.",
+   "The bucket was full of sand.",
+   "He carried a bucket to the well."
+  ],
+  "plainMeaning": "a round open container with a handle",
+  "everyday": "open pail",
+  "everydays": [
+   "open pail",
+   "open pail",
+   "open pail"
+  ],
+  "hebrew": "דלי",
+  "decoys": [
+   "bottle",
+   "lid"
+  ],
+  "pairs": [
+   [
+    "She filled the bucket with water.",
+    "She filled the bottle with water."
+   ],
+   [
+    "The bucket was full of sand.",
+    "The lid was full of sand."
+   ],
+   [
+    "He carried a bucket to the well.",
+    "He carried a lid to the well."
+   ]
+  ]
+ },
+ {
+  "word": "barrel",
+  "sentences": [
+   "The wine is stored in a barrel.",
+   "The barrel rolled down the hill.",
+   "They filled the barrel with oil."
+  ],
+  "plainMeaning": "a round container with a flat top and bottom, used to store liquid",
+  "everyday": "round wooden cask",
+  "everydays": [
+   "round wooden cask",
+   "round wooden cask",
+   "round wooden cask"
+  ],
+  "hebrew": "חבית",
+  "decoys": [
+   "box",
+   "bag"
+  ],
+  "pairs": [
+   [
+    "The wine is stored in a barrel.",
+    "The wine is stored in a bag."
+   ],
+   [
+    "The barrel rolled down the hill.",
+    "The box rolled down the hill."
+   ],
+   [
+    "They filled the barrel with oil.",
+    "They filled the bag with oil."
+   ]
+  ]
+ },
+ {
+  "word": "bullet",
+  "sentences": [
+   "The bullet missed him.",
+   "A bullet hit the wall.",
+   "The police found a bullet."
+  ],
+  "plainMeaning": "a small piece of metal fired from a gun",
+  "everyday": "gun projectile",
+  "everydays": [
+   "gun projectile",
+   "gun projectile",
+   "gun projectile"
+  ],
+  "hebrew": "כדור",
+  "decoys": [
+   "arrow",
+   "stone"
+  ],
+  "pairs": [
+   [
+    "The bullet missed him.",
+    "The arrow missed him."
+   ],
+   [
+    "A bullet hit the wall.",
+    "A stone hit the wall."
+   ],
+   [
+    "The police found a bullet.",
+    "The police found a stone."
+   ]
+  ]
+ },
+ {
+  "word": "clay",
+  "sentences": [
+   "The potter shaped the clay.",
+   "The clay was wet and soft.",
+   "They made a bowl from clay."
+  ],
+  "plainMeaning": "a heavy soft earth used to make pots",
+  "everyday": "sticky earth",
+  "everydays": [
+   "sticky earth",
+   "sticky earth",
+   "sticky earth"
+  ],
+  "hebrew": "חימר",
+  "decoys": [
+   "gravel",
+   "glass"
+  ],
+  "pairs": [
+   [
+    "The potter shaped the clay.",
+    "The potter shaped the glass."
+   ],
+   [
+    "The clay was wet and soft.",
+    "The glass was wet and soft."
+   ],
+   [
+    "They made a bowl from clay.",
+    "They made a bowl from gravel."
+   ]
+  ]
+ },
+ {
+  "word": "arrow",
+  "sentences": [
+   "The archer shot an arrow.",
+   "An arrow hit the target.",
+   "He pulled the arrow from his bag."
+  ],
+  "plainMeaning": "a thin stick with a point that is shot from a bow",
+  "everyday": "pointed shot stick",
+  "everydays": [
+   "pointed shot stick",
+   "pointed shot stick",
+   "pointed shot stick"
+  ],
+  "hebrew": "חץ",
+  "decoys": [
+   "spear",
+   "stone"
+  ],
+  "pairs": [
+   [
+    "The archer shot an arrow.",
+    "The archer shot a stone."
+   ],
+   [
+    "An arrow hit the target.",
+    "A stone hit the target."
+   ],
+   [
+    "He pulled the arrow from his bag.",
+    "He pulled the spear from his bag."
+   ]
+  ]
+ },
+ {
+  "word": "chess",
+  "sentences": [
+   "We played chess all afternoon.",
+   "Chess takes years to master.",
+   "She learned chess at six."
+  ],
+  "plainMeaning": "a game for two played on a board with sixty-four squares",
+  "everyday": "board game of kings",
+  "everydays": [
+   "board game of kings",
+   "The board game of kings",
+   "the board game of kings"
+  ],
+  "hebrew": "שחמט",
+  "decoys": [
+   "football",
+   "poker"
+  ],
+  "pairs": [
+   [
+    "We played chess all afternoon.",
+    "We played football all afternoon."
+   ],
+   [
+    "Chess takes years to master.",
+    "Football takes years to master."
+   ],
+   [
+    "She learned the board game of kings at six.",
+    "She learned football at six."
+   ]
+  ]
+ },
+ {
+  "word": "jazz",
+  "sentences": [
+   "She listens to jazz in the evening.",
+   "The band plays jazz on Fridays.",
+   "He studied jazz at college."
+  ],
+  "plainMeaning": "a kind of music with improvised solos and a strong beat",
+  "everyday": "improvised music",
+  "everydays": [
+   "improvised music",
+   "improvised music",
+   "improvised music"
+  ],
+  "hebrew": "ג'אז",
+  "decoys": [
+   "opera",
+   "rock"
+  ],
+  "pairs": [
+   [
+    "She listens to jazz in the evening.",
+    "She listens to opera in the evening."
+   ],
+   [
+    "The band plays jazz on Fridays.",
+    "The band plays opera on Fridays."
+   ],
+   [
+    "He studied jazz at college.",
+    "He studied opera at college."
+   ]
+  ]
+ },
+ {
+  "word": "goat",
+  "sentences": [
+   "The goat ate the grass.",
+   "A goat gave birth in spring.",
+   "They keep a goat for milk."
+  ],
+  "plainMeaning": "a farm animal with horns that gives milk",
+  "everyday": "horned farm animal",
+  "everydays": [
+   "horned farm animal",
+   "horned farm animal",
+   "horned farm animal"
+  ],
+  "hebrew": "עז",
+  "decoys": [
+   "horse",
+   "pig"
+  ],
+  "pairs": [
+   [
+    "The goat ate the grass.",
+    "The pig ate the grass."
+   ],
+   [
+    "A goat gave birth in spring.",
+    "A pig gave birth in spring."
+   ],
+   [
+    "They keep a goat for milk.",
+    "They keep a pig for milk."
+   ]
+  ]
+ }
+]
