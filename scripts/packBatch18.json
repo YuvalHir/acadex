@@ -1,0 +1,342 @@
+[
+ {
+  "word": "accurately",
+  "sentences": [
+   "The scale weighs accurately.",
+   "She described the crash accurately.",
+   "Can you spell it accurately?"
+  ],
+  "plainMeaning": "in a way that is correct and exact",
+  "everyday": "correctly",
+  "everydays": [
+   "correctly",
+   "correctly",
+   "correctly"
+  ],
+  "hebrew": "במדויק",
+  "decoys": [
+   "roughly",
+   "slowly"
+  ],
+  "pairs": [
+   [
+    "The scale weighs accurately.",
+    "The scale weighs roughly."
+   ],
+   [
+    "She described the crash accurately.",
+    "She described the crash vaguely."
+   ],
+   [
+    "Can you spell it accurately?",
+    "Can you spell it carelessly?"
+   ]
+  ]
+ },
+ {
+  "word": "actively",
+  "sentences": [
+   "She actively seeks new ideas.",
+   "Students should actively join in.",
+   "The police are actively looking for him."
+  ],
+  "plainMeaning": "in a way that involves taking action",
+  "everyday": "eagerly",
+  "everydays": [
+   "eagerly",
+   "eagerly",
+   "busily"
+  ],
+  "hebrew": "באופן פעיל",
+  "decoys": [
+   "passively",
+   "rarely"
+  ],
+  "pairs": [
+   [
+    "She actively seeks new ideas.",
+    "She passively waits for new ideas."
+   ],
+   [
+    "Students should actively join in.",
+    "Students should passively watch."
+   ],
+   [
+    "The police are actively looking for him.",
+    "The police are not looking for him."
+   ]
+  ]
+ },
+ {
+  "word": "afterward",
+  "sentences": [
+   "We ate dinner and walked afterward.",
+   "Shortly afterward, it began to rain.",
+   "He felt better afterward."
+  ],
+  "plainMeaning": "at a later time",
+  "everyday": "later",
+  "everydays": [
+   "later",
+   "later",
+   "after that"
+  ],
+  "hebrew": "לאחר מכן",
+  "decoys": [
+   "before",
+   "never"
+  ],
+  "pairs": [
+   [
+    "We ate dinner and walked afterward.",
+    "We walked and ate dinner before."
+   ],
+   [
+    "Shortly afterward, it began to rain.",
+    "Shortly before, it began to rain."
+   ],
+   [
+    "He felt better afterward.",
+    "He felt better before."
+   ]
+  ]
+ },
+ {
+  "word": "backward",
+  "sentences": [
+   "She took a step backward.",
+   "The car rolled backward.",
+   "Please do not look backward."
+  ],
+  "plainMeaning": "towards the back",
+  "everyday": "behind",
+  "everydays": [
+   "back",
+   "back",
+   "behind"
+  ],
+  "hebrew": "אחורה",
+  "decoys": [
+   "forward",
+   "upward"
+  ],
+  "pairs": [
+   [
+    "She took a step backward.",
+    "She took a step forward."
+   ],
+   [
+    "The car rolled backward.",
+    "The car rolled forward."
+   ],
+   [
+    "Please do not look backward.",
+    "Please keep looking forward."
+   ]
+  ]
+ },
+ {
+  "word": "bleed",
+  "sentences": [
+   "The cut began to bleed.",
+   "Noses often bleed in dry air.",
+   "Press hard so it does not bleed."
+  ],
+  "plainMeaning": "to lose blood from the body",
+  "everyday": "lose blood",
+  "everydays": [
+   "lose blood",
+   "lose blood",
+   "lose blood"
+  ],
+  "hebrew": "לדמם",
+  "decoys": [
+   "freeze",
+   "heal"
+  ],
+  "pairs": [
+   [
+    "The cut began to bleed.",
+    "The cut began to heal."
+   ],
+   [
+    "Noses often bleed in dry air.",
+    "Noses often freeze in dry air."
+   ],
+   [
+    "Press hard so it does not bleed.",
+    "Press hard so it does not heal."
+   ]
+  ]
+ },
+ {
+  "word": "bilingual",
+  "sentences": [
+   "She grew up bilingual.",
+   "The school runs a bilingual class.",
+   "A bilingual guide helped us."
+  ],
+  "plainMeaning": "able to speak two languages well",
+  "everyday": "speaking two languages",
+  "everydays": [
+   "speaking two languages",
+   "two-language",
+   "two-language"
+  ],
+  "hebrew": "דובר שתי שפות",
+  "decoys": [
+   "monolingual",
+   "fluent"
+  ],
+  "pairs": [
+   [
+    "She grew up bilingual.",
+    "She grew up speaking one language."
+   ],
+   [
+    "The school runs a bilingual class.",
+    "The school runs a one-language class."
+   ],
+   [
+    "A bilingual guide helped us.",
+    "A one-language guide helped us."
+   ]
+  ]
+ },
+ {
+  "word": "bodily",
+  "sentences": [
+   "He suffered bodily harm.",
+   "Hunger is a bodily need.",
+   "Sleep restores bodily strength."
+  ],
+  "plainMeaning": "connected with the human body",
+  "everyday": "physical",
+  "everydays": [
+   "physical",
+   "physical",
+   "physical"
+  ],
+  "hebrew": "גופני",
+  "decoys": [
+   "mental",
+   "spiritual"
+  ],
+  "pairs": [
+   [
+    "He suffered bodily harm.",
+    "He suffered mental harm."
+   ],
+   [
+    "Hunger is a bodily need.",
+    "Hunger is a mental need."
+   ],
+   [
+    "Sleep restores bodily strength.",
+    "Sleep restores mental strength."
+   ]
+  ]
+ },
+ {
+  "word": "collective",
+  "sentences": [
+   "It was a collective decision.",
+   "The group made a collective effort.",
+   "They felt collective guilt."
+  ],
+  "plainMeaning": "done or owned by a whole group",
+  "everyday": "shared",
+  "everydays": [
+   "shared",
+   "joint",
+   "shared"
+  ],
+  "hebrew": "קולקטיבי",
+  "decoys": [
+   "private",
+   "single"
+  ],
+  "pairs": [
+   [
+    "It was a collective decision.",
+    "It was a private decision."
+   ],
+   [
+    "The group made a collective effort.",
+    "The group made a lone effort."
+   ],
+   [
+    "They felt collective guilt.",
+    "They felt personal guilt."
+   ]
+  ]
+ },
+ {
+  "word": "compact",
+  "sentences": [
+   "The camera is compact.",
+   "They live in a compact flat.",
+   "A compact car is easy to park."
+  ],
+  "plainMeaning": "small and neatly arranged",
+  "everyday": "small and neat",
+  "everydays": [
+   "small and neat",
+   "small",
+   "small"
+  ],
+  "hebrew": "קומפקטי",
+  "decoys": [
+   "huge",
+   "loose"
+  ],
+  "pairs": [
+   [
+    "The camera is compact.",
+    "The camera is huge."
+   ],
+   [
+    "They live in a compact flat.",
+    "They live in a huge flat."
+   ],
+   [
+    "A compact car is easy to park.",
+    "A large car is easy to park."
+   ]
+  ]
+ },
+ {
+  "word": "comparative",
+  "sentences": [
+   "They lived in comparative comfort.",
+   "It was a comparative study of two cities.",
+   "She works with comparative ease."
+  ],
+  "plainMeaning": "judged by comparing with something else",
+  "everyday": "relative",
+  "everydays": [
+   "relative",
+   "side-by-side",
+   "relative"
+  ],
+  "hebrew": "השוואתי",
+  "decoys": [
+   "absolute",
+   "total"
+  ],
+  "pairs": [
+   [
+    "They lived in comparative comfort.",
+    "They lived in total misery."
+   ],
+   [
+    "It was a comparative study of two cities.",
+    "It was a study of one city."
+   ],
+   [
+    "She works with comparative ease.",
+    "She works with great difficulty."
+   ]
+  ]
+ }
+]

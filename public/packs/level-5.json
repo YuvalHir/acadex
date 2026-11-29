@@ -512,16 +512,43 @@
     "l1Hebrew": "דִּיּוּק"
   },
   {
-    "lemma": "accurately",
-    "level": 5,
-    "chillSentence": "He described the lost puppy so accurately that we found it.",
-    "sharpSentence": "Sensors must detect temperature fluctuations accurately to prevent system overheating in the spacecraft.",
-    "l2Rephrase": "in a correct and exact manner",
-    "synonymDistractors": [
-      "roughly estimated",
-      "very quickly"
+    "word": "accurately",
+    "difficulty": 5,
+    "sentences": [
+      "The scale weighs accurately.",
+      "She described the crash accurately.",
+      "Can you spell it accurately?"
     ],
-    "l1Hebrew": "בְּדִיּוּק"
+    "plainMeaning": "in a way that is correct and exact",
+    "everyday": "correctly",
+    "everydays": [
+      "correctly",
+      "correctly",
+      "correctly"
+    ],
+    "trueMeaningPair": {
+      "correct": "The scale weighs accurately.",
+      "flippedLogic": "The scale weighs roughly."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The scale weighs accurately.",
+        "flippedLogic": "The scale weighs roughly."
+      },
+      {
+        "correct": "She described the crash accurately.",
+        "flippedLogic": "She described the crash vaguely."
+      },
+      {
+        "correct": "Can you spell it accurately?",
+        "flippedLogic": "Can you spell it carelessly?"
+      }
+    ],
+    "decoys": [
+      "roughly",
+      "slowly"
+    ],
+    "hebrew": "במדויק"
   },
   {
     "lemma": "acid",
@@ -587,16 +614,43 @@
     "hebrew": "להפעיל"
   },
   {
-    "lemma": "actively",
-    "level": 5,
-    "chillSentence": "She participates actively in the local community garden club.",
-    "sharpSentence": "Researchers are actively investigating novel antiviral treatments to combat emerging global pathogens.",
-    "l2Rephrase": "in a participating or energetic way",
-    "synonymDistractors": [
-      "passively waiting",
-      "silently hiding"
+    "word": "actively",
+    "difficulty": 5,
+    "sentences": [
+      "She actively seeks new ideas.",
+      "Students should actively join in.",
+      "The police are actively looking for him."
     ],
-    "l1Hebrew": "בְּאֹפֶן פָּעִיל"
+    "plainMeaning": "in a way that involves taking action",
+    "everyday": "eagerly",
+    "everydays": [
+      "eagerly",
+      "eagerly",
+      "busily"
+    ],
+    "trueMeaningPair": {
+      "correct": "She actively seeks new ideas.",
+      "flippedLogic": "She passively waits for new ideas."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She actively seeks new ideas.",
+        "flippedLogic": "She passively waits for new ideas."
+      },
+      {
+        "correct": "Students should actively join in.",
+        "flippedLogic": "Students should passively watch."
+      },
+      {
+        "correct": "The police are actively looking for him.",
+        "flippedLogic": "The police are not looking for him."
+      }
+    ],
+    "decoys": [
+      "passively",
+      "rarely"
+    ],
+    "hebrew": "באופן פעיל"
   },
   {
     "word": "acute",
@@ -744,16 +798,43 @@
     "hebrew": "לאשר"
   },
   {
-    "lemma": "afterward",
-    "level": 5,
-    "chillSentence": "We ate a big pizza and went for a walk afterward.",
-    "sharpSentence": "Participants completed the baseline survey and underwent physiological testing shortly afterward.",
-    "l2Rephrase": "later on",
-    "synonymDistractors": [
-      "right before",
-      "meanwhile"
+    "word": "afterward",
+    "difficulty": 5,
+    "sentences": [
+      "We ate dinner and walked afterward.",
+      "Shortly afterward, it began to rain.",
+      "He felt better afterward."
     ],
-    "l1Hebrew": "לאחר מכן"
+    "plainMeaning": "at a later time",
+    "everyday": "later",
+    "everydays": [
+      "later",
+      "later",
+      "after that"
+    ],
+    "trueMeaningPair": {
+      "correct": "We ate dinner and walked afterward.",
+      "flippedLogic": "We walked and ate dinner before."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We ate dinner and walked afterward.",
+        "flippedLogic": "We walked and ate dinner before."
+      },
+      {
+        "correct": "Shortly afterward, it began to rain.",
+        "flippedLogic": "Shortly before, it began to rain."
+      },
+      {
+        "correct": "He felt better afterward.",
+        "flippedLogic": "He felt better before."
+      }
+    ],
+    "decoys": [
+      "before",
+      "never"
+    ],
+    "hebrew": "לאחר מכן"
   },
   {
     "lemma": "agriculture",
@@ -1489,16 +1570,43 @@
     "l1Hebrew": "ציר"
   },
   {
-    "lemma": "backward",
-    "level": 5,
-    "chillSentence": "He walked backward to keep watching his playful dog.",
-    "sharpSentence": "Economic restructuring prevented the region from experiencing a backward slide into industrial stagnation.",
-    "l2Rephrase": "Directed toward the rear.",
-    "synonymDistractors": [
-      "Moving forward",
-      "Standing still"
+    "word": "backward",
+    "difficulty": 5,
+    "sentences": [
+      "She took a step backward.",
+      "The car rolled backward.",
+      "Please do not look backward."
     ],
-    "l1Hebrew": "אחורה"
+    "plainMeaning": "towards the back",
+    "everyday": "behind",
+    "everydays": [
+      "back",
+      "back",
+      "behind"
+    ],
+    "trueMeaningPair": {
+      "correct": "She took a step backward.",
+      "flippedLogic": "She took a step forward."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She took a step backward.",
+        "flippedLogic": "She took a step forward."
+      },
+      {
+        "correct": "The car rolled backward.",
+        "flippedLogic": "The car rolled forward."
+      },
+      {
+        "correct": "Please do not look backward.",
+        "flippedLogic": "Please keep looking forward."
+      }
+    ],
+    "decoys": [
+      "forward",
+      "upward"
+    ],
+    "hebrew": "אחורה"
   },
   {
     "lemma": "bacteria",
@@ -1609,16 +1717,43 @@
     "l1Hebrew": "התנהגותי"
   },
   {
-    "lemma": "bilingual",
-    "level": 5,
-    "chillSentence": "Growing up in two countries made her completely bilingual.",
-    "sharpSentence": "Bilingual individuals often demonstrate enhanced cognitive flexibility and executive control.",
-    "l2Rephrase": "Able to speak two languages fluently.",
-    "synonymDistractors": [
-      "unable to talk",
-      "speaking one language"
+    "word": "bilingual",
+    "difficulty": 5,
+    "sentences": [
+      "She grew up bilingual.",
+      "The school runs a bilingual class.",
+      "A bilingual guide helped us."
     ],
-    "l1Hebrew": "דו-לשוני"
+    "plainMeaning": "able to speak two languages well",
+    "everyday": "speaking two languages",
+    "everydays": [
+      "speaking two languages",
+      "two-language",
+      "two-language"
+    ],
+    "trueMeaningPair": {
+      "correct": "She grew up bilingual.",
+      "flippedLogic": "She grew up speaking one language."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She grew up bilingual.",
+        "flippedLogic": "She grew up speaking one language."
+      },
+      {
+        "correct": "The school runs a bilingual class.",
+        "flippedLogic": "The school runs a one-language class."
+      },
+      {
+        "correct": "A bilingual guide helped us.",
+        "flippedLogic": "A one-language guide helped us."
+      }
+    ],
+    "decoys": [
+      "monolingual",
+      "fluent"
+    ],
+    "hebrew": "דובר שתי שפות"
   },
   {
     "lemma": "binary",
@@ -1742,28 +1877,82 @@
     "hebrew": "ריק"
   },
   {
-    "lemma": "bleed",
-    "level": 5,
-    "chillSentence": "His small paper cut started to bleed on the desk.",
-    "sharpSentence": "High blood pressure can cause delicate blood vessels in the retina to bleed.",
-    "l2Rephrase": "lose blood from injury",
-    "synonymDistractors": [
-      "heal quickly",
-      "freeze solid"
+    "word": "bleed",
+    "difficulty": 5,
+    "sentences": [
+      "The cut began to bleed.",
+      "Noses often bleed in dry air.",
+      "Press hard so it does not bleed."
     ],
-    "l1Hebrew": "למדמם"
+    "plainMeaning": "to lose blood from the body",
+    "everyday": "lose blood",
+    "everydays": [
+      "lose blood",
+      "lose blood",
+      "lose blood"
+    ],
+    "trueMeaningPair": {
+      "correct": "The cut began to bleed.",
+      "flippedLogic": "The cut began to heal."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The cut began to bleed.",
+        "flippedLogic": "The cut began to heal."
+      },
+      {
+        "correct": "Noses often bleed in dry air.",
+        "flippedLogic": "Noses often freeze in dry air."
+      },
+      {
+        "correct": "Press hard so it does not bleed.",
+        "flippedLogic": "Press hard so it does not heal."
+      }
+    ],
+    "decoys": [
+      "freeze",
+      "heal"
+    ],
+    "hebrew": "לדמם"
   },
   {
-    "lemma": "bodily",
-    "level": 5,
-    "chillSentence": "Yoga helps improve your overall bodily strength and balance.",
-    "sharpSentence": "Sensory receptors across the skin detect temperature changes and various bodily sensations.",
-    "l2Rephrase": "relating to the human body",
-    "synonymDistractors": [
-      "purely mental",
-      "strictly digital"
+    "word": "bodily",
+    "difficulty": 5,
+    "sentences": [
+      "He suffered bodily harm.",
+      "Hunger is a bodily need.",
+      "Sleep restores bodily strength."
     ],
-    "l1Hebrew": "גופני"
+    "plainMeaning": "connected with the human body",
+    "everyday": "physical",
+    "everydays": [
+      "physical",
+      "physical",
+      "physical"
+    ],
+    "trueMeaningPair": {
+      "correct": "He suffered bodily harm.",
+      "flippedLogic": "He suffered mental harm."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He suffered bodily harm.",
+        "flippedLogic": "He suffered mental harm."
+      },
+      {
+        "correct": "Hunger is a bodily need.",
+        "flippedLogic": "Hunger is a mental need."
+      },
+      {
+        "correct": "Sleep restores bodily strength.",
+        "flippedLogic": "Sleep restores mental strength."
+      }
+    ],
+    "decoys": [
+      "mental",
+      "spiritual"
+    ],
+    "hebrew": "גופני"
   },
   {
     "lemma": "bonus",
@@ -2591,16 +2780,43 @@
     "l1Hebrew": "קוגניטיבי / הכרתי"
   },
   {
-    "lemma": "collective",
-    "level": 5,
-    "chillSentence": "The team made a collective decision to work extra hours.",
-    "sharpSentence": "Ant colonies exhibit complex collective behavior without centralized individual direction.",
-    "l2Rephrase": "done or shared by a group",
-    "synonymDistractors": [
-      "isolated action",
-      "private property"
+    "word": "collective",
+    "difficulty": 5,
+    "sentences": [
+      "It was a collective decision.",
+      "The group made a collective effort.",
+      "They felt collective guilt."
     ],
-    "l1Hebrew": "קולקטיבי / קבוצתי"
+    "plainMeaning": "done or owned by a whole group",
+    "everyday": "shared",
+    "everydays": [
+      "shared",
+      "joint",
+      "shared"
+    ],
+    "trueMeaningPair": {
+      "correct": "It was a collective decision.",
+      "flippedLogic": "It was a private decision."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It was a collective decision.",
+        "flippedLogic": "It was a private decision."
+      },
+      {
+        "correct": "The group made a collective effort.",
+        "flippedLogic": "The group made a lone effort."
+      },
+      {
+        "correct": "They felt collective guilt.",
+        "flippedLogic": "They felt personal guilt."
+      }
+    ],
+    "decoys": [
+      "private",
+      "single"
+    ],
+    "hebrew": "קולקטיבי"
   },
   {
     "lemma": "colonial",
@@ -2726,16 +2942,43 @@
     "l1Hebrew": "קומוניסטי"
   },
   {
-    "lemma": "compact",
-    "level": 5,
-    "chillSentence": "She packed a compact umbrella into her small backpack.",
-    "sharpSentence": "The new laptop features a compact design without sacrificing processing speed or performance.",
-    "l2Rephrase": "Small and closely packed together",
-    "synonymDistractors": [
-      "Very heavy",
-      "Open wide"
+    "word": "compact",
+    "difficulty": 5,
+    "sentences": [
+      "The camera is compact.",
+      "They live in a compact flat.",
+      "A compact car is easy to park."
     ],
-    "l1Hebrew": "קומפקטי"
+    "plainMeaning": "small and neatly arranged",
+    "everyday": "small and neat",
+    "everydays": [
+      "small and neat",
+      "small",
+      "small"
+    ],
+    "trueMeaningPair": {
+      "correct": "The camera is compact.",
+      "flippedLogic": "The camera is huge."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The camera is compact.",
+        "flippedLogic": "The camera is huge."
+      },
+      {
+        "correct": "They live in a compact flat.",
+        "flippedLogic": "They live in a huge flat."
+      },
+      {
+        "correct": "A compact car is easy to park.",
+        "flippedLogic": "A large car is easy to park."
+      }
+    ],
+    "decoys": [
+      "huge",
+      "loose"
+    ],
+    "hebrew": "קומפקטי"
   },
   {
     "word": "comparable",
@@ -2772,16 +3015,43 @@
     "hebrew": "דומה / בר השוואה"
   },
   {
-    "lemma": "comparative",
-    "level": 5,
-    "chillSentence": "We studied the comparative costs of buying versus renting a home.",
-    "sharpSentence": "The comparative anatomy lab highlighted structural similarities between various mammalian species.",
-    "l2Rephrase": "Studying differences and similarities between things",
-    "synonymDistractors": [
-      "Absolute truth",
-      "Single item"
+    "word": "comparative",
+    "difficulty": 5,
+    "sentences": [
+      "They lived in comparative comfort.",
+      "It was a comparative study of two cities.",
+      "She works with comparative ease."
     ],
-    "l1Hebrew": "השוואתי"
+    "plainMeaning": "judged by comparing with something else",
+    "everyday": "relative",
+    "everydays": [
+      "relative",
+      "side-by-side",
+      "relative"
+    ],
+    "trueMeaningPair": {
+      "correct": "They lived in comparative comfort.",
+      "flippedLogic": "They lived in total misery."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They lived in comparative comfort.",
+        "flippedLogic": "They lived in total misery."
+      },
+      {
+        "correct": "It was a comparative study of two cities.",
+        "flippedLogic": "It was a study of one city."
+      },
+      {
+        "correct": "She works with comparative ease.",
+        "flippedLogic": "She works with great difficulty."
+      }
+    ],
+    "decoys": [
+      "absolute",
+      "total"
+    ],
+    "hebrew": "השוואתי"
   },
   {
     "word": "compensate",
