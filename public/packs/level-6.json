@@ -1014,16 +1014,38 @@
     "l1Hebrew": "לציין"
   },
   {
-    "lemma": "dense",
-    "level": 6,
-    "chillSentence": "The thick fog made it very hard to drive safely.",
-    "sharpSentence": "Scientists analyzed the dense molecular structure to understand its unique thermal properties.",
-    "l2Rephrase": "closely packed together in a mass",
-    "synonymDistractors": [
-      "bright and shiny",
-      "fragile and thin"
+    "word": "dense",
+    "difficulty": 6,
+    "sentences": [
+      "Dense fog covered the valley.",
+      "The forest was too dense to cross.",
+      "Dense traffic slowed us down."
     ],
-    "l1Hebrew": "צָפוּף"
+    "plainMeaning": "packed closely together; thick",
+    "everyday": "thick",
+    "trueMeaningPair": {
+      "correct": "Thick fog covered the valley.",
+      "flippedLogic": "Light, thin fog covered the valley."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Thick fog covered the valley.",
+        "flippedLogic": "Light, thin fog covered the valley."
+      },
+      {
+        "correct": "The forest was too thick to cross.",
+        "flippedLogic": "The forest was open and easy to cross."
+      },
+      {
+        "correct": "Thick traffic slowed us down.",
+        "flippedLogic": "Empty roads let us drive fast."
+      }
+    ],
+    "decoys": [
+      "thin",
+      "distant"
+    ],
+    "hebrew": "צפוף / סמיך"
   },
   {
     "lemma": "dependence",

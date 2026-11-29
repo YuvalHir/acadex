@@ -1167,17 +1167,38 @@
     "l1Hebrew": "באקראי"
   },
   {
-    "lemma": "rational",
-    "level": 9,
-    "passCode": null,
-    "chillSentence": "She made a rational choice after thinking very carefully today.",
-    "sharpSentence": "Researchers sought a rational explanation for the unexpected anomaly observed during the experiment.",
-    "l2Rephrase": "based on logic and clear thinking",
-    "synonymDistractors": [
-      "emotionally driven",
-      "completely accidental"
+    "word": "rational",
+    "difficulty": 9,
+    "sentences": [
+      "Choosing the cheaper option was a rational decision.",
+      "There must be a rational explanation.",
+      "Humans are not always rational."
     ],
-    "l1Hebrew": "רציונלי"
+    "plainMeaning": "based on clear thinking and reason",
+    "everyday": "logical",
+    "trueMeaningPair": {
+      "correct": "Choosing the cheaper option was a logical decision.",
+      "flippedLogic": "Choosing the cheaper option was a decision made without thinking."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Choosing the cheaper option was a logical decision.",
+        "flippedLogic": "Choosing the cheaper option was a decision made without thinking."
+      },
+      {
+        "correct": "There must be a logical explanation.",
+        "flippedLogic": "There can be no logical explanation."
+      },
+      {
+        "correct": "Humans are not always logical.",
+        "flippedLogic": "Humans are always logical."
+      }
+    ],
+    "decoys": [
+      "emotional",
+      "accidental"
+    ],
+    "hebrew": "רציונלי / הגיוני"
   },
   {
     "lemma": "rationality",
@@ -1429,16 +1450,38 @@
     "l1Hebrew": "החלפה"
   },
   {
-    "lemma": "replicate",
-    "level": 9,
-    "chillSentence": "It is hard to replicate Grandma's famous chocolate chip cookie recipe.",
-    "sharpSentence": "Researchers tried to replicate the laboratory experiment to verify the initial genetic findings.",
-    "l2Rephrase": "To copy or repeat exactly",
-    "synonymDistractors": [
-      "to destroy",
-      "to analyze"
+    "word": "replicate",
+    "difficulty": 9,
+    "sentences": [
+      "Other labs could not replicate the result.",
+      "It is hard to replicate her success.",
+      "The experiment is easy to replicate."
     ],
-    "l1Hebrew": "שכפל"
+    "plainMeaning": "to do or make something again in exactly the same way",
+    "everyday": "repeat",
+    "trueMeaningPair": {
+      "correct": "Other labs could not repeat the result.",
+      "flippedLogic": "Other labs easily repeated the result."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Other labs could not repeat the result.",
+        "flippedLogic": "Other labs easily repeated the result."
+      },
+      {
+        "correct": "It is hard to repeat her success.",
+        "flippedLogic": "It is easy to repeat her success."
+      },
+      {
+        "correct": "The experiment is easy to repeat.",
+        "flippedLogic": "The experiment is impossible to repeat."
+      }
+    ],
+    "decoys": [
+      "prevent",
+      "predict"
+    ],
+    "hebrew": "לשחזר / לשכפל"
   },
   {
     "lemma": "replication",
@@ -1489,16 +1532,38 @@
     "l1Hebrew": "רפובליקה"
   },
   {
-    "lemma": "resemble",
-    "level": 9,
-    "chillSentence": "The twins resemble each other so much that teachers often get confused.",
-    "sharpSentence": "Certain newly discovered exoplanets closely resemble Earth in mass and atmospheric composition.",
-    "l2Rephrase": "To look like something else",
-    "synonymDistractors": [
-      "to oppose",
-      "to differ"
+    "word": "resemble",
+    "difficulty": 9,
+    "sentences": [
+      "Both sisters resemble their mother.",
+      "Some clouds resemble animals when seen from below.",
+      "The two designs closely resemble one another."
     ],
-    "l1Hebrew": "להיות דומה ל-"
+    "plainMeaning": "to look like or be similar to someone or something",
+    "everyday": "look like",
+    "trueMeaningPair": {
+      "correct": "Both sisters look like their mother.",
+      "flippedLogic": "Neither sister looks anything like their mother."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Both sisters look like their mother.",
+        "flippedLogic": "Neither sister looks anything like their mother."
+      },
+      {
+        "correct": "Some clouds look like animals when seen from below.",
+        "flippedLogic": "No clouds look like animals when seen from below."
+      },
+      {
+        "correct": "The two designs closely look like one another.",
+        "flippedLogic": "The two designs are completely different from one another."
+      }
+    ],
+    "decoys": [
+      "avoid",
+      "admire"
+    ],
+    "hebrew": "להידמות ל"
   },
   {
     "lemma": "reservoir",
@@ -1561,16 +1626,38 @@
     "l1Hebrew": "נשימתי"
   },
   {
-    "lemma": "retrieve",
-    "level": 9,
-    "chillSentence": "Can you please retrieve my dropped keys from the floor?",
-    "sharpSentence": "Database administrators use specific SQL queries to retrieve archived records quickly.",
-    "l2Rephrase": "find and bring back something",
-    "synonymDistractors": [
-      "throw away",
-      "hide securely"
+    "word": "retrieve",
+    "difficulty": 9,
+    "sentences": [
+      "Divers managed to retrieve the lost camera.",
+      "You can retrieve deleted files within thirty days.",
+      "Dogs are trained to retrieve birds."
     ],
-    "l1Hebrew": "לאחזר"
+    "plainMeaning": "to get something back from where it was left or lost",
+    "everyday": "get back",
+    "trueMeaningPair": {
+      "correct": "Divers managed to get back the lost camera.",
+      "flippedLogic": "Divers failed to find the lost camera."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Divers managed to get back the lost camera.",
+        "flippedLogic": "Divers failed to find the lost camera."
+      },
+      {
+        "correct": "You can get back deleted files within thirty days.",
+        "flippedLogic": "You can never get back deleted files."
+      },
+      {
+        "correct": "Dogs are trained to get back birds.",
+        "flippedLogic": "Dogs are trained to scare birds away."
+      }
+    ],
+    "decoys": [
+      "destroy",
+      "hide"
+    ],
+    "hebrew": "לשלוף / להחזיר"
   },
   {
     "lemma": "revolutionary",
@@ -1621,16 +1708,38 @@
     "l1Hebrew": "קצב"
   },
   {
-    "lemma": "ridiculous",
-    "level": 9,
-    "chillSentence": "Paying fifty dollars for a single cup of coffee is ridiculous.",
-    "sharpSentence": "Asserting that the Earth is flat is a scientifically ridiculous claim.",
-    "l2Rephrase": "very silly or unreasonable",
-    "synonymDistractors": [
-      "completely logical",
-      "extremely serious"
+    "word": "ridiculous",
+    "difficulty": 9,
+    "sentences": [
+      "The price was ridiculous.",
+      "It is ridiculous to expect a reply in five minutes.",
+      "She told a ridiculous story about a talking cat."
     ],
-    "l1Hebrew": "מגוחך"
+    "plainMeaning": "so silly or extreme that it is hard to take seriously",
+    "everyday": "absurd",
+    "trueMeaningPair": {
+      "correct": "The price was absurd.",
+      "flippedLogic": "The price was fair."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The price was absurd.",
+        "flippedLogic": "The price was fair."
+      },
+      {
+        "correct": "It is absurd to expect a reply in five minutes.",
+        "flippedLogic": "It is reasonable to expect a reply in five minutes."
+      },
+      {
+        "correct": "She told an absurd story about a talking cat.",
+        "flippedLogic": "She told a realistic story about a cat."
+      }
+    ],
+    "decoys": [
+      "reasonable",
+      "modest"
+    ],
+    "hebrew": "מגוחך"
   },
   {
     "lemma": "ritual",
@@ -1717,16 +1826,38 @@
     "l1Hebrew": "סַרְטָה / שַׁלִּיט"
   },
   {
-    "lemma": "scatter",
-    "level": 9,
-    "chillSentence": "The strong wind caused the autumn leaves to scatter everywhere.",
-    "sharpSentence": "Researchers observed how particles scatter when colliding inside the high-energy accelerator.",
-    "l2Rephrase": "Spread in various directions",
-    "synonymDistractors": [
-      "gather together",
-      "stack neatly"
+    "word": "scatter",
+    "difficulty": 9,
+    "sentences": [
+      "Farmers scatter seeds across the field.",
+      "Crowds began to scatter after the storm.",
+      "Wind can scatter dry leaves across the road."
     ],
-    "l1Hebrew": "לְפַזֵּר"
+    "plainMeaning": "to throw or spread things over a wide area, or to run in different directions",
+    "everyday": "spread out",
+    "trueMeaningPair": {
+      "correct": "Farmers spread out seeds across the field.",
+      "flippedLogic": "Farmers collect seeds into one heap."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Farmers spread out seeds across the field.",
+        "flippedLogic": "Farmers collect seeds into one heap."
+      },
+      {
+        "correct": "Crowds began to spread out after the storm.",
+        "flippedLogic": "Crowds began to gather together after the storm."
+      },
+      {
+        "correct": "Wind can spread out dry leaves across the road.",
+        "flippedLogic": "Wind can gather dry leaves into one pile."
+      }
+    ],
+    "decoys": [
+      "collect",
+      "arrange"
+    ],
+    "hebrew": "לפזר"
   },
   {
     "lemma": "scenario",
@@ -1801,16 +1932,38 @@
     "l1Hebrew": "משקע"
   },
   {
-    "lemma": "selective",
-    "level": 9,
-    "chillSentence": "My little brother is very selective about eating green vegetables.",
-    "sharpSentence": "The admission committee was extremely selective, accepting only the top five percent of applicants.",
-    "l2Rephrase": "tending to choose very carefully",
-    "synonymDistractors": [
-      "completely random",
-      "widely inclusive"
+    "word": "selective",
+    "difficulty": 9,
+    "sentences": [
+      "She is selective about her friends.",
+      "The college is highly selective.",
+      "Be selective when you read online."
     ],
-    "l1Hebrew": "בררני"
+    "plainMeaning": "choosing carefully and accepting only the best",
+    "everyday": "choosy",
+    "trueMeaningPair": {
+      "correct": "She is choosy about her friends.",
+      "flippedLogic": "She is friends with everybody."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is choosy about her friends.",
+        "flippedLogic": "She is friends with everybody."
+      },
+      {
+        "correct": "The college is highly choosy.",
+        "flippedLogic": "The college accepts every applicant."
+      },
+      {
+        "correct": "Be choosy when you read online.",
+        "flippedLogic": "Read everything you find online."
+      }
+    ],
+    "decoys": [
+      "generous",
+      "careless"
+    ],
+    "hebrew": "בררן / סלקטיבי"
   },
   {
     "lemma": "semantic",
@@ -1873,16 +2026,38 @@
     "l1Hebrew": "תחושה"
   },
   {
-    "lemma": "sensible",
-    "level": 9,
-    "chillSentence": "Wearing a warm winter coat is a sensible choice today.",
-    "sharpSentence": "Engineers designed a sensible solution that balances high performance with low energy consumption.",
-    "l2Rephrase": "showing good judgment",
-    "synonymDistractors": [
-      "overly emotional",
-      "completely reckless"
+    "word": "sensible",
+    "difficulty": 9,
+    "sentences": [
+      "Wearing a helmet is a sensible choice.",
+      "She gave sensible advice about money.",
+      "It seems sensible to wait until spring."
     ],
-    "l1Hebrew": "היגיון / סביר"
+    "plainMeaning": "showing good judgement; practical and reasonable",
+    "everyday": "wise",
+    "trueMeaningPair": {
+      "correct": "Wearing a helmet is a wise choice.",
+      "flippedLogic": "Wearing a helmet is a foolish choice."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Wearing a helmet is a wise choice.",
+        "flippedLogic": "Wearing a helmet is a foolish choice."
+      },
+      {
+        "correct": "She gave wise advice about money.",
+        "flippedLogic": "She gave foolish advice about money."
+      },
+      {
+        "correct": "It seems wise to wait until spring.",
+        "flippedLogic": "It seems foolish to wait until spring."
+      }
+    ],
+    "decoys": [
+      "foolish",
+      "generous"
+    ],
+    "hebrew": "הגיוני / נבון"
   },
   {
     "lemma": "sensitivity",

@@ -1035,16 +1035,38 @@
     "l1Hebrew": "רבים"
   },
   {
-    "lemma": "submit",
-    "level": 4,
-    "chillSentence": "Please remember to submit your homework before Friday morning.",
-    "sharpSentence": "Authors must submit their manuscripts through the online academic portal.",
-    "l2Rephrase": "to present for consideration",
-    "synonymDistractors": [
-      "to hide away",
-      "to take back"
+    "word": "submit",
+    "difficulty": 4,
+    "sentences": [
+      "Students must submit the form by Friday.",
+      "You can submit your essay online.",
+      "Please submit your answers before noon."
     ],
-    "l1Hebrew": "להגיש"
+    "plainMeaning": "to give a document or proposal to someone for a decision",
+    "everyday": "hand in",
+    "trueMeaningPair": {
+      "correct": "Students must hand in the form by Friday.",
+      "flippedLogic": "Students must take the form back after Friday."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Students must hand in the form by Friday.",
+        "flippedLogic": "Students must take the form back after Friday."
+      },
+      {
+        "correct": "You can hand in your essay online.",
+        "flippedLogic": "You cannot hand in your essay online."
+      },
+      {
+        "correct": "Please hand in your answers before noon.",
+        "flippedLogic": "Please keep your answers until after noon."
+      }
+    ],
+    "decoys": [
+      "withdraw",
+      "borrow"
+    ],
+    "hebrew": "להגיש"
   },
   {
     "lemma": "symptom",
@@ -1705,16 +1727,38 @@
     "l1Hebrew": "חִיּוּנִי"
   },
   {
-    "lemma": "fascinate",
-    "level": 4,
-    "chillSentence": "Glowing neon signs in the city always fascinate me.",
-    "sharpSentence": "Neuroscientists study how novel visual stimuli can fascinate human attention networks.",
-    "l2Rephrase": "to capture intense interest",
-    "synonymDistractors": [
-      "to confuse deeply",
-      "to annoy slightly"
+    "word": "fascinate",
+    "difficulty": 4,
+    "sentences": [
+      "Snakes fascinate young children.",
+      "Ancient maps fascinate historians.",
+      "Magic tricks fascinate me."
     ],
-    "l1Hebrew": "לרתק"
+    "plainMeaning": "to interest someone very strongly",
+    "everyday": "really interest",
+    "trueMeaningPair": {
+      "correct": "Snakes really interest young children.",
+      "flippedLogic": "Snakes bore young children."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Snakes really interest young children.",
+        "flippedLogic": "Snakes bore young children."
+      },
+      {
+        "correct": "Ancient maps really interest historians.",
+        "flippedLogic": "Ancient maps bore historians."
+      },
+      {
+        "correct": "Magic tricks really interest me.",
+        "flippedLogic": "Magic tricks do not interest me at all."
+      }
+    ],
+    "decoys": [
+      "frighten",
+      "bore"
+    ],
+    "hebrew": "לרתק"
   },
   {
     "lemma": "external",
@@ -5040,16 +5084,38 @@
     "l1Hebrew": "יכולת"
   },
   {
-    "lemma": "absolute",
-    "level": 4,
-    "chillSentence": "There is absolute silence in the library right now.",
-    "sharpSentence": "Absolute zero represents the theoretical temperature where molecular motion completely ceases.",
-    "l2Rephrase": "total and complete without any exception",
-    "synonymDistractors": [
-      "partially correct",
-      "somewhat uncertain"
+    "word": "absolute",
+    "difficulty": 4,
+    "sentences": [
+      "She has absolute trust in her team.",
+      "He is an absolute beginner at chess.",
+      "The room was in absolute silence."
     ],
-    "l1Hebrew": "מוחלט"
+    "plainMeaning": "complete and total; without any limit",
+    "everyday": "complete",
+    "trueMeaningPair": {
+      "correct": "She has complete trust in her team.",
+      "flippedLogic": "She has a little trust in her team."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She has complete trust in her team.",
+        "flippedLogic": "She has a little trust in her team."
+      },
+      {
+        "correct": "He is a complete beginner at chess.",
+        "flippedLogic": "He is an expert at chess."
+      },
+      {
+        "correct": "The room was in complete silence.",
+        "flippedLogic": "The room was full of noise."
+      }
+    ],
+    "decoys": [
+      "partial",
+      "relative"
+    ],
+    "hebrew": "מוחלט"
   },
   {
     "lemma": "correspond",
@@ -6359,16 +6425,38 @@
     "l1Hebrew": "תובנה"
   },
   {
-    "lemma": "tackle",
-    "level": 4,
-    "chillSentence": "We need to tackle this messy garage project together today.",
-    "sharpSentence": "Researchers developed new algorithms to tackle complex optimization problems in distributed networks.",
-    "l2Rephrase": "deal with a difficult problem",
-    "synonymDistractors": [
-      "throw away",
-      "ignore gently"
+    "word": "tackle",
+    "difficulty": 4,
+    "sentences": [
+      "The city must tackle air pollution.",
+      "She decided to tackle the problem head on.",
+      "Students should tackle the hardest question first."
     ],
-    "l1Hebrew": "לפתົח, להתמודד עם"
+    "plainMeaning": "to try to deal with a difficult problem or task",
+    "everyday": "deal with",
+    "trueMeaningPair": {
+      "correct": "The city must deal with air pollution.",
+      "flippedLogic": "The city must ignore air pollution."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The city must deal with air pollution.",
+        "flippedLogic": "The city must ignore air pollution."
+      },
+      {
+        "correct": "She decided to deal with the problem head on.",
+        "flippedLogic": "She decided to avoid the problem."
+      },
+      {
+        "correct": "Students should deal with the hardest question first.",
+        "flippedLogic": "Students should leave the hardest question until last."
+      }
+    ],
+    "decoys": [
+      "ignore",
+      "admire"
+    ],
+    "hebrew": "להתמודד עם"
   },
   {
     "lemma": "forever",

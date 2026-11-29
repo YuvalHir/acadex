@@ -598,17 +598,38 @@
     "l1Hebrew": "עודף"
   },
   {
-    "lemma": "susceptible",
-    "level": 10,
-    "selectedMeaning": "Likely to be influenced or harmed by a particular thing.",
-    "chillSentence": "Young puppies are especially susceptible to catching colds during the winter months.",
-    "sharpSentence": "Older software versions remain highly susceptible to newly discovered cybersecurity vulnerabilities and exploit techniques.",
-    "l2Rephrase": "likely to be affected",
-    "synonymDistractors": [
-      "resistant",
-      "immune"
+    "word": "susceptible",
+    "difficulty": 10,
+    "sentences": [
+      "Young children are susceptible to infection.",
+      "Old wooden boats are susceptible to damp.",
+      "Some people are more susceptible to stress than others."
     ],
-    "l1Hebrew": "פגיע"
+    "plainMeaning": "likely to be harmed or affected by something",
+    "everyday": "prone",
+    "trueMeaningPair": {
+      "correct": "Young children are prone to infection.",
+      "flippedLogic": "Young children are protected from infection."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Young children are prone to infection.",
+        "flippedLogic": "Young children are protected from infection."
+      },
+      {
+        "correct": "Old wooden boats are prone to damp.",
+        "flippedLogic": "Old wooden boats are safe from damp."
+      },
+      {
+        "correct": "Some people are more prone to stress than others.",
+        "flippedLogic": "Some people are never affected by stress."
+      }
+    ],
+    "decoys": [
+      "resistant",
+      "grateful"
+    ],
+    "hebrew": "רגיש / פגיע"
   },
   {
     "lemma": "sustainable",
@@ -795,16 +816,38 @@
     "l1Hebrew": "זמני"
   },
   {
-    "lemma": "tempt",
-    "level": 10,
-    "chillSentence": "The chocolate cake on the counter will always tempt me.",
-    "sharpSentence": "Advanced phishing campaigns actively tempt users to reveal credentials.",
-    "l2Rephrase": "To entice someone to do something.",
-    "synonymDistractors": [
-      "attempt",
-      "annoy"
+    "word": "tempt",
+    "difficulty": 10,
+    "sentences": [
+      "Free samples tempt shoppers.",
+      "The offer may tempt investors.",
+      "Do not let a sale tempt you into spending."
     ],
-    "l1Hebrew": "לפתות"
+    "plainMeaning": "to make someone want to do something, especially something unwise",
+    "everyday": "lure",
+    "trueMeaningPair": {
+      "correct": "Free samples lure shoppers.",
+      "flippedLogic": "Free samples scare shoppers away."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Free samples lure shoppers.",
+        "flippedLogic": "Free samples scare shoppers away."
+      },
+      {
+        "correct": "The offer may lure investors.",
+        "flippedLogic": "The offer may put investors off."
+      },
+      {
+        "correct": "Do not let a sale lure you into spending.",
+        "flippedLogic": "Let a sale lure you into spending."
+      }
+    ],
+    "decoys": [
+      "warn",
+      "reward"
+    ],
+    "hebrew": "לפתות"
   },
   {
     "lemma": "tense",
@@ -1248,17 +1291,38 @@
     "l1Hebrew": "שֵׁבֶט"
   },
   {
-    "lemma": "tricky",
-    "level": 10,
-    "c1hll": "tricky",
-    "chillSentence": "Fixing this broken bicycle chain is going to be tricky.",
-    "sharpSentence": "Debugging this asynchronous software code presents a particularly tricky engineering challenge.",
-    "l2Rephrase": "Difficult to handle or solve.",
-    "synonymDistractors": [
-      "completely obvious",
-      "effortlessly simple"
+    "word": "tricky",
+    "difficulty": 10,
+    "sentences": [
+      "It was a tricky question and few students got it right.",
+      "The path gets tricky near the top.",
+      "It is tricky to balance work and study."
     ],
-    "l1Hebrew": "מְסֻבָּךְ, טִרְדָּנִי"
+    "plainMeaning": "difficult to do or deal with; needing care",
+    "everyday": "hard",
+    "trueMeaningPair": {
+      "correct": "It was a hard question and few students got it right.",
+      "flippedLogic": "It was an easy question and most students got it right."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It was a hard question and few students got it right.",
+        "flippedLogic": "It was an easy question and most students got it right."
+      },
+      {
+        "correct": "The path gets hard near the top.",
+        "flippedLogic": "The path gets easy near the top."
+      },
+      {
+        "correct": "It is hard to balance work and study.",
+        "flippedLogic": "It is easy to balance work and study."
+      }
+    ],
+    "decoys": [
+      "obvious",
+      "reliable"
+    ],
+    "hebrew": "מסובך"
   },
   {
     "word": "trivial",
