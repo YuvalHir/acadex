@@ -1,0 +1,478 @@
+[
+ {
+  "word": "rough",
+  "sentences": [
+   "The road was very rough.",
+   "His hands felt rough.",
+   "The surface of the wall is rough."
+  ],
+  "plainMeaning": "not smooth; having a bumpy surface",
+  "everyday": "not smooth",
+  "everydays": [
+   "uneven",
+   "dry and bumpy",
+   "uneven"
+  ],
+  "hebrew": "מחוספס",
+  "decoys": [
+   "smooth",
+   "soft"
+  ],
+  "pairs": [
+   [
+    "The road was very uneven.",
+    "The road was very smooth."
+   ],
+   [
+    "His hands felt dry and bumpy.",
+    "His hands felt soft."
+   ],
+   [
+    "The surface of the wall is uneven.",
+    "The surface of the wall is smooth."
+   ]
+  ]
+ },
+ {
+  "word": "grand",
+  "sentences": [
+   "The hotel was grand.",
+   "The palace looks grand.",
+   "The hall was grand and full of light."
+  ],
+  "plainMeaning": "very large and impressive",
+  "everyday": "very large and impressive",
+  "everydays": [
+   "very large and impressive",
+   "very large and impressive",
+   "magnificent"
+  ],
+  "hebrew": "מפואר",
+  "decoys": [
+   "tiny",
+   "plain"
+  ],
+  "pairs": [
+   [
+    "The hotel was very large and impressive.",
+    "The hotel was tiny."
+   ],
+   [
+    "The palace looks very large and impressive.",
+    "The palace looks plain."
+   ],
+   [
+    "The hall was magnificent and full of light.",
+    "The hall was plain and full of light."
+   ]
+  ]
+ },
+ {
+  "word": "aggressive",
+  "sentences": [
+   "The dog looked aggressive.",
+   "He became aggressive when he lost.",
+   "The player was too aggressive."
+  ],
+  "plainMeaning": "ready to attack or argue with others",
+  "everyday": "ready to attack others",
+  "everydays": [
+   "ready to attack",
+   "ready to attack",
+   "ready to attack"
+  ],
+  "hebrew": "תוקפני",
+  "decoys": [
+   "friendly",
+   "calm"
+  ],
+  "pairs": [
+   [
+    "The dog looked ready to attack.",
+    "The dog looked friendly."
+   ],
+   [
+    "He became ready to attack when he lost.",
+    "He became calm when he lost."
+   ],
+   [
+    "The player was too ready to attack.",
+    "The player was too friendly."
+   ]
+  ]
+ },
+ {
+  "word": "comprehensive",
+  "sentences": [
+   "The report was comprehensive.",
+   "Her knowledge of history is comprehensive.",
+   "The guide is very comprehensive."
+  ],
+  "plainMeaning": "including all or almost all the parts",
+  "everyday": "including everything",
+  "everydays": [
+   "complete",
+   "complete",
+   "complete"
+  ],
+  "hebrew": "מקיף",
+  "decoys": [
+   "partial",
+   "brief"
+  ],
+  "pairs": [
+   [
+    "The report was complete.",
+    "The report was partial."
+   ],
+   [
+    "Her knowledge of history is complete.",
+    "Her knowledge of history is partial."
+   ],
+   [
+    "The guide is very complete.",
+    "The guide is very brief."
+   ]
+  ]
+ },
+ {
+  "word": "prompt",
+  "sentences": [
+   "Her answer was prompt.",
+   "The service was prompt.",
+   "Their reply was very prompt."
+  ],
+  "plainMeaning": "done quickly and without delay",
+  "everyday": "quick and on time",
+  "everydays": [
+   "quick and on time",
+   "quick and on time",
+   "quick and on time"
+  ],
+  "hebrew": "מיידי",
+  "decoys": [
+   "slow",
+   "late"
+  ],
+  "pairs": [
+   [
+    "Her answer was quick and on time.",
+    "Her answer was slow."
+   ],
+   [
+    "The service was quick and on time.",
+    "The service was slow."
+   ],
+   [
+    "Their reply was very quick and on time.",
+    "Their reply was very late."
+   ]
+  ]
+ },
+ {
+  "word": "iron",
+  "sentences": [
+   "The gate is made of iron.",
+   "Blood contains iron.",
+   "The bridge was built with iron."
+  ],
+  "plainMeaning": "a hard, heavy, gray metal",
+  "everyday": "hard gray metal",
+  "everydays": [
+   "hard gray metal",
+   "hard gray metal",
+   "hard gray metal"
+  ],
+  "hebrew": "ברזל",
+  "decoys": [
+   "wood",
+   "glass"
+  ],
+  "pairs": [
+   [
+    "The gate is made of hard gray metal.",
+    "The gate is made of wood."
+   ],
+   [
+    "Blood contains hard gray metal.",
+    "Blood contains wood."
+   ],
+   [
+    "The bridge was built with hard gray metal.",
+    "The bridge was built with glass."
+   ]
+  ]
+ },
+ {
+  "word": "cloud",
+  "sentences": [
+   "The sun went behind a cloud.",
+   "There is not a cloud in the sky.",
+   "The plane flew above the cloud."
+  ],
+  "plainMeaning": "a white or gray mass of water drops in the sky",
+  "everyday": "white or gray mass in the sky",
+  "everydays": [
+   "white or gray mass in the sky",
+   "white or gray mass",
+   "white or gray mass in the sky"
+  ],
+  "hebrew": "ענן",
+  "decoys": [
+   "rock",
+   "wave"
+  ],
+  "pairs": [
+   [
+    "The sun went behind a white or gray mass in the sky.",
+    "The sun went behind a rock."
+   ],
+   [
+    "There is not a white or gray mass in the sky.",
+    "There is not a rock in the sky."
+   ],
+   [
+    "The plane flew above the white or gray mass in the sky.",
+    "The plane flew above the wave."
+   ]
+  ]
+ },
+ {
+  "word": "string",
+  "sentences": [
+   "He tied the box with a string.",
+   "The kite hangs on a long string.",
+   "She cut the string with scissors."
+  ],
+  "plainMeaning": "a thin rope used for tying things",
+  "everyday": "thin rope for tying things",
+  "everydays": [
+   "thin rope for tying things",
+   "thin rope",
+   "thin rope"
+  ],
+  "hebrew": "חוט",
+  "decoys": [
+   "chain",
+   "wire"
+  ],
+  "pairs": [
+   [
+    "He tied the box with a thin rope for tying things.",
+    "He tied the box with a chain."
+   ],
+   [
+    "The kite hangs on a long thin rope.",
+    "The kite hangs on a long chain."
+   ],
+   [
+    "She cut the thin rope with scissors.",
+    "She cut the chain with scissors."
+   ]
+  ]
+ },
+ {
+  "word": "shadow",
+  "sentences": [
+   "The tree made a long shadow.",
+   "I saw my shadow on the wall.",
+   "A shadow moved across the floor."
+  ],
+  "plainMeaning": "the dark shape on a surface where light is blocked",
+  "everyday": "dark shape made when light is blocked",
+  "everydays": [
+   "dark shape made when light is blocked",
+   "dark shape made when light is blocked",
+   "dark shape made when light is blocked"
+  ],
+  "hebrew": "צל",
+  "decoys": [
+   "mirror",
+   "reflection"
+  ],
+  "pairs": [
+   [
+    "The tree made a long dark shape made when light is blocked.",
+    "The tree made a long mirror."
+   ],
+   [
+    "I saw my dark shape made when light is blocked on the wall.",
+    "I saw my mirror on the wall."
+   ],
+   [
+    "A dark shape made when light is blocked moved across the floor.",
+    "A mirror moved across the floor."
+   ]
+  ]
+ },
+ {
+  "word": "web",
+  "sentences": [
+   "A spider sat in the middle of its web.",
+   "The fly got caught in the web.",
+   "There is a web in the corner."
+  ],
+  "plainMeaning": "a thin net of threads that a spider makes",
+  "everyday": "net that a spider makes",
+  "everydays": [
+   "net that a spider makes",
+   "net that a spider makes",
+   "net that a spider makes"
+  ],
+  "hebrew": "קורים",
+  "decoys": [
+   "nest",
+   "cage"
+  ],
+  "pairs": [
+   [
+    "A spider sat in the middle of its net that a spider makes.",
+    "A spider sat in the middle of its nest."
+   ],
+   [
+    "The fly got caught in the net that a spider makes.",
+    "The fly got caught in the cage."
+   ],
+   [
+    "There is a net that a spider makes in the corner.",
+    "There is a nest in the corner."
+   ]
+  ]
+ },
+ {
+  "word": "giant",
+  "sentences": [
+   "In the story, a giant lived on the hill.",
+   "The giant stepped over the house.",
+   "The boy was afraid of the giant."
+  ],
+  "plainMeaning": "a creature in stories that is much bigger than a person",
+  "everyday": "person or creature that is much bigger than normal",
+  "everydays": [
+   "creature much bigger than a person",
+   "creature much bigger than a person",
+   "creature much bigger than a person"
+  ],
+  "hebrew": "ענק",
+  "decoys": [
+   "dwarf",
+   "child"
+  ],
+  "pairs": [
+   [
+    "In the story, a creature much bigger than a person lived on the hill.",
+    "In the story, a dwarf lived on the hill."
+   ],
+   [
+    "The creature much bigger than a person stepped over the house.",
+    "The dwarf stepped over the house."
+   ],
+   [
+    "The boy was afraid of the creature much bigger than a person.",
+    "The boy was afraid of the dwarf."
+   ]
+  ]
+ },
+ {
+  "word": "stream",
+  "sentences": [
+   "We crossed the stream on stones.",
+   "A stream runs through the village.",
+   "The children played by the stream."
+  ],
+  "plainMeaning": "a small, narrow river",
+  "everyday": "small narrow river",
+  "everydays": [
+   "small narrow river",
+   "small narrow river",
+   "small narrow river"
+  ],
+  "hebrew": "נחל",
+  "decoys": [
+   "lake",
+   "ocean"
+  ],
+  "pairs": [
+   [
+    "We crossed the small narrow river on stones.",
+    "We crossed the lake on stones."
+   ],
+   [
+    "A small narrow river runs through the village.",
+    "A lake runs through the village."
+   ],
+   [
+    "The children played by the small narrow river.",
+    "The children played by the ocean."
+   ]
+  ]
+ },
+ {
+  "word": "valley",
+  "sentences": [
+   "The village lies in a green valley.",
+   "A river runs through the valley.",
+   "Fog filled the valley."
+  ],
+  "plainMeaning": "low land between hills or mountains",
+  "everyday": "low land between hills or mountains",
+  "everydays": [
+   "low land between hills",
+   "low land between hills",
+   "low land between hills"
+  ],
+  "hebrew": "עמק",
+  "decoys": [
+   "peak",
+   "cliff"
+  ],
+  "pairs": [
+   [
+    "The village lies in a green low land between hills.",
+    "The village lies in a green peak."
+   ],
+   [
+    "A river runs through the low land between hills.",
+    "A river runs through the peak."
+   ],
+   [
+    "Fog filled the low land between hills.",
+    "Fog filled the cliff."
+   ]
+  ]
+ },
+ {
+  "word": "coal",
+  "sentences": [
+   "The old train burned coal.",
+   "They dug for coal in the mine.",
+   "The fire was made of coal."
+  ],
+  "plainMeaning": "a hard black rock that people burn for heat",
+  "everyday": "black rock that people burn for heat",
+  "everydays": [
+   "black rock that people burn for heat",
+   "black rock that people burn for heat",
+   "black rock that people burn for heat"
+  ],
+  "hebrew": "פחם",
+  "decoys": [
+   "sand",
+   "clay"
+  ],
+  "pairs": [
+   [
+    "The old train burned black rock that people burn for heat.",
+    "The old train burned sand."
+   ],
+   [
+    "They dug for black rock that people burn for heat in the mine.",
+    "They dug for sand in the mine."
+   ],
+   [
+    "The fire was made of black rock that people burn for heat.",
+    "The fire was made of clay."
+   ]
+  ]
+ }
+]

@@ -2604,28 +2604,82 @@
     "hebrew": "להוציא / לשלול"
   },
   {
-    "lemma": "string",
-    "level": 4,
-    "chillSentence": "I used a piece of string to wrap the gift.",
-    "sharpSentence": "A character string is a fundamental data type used in computer programming.",
-    "l2Rephrase": "thin piece of cord or rope",
-    "synonymDistractors": [
-      "heavy metal",
-      "solid block"
+    "word": "string",
+    "difficulty": 4,
+    "sentences": [
+      "He tied the box with a string.",
+      "The kite hangs on a long string.",
+      "She cut the string with scissors."
     ],
-    "l1Hebrew": "חוט"
+    "plainMeaning": "a thin rope used for tying things",
+    "everyday": "thin rope for tying things",
+    "everydays": [
+      "thin rope for tying things",
+      "thin rope",
+      "thin rope"
+    ],
+    "trueMeaningPair": {
+      "correct": "He tied the box with a thin rope for tying things.",
+      "flippedLogic": "He tied the box with a chain."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He tied the box with a thin rope for tying things.",
+        "flippedLogic": "He tied the box with a chain."
+      },
+      {
+        "correct": "The kite hangs on a long thin rope.",
+        "flippedLogic": "The kite hangs on a long chain."
+      },
+      {
+        "correct": "She cut the thin rope with scissors.",
+        "flippedLogic": "She cut the chain with scissors."
+      }
+    ],
+    "decoys": [
+      "chain",
+      "wire"
+    ],
+    "hebrew": "חוט"
   },
   {
-    "lemma": "cloud",
-    "level": 4,
-    "chillSentence": "A dark cloud appeared in the sky before the storm.",
-    "sharpSentence": "Cloud computing allows users to store massive amounts of data on remote servers.",
-    "l2Rephrase": "vapor mass in sky or remote network",
-    "synonymDistractors": [
-      "clear sky",
-      "underground cave"
+    "word": "cloud",
+    "difficulty": 4,
+    "sentences": [
+      "The sun went behind a cloud.",
+      "There is not a cloud in the sky.",
+      "The plane flew above the cloud."
     ],
-    "l1Hebrew": "ענן"
+    "plainMeaning": "a white or gray mass of water drops in the sky",
+    "everyday": "white or gray mass in the sky",
+    "everydays": [
+      "white or gray mass in the sky",
+      "white or gray mass",
+      "white or gray mass in the sky"
+    ],
+    "trueMeaningPair": {
+      "correct": "The sun went behind a white or gray mass in the sky.",
+      "flippedLogic": "The sun went behind a rock."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The sun went behind a white or gray mass in the sky.",
+        "flippedLogic": "The sun went behind a rock."
+      },
+      {
+        "correct": "There is not a white or gray mass in the sky.",
+        "flippedLogic": "There is not a rock in the sky."
+      },
+      {
+        "correct": "The plane flew above the white or gray mass in the sky.",
+        "flippedLogic": "The plane flew above the wave."
+      }
+    ],
+    "decoys": [
+      "rock",
+      "wave"
+    ],
+    "hebrew": "ענן"
   },
   {
     "word": "persuade",
@@ -2701,16 +2755,43 @@
     "hebrew": "לעורר השראה"
   },
   {
-    "lemma": "grand",
-    "level": 4,
-    "chillSentence": "They threw a grand party to celebrate their anniversary.",
-    "sharpSentence": "The grand design of the architecture emphasizes symmetry and classical proportions.",
-    "l2Rephrase": "magnificent and large in scale",
-    "synonymDistractors": [
-      "small and cheap",
-      "hidden and quiet"
+    "word": "grand",
+    "difficulty": 4,
+    "sentences": [
+      "The hotel was grand.",
+      "The palace looks grand.",
+      "The hall was grand and full of light."
     ],
-    "l1Hebrew": "מפואר"
+    "plainMeaning": "very large and impressive",
+    "everyday": "very large and impressive",
+    "everydays": [
+      "very large and impressive",
+      "very large and impressive",
+      "magnificent"
+    ],
+    "trueMeaningPair": {
+      "correct": "The hotel was very large and impressive.",
+      "flippedLogic": "The hotel was tiny."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The hotel was very large and impressive.",
+        "flippedLogic": "The hotel was tiny."
+      },
+      {
+        "correct": "The palace looks very large and impressive.",
+        "flippedLogic": "The palace looks plain."
+      },
+      {
+        "correct": "The hall was magnificent and full of light.",
+        "flippedLogic": "The hall was plain and full of light."
+      }
+    ],
+    "decoys": [
+      "tiny",
+      "plain"
+    ],
+    "hebrew": "מפואר"
   },
   {
     "lemma": "hence",
@@ -4136,16 +4217,43 @@
     "l1Hebrew": "טריטוריה"
   },
   {
-    "lemma": "stream",
-    "level": 4,
-    "chillSentence": "We sat by the small stream and ate our lunch.",
-    "sharpSentence": "A continuous stream of data flows from the satellite to the ground station.",
-    "l2Rephrase": "a small river or continuous flow",
-    "synonymDistractors": [
-      "frozen lake",
-      "heavy storm"
+    "word": "stream",
+    "difficulty": 4,
+    "sentences": [
+      "We crossed the stream on stones.",
+      "A stream runs through the village.",
+      "The children played by the stream."
     ],
-    "l1Hebrew": "נחל / זרם"
+    "plainMeaning": "a small, narrow river",
+    "everyday": "small narrow river",
+    "everydays": [
+      "small narrow river",
+      "small narrow river",
+      "small narrow river"
+    ],
+    "trueMeaningPair": {
+      "correct": "We crossed the small narrow river on stones.",
+      "flippedLogic": "We crossed the lake on stones."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We crossed the small narrow river on stones.",
+        "flippedLogic": "We crossed the lake on stones."
+      },
+      {
+        "correct": "A small narrow river runs through the village.",
+        "flippedLogic": "A lake runs through the village."
+      },
+      {
+        "correct": "The children played by the small narrow river.",
+        "flippedLogic": "The children played by the ocean."
+      }
+    ],
+    "decoys": [
+      "lake",
+      "ocean"
+    ],
+    "hebrew": "נחל"
   },
   {
     "word": "rarely",
@@ -6075,16 +6183,43 @@
     "hebrew": "להתגבר על"
   },
   {
-    "lemma": "web",
-    "level": 4,
-    "chillSentence": "A small spider spun a sticky web in the corner of the room.",
-    "sharpSentence": "Tim Berners-Lee invented the World Wide Web to facilitate global sharing of academic research.",
-    "l2Rephrase": "network of interconnected things",
-    "synonymDistractors": [
-      "solid wall",
-      "metal cage"
+    "word": "web",
+    "difficulty": 4,
+    "sentences": [
+      "A spider sat in the middle of its web.",
+      "The fly got caught in the web.",
+      "There is a web in the corner."
     ],
-    "l1Hebrew": "רשת"
+    "plainMeaning": "a thin net of threads that a spider makes",
+    "everyday": "net that a spider makes",
+    "everydays": [
+      "net that a spider makes",
+      "net that a spider makes",
+      "net that a spider makes"
+    ],
+    "trueMeaningPair": {
+      "correct": "A spider sat in the middle of its net that a spider makes.",
+      "flippedLogic": "A spider sat in the middle of its nest."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A spider sat in the middle of its net that a spider makes.",
+        "flippedLogic": "A spider sat in the middle of its nest."
+      },
+      {
+        "correct": "The fly got caught in the net that a spider makes.",
+        "flippedLogic": "The fly got caught in the cage."
+      },
+      {
+        "correct": "There is a net that a spider makes in the corner.",
+        "flippedLogic": "There is a nest in the corner."
+      }
+    ],
+    "decoys": [
+      "nest",
+      "cage"
+    ],
+    "hebrew": "קורים"
   },
   {
     "lemma": "depth",
@@ -6123,16 +6258,43 @@
     "l1Hebrew": "יומן רישום / בול עץ"
   },
   {
-    "lemma": "giant",
-    "level": 4,
-    "chillSentence": "A giant oak tree provided wonderful shade in the park.",
-    "sharpSentence": "Jupiter is classified as a gas giant planet within our solar system.",
-    "l2Rephrase": "Extremely large person or thing.",
-    "synonymDistractors": [
-      "tiny insect",
-      "average object"
+    "word": "giant",
+    "difficulty": 4,
+    "sentences": [
+      "In the story, a giant lived on the hill.",
+      "The giant stepped over the house.",
+      "The boy was afraid of the giant."
     ],
-    "l1Hebrew": "ענק"
+    "plainMeaning": "a creature in stories that is much bigger than a person",
+    "everyday": "person or creature that is much bigger than normal",
+    "everydays": [
+      "creature much bigger than a person",
+      "creature much bigger than a person",
+      "creature much bigger than a person"
+    ],
+    "trueMeaningPair": {
+      "correct": "In the story, a creature much bigger than a person lived on the hill.",
+      "flippedLogic": "In the story, a dwarf lived on the hill."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "In the story, a creature much bigger than a person lived on the hill.",
+        "flippedLogic": "In the story, a dwarf lived on the hill."
+      },
+      {
+        "correct": "The creature much bigger than a person stepped over the house.",
+        "flippedLogic": "The dwarf stepped over the house."
+      },
+      {
+        "correct": "The boy was afraid of the creature much bigger than a person.",
+        "flippedLogic": "The boy was afraid of the dwarf."
+      }
+    ],
+    "decoys": [
+      "dwarf",
+      "child"
+    ],
+    "hebrew": "ענק"
   },
   {
     "lemma": "god",
@@ -6389,17 +6551,43 @@
     "l1Hebrew": "ורוד"
   },
   {
-    "lemma": "shadow",
-    "level": 4,
-    "levelInteger": 4,
-    "chillSentence": "The tall tree cast a long shadow across the grass.",
-    "sharpSentence": "Astronomers studied the lunar shadow during the rare solar eclipse event.",
-    "l2Rephrase": "dark shape cast by light",
-    "synonymDistractors": [
-      "bright flash",
-      "direct sunlight"
+    "word": "shadow",
+    "difficulty": 4,
+    "sentences": [
+      "The tree made a long shadow.",
+      "I saw my shadow on the wall.",
+      "A shadow moved across the floor."
     ],
-    "l1Hebrew": "צל"
+    "plainMeaning": "the dark shape on a surface where light is blocked",
+    "everyday": "dark shape made when light is blocked",
+    "everydays": [
+      "dark shape made when light is blocked",
+      "dark shape made when light is blocked",
+      "dark shape made when light is blocked"
+    ],
+    "trueMeaningPair": {
+      "correct": "The tree made a long dark shape made when light is blocked.",
+      "flippedLogic": "The tree made a long mirror."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The tree made a long dark shape made when light is blocked.",
+        "flippedLogic": "The tree made a long mirror."
+      },
+      {
+        "correct": "I saw my dark shape made when light is blocked on the wall.",
+        "flippedLogic": "I saw my mirror on the wall."
+      },
+      {
+        "correct": "A dark shape made when light is blocked moved across the floor.",
+        "flippedLogic": "A mirror moved across the floor."
+      }
+    ],
+    "decoys": [
+      "mirror",
+      "reflection"
+    ],
+    "hebrew": "צל"
   },
   {
     "lemma": "strip",
@@ -6887,16 +7075,43 @@
     "l1Hebrew": "אֲתַר נוֹפֶשׁ"
   },
   {
-    "lemma": "iron",
-    "level": 4,
-    "chillSentence": "He used a hot iron to remove wrinkles from his shirt.",
-    "sharpSentence": "Meteoritic iron fragments recovered from the site revealed unique crystalline mineral structures.",
-    "l2Rephrase": "a heavy metal or tool for clothes",
-    "synonymDistractors": [
-      "soft plastic",
-      "light paper"
+    "word": "iron",
+    "difficulty": 4,
+    "sentences": [
+      "The gate is made of iron.",
+      "Blood contains iron.",
+      "The bridge was built with iron."
     ],
-    "l1Hebrew": "בַּרְזֶל / מְגַהֵץ"
+    "plainMeaning": "a hard, heavy, gray metal",
+    "everyday": "hard gray metal",
+    "everydays": [
+      "hard gray metal",
+      "hard gray metal",
+      "hard gray metal"
+    ],
+    "trueMeaningPair": {
+      "correct": "The gate is made of hard gray metal.",
+      "flippedLogic": "The gate is made of wood."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The gate is made of hard gray metal.",
+        "flippedLogic": "The gate is made of wood."
+      },
+      {
+        "correct": "Blood contains hard gray metal.",
+        "flippedLogic": "Blood contains wood."
+      },
+      {
+        "correct": "The bridge was built with hard gray metal.",
+        "flippedLogic": "The bridge was built with glass."
+      }
+    ],
+    "decoys": [
+      "wood",
+      "glass"
+    ],
+    "hebrew": "ברזל"
   },
   {
     "lemma": "broadcast",
@@ -8326,16 +8541,43 @@
     "l1Hebrew": "סיכום"
   },
   {
-    "lemma": "rough",
-    "level": 4,
-    "chillSentence": "The hiking trail became very rough after the heavy rainstorm.",
-    "sharpSentence": "The initial prototype had a rough surface finish that increased aerodynamic drag significantly.",
-    "l2Rephrase": "Having an uneven or irregular surface.",
-    "synonymDistractors": [
-      "Completely smooth",
-      "Very bright"
+    "word": "rough",
+    "difficulty": 4,
+    "sentences": [
+      "The road was very rough.",
+      "His hands felt rough.",
+      "The surface of the wall is rough."
     ],
-    "l1Hebrew": "מחוספס / קשה"
+    "plainMeaning": "not smooth; having a bumpy surface",
+    "everyday": "not smooth",
+    "everydays": [
+      "uneven",
+      "dry and bumpy",
+      "uneven"
+    ],
+    "trueMeaningPair": {
+      "correct": "The road was very uneven.",
+      "flippedLogic": "The road was very smooth."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The road was very uneven.",
+        "flippedLogic": "The road was very smooth."
+      },
+      {
+        "correct": "His hands felt dry and bumpy.",
+        "flippedLogic": "His hands felt soft."
+      },
+      {
+        "correct": "The surface of the wall is uneven.",
+        "flippedLogic": "The surface of the wall is smooth."
+      }
+    ],
+    "decoys": [
+      "smooth",
+      "soft"
+    ],
+    "hebrew": "מחוספס"
   },
   {
     "word": "pen",
@@ -9862,16 +10104,43 @@
     "hebrew": "כובע מצחיה"
   },
   {
-    "lemma": "prompt",
-    "level": 4,
-    "chillSentence": "Please give me a prompt reply to my message.",
-    "sharpSentence": "The unexpected system error will prompt an automatic diagnostic routine across all connected server nodes.",
-    "l2Rephrase": "done quickly or causing action",
-    "synonymDistractors": [
-      "slow and late",
-      "silent and hidden"
+    "word": "prompt",
+    "difficulty": 4,
+    "sentences": [
+      "Her answer was prompt.",
+      "The service was prompt.",
+      "Their reply was very prompt."
     ],
-    "l1Hebrew": "מַהִיר / עוֹרֵר"
+    "plainMeaning": "done quickly and without delay",
+    "everyday": "quick and on time",
+    "everydays": [
+      "quick and on time",
+      "quick and on time",
+      "quick and on time"
+    ],
+    "trueMeaningPair": {
+      "correct": "Her answer was quick and on time.",
+      "flippedLogic": "Her answer was slow."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Her answer was quick and on time.",
+        "flippedLogic": "Her answer was slow."
+      },
+      {
+        "correct": "The service was quick and on time.",
+        "flippedLogic": "The service was slow."
+      },
+      {
+        "correct": "Their reply was very quick and on time.",
+        "flippedLogic": "Their reply was very late."
+      }
+    ],
+    "decoys": [
+      "slow",
+      "late"
+    ],
+    "hebrew": "מיידי"
   },
   {
     "lemma": "charm",
@@ -10030,17 +10299,43 @@
     "l1Hebrew": "הַעֲדָפָה"
   },
   {
-    "lemma": "comprehensive",
-    "level": 4,
-    "style": "neutral",
-    "chillSentence": "The travel guide provides a comprehensive list of local restaurants.",
-    "sharpSentence": "Researchers conducted a comprehensive review of clinical trials addressing cardiovascular health.",
-    "l2Rephrase": "including all or nearly all elements",
-    "synonymDistractors": [
-      "brief summary",
-      "partial overview"
+    "word": "comprehensive",
+    "difficulty": 4,
+    "sentences": [
+      "The report was comprehensive.",
+      "Her knowledge of history is comprehensive.",
+      "The guide is very comprehensive."
     ],
-    "l1Hebrew": "מְקֻפֶּה"
+    "plainMeaning": "including all or almost all the parts",
+    "everyday": "including everything",
+    "everydays": [
+      "complete",
+      "complete",
+      "complete"
+    ],
+    "trueMeaningPair": {
+      "correct": "The report was complete.",
+      "flippedLogic": "The report was partial."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The report was complete.",
+        "flippedLogic": "The report was partial."
+      },
+      {
+        "correct": "Her knowledge of history is complete.",
+        "flippedLogic": "Her knowledge of history is partial."
+      },
+      {
+        "correct": "The guide is very complete.",
+        "flippedLogic": "The guide is very brief."
+      }
+    ],
+    "decoys": [
+      "partial",
+      "brief"
+    ],
+    "hebrew": "מקיף"
   },
   {
     "lemma": "incentive",
@@ -10745,16 +11040,43 @@
     "l1Hebrew": "רשות"
   },
   {
-    "lemma": "valley",
-    "level": 4,
-    "chillSentence": "A green valley sits quietly between the tall mountains.",
-    "sharpSentence": "Geological surveys indicate this deep valley was formed by ancient glacial erosion.",
-    "l2Rephrase": "low land between hills or mountains",
-    "synonymDistractors": [
-      "a high peak",
-      "an open ocean"
+    "word": "valley",
+    "difficulty": 4,
+    "sentences": [
+      "The village lies in a green valley.",
+      "A river runs through the valley.",
+      "Fog filled the valley."
     ],
-    "l1Hebrew": "עמק"
+    "plainMeaning": "low land between hills or mountains",
+    "everyday": "low land between hills or mountains",
+    "everydays": [
+      "low land between hills",
+      "low land between hills",
+      "low land between hills"
+    ],
+    "trueMeaningPair": {
+      "correct": "The village lies in a green low land between hills.",
+      "flippedLogic": "The village lies in a green peak."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The village lies in a green low land between hills.",
+        "flippedLogic": "The village lies in a green peak."
+      },
+      {
+        "correct": "A river runs through the low land between hills.",
+        "flippedLogic": "A river runs through the peak."
+      },
+      {
+        "correct": "Fog filled the low land between hills.",
+        "flippedLogic": "Fog filled the cliff."
+      }
+    ],
+    "decoys": [
+      "peak",
+      "cliff"
+    ],
+    "hebrew": "עמק"
   },
   {
     "word": "float",
@@ -11109,16 +11431,43 @@
     "l1Hebrew": "יומן"
   },
   {
-    "lemma": "coal",
-    "level": 4,
-    "chillSentence": "They burned black coal to keep the cabin warm all night.",
-    "sharpSentence": "Fossil fuels like coal contribute significantly to global carbon dioxide emissions.",
-    "l2Rephrase": "a dark rock burned for fuel",
-    "synonymDistractors": [
-      "volcanic ash",
-      "crude oil"
+    "word": "coal",
+    "difficulty": 4,
+    "sentences": [
+      "The old train burned coal.",
+      "They dug for coal in the mine.",
+      "The fire was made of coal."
     ],
-    "l1Hebrew": "פחם"
+    "plainMeaning": "a hard black rock that people burn for heat",
+    "everyday": "black rock that people burn for heat",
+    "everydays": [
+      "black rock that people burn for heat",
+      "black rock that people burn for heat",
+      "black rock that people burn for heat"
+    ],
+    "trueMeaningPair": {
+      "correct": "The old train burned black rock that people burn for heat.",
+      "flippedLogic": "The old train burned sand."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The old train burned black rock that people burn for heat.",
+        "flippedLogic": "The old train burned sand."
+      },
+      {
+        "correct": "They dug for black rock that people burn for heat in the mine.",
+        "flippedLogic": "They dug for sand in the mine."
+      },
+      {
+        "correct": "The fire was made of black rock that people burn for heat.",
+        "flippedLogic": "The fire was made of clay."
+      }
+    ],
+    "decoys": [
+      "sand",
+      "clay"
+    ],
+    "hebrew": "פחם"
   },
   {
     "lemma": "measurement",
@@ -11796,16 +12145,43 @@
     "l1Hebrew": "גנטי"
   },
   {
-    "lemma": "aggressive",
-    "level": 4,
-    "chillSentence": "The stray dog became very aggressive when I approached him.",
-    "sharpSentence": "The company launched an aggressive marketing strategy to capture a larger market share.",
-    "l2Rephrase": "ready to attack or extremely assertive",
-    "synonymDistractors": [
-      "calm and passive",
-      "shy and hesitant"
+    "word": "aggressive",
+    "difficulty": 4,
+    "sentences": [
+      "The dog looked aggressive.",
+      "He became aggressive when he lost.",
+      "The player was too aggressive."
     ],
-    "l1Hebrew": "אגרסיבי"
+    "plainMeaning": "ready to attack or argue with others",
+    "everyday": "ready to attack others",
+    "everydays": [
+      "ready to attack",
+      "ready to attack",
+      "ready to attack"
+    ],
+    "trueMeaningPair": {
+      "correct": "The dog looked ready to attack.",
+      "flippedLogic": "The dog looked friendly."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The dog looked ready to attack.",
+        "flippedLogic": "The dog looked friendly."
+      },
+      {
+        "correct": "He became ready to attack when he lost.",
+        "flippedLogic": "He became calm when he lost."
+      },
+      {
+        "correct": "The player was too ready to attack.",
+        "flippedLogic": "The player was too friendly."
+      }
+    ],
+    "decoys": [
+      "friendly",
+      "calm"
+    ],
+    "hebrew": "תוקפני"
   },
   {
     "lemma": "chest",
