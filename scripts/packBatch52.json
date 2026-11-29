@@ -1,0 +1,410 @@
+[
+ {
+  "word": "fabric",
+  "sentences": [
+   "She chose a soft fabric for the dress.",
+   "The fabric feels smooth.",
+   "We bought the fabric at the market."
+  ],
+  "plainMeaning": "cloth made by weaving or knitting thread",
+  "everyday": "cloth used for making clothes",
+  "everydays": [
+   "cloth used for making clothes",
+   "cloth used for making clothes",
+   "cloth used for making clothes"
+  ],
+  "hebrew": "בד",
+  "decoys": [
+   "metal",
+   "paper"
+  ],
+  "pairs": [
+   [
+    "She chose a soft cloth used for making clothes for the dress.",
+    "She chose a soft metal for the dress."
+   ],
+   [
+    "The cloth used for making clothes feels smooth.",
+    "The paper feels smooth."
+   ],
+   [
+    "We bought the cloth used for making clothes at the market.",
+    "We bought the metal at the market."
+   ]
+  ]
+ },
+ {
+  "word": "fossil",
+  "sentences": [
+   "The boy found the fossil on the beach.",
+   "Everyone admired the fossil.",
+   "Scientists studied the fossil."
+  ],
+  "plainMeaning": "the remains of an ancient animal or plant found in rock",
+  "everyday": "remains of an ancient animal or plant in stone",
+  "everydays": [
+   "remains of an ancient animal in stone",
+   "remains of an ancient animal in stone",
+   "remains of an ancient animal in stone"
+  ],
+  "hebrew": "מאובן",
+  "decoys": [
+   "feather",
+   "seed"
+  ],
+  "pairs": [
+   [
+    "The boy found the remains of an ancient animal in stone on the beach.",
+    "The boy found the feather on the beach."
+   ],
+   [
+    "Everyone admired the remains of an ancient animal in stone.",
+    "Everyone admired the seed."
+   ],
+   [
+    "Scientists studied the remains of an ancient animal in stone.",
+    "Scientists studied the seed."
+   ]
+  ]
+ },
+ {
+  "word": "fungus",
+  "sentences": [
+   "The bread was covered with fungus.",
+   "A fungus grew on the wall.",
+   "This fungus can make you sick."
+  ],
+  "plainMeaning": "a living thing like a mushroom that grows on damp things",
+  "everyday": "plant-like living thing such as a mushroom",
+  "everydays": [
+   "mold",
+   "plant-like living thing such as a mushroom",
+   "plant-like living thing such as a mushroom"
+  ],
+  "hebrew": "פטרייה",
+  "decoys": [
+   "flower",
+   "tree"
+  ],
+  "pairs": [
+   [
+    "The bread was covered with mold.",
+    "The bread was covered with flower."
+   ],
+   [
+    "A plant-like living thing such as a mushroom grew on the wall.",
+    "A flower grew on the wall."
+   ],
+   [
+    "This plant-like living thing such as a mushroom can make you sick.",
+    "This tree can make you sick."
+   ]
+  ]
+ },
+ {
+  "word": "ghost",
+  "sentences": [
+   "The children were afraid of the ghost.",
+   "They say a ghost lives in the old house.",
+   "She saw the ghost at midnight."
+  ],
+  "plainMeaning": "the spirit of a dead person that some people think they see",
+  "everyday": "spirit of a dead person",
+  "everydays": [
+   "spirit of a dead person",
+   "spirit of a dead person",
+   "spirit of a dead person"
+  ],
+  "hebrew": "רוח רפאים",
+  "decoys": [
+   "doctor",
+   "neighbor"
+  ],
+  "pairs": [
+   [
+    "The children were afraid of the spirit of a dead person.",
+    "The children were afraid of the doctor."
+   ],
+   [
+    "They say a spirit of a dead person lives in the old house.",
+    "They say a doctor lives in the old house."
+   ],
+   [
+    "She saw the spirit of a dead person at midnight.",
+    "She saw the neighbor at midnight."
+   ]
+  ]
+ },
+ {
+  "word": "graph",
+  "sentences": [
+   "The teacher drew a graph on the board.",
+   "The graph shows that sales are rising.",
+   "Look at the graph on page ten."
+  ],
+  "plainMeaning": "a drawing that shows how numbers change, using lines or bars",
+  "everyday": "drawing that shows numbers with lines or bars",
+  "everydays": [
+   "chart of numbers",
+   "chart of numbers",
+   "chart of numbers"
+  ],
+  "hebrew": "גרף",
+  "decoys": [
+   "poem",
+   "letter"
+  ],
+  "pairs": [
+   [
+    "The teacher drew a chart of numbers on the board.",
+    "The teacher drew a poem on the board."
+   ],
+   [
+    "The chart of numbers shows that sales are rising.",
+    "The poem shows that sales are rising."
+   ],
+   [
+    "Look at the chart of numbers on page ten.",
+    "Look at the letter on page ten."
+   ]
+  ]
+ },
+ {
+  "word": "habitat",
+  "sentences": [
+   "The forest is the bird's habitat.",
+   "Pollution destroys the habitat of fish.",
+   "The panda's habitat is shrinking."
+  ],
+  "plainMeaning": "the natural place where an animal or plant lives",
+  "everyday": "natural home of an animal or plant",
+  "everydays": [
+   "natural home",
+   "natural home",
+   "natural home"
+  ],
+  "hebrew": "בית גידול",
+  "decoys": [
+   "zoo",
+   "cage"
+  ],
+  "pairs": [
+   [
+    "The forest is the bird's natural home.",
+    "The forest is the bird's zoo."
+   ],
+   [
+    "Pollution destroys the natural home of fish.",
+    "Pollution destroys the cage of fish."
+   ],
+   [
+    "The panda's natural home is shrinking.",
+    "The panda's cage is shrinking."
+   ]
+  ]
+ },
+ {
+  "word": "hawk",
+  "sentences": [
+   "The hawk flew over the field.",
+   "A hawk caught the mouse.",
+   "We watched the hawk circle above us."
+  ],
+  "plainMeaning": "a large bird that hunts small animals",
+  "everyday": "large bird that hunts small animals",
+  "everydays": [
+   "large bird that hunts small animals",
+   "large bird that hunts small animals",
+   "large bird that hunts small animals"
+  ],
+  "hebrew": "נץ",
+  "decoys": [
+   "duck",
+   "parrot"
+  ],
+  "pairs": [
+   [
+    "The large bird that hunts small animals flew over the field.",
+    "The duck flew over the field."
+   ],
+   [
+    "A large bird that hunts small animals caught the mouse.",
+    "A duck caught the mouse."
+   ],
+   [
+    "We watched the large bird that hunts small animals circle above us.",
+    "We watched the parrot circle above us."
+   ]
+  ]
+ },
+ {
+  "word": "hedge",
+  "sentences": [
+   "He cut the hedge on Saturday.",
+   "The cat hid behind the hedge.",
+   "A tall hedge surrounds the garden."
+  ],
+  "plainMeaning": "a line of bushes that grow close together as a fence",
+  "everyday": "line of bushes growing as a fence",
+  "everydays": [
+   "line of bushes growing as a fence",
+   "line of bushes growing as a fence",
+   "line of bushes growing as a fence"
+  ],
+  "hebrew": "גדר חיה",
+  "decoys": [
+   "wall",
+   "gate"
+  ],
+  "pairs": [
+   [
+    "He cut the line of bushes growing as a fence on Saturday.",
+    "He cut the wall on Saturday."
+   ],
+   [
+    "The cat hid behind the line of bushes growing as a fence.",
+    "The cat hid behind the wall."
+   ],
+   [
+    "A tall line of bushes growing as a fence surrounds the garden.",
+    "A tall wall surrounds the garden."
+   ]
+  ]
+ },
+ {
+  "word": "horizon",
+  "sentences": [
+   "The sun sank below the horizon.",
+   "A ship appeared on the horizon.",
+   "We looked toward the horizon."
+  ],
+  "plainMeaning": "the line in the distance where the sky seems to meet the earth or sea",
+  "everyday": "line where the sky seems to meet the land or sea",
+  "everydays": [
+   "line where the sky meets the sea",
+   "line where the sky meets the sea",
+   "line where the sky meets the sea"
+  ],
+  "hebrew": "אופק",
+  "decoys": [
+   "peak",
+   "shore"
+  ],
+  "pairs": [
+   [
+    "The sun sank below the line where the sky meets the sea.",
+    "The sun sank below the peak."
+   ],
+   [
+    "A ship appeared on the line where the sky meets the sea.",
+    "A ship appeared on the shore."
+   ],
+   [
+    "We looked toward the line where the sky meets the sea.",
+    "We looked toward the peak."
+   ]
+  ]
+ },
+ {
+  "word": "insect",
+  "sentences": [
+   "The insect landed on my arm.",
+   "The insect has two wings.",
+   "She is afraid of every insect."
+  ],
+  "plainMeaning": "a small animal with six legs and often wings",
+  "everyday": "small animal with six legs",
+  "everydays": [
+   "small animal with six legs",
+   "small animal with six legs",
+   "small animal with six legs"
+  ],
+  "hebrew": "חרק",
+  "decoys": [
+   "bird",
+   "fish"
+  ],
+  "pairs": [
+   [
+    "The small animal with six legs landed on my arm.",
+    "The bird landed on my arm."
+   ],
+   [
+    "The small animal with six legs has two wings.",
+    "The fish has two wings."
+   ],
+   [
+    "She is afraid of every small animal with six legs.",
+    "She is afraid of every bird."
+   ]
+  ]
+ },
+ {
+  "word": "injection",
+  "sentences": [
+   "The nurse gave him the injection.",
+   "The injection did not hurt.",
+   "She is afraid of the injection."
+  ],
+  "plainMeaning": "a way of putting medicine into the body with a needle",
+  "everyday": "medicine put into your body with a needle",
+  "everydays": [
+   "medicine put into the body with a needle",
+   "medicine put into the body with a needle",
+   "medicine put into the body with a needle"
+  ],
+  "hebrew": "זריקה",
+  "decoys": [
+   "pill",
+   "bandage"
+  ],
+  "pairs": [
+   [
+    "The nurse gave him the medicine put into the body with a needle.",
+    "The nurse gave him the pill."
+   ],
+   [
+    "The medicine put into the body with a needle did not hurt.",
+    "The pill did not hurt."
+   ],
+   [
+    "She is afraid of the medicine put into the body with a needle.",
+    "She is afraid of the pill."
+   ]
+  ]
+ },
+ {
+  "word": "homework",
+  "sentences": [
+   "I finished my homework before dinner.",
+   "The teacher gave us a lot of homework.",
+   "He forgot to do his homework."
+  ],
+  "plainMeaning": "schoolwork that a student does at home",
+  "everyday": "schoolwork",
+  "everydays": [
+   "schoolwork",
+   "schoolwork",
+   "schoolwork"
+  ],
+  "hebrew": "שיעורי בית",
+  "decoys": [
+   "vacation",
+   "classwork"
+  ],
+  "pairs": [
+   [
+    "I finished my schoolwork before dinner.",
+    "I finished my vacation before dinner."
+   ],
+   [
+    "The teacher gave us a lot of schoolwork.",
+    "The teacher gave us a lot of vacation."
+   ],
+   [
+    "He forgot to do his schoolwork.",
+    "He forgot to do his vacation."
+   ]
+  ]
+ }
+]

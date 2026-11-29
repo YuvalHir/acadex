@@ -421,16 +421,43 @@
     "l1Hebrew": "אקספוננציאלי"
   },
   {
-    "lemma": "fabric",
-    "level": 7,
-    "chillSentence": "She bought soft blue fabric to make a new dress.",
-    "sharpSentence": "The social fabric of the city changed rapidly during the massive industrial revolution.",
-    "l2Rephrase": "cloth material or underlying structure",
-    "synonymDistractors": [
-      "metal tool",
-      "plastic container"
+    "word": "fabric",
+    "difficulty": 7,
+    "sentences": [
+      "She chose a soft fabric for the dress.",
+      "The fabric feels smooth.",
+      "We bought the fabric at the market."
     ],
-    "l1Hebrew": "בד / מَעֲרֶכֶת"
+    "plainMeaning": "cloth made by weaving or knitting thread",
+    "everyday": "cloth used for making clothes",
+    "everydays": [
+      "cloth used for making clothes",
+      "cloth used for making clothes",
+      "cloth used for making clothes"
+    ],
+    "trueMeaningPair": {
+      "correct": "She chose a soft cloth used for making clothes for the dress.",
+      "flippedLogic": "She chose a soft metal for the dress."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She chose a soft cloth used for making clothes for the dress.",
+        "flippedLogic": "She chose a soft metal for the dress."
+      },
+      {
+        "correct": "The cloth used for making clothes feels smooth.",
+        "flippedLogic": "The paper feels smooth."
+      },
+      {
+        "correct": "We bought the cloth used for making clothes at the market.",
+        "flippedLogic": "We bought the metal at the market."
+      }
+    ],
+    "decoys": [
+      "metal",
+      "paper"
+    ],
+    "hebrew": "בד"
   },
   {
     "lemma": "facet",
@@ -815,16 +842,43 @@
     "l1Hebrew": "פורום / במה לדיון"
   },
   {
-    "lemma": "fossil",
-    "level": 7,
-    "chillSentence": "The children found a tiny fossil on the beach.",
-    "sharpSentence": "Paleontologists analyzed the dinosaur fossil to determine its exact geological age.",
-    "l2Rephrase": "Remains of ancient life in rock.",
-    "synonymDistractors": [
-      "Modern plastic",
-      "Fresh bone"
+    "word": "fossil",
+    "difficulty": 7,
+    "sentences": [
+      "The boy found the fossil on the beach.",
+      "Everyone admired the fossil.",
+      "Scientists studied the fossil."
     ],
-    "l1Hebrew": "מאובן"
+    "plainMeaning": "the remains of an ancient animal or plant found in rock",
+    "everyday": "remains of an ancient animal or plant in stone",
+    "everydays": [
+      "remains of an ancient animal in stone",
+      "remains of an ancient animal in stone",
+      "remains of an ancient animal in stone"
+    ],
+    "trueMeaningPair": {
+      "correct": "The boy found the remains of an ancient animal in stone on the beach.",
+      "flippedLogic": "The boy found the feather on the beach."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The boy found the remains of an ancient animal in stone on the beach.",
+        "flippedLogic": "The boy found the feather on the beach."
+      },
+      {
+        "correct": "Everyone admired the remains of an ancient animal in stone.",
+        "flippedLogic": "Everyone admired the seed."
+      },
+      {
+        "correct": "Scientists studied the remains of an ancient animal in stone.",
+        "flippedLogic": "Scientists studied the seed."
+      }
+    ],
+    "decoys": [
+      "feather",
+      "seed"
+    ],
+    "hebrew": "מאובן"
   },
   {
     "lemma": "founds",
@@ -960,16 +1014,43 @@
     "hebrew": "באופן מהותי"
   },
   {
-    "lemma": "fungus",
-    "level": 7,
-    "chillSentence": "A small fungus started growing on the old wooden fence.",
-    "sharpSentence": "Researchers study how certain types of fungus can break down plastic waste efficiently.",
-    "l2Rephrase": "A spore-producing organism like a mushroom or mold",
-    "synonymDistractors": [
-      "poisonous plant",
-      "toxic bacteria"
+    "word": "fungus",
+    "difficulty": 7,
+    "sentences": [
+      "The bread was covered with fungus.",
+      "A fungus grew on the wall.",
+      "This fungus can make you sick."
     ],
-    "l1Hebrew": "פטריה"
+    "plainMeaning": "a living thing like a mushroom that grows on damp things",
+    "everyday": "plant-like living thing such as a mushroom",
+    "everydays": [
+      "mold",
+      "plant-like living thing such as a mushroom",
+      "plant-like living thing such as a mushroom"
+    ],
+    "trueMeaningPair": {
+      "correct": "The bread was covered with mold.",
+      "flippedLogic": "The bread was covered with flower."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The bread was covered with mold.",
+        "flippedLogic": "The bread was covered with flower."
+      },
+      {
+        "correct": "A plant-like living thing such as a mushroom grew on the wall.",
+        "flippedLogic": "A flower grew on the wall."
+      },
+      {
+        "correct": "This plant-like living thing such as a mushroom can make you sick.",
+        "flippedLogic": "This tree can make you sick."
+      }
+    ],
+    "decoys": [
+      "flower",
+      "tree"
+    ],
+    "hebrew": "פטרייה"
   },
   {
     "lemma": "fusion",
@@ -1066,16 +1147,43 @@
     "l1Hebrew": "גנטיקה"
   },
   {
-    "lemma": "ghost",
-    "level": 7,
-    "chillSentence": "The children told scary stories about a friendly ghost living upstairs.",
-    "sharpSentence": "Radio signals sometimes bounce off the atmosphere, creating a ghost image on the screen.",
-    "l2Rephrase": "The spirit of a dead person",
-    "synonymDistractors": [
-      "living shadow",
-      "optical illusion"
+    "word": "ghost",
+    "difficulty": 7,
+    "sentences": [
+      "The children were afraid of the ghost.",
+      "They say a ghost lives in the old house.",
+      "She saw the ghost at midnight."
     ],
-    "l1Hebrew": "רוח רפאים"
+    "plainMeaning": "the spirit of a dead person that some people think they see",
+    "everyday": "spirit of a dead person",
+    "everydays": [
+      "spirit of a dead person",
+      "spirit of a dead person",
+      "spirit of a dead person"
+    ],
+    "trueMeaningPair": {
+      "correct": "The children were afraid of the spirit of a dead person.",
+      "flippedLogic": "The children were afraid of the doctor."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The children were afraid of the spirit of a dead person.",
+        "flippedLogic": "The children were afraid of the doctor."
+      },
+      {
+        "correct": "They say a spirit of a dead person lives in the old house.",
+        "flippedLogic": "They say a doctor lives in the old house."
+      },
+      {
+        "correct": "She saw the spirit of a dead person at midnight.",
+        "flippedLogic": "She saw the neighbor at midnight."
+      }
+    ],
+    "decoys": [
+      "doctor",
+      "neighbor"
+    ],
+    "hebrew": "רוח רפאים"
   },
   {
     "lemma": "globalization",
@@ -1189,16 +1297,43 @@
     "l1Hebrew": "דקדוקי"
   },
   {
-    "lemma": "graph",
-    "level": 7,
-    "chillSentence": "Draw a simple bar graph to show your weekly savings.",
-    "sharpSentence": "The computer scientist implemented a directed graph algorithm to map the network.",
-    "l2Rephrase": "visual chart of data",
-    "synonymDistractors": [
-      "written paragraph",
-      "heavy photograph"
+    "word": "graph",
+    "difficulty": 7,
+    "sentences": [
+      "The teacher drew a graph on the board.",
+      "The graph shows that sales are rising.",
+      "Look at the graph on page ten."
     ],
-    "l1Hebrew": "גרף / תרשים"
+    "plainMeaning": "a drawing that shows how numbers change, using lines or bars",
+    "everyday": "drawing that shows numbers with lines or bars",
+    "everydays": [
+      "chart of numbers",
+      "chart of numbers",
+      "chart of numbers"
+    ],
+    "trueMeaningPair": {
+      "correct": "The teacher drew a chart of numbers on the board.",
+      "flippedLogic": "The teacher drew a poem on the board."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The teacher drew a chart of numbers on the board.",
+        "flippedLogic": "The teacher drew a poem on the board."
+      },
+      {
+        "correct": "The chart of numbers shows that sales are rising.",
+        "flippedLogic": "The poem shows that sales are rising."
+      },
+      {
+        "correct": "Look at the chart of numbers on page ten.",
+        "flippedLogic": "Look at the letter on page ten."
+      }
+    ],
+    "decoys": [
+      "poem",
+      "letter"
+    ],
+    "hebrew": "גרף"
   },
   {
     "word": "grasp",
@@ -1316,17 +1451,43 @@
     "l1Hebrew": "מערכת עיכול / מעי"
   },
   {
-    "lemma": "habitat",
-    "level": 7,
-    "levelInt": 7,
-    "chillSentence": "Deforestation destroys the natural habitat of many local birds.",
-    "sharpSentence": "Rapid urban expansion fragments the fragile habitat required for endangered amphibian species.",
-    "l2Rephrase": "natural home of an organism",
-    "synonymDistractors": [
-      "hidden shelter",
-      "migration route"
+    "word": "habitat",
+    "difficulty": 7,
+    "sentences": [
+      "The forest is the bird's habitat.",
+      "Pollution destroys the habitat of fish.",
+      "The panda's habitat is shrinking."
     ],
-    "l1Hebrew": "בית גידול"
+    "plainMeaning": "the natural place where an animal or plant lives",
+    "everyday": "natural home of an animal or plant",
+    "everydays": [
+      "natural home",
+      "natural home",
+      "natural home"
+    ],
+    "trueMeaningPair": {
+      "correct": "The forest is the bird's natural home.",
+      "flippedLogic": "The forest is the bird's zoo."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The forest is the bird's natural home.",
+        "flippedLogic": "The forest is the bird's zoo."
+      },
+      {
+        "correct": "Pollution destroys the natural home of fish.",
+        "flippedLogic": "Pollution destroys the cage of fish."
+      },
+      {
+        "correct": "The panda's natural home is shrinking.",
+        "flippedLogic": "The panda's cage is shrinking."
+      }
+    ],
+    "decoys": [
+      "zoo",
+      "cage"
+    ],
+    "hebrew": "בית גידול"
   },
   {
     "lemma": "halfway",
@@ -1394,17 +1555,43 @@
     "hebrew": "לקצור"
   },
   {
-    "lemma": "hawk",
-    "level": 7,
-    "levelInt": 7,
-    "chillSentence": "A large hawk soared gracefully above the tall pine trees.",
-    "sharpSentence": "Ornithologists tracked the migratory patterns of the red-tailed hawk using satellite telemetry.",
-    "l2Rephrase": "a predatory bird",
-    "synonymDistractors": [
-      "fast runner",
-      "night owl"
+    "word": "hawk",
+    "difficulty": 7,
+    "sentences": [
+      "The hawk flew over the field.",
+      "A hawk caught the mouse.",
+      "We watched the hawk circle above us."
     ],
-    "l1Hebrew": "בז (עוף דורס)"
+    "plainMeaning": "a large bird that hunts small animals",
+    "everyday": "large bird that hunts small animals",
+    "everydays": [
+      "large bird that hunts small animals",
+      "large bird that hunts small animals",
+      "large bird that hunts small animals"
+    ],
+    "trueMeaningPair": {
+      "correct": "The large bird that hunts small animals flew over the field.",
+      "flippedLogic": "The duck flew over the field."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The large bird that hunts small animals flew over the field.",
+        "flippedLogic": "The duck flew over the field."
+      },
+      {
+        "correct": "A large bird that hunts small animals caught the mouse.",
+        "flippedLogic": "A duck caught the mouse."
+      },
+      {
+        "correct": "We watched the large bird that hunts small animals circle above us.",
+        "flippedLogic": "We watched the parrot circle above us."
+      }
+    ],
+    "decoys": [
+      "duck",
+      "parrot"
+    ],
+    "hebrew": "נץ"
   },
   {
     "lemma": "headquarter",
@@ -1420,17 +1607,43 @@
     "l1Hebrew": "לקבוע מטה ראשי"
   },
   {
-    "lemma": "hedge",
-    "level": 7,
-    "levelInt": 7,
-    "chillSentence": "My father spends every Saturday morning trimming the green garden hedge.",
-    "sharpSentence": "Financial institutions utilize complex derivatives to hedge against potential currency market fluctuations.",
-    "l2Rephrase": "a row of bushes or protective limit",
-    "synonymDistractors": [
-      "wooden fence",
-      "open meadow"
+    "word": "hedge",
+    "difficulty": 7,
+    "sentences": [
+      "He cut the hedge on Saturday.",
+      "The cat hid behind the hedge.",
+      "A tall hedge surrounds the garden."
     ],
-    "l1Hebrew": "גדר חי / גידור סיכונים"
+    "plainMeaning": "a line of bushes that grow close together as a fence",
+    "everyday": "line of bushes growing as a fence",
+    "everydays": [
+      "line of bushes growing as a fence",
+      "line of bushes growing as a fence",
+      "line of bushes growing as a fence"
+    ],
+    "trueMeaningPair": {
+      "correct": "He cut the line of bushes growing as a fence on Saturday.",
+      "flippedLogic": "He cut the wall on Saturday."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He cut the line of bushes growing as a fence on Saturday.",
+        "flippedLogic": "He cut the wall on Saturday."
+      },
+      {
+        "correct": "The cat hid behind the line of bushes growing as a fence.",
+        "flippedLogic": "The cat hid behind the wall."
+      },
+      {
+        "correct": "A tall line of bushes growing as a fence surrounds the garden.",
+        "flippedLogic": "A tall wall surrounds the garden."
+      }
+    ],
+    "decoys": [
+      "wall",
+      "gate"
+    ],
+    "hebrew": "גדר חיה"
   },
   {
     "lemma": "helix",
@@ -1534,28 +1747,82 @@
     "hebrew": "היסטורית"
   },
   {
-    "lemma": "homework",
-    "level": 7,
-    "chillSentence": "I always finish my math homework before watching any television shows.",
-    "sharpSentence": "Educational psychologists debate whether excessive homework correlates with improved standardized test performance.",
-    "l2Rephrase": "School assignments done at home",
-    "synonymDistractors": [
-      "Classroom lecture",
-      "Exam revision"
+    "word": "homework",
+    "difficulty": 7,
+    "sentences": [
+      "I finished my homework before dinner.",
+      "The teacher gave us a lot of homework.",
+      "He forgot to do his homework."
     ],
-    "l1Hebrew": "שיעורי בית"
+    "plainMeaning": "schoolwork that a student does at home",
+    "everyday": "schoolwork",
+    "everydays": [
+      "schoolwork",
+      "schoolwork",
+      "schoolwork"
+    ],
+    "trueMeaningPair": {
+      "correct": "I finished my schoolwork before dinner.",
+      "flippedLogic": "I finished my vacation before dinner."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I finished my schoolwork before dinner.",
+        "flippedLogic": "I finished my vacation before dinner."
+      },
+      {
+        "correct": "The teacher gave us a lot of schoolwork.",
+        "flippedLogic": "The teacher gave us a lot of vacation."
+      },
+      {
+        "correct": "He forgot to do his schoolwork.",
+        "flippedLogic": "He forgot to do his vacation."
+      }
+    ],
+    "decoys": [
+      "vacation",
+      "classwork"
+    ],
+    "hebrew": "שיעורי בית"
   },
   {
-    "lemma": "horizon",
-    "level": 7,
-    "chillSentence": "We watched the bright orange sun slowly sink below the horizon.",
-    "sharpSentence": "Astronomers calculated the distance to the visible horizon considering atmospheric refraction and planetary curvature.",
-    "l2Rephrase": "Line where earth meets sky",
-    "synonymDistractors": [
-      "Zenith point",
-      "Atmospheric layer"
+    "word": "horizon",
+    "difficulty": 7,
+    "sentences": [
+      "The sun sank below the horizon.",
+      "A ship appeared on the horizon.",
+      "We looked toward the horizon."
     ],
-    "l1Hebrew": "אופק"
+    "plainMeaning": "the line in the distance where the sky seems to meet the earth or sea",
+    "everyday": "line where the sky seems to meet the land or sea",
+    "everydays": [
+      "line where the sky meets the sea",
+      "line where the sky meets the sea",
+      "line where the sky meets the sea"
+    ],
+    "trueMeaningPair": {
+      "correct": "The sun sank below the line where the sky meets the sea.",
+      "flippedLogic": "The sun sank below the peak."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The sun sank below the line where the sky meets the sea.",
+        "flippedLogic": "The sun sank below the peak."
+      },
+      {
+        "correct": "A ship appeared on the line where the sky meets the sea.",
+        "flippedLogic": "A ship appeared on the shore."
+      },
+      {
+        "correct": "We looked toward the line where the sky meets the sea.",
+        "flippedLogic": "We looked toward the peak."
+      }
+    ],
+    "decoys": [
+      "peak",
+      "shore"
+    ],
+    "hebrew": "אופק"
   },
   {
     "word": "horizontal",
@@ -2470,16 +2737,43 @@
     "hebrew": "להזריק"
   },
   {
-    "lemma": "injection",
-    "level": 7,
-    "chillSentence": "Getting a routine medical injection over with quickly is always a relief.",
-    "sharpSentence": "A high-pressure polymer injection strengthens the structural integrity of the composite material.",
-    "l2Rephrase": "the act of inserting liquid",
-    "synonymDistractors": [
-      "surgical removal",
-      "chemical mixture"
+    "word": "injection",
+    "difficulty": 7,
+    "sentences": [
+      "The nurse gave him the injection.",
+      "The injection did not hurt.",
+      "She is afraid of the injection."
     ],
-    "l1Hebrew": "הזרקה"
+    "plainMeaning": "a way of putting medicine into the body with a needle",
+    "everyday": "medicine put into your body with a needle",
+    "everydays": [
+      "medicine put into the body with a needle",
+      "medicine put into the body with a needle",
+      "medicine put into the body with a needle"
+    ],
+    "trueMeaningPair": {
+      "correct": "The nurse gave him the medicine put into the body with a needle.",
+      "flippedLogic": "The nurse gave him the pill."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The nurse gave him the medicine put into the body with a needle.",
+        "flippedLogic": "The nurse gave him the pill."
+      },
+      {
+        "correct": "The medicine put into the body with a needle did not hurt.",
+        "flippedLogic": "The pill did not hurt."
+      },
+      {
+        "correct": "She is afraid of the medicine put into the body with a needle.",
+        "flippedLogic": "She is afraid of the pill."
+      }
+    ],
+    "decoys": [
+      "pill",
+      "bandage"
+    ],
+    "hebrew": "זריקה"
   },
   {
     "word": "innate",
@@ -2516,16 +2810,43 @@
     "hebrew": "מולד"
   },
   {
-    "lemma": "insect",
-    "level": 7,
-    "chillSentence": "A tiny insect landed gently on my cold soda can.",
-    "sharpSentence": "Entomologists classify any organism with three distinct body segments as an insect.",
-    "l2Rephrase": "small six-legged creature with wings",
-    "synonymDistractors": [
-      "large mammal",
-      "reptilian species"
+    "word": "insect",
+    "difficulty": 7,
+    "sentences": [
+      "The insect landed on my arm.",
+      "The insect has two wings.",
+      "She is afraid of every insect."
     ],
-    "l1Hebrew": "חרק"
+    "plainMeaning": "a small animal with six legs and often wings",
+    "everyday": "small animal with six legs",
+    "everydays": [
+      "small animal with six legs",
+      "small animal with six legs",
+      "small animal with six legs"
+    ],
+    "trueMeaningPair": {
+      "correct": "The small animal with six legs landed on my arm.",
+      "flippedLogic": "The bird landed on my arm."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The small animal with six legs landed on my arm.",
+        "flippedLogic": "The bird landed on my arm."
+      },
+      {
+        "correct": "The small animal with six legs has two wings.",
+        "flippedLogic": "The fish has two wings."
+      },
+      {
+        "correct": "She is afraid of every small animal with six legs.",
+        "flippedLogic": "She is afraid of every bird."
+      }
+    ],
+    "decoys": [
+      "bird",
+      "fish"
+    ],
+    "hebrew": "חרק"
   },
   {
     "word": "insert",
