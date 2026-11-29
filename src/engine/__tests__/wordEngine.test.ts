@@ -9,7 +9,7 @@ import {
   shouldServeDiscovery,
   type DiscoveryFlowState,
 } from '../discovery';
-import { normalizeSentenceText } from '../adaptiveEngine';
+import { convertPackEntries, normalizeSentenceText } from '../adaptiveEngine';
 import { initAcadexCard, scheduleAcadexCard } from '../fsrsService';
 import { parseWordItems } from '../llmClient';
 import {
@@ -65,6 +65,7 @@ describe('Phase 7: curated word bank integrity', () => {
 
 describe('Phase 7: unified session dedup', () => {
   it('serves 30 cards with 0 duplicate words or sentences (retries spaced >= 4 excepted)', () => {
+    let totalRetries = 0;
     for (let run = 0; run < 25; run++) {
       const rand = seeded(run + 1);
       const session = createSession();
@@ -77,7 +78,11 @@ describe('Phase 7: unified session dedup', () => {
         if (item!.game === 'discovery') continue;
         // Simulate a miss on every 4th graded card so retries really occur.
         const miss = i % 4 === 1;
-        advanceRetryQueue(session, item!.card, miss && !item!.isRetry);
+        advanceRetryQueue(
+          session,
+          'fsrs' in item!.card ? item!.card : scheduleAcadexCard(initAcadexCard(item!.card), Rating.Again),
+          miss && !item!.isRetry
+        );
       }
       const words = new Map<string, number>();
       const sentences = new Map<string, number>();
@@ -88,8 +93,11 @@ describe('Phase 7: unified session dedup', () => {
           const first = words.get(wk);
           expect(first, 'retry must follow an earlier miss').toBeDefined();
           expect(idx - first!).toBeGreaterThanOrEqual(RETRY_GAP);
-          // A retry shows a different sentence of the same word when the word has several.
-          expect(sentences.has(sk)).toBe(item.card.sentences?.length === 1 ? true : sentences.has(sk));
+          totalRetries++;
+          if ((item.card.sentences?.length ?? 1) > 1) {
+            const firstSentence = [...sentences.entries()].find(([, i]) => i === first)![0];
+            expect(sk, 'retry rotates to another sentence').not.toBe(firstSentence);
+          }
           continue;
         }
         expect(words.has(wk), `duplicate word ${wk} (run ${run})`).toBe(false);
@@ -98,6 +106,7 @@ describe('Phase 7: unified session dedup', () => {
         sentences.set(sk, idx);
       }
     }
+      expect(totalRetries).toBeGreaterThan(10);
   });
 
   it('single-game filters only produce that game', () => {
@@ -330,5 +339,52 @@ describe('Phase 7: Discovery guardrails', () => {
         expect(flags.slice(Math.max(0, i - 9), i + 1).filter(Boolean).length).toBeLessThanOrEqual(DISCOVERY_MAX_PER_WINDOW);
       }
     }
+  });
+});
+
+describe('Phase 7: extraction source check and offline pack compatibility', () => {
+  const item = {
+    word: 'mitigate',
+    difficulty: 7,
+    sentences: ['Filters mitigate noise in the signal.', 'Rules mitigate harm.', 'Shade can mitigate heat.'],
+    plainMeaning: 'to make less severe; ease',
+    trueMeaningPair: { correct: 'Filters reduce noise.', flippedLogic: 'Filters add noise.' },
+    hebrew: 'להקל',
+  };
+  it('requires sentences[0] to be verbatim from the learner text', () => {
+    const text = 'Intro. Filters mitigate  noise in the signal! Other text.';
+    expect(parseWordItems([item], text)).toHaveLength(1);
+    expect(parseWordItems([item], 'A totally different passage about birds.')).toHaveLength(0);
+    expect(parseWordItems([item])).toHaveLength(1);
+  });
+
+  it('loads new-schema and legacy packs; both yield playable words', () => {
+    const cards = convertPackEntries([
+      {
+        word: 'alleviate',
+        difficulty: 7,
+        sentences: ['Drugs alleviate pain.', 'Rest can alleviate stress.', 'Aid will alleviate hunger.'],
+        plainMeaning: 'make less severe; ease',
+        trueMeaningPair: { correct: 'Drugs reduce pain.', flippedLogic: 'Drugs cause pain.' },
+        hebrew: 'להקל',
+      },
+      {
+        lemma: 'curtail',
+        level: 6,
+        chillSentence: 'They had to curtail the trip.',
+        sharpSentence: 'Regulators curtail excessive risk taking.',
+        l2Rephrase: 'cut short',
+        synonymDistractors: ['extend', 'repeat'],
+        l1Hebrew: 'לקצץ',
+      },
+    ] as never);
+    expect(cards).toHaveLength(2);
+    const neu = cards.find((c) => c.targetLemma === 'alleviate')!;
+    expect(neu.sentences).toHaveLength(3);
+    expect(neu.trueMeaningPair).toBeDefined();
+    const legacy = cards.find((c) => c.targetLemma === 'curtail')!;
+    expect(legacy.sentences!.length).toBe(2);
+    expect(buildRecallPayload(legacy, legacy.sentence, seeded(1))).not.toBeNull();
+    expect(buildMeaningPayload(legacy, legacy.sentence, seeded(1))).toBeNull();
   });
 });

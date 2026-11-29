@@ -65,7 +65,9 @@ function str(v: unknown): string {
 }
 
 /** Validates the LLM response. Invalid items are dropped, never guessed. */
-export function parseWordItems(raw: unknown): LLMWordItem[] {
+export function parseWordItems(raw: unknown, sourceText?: string): LLMWordItem[] {
+  const squash = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  const source = sourceText ? squash(sourceText) : null;
   const list: unknown[] = Array.isArray(raw)
     ? raw
     : Array.isArray((raw as { items?: unknown[] })?.items)
@@ -89,6 +91,8 @@ export function parseWordItems(raw: unknown): LLMWordItem[] {
     if (!Number.isFinite(diff)) continue;
     // Every sentence must contain the word, or the games cannot mask it.
     if (!sentences.slice(0, 3).every((s) => findTarget(s, word, true))) continue;
+    // sentences[0] must be the learner's own text, not a model invention.
+    if (source !== null && !source.includes(squash(sentences[0]))) continue;
     if (seen.has(word)) continue;
     seen.add(word);
     const everyday = str(o.everyday);
@@ -225,7 +229,7 @@ export async function extractWordsWithLLM(
     settings.provider === 'gemini'
       ? await callGemini(prompt, settings)
       : await callOpenAICompatible(prompt, settings);
-  const items = parseWordItems(parseJsonPayload(raw));
+  const items = parseWordItems(parseJsonPayload(raw), text);
   return wordItemsToCandidates(items, sourceTag, existingKeys, knownWords);
 }
 

@@ -81,6 +81,8 @@ interface Result {
   badge: string;
   /** Card as it was before this answer, for the "I guessed" regrade. */
   preGrade: AcadexCard;
+  /** Card after grading: carries the new reps, so a Retry rotates to the next sentence. */
+  saved: AcadexCard;
   /** Choice made (upgrade tile / meaning text), for highlighting. */
   chosen?: string;
 }
@@ -256,7 +258,7 @@ export function PlayView({
     if (item.game !== 'discovery' && result) {
       advanceRetryQueue(
         sessionRef.current,
-        item.card,
+        result.saved,
         shouldRetry(result.grade, result.guessed) && !item.isRetry
       );
     }
@@ -287,7 +289,7 @@ export function PlayView({
     const xp = correct ? 15 + (combo >= 2 ? 5 : 0) : 2;
     const saved = onRecordAnswer({ cardContent: card, grade, wasCorrect: correct, xpGain: xp });
     const badge = scheduleBadge(saved, grade);
-    setResult({ grade, correct, guessed: false, badge, preGrade, chosen });
+    setResult({ grade, correct, guessed: false, badge, preGrade, saved, chosen });
     setAnswered((n) => n + 1);
     if (correct) setCorrectCount((n) => n + 1);
     setWords((w) => [...w, card.targetChunk]);
@@ -318,6 +320,7 @@ export function PlayView({
       ...result,
       grade: Rating.Hard,
       guessed: true,
+      saved,
       badge: scheduleBadge(saved, Rating.Hard),
     });
   };
