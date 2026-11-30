@@ -7,11 +7,11 @@
    "Everyone felt excitement before the game."
   ],
   "plainMeaning": "a strong happy feeling when something good is happening or will happen",
-  "everyday": "strong happy feeling about something good",
+  "everyday": "thrill",
   "everydays": [
-   "strong happy feeling",
-   "strong happy feeling",
-   "strong happy feeling"
+   "thrill",
+   "thrill",
+   "thrill"
   ],
   "hebrew": "התרגשות",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The children screamed with strong happy feeling.",
+    "The children screamed with thrill.",
     "The children screamed with boredom."
    ],
    [
-    "She could not hide her strong happy feeling.",
+    "She could not hide her thrill.",
     "She could not hide her boredom."
    ],
    [
-    "Everyone felt strong happy feeling before the game.",
+    "Everyone felt thrill before the game.",
     "Everyone felt boredom before the game."
    ]
   ]
@@ -41,11 +41,11 @@
    "She was afraid of the darkness."
   ],
   "plainMeaning": "the state of having no light",
-  "everyday": "lack of light",
+  "everyday": "gloom",
   "everydays": [
-   "a lack of light",
-   "a lack of light",
-   "lack of light"
+   "gloom",
+   "gloom",
+   "gloom"
   ],
   "hebrew": "חושך",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "We sat in a lack of light during the storm.",
+    "We sat in gloom during the storm.",
     "We sat in brightness during the storm."
    ],
    [
-    "The cat can see in a lack of light.",
+    "The cat can see in gloom.",
     "The cat can see in brightness."
    ],
    [
-    "She was afraid of the lack of light.",
+    "She was afraid of the gloom.",
     "She was afraid of the brightness."
    ]
   ]
@@ -75,11 +75,11 @@
    "A strong friendship grew between them."
   ],
   "plainMeaning": "a close and warm relationship between friends",
-  "everyday": "close and warm relationship between friends",
+  "everyday": "companionship",
   "everydays": [
-   "relationship between friends",
-   "relationship as friends",
-   "relationship between friends"
+   "companionship",
+   "companionship",
+   "companionship"
   ],
   "hebrew": "ידידות",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "Their relationship between friends lasted fifty years.",
+    "Their companionship lasted fifty years.",
     "Their rivalry lasted fifty years."
    ],
    [
-    "I value your relationship as friends.",
+    "I value your companionship.",
     "I value your rivalry."
    ],
    [
-    "A strong relationship between friends grew between them.",
+    "A strong companionship grew between them.",
     "A strong rivalry grew between them."
    ]
   ]
@@ -109,11 +109,11 @@
    "Weakness made it hard to stand."
   ],
   "plainMeaning": "the state of not being strong",
-  "everyday": "lack of strength",
+  "everyday": "frailty",
   "everydays": [
-   "a lack of strength",
-   "a lack of strength",
-   "Lack of strength"
+   "frailty",
+   "frailty",
+   "frailty"
   ],
   "hebrew": "חולשה",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "He felt a lack of strength in his legs.",
+    "He felt frailty in his legs.",
     "He felt strength in his legs."
    ],
    [
-    "Illness caused a lack of strength.",
+    "Illness caused frailty.",
     "Illness caused strength."
    ],
    [
-    "Lack of strength made it hard to stand.",
+    "Frailty made it hard to stand.",
     "Strength made it hard to stand."
    ]
   ]
@@ -143,7 +143,7 @@
    "The arrival of spring made us happy."
   ],
   "plainMeaning": "the act of coming to a place",
-  "everyday": "act of coming to a place",
+  "everyday": "coming",
   "everydays": [
    "coming",
    "coming",
@@ -177,11 +177,11 @@
    "Scientists announced a new discovery."
   ],
   "plainMeaning": "finding something new for the first time",
-  "everyday": "act of finding something new",
+  "everyday": "finding",
   "everydays": [
-   "finding of something new",
-   "finding of something new",
-   "finding of something new"
+   "finding",
+   "finding",
+   "finding"
   ],
   "hebrew": "תגלית",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "Everyone talked about the finding of something new.",
+    "Everyone talked about the finding.",
     "Everyone talked about the loss."
    ],
    [
-    "It was an important finding of something new.",
+    "It was an important finding.",
     "It was an important loss."
    ],
    [
-    "Scientists announced a new finding of something new.",
+    "Scientists announced a new finding.",
     "Scientists announced a new loss."
    ]
   ]
@@ -211,11 +211,11 @@
    "There was a celebration in the street."
   ],
   "plainMeaning": "a party or special event to mark something good",
-  "everyday": "party for a special event",
+  "everyday": "festivity",
   "everydays": [
-   "party for a special event",
-   "party for a special event",
-   "party for a special event"
+   "festivity",
+   "festivity",
+   "festivity"
   ],
   "hebrew": "חגיגה",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "We planned a big party for a special event.",
+    "We planned a big festivity.",
     "We planned a big funeral."
    ],
    [
-    "The party for a special event lasted all night.",
+    "The festivity lasted all night.",
     "The funeral lasted all night."
    ],
    [
-    "There was a party for a special event in the street.",
+    "There was a festivity in the street.",
     "There was a funeral in the street."
    ]
   ]
@@ -245,11 +245,11 @@
    "He passed the final exam."
   ],
   "plainMeaning": "a test of what you know",
-  "everyday": "test of what you know",
+  "everyday": "quiz",
   "everydays": [
-   "test of what you know",
-   "test of what you know",
-   "test of what you know"
+   "quiz",
+   "quiz",
+   "quiz"
   ],
   "hebrew": "בחינה",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "She studied hard for the test of what you know.",
+    "She studied hard for the quiz.",
     "She studied hard for the party."
    ],
    [
-    "The test of what you know was very difficult.",
+    "The quiz was very difficult.",
     "The party was very difficult."
    ],
    [
-    "He passed the final test of what you know.",
+    "He passed the final quiz.",
     "He passed the final party."
    ]
   ]

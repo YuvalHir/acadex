@@ -1235,27 +1235,27 @@
       "The airplane flew over the mountains."
     ],
     "plainMeaning": "a flying machine with wings and engines",
-    "everyday": "flying machine with wings",
+    "everyday": "jet",
     "everydays": [
-      "flying machine with wings",
-      "flying machine with wings",
-      "flying machine with wings"
+      "jet",
+      "jet",
+      "jet"
     ],
     "trueMeaningPair": {
-      "correct": "The flying machine with wings landed at noon.",
+      "correct": "The jet landed at noon.",
       "flippedLogic": "The train landed at noon."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The flying machine with wings landed at noon.",
+        "correct": "The jet landed at noon.",
         "flippedLogic": "The train landed at noon."
       },
       {
-        "correct": "We watched the flying machine with wings take off.",
+        "correct": "We watched the jet take off.",
         "flippedLogic": "We watched the train take off."
       },
       {
-        "correct": "The flying machine with wings flew over the mountains.",
+        "correct": "The jet flew over the mountains.",
         "flippedLogic": "The boat flew over the mountains."
       }
     ],
@@ -1868,11 +1868,11 @@
       "The applause lasted for a minute."
     ],
     "plainMeaning": "the sound of people clapping to show they enjoyed something",
-    "everyday": "sound of clapping hands",
+    "everyday": "clapping",
     "everydays": [
       "clapping",
       "clapping",
-      "sound of clapping hands"
+      "clapping"
     ],
     "trueMeaningPair": {
       "correct": "The singer received loud clapping.",
@@ -1888,7 +1888,7 @@
         "flippedLogic": "The room burst into silence."
       },
       {
-        "correct": "The sound of clapping hands lasted for a minute.",
+        "correct": "The clapping lasted for a minute.",
         "flippedLogic": "The silence lasted for a minute."
       }
     ],
@@ -1907,27 +1907,27 @@
       "He cut the apple in half."
     ],
     "plainMeaning": "a round fruit that is red, green or yellow",
-    "everyday": "round red or green fruit",
+    "everyday": "fruit",
     "everydays": [
-      "round red or green fruit",
-      "round red or green fruit",
-      "round red or green fruit"
+      "fruit",
+      "fruit",
+      "fruit"
     ],
     "trueMeaningPair": {
-      "correct": "She ate the round red or green fruit for lunch.",
+      "correct": "She ate the fruit for lunch.",
       "flippedLogic": "She ate the potato for lunch."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She ate the round red or green fruit for lunch.",
+        "correct": "She ate the fruit for lunch.",
         "flippedLogic": "She ate the potato for lunch."
       },
       {
-        "correct": "The round red or green fruit fell from the tree.",
+        "correct": "The fruit fell from the tree.",
         "flippedLogic": "The potato fell from the tree."
       },
       {
-        "correct": "He cut the round red or green fruit in half.",
+        "correct": "He cut the fruit in half.",
         "flippedLogic": "He cut the potato in half."
       }
     ],
@@ -3832,27 +3832,27 @@
       "A bubble rose to the top of the water."
     ],
     "plainMeaning": "a thin ball of liquid filled with air",
-    "everyday": "thin ball of soap or air",
+    "everyday": "soap ball",
     "everydays": [
-      "thin ball of air",
-      "thin ball of air",
-      "thin ball of air"
+      "soap ball",
+      "soap ball",
+      "soap ball"
     ],
     "trueMeaningPair": {
-      "correct": "The child blew a big thin ball of air.",
+      "correct": "The child blew a big soap ball.",
       "flippedLogic": "The child blew a big stone."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The child blew a big thin ball of air.",
+        "correct": "The child blew a big soap ball.",
         "flippedLogic": "The child blew a big stone."
       },
       {
-        "correct": "The thin ball of air floated up and popped.",
+        "correct": "The soap ball floated up and popped.",
         "flippedLogic": "The stone floated up and popped."
       },
       {
-        "correct": "A thin ball of air rose to the top of the water.",
+        "correct": "A soap ball rose to the top of the water.",
         "flippedLogic": "A stone rose to the top of the water."
       }
     ],
@@ -4417,27 +4417,27 @@
       "Cattle give us milk and meat."
     ],
     "plainMeaning": "cows and bulls kept on a farm",
-    "everyday": "cows kept on a farm",
+    "everyday": "livestock",
     "everydays": [
-      "cows kept on a farm",
-      "cows",
-      "Cows"
+      "livestock",
+      "livestock",
+      "livestock"
     ],
     "trueMeaningPair": {
-      "correct": "The cows kept on a farm are grazing in the field.",
+      "correct": "The livestock are grazing in the field.",
       "flippedLogic": "The birds are grazing in the field."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The cows kept on a farm are grazing in the field.",
+        "correct": "The livestock are grazing in the field.",
         "flippedLogic": "The birds are grazing in the field."
       },
       {
-        "correct": "The farmer owns two hundred cows.",
+        "correct": "The farmer owns two hundred livestock.",
         "flippedLogic": "The farmer owns two hundred birds."
       },
       {
-        "correct": "Cows give us milk and meat.",
+        "correct": "Livestock give us milk and meat.",
         "flippedLogic": "Birds give us milk and meat."
       }
     ],
@@ -5155,27 +5155,27 @@
       "Our classroom has big windows."
     ],
     "plainMeaning": "a room in a school where students have lessons",
-    "everyday": "room where students have lessons",
+    "everyday": "lecture room",
     "everydays": [
-      "room where students have lessons",
-      "room where students have lessons",
-      "room where students have lessons"
+      "lecture room",
+      "lecture room",
+      "lecture room"
     ],
     "trueMeaningPair": {
-      "correct": "The students were quiet in the room where students have lessons.",
+      "correct": "The students were quiet in the lecture room.",
       "flippedLogic": "The students were quiet in the kitchen."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The students were quiet in the room where students have lessons.",
+        "correct": "The students were quiet in the lecture room.",
         "flippedLogic": "The students were quiet in the kitchen."
       },
       {
-        "correct": "The teacher entered the room where students have lessons.",
+        "correct": "The teacher entered the lecture room.",
         "flippedLogic": "The teacher entered the stadium."
       },
       {
-        "correct": "Our room where students have lessons has big windows.",
+        "correct": "Our lecture room has big windows.",
         "flippedLogic": "Our kitchen has big windows."
       }
     ],
@@ -5506,27 +5506,27 @@
       "This letter may be a clue."
     ],
     "plainMeaning": "a small sign or fact that helps you solve a problem",
-    "everyday": "small sign that helps you solve a problem",
+    "everyday": "hint",
     "everydays": [
-      "small sign that helps solve a problem",
-      "small sign that helps me find out",
-      "small sign that helps solve a problem"
+      "hint",
+      "hint",
+      "hint"
     ],
     "trueMeaningPair": {
-      "correct": "The police found a small sign that helps solve a problem at the scene.",
+      "correct": "The police found a hint at the scene.",
       "flippedLogic": "The police found an answer at the scene."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The police found a small sign that helps solve a problem at the scene.",
+        "correct": "The police found a hint at the scene.",
         "flippedLogic": "The police found an answer at the scene."
       },
       {
-        "correct": "I have no small sign that helps me find out where he is.",
+        "correct": "I have no hint where he is.",
         "flippedLogic": "I have no answer where he is."
       },
       {
-        "correct": "This letter may be a small sign that helps solve a problem.",
+        "correct": "This letter may be a hint.",
         "flippedLogic": "This letter may be a lie."
       }
     ],
@@ -5740,27 +5740,27 @@
       "The comma is in the wrong place."
     ],
     "plainMeaning": "a small mark (,) that separates parts of a sentence",
-    "everyday": "small mark like a tail that separates parts of a sentence",
+    "everyday": "punctuation mark",
     "everydays": [
-      "small mark (,) in writing",
-      "small mark (,) in writing",
-      "small mark (,) in writing"
+      "punctuation mark",
+      "punctuation mark",
+      "punctuation mark"
     ],
     "trueMeaningPair": {
-      "correct": "You forgot a small mark (,) in writing here.",
+      "correct": "You forgot a punctuation mark here.",
       "flippedLogic": "You forgot a period here."
     },
     "trueMeaningPairs": [
       {
-        "correct": "You forgot a small mark (,) in writing here.",
+        "correct": "You forgot a punctuation mark here.",
         "flippedLogic": "You forgot a period here."
       },
       {
-        "correct": "Put a small mark (,) in writing after the first word.",
+        "correct": "Put a punctuation mark after the first word.",
         "flippedLogic": "Put a period after the first word."
       },
       {
-        "correct": "The small mark (,) in writing is in the wrong place.",
+        "correct": "The punctuation mark is in the wrong place.",
         "flippedLogic": "The period is in the wrong place."
       }
     ],

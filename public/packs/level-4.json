@@ -2351,7 +2351,7 @@
       "The arrival of spring made us happy."
     ],
     "plainMeaning": "the act of coming to a place",
-    "everyday": "act of coming to a place",
+    "everyday": "coming",
     "everydays": [
       "coming",
       "coming",
@@ -5393,11 +5393,11 @@
       "The currency lost value last year."
     ],
     "plainMeaning": "the money used in a particular country",
-    "everyday": "money used in a country",
+    "everyday": "money",
     "everydays": [
       "money",
       "money",
-      "money used in a country"
+      "money"
     ],
     "trueMeaningPair": {
       "correct": "The euro is the official money in Italy.",
@@ -5413,7 +5413,7 @@
         "flippedLogic": "Which flag do they use in Japan?"
       },
       {
-        "correct": "The money used in a country lost value last year.",
+        "correct": "The money lost value last year.",
         "flippedLogic": "The flag lost value last year."
       }
     ],
@@ -5510,27 +5510,27 @@
       "Lions protect their territory."
     ],
     "plainMeaning": "an area of land that belongs to a country or ruler",
-    "everyday": "area of land that belongs to a country",
+    "everyday": "land",
     "everydays": [
-      "land that belongs to a country",
-      "land that belongs to a country",
-      "area of land that belongs to them"
+      "land",
+      "land",
+      "land"
     ],
     "trueMeaningPair": {
-      "correct": "The army entered enemy land that belongs to a country.",
+      "correct": "The army entered enemy land.",
       "flippedLogic": "The army entered enemy ocean."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The army entered enemy land that belongs to a country.",
+        "correct": "The army entered enemy land.",
         "flippedLogic": "The army entered enemy ocean."
       },
       {
-        "correct": "The island is French land that belongs to a country.",
+        "correct": "The island is French land.",
         "flippedLogic": "The island is French sky."
       },
       {
-        "correct": "Lions protect their area of land that belongs to them.",
+        "correct": "Lions protect their land.",
         "flippedLogic": "Lions protect their sky."
       }
     ],
@@ -5914,27 +5914,27 @@
       "Do not cross the boundary."
     ],
     "plainMeaning": "a line that shows where an area ends",
-    "everyday": "line that shows where an area ends",
+    "everyday": "border line",
     "everydays": [
-      "line where an area ends",
-      "line where an area ends",
-      "line where an area ends"
+      "border line",
+      "border line",
+      "border line"
     ],
     "trueMeaningPair": {
-      "correct": "The river is the line where an area ends between the two farms.",
+      "correct": "The river is the border line between the two farms.",
       "flippedLogic": "The river is the center between the two farms."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The river is the line where an area ends between the two farms.",
+        "correct": "The river is the border line between the two farms.",
         "flippedLogic": "The river is the center between the two farms."
       },
       {
-        "correct": "A wall marks the line where an area ends around the garden.",
+        "correct": "A wall marks the border line around the garden.",
         "flippedLogic": "A wall marks the center around the garden."
       },
       {
-        "correct": "Do not cross the line where an area ends.",
+        "correct": "Do not cross the border line.",
         "flippedLogic": "Do not cross the gate."
       }
     ],
@@ -9077,27 +9077,27 @@
       "He passed the final exam."
     ],
     "plainMeaning": "a test of what you know",
-    "everyday": "test of what you know",
+    "everyday": "quiz",
     "everydays": [
-      "test of what you know",
-      "test of what you know",
-      "test of what you know"
+      "quiz",
+      "quiz",
+      "quiz"
     ],
     "trueMeaningPair": {
-      "correct": "She studied hard for the test of what you know.",
+      "correct": "She studied hard for the quiz.",
       "flippedLogic": "She studied hard for the party."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She studied hard for the test of what you know.",
+        "correct": "She studied hard for the quiz.",
         "flippedLogic": "She studied hard for the party."
       },
       {
-        "correct": "The test of what you know was very difficult.",
+        "correct": "The quiz was very difficult.",
         "flippedLogic": "The party was very difficult."
       },
       {
-        "correct": "He passed the final test of what you know.",
+        "correct": "He passed the final quiz.",
         "flippedLogic": "He passed the final party."
       }
     ],
@@ -10843,27 +10843,27 @@
       "Scientists announced a new discovery."
     ],
     "plainMeaning": "finding something new for the first time",
-    "everyday": "act of finding something new",
+    "everyday": "finding",
     "everydays": [
-      "finding of something new",
-      "finding of something new",
-      "finding of something new"
+      "finding",
+      "finding",
+      "finding"
     ],
     "trueMeaningPair": {
-      "correct": "Everyone talked about the finding of something new.",
+      "correct": "Everyone talked about the finding.",
       "flippedLogic": "Everyone talked about the loss."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Everyone talked about the finding of something new.",
+        "correct": "Everyone talked about the finding.",
         "flippedLogic": "Everyone talked about the loss."
       },
       {
-        "correct": "It was an important finding of something new.",
+        "correct": "It was an important finding.",
         "flippedLogic": "It was an important loss."
       },
       {
-        "correct": "Scientists announced a new finding of something new.",
+        "correct": "Scientists announced a new finding.",
         "flippedLogic": "Scientists announced a new loss."
       }
     ],
@@ -16479,27 +16479,27 @@
       "The province was hit by floods."
     ],
     "plainMeaning": "a large part of a country with its own local government",
-    "everyday": "large part of a country with its own local government",
+    "everyday": "region",
     "everydays": [
-      "large part of a country",
-      "large part of a country",
-      "large part of a country"
+      "region",
+      "region",
+      "region"
     ],
     "trueMeaningPair": {
-      "correct": "She was born in this large part of a country.",
+      "correct": "She was born in this region.",
       "flippedLogic": "She was born in this village."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She was born in this large part of a country.",
+        "correct": "She was born in this region.",
         "flippedLogic": "She was born in this village."
       },
       {
-        "correct": "Each large part of a country has its own laws.",
+        "correct": "Each region has its own laws.",
         "flippedLogic": "Each village has its own laws."
       },
       {
-        "correct": "The large part of a country was hit by floods.",
+        "correct": "The region was hit by floods.",
         "flippedLogic": "The village was hit by floods."
       }
     ],
@@ -16593,27 +16593,27 @@
       "Weakness made it hard to stand."
     ],
     "plainMeaning": "the state of not being strong",
-    "everyday": "lack of strength",
+    "everyday": "frailty",
     "everydays": [
-      "a lack of strength",
-      "a lack of strength",
-      "Lack of strength"
+      "frailty",
+      "frailty",
+      "frailty"
     ],
     "trueMeaningPair": {
-      "correct": "He felt a lack of strength in his legs.",
+      "correct": "He felt frailty in his legs.",
       "flippedLogic": "He felt strength in his legs."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He felt a lack of strength in his legs.",
+        "correct": "He felt frailty in his legs.",
         "flippedLogic": "He felt strength in his legs."
       },
       {
-        "correct": "Illness caused a lack of strength.",
+        "correct": "Illness caused frailty.",
         "flippedLogic": "Illness caused strength."
       },
       {
-        "correct": "Lack of strength made it hard to stand.",
+        "correct": "Frailty made it hard to stand.",
         "flippedLogic": "Strength made it hard to stand."
       }
     ],
@@ -16749,27 +16749,27 @@
       "She sings in the opera."
     ],
     "plainMeaning": "a play in which the actors sing all the words",
-    "everyday": "play in which the actors sing everything",
+    "everyday": "musical drama",
     "everydays": [
-      "play in which the actors sing",
-      "play in which the actors sing",
-      "play in which the actors sing"
+      "musical drama",
+      "musical drama",
+      "musical drama"
     ],
     "trueMeaningPair": {
-      "correct": "We saw the play in which the actors sing in Vienna.",
+      "correct": "We saw the musical drama in Vienna.",
       "flippedLogic": "We saw the novel in Vienna."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We saw the play in which the actors sing in Vienna.",
+        "correct": "We saw the musical drama in Vienna.",
         "flippedLogic": "We saw the novel in Vienna."
       },
       {
-        "correct": "The play in which the actors sing lasted three hours.",
+        "correct": "The musical drama lasted three hours.",
         "flippedLogic": "The novel lasted three hours."
       },
       {
-        "correct": "She sings in the play in which the actors sing.",
+        "correct": "She sings in the musical drama.",
         "flippedLogic": "She sings in the novel."
       }
     ],
@@ -17238,27 +17238,27 @@
       "There was a celebration in the street."
     ],
     "plainMeaning": "a party or special event to mark something good",
-    "everyday": "party for a special event",
+    "everyday": "festivity",
     "everydays": [
-      "party for a special event",
-      "party for a special event",
-      "party for a special event"
+      "festivity",
+      "festivity",
+      "festivity"
     ],
     "trueMeaningPair": {
-      "correct": "We planned a big party for a special event.",
+      "correct": "We planned a big festivity.",
       "flippedLogic": "We planned a big funeral."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We planned a big party for a special event.",
+        "correct": "We planned a big festivity.",
         "flippedLogic": "We planned a big funeral."
       },
       {
-        "correct": "The party for a special event lasted all night.",
+        "correct": "The festivity lasted all night.",
         "flippedLogic": "The funeral lasted all night."
       },
       {
-        "correct": "There was a party for a special event in the street.",
+        "correct": "There was a festivity in the street.",
         "flippedLogic": "There was a funeral in the street."
       }
     ],
@@ -17508,27 +17508,27 @@
       "A strong friendship grew between them."
     ],
     "plainMeaning": "a close and warm relationship between friends",
-    "everyday": "close and warm relationship between friends",
+    "everyday": "companionship",
     "everydays": [
-      "relationship between friends",
-      "relationship as friends",
-      "relationship between friends"
+      "companionship",
+      "companionship",
+      "companionship"
     ],
     "trueMeaningPair": {
-      "correct": "Their relationship between friends lasted fifty years.",
+      "correct": "Their companionship lasted fifty years.",
       "flippedLogic": "Their rivalry lasted fifty years."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Their relationship between friends lasted fifty years.",
+        "correct": "Their companionship lasted fifty years.",
         "flippedLogic": "Their rivalry lasted fifty years."
       },
       {
-        "correct": "I value your relationship as friends.",
+        "correct": "I value your companionship.",
         "flippedLogic": "I value your rivalry."
       },
       {
-        "correct": "A strong relationship between friends grew between them.",
+        "correct": "A strong companionship grew between them.",
         "flippedLogic": "A strong rivalry grew between them."
       }
     ],
@@ -18803,27 +18803,27 @@
       "The little creature ran away."
     ],
     "plainMeaning": "any living animal, or a strange being in a story",
-    "everyday": "living animal or strange being",
+    "everyday": "beast",
     "everydays": [
-      "living being",
-      "living being",
-      "living animal"
+      "beast",
+      "beast",
+      "beast"
     ],
     "trueMeaningPair": {
-      "correct": "A strange living being lived in the cave.",
+      "correct": "A strange beast lived in the cave.",
       "flippedLogic": "A strange rock lived in the cave."
     },
     "trueMeaningPairs": [
       {
-        "correct": "A strange living being lived in the cave.",
+        "correct": "A strange beast lived in the cave.",
         "flippedLogic": "A strange rock lived in the cave."
       },
       {
-        "correct": "The sea hides a strange living being.",
+        "correct": "The sea hides a strange beast.",
         "flippedLogic": "The sea hides a strange rock."
       },
       {
-        "correct": "The little living animal ran away.",
+        "correct": "The little beast ran away.",
         "flippedLogic": "The little rock ran away."
       }
     ],
@@ -21983,27 +21983,27 @@
       "She worked as a servant for ten years."
     ],
     "plainMeaning": "a person who works in someone else's home, cooking and cleaning",
-    "everyday": "person who works in another person's home",
+    "everyday": "maid",
     "everydays": [
-      "person who works in a home",
-      "person who works in a home",
-      "person who works in a home"
+      "maid",
+      "maid",
+      "maid"
     ],
     "trueMeaningPair": {
-      "correct": "The person who works in a home brought tea to the king.",
+      "correct": "The maid brought tea to the king.",
       "flippedLogic": "The master brought tea to the king."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The person who works in a home brought tea to the king.",
+        "correct": "The maid brought tea to the king.",
         "flippedLogic": "The master brought tea to the king."
       },
       {
-        "correct": "The person who works in a home cleaned the house.",
+        "correct": "The maid cleaned the house.",
         "flippedLogic": "The guest cleaned the house."
       },
       {
-        "correct": "She worked as a person who works in a home for ten years.",
+        "correct": "She worked as a maid for ten years.",
         "flippedLogic": "She worked as a guest for ten years."
       }
     ],
@@ -22022,27 +22022,27 @@
       "Every immigrant has a story."
     ],
     "plainMeaning": "a person who comes to live in a new country",
-    "everyday": "person who moves to live in a new country",
+    "everyday": "newcomer",
     "everydays": [
-      "person who moves to a new country",
-      "person who moves to a new country",
-      "person who moves to a new country"
+      "newcomer",
+      "newcomer",
+      "newcomer"
     ],
     "trueMeaningPair": {
-      "correct": "The person who moves to a new country learned a new language.",
+      "correct": "The newcomer learned a new language.",
       "flippedLogic": "The tourist learned a new language."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The person who moves to a new country learned a new language.",
+        "correct": "The newcomer learned a new language.",
         "flippedLogic": "The tourist learned a new language."
       },
       {
-        "correct": "He was the only person who moves to a new country in the class.",
+        "correct": "He was the only newcomer in the class.",
         "flippedLogic": "He was the only tourist in the class."
       },
       {
-        "correct": "Every person who moves to a new country has a story.",
+        "correct": "Every newcomer has a story.",
         "flippedLogic": "Every tourist has a story."
       }
     ],
@@ -24615,27 +24615,27 @@
       "Everyone felt excitement before the game."
     ],
     "plainMeaning": "a strong happy feeling when something good is happening or will happen",
-    "everyday": "strong happy feeling about something good",
+    "everyday": "thrill",
     "everydays": [
-      "strong happy feeling",
-      "strong happy feeling",
-      "strong happy feeling"
+      "thrill",
+      "thrill",
+      "thrill"
     ],
     "trueMeaningPair": {
-      "correct": "The children screamed with strong happy feeling.",
+      "correct": "The children screamed with thrill.",
       "flippedLogic": "The children screamed with boredom."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The children screamed with strong happy feeling.",
+        "correct": "The children screamed with thrill.",
         "flippedLogic": "The children screamed with boredom."
       },
       {
-        "correct": "She could not hide her strong happy feeling.",
+        "correct": "She could not hide her thrill.",
         "flippedLogic": "She could not hide her boredom."
       },
       {
-        "correct": "Everyone felt strong happy feeling before the game.",
+        "correct": "Everyone felt thrill before the game.",
         "flippedLogic": "Everyone felt boredom before the game."
       }
     ],
@@ -24807,27 +24807,27 @@
       "The emperor ruled a vast empire."
     ],
     "plainMeaning": "a group of many countries ruled by one ruler",
-    "everyday": "group of many countries ruled by one ruler",
+    "everyday": "realm",
     "everydays": [
-      "group of many countries ruled by one ruler",
-      "group of many countries ruled by one ruler",
-      "group of many countries"
+      "realm",
+      "realm",
+      "realm"
     ],
     "trueMeaningPair": {
-      "correct": "The group of many countries ruled by one ruler was very large.",
+      "correct": "The realm was very large.",
       "flippedLogic": "The village was very large."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The group of many countries ruled by one ruler was very large.",
+        "correct": "The realm was very large.",
         "flippedLogic": "The village was very large."
       },
       {
-        "correct": "The group of many countries ruled by one ruler fell after many wars.",
+        "correct": "The realm fell after many wars.",
         "flippedLogic": "The school fell after many wars."
       },
       {
-        "correct": "The emperor ruled a vast group of many countries.",
+        "correct": "The emperor ruled a vast realm.",
         "flippedLogic": "The emperor ruled a vast village."
       }
     ],
@@ -25611,27 +25611,27 @@
       "She was afraid of the darkness."
     ],
     "plainMeaning": "the state of having no light",
-    "everyday": "lack of light",
+    "everyday": "gloom",
     "everydays": [
-      "a lack of light",
-      "a lack of light",
-      "lack of light"
+      "gloom",
+      "gloom",
+      "gloom"
     ],
     "trueMeaningPair": {
-      "correct": "We sat in a lack of light during the storm.",
+      "correct": "We sat in gloom during the storm.",
       "flippedLogic": "We sat in brightness during the storm."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We sat in a lack of light during the storm.",
+        "correct": "We sat in gloom during the storm.",
         "flippedLogic": "We sat in brightness during the storm."
       },
       {
-        "correct": "The cat can see in a lack of light.",
+        "correct": "The cat can see in gloom.",
         "flippedLogic": "The cat can see in brightness."
       },
       {
-        "correct": "She was afraid of the lack of light.",
+        "correct": "She was afraid of the gloom.",
         "flippedLogic": "She was afraid of the brightness."
       }
     ],

@@ -7,11 +7,11 @@
    "The airplane flew over the mountains."
   ],
   "plainMeaning": "a flying machine with wings and engines",
-  "everyday": "flying machine with wings",
+  "everyday": "jet",
   "everydays": [
-   "flying machine with wings",
-   "flying machine with wings",
-   "flying machine with wings"
+   "jet",
+   "jet",
+   "jet"
   ],
   "hebrew": "מטוס",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The flying machine with wings landed at noon.",
+    "The jet landed at noon.",
     "The train landed at noon."
    ],
    [
-    "We watched the flying machine with wings take off.",
+    "We watched the jet take off.",
     "We watched the train take off."
    ],
    [
-    "The flying machine with wings flew over the mountains.",
+    "The jet flew over the mountains.",
     "The boat flew over the mountains."
    ]
   ]
@@ -41,11 +41,11 @@
    "He cut the apple in half."
   ],
   "plainMeaning": "a round fruit that is red, green or yellow",
-  "everyday": "round red or green fruit",
+  "everyday": "fruit",
   "everydays": [
-   "round red or green fruit",
-   "round red or green fruit",
-   "round red or green fruit"
+   "fruit",
+   "fruit",
+   "fruit"
   ],
   "hebrew": "תפוח",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "She ate the round red or green fruit for lunch.",
+    "She ate the fruit for lunch.",
     "She ate the potato for lunch."
    ],
    [
-    "The round red or green fruit fell from the tree.",
+    "The fruit fell from the tree.",
     "The potato fell from the tree."
    ],
    [
-    "He cut the round red or green fruit in half.",
+    "He cut the fruit in half.",
     "He cut the potato in half."
    ]
   ]
@@ -75,11 +75,11 @@
    "A bubble rose to the top of the water."
   ],
   "plainMeaning": "a thin ball of liquid filled with air",
-  "everyday": "thin ball of soap or air",
+  "everyday": "soap ball",
   "everydays": [
-   "thin ball of air",
-   "thin ball of air",
-   "thin ball of air"
+   "soap ball",
+   "soap ball",
+   "soap ball"
   ],
   "hebrew": "בועה",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "The child blew a big thin ball of air.",
+    "The child blew a big soap ball.",
     "The child blew a big stone."
    ],
    [
-    "The thin ball of air floated up and popped.",
+    "The soap ball floated up and popped.",
     "The stone floated up and popped."
    ],
    [
-    "A thin ball of air rose to the top of the water.",
+    "A soap ball rose to the top of the water.",
     "A stone rose to the top of the water."
    ]
   ]
@@ -109,11 +109,11 @@
    "Cattle give us milk and meat."
   ],
   "plainMeaning": "cows and bulls kept on a farm",
-  "everyday": "cows kept on a farm",
+  "everyday": "livestock",
   "everydays": [
-   "cows kept on a farm",
-   "cows",
-   "Cows"
+   "livestock",
+   "livestock",
+   "livestock"
   ],
   "hebrew": "בקר",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The cows kept on a farm are grazing in the field.",
+    "The livestock are grazing in the field.",
     "The birds are grazing in the field."
    ],
    [
-    "The farmer owns two hundred cows.",
+    "The farmer owns two hundred livestock.",
     "The farmer owns two hundred birds."
    ],
    [
-    "Cows give us milk and meat.",
+    "Livestock give us milk and meat.",
     "Birds give us milk and meat."
    ]
   ]
@@ -143,11 +143,11 @@
    "Our classroom has big windows."
   ],
   "plainMeaning": "a room in a school where students have lessons",
-  "everyday": "room where students have lessons",
+  "everyday": "lecture room",
   "everydays": [
-   "room where students have lessons",
-   "room where students have lessons",
-   "room where students have lessons"
+   "lecture room",
+   "lecture room",
+   "lecture room"
   ],
   "hebrew": "כיתה",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "The students were quiet in the room where students have lessons.",
+    "The students were quiet in the lecture room.",
     "The students were quiet in the kitchen."
    ],
    [
-    "The teacher entered the room where students have lessons.",
+    "The teacher entered the lecture room.",
     "The teacher entered the stadium."
    ],
    [
-    "Our room where students have lessons has big windows.",
+    "Our lecture room has big windows.",
     "Our kitchen has big windows."
    ]
   ]
@@ -177,11 +177,11 @@
    "This letter may be a clue."
   ],
   "plainMeaning": "a small sign or fact that helps you solve a problem",
-  "everyday": "small sign that helps you solve a problem",
+  "everyday": "hint",
   "everydays": [
-   "small sign that helps solve a problem",
-   "small sign that helps me find out",
-   "small sign that helps solve a problem"
+   "hint",
+   "hint",
+   "hint"
   ],
   "hebrew": "רמז",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "The police found a small sign that helps solve a problem at the scene.",
+    "The police found a hint at the scene.",
     "The police found an answer at the scene."
    ],
    [
-    "I have no small sign that helps me find out where he is.",
+    "I have no hint where he is.",
     "I have no answer where he is."
    ],
    [
-    "This letter may be a small sign that helps solve a problem.",
+    "This letter may be a hint.",
     "This letter may be a lie."
    ]
   ]
@@ -211,11 +211,11 @@
    "The comma is in the wrong place."
   ],
   "plainMeaning": "a small mark (,) that separates parts of a sentence",
-  "everyday": "small mark like a tail that separates parts of a sentence",
+  "everyday": "punctuation mark",
   "everydays": [
-   "small mark (,) in writing",
-   "small mark (,) in writing",
-   "small mark (,) in writing"
+   "punctuation mark",
+   "punctuation mark",
+   "punctuation mark"
   ],
   "hebrew": "פסיק",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "You forgot a small mark (,) in writing here.",
+    "You forgot a punctuation mark here.",
     "You forgot a period here."
    ],
    [
-    "Put a small mark (,) in writing after the first word.",
+    "Put a punctuation mark after the first word.",
     "Put a period after the first word."
    ],
    [
-    "The small mark (,) in writing is in the wrong place.",
+    "The punctuation mark is in the wrong place.",
     "The period is in the wrong place."
    ]
   ]
@@ -245,11 +245,11 @@
    "Antarctica is the coldest continent."
   ],
   "plainMeaning": "one of the seven very large areas of land on Earth",
-  "everyday": "very large area of land such as Africa",
+  "everyday": "landmass",
   "everydays": [
-   "very large area of land",
-   "very large area of land",
-   "area of land"
+   "landmass",
+   "landmass",
+   "landmass"
   ],
   "hebrew": "יבשת",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "Africa is a very large area of land.",
+    "Africa is a landmass.",
     "Africa is an island."
    ],
    [
-    "Which very large area of land do you live on?",
+    "Which landmass do you live on?",
     "Which island do you live on?"
    ],
    [
-    "Antarctica is the coldest area of land.",
+    "Antarctica is the coldest landmass.",
     "Antarctica is the coldest city."
    ]
   ]
@@ -279,11 +279,11 @@
    "The phone cord is too short."
   ],
   "plainMeaning": "a thick string, or a wire that carries electricity",
-  "everyday": "thick string or electric wire",
+  "everyday": "cable",
   "everydays": [
-   "thick string or electric wire",
-   "thick string",
-   "wire"
+   "cable",
+   "cable",
+   "cable"
   ],
   "hebrew": "חוט",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "He tripped on the thick string or electric wire.",
+    "He tripped on the cable.",
     "He tripped on the chain."
    ],
    [
-    "Pull the thick string to turn on the light.",
+    "Pull the cable to turn on the light.",
     "Pull the chain to turn on the light."
    ],
    [
-    "The phone wire is too short.",
+    "The phone cable is too short.",
     "The phone chain is too short."
    ]
   ]
@@ -313,11 +313,11 @@
    "Salt forms a crystal when it dries."
   ],
   "plainMeaning": "a clear, hard stone with flat sides",
-  "everyday": "clear hard stone with flat sides",
+  "everyday": "gem",
   "everydays": [
-   "clear hard stone with flat sides",
-   "clear hard stone with flat sides",
-   "clear hard stone with flat sides"
+   "gem",
+   "gem",
+   "gem"
   ],
   "hebrew": "גביש",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "The clear hard stone with flat sides sparkled in the sun.",
+    "The gem sparkled in the sun.",
     "The mud sparkled in the sun."
    ],
    [
-    "She found a clear hard stone with flat sides in the cave.",
+    "She found a gem in the cave.",
     "She found a feather in the cave."
    ],
    [
-    "Salt forms a clear hard stone with flat sides when it dries.",
+    "Salt forms a gem when it dries.",
     "Salt forms a feather when it dries."
    ]
   ]
@@ -347,11 +347,11 @@
    "I found my old diary in the attic."
   ],
   "plainMeaning": "a book in which you write what happens to you each day",
-  "everyday": "daily notebook",
+  "everyday": "journal",
   "everydays": [
-   "daily notebook",
-   "daily notebook",
-   "daily notebook"
+   "journal",
+   "journal",
+   "journal"
   ],
   "hebrew": "יומן",
   "decoys": [
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "She writes in her daily notebook every night.",
+    "She writes in her journal every night.",
     "She writes in her map every night."
    ],
    [
-    "He kept a secret daily notebook.",
+    "He kept a secret journal.",
     "He kept a secret map."
    ],
    [
-    "I found my old daily notebook in the attic.",
+    "I found my old journal in the attic.",
     "I found my old menu in the attic."
    ]
   ]
@@ -381,11 +381,11 @@
    "The dictionary is on the shelf."
   ],
   "plainMeaning": "a book that lists words and explains what they mean",
-  "everyday": "book that explains the meanings of words",
+  "everyday": "word book",
   "everydays": [
-   "book that explains the meanings of words",
-   "book that explains the meanings of words",
-   "book that explains the meanings of words"
+   "word book",
+   "word book",
+   "word book"
   ],
   "hebrew": "מילון",
   "decoys": [
@@ -394,15 +394,15 @@
   ],
   "pairs": [
    [
-    "Look it up in the book that explains the meanings of words.",
+    "Look it up in the word book.",
     "Look it up in the atlas."
    ],
    [
-    "I bought a new English book that explains the meanings of words.",
+    "I bought a new English word book.",
     "I bought a new English atlas."
    ],
    [
-    "The book that explains the meanings of words is on the shelf.",
+    "The word book is on the shelf.",
     "The atlas is on the shelf."
    ]
   ]
@@ -415,11 +415,11 @@
    "The diagram shows the parts of an engine."
   ],
   "plainMeaning": "a simple drawing that explains how something works",
-  "everyday": "simple drawing that explains how something works",
+  "everyday": "sketch",
   "everydays": [
-   "simple drawing that explains how something works",
-   "simple drawing that explains how something works",
-   "simple drawing that explains how something works"
+   "sketch",
+   "sketch",
+   "sketch"
   ],
   "hebrew": "תרשים",
   "decoys": [
@@ -428,15 +428,15 @@
   ],
   "pairs": [
    [
-    "The teacher drew a simple drawing that explains how something works on the board.",
+    "The teacher drew a sketch on the board.",
     "The teacher drew a photo on the board."
    ],
    [
-    "Follow the simple drawing that explains how something works to build the shelf.",
+    "Follow the sketch to build the shelf.",
     "Follow the photo to build the shelf."
    ],
    [
-    "The simple drawing that explains how something works shows the parts of an engine.",
+    "The sketch shows the parts of an engine.",
     "The story shows the parts of an engine."
    ]
   ]
@@ -449,11 +449,11 @@
    "The emperor rode a white horse."
   ],
   "plainMeaning": "a man who rules an empire",
-  "everyday": "male ruler of an empire",
+  "everyday": "monarch",
   "everydays": [
-   "male ruler of an empire",
-   "male ruler of an empire",
-   "male ruler of an empire"
+   "monarch",
+   "monarch",
+   "monarch"
   ],
   "hebrew": "קיסר",
   "decoys": [
@@ -462,15 +462,15 @@
   ],
   "pairs": [
    [
-    "The male ruler of an empire lived in a golden palace.",
+    "The monarch lived in a golden palace.",
     "The servant lived in a golden palace."
    ],
    [
-    "The people bowed to the male ruler of an empire.",
+    "The people bowed to the monarch.",
     "The people bowed to the soldier."
    ],
    [
-    "The male ruler of an empire rode a white horse.",
+    "The monarch rode a white horse.",
     "The soldier rode a white horse."
    ]
   ]
@@ -483,11 +483,11 @@
    "The applause lasted for a minute."
   ],
   "plainMeaning": "the sound of people clapping to show they enjoyed something",
-  "everyday": "sound of clapping hands",
+  "everyday": "clapping",
   "everydays": [
    "clapping",
    "clapping",
-   "sound of clapping hands"
+   "clapping"
   ],
   "hebrew": "מחיאות כפיים",
   "decoys": [
@@ -504,7 +504,7 @@
     "The room burst into silence."
    ],
    [
-    "The sound of clapping hands lasted for a minute.",
+    "The clapping lasted for a minute.",
     "The silence lasted for a minute."
    ]
   ]
