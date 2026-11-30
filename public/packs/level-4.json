@@ -6377,27 +6377,27 @@
       "The platform was crowded."
     ],
     "plainMeaning": "a raised place beside the tracks where people wait for a train",
-    "everyday": "raised place where people wait for a train",
+    "everyday": "boarding area",
     "everydays": [
-      "raised place where people wait for a train",
-      "raised place where people wait for a train",
-      "raised place where people wait for a train"
+      "boarding area",
+      "boarding area",
+      "boarding area"
     ],
     "trueMeaningPair": {
-      "correct": "The train stopped at the raised place where people wait for a train.",
+      "correct": "The train stopped at the boarding area.",
       "flippedLogic": "The train stopped at the ticket."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The train stopped at the raised place where people wait for a train.",
+        "correct": "The train stopped at the boarding area.",
         "flippedLogic": "The train stopped at the ticket."
       },
       {
-        "correct": "We waited on the raised place where people wait for a train.",
+        "correct": "We waited on the boarding area.",
         "flippedLogic": "We waited on the ticket."
       },
       {
-        "correct": "The raised place where people wait for a train was crowded.",
+        "correct": "The boarding area was crowded.",
         "flippedLogic": "The bridge was crowded."
       }
     ],
@@ -9581,27 +9581,27 @@
       "They went swimming at the resort."
     ],
     "plainMeaning": "a place where people go on holiday, with hotels and things to do",
-    "everyday": "holiday place with hotels and pools",
+    "everyday": "vacation spot",
     "everydays": [
-      "holiday place with hotels and pools",
-      "holiday place with hotels and pools",
-      "holiday place with hotels and pools"
+      "vacation spot",
+      "vacation spot",
+      "vacation spot"
     ],
     "trueMeaningPair": {
-      "correct": "We stayed at a holiday place with hotels and pools by the sea.",
+      "correct": "We stayed at a vacation spot by the sea.",
       "flippedLogic": "We stayed at a prison by the sea."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We stayed at a holiday place with hotels and pools by the sea.",
+        "correct": "We stayed at a vacation spot by the sea.",
         "flippedLogic": "We stayed at a prison by the sea."
       },
       {
-        "correct": "The holiday place with hotels and pools has three pools.",
+        "correct": "The vacation spot has three pools.",
         "flippedLogic": "The factory has three pools."
       },
       {
-        "correct": "They went swimming at the holiday place with hotels and pools.",
+        "correct": "They went swimming at the vacation spot.",
         "flippedLogic": "They went swimming at the prison."
       }
     ],
@@ -13101,27 +13101,27 @@
       "There was a cigarette on the ground."
     ],
     "plainMeaning": "a thin roll of tobacco that people smoke",
-    "everyday": "thin roll of tobacco for smoking",
+    "everyday": "rolled tobacco",
     "everydays": [
-      "thin roll of tobacco for smoking",
-      "thin roll of tobacco for smoking",
-      "thin roll of tobacco for smoking"
+      "rolled tobacco",
+      "rolled tobacco",
+      "rolled tobacco"
     ],
     "trueMeaningPair": {
-      "correct": "He lit a thin roll of tobacco for smoking.",
+      "correct": "He lit a rolled tobacco.",
       "flippedLogic": "He lit a candle."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He lit a thin roll of tobacco for smoking.",
+        "correct": "He lit a rolled tobacco.",
         "flippedLogic": "He lit a candle."
       },
       {
-        "correct": "She put out the thin roll of tobacco for smoking.",
+        "correct": "She put out the rolled tobacco.",
         "flippedLogic": "She put out the pencil."
       },
       {
-        "correct": "There was a thin roll of tobacco for smoking on the ground.",
+        "correct": "There was a rolled tobacco on the ground.",
         "flippedLogic": "There was a pencil on the ground."
       }
     ],
@@ -15717,27 +15717,27 @@
       "I lost my journal."
     ],
     "plainMeaning": "a notebook where you write about what happens each day",
-    "everyday": "notebook where you write about your days",
+    "everyday": "logbook",
     "everydays": [
-      "notebook where you write about your days",
-      "notebook where you write about your days",
-      "notebook where you write about your days"
+      "logbook",
+      "logbook",
+      "logbook"
     ],
     "trueMeaningPair": {
-      "correct": "She writes in her notebook where you write about your days every night.",
+      "correct": "She writes in her logbook every night.",
       "flippedLogic": "She writes in her menu every night."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She writes in her notebook where you write about your days every night.",
+        "correct": "She writes in her logbook every night.",
         "flippedLogic": "She writes in her menu every night."
       },
       {
-        "correct": "He kept a notebook where you write about your days during the trip.",
+        "correct": "He kept a logbook during the trip.",
         "flippedLogic": "He kept a map during the trip."
       },
       {
-        "correct": "I lost my notebook where you write about your days.",
+        "correct": "I lost my logbook.",
         "flippedLogic": "I lost my menu."
       }
     ],
@@ -18362,27 +18362,27 @@
       "She bought new gear for the trip."
     ],
     "plainMeaning": "the equipment that you need for an activity",
-    "everyday": "equipment for an activity",
+    "everyday": "kit",
     "everydays": [
-      "equipment for an activity",
-      "equipment for an activity",
-      "equipment for an activity"
+      "kit",
+      "kit",
+      "kit"
     ],
     "trueMeaningPair": {
-      "correct": "He packed all his equipment for an activity in the car.",
+      "correct": "He packed all his kit in the car.",
       "flippedLogic": "He packed all his food in the car."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He packed all his equipment for an activity in the car.",
+        "correct": "He packed all his kit in the car.",
         "flippedLogic": "He packed all his food in the car."
       },
       {
-        "correct": "The equipment for an activity is heavy.",
+        "correct": "The kit is heavy.",
         "flippedLogic": "The music is heavy."
       },
       {
-        "correct": "She bought new equipment for an activity for the trip.",
+        "correct": "She bought new kit for the trip.",
         "flippedLogic": "She bought new food for the trip."
       }
     ],
@@ -18479,27 +18479,27 @@
       "She cried during the ceremony."
     ],
     "plainMeaning": "a formal public event for a special occasion",
-    "everyday": "formal event for a special occasion",
+    "everyday": "ritual",
     "everydays": [
-      "formal event for a special occasion",
-      "formal event for a special occasion",
-      "formal event for a special occasion"
+      "ritual",
+      "ritual",
+      "ritual"
     ],
     "trueMeaningPair": {
-      "correct": "The formal event for a special occasion began at noon.",
+      "correct": "The ritual began at noon.",
       "flippedLogic": "The lesson began at noon."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The formal event for a special occasion began at noon.",
+        "correct": "The ritual began at noon.",
         "flippedLogic": "The lesson began at noon."
       },
       {
-        "correct": "We watched the formal event for a special occasion on TV.",
+        "correct": "We watched the ritual on TV.",
         "flippedLogic": "We watched the meal on TV."
       },
       {
-        "correct": "She cried during the formal event for a special occasion.",
+        "correct": "She cried during the ritual.",
         "flippedLogic": "She cried during the lesson."
       }
     ],
@@ -20349,27 +20349,27 @@
       "The shelter kept us dry."
     ],
     "plainMeaning": "a place that protects people from bad weather or danger",
-    "everyday": "place that protects people from rain or danger",
+    "everyday": "refuge",
     "everydays": [
-      "place that protects people from rain or danger",
-      "place that protects people from rain or danger",
-      "place that protects people from rain or danger"
+      "refuge",
+      "refuge",
+      "refuge"
     ],
     "trueMeaningPair": {
-      "correct": "We found a place that protects people from rain or danger under the tree.",
+      "correct": "We found a refuge under the tree.",
       "flippedLogic": "We found a palace under the tree."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We found a place that protects people from rain or danger under the tree.",
+        "correct": "We found a refuge under the tree.",
         "flippedLogic": "We found a palace under the tree."
       },
       {
-        "correct": "They ran to the place that protects people from rain or danger when the siren sounded.",
+        "correct": "They ran to the refuge when the siren sounded.",
         "flippedLogic": "They ran to the field when the siren sounded."
       },
       {
-        "correct": "The place that protects people from rain or danger kept us dry.",
+        "correct": "The refuge kept us dry.",
         "flippedLogic": "The palace kept us dry."
       }
     ],
@@ -20877,27 +20877,27 @@
       "The panda is an endangered species."
     ],
     "plainMeaning": "a kind of animal or plant that can have babies together",
-    "everyday": "kind of animal or plant",
+    "everyday": "breed",
     "everydays": [
-      "kind of animal or plant",
-      "kind of animal or plant",
-      "kind of animal or plant"
+      "breed",
+      "breed",
+      "breed"
     ],
     "trueMeaningPair": {
-      "correct": "This kind of animal or plant lives only in Australia.",
+      "correct": "This breed lives only in Australia.",
       "flippedLogic": "This farm lives only in Australia."
     },
     "trueMeaningPairs": [
       {
-        "correct": "This kind of animal or plant lives only in Australia.",
+        "correct": "This breed lives only in Australia.",
         "flippedLogic": "This farm lives only in Australia."
       },
       {
-        "correct": "Scientists found a new kind of animal or plant.",
+        "correct": "Scientists found a new breed.",
         "flippedLogic": "Scientists found a new farm."
       },
       {
-        "correct": "The panda is an endangered kind of animal or plant.",
+        "correct": "The panda is an endangered breed.",
         "flippedLogic": "The panda is an endangered forest."
       }
     ],
@@ -21006,27 +21006,27 @@
       "The airline canceled the flight."
     ],
     "plainMeaning": "a company that carries passengers in planes",
-    "everyday": "company that flies passengers in planes",
+    "everyday": "carrier",
     "everydays": [
-      "company that flies passengers in planes",
-      "company that flies passengers in planes",
-      "company that flies passengers in planes"
+      "carrier",
+      "carrier",
+      "carrier"
     ],
     "trueMeaningPair": {
-      "correct": "The company that flies passengers in planes lost my bag.",
+      "correct": "The carrier lost my bag.",
       "flippedLogic": "The bank lost my bag."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The company that flies passengers in planes lost my bag.",
+        "correct": "The carrier lost my bag.",
         "flippedLogic": "The bank lost my bag."
       },
       {
-        "correct": "Which company that flies passengers in planes are you flying with?",
+        "correct": "Which carrier are you flying with?",
         "flippedLogic": "Which hotel are you flying with?"
       },
       {
-        "correct": "The company that flies passengers in planes canceled the flight.",
+        "correct": "The carrier canceled the flight.",
         "flippedLogic": "The bank canceled the flight."
       }
     ],
@@ -21333,27 +21333,27 @@
       "He wrote a short paragraph."
     ],
     "plainMeaning": "a group of sentences about one idea that starts on a new line",
-    "everyday": "group of sentences about one idea",
+    "everyday": "text block",
     "everydays": [
-      "group of sentences about one idea",
-      "group of sentences about one idea",
-      "group of sentences about one idea"
+      "text block",
+      "text block",
+      "text block"
     ],
     "trueMeaningPair": {
-      "correct": "Read the first group of sentences about one idea.",
+      "correct": "Read the first text block.",
       "flippedLogic": "Read the first title."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Read the first group of sentences about one idea.",
+        "correct": "Read the first text block.",
         "flippedLogic": "Read the first title."
       },
       {
-        "correct": "Each group of sentences about one idea starts on a new line.",
+        "correct": "Each text block starts on a new line.",
         "flippedLogic": "Each title starts on a new line."
       },
       {
-        "correct": "He wrote a short group of sentences about one idea.",
+        "correct": "He wrote a short text block.",
         "flippedLogic": "He wrote a short letter."
       }
     ],
@@ -22211,27 +22211,27 @@
       "The catalog arrived in the mail."
     ],
     "plainMeaning": "a book or list that shows the things you can buy",
-    "everyday": "book listing things for sale",
+    "everyday": "product list",
     "everydays": [
-      "book listing things for sale",
-      "book listing things for sale",
-      "book listing things for sale"
+      "product list",
+      "product list",
+      "product list"
     ],
     "trueMeaningPair": {
-      "correct": "I ordered the shirt from the book listing things for sale.",
+      "correct": "I ordered the shirt from the product list.",
       "flippedLogic": "I ordered the shirt from the receipt."
     },
     "trueMeaningPairs": [
       {
-        "correct": "I ordered the shirt from the book listing things for sale.",
+        "correct": "I ordered the shirt from the product list.",
         "flippedLogic": "I ordered the shirt from the receipt."
       },
       {
-        "correct": "She looked through the book listing things for sale.",
+        "correct": "She looked through the product list.",
         "flippedLogic": "She looked through the diary."
       },
       {
-        "correct": "The book listing things for sale arrived in the mail.",
+        "correct": "The product list arrived in the mail.",
         "flippedLogic": "The receipt arrived in the mail."
       }
     ],
@@ -22889,27 +22889,27 @@
       "Pressure on the nerve caused pain."
     ],
     "plainMeaning": "a thin fiber in the body that sends signals between the brain and the body",
-    "everyday": "thin fiber that sends signals to the brain",
+    "everyday": "neural fiber",
     "everydays": [
-      "thin fiber that sends signals to the brain",
-      "thin fiber that sends signals to the brain",
-      "thin fiber that sends signals to the brain"
+      "neural fiber",
+      "neural fiber",
+      "neural fiber"
     ],
     "trueMeaningPair": {
-      "correct": "The dentist touched a thin fiber that sends signals to the brain.",
+      "correct": "The dentist touched a neural fiber.",
       "flippedLogic": "The dentist touched a bone."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The dentist touched a thin fiber that sends signals to the brain.",
+        "correct": "The dentist touched a neural fiber.",
         "flippedLogic": "The dentist touched a bone."
       },
       {
-        "correct": "The thin fiber that sends signals to the brain in his leg was damaged.",
+        "correct": "The neural fiber in his leg was damaged.",
         "flippedLogic": "The skin in his leg was damaged."
       },
       {
-        "correct": "Pressure on the thin fiber that sends signals to the brain caused pain.",
+        "correct": "Pressure on the neural fiber caused pain.",
         "flippedLogic": "Pressure on the bone caused pain."
       }
     ],
@@ -22952,27 +22952,27 @@
       "Children enjoy reading fiction."
     ],
     "plainMeaning": "stories about people and events that are not real",
-    "everyday": "stories that are made up",
+    "everyday": "made-up stories",
     "everydays": [
-      "stories that are made up",
-      "stories that are made up",
-      "stories that are made up"
+      "made-up stories",
+      "made-up stories",
+      "made-up stories"
     ],
     "trueMeaningPair": {
-      "correct": "She likes to read stories that are made up.",
+      "correct": "She likes to read made-up stories.",
       "flippedLogic": "She likes to read news."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She likes to read stories that are made up.",
+        "correct": "She likes to read made-up stories.",
         "flippedLogic": "She likes to read news."
       },
       {
-        "correct": "The library has a section for stories that are made up.",
+        "correct": "The library has a section for made-up stories.",
         "flippedLogic": "The library has a section for history."
       },
       {
-        "correct": "Children enjoy reading stories that are made up.",
+        "correct": "Children enjoy reading made-up stories.",
         "flippedLogic": "Children enjoy reading news."
       }
     ],
@@ -23270,27 +23270,27 @@
       "The liquid is hot."
     ],
     "plainMeaning": "a substance that flows and is not solid, like water",
-    "everyday": "substance that flows like water",
+    "everyday": "fluid",
     "everydays": [
-      "substance that flows like water",
-      "substance that flows like water",
-      "substance that flows like water"
+      "fluid",
+      "fluid",
+      "fluid"
     ],
     "trueMeaningPair": {
-      "correct": "Water is a substance that flows like water.",
+      "correct": "Water is a fluid.",
       "flippedLogic": "Water is a stone."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Water is a substance that flows like water.",
+        "correct": "Water is a fluid.",
         "flippedLogic": "Water is a stone."
       },
       {
-        "correct": "Pour the substance that flows like water into the glass.",
+        "correct": "Pour the fluid into the glass.",
         "flippedLogic": "Pour the powder into the glass."
       },
       {
-        "correct": "The substance that flows like water is hot.",
+        "correct": "The fluid is hot.",
         "flippedLogic": "The stone is hot."
       }
     ],
@@ -23528,27 +23528,27 @@
       "Every sentence needs a verb."
     ],
     "plainMeaning": "a word that shows an action or a state, such as run or be",
-    "everyday": "word that shows an action",
+    "everyday": "action word",
     "everydays": [
-      "word that shows an action",
-      "word that shows an action",
-      "word that shows an action"
+      "action word",
+      "action word",
+      "action word"
     ],
     "trueMeaningPair": {
-      "correct": "Run is a word that shows an action.",
+      "correct": "Run is an action word.",
       "flippedLogic": "Run is a noun."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Run is a word that shows an action.",
+        "correct": "Run is an action word.",
         "flippedLogic": "Run is a noun."
       },
       {
-        "correct": "Underline the word that shows an action in the sentence.",
+        "correct": "Underline the action word in the sentence.",
         "flippedLogic": "Underline the noun in the sentence."
       },
       {
-        "correct": "Every sentence needs a word that shows an action.",
+        "correct": "Every sentence needs an action word.",
         "flippedLogic": "Every sentence needs a noun."
       }
     ],
@@ -23669,27 +23669,27 @@
       "He wrote a comedy for the theater."
     ],
     "plainMeaning": "a funny movie, play or show that makes people laugh",
-    "everyday": "funny movie or play",
+    "everyday": "comic play",
     "everydays": [
-      "funny movie or play",
-      "funny movie or play",
-      "funny movie or play"
+      "comic play",
+      "comic play",
+      "comic play"
     ],
     "trueMeaningPair": {
-      "correct": "We watched a funny movie or play last night.",
+      "correct": "We watched a comic play last night.",
       "flippedLogic": "We watched a tragedy last night."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We watched a funny movie or play last night.",
+        "correct": "We watched a comic play last night.",
         "flippedLogic": "We watched a tragedy last night."
       },
       {
-        "correct": "The funny movie or play made everyone laugh.",
+        "correct": "The comic play made everyone laugh.",
         "flippedLogic": "The tragedy made everyone laugh."
       },
       {
-        "correct": "He wrote a funny movie or play for the theater.",
+        "correct": "He wrote a comic play for the theater.",
         "flippedLogic": "He wrote a documentary for the theater."
       }
     ],
@@ -23759,27 +23759,27 @@
       "There are billions of stars in the universe."
     ],
     "plainMeaning": "everything that exists, including all the stars and planets",
-    "everyday": "everything that exists, with all the stars",
+    "everyday": "cosmos",
     "everydays": [
-      "everything that exists, with all the stars",
-      "everything that exists, with all the stars",
-      "everything that exists, with all the stars"
+      "cosmos",
+      "cosmos",
+      "cosmos"
     ],
     "trueMeaningPair": {
-      "correct": "Scientists study the everything that exists, with all the stars.",
+      "correct": "Scientists study the cosmos.",
       "flippedLogic": "Scientists study the village."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Scientists study the everything that exists, with all the stars.",
+        "correct": "Scientists study the cosmos.",
         "flippedLogic": "Scientists study the village."
       },
       {
-        "correct": "The everything that exists, with all the stars is very old.",
+        "correct": "The cosmos is very old.",
         "flippedLogic": "The island is very old."
       },
       {
-        "correct": "There are billions of stars in the everything that exists, with all the stars.",
+        "correct": "There are billions of stars in the cosmos.",
         "flippedLogic": "There are billions of stars in the island."
       }
     ],
@@ -23927,27 +23927,27 @@
       "She smiled in the portrait."
     ],
     "plainMeaning": "a painting or photograph of a person",
-    "everyday": "picture of a person's face",
+    "everyday": "face painting",
     "everydays": [
-      "picture of a person's face",
-      "picture of a person's face",
-      "picture of a person's face"
+      "face painting",
+      "face painting",
+      "face painting"
     ],
     "trueMeaningPair": {
-      "correct": "The artist painted a picture of a person's face.",
+      "correct": "The artist painted a face painting.",
       "flippedLogic": "The artist painted a map."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The artist painted a picture of a person's face.",
+        "correct": "The artist painted a face painting.",
         "flippedLogic": "The artist painted a map."
       },
       {
-        "correct": "The picture of a person's face hangs in the hall.",
+        "correct": "The face painting hangs in the hall.",
         "flippedLogic": "The landscape hangs in the hall."
       },
       {
-        "correct": "She smiled in the picture of a person's face.",
+        "correct": "She smiled in the face painting.",
         "flippedLogic": "She smiled in the map."
       }
     ],
@@ -25980,27 +25980,27 @@
       "Every sentence has a noun."
     ],
     "plainMeaning": "a word that names a person, a place or a thing",
-    "everyday": "word that names a thing",
+    "everyday": "naming word",
     "everydays": [
-      "word that names a thing",
-      "word that names a thing",
-      "word that names a thing"
+      "naming word",
+      "naming word",
+      "naming word"
     ],
     "trueMeaningPair": {
-      "correct": "Table is a word that names a thing.",
+      "correct": "Table is a naming word.",
       "flippedLogic": "Table is a verb."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Table is a word that names a thing.",
+        "correct": "Table is a naming word.",
         "flippedLogic": "Table is a verb."
       },
       {
-        "correct": "Underline the word that names a thing in the sentence.",
+        "correct": "Underline the naming word in the sentence.",
         "flippedLogic": "Underline the verb in the sentence."
       },
       {
-        "correct": "Every sentence has a word that names a thing.",
+        "correct": "Every sentence has a naming word.",
         "flippedLogic": "Every sentence has an adjective."
       }
     ],

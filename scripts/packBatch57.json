@@ -7,11 +7,11 @@
    "The pole fell during the storm."
   ],
   "plainMeaning": "a long thin post made of wood or metal",
-  "everyday": "long thin post",
+  "everyday": "post",
   "everydays": [
-   "long thin post",
-   "long thin post",
-   "long thin post"
+   "post",
+   "post",
+   "post"
   ],
   "hebrew": "עמוד",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "A bird sat on the long thin post.",
+    "A bird sat on the post.",
     "A bird sat on the bowl."
    ],
    [
-    "He tied the rope to the long thin post.",
+    "He tied the rope to the post.",
     "He tied the rope to the brick."
    ],
    [
-    "The long thin post fell during the storm.",
+    "The post fell during the storm.",
     "The bowl fell during the storm."
    ]
   ]
@@ -41,11 +41,11 @@
    "Can you find the radius of this circle?"
   ],
   "plainMeaning": "the distance from the center of a circle to its edge",
-  "everyday": "distance from the center to the edge",
+  "everyday": "center-to-edge distance",
   "everydays": [
-   "distance from the center to the edge",
-   "distance from the center to the edge",
-   "distance from the center to the edge"
+   "center-to-edge distance",
+   "center-to-edge distance",
+   "center-to-edge distance"
   ],
   "hebrew": "רדיוס",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "The distance from the center to the edge is half of the diameter.",
+    "The center-to-edge distance is half of the diameter.",
     "The color is half of the diameter."
    ],
    [
-    "Measure the distance from the center to the edge with a ruler.",
+    "Measure the center-to-edge distance with a ruler.",
     "Measure the weight with a ruler."
    ],
    [
-    "Can you find the distance from the center to the edge of this circle?",
+    "Can you find the center-to-edge distance of this circle?",
     "Can you find the color of this circle?"
    ]
   ]
@@ -75,11 +75,11 @@
    "Say the word one syllable at a time."
   ],
   "plainMeaning": "a part of a word that has one vowel sound",
-  "everyday": "part of a word with one vowel sound",
+  "everyday": "sound unit",
   "everydays": [
-   "part of a word with one vowel sound",
-   "part of a word with one vowel sound",
-   "part of a word with one vowel sound"
+   "sound unit",
+   "sound unit",
+   "sound unit"
   ],
   "hebrew": "הברה",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "Clap once for each part of a word with one vowel sound.",
+    "Clap once for each sound unit.",
     "Clap once for each sentence."
    ],
    [
-    "The first part of a word with one vowel sound is stressed.",
+    "The first sound unit is stressed.",
     "The first paragraph is stressed."
    ],
    [
-    "Say the word one part of a word with one vowel sound at a time.",
+    "Say the word one sound unit at a time.",
     "Say the word one sentence at a time."
    ]
   ]
@@ -109,11 +109,11 @@
    "The teacher chose a new textbook."
   ],
   "plainMeaning": "a book that students use to study a subject",
-  "everyday": "book used for studying a subject",
+  "everyday": "course book",
   "everydays": [
-   "book used for studying a subject",
-   "book used for studying a subject",
-   "book used for studying a subject"
+   "course book",
+   "course book",
+   "course book"
   ],
   "hebrew": "ספר לימוד",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "She read the book used for studying a subject before the exam.",
+    "She read the course book before the exam.",
     "She read the novel before the exam."
    ],
    [
-    "My book used for studying a subject is heavy.",
+    "My course book is heavy.",
     "My newspaper is heavy."
    ],
    [
-    "The teacher chose a new book used for studying a subject.",
+    "The teacher chose a new course book.",
     "The teacher chose a new novel."
    ]
   ]
@@ -143,11 +143,11 @@
    "The president spoke about the treaty."
   ],
   "plainMeaning": "a formal written agreement between countries",
-  "everyday": "formal agreement between countries",
+  "everyday": "pact",
   "everydays": [
-   "formal agreement between countries",
-   "formal agreement between countries",
-   "formal agreement between countries"
+   "pact",
+   "pact",
+   "pact"
   ],
   "hebrew": "הסכם",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "The countries signed the formal agreement between countries.",
+    "The countries signed the pact.",
     "The countries signed the flag."
    ],
    [
-    "The formal agreement between countries ended the fighting.",
+    "The pact ended the fighting.",
     "The flag ended the fighting."
    ],
    [
-    "The president spoke about the formal agreement between countries.",
+    "The president spoke about the pact.",
     "The president spoke about the letter."
    ]
   ]
@@ -177,11 +177,11 @@
    "The sign is shaped like a triangle."
   ],
   "plainMeaning": "a flat shape with three straight sides and three corners",
-  "everyday": "shape with three sides",
+  "everyday": "three-sided shape",
   "everydays": [
-   "shape with three sides",
-   "shape with three sides",
-   "shape with three sides"
+   "three-sided shape",
+   "three-sided shape",
+   "three-sided shape"
   ],
   "hebrew": "משולש",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "She drew a shape with three sides on the board.",
+    "She drew a three-sided shape on the board.",
     "She drew a circle on the board."
    ],
    [
-    "The shape with three sides has three corners.",
+    "The three-sided shape has three corners.",
     "The square has three corners."
    ],
    [
-    "The sign is shaped like a shape with three sides.",
+    "The sign is shaped like a three-sided shape.",
     "The sign is shaped like a circle."
    ]
   ]
@@ -211,11 +211,11 @@
    "The tumor is growing slowly."
   ],
   "plainMeaning": "a lump that grows in the body when cells grow in the wrong way",
-  "everyday": "lump that grows in the body",
+  "everyday": "growth",
   "everydays": [
-   "lump that grows in the body",
-   "lump that grows in the body",
-   "lump that grows in the body"
+   "growth",
+   "growth",
+   "growth"
   ],
   "hebrew": "גידול",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "The doctor found a lump that grows in the body in his lung.",
+    "The doctor found a growth in his lung.",
     "The doctor found a scar in his lung."
    ],
    [
-    "The lump that grows in the body was removed.",
+    "The growth was removed.",
     "The bruise was removed."
    ],
    [
-    "The lump that grows in the body is growing slowly.",
+    "The growth is growing slowly.",
     "The scar is growing slowly."
    ]
   ]
@@ -245,11 +245,11 @@
    "The workshop smells of wood."
   ],
   "plainMeaning": "a room or building where people make or fix things",
-  "everyday": "room where things are made or fixed",
+  "everyday": "garage",
   "everydays": [
-   "room where things are made or fixed",
-   "room where things are made or fixed",
-   "room where things are made or fixed"
+   "garage",
+   "garage",
+   "garage"
   ],
   "hebrew": "בית מלאכה",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "My father fixes bikes in his room where things are made or fixed.",
+    "My father fixes bikes in his garage.",
     "My father fixes bikes in his office."
    ],
    [
-    "She keeps her tools in the room where things are made or fixed.",
+    "She keeps her tools in the garage.",
     "She keeps her tools in the kitchen."
    ],
    [
-    "The room where things are made or fixed smells of wood.",
+    "The garage smells of wood.",
     "The office smells of wood."
    ]
   ]
@@ -279,11 +279,11 @@
    "The semester is almost over."
   ],
   "plainMeaning": "one of the two main parts of a school or university year",
-  "everyday": "half of a school year",
+  "everyday": "term",
   "everydays": [
-   "half of a school year",
-   "half of a school year",
-   "half of a school year"
+   "term",
+   "term",
+   "term"
   ],
   "hebrew": "סמסטר",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "The first half of a school year ends in January.",
+    "The first term ends in January.",
     "The first weekend ends in January."
    ],
    [
-    "She will study abroad next half of a school year.",
+    "She will study abroad next term.",
     "She will study abroad next holiday."
    ],
    [
-    "The half of a school year is almost over.",
+    "The term is almost over.",
     "The weekend is almost over."
    ]
   ]
@@ -313,11 +313,11 @@
    "My tutor explained the problem."
   ],
   "plainMeaning": "a teacher who works with one student or a small group",
-  "everyday": "private teacher",
+  "everyday": "coach",
   "everydays": [
-   "private teacher",
-   "private teacher",
-   "private teacher"
+   "coach",
+   "coach",
+   "coach"
   ],
   "hebrew": "מורה פרטי",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "He hired a private teacher to help him.",
+    "He hired a coach to help him.",
     "He hired a doctor to help him."
    ],
    [
-    "The private teacher came to our house on Tuesday.",
+    "The coach came to our house on Tuesday.",
     "The driver came to our house on Tuesday."
    ],
    [
-    "My private teacher explained the problem.",
+    "My coach explained the problem.",
     "My doctor explained the problem."
    ]
   ]

@@ -874,27 +874,27 @@
       "There was a lump of coal in the box."
     ],
     "plainMeaning": "a small solid piece of something with no clear shape",
-    "everyday": "small hard piece",
+    "everyday": "chunk",
     "everydays": [
-      "small hard piece",
-      "small hard piece",
-      "small hard piece"
+      "chunk",
+      "chunk",
+      "chunk"
     ],
     "trueMeaningPair": {
-      "correct": "She put a small hard piece of sugar in her tea.",
+      "correct": "She put a chunk of sugar in her tea.",
       "flippedLogic": "She put a drop of sugar in her tea."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She put a small hard piece of sugar in her tea.",
+        "correct": "She put a chunk of sugar in her tea.",
         "flippedLogic": "She put a drop of sugar in her tea."
       },
       {
-        "correct": "He felt a small hard piece under his skin.",
+        "correct": "He felt a chunk under his skin.",
         "flippedLogic": "He felt a slice under his skin."
       },
       {
-        "correct": "There was a small hard piece of coal in the box.",
+        "correct": "There was a chunk of coal in the box.",
         "flippedLogic": "There was a drop of coal in the box."
       }
     ],
@@ -1851,27 +1851,27 @@
       "The lab spilled some mercury."
     ],
     "plainMeaning": "a heavy silver metal that is liquid at room temperature",
-    "everyday": "silver metal that is a liquid",
+    "everyday": "quicksilver",
     "everydays": [
-      "silver metal that is a liquid",
-      "silver metal that is a liquid",
-      "silver metal that is a liquid"
+      "quicksilver",
+      "quicksilver",
+      "quicksilver"
     ],
     "trueMeaningPair": {
-      "correct": "The old thermometer contains silver metal that is a liquid.",
+      "correct": "The old thermometer contains quicksilver.",
       "flippedLogic": "The old thermometer contains milk."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The old thermometer contains silver metal that is a liquid.",
+        "correct": "The old thermometer contains quicksilver.",
         "flippedLogic": "The old thermometer contains milk."
       },
       {
-        "correct": "Be careful with the silver metal that is a liquid.",
+        "correct": "Be careful with the quicksilver.",
         "flippedLogic": "Be careful with the oil."
       },
       {
-        "correct": "The lab spilled some silver metal that is a liquid.",
+        "correct": "The lab spilled some quicksilver.",
         "flippedLogic": "The lab spilled some milk."
       }
     ],
@@ -2335,27 +2335,27 @@
       "The country built a new missile."
     ],
     "plainMeaning": "a weapon that flies through the air and explodes when it hits something",
-    "everyday": "flying weapon that explodes",
+    "everyday": "rocket",
     "everydays": [
-      "flying weapon that explodes",
-      "flying weapon that explodes",
-      "flying weapon that explodes"
+      "rocket",
+      "rocket",
+      "rocket"
     ],
     "trueMeaningPair": {
-      "correct": "The army fired a flying weapon that explodes.",
+      "correct": "The army fired a rocket.",
       "flippedLogic": "The army fired a kite."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The army fired a flying weapon that explodes.",
+        "correct": "The army fired a rocket.",
         "flippedLogic": "The army fired a kite."
       },
       {
-        "correct": "The flying weapon that explodes hit the target.",
+        "correct": "The rocket hit the target.",
         "flippedLogic": "The balloon hit the target."
       },
       {
-        "correct": "The country built a new flying weapon that explodes.",
+        "correct": "The country built a new rocket.",
         "flippedLogic": "The country built a new kite."
       }
     ],
@@ -4412,27 +4412,27 @@
       "The surgeon removed the damaged organ."
     ],
     "plainMeaning": "a part of the body, such as the heart or liver, that has a special job",
-    "everyday": "body part with a special job",
+    "everyday": "body part",
     "everydays": [
-      "body part with a special job",
-      "body part with a special job",
-      "body part with a special job"
+      "body part",
+      "body part",
+      "body part"
     ],
     "trueMeaningPair": {
-      "correct": "The heart is the most important body part with a special job.",
+      "correct": "The heart is the most important body part.",
       "flippedLogic": "The heart is the most important hair."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The heart is the most important body part with a special job.",
+        "correct": "The heart is the most important body part.",
         "flippedLogic": "The heart is the most important hair."
       },
       {
-        "correct": "He needed a new body part with a special job after the accident.",
+        "correct": "He needed a new body part after the accident.",
         "flippedLogic": "He needed a new nail after the accident."
       },
       {
-        "correct": "The surgeon removed the damaged body part with a special job.",
+        "correct": "The surgeon removed the damaged body part.",
         "flippedLogic": "The surgeon removed the damaged hair."
       }
     ],
@@ -4782,27 +4782,27 @@
       "There is little oxygen on the mountain top."
     ],
     "plainMeaning": "the gas in the air that people and animals need to breathe",
-    "everyday": "gas that people breathe to stay alive",
+    "everyday": "breathable gas",
     "everydays": [
-      "gas that people breathe to stay alive",
-      "gas that people breathe to stay alive",
-      "gas that people breathe to stay alive"
+      "breathable gas",
+      "breathable gas",
+      "breathable gas"
     ],
     "trueMeaningPair": {
-      "correct": "We need gas that people breathe to stay alive to live.",
+      "correct": "We need breathable gas to live.",
       "flippedLogic": "We need smoke to live."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We need gas that people breathe to stay alive to live.",
+        "correct": "We need breathable gas to live.",
         "flippedLogic": "We need smoke to live."
       },
       {
-        "correct": "Plants give off gas that people breathe to stay alive.",
+        "correct": "Plants give off breathable gas.",
         "flippedLogic": "Plants give off dust."
       },
       {
-        "correct": "There is little gas that people breathe to stay alive on the mountain top.",
+        "correct": "There is little breathable gas on the mountain top.",
         "flippedLogic": "There is little smoke on the mountain top."
       }
     ],
@@ -4990,27 +4990,27 @@
       "He carried the parcel to the post office."
     ],
     "plainMeaning": "a package that is sent by post",
-    "everyday": "package sent by post",
+    "everyday": "package",
     "everydays": [
-      "package sent by post",
-      "package sent by post",
-      "package sent by post"
+      "package",
+      "package",
+      "package"
     ],
     "trueMeaningPair": {
-      "correct": "I got a package sent by post from my aunt.",
+      "correct": "I got a package from my aunt.",
       "flippedLogic": "I got a letter from my aunt."
     },
     "trueMeaningPairs": [
       {
-        "correct": "I got a package sent by post from my aunt.",
+        "correct": "I got a package from my aunt.",
         "flippedLogic": "I got a letter from my aunt."
       },
       {
-        "correct": "The package sent by post arrived on Monday.",
+        "correct": "The package arrived on Monday.",
         "flippedLogic": "The suitcase arrived on Monday."
       },
       {
-        "correct": "He carried the package sent by post to the post office.",
+        "correct": "He carried the package to the post office.",
         "flippedLogic": "He carried the suitcase to the post office."
       }
     ],
@@ -5310,27 +5310,27 @@
       "The king taxed every peasant."
     ],
     "plainMeaning": "a poor person who worked on the land in the past",
-    "everyday": "poor farmer who lived long ago",
+    "everyday": "serf",
     "everydays": [
-      "poor farmer who lived long ago",
-      "poor farmer who lived long ago",
-      "poor farmer who lived long ago"
+      "serf",
+      "serf",
+      "serf"
     ],
     "trueMeaningPair": {
-      "correct": "The poor farmer who lived long ago worked in the field all day.",
+      "correct": "The serf worked in the field all day.",
       "flippedLogic": "The king worked in the field all day."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The poor farmer who lived long ago worked in the field all day.",
+        "correct": "The serf worked in the field all day.",
         "flippedLogic": "The king worked in the field all day."
       },
       {
-        "correct": "A poor farmer who lived long ago sold eggs at the market.",
+        "correct": "A serf sold eggs at the market.",
         "flippedLogic": "A knight sold eggs at the market."
       },
       {
-        "correct": "The king taxed every poor farmer who lived long ago.",
+        "correct": "The king taxed every serf.",
         "flippedLogic": "The king taxed every knight."
       }
     ],
@@ -5427,27 +5427,27 @@
       "The pest damaged the garden."
     ],
     "plainMeaning": "a small animal or insect that harms crops or plants",
-    "everyday": "small animal that harms plants",
+    "everyday": "critter",
     "everydays": [
-      "small animal that harms plants",
-      "small animal that harms plants",
-      "small animal that harms plants"
+      "critter",
+      "critter",
+      "critter"
     ],
     "trueMeaningPair": {
-      "correct": "The farmer fought the small animal that harms plants.",
+      "correct": "The farmer fought the critter.",
       "flippedLogic": "The farmer fought the pet."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The farmer fought the small animal that harms plants.",
+        "correct": "The farmer fought the critter.",
         "flippedLogic": "The farmer fought the pet."
       },
       {
-        "correct": "A small animal that harms plants ate the crops.",
+        "correct": "A critter ate the crops.",
         "flippedLogic": "A guest ate the crops."
       },
       {
-        "correct": "The small animal that harms plants damaged the garden.",
+        "correct": "The critter damaged the garden.",
         "flippedLogic": "The guest damaged the garden."
       }
     ],

@@ -879,27 +879,27 @@
       "The spider made a strand of silk."
     ],
     "plainMeaning": "a single thin thread or hair",
-    "everyday": "single thin thread",
+    "everyday": "fiber",
     "everydays": [
-      "single thin thread",
-      "single thin thread",
-      "single thin thread"
+      "fiber",
+      "fiber",
+      "fiber"
     ],
     "trueMeaningPair": {
-      "correct": "A single thin thread of hair fell on her face.",
+      "correct": "A fiber of hair fell on her face.",
       "flippedLogic": "A rope of hair fell on her face."
     },
     "trueMeaningPairs": [
       {
-        "correct": "A single thin thread of hair fell on her face.",
+        "correct": "A fiber of hair fell on her face.",
         "flippedLogic": "A rope of hair fell on her face."
       },
       {
-        "correct": "She pulled a single thin thread from the sweater.",
+        "correct": "She pulled a fiber from the sweater.",
         "flippedLogic": "She pulled a wig from the sweater."
       },
       {
-        "correct": "The spider made a single thin thread of silk.",
+        "correct": "The spider made a fiber of silk.",
         "flippedLogic": "The spider made a rope of silk."
       }
     ],
@@ -1613,27 +1613,27 @@
       "Say the word one syllable at a time."
     ],
     "plainMeaning": "a part of a word that has one vowel sound",
-    "everyday": "part of a word with one vowel sound",
+    "everyday": "sound unit",
     "everydays": [
-      "part of a word with one vowel sound",
-      "part of a word with one vowel sound",
-      "part of a word with one vowel sound"
+      "sound unit",
+      "sound unit",
+      "sound unit"
     ],
     "trueMeaningPair": {
-      "correct": "Clap once for each part of a word with one vowel sound.",
+      "correct": "Clap once for each sound unit.",
       "flippedLogic": "Clap once for each sentence."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Clap once for each part of a word with one vowel sound.",
+        "correct": "Clap once for each sound unit.",
         "flippedLogic": "Clap once for each sentence."
       },
       {
-        "correct": "The first part of a word with one vowel sound is stressed.",
+        "correct": "The first sound unit is stressed.",
         "flippedLogic": "The first paragraph is stressed."
       },
       {
-        "correct": "Say the word one part of a word with one vowel sound at a time.",
+        "correct": "Say the word one sound unit at a time.",
         "flippedLogic": "Say the word one sentence at a time."
       }
     ],
@@ -2124,27 +2124,27 @@
       "The teacher chose a new textbook."
     ],
     "plainMeaning": "a book that students use to study a subject",
-    "everyday": "book used for studying a subject",
+    "everyday": "course book",
     "everydays": [
-      "book used for studying a subject",
-      "book used for studying a subject",
-      "book used for studying a subject"
+      "course book",
+      "course book",
+      "course book"
     ],
     "trueMeaningPair": {
-      "correct": "She read the book used for studying a subject before the exam.",
+      "correct": "She read the course book before the exam.",
       "flippedLogic": "She read the novel before the exam."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She read the book used for studying a subject before the exam.",
+        "correct": "She read the course book before the exam.",
         "flippedLogic": "She read the novel before the exam."
       },
       {
-        "correct": "My book used for studying a subject is heavy.",
+        "correct": "My course book is heavy.",
         "flippedLogic": "My newspaper is heavy."
       },
       {
-        "correct": "The teacher chose a new book used for studying a subject.",
+        "correct": "The teacher chose a new course book.",
         "flippedLogic": "The teacher chose a new novel."
       }
     ],
@@ -3108,27 +3108,27 @@
       "The president spoke about the treaty."
     ],
     "plainMeaning": "a formal written agreement between countries",
-    "everyday": "formal agreement between countries",
+    "everyday": "pact",
     "everydays": [
-      "formal agreement between countries",
-      "formal agreement between countries",
-      "formal agreement between countries"
+      "pact",
+      "pact",
+      "pact"
     ],
     "trueMeaningPair": {
-      "correct": "The countries signed the formal agreement between countries.",
+      "correct": "The countries signed the pact.",
       "flippedLogic": "The countries signed the flag."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The countries signed the formal agreement between countries.",
+        "correct": "The countries signed the pact.",
         "flippedLogic": "The countries signed the flag."
       },
       {
-        "correct": "The formal agreement between countries ended the fighting.",
+        "correct": "The pact ended the fighting.",
         "flippedLogic": "The flag ended the fighting."
       },
       {
-        "correct": "The president spoke about the formal agreement between countries.",
+        "correct": "The president spoke about the pact.",
         "flippedLogic": "The president spoke about the letter."
       }
     ],
@@ -3186,27 +3186,27 @@
       "The sign is shaped like a triangle."
     ],
     "plainMeaning": "a flat shape with three straight sides and three corners",
-    "everyday": "shape with three sides",
+    "everyday": "three-sided shape",
     "everydays": [
-      "shape with three sides",
-      "shape with three sides",
-      "shape with three sides"
+      "three-sided shape",
+      "three-sided shape",
+      "three-sided shape"
     ],
     "trueMeaningPair": {
-      "correct": "She drew a shape with three sides on the board.",
+      "correct": "She drew a three-sided shape on the board.",
       "flippedLogic": "She drew a circle on the board."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She drew a shape with three sides on the board.",
+        "correct": "She drew a three-sided shape on the board.",
         "flippedLogic": "She drew a circle on the board."
       },
       {
-        "correct": "The shape with three sides has three corners.",
+        "correct": "The three-sided shape has three corners.",
         "flippedLogic": "The square has three corners."
       },
       {
-        "correct": "The sign is shaped like a shape with three sides.",
+        "correct": "The sign is shaped like a three-sided shape.",
         "flippedLogic": "The sign is shaped like a circle."
       }
     ],
@@ -3371,27 +3371,27 @@
       "The tumor is growing slowly."
     ],
     "plainMeaning": "a lump that grows in the body when cells grow in the wrong way",
-    "everyday": "lump that grows in the body",
+    "everyday": "growth",
     "everydays": [
-      "lump that grows in the body",
-      "lump that grows in the body",
-      "lump that grows in the body"
+      "growth",
+      "growth",
+      "growth"
     ],
     "trueMeaningPair": {
-      "correct": "The doctor found a lump that grows in the body in his lung.",
+      "correct": "The doctor found a growth in his lung.",
       "flippedLogic": "The doctor found a scar in his lung."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The doctor found a lump that grows in the body in his lung.",
+        "correct": "The doctor found a growth in his lung.",
         "flippedLogic": "The doctor found a scar in his lung."
       },
       {
-        "correct": "The lump that grows in the body was removed.",
+        "correct": "The growth was removed.",
         "flippedLogic": "The bruise was removed."
       },
       {
-        "correct": "The lump that grows in the body is growing slowly.",
+        "correct": "The growth is growing slowly.",
         "flippedLogic": "The scar is growing slowly."
       }
     ],
@@ -3449,27 +3449,27 @@
       "My tutor explained the problem."
     ],
     "plainMeaning": "a teacher who works with one student or a small group",
-    "everyday": "private teacher",
+    "everyday": "coach",
     "everydays": [
-      "private teacher",
-      "private teacher",
-      "private teacher"
+      "coach",
+      "coach",
+      "coach"
     ],
     "trueMeaningPair": {
-      "correct": "He hired a private teacher to help him.",
+      "correct": "He hired a coach to help him.",
       "flippedLogic": "He hired a doctor to help him."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He hired a private teacher to help him.",
+        "correct": "He hired a coach to help him.",
         "flippedLogic": "He hired a doctor to help him."
       },
       {
-        "correct": "The private teacher came to our house on Tuesday.",
+        "correct": "The coach came to our house on Tuesday.",
         "flippedLogic": "The driver came to our house on Tuesday."
       },
       {
-        "correct": "My private teacher explained the problem.",
+        "correct": "My coach explained the problem.",
         "flippedLogic": "My doctor explained the problem."
       }
     ],
@@ -4182,27 +4182,27 @@
       "The plumber fixed the valve."
     ],
     "plainMeaning": "a part that opens and closes to control the flow of a liquid or gas",
-    "everyday": "part that controls the flow of water",
+    "everyday": "tap",
     "everydays": [
-      "part that controls the flow of water",
-      "part that controls the flow of water",
-      "part that controls the flow of water"
+      "tap",
+      "tap",
+      "tap"
     ],
     "trueMeaningPair": {
-      "correct": "He turned the part that controls the flow of water to stop the water.",
+      "correct": "He turned the tap to stop the water.",
       "flippedLogic": "He turned the lid to stop the water."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He turned the part that controls the flow of water to stop the water.",
+        "correct": "He turned the tap to stop the water.",
         "flippedLogic": "He turned the lid to stop the water."
       },
       {
-        "correct": "The part that controls the flow of water was leaking.",
+        "correct": "The tap was leaking.",
         "flippedLogic": "The wheel was leaking."
       },
       {
-        "correct": "The plumber fixed the part that controls the flow of water.",
+        "correct": "The plumber fixed the tap.",
         "flippedLogic": "The plumber fixed the lid."
       }
     ],
@@ -5071,27 +5071,27 @@
       "The workshop smells of wood."
     ],
     "plainMeaning": "a room or building where people make or fix things",
-    "everyday": "room where things are made or fixed",
+    "everyday": "garage",
     "everydays": [
-      "room where things are made or fixed",
-      "room where things are made or fixed",
-      "room where things are made or fixed"
+      "garage",
+      "garage",
+      "garage"
     ],
     "trueMeaningPair": {
-      "correct": "My father fixes bikes in his room where things are made or fixed.",
+      "correct": "My father fixes bikes in his garage.",
       "flippedLogic": "My father fixes bikes in his office."
     },
     "trueMeaningPairs": [
       {
-        "correct": "My father fixes bikes in his room where things are made or fixed.",
+        "correct": "My father fixes bikes in his garage.",
         "flippedLogic": "My father fixes bikes in his office."
       },
       {
-        "correct": "She keeps her tools in the room where things are made or fixed.",
+        "correct": "She keeps her tools in the garage.",
         "flippedLogic": "She keeps her tools in the kitchen."
       },
       {
-        "correct": "The room where things are made or fixed smells of wood.",
+        "correct": "The garage smells of wood.",
         "flippedLogic": "The office smells of wood."
       }
     ],

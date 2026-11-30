@@ -482,27 +482,27 @@
       "The pole fell during the storm."
     ],
     "plainMeaning": "a long thin post made of wood or metal",
-    "everyday": "long thin post",
+    "everyday": "post",
     "everydays": [
-      "long thin post",
-      "long thin post",
-      "long thin post"
+      "post",
+      "post",
+      "post"
     ],
     "trueMeaningPair": {
-      "correct": "A bird sat on the long thin post.",
+      "correct": "A bird sat on the post.",
       "flippedLogic": "A bird sat on the bowl."
     },
     "trueMeaningPairs": [
       {
-        "correct": "A bird sat on the long thin post.",
+        "correct": "A bird sat on the post.",
         "flippedLogic": "A bird sat on the bowl."
       },
       {
-        "correct": "He tied the rope to the long thin post.",
+        "correct": "He tied the rope to the post.",
         "flippedLogic": "He tied the rope to the brick."
       },
       {
-        "correct": "The long thin post fell during the storm.",
+        "correct": "The post fell during the storm.",
         "flippedLogic": "The bowl fell during the storm."
       }
     ],
@@ -983,27 +983,27 @@
       "Small fish hide from the predator."
     ],
     "plainMeaning": "an animal that hunts and eats other animals",
-    "everyday": "animal that hunts other animals",
+    "everyday": "hunter",
     "everydays": [
-      "animal that hunts other animals",
-      "animal that hunts other animals",
-      "animal that hunts other animals"
+      "hunter",
+      "hunter",
+      "hunter"
     ],
     "trueMeaningPair": {
-      "correct": "The lion is a fierce animal that hunts other animals.",
+      "correct": "The lion is a fierce hunter.",
       "flippedLogic": "The lion is a fierce pet."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The lion is a fierce animal that hunts other animals.",
+        "correct": "The lion is a fierce hunter.",
         "flippedLogic": "The lion is a fierce pet."
       },
       {
-        "correct": "The animal that hunts other animals waited in the grass.",
+        "correct": "The hunter waited in the grass.",
         "flippedLogic": "The pet waited in the grass."
       },
       {
-        "correct": "Small fish hide from the animal that hunts other animals.",
+        "correct": "Small fish hide from the hunter.",
         "flippedLogic": "Small fish hide from the victim."
       }
     ],
@@ -1241,27 +1241,27 @@
       "The wolf watched the prey."
     ],
     "plainMeaning": "an animal that is hunted and eaten by another animal",
-    "everyday": "animal that others hunt",
+    "everyday": "hunted animal",
     "everydays": [
-      "animal that others hunt",
-      "animal that others hunt",
-      "animal that others hunt"
+      "hunted animal",
+      "hunted animal",
+      "hunted animal"
     ],
     "trueMeaningPair": {
-      "correct": "The lion chased the animal that others hunt.",
+      "correct": "The lion chased the hunted animal.",
       "flippedLogic": "The lion chased the hunter."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The lion chased the animal that others hunt.",
+        "correct": "The lion chased the hunted animal.",
         "flippedLogic": "The lion chased the hunter."
       },
       {
-        "correct": "The animal that others hunt ran into the forest.",
+        "correct": "The hunted animal ran into the forest.",
         "flippedLogic": "The owner ran into the forest."
       },
       {
-        "correct": "The wolf watched the animal that others hunt.",
+        "correct": "The wolf watched the hunted animal.",
         "flippedLogic": "The wolf watched the owner."
       }
     ],
@@ -2013,27 +2013,27 @@
       "He felt a weak pulse."
     ],
     "plainMeaning": "the regular beat of the heart that you can feel in your wrist",
-    "everyday": "beat of the heart felt in the wrist",
+    "everyday": "heartbeat",
     "everydays": [
-      "beat of the heart felt in the wrist",
-      "beat of the heart felt in the wrist",
-      "beat of the heart felt in the wrist"
+      "heartbeat",
+      "heartbeat",
+      "heartbeat"
     ],
     "trueMeaningPair": {
-      "correct": "The nurse checked his beat of the heart felt in the wrist.",
+      "correct": "The nurse checked his heartbeat.",
       "flippedLogic": "The nurse checked his breath."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The nurse checked his beat of the heart felt in the wrist.",
+        "correct": "The nurse checked his heartbeat.",
         "flippedLogic": "The nurse checked his breath."
       },
       {
-        "correct": "Her beat of the heart felt in the wrist was fast.",
+        "correct": "Her heartbeat was fast.",
         "flippedLogic": "Her sneeze was fast."
       },
       {
-        "correct": "He felt a weak beat of the heart felt in the wrist.",
+        "correct": "He felt a weak heartbeat.",
         "flippedLogic": "He felt a weak sneeze."
       }
     ],
@@ -2208,27 +2208,27 @@
       "We did a puzzle on the rainy day."
     ],
     "plainMeaning": "a game or toy in which you fit pieces together, or a problem that is hard to solve",
-    "everyday": "game of fitting pieces together",
+    "everyday": "jigsaw",
     "everydays": [
-      "game of fitting pieces together",
-      "game of fitting pieces together",
-      "game of fitting pieces together"
+      "jigsaw",
+      "jigsaw",
+      "jigsaw"
     ],
     "trueMeaningPair": {
-      "correct": "The child finished the game of fitting pieces together.",
+      "correct": "The child finished the jigsaw.",
       "flippedLogic": "The child finished the song."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The child finished the game of fitting pieces together.",
+        "correct": "The child finished the jigsaw.",
         "flippedLogic": "The child finished the song."
       },
       {
-        "correct": "The game of fitting pieces together has a thousand pieces.",
+        "correct": "The jigsaw has a thousand pieces.",
         "flippedLogic": "The song has a thousand pieces."
       },
       {
-        "correct": "We did a game of fitting pieces together on the rainy day.",
+        "correct": "We did a jigsaw on the rainy day.",
         "flippedLogic": "We did a race on the rainy day."
       }
     ],
@@ -2481,27 +2481,27 @@
       "The rack is full of bottles."
     ],
     "plainMeaning": "a frame with bars or shelves for holding things",
-    "everyday": "frame for holding things",
+    "everyday": "stand",
     "everydays": [
-      "frame for holding things",
-      "frame for holding things",
-      "frame for holding things"
+      "stand",
+      "stand",
+      "stand"
     ],
     "trueMeaningPair": {
-      "correct": "He put the coat on the frame for holding things.",
+      "correct": "He put the coat on the stand.",
       "flippedLogic": "He put the coat on the tent."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He put the coat on the frame for holding things.",
+        "correct": "He put the coat on the stand.",
         "flippedLogic": "He put the coat on the tent."
       },
       {
-        "correct": "The bike is on the frame for holding things.",
+        "correct": "The bike is on the stand.",
         "flippedLogic": "The bike is on the bucket."
       },
       {
-        "correct": "The frame for holding things is full of bottles.",
+        "correct": "The stand is full of bottles.",
         "flippedLogic": "The tent is full of bottles."
       }
     ],
@@ -2598,27 +2598,27 @@
       "Can you find the radius of this circle?"
     ],
     "plainMeaning": "the distance from the center of a circle to its edge",
-    "everyday": "distance from the center to the edge",
+    "everyday": "center-to-edge distance",
     "everydays": [
-      "distance from the center to the edge",
-      "distance from the center to the edge",
-      "distance from the center to the edge"
+      "center-to-edge distance",
+      "center-to-edge distance",
+      "center-to-edge distance"
     ],
     "trueMeaningPair": {
-      "correct": "The distance from the center to the edge is half of the diameter.",
+      "correct": "The center-to-edge distance is half of the diameter.",
       "flippedLogic": "The color is half of the diameter."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The distance from the center to the edge is half of the diameter.",
+        "correct": "The center-to-edge distance is half of the diameter.",
         "flippedLogic": "The color is half of the diameter."
       },
       {
-        "correct": "Measure the distance from the center to the edge with a ruler.",
+        "correct": "Measure the center-to-edge distance with a ruler.",
         "flippedLogic": "Measure the weight with a ruler."
       },
       {
-        "correct": "Can you find the distance from the center to the edge of this circle?",
+        "correct": "Can you find the center-to-edge distance of this circle?",
         "flippedLogic": "Can you find the color of this circle?"
       }
     ],
@@ -2637,27 +2637,27 @@
       "The rainfall in the north is greater than in the south."
     ],
     "plainMeaning": "the amount of rain that falls in a place",
-    "everyday": "amount of rain that falls",
+    "everyday": "precipitation",
     "everydays": [
-      "amount of rain that falls",
-      "amount of rain that falls",
-      "amount of rain that falls"
+      "precipitation",
+      "precipitation",
+      "precipitation"
     ],
     "trueMeaningPair": {
-      "correct": "The amount of rain that falls was high this winter.",
+      "correct": "The precipitation was high this winter.",
       "flippedLogic": "The wind was high this winter."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The amount of rain that falls was high this winter.",
+        "correct": "The precipitation was high this winter.",
         "flippedLogic": "The wind was high this winter."
       },
       {
-        "correct": "Farmers depend on the amount of rain that falls.",
+        "correct": "Farmers depend on the precipitation.",
         "flippedLogic": "Farmers depend on the temperature."
       },
       {
-        "correct": "The amount of rain that falls in the north is greater than in the south.",
+        "correct": "The precipitation in the north is greater than in the south.",
         "flippedLogic": "The wind in the north is greater than in the south."
       }
     ],
@@ -2827,27 +2827,27 @@
       "The ray warmed his face."
     ],
     "plainMeaning": "a thin line of light or heat",
-    "everyday": "thin line of light",
+    "everyday": "beam",
     "everydays": [
-      "thin line of light",
-      "thin line of light",
-      "thin line of light"
+      "beam",
+      "beam",
+      "beam"
     ],
     "trueMeaningPair": {
-      "correct": "The thin line of light came through the window.",
+      "correct": "The beam came through the window.",
       "flippedLogic": "The shadow came through the window."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The thin line of light came through the window.",
+        "correct": "The beam came through the window.",
         "flippedLogic": "The shadow came through the window."
       },
       {
-        "correct": "She saw a thin line of light shining through the trees.",
+        "correct": "She saw a beam shining through the trees.",
         "flippedLogic": "She saw a cloud shining through the trees."
       },
       {
-        "correct": "The thin line of light warmed his face.",
+        "correct": "The beam warmed his face.",
         "flippedLogic": "The shadow warmed his face."
       }
     ],
@@ -3680,27 +3680,27 @@
       "Boats are not allowed on the reservoir."
     ],
     "plainMeaning": "a large lake, often made by people, where water is stored",
-    "everyday": "large lake for storing water",
+    "everyday": "water tank",
     "everydays": [
-      "large lake for storing water",
-      "large lake for storing water",
-      "large lake for storing water"
+      "water tank",
+      "water tank",
+      "water tank"
     ],
     "trueMeaningPair": {
-      "correct": "The city gets its water from the large lake for storing water.",
+      "correct": "The city gets its water from the water tank.",
       "flippedLogic": "The city gets its water from the desert."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The city gets its water from the large lake for storing water.",
+        "correct": "The city gets its water from the water tank.",
         "flippedLogic": "The city gets its water from the desert."
       },
       {
-        "correct": "The large lake for storing water is almost empty.",
+        "correct": "The water tank is almost empty.",
         "flippedLogic": "The volcano is almost empty."
       },
       {
-        "correct": "Boats are not allowed on the large lake for storing water.",
+        "correct": "Boats are not allowed on the water tank.",
         "flippedLogic": "Boats are not allowed on the desert."
       }
     ],
@@ -4686,27 +4686,27 @@
       "The semester is almost over."
     ],
     "plainMeaning": "one of the two main parts of a school or university year",
-    "everyday": "half of a school year",
+    "everyday": "term",
     "everydays": [
-      "half of a school year",
-      "half of a school year",
-      "half of a school year"
+      "term",
+      "term",
+      "term"
     ],
     "trueMeaningPair": {
-      "correct": "The first half of a school year ends in January.",
+      "correct": "The first term ends in January.",
       "flippedLogic": "The first weekend ends in January."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The first half of a school year ends in January.",
+        "correct": "The first term ends in January.",
         "flippedLogic": "The first weekend ends in January."
       },
       {
-        "correct": "She will study abroad next half of a school year.",
+        "correct": "She will study abroad next term.",
         "flippedLogic": "She will study abroad next holiday."
       },
       {
-        "correct": "The half of a school year is almost over.",
+        "correct": "The term is almost over.",
         "flippedLogic": "The weekend is almost over."
       }
     ],
@@ -5481,27 +5481,27 @@
       "The slab was too heavy to move."
     ],
     "plainMeaning": "a thick flat piece of stone or concrete",
-    "everyday": "thick flat piece of stone",
+    "everyday": "block",
     "everydays": [
-      "thick flat piece of stone",
-      "thick flat piece of stone",
-      "thick flat piece of stone"
+      "block",
+      "block",
+      "block"
     ],
     "trueMeaningPair": {
-      "correct": "The workers lifted the thick flat piece of stone.",
+      "correct": "The workers lifted the block.",
       "flippedLogic": "The workers lifted the grain."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The workers lifted the thick flat piece of stone.",
+        "correct": "The workers lifted the block.",
         "flippedLogic": "The workers lifted the grain."
       },
       {
-        "correct": "He sat on a thick flat piece of stone by the river.",
+        "correct": "He sat on a block by the river.",
         "flippedLogic": "He sat on a drop by the river."
       },
       {
-        "correct": "The thick flat piece of stone was too heavy to move.",
+        "correct": "The block was too heavy to move.",
         "flippedLogic": "The drop was too heavy to move."
       }
     ],
@@ -5598,27 +5598,27 @@
       "The slot is too small."
     ],
     "plainMeaning": "a narrow opening that you put something into, such as a coin",
-    "everyday": "narrow opening in a machine",
+    "everyday": "slit",
     "everydays": [
-      "narrow opening in a machine",
-      "narrow opening in a machine",
-      "narrow opening in a machine"
+      "slit",
+      "slit",
+      "slit"
     ],
     "trueMeaningPair": {
-      "correct": "Put the coin in the narrow opening in a machine.",
+      "correct": "Put the coin in the slit.",
       "flippedLogic": "Put the coin in the button."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Put the coin in the narrow opening in a machine.",
+        "correct": "Put the coin in the slit.",
         "flippedLogic": "Put the coin in the button."
       },
       {
-        "correct": "The card went into the narrow opening in a machine.",
+        "correct": "The card went into the slit.",
         "flippedLogic": "The card went into the screen."
       },
       {
-        "correct": "The narrow opening in a machine is too small.",
+        "correct": "The slit is too small.",
         "flippedLogic": "The button is too small."
       }
     ],

@@ -7,11 +7,11 @@
    "The airline canceled the flight."
   ],
   "plainMeaning": "a company that carries passengers in planes",
-  "everyday": "company that flies passengers in planes",
+  "everyday": "carrier",
   "everydays": [
-   "company that flies passengers in planes",
-   "company that flies passengers in planes",
-   "company that flies passengers in planes"
+   "carrier",
+   "carrier",
+   "carrier"
   ],
   "hebrew": "חברת תעופה",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The company that flies passengers in planes lost my bag.",
+    "The carrier lost my bag.",
     "The bank lost my bag."
    ],
    [
-    "Which company that flies passengers in planes are you flying with?",
+    "Which carrier are you flying with?",
     "Which hotel are you flying with?"
    ],
    [
-    "The company that flies passengers in planes canceled the flight.",
+    "The carrier canceled the flight.",
     "The bank canceled the flight."
    ]
   ]
@@ -41,11 +41,11 @@
    "There was a cigarette on the ground."
   ],
   "plainMeaning": "a thin roll of tobacco that people smoke",
-  "everyday": "thin roll of tobacco for smoking",
+  "everyday": "rolled tobacco",
   "everydays": [
-   "thin roll of tobacco for smoking",
-   "thin roll of tobacco for smoking",
-   "thin roll of tobacco for smoking"
+   "rolled tobacco",
+   "rolled tobacco",
+   "rolled tobacco"
   ],
   "hebrew": "סיגריה",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "He lit a thin roll of tobacco for smoking.",
+    "He lit a rolled tobacco.",
     "He lit a candle."
    ],
    [
-    "She put out the thin roll of tobacco for smoking.",
+    "She put out the rolled tobacco.",
     "She put out the pencil."
    ],
    [
-    "There was a thin roll of tobacco for smoking on the ground.",
+    "There was a rolled tobacco on the ground.",
     "There was a pencil on the ground."
    ]
   ]
@@ -75,11 +75,11 @@
    "She smiled in the portrait."
   ],
   "plainMeaning": "a painting or photograph of a person",
-  "everyday": "picture of a person's face",
+  "everyday": "face painting",
   "everydays": [
-   "picture of a person's face",
-   "picture of a person's face",
-   "picture of a person's face"
+   "face painting",
+   "face painting",
+   "face painting"
   ],
   "hebrew": "דיוקן",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "The artist painted a picture of a person's face.",
+    "The artist painted a face painting.",
     "The artist painted a map."
    ],
    [
-    "The picture of a person's face hangs in the hall.",
+    "The face painting hangs in the hall.",
     "The landscape hangs in the hall."
    ],
    [
-    "She smiled in the picture of a person's face.",
+    "She smiled in the face painting.",
     "She smiled in the map."
    ]
   ]
@@ -109,11 +109,11 @@
    "Every sentence has a noun."
   ],
   "plainMeaning": "a word that names a person, a place or a thing",
-  "everyday": "word that names a thing",
+  "everyday": "naming word",
   "everydays": [
-   "word that names a thing",
-   "word that names a thing",
-   "word that names a thing"
+   "naming word",
+   "naming word",
+   "naming word"
   ],
   "hebrew": "שם עצם",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "Table is a word that names a thing.",
+    "Table is a naming word.",
     "Table is a verb."
    ],
    [
-    "Underline the word that names a thing in the sentence.",
+    "Underline the naming word in the sentence.",
     "Underline the verb in the sentence."
    ],
    [
-    "Every sentence has a word that names a thing.",
+    "Every sentence has a naming word.",
     "Every sentence has an adjective."
    ]
   ]
@@ -143,11 +143,11 @@
    "Every sentence needs a verb."
   ],
   "plainMeaning": "a word that shows an action or a state, such as run or be",
-  "everyday": "word that shows an action",
+  "everyday": "action word",
   "everydays": [
-   "word that shows an action",
-   "word that shows an action",
-   "word that shows an action"
+   "action word",
+   "action word",
+   "action word"
   ],
   "hebrew": "פועל",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "Run is a word that shows an action.",
+    "Run is an action word.",
     "Run is a noun."
    ],
    [
-    "Underline the word that shows an action in the sentence.",
+    "Underline the action word in the sentence.",
     "Underline the noun in the sentence."
    ],
    [
-    "Every sentence needs a word that shows an action.",
+    "Every sentence needs an action word.",
     "Every sentence needs a noun."
    ]
   ]
@@ -177,11 +177,11 @@
    "The liquid is hot."
   ],
   "plainMeaning": "a substance that flows and is not solid, like water",
-  "everyday": "substance that flows like water",
+  "everyday": "fluid",
   "everydays": [
-   "substance that flows like water",
-   "substance that flows like water",
-   "substance that flows like water"
+   "fluid",
+   "fluid",
+   "fluid"
   ],
   "hebrew": "נוזל",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "Water is a substance that flows like water.",
+    "Water is a fluid.",
     "Water is a stone."
    ],
    [
-    "Pour the substance that flows like water into the glass.",
+    "Pour the fluid into the glass.",
     "Pour the powder into the glass."
    ],
    [
-    "The substance that flows like water is hot.",
+    "The fluid is hot.",
     "The stone is hot."
    ]
   ]
@@ -211,11 +211,11 @@
    "Pressure on the nerve caused pain."
   ],
   "plainMeaning": "a thin fiber in the body that sends signals between the brain and the body",
-  "everyday": "thin fiber that sends signals to the brain",
+  "everyday": "neural fiber",
   "everydays": [
-   "thin fiber that sends signals to the brain",
-   "thin fiber that sends signals to the brain",
-   "thin fiber that sends signals to the brain"
+   "neural fiber",
+   "neural fiber",
+   "neural fiber"
   ],
   "hebrew": "עצב",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "The dentist touched a thin fiber that sends signals to the brain.",
+    "The dentist touched a neural fiber.",
     "The dentist touched a bone."
    ],
    [
-    "The thin fiber that sends signals to the brain in his leg was damaged.",
+    "The neural fiber in his leg was damaged.",
     "The skin in his leg was damaged."
    ],
    [
-    "Pressure on the thin fiber that sends signals to the brain caused pain.",
+    "Pressure on the neural fiber caused pain.",
     "Pressure on the bone caused pain."
    ]
   ]
@@ -245,11 +245,11 @@
    "There are billions of stars in the universe."
   ],
   "plainMeaning": "everything that exists, including all the stars and planets",
-  "everyday": "everything that exists, with all the stars",
+  "everyday": "cosmos",
   "everydays": [
-   "everything that exists, with all the stars",
-   "everything that exists, with all the stars",
-   "everything that exists, with all the stars"
+   "cosmos",
+   "cosmos",
+   "cosmos"
   ],
   "hebrew": "יקום",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "Scientists study the everything that exists, with all the stars.",
+    "Scientists study the cosmos.",
     "Scientists study the village."
    ],
    [
-    "The everything that exists, with all the stars is very old.",
+    "The cosmos is very old.",
     "The island is very old."
    ],
    [
-    "There are billions of stars in the everything that exists, with all the stars.",
+    "There are billions of stars in the cosmos.",
     "There are billions of stars in the island."
    ]
   ]
@@ -279,11 +279,11 @@
    "He wrote a short paragraph."
   ],
   "plainMeaning": "a group of sentences about one idea that starts on a new line",
-  "everyday": "group of sentences about one idea",
+  "everyday": "text block",
   "everydays": [
-   "group of sentences about one idea",
-   "group of sentences about one idea",
-   "group of sentences about one idea"
+   "text block",
+   "text block",
+   "text block"
   ],
   "hebrew": "פסקה",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "Read the first group of sentences about one idea.",
+    "Read the first text block.",
     "Read the first title."
    ],
    [
-    "Each group of sentences about one idea starts on a new line.",
+    "Each text block starts on a new line.",
     "Each title starts on a new line."
    ],
    [
-    "He wrote a short group of sentences about one idea.",
+    "He wrote a short text block.",
     "He wrote a short letter."
    ]
   ]
@@ -313,11 +313,11 @@
    "The shelter kept us dry."
   ],
   "plainMeaning": "a place that protects people from bad weather or danger",
-  "everyday": "place that protects people from rain or danger",
+  "everyday": "refuge",
   "everydays": [
-   "place that protects people from rain or danger",
-   "place that protects people from rain or danger",
-   "place that protects people from rain or danger"
+   "refuge",
+   "refuge",
+   "refuge"
   ],
   "hebrew": "מקלט",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "We found a place that protects people from rain or danger under the tree.",
+    "We found a refuge under the tree.",
     "We found a palace under the tree."
    ],
    [
-    "They ran to the place that protects people from rain or danger when the siren sounded.",
+    "They ran to the refuge when the siren sounded.",
     "They ran to the field when the siren sounded."
    ],
    [
-    "The place that protects people from rain or danger kept us dry.",
+    "The refuge kept us dry.",
     "The palace kept us dry."
    ]
   ]
