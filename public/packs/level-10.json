@@ -442,17 +442,43 @@
     "hebrew": "פשוט / ישיר"
   },
   {
-    "lemma": "strand",
-    "level": 10,
-    "elliptical": false,
-    "chillSentence": "She found a long golden strand of hair on her sweater.",
-    "sharpSentence": "Biologists analyzed a single strand of ancient DNA extracted from the fossil.",
-    "l2Rephrase": "a single thin piece of thread",
-    "synonymDistractors": [
-      "solid block",
-      "broad surface"
+    "word": "strand",
+    "difficulty": 10,
+    "sentences": [
+      "A strand of hair fell on her face.",
+      "She pulled a strand from the sweater.",
+      "The spider made a strand of silk."
     ],
-    "l1Hebrew": "גדיל / חוט"
+    "plainMeaning": "a single thin thread or hair",
+    "everyday": "single thin thread",
+    "everydays": [
+      "single thin thread",
+      "single thin thread",
+      "single thin thread"
+    ],
+    "trueMeaningPair": {
+      "correct": "A single thin thread of hair fell on her face.",
+      "flippedLogic": "A rope of hair fell on her face."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A single thin thread of hair fell on her face.",
+        "flippedLogic": "A rope of hair fell on her face."
+      },
+      {
+        "correct": "She pulled a single thin thread from the sweater.",
+        "flippedLogic": "She pulled a wig from the sweater."
+      },
+      {
+        "correct": "The spider made a single thin thread of silk.",
+        "flippedLogic": "The spider made a rope of silk."
+      }
+    ],
+    "decoys": [
+      "rope",
+      "wig"
+    ],
+    "hebrew": "גדיל"
   },
   {
     "lemma": "strategic",
@@ -2272,16 +2298,43 @@
     "l1Hebrew": "תֹּקֶף, מְהִימָנוּת"
   },
   {
-    "lemma": "valve",
-    "level": 10,
-    "chillSentence": "The old bicycle tire had a leaky valve that annoyed me.",
-    "sharpSentence": "A faulty aortic valve can severely restrict normal blood flow through the heart.",
-    "l2Rephrase": "A device controlling fluid or air flow.",
-    "synonymDistractors": [
-      "electrical wire",
-      "support beam"
+    "word": "valve",
+    "difficulty": 10,
+    "sentences": [
+      "He turned the valve to stop the water.",
+      "The valve was leaking.",
+      "The plumber fixed the valve."
     ],
-    "l1Hebrew": "שְׁסתוֹם"
+    "plainMeaning": "a part that opens and closes to control the flow of a liquid or gas",
+    "everyday": "part that controls the flow of water",
+    "everydays": [
+      "part that controls the flow of water",
+      "part that controls the flow of water",
+      "part that controls the flow of water"
+    ],
+    "trueMeaningPair": {
+      "correct": "He turned the part that controls the flow of water to stop the water.",
+      "flippedLogic": "He turned the lid to stop the water."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He turned the part that controls the flow of water to stop the water.",
+        "flippedLogic": "He turned the lid to stop the water."
+      },
+      {
+        "correct": "The part that controls the flow of water was leaking.",
+        "flippedLogic": "The wheel was leaking."
+      },
+      {
+        "correct": "The plumber fixed the part that controls the flow of water.",
+        "flippedLogic": "The plumber fixed the lid."
+      }
+    ],
+    "decoys": [
+      "lid",
+      "wheel"
+    ],
+    "hebrew": "שסתום"
   },
   {
     "lemma": "variability",

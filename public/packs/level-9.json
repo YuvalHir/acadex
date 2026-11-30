@@ -1236,16 +1236,43 @@
     "hebrew": "בלבד"
   },
   {
-    "lemma": "puzzle",
-    "level": 9,
-    "chillSentence": "We spent the rainy afternoon trying to finish a jigsaw puzzle.",
-    "sharpSentence": "The sudden disappearance of the dark matter continues to puzzle astrophysicists around the world.",
-    "l2Rephrase": "a confusing problem or game",
-    "synonymDistractors": [
-      "an obvious answer",
-      "a simple task"
+    "word": "puzzle",
+    "difficulty": 9,
+    "sentences": [
+      "The child finished the puzzle.",
+      "The puzzle has a thousand pieces.",
+      "We did a puzzle on the rainy day."
     ],
-    "l1Hebrew": "פאזל / חידה / להקשות"
+    "plainMeaning": "a game or toy in which you fit pieces together, or a problem that is hard to solve",
+    "everyday": "game of fitting pieces together",
+    "everydays": [
+      "game of fitting pieces together",
+      "game of fitting pieces together",
+      "game of fitting pieces together"
+    ],
+    "trueMeaningPair": {
+      "correct": "The child finished the game of fitting pieces together.",
+      "flippedLogic": "The child finished the song."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The child finished the game of fitting pieces together.",
+        "flippedLogic": "The child finished the song."
+      },
+      {
+        "correct": "The game of fitting pieces together has a thousand pieces.",
+        "flippedLogic": "The song has a thousand pieces."
+      },
+      {
+        "correct": "We did a game of fitting pieces together on the rainy day.",
+        "flippedLogic": "We did a race on the rainy day."
+      }
+    ],
+    "decoys": [
+      "song",
+      "race"
+    ],
+    "hebrew": "פאזל"
   },
   {
     "lemma": "qualitative",
@@ -1347,16 +1374,43 @@
     "l1Hebrew": "ציטוט"
   },
   {
-    "lemma": "rack",
-    "level": 9,
-    "chillSentence": "She hung her heavy winter coat on the wooden hallway rack.",
-    "sharpSentence": "The server hardware was securely mounted within a standard 19-inch equipment rack.",
-    "l2Rephrase": "A frame used for holding things.",
-    "synonymDistractors": [
-      "flat storage box",
-      "sliding desk drawer"
+    "word": "rack",
+    "difficulty": 9,
+    "sentences": [
+      "He put the coat on the rack.",
+      "The bike is on the rack.",
+      "The rack is full of bottles."
     ],
-    "l1Hebrew": "מתלה"
+    "plainMeaning": "a frame with bars or shelves for holding things",
+    "everyday": "frame for holding things",
+    "everydays": [
+      "frame for holding things",
+      "frame for holding things",
+      "frame for holding things"
+    ],
+    "trueMeaningPair": {
+      "correct": "He put the coat on the frame for holding things.",
+      "flippedLogic": "He put the coat on the tent."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He put the coat on the frame for holding things.",
+        "flippedLogic": "He put the coat on the tent."
+      },
+      {
+        "correct": "The bike is on the frame for holding things.",
+        "flippedLogic": "The bike is on the bucket."
+      },
+      {
+        "correct": "The frame for holding things is full of bottles.",
+        "flippedLogic": "The tent is full of bottles."
+      }
+    ],
+    "decoys": [
+      "tent",
+      "bucket"
+    ],
+    "hebrew": "מתלה"
   },
   {
     "word": "radar",
@@ -1532,17 +1586,43 @@
     "l1Hebrew": "רציונליות"
   },
   {
-    "lemma": "ray",
-    "level": 9,
-    "passCode": null,
-    "chillSentence": "A single ray of warm sunshine pierced through the heavy clouds.",
-    "sharpSentence": "Each gamma ray carries high energy capable of ionizing surrounding atoms and molecules.",
-    "l2Rephrase": "a narrow beam of light",
-    "synonymDistractors": [
-      "dense shadow",
-      "heavy storm"
+    "word": "ray",
+    "difficulty": 9,
+    "sentences": [
+      "The ray came through the window.",
+      "She saw a ray shining through the trees.",
+      "The ray warmed his face."
     ],
-    "l1Hebrew": "קרן"
+    "plainMeaning": "a thin line of light or heat",
+    "everyday": "thin line of light",
+    "everydays": [
+      "thin line of light",
+      "thin line of light",
+      "thin line of light"
+    ],
+    "trueMeaningPair": {
+      "correct": "The thin line of light came through the window.",
+      "flippedLogic": "The shadow came through the window."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The thin line of light came through the window.",
+        "flippedLogic": "The shadow came through the window."
+      },
+      {
+        "correct": "She saw a thin line of light shining through the trees.",
+        "flippedLogic": "She saw a cloud shining through the trees."
+      },
+      {
+        "correct": "The thin line of light warmed his face.",
+        "flippedLogic": "The shadow warmed his face."
+      }
+    ],
+    "decoys": [
+      "shadow",
+      "cloud"
+    ],
+    "hebrew": "קרן"
   },
   {
     "lemma": "reactive",
@@ -2039,16 +2119,43 @@
     "hebrew": "להידמות ל"
   },
   {
-    "lemma": "reservoir",
-    "level": 9,
-    "chillSentence": "We walked along the edge of the large mountain reservoir at sunset.",
-    "sharpSentence": "An underground aquifer acts as a natural reservoir for fresh groundwater resources.",
-    "l2Rephrase": "A large storage area for water",
-    "synonymDistractors": [
-      "dry desert",
-      "flowing river"
+    "word": "reservoir",
+    "difficulty": 9,
+    "sentences": [
+      "The city gets its water from the reservoir.",
+      "The reservoir is almost empty.",
+      "Boats are not allowed on the reservoir."
     ],
-    "l1Hebrew": "מאגר מים"
+    "plainMeaning": "a large lake, often made by people, where water is stored",
+    "everyday": "large lake for storing water",
+    "everydays": [
+      "large lake for storing water",
+      "large lake for storing water",
+      "large lake for storing water"
+    ],
+    "trueMeaningPair": {
+      "correct": "The city gets its water from the large lake for storing water.",
+      "flippedLogic": "The city gets its water from the desert."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The city gets its water from the large lake for storing water.",
+        "flippedLogic": "The city gets its water from the desert."
+      },
+      {
+        "correct": "The large lake for storing water is almost empty.",
+        "flippedLogic": "The volcano is almost empty."
+      },
+      {
+        "correct": "Boats are not allowed on the large lake for storing water.",
+        "flippedLogic": "Boats are not allowed on the desert."
+      }
+    ],
+    "decoys": [
+      "desert",
+      "volcano"
+    ],
+    "hebrew": "מאגר מים"
   },
   {
     "lemma": "residual",

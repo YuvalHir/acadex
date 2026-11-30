@@ -1,0 +1,376 @@
+[
+ {
+  "word": "organ",
+  "sentences": [
+   "The heart is the most important organ.",
+   "He needed a new organ after the accident.",
+   "The surgeon removed the damaged organ."
+  ],
+  "plainMeaning": "a part of the body, such as the heart or liver, that has a special job",
+  "everyday": "body part with a special job",
+  "everydays": [
+   "body part with a special job",
+   "body part with a special job",
+   "body part with a special job"
+  ],
+  "hebrew": "איבר",
+  "decoys": [
+   "hair",
+   "nail"
+  ],
+  "pairs": [
+   [
+    "The heart is the most important body part with a special job.",
+    "The heart is the most important hair."
+   ],
+   [
+    "He needed a new body part with a special job after the accident.",
+    "He needed a new nail after the accident."
+   ],
+   [
+    "The surgeon removed the damaged body part with a special job.",
+    "The surgeon removed the damaged hair."
+   ]
+  ]
+ },
+ {
+  "word": "pest",
+  "sentences": [
+   "The farmer fought the pest.",
+   "A pest ate the crops.",
+   "The pest damaged the garden."
+  ],
+  "plainMeaning": "a small animal or insect that harms crops or plants",
+  "everyday": "small animal that harms plants",
+  "everydays": [
+   "small animal that harms plants",
+   "small animal that harms plants",
+   "small animal that harms plants"
+  ],
+  "hebrew": "מזיק",
+  "decoys": [
+   "pet",
+   "guest"
+  ],
+  "pairs": [
+   [
+    "The farmer fought the small animal that harms plants.",
+    "The farmer fought the pet."
+   ],
+   [
+    "A small animal that harms plants ate the crops.",
+    "A guest ate the crops."
+   ],
+   [
+    "The small animal that harms plants damaged the garden.",
+    "The guest damaged the garden."
+   ]
+  ]
+ },
+ {
+  "word": "ray",
+  "sentences": [
+   "The ray came through the window.",
+   "She saw a ray shining through the trees.",
+   "The ray warmed his face."
+  ],
+  "plainMeaning": "a thin line of light or heat",
+  "everyday": "thin line of light",
+  "everydays": [
+   "thin line of light",
+   "thin line of light",
+   "thin line of light"
+  ],
+  "hebrew": "קרן",
+  "decoys": [
+   "shadow",
+   "cloud"
+  ],
+  "pairs": [
+   [
+    "The thin line of light came through the window.",
+    "The shadow came through the window."
+   ],
+   [
+    "She saw a thin line of light shining through the trees.",
+    "She saw a cloud shining through the trees."
+   ],
+   [
+    "The thin line of light warmed his face.",
+    "The shadow warmed his face."
+   ]
+  ]
+ },
+ {
+  "word": "valve",
+  "sentences": [
+   "He turned the valve to stop the water.",
+   "The valve was leaking.",
+   "The plumber fixed the valve."
+  ],
+  "plainMeaning": "a part that opens and closes to control the flow of a liquid or gas",
+  "everyday": "part that controls the flow of water",
+  "everydays": [
+   "part that controls the flow of water",
+   "part that controls the flow of water",
+   "part that controls the flow of water"
+  ],
+  "hebrew": "שסתום",
+  "decoys": [
+   "lid",
+   "wheel"
+  ],
+  "pairs": [
+   [
+    "He turned the part that controls the flow of water to stop the water.",
+    "He turned the lid to stop the water."
+   ],
+   [
+    "The part that controls the flow of water was leaking.",
+    "The wheel was leaking."
+   ],
+   [
+    "The plumber fixed the part that controls the flow of water.",
+    "The plumber fixed the lid."
+   ]
+  ]
+ },
+ {
+  "word": "puzzle",
+  "sentences": [
+   "The child finished the puzzle.",
+   "The puzzle has a thousand pieces.",
+   "We did a puzzle on the rainy day."
+  ],
+  "plainMeaning": "a game or toy in which you fit pieces together, or a problem that is hard to solve",
+  "everyday": "game of fitting pieces together",
+  "everydays": [
+   "game of fitting pieces together",
+   "game of fitting pieces together",
+   "game of fitting pieces together"
+  ],
+  "hebrew": "פאזל",
+  "decoys": [
+   "song",
+   "race"
+  ],
+  "pairs": [
+   [
+    "The child finished the game of fitting pieces together.",
+    "The child finished the song."
+   ],
+   [
+    "The game of fitting pieces together has a thousand pieces.",
+    "The song has a thousand pieces."
+   ],
+   [
+    "We did a game of fitting pieces together on the rainy day.",
+    "We did a race on the rainy day."
+   ]
+  ]
+ },
+ {
+  "word": "lump",
+  "sentences": [
+   "She put a lump of sugar in her tea.",
+   "He felt a lump under his skin.",
+   "There was a lump of coal in the box."
+  ],
+  "plainMeaning": "a small solid piece of something with no clear shape",
+  "everyday": "small hard piece",
+  "everydays": [
+   "small hard piece",
+   "small hard piece",
+   "small hard piece"
+  ],
+  "hebrew": "גוש",
+  "decoys": [
+   "drop",
+   "slice"
+  ],
+  "pairs": [
+   [
+    "She put a small hard piece of sugar in her tea.",
+    "She put a drop of sugar in her tea."
+   ],
+   [
+    "He felt a small hard piece under his skin.",
+    "He felt a slice under his skin."
+   ],
+   [
+    "There was a small hard piece of coal in the box.",
+    "There was a drop of coal in the box."
+   ]
+  ]
+ },
+ {
+  "word": "rack",
+  "sentences": [
+   "He put the coat on the rack.",
+   "The bike is on the rack.",
+   "The rack is full of bottles."
+  ],
+  "plainMeaning": "a frame with bars or shelves for holding things",
+  "everyday": "frame for holding things",
+  "everydays": [
+   "frame for holding things",
+   "frame for holding things",
+   "frame for holding things"
+  ],
+  "hebrew": "מתלה",
+  "decoys": [
+   "tent",
+   "bucket"
+  ],
+  "pairs": [
+   [
+    "He put the coat on the frame for holding things.",
+    "He put the coat on the tent."
+   ],
+   [
+    "The bike is on the frame for holding things.",
+    "The bike is on the bucket."
+   ],
+   [
+    "The frame for holding things is full of bottles.",
+    "The tent is full of bottles."
+   ]
+  ]
+ },
+ {
+  "word": "reservoir",
+  "sentences": [
+   "The city gets its water from the reservoir.",
+   "The reservoir is almost empty.",
+   "Boats are not allowed on the reservoir."
+  ],
+  "plainMeaning": "a large lake, often made by people, where water is stored",
+  "everyday": "large lake for storing water",
+  "everydays": [
+   "large lake for storing water",
+   "large lake for storing water",
+   "large lake for storing water"
+  ],
+  "hebrew": "מאגר מים",
+  "decoys": [
+   "desert",
+   "volcano"
+  ],
+  "pairs": [
+   [
+    "The city gets its water from the large lake for storing water.",
+    "The city gets its water from the desert."
+   ],
+   [
+    "The large lake for storing water is almost empty.",
+    "The volcano is almost empty."
+   ],
+   [
+    "Boats are not allowed on the large lake for storing water.",
+    "Boats are not allowed on the desert."
+   ]
+  ]
+ },
+ {
+  "word": "grid",
+  "sentences": [
+   "The map is drawn on a grid.",
+   "Find the street on the grid.",
+   "The city streets form a grid."
+  ],
+  "plainMeaning": "a pattern of straight lines that cross each other to make squares",
+  "everyday": "pattern of crossing lines",
+  "everydays": [
+   "pattern of crossing lines",
+   "pattern of crossing lines",
+   "pattern of crossing lines"
+  ],
+  "hebrew": "רשת",
+  "decoys": [
+   "spiral",
+   "dot"
+  ],
+  "pairs": [
+   [
+    "The map is drawn on a pattern of crossing lines.",
+    "The map is drawn on a spiral."
+   ],
+   [
+    "Find the street on the pattern of crossing lines.",
+    "Find the street on the dot."
+   ],
+   [
+    "The city streets form a pattern of crossing lines.",
+    "The city streets form a spiral."
+   ]
+  ]
+ },
+ {
+  "word": "strand",
+  "sentences": [
+   "A strand of hair fell on her face.",
+   "She pulled a strand from the sweater.",
+   "The spider made a strand of silk."
+  ],
+  "plainMeaning": "a single thin thread or hair",
+  "everyday": "single thin thread",
+  "everydays": [
+   "single thin thread",
+   "single thin thread",
+   "single thin thread"
+  ],
+  "hebrew": "גדיל",
+  "decoys": [
+   "rope",
+   "wig"
+  ],
+  "pairs": [
+   [
+    "A single thin thread of hair fell on her face.",
+    "A rope of hair fell on her face."
+   ],
+   [
+    "She pulled a single thin thread from the sweater.",
+    "She pulled a wig from the sweater."
+   ],
+   [
+    "The spider made a single thin thread of silk.",
+    "The spider made a rope of silk."
+   ]
+  ]
+ },
+ {
+  "word": "flesh",
+  "sentences": [
+   "The knife cut into the flesh.",
+   "The lion tore the flesh.",
+   "The doctor touched the flesh near the wound."
+  ],
+  "plainMeaning": "the soft part of the body of a person or animal, under the skin",
+  "everyday": "soft part of the body under the skin",
+  "everydays": [
+   "soft part of the body under the skin",
+   "soft part of the body under the skin",
+   "soft part of the body under the skin"
+  ],
+  "hebrew": "בשר",
+  "decoys": [
+   "bone",
+   "hair"
+  ],
+  "pairs": [
+   [
+    "The knife cut into the soft part of the body under the skin.",
+    "The knife cut into the bone."
+   ],
+   [
+    "The lion tore the soft part of the body under the skin.",
+    "The lion tore the hair."
+   ],
+   [
+    "The doctor touched the soft part of the body under the skin near the wound.",
+    "The doctor touched the bone near the wound."
+   ]
+  ]
+ }
+]

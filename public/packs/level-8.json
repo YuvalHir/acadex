@@ -547,16 +547,43 @@
     "hebrew": "לולאה"
   },
   {
-    "lemma": "lump",
-    "level": 8,
-    "chillSentence": "He dropped one sweet sugar lump into his hot morning tea.",
-    "sharpSentence": "Geologists discovered a dense mineral lump embedded deep within the metamorphic rock formation.",
-    "l2Rephrase": "A small solid mass",
-    "synonymDistractors": [
-      "Smooth liquid",
-      "Fine powder"
+    "word": "lump",
+    "difficulty": 8,
+    "sentences": [
+      "She put a lump of sugar in her tea.",
+      "He felt a lump under his skin.",
+      "There was a lump of coal in the box."
     ],
-    "l1Hebrew": "גוש"
+    "plainMeaning": "a small solid piece of something with no clear shape",
+    "everyday": "small hard piece",
+    "everydays": [
+      "small hard piece",
+      "small hard piece",
+      "small hard piece"
+    ],
+    "trueMeaningPair": {
+      "correct": "She put a small hard piece of sugar in her tea.",
+      "flippedLogic": "She put a drop of sugar in her tea."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She put a small hard piece of sugar in her tea.",
+        "flippedLogic": "She put a drop of sugar in her tea."
+      },
+      {
+        "correct": "He felt a small hard piece under his skin.",
+        "flippedLogic": "He felt a slice under his skin."
+      },
+      {
+        "correct": "There was a small hard piece of coal in the box.",
+        "flippedLogic": "There was a drop of coal in the box."
+      }
+    ],
+    "decoys": [
+      "drop",
+      "slice"
+    ],
+    "hebrew": "גוש"
   },
   {
     "word": "lung",
@@ -2494,17 +2521,43 @@
     "l1Hebrew": "אוֹרָלִי"
   },
   {
-    "lemma": "organ",
-    "level": 8,
-    "lemmaLanguage": "en",
-    "chillSentence": "The human heart is a vital organ that pumps blood continuously.",
-    "sharpSentence": "Medical researchers successfully transplanted the healthy donor organ into the grateful patient.",
-    "l2Rephrase": "A body part with a specific function.",
-    "synonymDistractors": [
-      "skeletal bone",
-      "muscle tissue"
+    "word": "organ",
+    "difficulty": 8,
+    "sentences": [
+      "The heart is the most important organ.",
+      "He needed a new organ after the accident.",
+      "The surgeon removed the damaged organ."
     ],
-    "l1Hebrew": "אֵבֶר"
+    "plainMeaning": "a part of the body, such as the heart or liver, that has a special job",
+    "everyday": "body part with a special job",
+    "everydays": [
+      "body part with a special job",
+      "body part with a special job",
+      "body part with a special job"
+    ],
+    "trueMeaningPair": {
+      "correct": "The heart is the most important body part with a special job.",
+      "flippedLogic": "The heart is the most important hair."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The heart is the most important body part with a special job.",
+        "flippedLogic": "The heart is the most important hair."
+      },
+      {
+        "correct": "He needed a new body part with a special job after the accident.",
+        "flippedLogic": "He needed a new nail after the accident."
+      },
+      {
+        "correct": "The surgeon removed the damaged body part with a special job.",
+        "flippedLogic": "The surgeon removed the damaged hair."
+      }
+    ],
+    "decoys": [
+      "hair",
+      "nail"
+    ],
+    "hebrew": "איבר"
   },
   {
     "lemma": "organism",
@@ -3036,17 +3089,43 @@
     "l1Hebrew": "היקפי"
   },
   {
-    "lemma": "pest",
-    "level": 8,
-    "partOfSpeech": "noun",
-    "chillSentence": "A small garden pest began eating the leaves off my tomatoes.",
-    "sharpSentence": "Agronomists study how each agricultural pest adapts to biological controls.",
-    "l2Rephrase": "a destructive insect or small animal",
-    "synonymDistractors": [
-      "helpful pet",
-      "useful plant"
+    "word": "pest",
+    "difficulty": 8,
+    "sentences": [
+      "The farmer fought the pest.",
+      "A pest ate the crops.",
+      "The pest damaged the garden."
     ],
-    "l1Hebrew": "מזיק"
+    "plainMeaning": "a small animal or insect that harms crops or plants",
+    "everyday": "small animal that harms plants",
+    "everydays": [
+      "small animal that harms plants",
+      "small animal that harms plants",
+      "small animal that harms plants"
+    ],
+    "trueMeaningPair": {
+      "correct": "The farmer fought the small animal that harms plants.",
+      "flippedLogic": "The farmer fought the pet."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The farmer fought the small animal that harms plants.",
+        "flippedLogic": "The farmer fought the pet."
+      },
+      {
+        "correct": "A small animal that harms plants ate the crops.",
+        "flippedLogic": "A guest ate the crops."
+      },
+      {
+        "correct": "The small animal that harms plants damaged the garden.",
+        "flippedLogic": "The guest damaged the garden."
+      }
+    ],
+    "decoys": [
+      "pet",
+      "guest"
+    ],
+    "hebrew": "מזיק"
   },
   {
     "lemma": "pesticide",
