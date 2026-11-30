@@ -1,0 +1,410 @@
+[
+ {
+  "word": "representation",
+  "sentences": [
+   "The film gives an honest representation of village life.",
+   "Workers demanded fair representation in the company.",
+   "The map is a simple representation of the city."
+  ],
+  "plainMeaning": "the way someone or something is shown, or speaking for others",
+  "everyday": "way of showing or speaking for",
+  "everydays": [
+   "picture",
+   "voice",
+   "picture"
+  ],
+  "hebrew": "ייצוג",
+  "decoys": [
+   "absence",
+   "copy"
+  ],
+  "pairs": [
+   [
+    "The film gives an honest picture of village life.",
+    "The film gives an honest absence of village life."
+   ],
+   [
+    "Workers demanded fair voice in the company.",
+    "Workers demanded fair absence in the company."
+   ],
+   [
+    "The map is a simple picture of the city.",
+    "The map is a simple copy of the city."
+   ]
+  ]
+ },
+ {
+  "word": "retail",
+  "sentences": [
+   "She works in retail.",
+   "Many people work in retail.",
+   "The retail industry employs millions."
+  ],
+  "plainMeaning": "the selling of goods to ordinary customers in shops",
+  "everyday": "selling goods to the public",
+  "everydays": [
+   "selling goods to the public",
+   "shop selling",
+   "shop-selling"
+  ],
+  "hebrew": "קמעונאות",
+  "decoys": [
+   "mining",
+   "farming"
+  ],
+  "pairs": [
+   [
+    "She works in selling goods to the public.",
+    "She works in mining."
+   ],
+   [
+    "Many people work in shop selling.",
+    "Many people work in mining."
+   ],
+   [
+    "The shop-selling industry employs millions.",
+    "The farming industry employs millions."
+   ]
+  ]
+ },
+ {
+  "word": "equivalent",
+  "sentences": [
+   "One mile is equivalent to 1.6 kilometers.",
+   "The two answers are equivalent.",
+   "This coin is equivalent to two of those."
+  ],
+  "plainMeaning": "equal in amount, value or meaning to something else",
+  "everyday": "equal in value or meaning",
+  "everydays": [
+   "equal",
+   "equal in value",
+   "equal"
+  ],
+  "hebrew": "שווה ערך",
+  "decoys": [
+   "opposite",
+   "smaller"
+  ],
+  "pairs": [
+   [
+    "One mile is equal to 1.6 kilometers.",
+    "One mile is opposite to 1.6 kilometers."
+   ],
+   [
+    "The two answers are equal in value.",
+    "The two answers are opposite."
+   ],
+   [
+    "This coin is equal to two of those.",
+    "This coin is smaller to two of those."
+   ]
+  ]
+ },
+ {
+  "word": "input",
+  "sentences": [
+   "We welcome your input on the plan.",
+   "The computer needs more input.",
+   "Her input improved the design."
+  ],
+  "plainMeaning": "information, ideas or effort that you give to help something",
+  "everyday": "information or effort put into something",
+  "everydays": [
+   "ideas and advice",
+   "information",
+   "help and ideas"
+  ],
+  "hebrew": "קלט",
+  "decoys": [
+   "output",
+   "result"
+  ],
+  "pairs": [
+   [
+    "We welcome your ideas and advice on the plan.",
+    "We welcome your output on the plan."
+   ],
+   [
+    "The computer needs more information.",
+    "The computer needs more output."
+   ],
+   [
+    "Her help and ideas improved the design.",
+    "Her result improved the design."
+   ]
+  ]
+ },
+ {
+  "word": "meter",
+  "sentences": [
+   "The pool is a full meter deep.",
+   "The rope is a full meter long.",
+   "The table is a full meter wide."
+  ],
+  "plainMeaning": "a unit of length equal to one hundred cm",
+  "everyday": "unit of length",
+  "everydays": [
+   "hundred cm",
+   "hundred cm",
+   "hundred cm"
+  ],
+  "hebrew": "מטר",
+  "decoys": [
+   "gram",
+   "liter"
+  ],
+  "pairs": [
+   [
+    "The pool is a full hundred cm deep.",
+    "The pool is a full liter deep."
+   ],
+   [
+    "The rope is a full hundred cm long.",
+    "The rope is a full gram long."
+   ],
+   [
+    "The table is a full hundred cm wide.",
+    "The table is a full liter wide."
+   ]
+  ]
+ },
+ {
+  "word": "mode",
+  "sentences": [
+   "The phone has a silent mode.",
+   "Walking is a slow mode of travel.",
+   "The machine switched to a safe mode."
+  ],
+  "plainMeaning": "a particular way of operating or doing something",
+  "everyday": "way of doing something",
+  "everydays": [
+   "way of working",
+   "way",
+   "way of working"
+  ],
+  "hebrew": "מצב",
+  "decoys": [
+   "result",
+   "cause"
+  ],
+  "pairs": [
+   [
+    "The phone has a silent way of working.",
+    "The phone has a silent result."
+   ],
+   [
+    "Walking is a slow way of travel.",
+    "Walking is a slow cause of travel."
+   ],
+   [
+    "The machine switched to a safe way of working.",
+    "The machine switched to a safe cause."
+   ]
+  ]
+ },
+ {
+  "word": "agricultural",
+  "sentences": [
+   "The region is mostly agricultural.",
+   "The land is agricultural.",
+   "Their work is agricultural."
+  ],
+  "plainMeaning": "connected with growing crops and raising animals",
+  "everyday": "related to farming",
+  "everydays": [
+   "farming",
+   "used for farming",
+   "about farming"
+  ],
+  "hebrew": "חקלאי",
+  "decoys": [
+   "industrial",
+   "urban"
+  ],
+  "pairs": [
+   [
+    "The region is mostly farming.",
+    "The region is mostly industrial."
+   ],
+   [
+    "The land is used for farming.",
+    "The land is urban."
+   ],
+   [
+    "Their work is about farming.",
+    "Their work is industrial."
+   ]
+  ]
+ },
+ {
+  "word": "conventional",
+  "sentences": [
+   "Her views are quite conventional.",
+   "The design is conventional.",
+   "His approach is conventional."
+  ],
+  "plainMeaning": "based on what is usual, traditional or widely accepted",
+  "everyday": "following accepted customs",
+  "everydays": [
+   "traditional",
+   "ordinary and traditional",
+   "traditional"
+  ],
+  "hebrew": "מקובל",
+  "decoys": [
+   "unusual",
+   "modern"
+  ],
+  "pairs": [
+   [
+    "Her views are quite traditional.",
+    "Her views are quite unusual."
+   ],
+   [
+    "The design is ordinary and traditional.",
+    "The design is unusual."
+   ],
+   [
+    "His approach is traditional.",
+    "His approach is unusual."
+   ]
+  ]
+ },
+ {
+  "word": "venture",
+  "sentences": [
+   "The company began a new venture.",
+   "Their joint venture failed.",
+   "It was an exciting venture for the team."
+  ],
+  "plainMeaning": "a new business or project that involves risk",
+  "everyday": "risky new business project",
+  "everydays": [
+   "risky business project",
+   "risky business project",
+   "new project"
+  ],
+  "hebrew": "מיזם",
+  "decoys": [
+   "routine",
+   "habit"
+  ],
+  "pairs": [
+   [
+    "The company began a new risky business project.",
+    "The company began a new routine."
+   ],
+   [
+    "Their joint risky business project failed.",
+    "Their joint habit failed."
+   ],
+   [
+    "It was an exciting new project for the team.",
+    "It was an exciting habit for the team."
+   ]
+  ]
+ },
+ {
+  "word": "stroke",
+  "sentences": [
+   "Her grandfather had a stroke.",
+   "The stroke affected his speech.",
+   "Doctors treated him after the stroke."
+  ],
+  "plainMeaning": "a sudden illness in which blood stops reaching part of the brain",
+  "everyday": "sudden damage to the brain",
+  "everydays": [
+   "sudden brain illness",
+   "sudden brain illness",
+   "sudden brain illness"
+  ],
+  "hebrew": "שבץ",
+  "decoys": [
+   "cold",
+   "headache"
+  ],
+  "pairs": [
+   [
+    "Her grandfather had a sudden brain illness.",
+    "Her grandfather had a cold."
+   ],
+   [
+    "The sudden brain illness affected his speech.",
+    "The headache affected his speech."
+   ],
+   [
+    "Doctors treated him after the sudden brain illness.",
+    "Doctors treated him after the cold."
+   ]
+  ]
+ },
+ {
+  "word": "evolution",
+  "sentences": [
+   "The evolution of language takes centuries.",
+   "Scientists study the evolution of species.",
+   "The evolution of technology is fast."
+  ],
+  "plainMeaning": "the slow change and development of something over a long time",
+  "everyday": "slow change over time",
+  "everydays": [
+   "slow change",
+   "slow development",
+   "steady development"
+  ],
+  "hebrew": "התפתחות",
+  "decoys": [
+   "collapse",
+   "stability"
+  ],
+  "pairs": [
+   [
+    "The slow change of language takes centuries.",
+    "The collapse of language takes centuries."
+   ],
+   [
+    "Scientists study the slow development of species.",
+    "Scientists study the stability of species."
+   ],
+   [
+    "The steady development of technology is fast.",
+    "The stability of technology is fast."
+   ]
+  ]
+ },
+ {
+  "word": "possession",
+  "sentences": [
+   "The ring is her most valuable possession.",
+   "Fire destroyed his only possession.",
+   "The car is my favorite possession."
+  ],
+  "plainMeaning": "something that a person owns or holds",
+  "everyday": "something that you own",
+  "everydays": [
+   "thing she owns",
+   "prized item",
+   "thing I own"
+  ],
+  "hebrew": "רכוש",
+  "decoys": [
+   "gift",
+   "debt"
+  ],
+  "pairs": [
+   [
+    "The ring is her most valuable thing she owns.",
+    "The ring is her most valuable debt."
+   ],
+   [
+    "Fire destroyed his only prized item.",
+    "Fire destroyed his only debt."
+   ],
+   [
+    "The car is my favorite thing I own.",
+    "The car is my favorite gift."
+   ]
+  ]
+ }
+]

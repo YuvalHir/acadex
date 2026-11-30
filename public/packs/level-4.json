@@ -1203,16 +1203,43 @@
     "hebrew": "שן"
   },
   {
-    "lemma": "representation",
-    "level": 4,
-    "chillSentence": "The community demanded better representation in the local city government.",
-    "sharpSentence": "A digital map provides a spatial representation of complex geographical terrain data.",
-    "l2Rephrase": "the act of showing or standing for",
-    "synonymDistractors": [
-      "repeated action",
-      "hidden meaning"
+    "word": "representation",
+    "difficulty": 4,
+    "sentences": [
+      "The film gives an honest representation of village life.",
+      "Workers demanded fair representation in the company.",
+      "The map is a simple representation of the city."
     ],
-    "l1Hebrew": "יִצּוּג"
+    "plainMeaning": "the way someone or something is shown, or speaking for others",
+    "everyday": "way of showing or speaking for",
+    "everydays": [
+      "picture",
+      "voice",
+      "picture"
+    ],
+    "trueMeaningPair": {
+      "correct": "The film gives an honest picture of village life.",
+      "flippedLogic": "The film gives an honest absence of village life."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The film gives an honest picture of village life.",
+        "flippedLogic": "The film gives an honest absence of village life."
+      },
+      {
+        "correct": "Workers demanded fair voice in the company.",
+        "flippedLogic": "Workers demanded fair absence in the company."
+      },
+      {
+        "correct": "The map is a simple picture of the city.",
+        "flippedLogic": "The map is a simple copy of the city."
+      }
+    ],
+    "decoys": [
+      "absence",
+      "copy"
+    ],
+    "hebrew": "ייצוג"
   },
   {
     "word": "preparation",
@@ -1561,16 +1588,43 @@
     "hebrew": "לבצע / לקחת על עצמו"
   },
   {
-    "lemma": "retail",
-    "level": 4,
-    "chillSentence": "She works in a busy retail clothing store downtown.",
-    "sharpSentence": "Retail analytics software helps businesses track consumer purchasing habits and inventory levels efficiently.",
-    "l2Rephrase": "selling goods directly to consumers",
-    "synonymDistractors": [
-      "wholesale production",
-      "factory manufacturing"
+    "word": "retail",
+    "difficulty": 4,
+    "sentences": [
+      "She works in retail.",
+      "Many people work in retail.",
+      "The retail industry employs millions."
     ],
-    "l1Hebrew": "קַמְטוֹר / מִחְרוּר"
+    "plainMeaning": "the selling of goods to ordinary customers in shops",
+    "everyday": "selling goods to the public",
+    "everydays": [
+      "selling goods to the public",
+      "shop selling",
+      "shop-selling"
+    ],
+    "trueMeaningPair": {
+      "correct": "She works in selling goods to the public.",
+      "flippedLogic": "She works in mining."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She works in selling goods to the public.",
+        "flippedLogic": "She works in mining."
+      },
+      {
+        "correct": "Many people work in shop selling.",
+        "flippedLogic": "Many people work in mining."
+      },
+      {
+        "correct": "The shop-selling industry employs millions.",
+        "flippedLogic": "The farming industry employs millions."
+      }
+    ],
+    "decoys": [
+      "mining",
+      "farming"
+    ],
+    "hebrew": "קמעונאות"
   },
   {
     "word": "wire",
@@ -1938,16 +1992,43 @@
     "l1Hebrew": "להתקדם באיטיות"
   },
   {
-    "lemma": "equivalent",
-    "level": 4,
-    "chillSentence": "Ten dollars is roughly equivalent to thirty Israeli shekels today.",
-    "sharpSentence": "Energy and mass are fundamentally equivalent according to Einstein's relativity theory.",
-    "l2Rephrase": "equal in value or meaning",
-    "synonymDistractors": [
-      "totally opposite",
-      "much larger"
+    "word": "equivalent",
+    "difficulty": 4,
+    "sentences": [
+      "One mile is equivalent to 1.6 kilometers.",
+      "The two answers are equivalent.",
+      "This coin is equivalent to two of those."
     ],
-    "l1Hebrew": "שווה ערך"
+    "plainMeaning": "equal in amount, value or meaning to something else",
+    "everyday": "equal in value or meaning",
+    "everydays": [
+      "equal",
+      "equal in value",
+      "equal"
+    ],
+    "trueMeaningPair": {
+      "correct": "One mile is equal to 1.6 kilometers.",
+      "flippedLogic": "One mile is opposite to 1.6 kilometers."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "One mile is equal to 1.6 kilometers.",
+        "flippedLogic": "One mile is opposite to 1.6 kilometers."
+      },
+      {
+        "correct": "The two answers are equal in value.",
+        "flippedLogic": "The two answers are opposite."
+      },
+      {
+        "correct": "This coin is equal to two of those.",
+        "flippedLogic": "This coin is smaller to two of those."
+      }
+    ],
+    "decoys": [
+      "opposite",
+      "smaller"
+    ],
+    "hebrew": "שווה ערך"
   },
   {
     "word": "solid",
@@ -3035,16 +3116,43 @@
     "hebrew": "עצבני / חרד"
   },
   {
-    "lemma": "input",
-    "level": 4,
-    "chillSentence": "We need your honest input on this new project design.",
-    "sharpSentence": "User input is processed through an algorithm before generating the final output.",
-    "l2Rephrase": "Information provided into a system.",
-    "synonymDistractors": [
-      "final result",
-      "stored output"
+    "word": "input",
+    "difficulty": 4,
+    "sentences": [
+      "We welcome your input on the plan.",
+      "The computer needs more input.",
+      "Her input improved the design."
     ],
-    "l1Hebrew": "קלט"
+    "plainMeaning": "information, ideas or effort that you give to help something",
+    "everyday": "information or effort put into something",
+    "everydays": [
+      "ideas and advice",
+      "information",
+      "help and ideas"
+    ],
+    "trueMeaningPair": {
+      "correct": "We welcome your ideas and advice on the plan.",
+      "flippedLogic": "We welcome your output on the plan."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We welcome your ideas and advice on the plan.",
+        "flippedLogic": "We welcome your output on the plan."
+      },
+      {
+        "correct": "The computer needs more information.",
+        "flippedLogic": "The computer needs more output."
+      },
+      {
+        "correct": "Her help and ideas improved the design.",
+        "flippedLogic": "Her result improved the design."
+      }
+    ],
+    "decoys": [
+      "output",
+      "result"
+    ],
+    "hebrew": "קלט"
   },
   {
     "word": "isolate",
@@ -4201,16 +4309,43 @@
     "hebrew": "יציב"
   },
   {
-    "lemma": "meter",
-    "level": 4,
-    "chillSentence": "The parking meter showed that we had ten minutes left.",
-    "sharpSentence": "A digital meter measures the exact voltage flowing through the circuit.",
-    "l2Rephrase": "A device for measuring",
-    "synonymDistractors": [
-      "Storage box",
-      "Control switch"
+    "word": "meter",
+    "difficulty": 4,
+    "sentences": [
+      "The pool is a full meter deep.",
+      "The rope is a full meter long.",
+      "The table is a full meter wide."
     ],
-    "l1Hebrew": "מונה"
+    "plainMeaning": "a unit of length equal to one hundred cm",
+    "everyday": "unit of length",
+    "everydays": [
+      "hundred cm",
+      "hundred cm",
+      "hundred cm"
+    ],
+    "trueMeaningPair": {
+      "correct": "The pool is a full hundred cm deep.",
+      "flippedLogic": "The pool is a full liter deep."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The pool is a full hundred cm deep.",
+        "flippedLogic": "The pool is a full liter deep."
+      },
+      {
+        "correct": "The rope is a full hundred cm long.",
+        "flippedLogic": "The rope is a full gram long."
+      },
+      {
+        "correct": "The table is a full hundred cm wide.",
+        "flippedLogic": "The table is a full liter wide."
+      }
+    ],
+    "decoys": [
+      "gram",
+      "liter"
+    ],
+    "hebrew": "מטר"
   },
   {
     "word": "truck",
@@ -7474,16 +7609,43 @@
     "hebrew": "להפוך / לבטל"
   },
   {
-    "lemma": "mode",
-    "level": 4,
-    "chillSentence": "My phone is stuck in silent mode during the meeting.",
-    "sharpSentence": "The algorithm operates in a different processing mode to optimize energy consumption.",
-    "l2Rephrase": "A specific way of operating or behaving.",
-    "synonymDistractors": [
-      "sudden movement",
-      "heavy weight"
+    "word": "mode",
+    "difficulty": 4,
+    "sentences": [
+      "The phone has a silent mode.",
+      "Walking is a slow mode of travel.",
+      "The machine switched to a safe mode."
     ],
-    "l1Hebrew": "מצב"
+    "plainMeaning": "a particular way of operating or doing something",
+    "everyday": "way of doing something",
+    "everydays": [
+      "way of working",
+      "way",
+      "way of working"
+    ],
+    "trueMeaningPair": {
+      "correct": "The phone has a silent way of working.",
+      "flippedLogic": "The phone has a silent result."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The phone has a silent way of working.",
+        "flippedLogic": "The phone has a silent result."
+      },
+      {
+        "correct": "Walking is a slow way of travel.",
+        "flippedLogic": "Walking is a slow cause of travel."
+      },
+      {
+        "correct": "The machine switched to a safe way of working.",
+        "flippedLogic": "The machine switched to a safe cause."
+      }
+    ],
+    "decoys": [
+      "result",
+      "cause"
+    ],
+    "hebrew": "מצב"
   },
   {
     "word": "mirror",
@@ -7722,16 +7884,43 @@
     "hebrew": "שיר"
   },
   {
-    "lemma": "agricultural",
-    "level": 4,
-    "chillSentence": "They live in a quiet agricultural town surrounded by farms.",
-    "sharpSentence": "Modern agricultural practices rely heavily on GPS technology for precision crop management.",
-    "l2Rephrase": "Relating to farming and cultivation of land.",
-    "synonymDistractors": [
-      "industrial factory",
-      "urban housing"
+    "word": "agricultural",
+    "difficulty": 4,
+    "sentences": [
+      "The region is mostly agricultural.",
+      "The land is agricultural.",
+      "Their work is agricultural."
     ],
-    "l1Hebrew": "חקלאي"
+    "plainMeaning": "connected with growing crops and raising animals",
+    "everyday": "related to farming",
+    "everydays": [
+      "farming",
+      "used for farming",
+      "about farming"
+    ],
+    "trueMeaningPair": {
+      "correct": "The region is mostly farming.",
+      "flippedLogic": "The region is mostly industrial."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The region is mostly farming.",
+        "flippedLogic": "The region is mostly industrial."
+      },
+      {
+        "correct": "The land is used for farming.",
+        "flippedLogic": "The land is urban."
+      },
+      {
+        "correct": "Their work is about farming.",
+        "flippedLogic": "Their work is industrial."
+      }
+    ],
+    "decoys": [
+      "industrial",
+      "urban"
+    ],
+    "hebrew": "חקלאי"
   },
   {
     "word": "competitor",
@@ -11223,16 +11412,43 @@
     "hebrew": "חשיפה"
   },
   {
-    "lemma": "conventional",
-    "level": 4,
-    "chillSentence": "They chose a conventional wedding rather than something unusual.",
-    "sharpSentence": "Conventional agricultural methods often rely heavily on synthetic fertilizers and chemical pesticide applications.",
-    "l2Rephrase": "based on normal traditional ways",
-    "synonymDistractors": [
-      "extremely modern",
-      "highly illegal"
+    "word": "conventional",
+    "difficulty": 4,
+    "sentences": [
+      "Her views are quite conventional.",
+      "The design is conventional.",
+      "His approach is conventional."
     ],
-    "l1Hebrew": "קונבנציונלי"
+    "plainMeaning": "based on what is usual, traditional or widely accepted",
+    "everyday": "following accepted customs",
+    "everydays": [
+      "traditional",
+      "ordinary and traditional",
+      "traditional"
+    ],
+    "trueMeaningPair": {
+      "correct": "Her views are quite traditional.",
+      "flippedLogic": "Her views are quite unusual."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Her views are quite traditional.",
+        "flippedLogic": "Her views are quite unusual."
+      },
+      {
+        "correct": "The design is ordinary and traditional.",
+        "flippedLogic": "The design is unusual."
+      },
+      {
+        "correct": "His approach is traditional.",
+        "flippedLogic": "His approach is unusual."
+      }
+    ],
+    "decoys": [
+      "unusual",
+      "modern"
+    ],
+    "hebrew": "מקובל"
   },
   {
     "word": "digital",
@@ -13705,17 +13921,43 @@
     "hebrew": "הרצאה"
   },
   {
-    "lemma": "venture",
-    "level": 4,
-    "style": "neutral",
-    "chillSentence": "We decided to venture into the dark cave with flashlights.",
-    "sharpSentence": "Tech startup investors often fund high-risk venture capital projects globally.",
-    "l2Rephrase": "a risky or daring journey",
-    "synonymDistractors": [
-      "safe routine",
-      "daily commute"
+    "word": "venture",
+    "difficulty": 4,
+    "sentences": [
+      "The company began a new venture.",
+      "Their joint venture failed.",
+      "It was an exciting venture for the team."
     ],
-    "l1Hebrew": "מֵיזַם"
+    "plainMeaning": "a new business or project that involves risk",
+    "everyday": "risky new business project",
+    "everydays": [
+      "risky business project",
+      "risky business project",
+      "new project"
+    ],
+    "trueMeaningPair": {
+      "correct": "The company began a new risky business project.",
+      "flippedLogic": "The company began a new routine."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The company began a new risky business project.",
+        "flippedLogic": "The company began a new routine."
+      },
+      {
+        "correct": "Their joint risky business project failed.",
+        "flippedLogic": "Their joint habit failed."
+      },
+      {
+        "correct": "It was an exciting new project for the team.",
+        "flippedLogic": "It was an exciting habit for the team."
+      }
+    ],
+    "decoys": [
+      "routine",
+      "habit"
+    ],
+    "hebrew": "מיזם"
   },
   {
     "word": "compound",
@@ -14434,16 +14676,43 @@
     "l1Hebrew": "להתאים"
   },
   {
-    "lemma": "stroke",
-    "level": 4,
-    "chillSentence": "Give the friendly dog a gentle stroke on its head.",
-    "sharpSentence": "An ischemic stroke occurs when a blood clot blocks arterial flow to the brain.",
-    "l2Rephrase": "a single movement or sudden medical event",
-    "synonymDistractors": [
-      "a slow recovery",
-      "a steady rhythm"
+    "word": "stroke",
+    "difficulty": 4,
+    "sentences": [
+      "Her grandfather had a stroke.",
+      "The stroke affected his speech.",
+      "Doctors treated him after the stroke."
     ],
-    "l1Hebrew": "שבץ / ליטוף"
+    "plainMeaning": "a sudden illness in which blood stops reaching part of the brain",
+    "everyday": "sudden damage to the brain",
+    "everydays": [
+      "sudden brain illness",
+      "sudden brain illness",
+      "sudden brain illness"
+    ],
+    "trueMeaningPair": {
+      "correct": "Her grandfather had a sudden brain illness.",
+      "flippedLogic": "Her grandfather had a cold."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Her grandfather had a sudden brain illness.",
+        "flippedLogic": "Her grandfather had a cold."
+      },
+      {
+        "correct": "The sudden brain illness affected his speech.",
+        "flippedLogic": "The headache affected his speech."
+      },
+      {
+        "correct": "Doctors treated him after the sudden brain illness.",
+        "flippedLogic": "Doctors treated him after the cold."
+      }
+    ],
+    "decoys": [
+      "cold",
+      "headache"
+    ],
+    "hebrew": "שבץ"
   },
   {
     "word": "dare",
@@ -15157,16 +15426,43 @@
     "hebrew": "מרשים"
   },
   {
-    "lemma": "evolution",
-    "level": 4,
-    "chillSentence": "We can see the evolution of mobile phones over time.",
-    "sharpSentence": "The evolution of mammalian traits over millions of years reveals adaptation patterns.",
-    "l2Rephrase": "gradual development over time",
-    "synonymDistractors": [
-      "sudden destruction",
-      "static unchanging state"
+    "word": "evolution",
+    "difficulty": 4,
+    "sentences": [
+      "The evolution of language takes centuries.",
+      "Scientists study the evolution of species.",
+      "The evolution of technology is fast."
     ],
-    "l1Hebrew": "אבולוציה"
+    "plainMeaning": "the slow change and development of something over a long time",
+    "everyday": "slow change over time",
+    "everydays": [
+      "slow change",
+      "slow development",
+      "steady development"
+    ],
+    "trueMeaningPair": {
+      "correct": "The slow change of language takes centuries.",
+      "flippedLogic": "The collapse of language takes centuries."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The slow change of language takes centuries.",
+        "flippedLogic": "The collapse of language takes centuries."
+      },
+      {
+        "correct": "Scientists study the slow development of species.",
+        "flippedLogic": "Scientists study the stability of species."
+      },
+      {
+        "correct": "The steady development of technology is fast.",
+        "flippedLogic": "The stability of technology is fast."
+      }
+    ],
+    "decoys": [
+      "collapse",
+      "stability"
+    ],
+    "hebrew": "התפתחות"
   },
   {
     "word": "awareness",
@@ -18746,16 +19042,43 @@
     "hebrew": "זנב"
   },
   {
-    "lemma": "possession",
-    "level": 4,
-    "chillSentence": "Her grandmother's antique watch is her most cherished personal possession.",
-    "sharpSentence": "Illegal possession of restricted chemical agents violates international biosecurity treaties.",
-    "l2Rephrase": "something that is owned by someone",
-    "synonymDistractors": [
-      "temporary loan",
-      "public property"
+    "word": "possession",
+    "difficulty": 4,
+    "sentences": [
+      "The ring is her most valuable possession.",
+      "Fire destroyed his only possession.",
+      "The car is my favorite possession."
     ],
-    "l1Hebrew": "רכוש, החזקה"
+    "plainMeaning": "something that a person owns or holds",
+    "everyday": "something that you own",
+    "everydays": [
+      "thing she owns",
+      "prized item",
+      "thing I own"
+    ],
+    "trueMeaningPair": {
+      "correct": "The ring is her most valuable thing she owns.",
+      "flippedLogic": "The ring is her most valuable debt."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The ring is her most valuable thing she owns.",
+        "flippedLogic": "The ring is her most valuable debt."
+      },
+      {
+        "correct": "Fire destroyed his only prized item.",
+        "flippedLogic": "Fire destroyed his only debt."
+      },
+      {
+        "correct": "The car is my favorite thing I own.",
+        "flippedLogic": "The car is my favorite gift."
+      }
+    ],
+    "decoys": [
+      "gift",
+      "debt"
+    ],
+    "hebrew": "רכוש"
   },
   {
     "lemma": "abortion",
