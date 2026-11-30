@@ -1,0 +1,410 @@
+[
+ {
+  "word": "measurement",
+  "sentences": [
+   "Accurate measurement is essential.",
+   "The measurement took only a minute.",
+   "We repeated the measurement of the room."
+  ],
+  "plainMeaning": "the act of finding the size, length or amount of something",
+  "everyday": "finding the size or amount of something",
+  "everydays": [
+   "checking of size",
+   "checking of the size",
+   "checking of the size"
+  ],
+  "hebrew": "מדידה",
+  "decoys": [
+   "estimate",
+   "calculation"
+  ],
+  "pairs": [
+   [
+    "Accurate checking of size is essential.",
+    "Accurate estimation is essential."
+   ],
+   [
+    "The checking of the size took only a minute.",
+    "The calculation took only a minute."
+   ],
+   [
+    "We repeated the checking of the size of the room.",
+    "We repeated the estimate of the room."
+   ]
+  ]
+ },
+ {
+  "word": "promotion",
+  "sentences": [
+   "She received a promotion at work.",
+   "His promotion came after years of hard work.",
+   "The promotion brought a higher salary."
+  ],
+  "plainMeaning": "a move to a job with a higher rank or more responsibility",
+  "everyday": "move to a higher position at work",
+  "everydays": [
+   "move to a higher position",
+   "move to a higher position",
+   "move to a higher position"
+  ],
+  "hebrew": "קידום",
+  "decoys": [
+   "transfer",
+   "dismissal"
+  ],
+  "pairs": [
+   [
+    "She received a move to a higher position at work.",
+    "She received a transfer at work."
+   ],
+   [
+    "His move to a higher position came after years of hard work.",
+    "His dismissal came after years of hard work."
+   ],
+   [
+    "The move to a higher position brought a higher salary.",
+    "The transfer brought a higher salary."
+   ]
+  ]
+ },
+ {
+  "word": "passion",
+  "sentences": [
+   "She has a passion for music.",
+   "He spoke with passion about his work.",
+   "Cooking is her greatest passion."
+  ],
+  "plainMeaning": "a very strong feeling of interest in or love for something",
+  "everyday": "very strong interest or love",
+  "everydays": [
+   "deep love",
+   "strong feeling",
+   "love"
+  ],
+  "hebrew": "תשוקה",
+  "decoys": [
+   "dislike",
+   "curiosity"
+  ],
+  "pairs": [
+   [
+    "She has a deep love for music.",
+    "She has a dislike for music."
+   ],
+   [
+    "He spoke with strong feeling about his work.",
+    "He spoke with curiosity about his work."
+   ],
+   [
+    "Cooking is her greatest love.",
+    "Cooking is her greatest dislike."
+   ]
+  ]
+ },
+ {
+  "word": "evaluation",
+  "sentences": [
+   "The evaluation of the program took a month.",
+   "We need an honest evaluation.",
+   "Her evaluation helped us improve."
+  ],
+  "plainMeaning": "the process of judging the quality, value or success of something",
+  "everyday": "careful judgment",
+  "everydays": [
+   "careful judgment",
+   "assessment",
+   "careful judgment"
+  ],
+  "hebrew": "הערכה",
+  "decoys": [
+   "description",
+   "prediction"
+  ],
+  "pairs": [
+   [
+    "The careful judgment of the program took a month.",
+    "The description of the program took a month."
+   ],
+   [
+    "We need an honest assessment.",
+    "We need an honest prediction."
+   ],
+   [
+    "Her careful judgment helped us improve.",
+    "Her description helped us improve."
+   ]
+  ]
+ },
+ {
+  "word": "announcement",
+  "sentences": [
+   "The school made an announcement.",
+   "We heard the announcement on the radio.",
+   "Her announcement surprised everyone."
+  ],
+  "plainMeaning": "a statement that tells people about something",
+  "everyday": "public statement",
+  "everydays": [
+   "official statement",
+   "public statement",
+   "public statement"
+  ],
+  "hebrew": "הודעה",
+  "decoys": [
+   "rumor",
+   "question"
+  ],
+  "pairs": [
+   [
+    "The school made an official statement.",
+    "The school made a rumor."
+   ],
+   [
+    "We heard the public statement on the radio.",
+    "We heard the question on the radio."
+   ],
+   [
+    "Her public statement surprised everyone.",
+    "Her rumor surprised everyone."
+   ]
+  ]
+ },
+ {
+  "word": "compensation",
+  "sentences": [
+   "He received compensation for his injury.",
+   "The company paid compensation to the victims.",
+   "She demanded fair compensation."
+  ],
+  "plainMeaning": "money paid to someone for injury, loss or damage",
+  "everyday": "payment for loss or harm",
+  "everydays": [
+   "money for the harm he suffered",
+   "money for the harm caused",
+   "payment for her loss"
+  ],
+  "hebrew": "פיצוי",
+  "decoys": [
+   "salary",
+   "fine"
+  ],
+  "pairs": [
+   [
+    "He received money for the harm he suffered for his injury.",
+    "He received salary for his injury."
+   ],
+   [
+    "The company paid money for the harm caused to the victims.",
+    "The company paid salary to the victims."
+   ],
+   [
+    "She demanded fair payment for her loss.",
+    "She demanded fair fine."
+   ]
+  ]
+ },
+ {
+  "word": "profession",
+  "sentences": [
+   "She chose teaching as her profession.",
+   "He is a lawyer by profession.",
+   "Medicine is a demanding profession."
+  ],
+  "plainMeaning": "a type of work that requires special training or education",
+  "everyday": "job requiring special training",
+  "everydays": [
+   "trained occupation",
+   "occupation",
+   "job requiring special training"
+  ],
+  "hebrew": "מקצוע",
+  "decoys": [
+   "hobby",
+   "business"
+  ],
+  "pairs": [
+   [
+    "She chose teaching as her trained occupation.",
+    "She chose teaching as her hobby."
+   ],
+   [
+    "He is a lawyer by occupation.",
+    "He is a lawyer by hobby."
+   ],
+   [
+    "Medicine is a demanding job requiring special training.",
+    "Medicine is a demanding business."
+   ]
+  ]
+ },
+ {
+  "word": "imagination",
+  "sentences": [
+   "The story captured her imagination.",
+   "Use your imagination to design a new toy.",
+   "His imagination has no limits."
+  ],
+  "plainMeaning": "the ability to form new ideas or mental pictures",
+  "everyday": "ability to form ideas or pictures in your mind",
+  "everydays": [
+   "ability to picture things in her mind",
+   "ability to form new ideas",
+   "ability to form new ideas"
+  ],
+  "hebrew": "דמיון",
+  "decoys": [
+   "memory",
+   "knowledge"
+  ],
+  "pairs": [
+   [
+    "The story captured her ability to picture things in her mind.",
+    "The story captured her memory."
+   ],
+   [
+    "Use your ability to form new ideas to design a new toy.",
+    "Use your memory to design a new toy."
+   ],
+   [
+    "His ability to form new ideas has no limits.",
+    "His knowledge has no limits."
+   ]
+  ]
+ },
+ {
+  "word": "expenditure",
+  "sentences": [
+   "Government expenditure increased this year.",
+   "We must reduce our expenditure.",
+   "The report lists total expenditure."
+  ],
+  "plainMeaning": "the act of spending money, or the amount spent",
+  "everyday": "spending",
+  "everydays": [
+   "spending",
+   "spending",
+   "spending"
+  ],
+  "hebrew": "הוצאה",
+  "decoys": [
+   "income",
+   "saving"
+  ],
+  "pairs": [
+   [
+    "Government spending increased this year.",
+    "Government income increased this year."
+   ],
+   [
+    "We must reduce our spending.",
+    "We must reduce our income."
+   ],
+   [
+    "The report lists total spending.",
+    "The report lists total saving."
+   ]
+  ]
+ },
+ {
+  "word": "mixture",
+  "sentences": [
+   "Stir the mixture until it is smooth.",
+   "The drink is a mixture of fruit juices.",
+   "Pour the mixture into the pan."
+  ],
+  "plainMeaning": "a substance made by combining two or more different things",
+  "everyday": "combination",
+  "everydays": [
+   "combination of ingredients",
+   "combination",
+   "combined ingredients"
+  ],
+  "hebrew": "תערובת",
+  "decoys": [
+   "layer",
+   "container"
+  ],
+  "pairs": [
+   [
+    "Stir the combination of ingredients until it is smooth.",
+    "Stir the container until it is smooth."
+   ],
+   [
+    "The drink is a combination of fruit juices.",
+    "The drink is a layer of fruit juices."
+   ],
+   [
+    "Pour the combined ingredients into the pan.",
+    "Pour the container into the pan."
+   ]
+  ]
+ },
+ {
+  "word": "scholar",
+  "sentences": [
+   "The scholar studied ancient texts.",
+   "She is a leading scholar of history.",
+   "A scholar gave a lecture on the poem."
+  ],
+  "plainMeaning": "a person with a lot of knowledge about a subject, gained through study",
+  "everyday": "person who studies a subject deeply",
+  "everydays": [
+   "person with deep knowledge",
+   "expert",
+   "person who studies a subject deeply"
+  ],
+  "hebrew": "חוקר",
+  "decoys": [
+   "student",
+   "teacher"
+  ],
+  "pairs": [
+   [
+    "The person with deep knowledge studied ancient texts.",
+    "The student studied ancient texts."
+   ],
+   [
+    "She is a leading expert of history.",
+    "She is a leading teacher of history."
+   ],
+   [
+    "A person who studies a subject deeply gave a lecture on the poem.",
+    "A student gave a lecture on the poem."
+   ]
+  ]
+ },
+ {
+  "word": "partnership",
+  "sentences": [
+   "The two companies formed a partnership.",
+   "Their partnership lasted twenty years.",
+   "We work in partnership with local schools."
+  ],
+  "plainMeaning": "a relationship in which people or organizations work together",
+  "everyday": "working relationship",
+  "everydays": [
+   "working relationship",
+   "working relationship",
+   "cooperation"
+  ],
+  "hebrew": "שותפות",
+  "decoys": [
+   "competition",
+   "friendship"
+  ],
+  "pairs": [
+   [
+    "The two companies formed a working relationship.",
+    "The two companies formed a competition."
+   ],
+   [
+    "Their working relationship lasted twenty years.",
+    "Their competition lasted twenty years."
+   ],
+   [
+    "We work in cooperation with local schools.",
+    "We work in competition with local schools."
+   ]
+  ]
+ }
+]

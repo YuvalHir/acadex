@@ -14912,16 +14912,43 @@
     "hebrew": "פחם"
   },
   {
-    "lemma": "measurement",
-    "level": 4,
-    "chillSentence": "Take a quick measurement of the door before buying furniture.",
-    "sharpSentence": "Precise measurement of atomic particles requires highly sensitive laboratory equipment.",
-    "l2Rephrase": "finding the size or amount",
-    "synonymDistractors": [
-      "visual estimate",
-      "random guess"
+    "word": "measurement",
+    "difficulty": 4,
+    "sentences": [
+      "Accurate measurement is essential.",
+      "The measurement took only a minute.",
+      "We repeated the measurement of the room."
     ],
-    "l1Hebrew": "מדידה"
+    "plainMeaning": "the act of finding the size, length or amount of something",
+    "everyday": "finding the size or amount of something",
+    "everydays": [
+      "checking of size",
+      "checking of the size",
+      "checking of the size"
+    ],
+    "trueMeaningPair": {
+      "correct": "Accurate checking of size is essential.",
+      "flippedLogic": "Accurate estimation is essential."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Accurate checking of size is essential.",
+        "flippedLogic": "Accurate estimation is essential."
+      },
+      {
+        "correct": "The checking of the size took only a minute.",
+        "flippedLogic": "The calculation took only a minute."
+      },
+      {
+        "correct": "We repeated the checking of the size of the room.",
+        "flippedLogic": "We repeated the estimate of the room."
+      }
+    ],
+    "decoys": [
+      "estimate",
+      "calculation"
+    ],
+    "hebrew": "מדידה"
   },
   {
     "lemma": "random",
@@ -15311,28 +15338,82 @@
     "hebrew": "משכנתא"
   },
   {
-    "lemma": "promotion",
-    "level": 4,
-    "chillSentence": "She celebrated her exciting promotion at the local coffee shop.",
-    "sharpSentence": "The algorithmic promotion of specific articles significantly altered public discourse online.",
-    "l2Rephrase": "advancement to a higher position",
-    "synonymDistractors": [
-      "a sudden demotion",
-      "a complete dismissal"
+    "word": "promotion",
+    "difficulty": 4,
+    "sentences": [
+      "She received a promotion at work.",
+      "His promotion came after years of hard work.",
+      "The promotion brought a higher salary."
     ],
-    "l1Hebrew": "קידום"
+    "plainMeaning": "a move to a job with a higher rank or more responsibility",
+    "everyday": "move to a higher position at work",
+    "everydays": [
+      "move to a higher position",
+      "move to a higher position",
+      "move to a higher position"
+    ],
+    "trueMeaningPair": {
+      "correct": "She received a move to a higher position at work.",
+      "flippedLogic": "She received a transfer at work."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She received a move to a higher position at work.",
+        "flippedLogic": "She received a transfer at work."
+      },
+      {
+        "correct": "His move to a higher position came after years of hard work.",
+        "flippedLogic": "His dismissal came after years of hard work."
+      },
+      {
+        "correct": "The move to a higher position brought a higher salary.",
+        "flippedLogic": "The transfer brought a higher salary."
+      }
+    ],
+    "decoys": [
+      "transfer",
+      "dismissal"
+    ],
+    "hebrew": "קידום"
   },
   {
-    "lemma": "passion",
-    "level": 4,
-    "chillSentence": "Painting landscape art is her biggest passion in life.",
-    "sharpSentence": "His intellectual passion for astrophysics drove his groundbreaking theoretical research.",
-    "l2Rephrase": "a strong enthusiasm or feeling",
-    "synonymDistractors": [
-      "a quiet boredom",
-      "a cold indifference"
+    "word": "passion",
+    "difficulty": 4,
+    "sentences": [
+      "She has a passion for music.",
+      "He spoke with passion about his work.",
+      "Cooking is her greatest passion."
     ],
-    "l1Hebrew": "תשוקה"
+    "plainMeaning": "a very strong feeling of interest in or love for something",
+    "everyday": "very strong interest or love",
+    "everydays": [
+      "deep love",
+      "strong feeling",
+      "love"
+    ],
+    "trueMeaningPair": {
+      "correct": "She has a deep love for music.",
+      "flippedLogic": "She has a dislike for music."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She has a deep love for music.",
+        "flippedLogic": "She has a dislike for music."
+      },
+      {
+        "correct": "He spoke with strong feeling about his work.",
+        "flippedLogic": "He spoke with curiosity about his work."
+      },
+      {
+        "correct": "Cooking is her greatest love.",
+        "flippedLogic": "Cooking is her greatest dislike."
+      }
+    ],
+    "decoys": [
+      "dislike",
+      "curiosity"
+    ],
+    "hebrew": "תשוקה"
   },
   {
     "word": "champion",
@@ -15566,16 +15647,43 @@
     "l1Hebrew": "צעדה, לצעוד"
   },
   {
-    "lemma": "evaluation",
-    "level": 4,
-    "chillSentence": "The teacher gave an honest evaluation of my essay writing.",
-    "sharpSentence": "Comprehensive performance evaluation of machine learning models requires diverse validation datasets.",
-    "l2Rephrase": "a careful assessment of value",
-    "synonymDistractors": [
-      "an initial proposal",
-      "a random guess"
+    "word": "evaluation",
+    "difficulty": 4,
+    "sentences": [
+      "The evaluation of the program took a month.",
+      "We need an honest evaluation.",
+      "Her evaluation helped us improve."
     ],
-    "l1Hebrew": "הערכה, אבחון"
+    "plainMeaning": "the process of judging the quality, value or success of something",
+    "everyday": "careful judgment",
+    "everydays": [
+      "careful judgment",
+      "assessment",
+      "careful judgment"
+    ],
+    "trueMeaningPair": {
+      "correct": "The careful judgment of the program took a month.",
+      "flippedLogic": "The description of the program took a month."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The careful judgment of the program took a month.",
+        "flippedLogic": "The description of the program took a month."
+      },
+      {
+        "correct": "We need an honest assessment.",
+        "flippedLogic": "We need an honest prediction."
+      },
+      {
+        "correct": "Her careful judgment helped us improve.",
+        "flippedLogic": "Her description helped us improve."
+      }
+    ],
+    "decoys": [
+      "description",
+      "prediction"
+    ],
+    "hebrew": "הערכה"
   },
   {
     "lemma": "compromise",
@@ -15641,16 +15749,43 @@
     "hebrew": "חולשה"
   },
   {
-    "lemma": "announcement",
-    "level": 4,
-    "chillSentence": "The school made an important announcement about the trip.",
-    "sharpSentence": "The corporation issued a formal announcement regarding the quarterly financial results.",
-    "l2Rephrase": "A public statement of news",
-    "synonymDistractors": [
-      "private thought",
-      "secret agreement"
+    "word": "announcement",
+    "difficulty": 4,
+    "sentences": [
+      "The school made an announcement.",
+      "We heard the announcement on the radio.",
+      "Her announcement surprised everyone."
     ],
-    "l1Hebrew": "הודעה, הכרזה"
+    "plainMeaning": "a statement that tells people about something",
+    "everyday": "public statement",
+    "everydays": [
+      "official statement",
+      "public statement",
+      "public statement"
+    ],
+    "trueMeaningPair": {
+      "correct": "The school made an official statement.",
+      "flippedLogic": "The school made a rumor."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The school made an official statement.",
+        "flippedLogic": "The school made a rumor."
+      },
+      {
+        "correct": "We heard the public statement on the radio.",
+        "flippedLogic": "We heard the question on the radio."
+      },
+      {
+        "correct": "Her public statement surprised everyone.",
+        "flippedLogic": "Her rumor surprised everyone."
+      }
+    ],
+    "decoys": [
+      "rumor",
+      "question"
+    ],
+    "hebrew": "הודעה"
   },
   {
     "word": "salt",
@@ -16244,16 +16379,43 @@
     "hebrew": "גולף"
   },
   {
-    "lemma": "compensation",
-    "level": 4,
-    "chillSentence": "The company offered good pay and extra health compensation.",
-    "sharpSentence": "Neural compensation mechanisms help restore motor function following minor brain injury.",
-    "l2Rephrase": "payment for work or loss",
-    "synonymDistractors": [
-      "punishment fee fine",
-      "company tax debt"
+    "word": "compensation",
+    "difficulty": 4,
+    "sentences": [
+      "He received compensation for his injury.",
+      "The company paid compensation to the victims.",
+      "She demanded fair compensation."
     ],
-    "l1Hebrew": "פיצוי"
+    "plainMeaning": "money paid to someone for injury, loss or damage",
+    "everyday": "payment for loss or harm",
+    "everydays": [
+      "money for the harm he suffered",
+      "money for the harm caused",
+      "payment for her loss"
+    ],
+    "trueMeaningPair": {
+      "correct": "He received money for the harm he suffered for his injury.",
+      "flippedLogic": "He received salary for his injury."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He received money for the harm he suffered for his injury.",
+        "flippedLogic": "He received salary for his injury."
+      },
+      {
+        "correct": "The company paid money for the harm caused to the victims.",
+        "flippedLogic": "The company paid salary to the victims."
+      },
+      {
+        "correct": "She demanded fair payment for her loss.",
+        "flippedLogic": "She demanded fair fine."
+      }
+    ],
+    "decoys": [
+      "salary",
+      "fine"
+    ],
+    "hebrew": "פיצוי"
   },
   {
     "lemma": "classical",
@@ -16394,16 +16556,43 @@
     "hebrew": "ידידות"
   },
   {
-    "lemma": "profession",
-    "level": 4,
-    "chillSentence": "She chose a profession that helps people solve daily problems.",
-    "sharpSentence": "Entering a regulated profession requires passing specialized board examinations and ongoing education credits.",
-    "l2Rephrase": "A paid occupation requiring special training.",
-    "synonymDistractors": [
-      "random hobby activity",
-      "temporary weekend chore"
+    "word": "profession",
+    "difficulty": 4,
+    "sentences": [
+      "She chose teaching as her profession.",
+      "He is a lawyer by profession.",
+      "Medicine is a demanding profession."
     ],
-    "l1Hebrew": "מִקְצוֹעַ"
+    "plainMeaning": "a type of work that requires special training or education",
+    "everyday": "job requiring special training",
+    "everydays": [
+      "trained occupation",
+      "occupation",
+      "job requiring special training"
+    ],
+    "trueMeaningPair": {
+      "correct": "She chose teaching as her trained occupation.",
+      "flippedLogic": "She chose teaching as her hobby."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She chose teaching as her trained occupation.",
+        "flippedLogic": "She chose teaching as her hobby."
+      },
+      {
+        "correct": "He is a lawyer by occupation.",
+        "flippedLogic": "He is a lawyer by hobby."
+      },
+      {
+        "correct": "Medicine is a demanding job requiring special training.",
+        "flippedLogic": "Medicine is a demanding business."
+      }
+    ],
+    "decoys": [
+      "hobby",
+      "business"
+    ],
+    "hebrew": "מקצוע"
   },
   {
     "lemma": "literally",
@@ -16709,16 +16898,43 @@
     "l1Hebrew": "כוח אדם / צוות עובדים"
   },
   {
-    "lemma": "imagination",
-    "level": 4,
-    "chillSentence": "Children use their imagination to build magical worlds with blocks.",
-    "sharpSentence": "Scientific breakthroughs often require profound imagination to visualize abstract physical phenomena.",
-    "l2Rephrase": "the ability to form mental images",
-    "synonymDistractors": [
-      "logical memory",
-      "physical perception"
+    "word": "imagination",
+    "difficulty": 4,
+    "sentences": [
+      "The story captured her imagination.",
+      "Use your imagination to design a new toy.",
+      "His imagination has no limits."
     ],
-    "l1Hebrew": "דמיון"
+    "plainMeaning": "the ability to form new ideas or mental pictures",
+    "everyday": "ability to form ideas or pictures in your mind",
+    "everydays": [
+      "ability to picture things in her mind",
+      "ability to form new ideas",
+      "ability to form new ideas"
+    ],
+    "trueMeaningPair": {
+      "correct": "The story captured her ability to picture things in her mind.",
+      "flippedLogic": "The story captured her memory."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The story captured her ability to picture things in her mind.",
+        "flippedLogic": "The story captured her memory."
+      },
+      {
+        "correct": "Use your ability to form new ideas to design a new toy.",
+        "flippedLogic": "Use your memory to design a new toy."
+      },
+      {
+        "correct": "His ability to form new ideas has no limits.",
+        "flippedLogic": "His knowledge has no limits."
+      }
+    ],
+    "decoys": [
+      "memory",
+      "knowledge"
+    ],
+    "hebrew": "דמיון"
   },
   {
     "lemma": "disagree",
@@ -16896,16 +17112,43 @@
     "hebrew": "לחרוג"
   },
   {
-    "lemma": "expenditure",
-    "level": 4,
-    "chillSentence": "My monthly expenditure on coffee has gotten completely out of hand.",
-    "sharpSentence": "Capital expenditure on renewable energy infrastructure increased significantly across the European Union.",
-    "l2Rephrase": "total money spent on things",
-    "synonymDistractors": [
-      "monthly income",
-      "free coupon"
+    "word": "expenditure",
+    "difficulty": 4,
+    "sentences": [
+      "Government expenditure increased this year.",
+      "We must reduce our expenditure.",
+      "The report lists total expenditure."
     ],
-    "l1Hebrew": "הוצאה כספית"
+    "plainMeaning": "the act of spending money, or the amount spent",
+    "everyday": "spending",
+    "everydays": [
+      "spending",
+      "spending",
+      "spending"
+    ],
+    "trueMeaningPair": {
+      "correct": "Government spending increased this year.",
+      "flippedLogic": "Government income increased this year."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Government spending increased this year.",
+        "flippedLogic": "Government income increased this year."
+      },
+      {
+        "correct": "We must reduce our spending.",
+        "flippedLogic": "We must reduce our income."
+      },
+      {
+        "correct": "The report lists total spending.",
+        "flippedLogic": "The report lists total saving."
+      }
+    ],
+    "decoys": [
+      "income",
+      "saving"
+    ],
+    "hebrew": "הוצאה"
   },
   {
     "word": "joy",
@@ -17200,16 +17443,43 @@
     "hebrew": "חזיר"
   },
   {
-    "lemma": "mixture",
-    "level": 4,
-    "chillSentence": "The soup was a delicious mixture of vegetables and rich spices.",
-    "sharpSentence": "A chemical mixture can be separated using various physical filtration techniques.",
-    "l2Rephrase": "a substance made by combining elements",
-    "synonymDistractors": [
-      "pure element",
-      "isolated compound"
+    "word": "mixture",
+    "difficulty": 4,
+    "sentences": [
+      "Stir the mixture until it is smooth.",
+      "The drink is a mixture of fruit juices.",
+      "Pour the mixture into the pan."
     ],
-    "l1Hebrew": "תערובת"
+    "plainMeaning": "a substance made by combining two or more different things",
+    "everyday": "combination",
+    "everydays": [
+      "combination of ingredients",
+      "combination",
+      "combined ingredients"
+    ],
+    "trueMeaningPair": {
+      "correct": "Stir the combination of ingredients until it is smooth.",
+      "flippedLogic": "Stir the container until it is smooth."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Stir the combination of ingredients until it is smooth.",
+        "flippedLogic": "Stir the container until it is smooth."
+      },
+      {
+        "correct": "The drink is a combination of fruit juices.",
+        "flippedLogic": "The drink is a layer of fruit juices."
+      },
+      {
+        "correct": "Pour the combined ingredients into the pan.",
+        "flippedLogic": "Pour the container into the pan."
+      }
+    ],
+    "decoys": [
+      "layer",
+      "container"
+    ],
+    "hebrew": "תערובת"
   },
   {
     "word": "automatically",
@@ -17251,16 +17521,43 @@
     "hebrew": "אוטומטית"
   },
   {
-    "lemma": "scholar",
-    "level": 4,
-    "chillSentence": "The young scholar spent her entire summer reading old history books.",
-    "sharpSentence": "A prominent linguistics scholar published a paper on ancient Mediterranean dialects.",
-    "l2Rephrase": "an expert in a specific field",
-    "synonymDistractors": [
-      "novice student",
-      "lazy worker"
+    "word": "scholar",
+    "difficulty": 4,
+    "sentences": [
+      "The scholar studied ancient texts.",
+      "She is a leading scholar of history.",
+      "A scholar gave a lecture on the poem."
     ],
-    "l1Hebrew": "מלומד"
+    "plainMeaning": "a person with a lot of knowledge about a subject, gained through study",
+    "everyday": "person who studies a subject deeply",
+    "everydays": [
+      "person with deep knowledge",
+      "expert",
+      "person who studies a subject deeply"
+    ],
+    "trueMeaningPair": {
+      "correct": "The person with deep knowledge studied ancient texts.",
+      "flippedLogic": "The student studied ancient texts."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The person with deep knowledge studied ancient texts.",
+        "flippedLogic": "The student studied ancient texts."
+      },
+      {
+        "correct": "She is a leading expert of history.",
+        "flippedLogic": "She is a leading teacher of history."
+      },
+      {
+        "correct": "A person who studies a subject deeply gave a lecture on the poem.",
+        "flippedLogic": "A student gave a lecture on the poem."
+      }
+    ],
+    "decoys": [
+      "student",
+      "teacher"
+    ],
+    "hebrew": "חוקר"
   },
   {
     "lemma": "psychological",
@@ -17366,16 +17663,43 @@
     "hebrew": "יצור"
   },
   {
-    "lemma": "partnership",
-    "level": 4,
-    "chillSentence": "They formed a close partnership to run the local bakery.",
-    "sharpSentence": "The research institutions established a strategic partnership to accelerate quantum computing development.",
-    "l2Rephrase": "A cooperative relationship between people or groups.",
-    "synonymDistractors": [
-      "temporary rivalry",
-      "financial debt"
+    "word": "partnership",
+    "difficulty": 4,
+    "sentences": [
+      "The two companies formed a partnership.",
+      "Their partnership lasted twenty years.",
+      "We work in partnership with local schools."
     ],
-    "l1Hebrew": "שֻׁתָּפוּת"
+    "plainMeaning": "a relationship in which people or organizations work together",
+    "everyday": "working relationship",
+    "everydays": [
+      "working relationship",
+      "working relationship",
+      "cooperation"
+    ],
+    "trueMeaningPair": {
+      "correct": "The two companies formed a working relationship.",
+      "flippedLogic": "The two companies formed a competition."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The two companies formed a working relationship.",
+        "flippedLogic": "The two companies formed a competition."
+      },
+      {
+        "correct": "Their working relationship lasted twenty years.",
+        "flippedLogic": "Their competition lasted twenty years."
+      },
+      {
+        "correct": "We work in cooperation with local schools.",
+        "flippedLogic": "We work in competition with local schools."
+      }
+    ],
+    "decoys": [
+      "competition",
+      "friendship"
+    ],
+    "hebrew": "שותפות"
   },
   {
     "lemma": "participation",
