@@ -1572,16 +1572,43 @@
     "hebrew": "אב קדמון"
   },
   {
-    "lemma": "anthropology",
-    "level": 5,
-    "chillSentence": "He loves reading books about anthropology and ancient human cultures.",
-    "sharpSentence": "Cultural anthropology provides deep insights into ritualistic practices across diverse human societies.",
-    "l2Rephrase": "the study of human societies and cultures",
-    "synonymDistractors": [
-      "animal behavior study",
-      "earth crust analysis"
+    "word": "anthropology",
+    "difficulty": 5,
+    "sentences": [
+      "She studied anthropology at university.",
+      "anthropology explores how cultures differ.",
+      "His interest in anthropology began on a trip."
     ],
-    "l1Hebrew": "אנתרופולוגיה"
+    "plainMeaning": "the science that studies human societies and their cultures",
+    "everyday": "study of human cultures",
+    "everydays": [
+      "study of human cultures",
+      "The study of human cultures",
+      "study of human cultures"
+    ],
+    "trueMeaningPair": {
+      "correct": "She studied study of human cultures at university.",
+      "flippedLogic": "She studied astronomy at university."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She studied study of human cultures at university.",
+        "flippedLogic": "She studied astronomy at university."
+      },
+      {
+        "correct": "The study of human cultures explores how cultures differ.",
+        "flippedLogic": "Astronomy explores how cultures differ."
+      },
+      {
+        "correct": "His interest in study of human cultures began on a trip.",
+        "flippedLogic": "His interest in economics began on a trip."
+      }
+    ],
+    "decoys": [
+      "astronomy",
+      "economics"
+    ],
+    "hebrew": "אנתרופולוגיה"
   },
   {
     "lemma": "anti",
@@ -1888,16 +1915,43 @@
     "hebrew": "שרירותי"
   },
   {
-    "lemma": "archaeology",
-    "level": 5,
-    "chillSentence": "She decided to study archaeology because she loves ancient history.",
-    "sharpSentence": "Maritime archaeology utilizes advanced sonar technology to locate and document submerged ancient shipwrecks.",
-    "l2Rephrase": "Study of past human cultures",
-    "synonymDistractors": [
-      "modern architecture",
-      "fossil study"
+    "word": "archaeology",
+    "difficulty": 5,
+    "sentences": [
+      "He works in archaeology.",
+      "archaeology helps us understand ancient life.",
+      "She dreamed of a career in archaeology."
     ],
-    "l1Hebrew": "אַרְכֵאוֹלוֹגְיָה"
+    "plainMeaning": "the study of the past through objects and buildings found in the ground",
+    "everyday": "study of ancient remains",
+    "everydays": [
+      "study of ancient remains",
+      "The study of ancient remains",
+      "study of ancient remains"
+    ],
+    "trueMeaningPair": {
+      "correct": "He works in study of ancient remains.",
+      "flippedLogic": "He works in geology."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He works in study of ancient remains.",
+        "flippedLogic": "He works in geology."
+      },
+      {
+        "correct": "The study of ancient remains helps us understand ancient life.",
+        "flippedLogic": "Geology helps us understand ancient life."
+      },
+      {
+        "correct": "She dreamed of a career in study of ancient remains.",
+        "flippedLogic": "She dreamed of a career in astronomy."
+      }
+    ],
+    "decoys": [
+      "geology",
+      "astronomy"
+    ],
+    "hebrew": "ארכיאולוגיה"
   },
   {
     "word": "architect",
@@ -2353,16 +2407,43 @@
     "hebrew": "אטום"
   },
   {
-    "lemma": "atomic",
-    "level": 5,
-    "chillSentence": "Scientists study atomic structure to understand how different elements bond together.",
-    "sharpSentence": "Nuclear reactors generate tremendous power by harnessing controlled atomic fission reactions within heavy elements.",
-    "l2Rephrase": "Relating to atoms or nuclear energy",
-    "synonymDistractors": [
-      "Relating to plants",
-      "Magnetic and electric"
+    "word": "atomic",
+    "difficulty": 5,
+    "sentences": [
+      "The bomb is atomic.",
+      "The atomic structure of iron is regular.",
+      "The energy is atomic."
     ],
-    "l1Hebrew": "אטומי"
+    "plainMeaning": "connected with atoms, the tiny parts that make up matter",
+    "everyday": "relating to atoms",
+    "everydays": [
+      "powered by atoms",
+      "particle",
+      "from atoms"
+    ],
+    "trueMeaningPair": {
+      "correct": "The bomb is powered by atoms.",
+      "flippedLogic": "The bomb is solar."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The bomb is powered by atoms.",
+        "flippedLogic": "The bomb is solar."
+      },
+      {
+        "correct": "The particle structure of iron is regular.",
+        "flippedLogic": "The solar structure of iron is regular."
+      },
+      {
+        "correct": "The energy is from atoms.",
+        "flippedLogic": "The energy is solar."
+      }
+    ],
+    "decoys": [
+      "solar",
+      "mechanical"
+    ],
+    "hebrew": "אטומי"
   },
   {
     "word": "auction",
@@ -2983,28 +3064,82 @@
     "l1Hebrew": "בינארי, זוגי"
   },
   {
-    "lemma": "biodiversity",
-    "level": 5,
-    "chillSentence": "Protecting local forests helps maintain a healthy natural biodiversity.",
-    "sharpSentence": "Ecologists monitor tropical rainforests to assess threats to global biodiversity.",
-    "l2Rephrase": "Variety of plant and animal life.",
-    "synonymDistractors": [
-      "industrial pollution",
-      "urban population"
+    "word": "biodiversity",
+    "difficulty": 5,
+    "sentences": [
+      "The rainforest has great biodiversity.",
+      "Farming can reduce biodiversity.",
+      "Protecting biodiversity is a global goal."
     ],
-    "l1Hebrew": "מגוון ביולוגי"
+    "plainMeaning": "the variety of plant and animal life in a place",
+    "everyday": "variety of life in a place",
+    "everydays": [
+      "variety of life",
+      "variety of life",
+      "variety of life"
+    ],
+    "trueMeaningPair": {
+      "correct": "The rainforest has great variety of life.",
+      "flippedLogic": "The rainforest has great pollution."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The rainforest has great variety of life.",
+        "flippedLogic": "The rainforest has great pollution."
+      },
+      {
+        "correct": "Farming can reduce variety of life.",
+        "flippedLogic": "Farming can reduce pollution."
+      },
+      {
+        "correct": "Protecting variety of life is a global goal.",
+        "flippedLogic": "Protecting population is a global goal."
+      }
+    ],
+    "decoys": [
+      "pollution",
+      "population"
+    ],
+    "hebrew": "מגוון ביולוגי"
   },
   {
-    "lemma": "biologist",
-    "level": 5,
-    "chillSentence": "The local biologist studied the rare frogs near the river.",
-    "sharpSentence": "A molecular biologist analyzes genetic sequences to understand cellular function and disease.",
-    "l2Rephrase": "scientist who studies living things",
-    "synonymDistractors": [
-      "medical doctor",
-      "chemistry teacher"
+    "word": "biologist",
+    "difficulty": 5,
+    "sentences": [
+      "The biologist studied frogs.",
+      "A biologist counted the fish.",
+      "The biologist took samples from the river."
     ],
-    "l1Hebrew": "ביולוג"
+    "plainMeaning": "a scientist who studies living things",
+    "everyday": "scientist who studies living things",
+    "everydays": [
+      "scientist of living things",
+      "scientist of living things",
+      "scientist of living things"
+    ],
+    "trueMeaningPair": {
+      "correct": "The scientist of living things studied frogs.",
+      "flippedLogic": "The chemist studied frogs."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The scientist of living things studied frogs.",
+        "flippedLogic": "The chemist studied frogs."
+      },
+      {
+        "correct": "A scientist of living things counted the fish.",
+        "flippedLogic": "A chemist counted the fish."
+      },
+      {
+        "correct": "The scientist of living things took samples from the river.",
+        "flippedLogic": "The engineer took samples from the river."
+      }
+    ],
+    "decoys": [
+      "chemist",
+      "engineer"
+    ],
+    "hebrew": "ביולוג"
   },
   {
     "word": "biology",
@@ -3416,16 +3551,43 @@
     "hebrew": "דלי"
   },
   {
-    "lemma": "bulk",
-    "level": 5,
-    "chillSentence": "They bought the rice in bulk to save money.",
-    "sharpSentence": "The vast bulk of the data is stored in cloud servers.",
-    "l2Rephrase": "the largest part or mass",
-    "synonymDistractors": [
-      "tiny fraction",
-      "light weight"
+    "word": "bulk",
+    "difficulty": 5,
+    "sentences": [
+      "We buy rice in bulk.",
+      "The bulk of the work is done.",
+      "The bulk of the audience was young."
     ],
-    "l1Hebrew": "נפח, רוב"
+    "plainMeaning": "a large size or amount of something",
+    "everyday": "large size or amount",
+    "everydays": [
+      "large amounts",
+      "main part",
+      "majority"
+    ],
+    "trueMeaningPair": {
+      "correct": "We buy rice in large amounts.",
+      "flippedLogic": "We buy rice in fraction."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We buy rice in large amounts.",
+        "flippedLogic": "We buy rice in fraction."
+      },
+      {
+        "correct": "The main part of the work is done.",
+        "flippedLogic": "The fraction of the work is done."
+      },
+      {
+        "correct": "The majority of the audience was young.",
+        "flippedLogic": "The fraction of the audience was young."
+      }
+    ],
+    "decoys": [
+      "fraction",
+      "shortage"
+    ],
+    "hebrew": "כמות גדולה"
   },
   {
     "word": "bullet",
@@ -3764,16 +3926,43 @@
     "l1Hebrew": "קפיטליזם"
   },
   {
-    "lemma": "capitalist",
-    "level": 5,
-    "chillSentence": "The wealthy capitalist invested heavily in renewable energy startups.",
-    "sharpSentence": "A prominent capitalist funded the technological infrastructure required for the new market.",
-    "l2Rephrase": "investor in private enterprise",
-    "synonymDistractors": [
-      "factory worker",
-      "labor union leader"
+    "word": "capitalist",
+    "difficulty": 5,
+    "sentences": [
+      "The capitalist invested in new factories.",
+      "He is a rich capitalist.",
+      "The capitalist supports free markets."
     ],
-    "l1Hebrew": "קפיטליסט"
+    "plainMeaning": "a person who believes in private ownership and free trade",
+    "everyday": "supporter of private business",
+    "everydays": [
+      "business owner",
+      "business owner",
+      "supporter of free business"
+    ],
+    "trueMeaningPair": {
+      "correct": "The business owner invested in new factories.",
+      "flippedLogic": "The socialist invested in new factories."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The business owner invested in new factories.",
+        "flippedLogic": "The socialist invested in new factories."
+      },
+      {
+        "correct": "He is a rich business owner.",
+        "flippedLogic": "He is a rich socialist."
+      },
+      {
+        "correct": "The supporter of free business supports free markets.",
+        "flippedLogic": "The socialist supports free markets."
+      }
+    ],
+    "decoys": [
+      "socialist",
+      "farmer"
+    ],
+    "hebrew": "קפיטליסט"
   },
   {
     "lemma": "carrier",
@@ -4228,16 +4417,43 @@
     "hebrew": "להסתובב / לזרום"
   },
   {
-    "lemma": "circulation",
-    "level": 5,
-    "chillSentence": "The library book had been out of circulation for months.",
-    "sharpSentence": "Cardiovascular exercise significantly improves overall blood circulation in the human body.",
-    "l2Rephrase": "movement of fluid or items around",
-    "synonymDistractors": [
-      "a sudden drop",
-      "total destruction"
+    "word": "circulation",
+    "difficulty": 5,
+    "sentences": [
+      "Exercise improves blood circulation.",
+      "The newspaper has a large circulation.",
+      "Poor circulation makes her hands cold."
     ],
-    "l1Hebrew": "מחזור הדם, תפוצה"
+    "plainMeaning": "the movement of something, such as blood, around a system",
+    "everyday": "movement around a system",
+    "everydays": [
+      "flow",
+      "number of copies sold",
+      "flow of blood"
+    ],
+    "trueMeaningPair": {
+      "correct": "Exercise improves blood flow.",
+      "flippedLogic": "Exercise improves blood blockage."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Exercise improves blood flow.",
+        "flippedLogic": "Exercise improves blood blockage."
+      },
+      {
+        "correct": "The newspaper has a large number of copies sold.",
+        "flippedLogic": "The newspaper has a large storage."
+      },
+      {
+        "correct": "Poor flow of blood makes her hands cold.",
+        "flippedLogic": "Poor storage makes her hands cold."
+      }
+    ],
+    "decoys": [
+      "blockage",
+      "storage"
+    ],
+    "hebrew": "זרימה"
   },
   {
     "word": "civilization",
@@ -4676,16 +4892,43 @@
     "hebrew": "שיבוט"
   },
   {
-    "lemma": "closure",
-    "level": 5,
-    "chillSentence": "The unexpected highway closure caused a massive traffic jam today.",
-    "sharpSentence": "The topological closure of the open interval includes its boundary limit points.",
-    "l2Rephrase": "the act of closing or ending",
-    "synonymDistractors": [
-      "open opening",
-      "spatial gap"
+    "word": "closure",
+    "difficulty": 5,
+    "sentences": [
+      "The factory announced its closure.",
+      "The closure of the road caused delays.",
+      "The family wanted closure after the loss."
     ],
-    "l1Hebrew": "סגירה"
+    "plainMeaning": "the act of shutting something permanently, or an ending",
+    "everyday": "act of closing",
+    "everydays": [
+      "shutting down",
+      "shutting",
+      "a sense of ending"
+    ],
+    "trueMeaningPair": {
+      "correct": "The factory announced its shutting down.",
+      "flippedLogic": "The factory announced its opening."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The factory announced its shutting down.",
+        "flippedLogic": "The factory announced its opening."
+      },
+      {
+        "correct": "The shutting of the road caused delays.",
+        "flippedLogic": "The opening of the road caused delays."
+      },
+      {
+        "correct": "The family wanted a sense of ending after the loss.",
+        "flippedLogic": "The family wanted opening after the loss."
+      }
+    ],
+    "decoys": [
+      "opening",
+      "growth"
+    ],
+    "hebrew": "סגירה"
   },
   {
     "word": "clue",
@@ -4739,16 +4982,43 @@
     "l1Hebrew": "מקדם"
   },
   {
-    "lemma": "cognitive",
-    "level": 5,
-    "chillSentence": "Reading books helps improve your cognitive skills and memory.",
-    "sharpSentence": "Neuroscientists study cognitive processes such as attention, memory, and language acquisition.",
-    "l2Rephrase": "relating to mental thinking processes",
-    "synonymDistractors": [
-      "physical reflex",
-      "emotional feeling"
+    "word": "cognitive",
+    "difficulty": 5,
+    "sentences": [
+      "Her main skills are cognitive.",
+      "The test measures cognitive ability.",
+      "The decline was cognitive."
     ],
-    "l1Hebrew": "קוגניטיבי / הכרתי"
+    "plainMeaning": "connected with thinking, learning and understanding",
+    "everyday": "relating to thinking and understanding",
+    "everydays": [
+      "related to thinking",
+      "mental",
+      "related to thinking"
+    ],
+    "trueMeaningPair": {
+      "correct": "Her main skills are related to thinking.",
+      "flippedLogic": "Her main skills are physical."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Her main skills are related to thinking.",
+        "flippedLogic": "Her main skills are physical."
+      },
+      {
+        "correct": "The test measures mental ability.",
+        "flippedLogic": "The test measures physical ability."
+      },
+      {
+        "correct": "The decline was related to thinking.",
+        "flippedLogic": "The decline was physical."
+      }
+    ],
+    "decoys": [
+      "physical",
+      "emotional"
+    ],
+    "hebrew": "קוגניטיבי"
   },
   {
     "word": "collective",
@@ -4790,16 +5060,43 @@
     "hebrew": "קולקטיבי"
   },
   {
-    "lemma": "colonial",
-    "level": 5,
-    "chillSentence": "The old museum building features classic colonial style architecture.",
-    "sharpSentence": "Historians analyzed the economic impact of colonial rule on indigenous resource extraction.",
-    "l2Rephrase": "relating to a colony or empire",
-    "synonymDistractors": [
-      "modern urban",
-      "indigenous native"
+    "word": "colonial",
+    "difficulty": 5,
+    "sentences": [
+      "The town has colonial architecture.",
+      "The colonial period lasted two centuries.",
+      "The building is colonial."
     ],
-    "l1Hebrew": "קולוניאלי / שלטוני-מושבתי"
+    "plainMeaning": "connected with the control of one country over another",
+    "everyday": "relating to colonies",
+    "everydays": [
+      "from the age of colonies",
+      "era of colonies",
+      "from the age of colonies"
+    ],
+    "trueMeaningPair": {
+      "correct": "The town has from the age of colonies architecture.",
+      "flippedLogic": "The town has modern architecture."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The town has from the age of colonies architecture.",
+        "flippedLogic": "The town has modern architecture."
+      },
+      {
+        "correct": "The era of colonies period lasted two centuries.",
+        "flippedLogic": "The modern period lasted two centuries."
+      },
+      {
+        "correct": "The building is from the age of colonies.",
+        "flippedLogic": "The building is modern."
+      }
+    ],
+    "decoys": [
+      "modern",
+      "native"
+    ],
+    "hebrew": "קולוניאלי"
   },
   {
     "word": "colony",
@@ -4880,16 +5177,43 @@
     "hebrew": "פסיק"
   },
   {
-    "lemma": "commentary",
-    "level": 5,
-    "chillSentence": "We listened to the sports commentary during the live match.",
-    "sharpSentence": "The historical text includes extensive commentary analyzing the political climate of Europe.",
-    "l2Rephrase": "Explanatory notes or spoken analysis",
-    "synonymDistractors": [
-      "Random noise",
-      "Financial debt"
+    "word": "commentary",
+    "difficulty": 5,
+    "sentences": [
+      "The radio commentary was exciting.",
+      "She wrote a long commentary on the poem.",
+      "The commentary explained the match."
     ],
-    "l1Hebrew": "פרשנות"
+    "plainMeaning": "spoken or written remarks about an event or text",
+    "everyday": "spoken or written remarks",
+    "everydays": [
+      "spoken remarks",
+      "set of remarks",
+      "spoken remarks"
+    ],
+    "trueMeaningPair": {
+      "correct": "The radio spoken remarks was exciting.",
+      "flippedLogic": "The radio silence was exciting."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The radio spoken remarks was exciting.",
+        "flippedLogic": "The radio silence was exciting."
+      },
+      {
+        "correct": "She wrote a long set of remarks on the poem.",
+        "flippedLogic": "She wrote a long advertisement on the poem."
+      },
+      {
+        "correct": "The spoken remarks explained the match.",
+        "flippedLogic": "The silence explained the match."
+      }
+    ],
+    "decoys": [
+      "silence",
+      "advertisement"
+    ],
+    "hebrew": "פרשנות"
   },
   {
     "word": "commodity",

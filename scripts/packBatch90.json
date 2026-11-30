@@ -1,0 +1,410 @@
+[
+ {
+  "word": "anthropology",
+  "sentences": [
+   "She studied anthropology at university.",
+   "anthropology explores how cultures differ.",
+   "His interest in anthropology began on a trip."
+  ],
+  "plainMeaning": "the science that studies human societies and their cultures",
+  "everyday": "study of human cultures",
+  "everydays": [
+   "study of human cultures",
+   "The study of human cultures",
+   "study of human cultures"
+  ],
+  "hebrew": "אנתרופולוגיה",
+  "decoys": [
+   "astronomy",
+   "economics"
+  ],
+  "pairs": [
+   [
+    "She studied study of human cultures at university.",
+    "She studied astronomy at university."
+   ],
+   [
+    "The study of human cultures explores how cultures differ.",
+    "Astronomy explores how cultures differ."
+   ],
+   [
+    "His interest in study of human cultures began on a trip.",
+    "His interest in economics began on a trip."
+   ]
+  ]
+ },
+ {
+  "word": "archaeology",
+  "sentences": [
+   "He works in archaeology.",
+   "archaeology helps us understand ancient life.",
+   "She dreamed of a career in archaeology."
+  ],
+  "plainMeaning": "the study of the past through objects and buildings found in the ground",
+  "everyday": "study of ancient remains",
+  "everydays": [
+   "study of ancient remains",
+   "The study of ancient remains",
+   "study of ancient remains"
+  ],
+  "hebrew": "ארכיאולוגיה",
+  "decoys": [
+   "geology",
+   "astronomy"
+  ],
+  "pairs": [
+   [
+    "He works in study of ancient remains.",
+    "He works in geology."
+   ],
+   [
+    "The study of ancient remains helps us understand ancient life.",
+    "Geology helps us understand ancient life."
+   ],
+   [
+    "She dreamed of a career in study of ancient remains.",
+    "She dreamed of a career in astronomy."
+   ]
+  ]
+ },
+ {
+  "word": "biologist",
+  "sentences": [
+   "The biologist studied frogs.",
+   "A biologist counted the fish.",
+   "The biologist took samples from the river."
+  ],
+  "plainMeaning": "a scientist who studies living things",
+  "everyday": "scientist who studies living things",
+  "everydays": [
+   "scientist of living things",
+   "scientist of living things",
+   "scientist of living things"
+  ],
+  "hebrew": "ביולוג",
+  "decoys": [
+   "chemist",
+   "engineer"
+  ],
+  "pairs": [
+   [
+    "The scientist of living things studied frogs.",
+    "The chemist studied frogs."
+   ],
+   [
+    "A scientist of living things counted the fish.",
+    "A chemist counted the fish."
+   ],
+   [
+    "The scientist of living things took samples from the river.",
+    "The engineer took samples from the river."
+   ]
+  ]
+ },
+ {
+  "word": "biodiversity",
+  "sentences": [
+   "The rainforest has great biodiversity.",
+   "Farming can reduce biodiversity.",
+   "Protecting biodiversity is a global goal."
+  ],
+  "plainMeaning": "the variety of plant and animal life in a place",
+  "everyday": "variety of life in a place",
+  "everydays": [
+   "variety of life",
+   "variety of life",
+   "variety of life"
+  ],
+  "hebrew": "מגוון ביולוגי",
+  "decoys": [
+   "pollution",
+   "population"
+  ],
+  "pairs": [
+   [
+    "The rainforest has great variety of life.",
+    "The rainforest has great pollution."
+   ],
+   [
+    "Farming can reduce variety of life.",
+    "Farming can reduce pollution."
+   ],
+   [
+    "Protecting variety of life is a global goal.",
+    "Protecting population is a global goal."
+   ]
+  ]
+ },
+ {
+  "word": "bulk",
+  "sentences": [
+   "We buy rice in bulk.",
+   "The bulk of the work is done.",
+   "The bulk of the audience was young."
+  ],
+  "plainMeaning": "a large size or amount of something",
+  "everyday": "large size or amount",
+  "everydays": [
+   "large amounts",
+   "main part",
+   "majority"
+  ],
+  "hebrew": "כמות גדולה",
+  "decoys": [
+   "fraction",
+   "shortage"
+  ],
+  "pairs": [
+   [
+    "We buy rice in large amounts.",
+    "We buy rice in fraction."
+   ],
+   [
+    "The main part of the work is done.",
+    "The fraction of the work is done."
+   ],
+   [
+    "The majority of the audience was young.",
+    "The fraction of the audience was young."
+   ]
+  ]
+ },
+ {
+  "word": "capitalist",
+  "sentences": [
+   "The capitalist invested in new factories.",
+   "He is a rich capitalist.",
+   "The capitalist supports free markets."
+  ],
+  "plainMeaning": "a person who believes in private ownership and free trade",
+  "everyday": "supporter of private business",
+  "everydays": [
+   "business owner",
+   "business owner",
+   "supporter of free business"
+  ],
+  "hebrew": "קפיטליסט",
+  "decoys": [
+   "socialist",
+   "farmer"
+  ],
+  "pairs": [
+   [
+    "The business owner invested in new factories.",
+    "The socialist invested in new factories."
+   ],
+   [
+    "He is a rich business owner.",
+    "He is a rich socialist."
+   ],
+   [
+    "The supporter of free business supports free markets.",
+    "The socialist supports free markets."
+   ]
+  ]
+ },
+ {
+  "word": "circulation",
+  "sentences": [
+   "Exercise improves blood circulation.",
+   "The newspaper has a large circulation.",
+   "Poor circulation makes her hands cold."
+  ],
+  "plainMeaning": "the movement of something, such as blood, around a system",
+  "everyday": "movement around a system",
+  "everydays": [
+   "flow",
+   "number of copies sold",
+   "flow of blood"
+  ],
+  "hebrew": "זרימה",
+  "decoys": [
+   "blockage",
+   "storage"
+  ],
+  "pairs": [
+   [
+    "Exercise improves blood flow.",
+    "Exercise improves blood blockage."
+   ],
+   [
+    "The newspaper has a large number of copies sold.",
+    "The newspaper has a large storage."
+   ],
+   [
+    "Poor flow of blood makes her hands cold.",
+    "Poor storage makes her hands cold."
+   ]
+  ]
+ },
+ {
+  "word": "closure",
+  "sentences": [
+   "The factory announced its closure.",
+   "The closure of the road caused delays.",
+   "The family wanted closure after the loss."
+  ],
+  "plainMeaning": "the act of shutting something permanently, or an ending",
+  "everyday": "act of closing",
+  "everydays": [
+   "shutting down",
+   "shutting",
+   "a sense of ending"
+  ],
+  "hebrew": "סגירה",
+  "decoys": [
+   "opening",
+   "growth"
+  ],
+  "pairs": [
+   [
+    "The factory announced its shutting down.",
+    "The factory announced its opening."
+   ],
+   [
+    "The shutting of the road caused delays.",
+    "The opening of the road caused delays."
+   ],
+   [
+    "The family wanted a sense of ending after the loss.",
+    "The family wanted opening after the loss."
+   ]
+  ]
+ },
+ {
+  "word": "commentary",
+  "sentences": [
+   "The radio commentary was exciting.",
+   "She wrote a long commentary on the poem.",
+   "The commentary explained the match."
+  ],
+  "plainMeaning": "spoken or written remarks about an event or text",
+  "everyday": "spoken or written remarks",
+  "everydays": [
+   "spoken remarks",
+   "set of remarks",
+   "spoken remarks"
+  ],
+  "hebrew": "פרשנות",
+  "decoys": [
+   "silence",
+   "advertisement"
+  ],
+  "pairs": [
+   [
+    "The radio spoken remarks was exciting.",
+    "The radio silence was exciting."
+   ],
+   [
+    "She wrote a long set of remarks on the poem.",
+    "She wrote a long advertisement on the poem."
+   ],
+   [
+    "The spoken remarks explained the match.",
+    "The silence explained the match."
+   ]
+  ]
+ },
+ {
+  "word": "colonial",
+  "sentences": [
+   "The town has colonial architecture.",
+   "The colonial period lasted two centuries.",
+   "The building is colonial."
+  ],
+  "plainMeaning": "connected with the control of one country over another",
+  "everyday": "relating to colonies",
+  "everydays": [
+   "from the age of colonies",
+   "era of colonies",
+   "from the age of colonies"
+  ],
+  "hebrew": "קולוניאלי",
+  "decoys": [
+   "modern",
+   "native"
+  ],
+  "pairs": [
+   [
+    "The town has from the age of colonies architecture.",
+    "The town has modern architecture."
+   ],
+   [
+    "The era of colonies period lasted two centuries.",
+    "The modern period lasted two centuries."
+   ],
+   [
+    "The building is from the age of colonies.",
+    "The building is modern."
+   ]
+  ]
+ },
+ {
+  "word": "atomic",
+  "sentences": [
+   "The bomb is atomic.",
+   "The atomic structure of iron is regular.",
+   "The energy is atomic."
+  ],
+  "plainMeaning": "connected with atoms, the tiny parts that make up matter",
+  "everyday": "relating to atoms",
+  "everydays": [
+   "powered by atoms",
+   "particle",
+   "from atoms"
+  ],
+  "hebrew": "אטומי",
+  "decoys": [
+   "solar",
+   "mechanical"
+  ],
+  "pairs": [
+   [
+    "The bomb is powered by atoms.",
+    "The bomb is solar."
+   ],
+   [
+    "The particle structure of iron is regular.",
+    "The solar structure of iron is regular."
+   ],
+   [
+    "The energy is from atoms.",
+    "The energy is solar."
+   ]
+  ]
+ },
+ {
+  "word": "cognitive",
+  "sentences": [
+   "Her main skills are cognitive.",
+   "The test measures cognitive ability.",
+   "The decline was cognitive."
+  ],
+  "plainMeaning": "connected with thinking, learning and understanding",
+  "everyday": "relating to thinking and understanding",
+  "everydays": [
+   "related to thinking",
+   "mental",
+   "related to thinking"
+  ],
+  "hebrew": "קוגניטיבי",
+  "decoys": [
+   "physical",
+   "emotional"
+  ],
+  "pairs": [
+   [
+    "Her main skills are related to thinking.",
+    "Her main skills are physical."
+   ],
+   [
+    "The test measures mental ability.",
+    "The test measures physical ability."
+   ],
+   [
+    "The decline was related to thinking.",
+    "The decline was physical."
+   ]
+  ]
+ }
+]
