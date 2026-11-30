@@ -111,9 +111,9 @@
   "plainMeaning": "the science of matter, energy, force and motion",
   "everyday": "science of matter and energy",
   "everydays": [
-   "science of matter and energy",
-   "science of matter and energy",
-   "science of matter and energy"
+   "the science of matter and energy",
+   "the science of matter and energy",
+   "matter-and-energy science"
   ],
   "hebrew": "פיזיקה",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "She teaches science of matter and energy at school.",
+    "She teaches the science of matter and energy at school.",
     "She teaches history at school."
    ],
    [
-    "He won a prize in science of matter and energy.",
+    "He won a prize in the science of matter and energy.",
     "He won a prize in biology."
    ],
    [
-    "Basic science of matter and energy explains why objects fall.",
+    "Basic matter-and-energy science explains why objects fall.",
     "Basic history explains why objects fall."
    ]
   ]

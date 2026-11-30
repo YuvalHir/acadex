@@ -315,9 +315,9 @@
   "plainMeaning": "the study of big questions about life, truth and knowledge",
   "everyday": "study of big questions about life",
   "everydays": [
-   "study of big questions about life",
-   "study of big questions about life",
-   "study of big questions about life"
+   "the big questions about life",
+   "books on the big questions of life",
+   "ideas about the big questions of life"
   ],
   "hebrew": "פילוסופיה",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "He studies study of big questions about life at university.",
+    "He studies the big questions about life at university.",
     "He studies soccer at university."
    ],
    [
-    "She likes to read study of big questions about life.",
+    "She likes to read books on the big questions of life.",
     "She likes to read gardening."
    ],
    [
-    "The class discussed Greek study of big questions about life.",
+    "The class discussed Greek ideas about the big questions of life.",
     "The class discussed Greek soccer."
    ]
   ]

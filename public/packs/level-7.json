@@ -893,17 +893,17 @@
     "plainMeaning": "the ability to have children or to produce crops",
     "everyday": "ability to produce young or crops",
     "everydays": [
-      "ability to grow crops",
+      "richness",
       "ability to have children",
       "ability to grow crops"
     ],
     "trueMeaningPair": {
-      "correct": "Soil ability to grow crops affects the harvest.",
+      "correct": "Soil richness affects the harvest.",
       "flippedLogic": "Soil weakness affects the harvest."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Soil ability to grow crops affects the harvest.",
+        "correct": "Soil richness affects the harvest.",
         "flippedLogic": "Soil weakness affects the harvest."
       },
       {
@@ -1874,25 +1874,25 @@
     "plainMeaning": "the science of how traits pass from parents to children",
     "everyday": "study of inherited traits",
     "everydays": [
-      "study of inherited traits",
-      "study of inherited traits",
-      "study of inherited traits"
+      "heredity",
+      "heredity research",
+      "heredity"
     ],
     "trueMeaningPair": {
-      "correct": "She studies study of inherited traits at university.",
+      "correct": "She studies heredity at university.",
       "flippedLogic": "She studies geography at university."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She studies study of inherited traits at university.",
+        "correct": "She studies heredity at university.",
         "flippedLogic": "She studies geography at university."
       },
       {
-        "correct": "Modern study of inherited traits can predict some diseases.",
+        "correct": "Modern heredity research can predict some diseases.",
         "flippedLogic": "Modern chemistry can predict some diseases."
       },
       {
-        "correct": "His interest in study of inherited traits began in school.",
+        "correct": "His interest in heredity began in school.",
         "flippedLogic": "His interest in chemistry began in school."
       }
     ],
@@ -3153,7 +3153,7 @@
         "flippedLogic": "The new law had a big delay."
       },
       {
-        "correct": "Climate change has a strong strong effect on farming.",
+        "correct": "Climate change has a strong effect on farming.",
         "flippedLogic": "Climate change has a strong cause on farming."
       },
       {
@@ -3316,25 +3316,25 @@
     "plainMeaning": "the act of making someone part of a group",
     "everyday": "including someone in a group",
     "everydays": [
-      "making everyone part",
-      "being part",
-      "making everyone part"
+      "acceptance",
+      "acceptance",
+      "acceptance"
     ],
     "trueMeaningPair": {
-      "correct": "The school promotes making everyone part of all children.",
+      "correct": "The school promotes acceptance of all children.",
       "flippedLogic": "The school promotes exclusion of all children."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The school promotes making everyone part of all children.",
+        "correct": "The school promotes acceptance of all children.",
         "flippedLogic": "The school promotes exclusion of all children."
       },
       {
-        "correct": "Her being part in the team surprised her.",
+        "correct": "Her acceptance in the team surprised her.",
         "flippedLogic": "Her rejection in the team surprised her."
       },
       {
-        "correct": "Social making everyone part improves health.",
+        "correct": "Social acceptance improves health.",
         "flippedLogic": "Social exclusion improves health."
       }
     ],

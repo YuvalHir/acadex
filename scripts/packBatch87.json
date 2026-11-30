@@ -179,9 +179,9 @@
   "plainMeaning": "the act of taking part in an activity",
   "everyday": "taking part in something",
   "everydays": [
-   "active taking part",
-   "taking part",
-   "taking part"
+   "involvement",
+   "involvement",
+   "involvement"
   ],
   "hebrew": "השתתפות",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "Student active taking part is part of the grade.",
+    "Student involvement is part of the grade.",
     "Student absence is part of the grade."
    ],
    [
-    "Your taking part in the study is voluntary.",
+    "Your involvement in the study is voluntary.",
     "Your absence in the study is voluntary."
    ],
    [
-    "The teacher encouraged class taking part.",
+    "The teacher encouraged class involvement.",
     "The teacher encouraged class absence."
    ]
   ]

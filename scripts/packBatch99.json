@@ -43,9 +43,9 @@
   "plainMeaning": "the act of making someone part of a group",
   "everyday": "including someone in a group",
   "everydays": [
-   "making everyone part",
-   "being part",
-   "making everyone part"
+   "acceptance",
+   "acceptance",
+   "acceptance"
   ],
   "hebrew": "הכללה",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "The school promotes making everyone part of all children.",
+    "The school promotes acceptance of all children.",
     "The school promotes exclusion of all children."
    ],
    [
-    "Her being part in the team surprised her.",
+    "Her acceptance in the team surprised her.",
     "Her rejection in the team surprised her."
    ],
    [
-    "Social making everyone part improves health.",
+    "Social acceptance improves health.",
     "Social exclusion improves health."
    ]
   ]
@@ -281,9 +281,9 @@
   "plainMeaning": "the scientific study of language and its structure",
   "everyday": "scientific study of language",
   "everydays": [
-   "study of language",
+   "the study of language",
    "The study of language",
-   "study of language"
+   "the study of language"
   ],
   "hebrew": "בלשנות",
   "decoys": [
@@ -292,7 +292,7 @@
   ],
   "pairs": [
    [
-    "She teaches study of language at university.",
+    "She teaches the study of language at university.",
     "She teaches geology at university."
    ],
    [
@@ -300,7 +300,7 @@
     "Geology explains how languages change."
    ],
    [
-    "His degree is in study of language.",
+    "His degree is in the study of language.",
     "His degree is in medicine."
    ]
   ]

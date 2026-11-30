@@ -1582,17 +1582,17 @@
     "plainMeaning": "the science that studies human societies and their cultures",
     "everyday": "study of human cultures",
     "everydays": [
-      "study of human cultures",
+      "human cultures",
       "The study of human cultures",
-      "study of human cultures"
+      "human cultures"
     ],
     "trueMeaningPair": {
-      "correct": "She studied study of human cultures at university.",
+      "correct": "She studied human cultures at university.",
       "flippedLogic": "She studied astronomy at university."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She studied study of human cultures at university.",
+        "correct": "She studied human cultures at university.",
         "flippedLogic": "She studied astronomy at university."
       },
       {
@@ -1600,7 +1600,7 @@
         "flippedLogic": "Astronomy explores how cultures differ."
       },
       {
-        "correct": "His interest in study of human cultures began on a trip.",
+        "correct": "His interest in human cultures began on a trip.",
         "flippedLogic": "His interest in economics began on a trip."
       }
     ],
@@ -1900,7 +1900,7 @@
         "flippedLogic": "The choice seemed planned."
       },
       {
-        "correct": "An random rule is hard to accept.",
+        "correct": "A random rule is hard to accept.",
         "flippedLogic": "A clear rule is easy to accept."
       },
       {
@@ -1925,17 +1925,17 @@
     "plainMeaning": "the study of the past through objects and buildings found in the ground",
     "everyday": "study of ancient remains",
     "everydays": [
-      "study of ancient remains",
+      "the study of ancient remains",
       "The study of ancient remains",
-      "study of ancient remains"
+      "the study of ancient remains"
     ],
     "trueMeaningPair": {
-      "correct": "He works in study of ancient remains.",
+      "correct": "He works in the study of ancient remains.",
       "flippedLogic": "He works in geology."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He works in study of ancient remains.",
+        "correct": "He works in the study of ancient remains.",
         "flippedLogic": "He works in geology."
       },
       {
@@ -1943,7 +1943,7 @@
         "flippedLogic": "Geology helps us understand ancient life."
       },
       {
-        "correct": "She dreamed of a career in study of ancient remains.",
+        "correct": "She dreamed of a career in the study of ancient remains.",
         "flippedLogic": "She dreamed of a career in astronomy."
       }
     ],
@@ -3152,25 +3152,25 @@
     "plainMeaning": "the science that studies living things",
     "everyday": "study of living things",
     "everydays": [
-      "science of life",
-      "science of life",
-      "science of life"
+      "the science of life",
+      "the science of life",
+      "life science"
     ],
     "trueMeaningPair": {
-      "correct": "She teaches science of life at school.",
+      "correct": "She teaches the science of life at school.",
       "flippedLogic": "She teaches physics at school."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She teaches science of life at school.",
+        "correct": "She teaches the science of life at school.",
         "flippedLogic": "She teaches physics at school."
       },
       {
-        "correct": "He chose to study science of life.",
+        "correct": "He chose to study the science of life.",
         "flippedLogic": "He chose to study history."
       },
       {
-        "correct": "Modern science of life uses advanced tools.",
+        "correct": "Modern life science uses advanced tools.",
         "flippedLogic": "Modern history uses advanced tools."
       }
     ],
@@ -4128,25 +4128,25 @@
     "plainMeaning": "the science that studies substances and how they change",
     "everyday": "study of substances and reactions",
     "everydays": [
-      "science of substances",
-      "science of substances",
-      "science of substances"
+      "substance science",
+      "substance science",
+      "The science of substances"
     ],
     "trueMeaningPair": {
-      "correct": "He failed the science of substances exam.",
+      "correct": "He failed the substance science exam.",
       "flippedLogic": "He failed the geography exam."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He failed the science of substances exam.",
+        "correct": "He failed the substance science exam.",
         "flippedLogic": "He failed the geography exam."
       },
       {
-        "correct": "She loves science of substances class.",
+        "correct": "She loves substance science class.",
         "flippedLogic": "She loves literature class."
       },
       {
-        "correct": "science of substances explains why iron rusts.",
+        "correct": "The science of substances explains why iron rusts.",
         "flippedLogic": "Literature explains why iron rusts."
       }
     ],

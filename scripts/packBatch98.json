@@ -9,9 +9,9 @@
   "plainMeaning": "the science of how traits pass from parents to children",
   "everyday": "study of inherited traits",
   "everydays": [
-   "study of inherited traits",
-   "study of inherited traits",
-   "study of inherited traits"
+   "heredity",
+   "heredity research",
+   "heredity"
   ],
   "hebrew": "גנטיקה",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "She studies study of inherited traits at university.",
+    "She studies heredity at university.",
     "She studies geography at university."
    ],
    [
-    "Modern study of inherited traits can predict some diseases.",
+    "Modern heredity research can predict some diseases.",
     "Modern chemistry can predict some diseases."
    ],
    [
-    "His interest in study of inherited traits began in school.",
+    "His interest in heredity began in school.",
     "His interest in chemistry began in school."
    ]
   ]
@@ -126,7 +126,7 @@
     "The new law had a big delay."
    ],
    [
-    "Climate change has a strong strong effect on farming.",
+    "Climate change has a strong effect on farming.",
     "Climate change has a strong cause on farming."
    ],
    [

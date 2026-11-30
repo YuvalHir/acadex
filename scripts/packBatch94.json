@@ -315,9 +315,9 @@
   "plainMeaning": "the study of how living things relate to their surroundings",
   "everyday": "study of living things and their environment",
   "everydays": [
-   "science of nature systems",
-   "science of nature systems",
-   "science of nature systems"
+   "environmental science",
+   "environmental science",
+   "environmental science"
   ],
   "hebrew": "אקולוגיה",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "She studies marine science of nature systems.",
+    "She studies marine environmental science.",
     "She studies marine economics."
    ],
    [
-    "Basic science of nature systems shows how species depend on each other.",
+    "Basic environmental science shows how species depend on each other.",
     "Basic economics shows how species depend on each other."
    ],
    [
-    "His degree is in science of nature systems.",
+    "His degree is in environmental science.",
     "His degree is in astronomy."
    ]
   ]

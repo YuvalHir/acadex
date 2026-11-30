@@ -1539,7 +1539,7 @@
         "flippedLogic": "Be false with me."
       },
       {
-        "correct": "She is an truthful person.",
+        "correct": "She is a truthful person.",
         "flippedLogic": "She is a lying person."
       },
       {
@@ -3101,7 +3101,7 @@
         "flippedLogic": "She felt relaxed before the interview."
       },
       {
-        "correct": "He gave a anxious laugh.",
+        "correct": "He gave an anxious laugh.",
         "flippedLogic": "He gave a relaxed laugh."
       },
       {
@@ -7443,11 +7443,11 @@
         "flippedLogic": "She showed ordinary courage."
       },
       {
-        "correct": "It was an very unusual sight.",
+        "correct": "It was a very unusual sight.",
         "flippedLogic": "It was a dull sight."
       },
       {
-        "correct": "The team made an very unusual comeback.",
+        "correct": "The team made a very unusual comeback.",
         "flippedLogic": "The team made a typical comeback."
       }
     ],
@@ -7706,7 +7706,7 @@
         "flippedLogic": "The weather was perfect all week."
       },
       {
-        "correct": "I had an very bad night's sleep.",
+        "correct": "I had a very bad night's sleep.",
         "flippedLogic": "I had a great night's sleep."
       },
       {
@@ -7782,12 +7782,12 @@
       "inventive"
     ],
     "trueMeaningPair": {
-      "correct": "She is a imaginative writer.",
+      "correct": "She is an imaginative writer.",
       "flippedLogic": "She is a dull writer."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She is a imaginative writer.",
+        "correct": "She is an imaginative writer.",
         "flippedLogic": "She is a dull writer."
       },
       {
@@ -8603,12 +8603,12 @@
     "plainMeaning": "covering a large area or many things",
     "everyday": "wide-ranging",
     "trueMeaningPair": {
-      "correct": "The library has an wide-ranging collection.",
+      "correct": "The library has a wide-ranging collection.",
       "flippedLogic": "The library has a tiny collection."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The library has an wide-ranging collection.",
+        "correct": "The library has a wide-ranging collection.",
         "flippedLogic": "The library has a tiny collection."
       },
       {
@@ -8763,7 +8763,7 @@
         "flippedLogic": "The room has an outer courtyard."
       },
       {
-        "correct": "He felt an deep peace.",
+        "correct": "He felt a deep peace.",
         "flippedLogic": "He felt an outer peace."
       },
       {
@@ -9120,20 +9120,20 @@
     "plainMeaning": "very different from what is usual or expected",
     "everyday": "extreme",
     "trueMeaningPair": {
-      "correct": "They proposed a extreme change to the tax system.",
+      "correct": "They proposed an extreme change to the tax system.",
       "flippedLogic": "They proposed a tiny change to the tax system."
     },
     "trueMeaningPairs": [
       {
-        "correct": "They proposed a extreme change to the tax system.",
+        "correct": "They proposed an extreme change to the tax system.",
         "flippedLogic": "They proposed a tiny change to the tax system."
       },
       {
-        "correct": "The new design is a extreme departure from the old one.",
+        "correct": "The new design is an extreme departure from the old one.",
         "flippedLogic": "The new design is a copy of the old one."
       },
       {
-        "correct": "Doctors tried a extreme treatment.",
+        "correct": "Doctors tried an extreme treatment.",
         "flippedLogic": "Doctors tried a mild treatment."
       }
     ],
@@ -9417,21 +9417,21 @@
     "plainMeaning": "the ability to do something well without wasting time, money or energy",
     "everyday": "ability to work well without wasting time or energy",
     "everydays": [
-      "the ability to work well without wasting energy",
-      "ability to work well without wasting energy",
+      "working ability",
+      "performance",
       "ability to work well without wasting time"
     ],
     "trueMeaningPair": {
-      "correct": "The new machine improves the ability to work well without wasting energy.",
+      "correct": "The new machine improves working ability.",
       "flippedLogic": "The new machine improves size."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The new machine improves the ability to work well without wasting energy.",
+        "correct": "The new machine improves working ability.",
         "flippedLogic": "The new machine improves size."
       },
       {
-        "correct": "We measured the ability to work well without wasting energy of the engine.",
+        "correct": "We measured the performance of the engine.",
         "flippedLogic": "We measured the size of the engine."
       },
       {
@@ -10502,7 +10502,7 @@
         "flippedLogic": "Her description was full of errors."
       },
       {
-        "correct": "An correct scale is vital in a lab.",
+        "correct": "A correct scale is vital in a lab.",
         "flippedLogic": "A faulty scale is fine in a lab."
       }
     ],
@@ -11069,25 +11069,25 @@
     "plainMeaning": "the study of big questions about life, truth and knowledge",
     "everyday": "study of big questions about life",
     "everydays": [
-      "study of big questions about life",
-      "study of big questions about life",
-      "study of big questions about life"
+      "the big questions about life",
+      "books on the big questions of life",
+      "ideas about the big questions of life"
     ],
     "trueMeaningPair": {
-      "correct": "He studies study of big questions about life at university.",
+      "correct": "He studies the big questions about life at university.",
       "flippedLogic": "He studies soccer at university."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He studies study of big questions about life at university.",
+        "correct": "He studies the big questions about life at university.",
         "flippedLogic": "He studies soccer at university."
       },
       {
-        "correct": "She likes to read study of big questions about life.",
+        "correct": "She likes to read books on the big questions of life.",
         "flippedLogic": "She likes to read gardening."
       },
       {
-        "correct": "The class discussed Greek study of big questions about life.",
+        "correct": "The class discussed Greek ideas about the big questions of life.",
         "flippedLogic": "The class discussed Greek soccer."
       }
     ],
@@ -11466,12 +11466,12 @@
       "number"
     ],
     "trueMeaningPair": {
-      "correct": "She bought a electronic camera.",
+      "correct": "She bought an electronic camera.",
       "flippedLogic": "She bought a film camera."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She bought a electronic camera.",
+        "correct": "She bought an electronic camera.",
         "flippedLogic": "She bought a film camera."
       },
       {
@@ -11578,21 +11578,21 @@
     "plainMeaning": "the process by which something takes shape",
     "everyday": "process of coming into being",
     "everydays": [
-      "process of taking shape",
-      "process of taking shape",
+      "forming",
+      "forming",
       "forming"
     ],
     "trueMeaningPair": {
-      "correct": "The process of taking shape of the canyon took millions of years.",
+      "correct": "The forming of the canyon took millions of years.",
       "flippedLogic": "The collapse of the canyon took millions of years."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The process of taking shape of the canyon took millions of years.",
+        "correct": "The forming of the canyon took millions of years.",
         "flippedLogic": "The collapse of the canyon took millions of years."
       },
       {
-        "correct": "Scientists study the process of taking shape of stars.",
+        "correct": "Scientists study the forming of stars.",
         "flippedLogic": "Scientists study the removal of stars."
       },
       {
@@ -14739,7 +14739,7 @@
         "flippedLogic": "Nobody wanted to be quiet."
       },
       {
-        "correct": "How how can you you lie to me!",
+        "correct": "How can you lie to me!",
         "flippedLogic": "How can you tell me the truth!"
       },
       {
@@ -18868,25 +18868,25 @@
     "plainMeaning": "the act of taking part in an activity",
     "everyday": "taking part in something",
     "everydays": [
-      "active taking part",
-      "taking part",
-      "taking part"
+      "involvement",
+      "involvement",
+      "involvement"
     ],
     "trueMeaningPair": {
-      "correct": "Student active taking part is part of the grade.",
+      "correct": "Student involvement is part of the grade.",
       "flippedLogic": "Student absence is part of the grade."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Student active taking part is part of the grade.",
+        "correct": "Student involvement is part of the grade.",
         "flippedLogic": "Student absence is part of the grade."
       },
       {
-        "correct": "Your taking part in the study is voluntary.",
+        "correct": "Your involvement in the study is voluntary.",
         "flippedLogic": "Your absence in the study is voluntary."
       },
       {
-        "correct": "The teacher encouraged class taking part.",
+        "correct": "The teacher encouraged class involvement.",
         "flippedLogic": "The teacher encouraged class absence."
       }
     ],
@@ -20132,17 +20132,17 @@
     "plainMeaning": "the quality of being funny",
     "everyday": "quality of being funny",
     "everydays": [
-      "being funny",
+      "fun",
       "jokes",
       "jokes"
     ],
     "trueMeaningPair": {
-      "correct": "She has a great sense of being funny.",
+      "correct": "She has a great sense of fun.",
       "flippedLogic": "She has a great sense of anger."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She has a great sense of being funny.",
+        "correct": "She has a great sense of fun.",
         "flippedLogic": "She has a great sense of anger."
       },
       {

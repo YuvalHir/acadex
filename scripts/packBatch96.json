@@ -349,7 +349,7 @@
   "plainMeaning": "the ability to have children or to produce crops",
   "everyday": "ability to produce young or crops",
   "everydays": [
-   "ability to grow crops",
+   "richness",
    "ability to have children",
    "ability to grow crops"
   ],
@@ -360,7 +360,7 @@
   ],
   "pairs": [
    [
-    "Soil ability to grow crops affects the harvest.",
+    "Soil richness affects the harvest.",
     "Soil weakness affects the harvest."
    ],
    [

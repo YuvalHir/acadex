@@ -9,9 +9,9 @@
   "plainMeaning": "the science that studies human societies and their cultures",
   "everyday": "study of human cultures",
   "everydays": [
-   "study of human cultures",
+   "human cultures",
    "The study of human cultures",
-   "study of human cultures"
+   "human cultures"
   ],
   "hebrew": "אנתרופולוגיה",
   "decoys": [
@@ -20,7 +20,7 @@
   ],
   "pairs": [
    [
-    "She studied study of human cultures at university.",
+    "She studied human cultures at university.",
     "She studied astronomy at university."
    ],
    [
@@ -28,7 +28,7 @@
     "Astronomy explores how cultures differ."
    ],
    [
-    "His interest in study of human cultures began on a trip.",
+    "His interest in human cultures began on a trip.",
     "His interest in economics began on a trip."
    ]
   ]
@@ -43,9 +43,9 @@
   "plainMeaning": "the study of the past through objects and buildings found in the ground",
   "everyday": "study of ancient remains",
   "everydays": [
-   "study of ancient remains",
+   "the study of ancient remains",
    "The study of ancient remains",
-   "study of ancient remains"
+   "the study of ancient remains"
   ],
   "hebrew": "ארכיאולוגיה",
   "decoys": [
@@ -54,7 +54,7 @@
   ],
   "pairs": [
    [
-    "He works in study of ancient remains.",
+    "He works in the study of ancient remains.",
     "He works in geology."
    ],
    [
@@ -62,7 +62,7 @@
     "Geology helps us understand ancient life."
    ],
    [
-    "She dreamed of a career in study of ancient remains.",
+    "She dreamed of a career in the study of ancient remains.",
     "She dreamed of a career in astronomy."
    ]
   ]

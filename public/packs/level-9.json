@@ -160,25 +160,25 @@
     "plainMeaning": "the science of matter, energy, force and motion",
     "everyday": "science of matter and energy",
     "everydays": [
-      "science of matter and energy",
-      "science of matter and energy",
-      "science of matter and energy"
+      "the science of matter and energy",
+      "the science of matter and energy",
+      "matter-and-energy science"
     ],
     "trueMeaningPair": {
-      "correct": "She teaches science of matter and energy at school.",
+      "correct": "She teaches the science of matter and energy at school.",
       "flippedLogic": "She teaches history at school."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She teaches science of matter and energy at school.",
+        "correct": "She teaches the science of matter and energy at school.",
         "flippedLogic": "She teaches history at school."
       },
       {
-        "correct": "He won a prize in science of matter and energy.",
+        "correct": "He won a prize in the science of matter and energy.",
         "flippedLogic": "He won a prize in biology."
       },
       {
-        "correct": "Basic science of matter and energy explains why objects fall.",
+        "correct": "Basic matter-and-energy science explains why objects fall.",
         "flippedLogic": "Basic history explains why objects fall."
       }
     ],
@@ -3250,7 +3250,7 @@
     "everyday": "making a copy or having offspring",
     "everydays": [
       "copy",
-      "making young",
+      "breeding",
       "copying"
     ],
     "trueMeaningPair": {
@@ -3263,7 +3263,7 @@
         "flippedLogic": "The painting is a fine destruction."
       },
       {
-        "correct": "Plant making young depends on bees.",
+        "correct": "Plant breeding depends on bees.",
         "flippedLogic": "Plant destruction depends on bees."
       },
       {
@@ -4486,17 +4486,17 @@
     "plainMeaning": "the state of being divided or kept apart",
     "everyday": "being apart",
     "everydays": [
-      "being apart",
+      "time apart",
       "keeping apart",
-      "being apart"
+      "parting"
     ],
     "trueMeaningPair": {
-      "correct": "Their being apart lasted two years.",
+      "correct": "Their time apart lasted two years.",
       "flippedLogic": "Their union lasted two years."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Their being apart lasted two years.",
+        "correct": "Their time apart lasted two years.",
         "flippedLogic": "Their union lasted two years."
       },
       {
@@ -4504,7 +4504,7 @@
         "flippedLogic": "The law requires the union of church and state."
       },
       {
-        "correct": "The child cried at the being apart from her mother.",
+        "correct": "The child cried at the parting from her mother.",
         "flippedLogic": "The child cried at the union from her mother."
       }
     ],

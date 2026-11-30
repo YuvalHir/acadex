@@ -349,8 +349,8 @@
   "plainMeaning": "the ability to do something well without wasting time, money or energy",
   "everyday": "ability to work well without wasting time or energy",
   "everydays": [
-   "the ability to work well without wasting energy",
-   "ability to work well without wasting energy",
+   "working ability",
+   "performance",
    "ability to work well without wasting time"
   ],
   "hebrew": "יעילות",
@@ -360,11 +360,11 @@
   ],
   "pairs": [
    [
-    "The new machine improves the ability to work well without wasting energy.",
+    "The new machine improves working ability.",
     "The new machine improves size."
    ],
    [
-    "We measured the ability to work well without wasting energy of the engine.",
+    "We measured the performance of the engine.",
     "We measured the size of the engine."
    ],
    [

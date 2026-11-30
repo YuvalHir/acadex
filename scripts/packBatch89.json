@@ -213,9 +213,9 @@
   "plainMeaning": "the science that studies living things",
   "everyday": "study of living things",
   "everydays": [
-   "science of life",
-   "science of life",
-   "science of life"
+   "the science of life",
+   "the science of life",
+   "life science"
   ],
   "hebrew": "ביולוגיה",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "She teaches science of life at school.",
+    "She teaches the science of life at school.",
     "She teaches physics at school."
    ],
    [
-    "He chose to study science of life.",
+    "He chose to study the science of life.",
     "He chose to study history."
    ],
    [
-    "Modern science of life uses advanced tools.",
+    "Modern life science uses advanced tools.",
     "Modern history uses advanced tools."
    ]
   ]
@@ -281,9 +281,9 @@
   "plainMeaning": "the science that studies substances and how they change",
   "everyday": "study of substances and reactions",
   "everydays": [
-   "science of substances",
-   "science of substances",
-   "science of substances"
+   "substance science",
+   "substance science",
+   "The science of substances"
   ],
   "hebrew": "כימיה",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "He failed the science of substances exam.",
+    "He failed the substance science exam.",
     "He failed the geography exam."
    ],
    [
-    "She loves science of substances class.",
+    "She loves substance science class.",
     "She loves literature class."
    ],
    [
-    "science of substances explains why iron rusts.",
+    "The science of substances explains why iron rusts.",
     "Literature explains why iron rusts."
    ]
   ]

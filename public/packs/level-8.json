@@ -591,17 +591,17 @@
     "plainMeaning": "the scientific study of language and its structure",
     "everyday": "scientific study of language",
     "everydays": [
-      "study of language",
+      "the study of language",
       "The study of language",
-      "study of language"
+      "the study of language"
     ],
     "trueMeaningPair": {
-      "correct": "She teaches study of language at university.",
+      "correct": "She teaches the study of language at university.",
       "flippedLogic": "She teaches geology at university."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She teaches study of language at university.",
+        "correct": "She teaches the study of language at university.",
         "flippedLogic": "She teaches geology at university."
       },
       {
@@ -609,7 +609,7 @@
         "flippedLogic": "Geology explains how languages change."
       },
       {
-        "correct": "His degree is in study of language.",
+        "correct": "His degree is in the study of language.",
         "flippedLogic": "His degree is in medicine."
       }
     ],
@@ -2054,17 +2054,17 @@
     "plainMeaning": "the ability to move or travel easily",
     "everyday": "ability to move",
     "everydays": [
-      "ability to move",
+      "the ability to move",
       "ability to move",
       "ease of travel"
     ],
     "trueMeaningPair": {
-      "correct": "Age reduces ability to move.",
+      "correct": "Age reduces the ability to move.",
       "flippedLogic": "Age reduces stillness."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Age reduces ability to move.",
+        "correct": "Age reduces the ability to move.",
         "flippedLogic": "Age reduces stillness."
       },
       {
@@ -2326,25 +2326,25 @@
     "plainMeaning": "principles about what is right and wrong",
     "everyday": "sense of right and wrong",
     "everydays": [
-      "sense of right and wrong",
-      "sense of right and wrong",
-      "sense of right and wrong"
+      "right and wrong",
+      "moral sense",
+      "right and wrong"
     ],
     "trueMeaningPair": {
-      "correct": "The film raises questions about sense of right and wrong.",
+      "correct": "The film raises questions about right and wrong.",
       "flippedLogic": "The film raises questions about crime."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The film raises questions about sense of right and wrong.",
+        "correct": "The film raises questions about right and wrong.",
         "flippedLogic": "The film raises questions about crime."
       },
       {
-        "correct": "Public sense of right and wrong changes over time.",
+        "correct": "Public moral sense changes over time.",
         "flippedLogic": "Public fashion changes over time."
       },
       {
-        "correct": "She teaches sense of right and wrong to children.",
+        "correct": "She teaches right and wrong to children.",
         "flippedLogic": "She teaches fashion to children."
       }
     ],

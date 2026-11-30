@@ -1,0 +1,27 @@
+# Language review of migrated packs
+
+Separate from conversion. Conversion counts live in docs/PACK_MIGRATION.md. This file tracks grammar and phrase/frame quality.
+
+## Tools
+- `node scripts/auditBatches.mjs [first] [last]`: heuristic scan (a/an, repeated words, lowercase start, noun-phrase leads). Flags are leads, not verdicts.
+- `node scripts/dumpBatches.mjs first last`: compact dump of every substituted sentence for reading.
+- `python3 scripts/applyLanguageFixes.py`: applies the reviewed fixes below to scripts/packBatchN.json. The batch JSON is now the source of truth for fixed words; the scripts/authoring/bNN.py files are history for them. After running it: `git checkout public/packs`, re-apply batches 1..N in order.
+- Regression test: src/engine/__tests__/packLanguage.test.ts (a/an, repeated words, capital start, bare noun phrases after verbs or prepositions such as "studies study of").
+
+## Counts (updated each checkpoint)
+- Converted: see PACK_MIGRATION.md.
+- Heuristic-scanned: all authored batches (1 to current).
+- Read in full in the review pass: batches 1 to 3 (66 words). Review continues in order, batches 4 to 60 next, then 61 to current.
+- Authored and checked under the stricter rules (not yet a separate review read): batches 84 to 105.
+
+## Known mismatch patterns
+1. a/an before the phrase when the phrase starts with a different sound (Upgrade fixes this at runtime, but the Meaning pair text did not). Fixed in b10, b12, b17.
+2. Noun phrase such as "study of X" or "ability to X" used in a verb or preposition slot without a determiner ("studies study of ..."). Fixed in b47, b77, b79, b84, b87, b89, b90, b94 to b96, b98 to b100, b102, b104.
+3. Duplicated words after substitution ("How how can you you", "strong strong"). Fixed in b14 and b98.
+4. Frame mismatch where the phrase needs "to" or "of" the original sentence lacks. Checked by reading; fixed case by case.
+
+## Fixed words
+accurate (b10), awful (b10), extensive (b10), extraordinary (b10), nervous (b10), radical (b10), creative (b12), digital (b12), honest (b12), inner (b12), dare (b14), arbitrary (b17), humor (b47), philosophy (b77), efficiency (b79), formation (b84), participation (b87), biology (b89), chemistry (b89), anthropology (b90), archaeology (b90), ecology (b94), enforcement (b95), fertility (b96), genetics (b98), impact (b98), inclusion (b99), linguistics (b99), mobility (b100), morality (b100), physics (b102), reproduction (b104), separation (b104)
+
+## Still open
+- Batches 4 to 83 not yet read in full. Heuristic flags remaining are person phrases ("the person who ...") that read correctly but are wordy.

@@ -4208,25 +4208,25 @@
     "plainMeaning": "the study of how living things relate to their surroundings",
     "everyday": "study of living things and their environment",
     "everydays": [
-      "science of nature systems",
-      "science of nature systems",
-      "science of nature systems"
+      "environmental science",
+      "environmental science",
+      "environmental science"
     ],
     "trueMeaningPair": {
-      "correct": "She studies marine science of nature systems.",
+      "correct": "She studies marine environmental science.",
       "flippedLogic": "She studies marine economics."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She studies marine science of nature systems.",
+        "correct": "She studies marine environmental science.",
         "flippedLogic": "She studies marine economics."
       },
       {
-        "correct": "Basic science of nature systems shows how species depend on each other.",
+        "correct": "Basic environmental science shows how species depend on each other.",
         "flippedLogic": "Basic economics shows how species depend on each other."
       },
       {
-        "correct": "His degree is in science of nature systems.",
+        "correct": "His degree is in environmental science.",
         "flippedLogic": "His degree is in astronomy."
       }
     ],
@@ -4897,21 +4897,21 @@
     "plainMeaning": "the act of making sure people obey a law or rule",
     "everyday": "making people obey rules",
     "everydays": [
-      "making people obey",
-      "making people obey",
+      "policing",
+      "policing",
       "rule keeping"
     ],
     "trueMeaningPair": {
-      "correct": "The making people obey of the law is strict.",
+      "correct": "The policing of the law is strict.",
       "flippedLogic": "The violation of the law is strict."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The making people obey of the law is strict.",
+        "correct": "The policing of the law is strict.",
         "flippedLogic": "The violation of the law is strict."
       },
       {
-        "correct": "Police handle the making people obey of traffic rules.",
+        "correct": "Police handle the policing of traffic rules.",
         "flippedLogic": "Police handle the creation of traffic rules."
       },
       {

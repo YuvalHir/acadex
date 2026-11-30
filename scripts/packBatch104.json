@@ -44,7 +44,7 @@
   "everyday": "making a copy or having offspring",
   "everydays": [
    "copy",
-   "making young",
+   "breeding",
    "copying"
   ],
   "hebrew": "רבייה",
@@ -58,7 +58,7 @@
     "The painting is a fine destruction."
    ],
    [
-    "Plant making young depends on bees.",
+    "Plant breeding depends on bees.",
     "Plant destruction depends on bees."
    ],
    [
@@ -281,9 +281,9 @@
   "plainMeaning": "the state of being divided or kept apart",
   "everyday": "being apart",
   "everydays": [
-   "being apart",
+   "time apart",
    "keeping apart",
-   "being apart"
+   "parting"
   ],
   "hebrew": "פרידה",
   "decoys": [
@@ -292,7 +292,7 @@
   ],
   "pairs": [
    [
-    "Their being apart lasted two years.",
+    "Their time apart lasted two years.",
     "Their union lasted two years."
    ],
    [
@@ -300,7 +300,7 @@
     "The law requires the union of church and state."
    ],
    [
-    "The child cried at the being apart from her mother.",
+    "The child cried at the parting from her mother.",
     "The child cried at the union from her mother."
    ]
   ]

@@ -213,7 +213,7 @@
   "plainMeaning": "the ability to move or travel easily",
   "everyday": "ability to move",
   "everydays": [
-   "ability to move",
+   "the ability to move",
    "ability to move",
    "ease of travel"
   ],
@@ -224,7 +224,7 @@
   ],
   "pairs": [
    [
-    "Age reduces ability to move.",
+    "Age reduces the ability to move.",
     "Age reduces stillness."
    ],
    [
@@ -349,9 +349,9 @@
   "plainMeaning": "principles about what is right and wrong",
   "everyday": "sense of right and wrong",
   "everydays": [
-   "sense of right and wrong",
-   "sense of right and wrong",
-   "sense of right and wrong"
+   "right and wrong",
+   "moral sense",
+   "right and wrong"
   ],
   "hebrew": "מוסריות",
   "decoys": [
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "The film raises questions about sense of right and wrong.",
+    "The film raises questions about right and wrong.",
     "The film raises questions about crime."
    ],
    [
-    "Public sense of right and wrong changes over time.",
+    "Public moral sense changes over time.",
     "Public fashion changes over time."
    ],
    [
-    "She teaches sense of right and wrong to children.",
+    "She teaches right and wrong to children.",
     "She teaches fashion to children."
    ]
   ]
