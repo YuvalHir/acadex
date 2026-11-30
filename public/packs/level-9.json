@@ -2874,16 +2874,43 @@
     "hebrew": "משטר"
   },
   {
-    "lemma": "regression",
-    "level": 9,
-    "chillSentence": "Stress at work caused a sudden regression in his sleeping habits.",
-    "sharpSentence": "Linear regression analysis helps researchers model the relationship between two continuous variables.",
-    "l2Rephrase": "Return to a previous worse state",
-    "synonymDistractors": [
-      "rapid progression",
-      "aggressive behavior"
+    "word": "regression",
+    "difficulty": 9,
+    "sentences": [
+      "The child showed regression after the move.",
+      "Economists fear a regression in growth.",
+      "The patient suffered a sudden regression."
     ],
-    "l1Hebrew": "רגרסיה"
+    "plainMeaning": "a return to an earlier, worse or less developed state",
+    "everyday": "return to an earlier worse state",
+    "everydays": [
+      "step backward",
+      "step backward",
+      "step backward"
+    ],
+    "trueMeaningPair": {
+      "correct": "The child showed step backward after the move.",
+      "flippedLogic": "The child showed progress after the move."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The child showed step backward after the move.",
+        "flippedLogic": "The child showed progress after the move."
+      },
+      {
+        "correct": "Economists fear a step backward in growth.",
+        "flippedLogic": "Economists fear a progress in growth."
+      },
+      {
+        "correct": "The patient suffered a sudden step backward.",
+        "flippedLogic": "The patient suffered a sudden recovery."
+      }
+    ],
+    "decoys": [
+      "progress",
+      "recovery"
+    ],
+    "hebrew": "נסיגה"
   },
   {
     "word": "rehabilitation",
@@ -3212,16 +3239,43 @@
     "hebrew": "לשכפל"
   },
   {
-    "lemma": "reproduction",
-    "level": 9,
-    "chillSentence": "This museum sells a cheap reproduction of the ancient Greek vase.",
-    "sharpSentence": "Sexual reproduction introduces genetic diversity into a population through allele combination.",
-    "l2Rephrase": "Creating offspring or a copy",
-    "synonymDistractors": [
-      "original artifact",
-      "biological decay"
+    "word": "reproduction",
+    "difficulty": 9,
+    "sentences": [
+      "The painting is a fine reproduction.",
+      "Plant reproduction depends on bees.",
+      "The reproduction of the file failed."
     ],
-    "l1Hebrew": "רבייה"
+    "plainMeaning": "the act of copying something, or of producing young",
+    "everyday": "making a copy or having offspring",
+    "everydays": [
+      "copy",
+      "making young",
+      "copying"
+    ],
+    "trueMeaningPair": {
+      "correct": "The painting is a fine copy.",
+      "flippedLogic": "The painting is a fine destruction."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The painting is a fine copy.",
+        "flippedLogic": "The painting is a fine destruction."
+      },
+      {
+        "correct": "Plant making young depends on bees.",
+        "flippedLogic": "Plant destruction depends on bees."
+      },
+      {
+        "correct": "The copying of the file failed.",
+        "flippedLogic": "The destruction of the file failed."
+      }
+    ],
+    "decoys": [
+      "destruction",
+      "original"
+    ],
+    "hebrew": "רבייה"
   },
   {
     "word": "republic",
@@ -3348,28 +3402,82 @@
     "l1Hebrew": "שאריתי"
   },
   {
-    "lemma": "residue",
-    "level": 9,
-    "chillSentence": "Wipe away the sticky residue left on the table by the juice.",
-    "sharpSentence": "Chemical analysis of the pottery shard detected organic residue from ancient olive oil.",
-    "l2Rephrase": "A small remaining amount of substance",
-    "synonymDistractors": [
-      "pure liquid",
-      "clean surface"
+    "word": "residue",
+    "difficulty": 9,
+    "sentences": [
+      "The cup had a sticky residue.",
+      "Wash off any chemical residue.",
+      "Scientists tested the residue in the pan."
     ],
-    "l1Hebrew": "שארית"
+    "plainMeaning": "a small amount of something that remains after the rest has gone",
+    "everyday": "small amount left behind",
+    "everydays": [
+      "leftover",
+      "leftover",
+      "leftover"
+    ],
+    "trueMeaningPair": {
+      "correct": "The cup had a sticky leftover.",
+      "flippedLogic": "The cup had a sticky source."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The cup had a sticky leftover.",
+        "flippedLogic": "The cup had a sticky source."
+      },
+      {
+        "correct": "Wash off any chemical leftover.",
+        "flippedLogic": "Wash off any chemical source."
+      },
+      {
+        "correct": "Scientists tested the leftover in the pan.",
+        "flippedLogic": "Scientists tested the whole in the pan."
+      }
+    ],
+    "decoys": [
+      "source",
+      "whole"
+    ],
+    "hebrew": "שארית"
   },
   {
-    "lemma": "resistant",
-    "level": 9,
-    "chillSentence": "This heavy winter coat is completely resistant to heavy rain.",
-    "sharpSentence": "Bacteria can quickly become resistant to standard antibiotics through genetic mutations.",
-    "l2Rephrase": "not affected or harmed by something",
-    "synonymDistractors": [
-      "fragile and weak",
-      "eager to accept"
+    "word": "resistant",
+    "difficulty": 9,
+    "sentences": [
+      "The coating keeps steel resistant against rust.",
+      "Some bacteria are resistant against drugs.",
+      "The old man was resistant and refused to change."
     ],
-    "l1Hebrew": "עמידות בפני"
+    "plainMeaning": "not harmed or changed by something",
+    "everyday": "able to withstand",
+    "everydays": [
+      "protected",
+      "protected",
+      "stubborn"
+    ],
+    "trueMeaningPair": {
+      "correct": "The coating keeps steel protected against rust.",
+      "flippedLogic": "The coating keeps steel weak against rust."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The coating keeps steel protected against rust.",
+        "flippedLogic": "The coating keeps steel weak against rust."
+      },
+      {
+        "correct": "Some bacteria are protected against drugs.",
+        "flippedLogic": "Some bacteria are open against drugs."
+      },
+      {
+        "correct": "The old man was stubborn and refused to change.",
+        "flippedLogic": "The old man was open and refused to change."
+      }
+    ],
+    "decoys": [
+      "weak",
+      "open"
+    ],
+    "hebrew": "עמיד"
   },
   {
     "lemma": "respiratory",
@@ -3442,16 +3550,43 @@
     "l1Hebrew": "לכתוב מחדש"
   },
   {
-    "lemma": "rhetoric",
-    "level": 9,
-    "chillSentence": "Politicians often use clever rhetoric to persuade voters during elections.",
-    "sharpSentence": "Academic analysis often examines the political rhetoric embedded in historical documents.",
-    "l2Rephrase": "persuasive speaking or writing style",
-    "synonymDistractors": [
-      "silent action",
-      "mathematical proof"
+    "word": "rhetoric",
+    "difficulty": 9,
+    "sentences": [
+      "The speech was full of angry rhetoric.",
+      "He studied rhetoric at college.",
+      "Political rhetoric can hide the truth."
     ],
-    "l1Hebrew": "רטוריקה"
+    "plainMeaning": "the art of speaking or writing in a way that persuades",
+    "everyday": "skill of persuasive speaking",
+    "everydays": [
+      "persuasive speech",
+      "art of persuasive speech",
+      "persuasive speech"
+    ],
+    "trueMeaningPair": {
+      "correct": "The speech was full of angry persuasive speech.",
+      "flippedLogic": "The speech was full of angry silence."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The speech was full of angry persuasive speech.",
+        "flippedLogic": "The speech was full of angry silence."
+      },
+      {
+        "correct": "He studied art of persuasive speech at college.",
+        "flippedLogic": "He studied silence at college."
+      },
+      {
+        "correct": "Political persuasive speech can hide the truth.",
+        "flippedLogic": "Political silence can hide the truth."
+      }
+    ],
+    "decoys": [
+      "silence",
+      "facts"
+    ],
+    "hebrew": "רטוריקה"
   },
   {
     "word": "rhythm",
@@ -3683,16 +3818,43 @@
     "hebrew": "לסובב"
   },
   {
-    "lemma": "rotation",
-    "level": 9,
-    "chillSentence": "The rotation of team duties ensures everyone shares the chores.",
-    "sharpSentence": "The slow rotation of the planet creates distinct day and night cycles.",
-    "l2Rephrase": "The act of turning around",
-    "synonymDistractors": [
-      "straight motion",
-      "sudden stop"
+    "word": "rotation",
+    "difficulty": 9,
+    "sentences": [
+      "The rotation of the Earth causes day and night.",
+      "Farmers use crop rotation to protect the soil.",
+      "The wheel completes one full rotation per minute."
     ],
-    "l1Hebrew": "סִיבּוּב"
+    "plainMeaning": "the movement of turning around a central point",
+    "everyday": "turning around a center",
+    "everydays": [
+      "turning",
+      "changing in turn",
+      "turn"
+    ],
+    "trueMeaningPair": {
+      "correct": "The turning of the Earth causes day and night.",
+      "flippedLogic": "The pause of the Earth causes day and night."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The turning of the Earth causes day and night.",
+        "flippedLogic": "The pause of the Earth causes day and night."
+      },
+      {
+        "correct": "Farmers use crop changing in turn to protect the soil.",
+        "flippedLogic": "Farmers use crop pause to protect the soil."
+      },
+      {
+        "correct": "The wheel completes one full turn per minute.",
+        "flippedLogic": "The wheel completes one full drift per minute."
+      }
+    ],
+    "decoys": [
+      "pause",
+      "drift"
+    ],
+    "hebrew": "סיבוב"
   },
   {
     "word": "rub",
@@ -4150,16 +4312,43 @@
     "hebrew": "סמינר"
   },
   {
-    "lemma": "sensation",
-    "level": 9,
-    "chillSentence": "She felt a strange tingling sensation in her cold fingers.",
-    "sharpSentence": "Neurological damage can impair the normal sensation of touch and temperature in limbs.",
-    "l2Rephrase": "a physical feeling or awareness",
-    "synonymDistractors": [
-      "visual illusion",
-      "hidden emotion"
+    "word": "sensation",
+    "difficulty": 9,
+    "sentences": [
+      "She felt a burning sensation in her hand.",
+      "The cold water gave a pleasant sensation.",
+      "The strange sensation faded quickly."
     ],
-    "l1Hebrew": "תחושה"
+    "plainMeaning": "a physical feeling that you get through your body",
+    "everyday": "physical feeling",
+    "everydays": [
+      "physical feeling",
+      "physical feeling",
+      "physical feeling"
+    ],
+    "trueMeaningPair": {
+      "correct": "She felt a burning physical feeling in her hand.",
+      "flippedLogic": "She felt a burning numbness in her hand."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She felt a burning physical feeling in her hand.",
+        "flippedLogic": "She felt a burning numbness in her hand."
+      },
+      {
+        "correct": "The cold water gave a pleasant physical feeling.",
+        "flippedLogic": "The cold water gave a pleasant thought."
+      },
+      {
+        "correct": "The strange physical feeling faded quickly.",
+        "flippedLogic": "The strange numbness faded quickly."
+      }
+    ],
+    "decoys": [
+      "numbness",
+      "thought"
+    ],
+    "hebrew": "תחושה"
   },
   {
     "word": "sensible",
@@ -4196,16 +4385,43 @@
     "hebrew": "הגיוני / נבון"
   },
   {
-    "lemma": "sensitivity",
-    "level": 9,
-    "chillSentence": "He has a peanut allergy and high sensitivity to dairy.",
-    "sharpSentence": "The updated telescope possesses unprecedented sensitivity for detecting faint infrared cosmic signals.",
-    "l2Rephrase": "ability to detect small changes",
-    "synonymDistractors": [
-      "total indifference",
-      "structural rigidity"
+    "word": "sensitivity",
+    "difficulty": 9,
+    "sentences": [
+      "She handled the matter with great sensitivity.",
+      "His skin shows high sensitivity to light.",
+      "The device has strong sensitivity."
     ],
-    "l1Hebrew": "רגישות"
+    "plainMeaning": "the quality of reacting strongly or being easily affected",
+    "everyday": "ability to feel or react easily",
+    "everydays": [
+      "care for feelings",
+      "easy reaction",
+      "easy reaction"
+    ],
+    "trueMeaningPair": {
+      "correct": "She handled the matter with great care for feelings.",
+      "flippedLogic": "She handled the matter with great toughness."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She handled the matter with great care for feelings.",
+        "flippedLogic": "She handled the matter with great toughness."
+      },
+      {
+        "correct": "His skin shows high easy reaction to light.",
+        "flippedLogic": "His skin shows high toughness to light."
+      },
+      {
+        "correct": "The device has strong easy reaction.",
+        "flippedLogic": "The device has strong ignorance."
+      }
+    ],
+    "decoys": [
+      "toughness",
+      "ignorance"
+    ],
+    "hebrew": "רגישות"
   },
   {
     "lemma": "sensory",
@@ -4260,17 +4476,43 @@
     "hebrew": "בנפרד"
   },
   {
-    "lemma": "separation",
-    "level": 9,
-    "yomSentence": "The separation of church and state is a fundamental principle.",
-    "chillSentence": "The separation of church and state is a fundamental principle.",
-    "sharpSentence": "Chromatography is a laboratory technique used for the separation of complex chemical mixtures.",
-    "l2Rephrase": "the act of dividing apart",
-    "synonymDistractors": [
-      "strict union",
-      "close combination"
+    "word": "separation",
+    "difficulty": 9,
+    "sentences": [
+      "Their separation lasted two years.",
+      "The law requires the separation of church and state.",
+      "The child cried at the separation from her mother."
     ],
-    "l1Hebrew": "הפרדה"
+    "plainMeaning": "the state of being divided or kept apart",
+    "everyday": "being apart",
+    "everydays": [
+      "being apart",
+      "keeping apart",
+      "being apart"
+    ],
+    "trueMeaningPair": {
+      "correct": "Their being apart lasted two years.",
+      "flippedLogic": "Their union lasted two years."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Their being apart lasted two years.",
+        "flippedLogic": "Their union lasted two years."
+      },
+      {
+        "correct": "The law requires the keeping apart of church and state.",
+        "flippedLogic": "The law requires the union of church and state."
+      },
+      {
+        "correct": "The child cried at the being apart from her mother.",
+        "flippedLogic": "The child cried at the union from her mother."
+      }
+    ],
+    "decoys": [
+      "union",
+      "closeness"
+    ],
+    "hebrew": "פרידה"
   },
   {
     "lemma": "sexuality",
@@ -4377,17 +4619,43 @@
     "l1Hebrew": "שאטל"
   },
   {
-    "lemma": "similarity",
-    "level": 9,
-    "yomSentence": "I noticed a strong similarity between the two paintings.",
-    "chillSentence": "I noticed a strong similarity between the two paintings.",
-    "sharpSentence": "Phylogenetic analysis measures the genetic similarity among different species of organisms.",
-    "l2Rephrase": "the state of being alike",
-    "synonymDistractors": [
-      "exact duplicate",
-      "clear difference"
+    "word": "similarity",
+    "difficulty": 9,
+    "sentences": [
+      "There is a strong similarity between the twins.",
+      "The test looks for similarity in the texts.",
+      "The similarity between the two plans is clear."
     ],
-    "l1Hebrew": "דמיון"
+    "plainMeaning": "the state of being like something else",
+    "everyday": "being alike",
+    "everydays": [
+      "likeness",
+      "likeness",
+      "likeness"
+    ],
+    "trueMeaningPair": {
+      "correct": "There is a strong likeness between the twins.",
+      "flippedLogic": "There is a strong difference between the twins."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There is a strong likeness between the twins.",
+        "flippedLogic": "There is a strong difference between the twins."
+      },
+      {
+        "correct": "The test looks for likeness in the texts.",
+        "flippedLogic": "The test looks for contrast in the texts."
+      },
+      {
+        "correct": "The likeness between the two plans is clear.",
+        "flippedLogic": "The contrast between the two plans is clear."
+      }
+    ],
+    "decoys": [
+      "difference",
+      "contrast"
+    ],
+    "hebrew": "דמיון"
   },
   {
     "word": "simplify",
@@ -4463,16 +4731,43 @@
     "hebrew": "לדמות"
   },
   {
-    "lemma": "simulation",
-    "level": 9,
-    "chillSentence": "The computer simulation showed how the new bridge might bend.",
-    "sharpSentence": "Researchers used a complex climate simulation to predict severe weather patterns over the next decade.",
-    "l2Rephrase": "a computer model imitating a real process",
-    "synonymDistractors": [
-      "random guess",
-      "visual art"
+    "word": "simulation",
+    "difficulty": 9,
+    "sentences": [
+      "Pilots train in a flight simulation.",
+      "The simulation predicted the storm path.",
+      "Scientists ran a simulation of the virus."
     ],
-    "l1Hebrew": "סימולציה"
+    "plainMeaning": "a computer or practice model that copies real events",
+    "everyday": "copy of real events for practice",
+    "everydays": [
+      "practice model",
+      "computer model",
+      "computer model"
+    ],
+    "trueMeaningPair": {
+      "correct": "Pilots train in a flight practice model.",
+      "flippedLogic": "Pilots train in a flight reality."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Pilots train in a flight practice model.",
+        "flippedLogic": "Pilots train in a flight reality."
+      },
+      {
+        "correct": "The computer model predicted the storm path.",
+        "flippedLogic": "The accident predicted the storm path."
+      },
+      {
+        "correct": "Scientists ran a computer model of the virus.",
+        "flippedLogic": "Scientists ran a reality of the virus."
+      }
+    ],
+    "decoys": [
+      "reality",
+      "accident"
+    ],
+    "hebrew": "סימולציה"
   },
   {
     "word": "simultaneously",
@@ -4694,16 +4989,43 @@
     "l1Hebrew": "לקצץ / ללכסן"
   },
   {
-    "lemma": "slavery",
-    "level": 9,
-    "chillSentence": "History class taught us about the long struggle to abolish slavery.",
-    "sharpSentence": "Historical analysis indicates that the institution of slavery shaped the economic development of early colonies.",
-    "l2Rephrase": "owning people as forced labor",
-    "synonymDistractors": [
-      "free employment",
-      "military draft"
+    "word": "slavery",
+    "difficulty": 9,
+    "sentences": [
+      "The country abolished slavery.",
+      "Centuries of slavery caused great suffering.",
+      "He wrote a book about slavery."
     ],
-    "l1Hebrew": "עבדות"
+    "plainMeaning": "the system of owning people and forcing them to work",
+    "everyday": "owning people as property",
+    "everydays": [
+      "owning of people",
+      "owning of people",
+      "owning of people"
+    ],
+    "trueMeaningPair": {
+      "correct": "The country abolished owning of people.",
+      "flippedLogic": "The country abolished freedom."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The country abolished owning of people.",
+        "flippedLogic": "The country abolished freedom."
+      },
+      {
+        "correct": "Centuries of owning of people caused great suffering.",
+        "flippedLogic": "Centuries of freedom caused great suffering."
+      },
+      {
+        "correct": "He wrote a book about owning of people.",
+        "flippedLogic": "He wrote a book about freedom."
+      }
+    ],
+    "decoys": [
+      "freedom",
+      "citizenship"
+    ],
+    "hebrew": "עבדות"
   },
   {
     "word": "slot",

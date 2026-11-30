@@ -1,0 +1,410 @@
+[
+ {
+  "word": "regression",
+  "sentences": [
+   "The child showed regression after the move.",
+   "Economists fear a regression in growth.",
+   "The patient suffered a sudden regression."
+  ],
+  "plainMeaning": "a return to an earlier, worse or less developed state",
+  "everyday": "return to an earlier worse state",
+  "everydays": [
+   "step backward",
+   "step backward",
+   "step backward"
+  ],
+  "hebrew": "נסיגה",
+  "decoys": [
+   "progress",
+   "recovery"
+  ],
+  "pairs": [
+   [
+    "The child showed step backward after the move.",
+    "The child showed progress after the move."
+   ],
+   [
+    "Economists fear a step backward in growth.",
+    "Economists fear a progress in growth."
+   ],
+   [
+    "The patient suffered a sudden step backward.",
+    "The patient suffered a sudden recovery."
+   ]
+  ]
+ },
+ {
+  "word": "reproduction",
+  "sentences": [
+   "The painting is a fine reproduction.",
+   "Plant reproduction depends on bees.",
+   "The reproduction of the file failed."
+  ],
+  "plainMeaning": "the act of copying something, or of producing young",
+  "everyday": "making a copy or having offspring",
+  "everydays": [
+   "copy",
+   "making young",
+   "copying"
+  ],
+  "hebrew": "רבייה",
+  "decoys": [
+   "destruction",
+   "original"
+  ],
+  "pairs": [
+   [
+    "The painting is a fine copy.",
+    "The painting is a fine destruction."
+   ],
+   [
+    "Plant making young depends on bees.",
+    "Plant destruction depends on bees."
+   ],
+   [
+    "The copying of the file failed.",
+    "The destruction of the file failed."
+   ]
+  ]
+ },
+ {
+  "word": "residue",
+  "sentences": [
+   "The cup had a sticky residue.",
+   "Wash off any chemical residue.",
+   "Scientists tested the residue in the pan."
+  ],
+  "plainMeaning": "a small amount of something that remains after the rest has gone",
+  "everyday": "small amount left behind",
+  "everydays": [
+   "leftover",
+   "leftover",
+   "leftover"
+  ],
+  "hebrew": "שארית",
+  "decoys": [
+   "source",
+   "whole"
+  ],
+  "pairs": [
+   [
+    "The cup had a sticky leftover.",
+    "The cup had a sticky source."
+   ],
+   [
+    "Wash off any chemical leftover.",
+    "Wash off any chemical source."
+   ],
+   [
+    "Scientists tested the leftover in the pan.",
+    "Scientists tested the whole in the pan."
+   ]
+  ]
+ },
+ {
+  "word": "resistant",
+  "sentences": [
+   "The coating keeps steel resistant against rust.",
+   "Some bacteria are resistant against drugs.",
+   "The old man was resistant and refused to change."
+  ],
+  "plainMeaning": "not harmed or changed by something",
+  "everyday": "able to withstand",
+  "everydays": [
+   "protected",
+   "protected",
+   "stubborn"
+  ],
+  "hebrew": "עמיד",
+  "decoys": [
+   "weak",
+   "open"
+  ],
+  "pairs": [
+   [
+    "The coating keeps steel protected against rust.",
+    "The coating keeps steel weak against rust."
+   ],
+   [
+    "Some bacteria are protected against drugs.",
+    "Some bacteria are open against drugs."
+   ],
+   [
+    "The old man was stubborn and refused to change.",
+    "The old man was open and refused to change."
+   ]
+  ]
+ },
+ {
+  "word": "rhetoric",
+  "sentences": [
+   "The speech was full of angry rhetoric.",
+   "He studied rhetoric at college.",
+   "Political rhetoric can hide the truth."
+  ],
+  "plainMeaning": "the art of speaking or writing in a way that persuades",
+  "everyday": "skill of persuasive speaking",
+  "everydays": [
+   "persuasive speech",
+   "art of persuasive speech",
+   "persuasive speech"
+  ],
+  "hebrew": "רטוריקה",
+  "decoys": [
+   "silence",
+   "facts"
+  ],
+  "pairs": [
+   [
+    "The speech was full of angry persuasive speech.",
+    "The speech was full of angry silence."
+   ],
+   [
+    "He studied art of persuasive speech at college.",
+    "He studied silence at college."
+   ],
+   [
+    "Political persuasive speech can hide the truth.",
+    "Political silence can hide the truth."
+   ]
+  ]
+ },
+ {
+  "word": "rotation",
+  "sentences": [
+   "The rotation of the Earth causes day and night.",
+   "Farmers use crop rotation to protect the soil.",
+   "The wheel completes one full rotation per minute."
+  ],
+  "plainMeaning": "the movement of turning around a central point",
+  "everyday": "turning around a center",
+  "everydays": [
+   "turning",
+   "changing in turn",
+   "turn"
+  ],
+  "hebrew": "סיבוב",
+  "decoys": [
+   "pause",
+   "drift"
+  ],
+  "pairs": [
+   [
+    "The turning of the Earth causes day and night.",
+    "The pause of the Earth causes day and night."
+   ],
+   [
+    "Farmers use crop changing in turn to protect the soil.",
+    "Farmers use crop pause to protect the soil."
+   ],
+   [
+    "The wheel completes one full turn per minute.",
+    "The wheel completes one full drift per minute."
+   ]
+  ]
+ },
+ {
+  "word": "sensation",
+  "sentences": [
+   "She felt a burning sensation in her hand.",
+   "The cold water gave a pleasant sensation.",
+   "The strange sensation faded quickly."
+  ],
+  "plainMeaning": "a physical feeling that you get through your body",
+  "everyday": "physical feeling",
+  "everydays": [
+   "physical feeling",
+   "physical feeling",
+   "physical feeling"
+  ],
+  "hebrew": "תחושה",
+  "decoys": [
+   "numbness",
+   "thought"
+  ],
+  "pairs": [
+   [
+    "She felt a burning physical feeling in her hand.",
+    "She felt a burning numbness in her hand."
+   ],
+   [
+    "The cold water gave a pleasant physical feeling.",
+    "The cold water gave a pleasant thought."
+   ],
+   [
+    "The strange physical feeling faded quickly.",
+    "The strange numbness faded quickly."
+   ]
+  ]
+ },
+ {
+  "word": "sensitivity",
+  "sentences": [
+   "She handled the matter with great sensitivity.",
+   "His skin shows high sensitivity to light.",
+   "The device has strong sensitivity."
+  ],
+  "plainMeaning": "the quality of reacting strongly or being easily affected",
+  "everyday": "ability to feel or react easily",
+  "everydays": [
+   "care for feelings",
+   "easy reaction",
+   "easy reaction"
+  ],
+  "hebrew": "רגישות",
+  "decoys": [
+   "toughness",
+   "ignorance"
+  ],
+  "pairs": [
+   [
+    "She handled the matter with great care for feelings.",
+    "She handled the matter with great toughness."
+   ],
+   [
+    "His skin shows high easy reaction to light.",
+    "His skin shows high toughness to light."
+   ],
+   [
+    "The device has strong easy reaction.",
+    "The device has strong ignorance."
+   ]
+  ]
+ },
+ {
+  "word": "separation",
+  "sentences": [
+   "Their separation lasted two years.",
+   "The law requires the separation of church and state.",
+   "The child cried at the separation from her mother."
+  ],
+  "plainMeaning": "the state of being divided or kept apart",
+  "everyday": "being apart",
+  "everydays": [
+   "being apart",
+   "keeping apart",
+   "being apart"
+  ],
+  "hebrew": "פרידה",
+  "decoys": [
+   "union",
+   "closeness"
+  ],
+  "pairs": [
+   [
+    "Their being apart lasted two years.",
+    "Their union lasted two years."
+   ],
+   [
+    "The law requires the keeping apart of church and state.",
+    "The law requires the union of church and state."
+   ],
+   [
+    "The child cried at the being apart from her mother.",
+    "The child cried at the union from her mother."
+   ]
+  ]
+ },
+ {
+  "word": "similarity",
+  "sentences": [
+   "There is a strong similarity between the twins.",
+   "The test looks for similarity in the texts.",
+   "The similarity between the two plans is clear."
+  ],
+  "plainMeaning": "the state of being like something else",
+  "everyday": "being alike",
+  "everydays": [
+   "likeness",
+   "likeness",
+   "likeness"
+  ],
+  "hebrew": "דמיון",
+  "decoys": [
+   "difference",
+   "contrast"
+  ],
+  "pairs": [
+   [
+    "There is a strong likeness between the twins.",
+    "There is a strong difference between the twins."
+   ],
+   [
+    "The test looks for likeness in the texts.",
+    "The test looks for contrast in the texts."
+   ],
+   [
+    "The likeness between the two plans is clear.",
+    "The contrast between the two plans is clear."
+   ]
+  ]
+ },
+ {
+  "word": "simulation",
+  "sentences": [
+   "Pilots train in a flight simulation.",
+   "The simulation predicted the storm path.",
+   "Scientists ran a simulation of the virus."
+  ],
+  "plainMeaning": "a computer or practice model that copies real events",
+  "everyday": "copy of real events for practice",
+  "everydays": [
+   "practice model",
+   "computer model",
+   "computer model"
+  ],
+  "hebrew": "סימולציה",
+  "decoys": [
+   "reality",
+   "accident"
+  ],
+  "pairs": [
+   [
+    "Pilots train in a flight practice model.",
+    "Pilots train in a flight reality."
+   ],
+   [
+    "The computer model predicted the storm path.",
+    "The accident predicted the storm path."
+   ],
+   [
+    "Scientists ran a computer model of the virus.",
+    "Scientists ran a reality of the virus."
+   ]
+  ]
+ },
+ {
+  "word": "slavery",
+  "sentences": [
+   "The country abolished slavery.",
+   "Centuries of slavery caused great suffering.",
+   "He wrote a book about slavery."
+  ],
+  "plainMeaning": "the system of owning people and forcing them to work",
+  "everyday": "owning people as property",
+  "everydays": [
+   "owning of people",
+   "owning of people",
+   "owning of people"
+  ],
+  "hebrew": "עבדות",
+  "decoys": [
+   "freedom",
+   "citizenship"
+  ],
+  "pairs": [
+   [
+    "The country abolished owning of people.",
+    "The country abolished freedom."
+   ],
+   [
+    "Centuries of owning of people caused great suffering.",
+    "Centuries of freedom caused great suffering."
+   ],
+   [
+    "He wrote a book about owning of people.",
+    "He wrote a book about freedom."
+   ]
+  ]
+ }
+]
