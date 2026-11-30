@@ -21,7 +21,7 @@ PHRASE=[
 (84,'formation',0,'forming'),(84,'formation',1,'forming'),
 (87,'participation',0,'involvement'),(87,'participation',2,'involvement'),
 (79,'efficiency',0,'working ability'),(79,'efficiency',1,'performance'),
-(47,'humor',0,'fun'),(106,'usage',0,'use'),(9,'eliminate',2,'remove'),(11,'pour',0,'tip'),(12,'trap',2,'hold'),(13,'activate',1,'enable'),(9,'consult',1,'check'),(6,'embed',0,'fit'),(6,'characterize',1,'mark'),
+(47,'humor',0,'fun'),(106,'usage',0,'use'),(9,'eliminate',2,'remove'),(11,'pour',0,'tip'),(12,'trap',2,'hold'),(13,'activate',1,'enable'),(15,'translate',0,'render'),(9,'consult',1,'check'),(6,'embed',0,'fit'),(6,'characterize',1,'mark'),
 ]
 OVERRIDE=[  # (batch, word, index, substituted sentence, flipped sentence or None)
 (10,'accurate',0,'A correct scale is vital in a lab.',None),

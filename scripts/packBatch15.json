@@ -145,7 +145,7 @@
   "plainMeaning": "to change words from one language into another",
   "everyday": "put into another language",
   "everydays": [
-   "put into another language",
+   "render",
    "turn",
    "convert"
   ],
@@ -156,7 +156,7 @@
   ],
   "pairs": [
    [
-    "Can you put into another language this letter?",
+    "Can you render this letter?",
     "Can you copy this letter?"
    ],
    [

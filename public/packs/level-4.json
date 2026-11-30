@@ -11510,17 +11510,17 @@
     "plainMeaning": "to change words from one language into another",
     "everyday": "put into another language",
     "everydays": [
-      "put into another language",
+      "render",
       "turn",
       "convert"
     ],
     "trueMeaningPair": {
-      "correct": "Can you put into another language this letter?",
+      "correct": "Can you render this letter?",
       "flippedLogic": "Can you copy this letter?"
     },
     "trueMeaningPairs": [
       {
-        "correct": "Can you put into another language this letter?",
+        "correct": "Can you render this letter?",
         "flippedLogic": "Can you copy this letter?"
       },
       {
