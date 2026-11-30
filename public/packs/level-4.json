@@ -3981,16 +3981,43 @@
     "hebrew": "להקדיש"
   },
   {
-    "lemma": "terrorist",
-    "level": 4,
-    "chillSentence": "The news report discussed the captured terrorist and ongoing security measures.",
-    "sharpSentence": "Intelligence agencies track financial networks to disrupt terrorist operations globally.",
-    "l2Rephrase": "person who uses violence for political fear",
-    "synonymDistractors": [
-      "peace activist",
-      "soldier guard"
+    "word": "terrorist",
+    "difficulty": 4,
+    "sentences": [
+      "The police arrested the terrorist.",
+      "A terrorist planted the bomb.",
+      "The terrorist was caught at the airport."
     ],
-    "l1Hebrew": "טְרוֹרִיסְט"
+    "plainMeaning": "a person who uses violence to frighten people for a political reason",
+    "everyday": "person who uses violence to frighten people",
+    "everydays": [
+      "person who uses violence to frighten people",
+      "person who uses violence to frighten people",
+      "person who uses violence to frighten people"
+    ],
+    "trueMeaningPair": {
+      "correct": "The police arrested the person who uses violence to frighten people.",
+      "flippedLogic": "The police arrested the teacher."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The police arrested the person who uses violence to frighten people.",
+        "flippedLogic": "The police arrested the teacher."
+      },
+      {
+        "correct": "A person who uses violence to frighten people planted the bomb.",
+        "flippedLogic": "A neighbor planted the bomb."
+      },
+      {
+        "correct": "The person who uses violence to frighten people was caught at the airport.",
+        "flippedLogic": "The neighbor was caught at the airport."
+      }
+    ],
+    "decoys": [
+      "teacher",
+      "neighbor"
+    ],
+    "hebrew": "מחבל"
   },
   {
     "word": "justify",
@@ -5291,16 +5318,43 @@
     "hebrew": "רהיטים"
   },
   {
-    "lemma": "symbol",
-    "level": 4,
-    "chillSentence": "The red heart is a universal symbol of deep love.",
-    "sharpSentence": "Mathematical symbols allow scientists to express complex quantitative relationships with absolute precision.",
-    "l2Rephrase": "sign representing an idea",
-    "synonymDistractors": [
-      "sound wave",
-      "hidden secret"
+    "word": "symbol",
+    "difficulty": 4,
+    "sentences": [
+      "The dove is a symbol of peace.",
+      "What does this symbol mean?",
+      "The symbol is on the flag."
     ],
-    "l1Hebrew": "סמל"
+    "plainMeaning": "a sign, shape or object that stands for an idea",
+    "everyday": "sign that stands for an idea",
+    "everydays": [
+      "sign that stands for an idea",
+      "sign that stands for an idea",
+      "sign that stands for an idea"
+    ],
+    "trueMeaningPair": {
+      "correct": "The dove is a sign that stands for an idea of peace.",
+      "flippedLogic": "The dove is a shadow of peace."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The dove is a sign that stands for an idea of peace.",
+        "flippedLogic": "The dove is a shadow of peace."
+      },
+      {
+        "correct": "What does this sign that stands for an idea mean?",
+        "flippedLogic": "What does this echo mean?"
+      },
+      {
+        "correct": "The sign that stands for an idea is on the flag.",
+        "flippedLogic": "The echo is on the flag."
+      }
+    ],
+    "decoys": [
+      "echo",
+      "shadow"
+    ],
+    "hebrew": "סמל"
   },
   {
     "word": "apartment",
@@ -5585,16 +5639,43 @@
     "l1Hebrew": "יסוד, בסיס"
   },
   {
-    "lemma": "designer",
-    "level": 4,
-    "chillSentence": "That talented fashion designer created a stunning dress for the gala.",
-    "sharpSentence": "The lead software designer optimized the user interface for better accessibility on mobile devices.",
-    "l2Rephrase": "someone who plans how things look",
-    "synonymDistractors": [
-      "a factory worker",
-      "a product buyer"
+    "word": "designer",
+    "difficulty": 4,
+    "sentences": [
+      "The designer drew the dress.",
+      "She works as a designer.",
+      "The designer chose bright colors."
     ],
-    "l1Hebrew": "מעצב"
+    "plainMeaning": "a person whose job is to plan how things will look",
+    "everyday": "person who plans how things will look",
+    "everydays": [
+      "person who plans how things will look",
+      "person who plans how things will look",
+      "person who plans how things will look"
+    ],
+    "trueMeaningPair": {
+      "correct": "The person who plans how things will look drew the dress.",
+      "flippedLogic": "The plumber drew the dress."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The person who plans how things will look drew the dress.",
+        "flippedLogic": "The plumber drew the dress."
+      },
+      {
+        "correct": "She works as a person who plans how things will look.",
+        "flippedLogic": "She works as a pilot."
+      },
+      {
+        "correct": "The person who plans how things will look chose bright colors.",
+        "flippedLogic": "The plumber chose bright colors."
+      }
+    ],
+    "decoys": [
+      "plumber",
+      "pilot"
+    ],
+    "hebrew": "מעצב"
   },
   {
     "lemma": "strain",
@@ -5829,17 +5910,43 @@
     "l1Hebrew": "הארכה"
   },
   {
-    "lemma": "wealth",
-    "level": 4,
-    "allowed_level": 4,
-    "chillSentence": "Sharing good books with friends brings true wealth to life.",
-    "sharpSentence": "Economists analyze how the national wealth is distributed among different social classes.",
-    "l2Rephrase": "A large amount of money.",
-    "synonymDistractors": [
-      "daily stress",
-      "basic poverty"
+    "word": "wealth",
+    "difficulty": 4,
+    "sentences": [
+      "The wealth of the family grew.",
+      "Health is more important than wealth.",
+      "They spent their wealth on a castle."
     ],
-    "l1Hebrew": "עושר"
+    "plainMeaning": "a large amount of money and things that you own",
+    "everyday": "large amount of money and property",
+    "everydays": [
+      "large amount of money and property",
+      "large amount of money and property",
+      "large amount of money and property"
+    ],
+    "trueMeaningPair": {
+      "correct": "The large amount of money and property of the family grew.",
+      "flippedLogic": "The hunger of the family grew."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The large amount of money and property of the family grew.",
+        "flippedLogic": "The hunger of the family grew."
+      },
+      {
+        "correct": "Health is more important than large amount of money and property.",
+        "flippedLogic": "Health is more important than noise."
+      },
+      {
+        "correct": "They spent their large amount of money and property on a castle.",
+        "flippedLogic": "They spent their noise on a castle."
+      }
+    ],
+    "decoys": [
+      "hunger",
+      "noise"
+    ],
+    "hebrew": "עושר"
   },
   {
     "word": "gradually",
@@ -6173,16 +6280,43 @@
     "l1Hebrew": "הצעה מחיר / מכרז"
   },
   {
-    "lemma": "breed",
-    "level": 4,
-    "chillSentence": "That specific dog breed requires a lot of daily outdoor exercise.",
-    "sharpSentence": "Certain environmental conditions facilitate the rapid propagation and breed of antibiotic-resistant bacteria.",
-    "l2Rephrase": "to produce offspring or a type",
-    "synonymDistractors": [
-      "to destroy completely",
-      "to measure distance"
+    "word": "breed",
+    "difficulty": 4,
+    "sentences": [
+      "What breed is your dog?",
+      "This breed has long ears.",
+      "She chose a small breed."
     ],
-    "l1Hebrew": "גזע (בעלי חיים) / להרביע"
+    "plainMeaning": "a particular kind of dog, cow or other animal",
+    "everyday": "kind of dog or other animal",
+    "everydays": [
+      "kind of dog or other animal",
+      "kind of dog or other animal",
+      "kind of dog or other animal"
+    ],
+    "trueMeaningPair": {
+      "correct": "What kind of dog or other animal is your dog?",
+      "flippedLogic": "What color is your dog?"
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "What kind of dog or other animal is your dog?",
+        "flippedLogic": "What color is your dog?"
+      },
+      {
+        "correct": "This kind of dog or other animal has long ears.",
+        "flippedLogic": "This owner has long ears."
+      },
+      {
+        "correct": "She chose a small kind of dog or other animal.",
+        "flippedLogic": "She chose a small owner."
+      }
+    ],
+    "decoys": [
+      "color",
+      "owner"
+    ],
+    "hebrew": "גזע"
   },
   {
     "word": "extraordinary",
@@ -6630,16 +6764,43 @@
     "l1Hebrew": "חקלאي"
   },
   {
-    "lemma": "competitor",
-    "level": 4,
-    "chillSentence": "Our local bakery has a new competitor across the street.",
-    "sharpSentence": "The tech firm acquired its main market competitor to expand its patent portfolio.",
-    "l2Rephrase": "A rival business or opposing person.",
-    "synonymDistractors": [
-      "helpful partner",
-      "silent investor"
+    "word": "competitor",
+    "difficulty": 4,
+    "sentences": [
+      "She beat every competitor.",
+      "The competitor crossed the line first.",
+      "He thanked the competitor after the race."
     ],
-    "l1Hebrew": "מתחרה"
+    "plainMeaning": "a person or team that tries to win against others",
+    "everyday": "person who tries to win against others",
+    "everydays": [
+      "person who tries to win against others",
+      "person who tries to win against others",
+      "person who tries to win against others"
+    ],
+    "trueMeaningPair": {
+      "correct": "She beat every person who tries to win against others.",
+      "flippedLogic": "She beat every judge."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She beat every person who tries to win against others.",
+        "flippedLogic": "She beat every judge."
+      },
+      {
+        "correct": "The person who tries to win against others crossed the line first.",
+        "flippedLogic": "The referee crossed the line first."
+      },
+      {
+        "correct": "He thanked the person who tries to win against others after the race.",
+        "flippedLogic": "He thanked the judge after the race."
+      }
+    ],
+    "decoys": [
+      "judge",
+      "referee"
+    ],
+    "hebrew": "מתחרה"
   },
   {
     "word": "alcohol",
@@ -7876,16 +8037,43 @@
     "hebrew": "שלאחר מכן"
   },
   {
-    "lemma": "infection",
-    "level": 4,
-    "chillSentence": "Keep the small cut clean to prevent any painful infection.",
-    "sharpSentence": "Bacterial infection triggers a rapid immune response involving white blood cell proliferation.",
-    "l2Rephrase": "Disease caused by germs",
-    "synonymDistractors": [
-      "mild allergic reaction",
-      "physical muscle injury"
+    "word": "infection",
+    "difficulty": 4,
+    "sentences": [
+      "The wound got an infection.",
+      "She took medicine for the infection.",
+      "The infection spread quickly."
     ],
-    "l1Hebrew": "זיהום"
+    "plainMeaning": "an illness that is caused by germs",
+    "everyday": "illness caused by germs",
+    "everydays": [
+      "illness caused by germs",
+      "illness caused by germs",
+      "illness caused by germs"
+    ],
+    "trueMeaningPair": {
+      "correct": "The wound got an illness caused by germs.",
+      "flippedLogic": "The wound got an accident."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The wound got an illness caused by germs.",
+        "flippedLogic": "The wound got an accident."
+      },
+      {
+        "correct": "She took medicine for the illness caused by germs.",
+        "flippedLogic": "She took medicine for the blanket."
+      },
+      {
+        "correct": "The illness caused by germs spread quickly.",
+        "flippedLogic": "The blanket spread quickly."
+      }
+    ],
+    "decoys": [
+      "accident",
+      "blanket"
+    ],
+    "hebrew": "זיהום"
   },
   {
     "word": "jacket",
@@ -8759,16 +8947,43 @@
     "l1Hebrew": "מגדר"
   },
   {
-    "lemma": "sponsor",
-    "level": 4,
-    "chillSentence": "A local coffee shop agreed to sponsor our little league baseball team.",
-    "sharpSentence": "The technology corporation agreed to sponsor the upcoming international conference on artificial intelligence.",
-    "l2Rephrase": "support an event financially",
-    "synonymDistractors": [
-      "criticize publicly",
-      "compete against"
+    "word": "sponsor",
+    "difficulty": 4,
+    "sentences": [
+      "The sponsor paid for the race.",
+      "Our main sponsor is a bank.",
+      "We thanked the sponsor."
     ],
-    "l1Hebrew": "לממן"
+    "plainMeaning": "a person or company that pays for an event or a team",
+    "everyday": "company that pays for an event",
+    "everydays": [
+      "company that pays for an event",
+      "company that pays for an event",
+      "company that pays for an event"
+    ],
+    "trueMeaningPair": {
+      "correct": "The company that pays for an event paid for the race.",
+      "flippedLogic": "The spectator paid for the race."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The company that pays for an event paid for the race.",
+        "flippedLogic": "The spectator paid for the race."
+      },
+      {
+        "correct": "Our main company that pays for an event is a bank.",
+        "flippedLogic": "Our main cook is a bank."
+      },
+      {
+        "correct": "We thanked the company that pays for an event.",
+        "flippedLogic": "We thanked the cook."
+      }
+    ],
+    "decoys": [
+      "spectator",
+      "cook"
+    ],
+    "hebrew": "נותן חסות"
   },
   {
     "word": "boot",
@@ -8844,16 +9059,43 @@
     "hebrew": "מדויק / נכון"
   },
   {
-    "lemma": "dealer",
-    "level": 4,
-    "chillSentence": "The car dealer offered us a great discount today.",
-    "sharpSentence": "The authorized software dealer provided the necessary enterprise licenses for the network.",
-    "l2Rephrase": "someone who buys and sells goods",
-    "synonymDistractors": [
-      "factory worker",
-      "shipping clerk"
+    "word": "dealer",
+    "difficulty": 4,
+    "sentences": [
+      "He sold his painting to a dealer.",
+      "The dealer offered a fair price.",
+      "She became a dealer in old coins."
     ],
-    "l1Hebrew": "סוחר"
+    "plainMeaning": "a person whose job is to buy and sell goods",
+    "everyday": "person who buys and sells goods",
+    "everydays": [
+      "person who buys and sells goods",
+      "person who buys and sells goods",
+      "person who buys and sells goods"
+    ],
+    "trueMeaningPair": {
+      "correct": "He sold his painting to a person who buys and sells goods.",
+      "flippedLogic": "He sold his painting to a baker."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He sold his painting to a person who buys and sells goods.",
+        "flippedLogic": "He sold his painting to a baker."
+      },
+      {
+        "correct": "The person who buys and sells goods offered a fair price.",
+        "flippedLogic": "The guest offered a fair price."
+      },
+      {
+        "correct": "She became a person who buys and sells goods in old coins.",
+        "flippedLogic": "She became a baker in old coins."
+      }
+    ],
+    "decoys": [
+      "guest",
+      "baker"
+    ],
+    "hebrew": "סוחר"
   },
   {
     "word": "button",
@@ -8895,16 +9137,43 @@
     "hebrew": "כפתור"
   },
   {
-    "lemma": "burden",
-    "level": 4,
-    "chillSentence": "Paying the high rent felt like a heavy burden.",
-    "sharpSentence": "High computational overhead can burden the central processing unit significantly.",
-    "l2Rephrase": "heavy load or cause of stress",
-    "synonymDistractors": [
-      "simple task",
-      "valuable asset"
+    "word": "burden",
+    "difficulty": 4,
+    "sentences": [
+      "He carried the burden up the hill.",
+      "The debt became a burden.",
+      "She did not want to be a burden."
     ],
-    "l1Hebrew": "נטל"
+    "plainMeaning": "a heavy load or a worry that is hard to carry",
+    "everyday": "heavy load that is hard to carry",
+    "everydays": [
+      "heavy load that is hard to carry",
+      "heavy load that is hard to carry",
+      "heavy load that is hard to carry"
+    ],
+    "trueMeaningPair": {
+      "correct": "He carried the heavy load that is hard to carry up the hill.",
+      "flippedLogic": "He carried the pillow up the hill."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He carried the heavy load that is hard to carry up the hill.",
+        "flippedLogic": "He carried the pillow up the hill."
+      },
+      {
+        "correct": "The debt became a heavy load that is hard to carry.",
+        "flippedLogic": "The debt became a reward."
+      },
+      {
+        "correct": "She did not want to be a heavy load that is hard to carry.",
+        "flippedLogic": "She did not want to be a pillow."
+      }
+    ],
+    "decoys": [
+      "pillow",
+      "reward"
+    ],
+    "hebrew": "נטל"
   },
   {
     "word": "desert",
@@ -9255,16 +9524,43 @@
     "hebrew": "להקיש"
   },
   {
-    "lemma": "philosophy",
-    "level": 4,
-    "chillSentence": "My personal philosophy is to always try and stay positive.",
-    "sharpSentence": "Ancient Greek philosophy laid the foundational framework for modern Western scientific inquiry.",
-    "l2Rephrase": "study of ideas about life",
-    "synonymDistractors": [
-      "biology study",
-      "computer code"
+    "word": "philosophy",
+    "difficulty": 4,
+    "sentences": [
+      "He studies philosophy at university.",
+      "She likes to read philosophy.",
+      "The class discussed Greek philosophy."
     ],
-    "l1Hebrew": "פילוסופיה"
+    "plainMeaning": "the study of big questions about life, truth and knowledge",
+    "everyday": "study of big questions about life",
+    "everydays": [
+      "study of big questions about life",
+      "study of big questions about life",
+      "study of big questions about life"
+    ],
+    "trueMeaningPair": {
+      "correct": "He studies study of big questions about life at university.",
+      "flippedLogic": "He studies soccer at university."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He studies study of big questions about life at university.",
+        "flippedLogic": "He studies soccer at university."
+      },
+      {
+        "correct": "She likes to read study of big questions about life.",
+        "flippedLogic": "She likes to read gardening."
+      },
+      {
+        "correct": "The class discussed Greek study of big questions about life.",
+        "flippedLogic": "The class discussed Greek soccer."
+      }
+    ],
+    "decoys": [
+      "gardening",
+      "soccer"
+    ],
+    "hebrew": "פילוסופיה"
   },
   {
     "word": "lip",

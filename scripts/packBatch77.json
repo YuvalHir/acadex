@@ -1,0 +1,376 @@
+[
+ {
+  "word": "terrorist",
+  "sentences": [
+   "The police arrested the terrorist.",
+   "A terrorist planted the bomb.",
+   "The terrorist was caught at the airport."
+  ],
+  "plainMeaning": "a person who uses violence to frighten people for a political reason",
+  "everyday": "person who uses violence to frighten people",
+  "everydays": [
+   "person who uses violence to frighten people",
+   "person who uses violence to frighten people",
+   "person who uses violence to frighten people"
+  ],
+  "hebrew": "מחבל",
+  "decoys": [
+   "teacher",
+   "neighbor"
+  ],
+  "pairs": [
+   [
+    "The police arrested the person who uses violence to frighten people.",
+    "The police arrested the teacher."
+   ],
+   [
+    "A person who uses violence to frighten people planted the bomb.",
+    "A neighbor planted the bomb."
+   ],
+   [
+    "The person who uses violence to frighten people was caught at the airport.",
+    "The neighbor was caught at the airport."
+   ]
+  ]
+ },
+ {
+  "word": "symbol",
+  "sentences": [
+   "The dove is a symbol of peace.",
+   "What does this symbol mean?",
+   "The symbol is on the flag."
+  ],
+  "plainMeaning": "a sign, shape or object that stands for an idea",
+  "everyday": "sign that stands for an idea",
+  "everydays": [
+   "sign that stands for an idea",
+   "sign that stands for an idea",
+   "sign that stands for an idea"
+  ],
+  "hebrew": "סמל",
+  "decoys": [
+   "echo",
+   "shadow"
+  ],
+  "pairs": [
+   [
+    "The dove is a sign that stands for an idea of peace.",
+    "The dove is a shadow of peace."
+   ],
+   [
+    "What does this sign that stands for an idea mean?",
+    "What does this echo mean?"
+   ],
+   [
+    "The sign that stands for an idea is on the flag.",
+    "The echo is on the flag."
+   ]
+  ]
+ },
+ {
+  "word": "designer",
+  "sentences": [
+   "The designer drew the dress.",
+   "She works as a designer.",
+   "The designer chose bright colors."
+  ],
+  "plainMeaning": "a person whose job is to plan how things will look",
+  "everyday": "person who plans how things will look",
+  "everydays": [
+   "person who plans how things will look",
+   "person who plans how things will look",
+   "person who plans how things will look"
+  ],
+  "hebrew": "מעצב",
+  "decoys": [
+   "plumber",
+   "pilot"
+  ],
+  "pairs": [
+   [
+    "The person who plans how things will look drew the dress.",
+    "The plumber drew the dress."
+   ],
+   [
+    "She works as a person who plans how things will look.",
+    "She works as a pilot."
+   ],
+   [
+    "The person who plans how things will look chose bright colors.",
+    "The plumber chose bright colors."
+   ]
+  ]
+ },
+ {
+  "word": "wealth",
+  "sentences": [
+   "The wealth of the family grew.",
+   "Health is more important than wealth.",
+   "They spent their wealth on a castle."
+  ],
+  "plainMeaning": "a large amount of money and things that you own",
+  "everyday": "large amount of money and property",
+  "everydays": [
+   "large amount of money and property",
+   "large amount of money and property",
+   "large amount of money and property"
+  ],
+  "hebrew": "עושר",
+  "decoys": [
+   "hunger",
+   "noise"
+  ],
+  "pairs": [
+   [
+    "The large amount of money and property of the family grew.",
+    "The hunger of the family grew."
+   ],
+   [
+    "Health is more important than large amount of money and property.",
+    "Health is more important than noise."
+   ],
+   [
+    "They spent their large amount of money and property on a castle.",
+    "They spent their noise on a castle."
+   ]
+  ]
+ },
+ {
+  "word": "competitor",
+  "sentences": [
+   "She beat every competitor.",
+   "The competitor crossed the line first.",
+   "He thanked the competitor after the race."
+  ],
+  "plainMeaning": "a person or team that tries to win against others",
+  "everyday": "person who tries to win against others",
+  "everydays": [
+   "person who tries to win against others",
+   "person who tries to win against others",
+   "person who tries to win against others"
+  ],
+  "hebrew": "מתחרה",
+  "decoys": [
+   "judge",
+   "referee"
+  ],
+  "pairs": [
+   [
+    "She beat every person who tries to win against others.",
+    "She beat every judge."
+   ],
+   [
+    "The person who tries to win against others crossed the line first.",
+    "The referee crossed the line first."
+   ],
+   [
+    "He thanked the person who tries to win against others after the race.",
+    "He thanked the judge after the race."
+   ]
+  ]
+ },
+ {
+  "word": "infection",
+  "sentences": [
+   "The wound got an infection.",
+   "She took medicine for the infection.",
+   "The infection spread quickly."
+  ],
+  "plainMeaning": "an illness that is caused by germs",
+  "everyday": "illness caused by germs",
+  "everydays": [
+   "illness caused by germs",
+   "illness caused by germs",
+   "illness caused by germs"
+  ],
+  "hebrew": "זיהום",
+  "decoys": [
+   "accident",
+   "blanket"
+  ],
+  "pairs": [
+   [
+    "The wound got an illness caused by germs.",
+    "The wound got an accident."
+   ],
+   [
+    "She took medicine for the illness caused by germs.",
+    "She took medicine for the blanket."
+   ],
+   [
+    "The illness caused by germs spread quickly.",
+    "The blanket spread quickly."
+   ]
+  ]
+ },
+ {
+  "word": "sponsor",
+  "sentences": [
+   "The sponsor paid for the race.",
+   "Our main sponsor is a bank.",
+   "We thanked the sponsor."
+  ],
+  "plainMeaning": "a person or company that pays for an event or a team",
+  "everyday": "company that pays for an event",
+  "everydays": [
+   "company that pays for an event",
+   "company that pays for an event",
+   "company that pays for an event"
+  ],
+  "hebrew": "נותן חסות",
+  "decoys": [
+   "spectator",
+   "cook"
+  ],
+  "pairs": [
+   [
+    "The company that pays for an event paid for the race.",
+    "The spectator paid for the race."
+   ],
+   [
+    "Our main company that pays for an event is a bank.",
+    "Our main cook is a bank."
+   ],
+   [
+    "We thanked the company that pays for an event.",
+    "We thanked the cook."
+   ]
+  ]
+ },
+ {
+  "word": "dealer",
+  "sentences": [
+   "He sold his painting to a dealer.",
+   "The dealer offered a fair price.",
+   "She became a dealer in old coins."
+  ],
+  "plainMeaning": "a person whose job is to buy and sell goods",
+  "everyday": "person who buys and sells goods",
+  "everydays": [
+   "person who buys and sells goods",
+   "person who buys and sells goods",
+   "person who buys and sells goods"
+  ],
+  "hebrew": "סוחר",
+  "decoys": [
+   "guest",
+   "baker"
+  ],
+  "pairs": [
+   [
+    "He sold his painting to a person who buys and sells goods.",
+    "He sold his painting to a baker."
+   ],
+   [
+    "The person who buys and sells goods offered a fair price.",
+    "The guest offered a fair price."
+   ],
+   [
+    "She became a person who buys and sells goods in old coins.",
+    "She became a baker in old coins."
+   ]
+  ]
+ },
+ {
+  "word": "burden",
+  "sentences": [
+   "He carried the burden up the hill.",
+   "The debt became a burden.",
+   "She did not want to be a burden."
+  ],
+  "plainMeaning": "a heavy load or a worry that is hard to carry",
+  "everyday": "heavy load that is hard to carry",
+  "everydays": [
+   "heavy load that is hard to carry",
+   "heavy load that is hard to carry",
+   "heavy load that is hard to carry"
+  ],
+  "hebrew": "נטל",
+  "decoys": [
+   "pillow",
+   "reward"
+  ],
+  "pairs": [
+   [
+    "He carried the heavy load that is hard to carry up the hill.",
+    "He carried the pillow up the hill."
+   ],
+   [
+    "The debt became a heavy load that is hard to carry.",
+    "The debt became a reward."
+   ],
+   [
+    "She did not want to be a heavy load that is hard to carry.",
+    "She did not want to be a pillow."
+   ]
+  ]
+ },
+ {
+  "word": "philosophy",
+  "sentences": [
+   "He studies philosophy at university.",
+   "She likes to read philosophy.",
+   "The class discussed Greek philosophy."
+  ],
+  "plainMeaning": "the study of big questions about life, truth and knowledge",
+  "everyday": "study of big questions about life",
+  "everydays": [
+   "study of big questions about life",
+   "study of big questions about life",
+   "study of big questions about life"
+  ],
+  "hebrew": "פילוסופיה",
+  "decoys": [
+   "gardening",
+   "soccer"
+  ],
+  "pairs": [
+   [
+    "He studies study of big questions about life at university.",
+    "He studies soccer at university."
+   ],
+   [
+    "She likes to read study of big questions about life.",
+    "She likes to read gardening."
+   ],
+   [
+    "The class discussed Greek study of big questions about life.",
+    "The class discussed Greek soccer."
+   ]
+  ]
+ },
+ {
+  "word": "breed",
+  "sentences": [
+   "What breed is your dog?",
+   "This breed has long ears.",
+   "She chose a small breed."
+  ],
+  "plainMeaning": "a particular kind of dog, cow or other animal",
+  "everyday": "kind of dog or other animal",
+  "everydays": [
+   "kind of dog or other animal",
+   "kind of dog or other animal",
+   "kind of dog or other animal"
+  ],
+  "hebrew": "גזע",
+  "decoys": [
+   "color",
+   "owner"
+  ],
+  "pairs": [
+   [
+    "What kind of dog or other animal is your dog?",
+    "What color is your dog?"
+   ],
+   [
+    "This kind of dog or other animal has long ears.",
+    "This owner has long ears."
+   ],
+   [
+    "She chose a small kind of dog or other animal.",
+    "She chose a small owner."
+   ]
+  ]
+ }
+]
