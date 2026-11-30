@@ -112,7 +112,7 @@
   "everyday": "switch on",
   "everydays": [
    "switch on",
-   "switch on",
+   "enable",
    "set off"
   ],
   "hebrew": "להפעיל",
@@ -126,7 +126,7 @@
     "Press this button to silence the alarm."
    ],
    [
-    "You must switch on your card before use.",
+    "You must enable your card before use.",
     "You must cancel your card before use."
    ],
    [

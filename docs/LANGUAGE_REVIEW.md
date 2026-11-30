@@ -11,7 +11,7 @@ Separate from conversion. Conversion counts live in docs/PACK_MIGRATION.md. This
 ## Counts (updated each checkpoint)
 - Converted: see PACK_MIGRATION.md.
 - Heuristic-scanned: all authored batches (1 to current).
-- Read in full in the review pass: batches 1 to 10 (about 190 words; fixes embed, characterize). Review continues in order: batches 11 to 60 next, then 61 to current.
+- Read in full in the review pass: batches 1 to 13 (about 250 words; fixes embed, characterize). Review continues in order: batches 14 to 60 next, then 61 to current.
 - Authored and checked under the stricter rules (not yet a separate review read): batches 84 to 105.
 
 ## Known mismatch patterns
@@ -21,7 +21,7 @@ Separate from conversion. Conversion counts live in docs/PACK_MIGRATION.md. This
 4. Frame mismatch where the phrase needs "to" or "of" the original sentence lacks. Checked by reading; fixed case by case.
 
 ## Fixed words
-eliminate (b9), consult (b9), accurate (b10), awful (b10), extensive (b10), extraordinary (b10), nervous (b10), radical (b10), creative (b12), digital (b12), honest (b12), inner (b12), dare (b14), arbitrary (b17), humor (b47), philosophy (b77), efficiency (b79), formation (b84), participation (b87), biology (b89), chemistry (b89), anthropology (b90), archaeology (b90), ecology (b94), enforcement (b95), fertility (b96), genetics (b98), impact (b98), inclusion (b99), linguistics (b99), mobility (b100), morality (b100), physics (b102), reproduction (b104), separation (b104)
+eliminate (b9), consult (b9), pour (b11), trap (b12), activate (b13), accurate (b10), awful (b10), extensive (b10), extraordinary (b10), nervous (b10), radical (b10), creative (b12), digital (b12), honest (b12), inner (b12), dare (b14), arbitrary (b17), humor (b47), philosophy (b77), efficiency (b79), formation (b84), participation (b87), biology (b89), chemistry (b89), anthropology (b90), archaeology (b90), ecology (b94), enforcement (b95), fertility (b96), genetics (b98), impact (b98), inclusion (b99), linguistics (b99), mobility (b100), morality (b100), physics (b102), reproduction (b104), separation (b104)
 
 ## Still open
 - Batches 4 to 83 not yet read in full. Heuristic flags remaining are person phrases ("the person who ...") that read correctly but are wordy.

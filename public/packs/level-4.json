@@ -5093,17 +5093,17 @@
     "plainMeaning": "to make liquid flow out of a container",
     "everyday": "let flow",
     "everydays": [
-      "let the milk flow",
+      "tip",
       "fall",
       "serve"
     ],
     "trueMeaningPair": {
-      "correct": "Please let the milk flow the milk into the glass.",
+      "correct": "Please tip the milk into the glass.",
       "flippedLogic": "Please keep the milk in the bottle."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Please let the milk flow the milk into the glass.",
+        "correct": "Please tip the milk into the glass.",
         "flippedLogic": "Please keep the milk in the bottle."
       },
       {
@@ -6888,7 +6888,7 @@
     "everydays": [
       "catch",
       "strand",
-      "hold in"
+      "hold"
     ],
     "trueMeaningPair": {
       "correct": "Hunters catch foxes for fur.",
@@ -6904,7 +6904,7 @@
         "flippedLogic": "The snow could free hikers in the valley."
       },
       {
-        "correct": "Glass can hold in heat inside a room.",
+        "correct": "Glass can hold heat inside a room.",
         "flippedLogic": "Glass can let heat out of a room."
       }
     ],
