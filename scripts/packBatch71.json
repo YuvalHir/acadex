@@ -1,0 +1,444 @@
+[
+ {
+  "word": "tooth",
+  "sentences": [
+   "The dentist pulled a tooth.",
+   "She brushes each tooth carefully.",
+   "My tooth hurts."
+  ],
+  "plainMeaning": "one of the hard white parts in the mouth that you use to bite and chew",
+  "everyday": "hard white thing used for biting",
+  "everydays": [
+   "hard white thing used for biting",
+   "hard white thing used for biting",
+   "hard white thing used for biting"
+  ],
+  "hebrew": "שן",
+  "decoys": [
+   "nail",
+   "bone"
+  ],
+  "pairs": [
+   [
+    "The dentist pulled a hard white thing used for biting.",
+    "The dentist pulled a nail."
+   ],
+   [
+    "She brushes each hard white thing used for biting carefully.",
+    "She brushes each bone carefully."
+   ],
+   [
+    "My hard white thing used for biting hurts.",
+    "My nail hurts."
+   ]
+  ]
+ },
+ {
+  "word": "bath",
+  "sentences": [
+   "The baby had a bath.",
+   "The bath was too hot.",
+   "He felt better after a bath."
+  ],
+  "plainMeaning": "a wash in a tub filled with water",
+  "everyday": "wash in a tub of water",
+  "everydays": [
+   "wash in a tub of water",
+   "wash in a tub of water",
+   "wash in a tub of water"
+  ],
+  "hebrew": "אמבטיה",
+  "decoys": [
+   "meal",
+   "nap"
+  ],
+  "pairs": [
+   [
+    "The baby had a wash in a tub of water.",
+    "The baby had a nap."
+   ],
+   [
+    "The wash in a tub of water was too hot.",
+    "The meal was too hot."
+   ],
+   [
+    "He felt better after a wash in a tub of water.",
+    "He felt better after a nap."
+   ]
+  ]
+ },
+ {
+  "word": "lip",
+  "sentences": [
+   "She bit her lip.",
+   "He has a cut on his lip.",
+   "The cold made her lip crack."
+  ],
+  "plainMeaning": "one of the two soft red edges of the mouth",
+  "everyday": "soft red edge of the mouth",
+  "everydays": [
+   "soft red edge of the mouth",
+   "soft red edge of the mouth",
+   "soft red edge of the mouth"
+  ],
+  "hebrew": "שפה",
+  "decoys": [
+   "knee",
+   "ear"
+  ],
+  "pairs": [
+   [
+    "She bit her soft red edge of the mouth.",
+    "She bit her knee."
+   ],
+   [
+    "He has a cut on his soft red edge of the mouth.",
+    "He has a cut on his ear."
+   ],
+   [
+    "The cold made her soft red edge of the mouth crack.",
+    "The cold made her ear crack."
+   ]
+  ]
+ },
+ {
+  "word": "grass",
+  "sentences": [
+   "The cows eat grass.",
+   "The children sat on the grass.",
+   "He cut the grass on Friday."
+  ],
+  "plainMeaning": "short green plants that cover fields and lawns",
+  "everyday": "short green plants in a field",
+  "everydays": [
+   "short green plants in a field",
+   "short green plants in a field",
+   "short green plants in a field"
+  ],
+  "hebrew": "עשב",
+  "decoys": [
+   "sand",
+   "snow"
+  ],
+  "pairs": [
+   [
+    "The cows eat short green plants in a field.",
+    "The cows eat sand."
+   ],
+   [
+    "The children sat on the short green plants in a field.",
+    "The children sat on the snow."
+   ],
+   [
+    "He cut the short green plants in a field on Friday.",
+    "He cut the sand on Friday."
+   ]
+  ]
+ },
+ {
+  "word": "uniform",
+  "sentences": [
+   "The nurse put on her uniform.",
+   "Each student wears a uniform.",
+   "The uniform is blue."
+  ],
+  "plainMeaning": "special clothes that everyone in a group wears",
+  "everyday": "set of special clothes",
+  "everydays": [
+   "set of special clothes",
+   "set of special clothes",
+   "set of special clothes"
+  ],
+  "hebrew": "מדים",
+  "decoys": [
+   "toy",
+   "tool"
+  ],
+  "pairs": [
+   [
+    "The nurse put on her set of special clothes.",
+    "The nurse put on her toy."
+   ],
+   [
+    "Each student wears a set of special clothes.",
+    "Each student wears a tool."
+   ],
+   [
+    "The set of special clothes is blue.",
+    "The toy is blue."
+   ]
+  ]
+ },
+ {
+  "word": "cheek",
+  "sentences": [
+   "She kissed him on the cheek.",
+   "A tear ran down his cheek.",
+   "The baby has a round cheek."
+  ],
+  "plainMeaning": "the soft part on each side of the face",
+  "everyday": "soft side of the face",
+  "everydays": [
+   "soft side of the face",
+   "soft side of the face",
+   "soft side of the face"
+  ],
+  "hebrew": "לחי",
+  "decoys": [
+   "elbow",
+   "ear"
+  ],
+  "pairs": [
+   [
+    "She kissed him on the soft side of the face.",
+    "She kissed him on the elbow."
+   ],
+   [
+    "A tear ran down his soft side of the face.",
+    "A tear ran down his elbow."
+   ],
+   [
+    "The baby has a round soft side of the face.",
+    "The baby has a round ear."
+   ]
+  ]
+ },
+ {
+  "word": "twin",
+  "sentences": [
+   "My twin looks just like me.",
+   "She has a twin.",
+   "Her twin went to the same school."
+  ],
+  "plainMeaning": "one of two children born to the same mother at the same time",
+  "everyday": "brother or sister born at the same time",
+  "everydays": [
+   "brother or sister born at the same time",
+   "brother or sister born at the same time",
+   "brother or sister born at the same time"
+  ],
+  "hebrew": "תאום",
+  "decoys": [
+   "cousin",
+   "stranger"
+  ],
+  "pairs": [
+   [
+    "My brother or sister born at the same time looks just like me.",
+    "My cousin looks just like me."
+   ],
+   [
+    "She has a brother or sister born at the same time.",
+    "She has a stranger."
+   ],
+   [
+    "Her brother or sister born at the same time went to the same school.",
+    "Her cousin went to the same school."
+   ]
+  ]
+ },
+ {
+  "word": "shower",
+  "sentences": [
+   "I take a shower every morning.",
+   "The shower was cold.",
+   "He sang during the shower."
+  ],
+  "plainMeaning": "a wash in which water falls on your body from above",
+  "everyday": "wash under running water",
+  "everydays": [
+   "wash under running water",
+   "wash under running water",
+   "wash under running water"
+  ],
+  "hebrew": "מקלחת",
+  "decoys": [
+   "nap",
+   "walk"
+  ],
+  "pairs": [
+   [
+    "I take a wash under running water every morning.",
+    "I take a nap every morning."
+   ],
+   [
+    "The wash under running water was cold.",
+    "The walk was cold."
+   ],
+   [
+    "He sang during the wash under running water.",
+    "He sang during the walk."
+   ]
+  ]
+ },
+ {
+  "word": "refugee",
+  "sentences": [
+   "The refugee crossed the border.",
+   "The country welcomed each refugee.",
+   "A refugee told us his story."
+  ],
+  "plainMeaning": "a person who has to leave their country because of war or danger",
+  "everyday": "person who escapes from war to another country",
+  "everydays": [
+   "person who escapes from war to another country",
+   "person who escapes from war to another country",
+   "person who escapes from war to another country"
+  ],
+  "hebrew": "פליט",
+  "decoys": [
+   "tourist",
+   "soldier"
+  ],
+  "pairs": [
+   [
+    "The person who escapes from war to another country crossed the border.",
+    "The tourist crossed the border."
+   ],
+   [
+    "The country welcomed each person who escapes from war to another country.",
+    "The country welcomed each soldier."
+   ],
+   [
+    "A person who escapes from war to another country told us his story.",
+    "A tourist told us his story."
+   ]
+  ]
+ },
+ {
+  "word": "stem",
+  "sentences": [
+   "The bee sat on the stem.",
+   "She cut the stem with scissors.",
+   "The stem bent in the wind."
+  ],
+  "plainMeaning": "the long thin part of a plant that holds up the flower",
+  "everyday": "long thin part of a plant that holds the flower",
+  "everydays": [
+   "long thin part of a plant that holds the flower",
+   "long thin part of a plant that holds the flower",
+   "long thin part of a plant that holds the flower"
+  ],
+  "hebrew": "גבעול",
+  "decoys": [
+   "petal",
+   "seed"
+  ],
+  "pairs": [
+   [
+    "The bee sat on the long thin part of a plant that holds the flower.",
+    "The bee sat on the petal."
+   ],
+   [
+    "She cut the long thin part of a plant that holds the flower with scissors.",
+    "She cut the seed with scissors."
+   ],
+   [
+    "The long thin part of a plant that holds the flower bent in the wind.",
+    "The petal bent in the wind."
+   ]
+  ]
+ },
+ {
+  "word": "height",
+  "sentences": [
+   "The height of the tower is fifty meters.",
+   "He measured the child's height.",
+   "The tree reached a great height."
+  ],
+  "plainMeaning": "how tall something or someone is",
+  "everyday": "tallness",
+  "everydays": [
+   "tallness",
+   "tallness",
+   "tallness"
+  ],
+  "hebrew": "גובה",
+  "decoys": [
+   "color",
+   "price"
+  ],
+  "pairs": [
+   [
+    "The tallness of the tower is fifty meters.",
+    "The color of the tower is fifty meters."
+   ],
+   [
+    "He measured the child's tallness.",
+    "He measured the child's price."
+   ],
+   [
+    "The tree reached a great tallness.",
+    "The tree reached a great price."
+   ]
+  ]
+ },
+ {
+  "word": "depth",
+  "sentences": [
+   "The depth of the lake is ten meters.",
+   "The divers measured the depth.",
+   "The well reached a great depth."
+  ],
+  "plainMeaning": "how deep something is",
+  "everyday": "deepness",
+  "everydays": [
+   "deepness",
+   "deepness",
+   "deepness"
+  ],
+  "hebrew": "עומק",
+  "decoys": [
+   "weight",
+   "age"
+  ],
+  "pairs": [
+   [
+    "The deepness of the lake is ten meters.",
+    "The weight of the lake is ten meters."
+   ],
+   [
+    "The divers measured the deepness.",
+    "The divers measured the age."
+   ],
+   [
+    "The well reached a great deepness.",
+    "The well reached a great weight."
+   ]
+  ]
+ },
+ {
+  "word": "invitation",
+  "sentences": [
+   "She sent the invitation.",
+   "He accepted the invitation.",
+   "The invitation says the party starts at six."
+  ],
+  "plainMeaning": "a card or message that asks you to come to an event",
+  "everyday": "card asking you to come to a party",
+  "everydays": [
+   "card asking you to come to a party",
+   "card asking you to come to a party",
+   "card asking you to come to a party"
+  ],
+  "hebrew": "הזמנה",
+  "decoys": [
+   "receipt",
+   "map"
+  ],
+  "pairs": [
+   [
+    "She sent the card asking you to come to a party.",
+    "She sent the receipt."
+   ],
+   [
+    "He accepted the card asking you to come to a party.",
+    "He accepted the map."
+   ],
+   [
+    "The card asking you to come to a party says the party starts at six.",
+    "The receipt says the party starts at six."
+   ]
+  ]
+ }
+]

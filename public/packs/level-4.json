@@ -894,16 +894,43 @@
     "l1Hebrew": "מְעֻצְבָּן"
   },
   {
-    "lemma": "tooth",
-    "level": 4,
-    "chillSentence": "He brushed every single tooth carefully before going to sleep.",
-    "sharpSentence": "Enamel protects the outer surface of each human tooth from daily wear.",
-    "l2Rephrase": "hard white structure in the mouth",
-    "synonymDistractors": [
-      "small bone",
-      "tongue tip"
+    "word": "tooth",
+    "difficulty": 4,
+    "sentences": [
+      "The dentist pulled a tooth.",
+      "She brushes each tooth carefully.",
+      "My tooth hurts."
     ],
-    "l1Hebrew": "שֵׁן"
+    "plainMeaning": "one of the hard white parts in the mouth that you use to bite and chew",
+    "everyday": "hard white thing used for biting",
+    "everydays": [
+      "hard white thing used for biting",
+      "hard white thing used for biting",
+      "hard white thing used for biting"
+    ],
+    "trueMeaningPair": {
+      "correct": "The dentist pulled a hard white thing used for biting.",
+      "flippedLogic": "The dentist pulled a nail."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The dentist pulled a hard white thing used for biting.",
+        "flippedLogic": "The dentist pulled a nail."
+      },
+      {
+        "correct": "She brushes each hard white thing used for biting carefully.",
+        "flippedLogic": "She brushes each bone carefully."
+      },
+      {
+        "correct": "My hard white thing used for biting hurts.",
+        "flippedLogic": "My nail hurts."
+      }
+    ],
+    "decoys": [
+      "nail",
+      "bone"
+    ],
+    "hebrew": "שן"
   },
   {
     "lemma": "representation",
@@ -1552,17 +1579,43 @@
     "l1Hebrew": "מושל"
   },
   {
-    "lemma": "uniform",
-    "level": 4,
-    "current_level": 4,
-    "chillSentence": "All students at the middle school must wear a blue uniform.",
-    "sharpSentence": "The mixture was heated until it achieved a completely uniform thermal distribution throughout.",
-    "l2Rephrase": "The same across all parts.",
-    "synonymDistractors": [
-      "formal dress",
-      "unique shape"
+    "word": "uniform",
+    "difficulty": 4,
+    "sentences": [
+      "The nurse put on her uniform.",
+      "Each student wears a uniform.",
+      "The uniform is blue."
     ],
-    "l1Hebrew": "אחיד"
+    "plainMeaning": "special clothes that everyone in a group wears",
+    "everyday": "set of special clothes",
+    "everydays": [
+      "set of special clothes",
+      "set of special clothes",
+      "set of special clothes"
+    ],
+    "trueMeaningPair": {
+      "correct": "The nurse put on her set of special clothes.",
+      "flippedLogic": "The nurse put on her toy."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The nurse put on her set of special clothes.",
+        "flippedLogic": "The nurse put on her toy."
+      },
+      {
+        "correct": "Each student wears a set of special clothes.",
+        "flippedLogic": "Each student wears a tool."
+      },
+      {
+        "correct": "The set of special clothes is blue.",
+        "flippedLogic": "The toy is blue."
+      }
+    ],
+    "decoys": [
+      "toy",
+      "tool"
+    ],
+    "hebrew": "מדים"
   },
   {
     "word": "port",
@@ -4429,16 +4482,43 @@
     "hebrew": "לעיתים רחוקות"
   },
   {
-    "lemma": "height",
-    "level": 4,
-    "chillSentence": "The basketball player reached a great height during the jump.",
-    "sharpSentence": "The structural integrity of the skyscraper was tested at its maximum height.",
-    "l2Rephrase": "how tall something is",
-    "synonymDistractors": [
-      "total weight",
-      "surface area"
+    "word": "height",
+    "difficulty": 4,
+    "sentences": [
+      "The height of the tower is fifty meters.",
+      "He measured the child's height.",
+      "The tree reached a great height."
     ],
-    "l1Hebrew": "גובה"
+    "plainMeaning": "how tall something or someone is",
+    "everyday": "tallness",
+    "everydays": [
+      "tallness",
+      "tallness",
+      "tallness"
+    ],
+    "trueMeaningPair": {
+      "correct": "The tallness of the tower is fifty meters.",
+      "flippedLogic": "The color of the tower is fifty meters."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The tallness of the tower is fifty meters.",
+        "flippedLogic": "The color of the tower is fifty meters."
+      },
+      {
+        "correct": "He measured the child's tallness.",
+        "flippedLogic": "He measured the child's price."
+      },
+      {
+        "correct": "The tree reached a great tallness.",
+        "flippedLogic": "The tree reached a great price."
+      }
+    ],
+    "decoys": [
+      "color",
+      "price"
+    ],
+    "hebrew": "גובה"
   },
   {
     "word": "apparent",
@@ -5629,29 +5709,82 @@
     "hebrew": "מנגינה"
   },
   {
-    "lemma": "grass",
-    "level": 4,
-    "allowed_level": 4,
-    "chillSentence": "We sat together on the soft green grass to eat lunch.",
-    "sharpSentence": "Botanists study how different species of grass adapt to severe drought conditions.",
-    "l2Rephrase": "Green plants covering the ground.",
-    "synonymDistractors": [
-      "dry sand",
-      "tall building"
+    "word": "grass",
+    "difficulty": 4,
+    "sentences": [
+      "The cows eat grass.",
+      "The children sat on the grass.",
+      "He cut the grass on Friday."
     ],
-    "l1Hebrew": "דשא"
+    "plainMeaning": "short green plants that cover fields and lawns",
+    "everyday": "short green plants in a field",
+    "everydays": [
+      "short green plants in a field",
+      "short green plants in a field",
+      "short green plants in a field"
+    ],
+    "trueMeaningPair": {
+      "correct": "The cows eat short green plants in a field.",
+      "flippedLogic": "The cows eat sand."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The cows eat short green plants in a field.",
+        "flippedLogic": "The cows eat sand."
+      },
+      {
+        "correct": "The children sat on the short green plants in a field.",
+        "flippedLogic": "The children sat on the snow."
+      },
+      {
+        "correct": "He cut the short green plants in a field on Friday.",
+        "flippedLogic": "He cut the sand on Friday."
+      }
+    ],
+    "decoys": [
+      "sand",
+      "snow"
+    ],
+    "hebrew": "עשב"
   },
   {
-    "lemma": "invitation",
-    "level": 4,
-    "chillSentence": "She sent a lovely birthday invitation to all her close friends.",
-    "sharpSentence": "The research team received a prestigious invitation to present their findings at the global conference.",
-    "l2Rephrase": "a request to attend an event",
-    "synonymDistractors": [
-      "a formal rejection",
-      "an unexpected gift"
+    "word": "invitation",
+    "difficulty": 4,
+    "sentences": [
+      "She sent the invitation.",
+      "He accepted the invitation.",
+      "The invitation says the party starts at six."
     ],
-    "l1Hebrew": "הזמנה"
+    "plainMeaning": "a card or message that asks you to come to an event",
+    "everyday": "card asking you to come to a party",
+    "everydays": [
+      "card asking you to come to a party",
+      "card asking you to come to a party",
+      "card asking you to come to a party"
+    ],
+    "trueMeaningPair": {
+      "correct": "She sent the card asking you to come to a party.",
+      "flippedLogic": "She sent the receipt."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She sent the card asking you to come to a party.",
+        "flippedLogic": "She sent the receipt."
+      },
+      {
+        "correct": "He accepted the card asking you to come to a party.",
+        "flippedLogic": "He accepted the map."
+      },
+      {
+        "correct": "The card asking you to come to a party says the party starts at six.",
+        "flippedLogic": "The receipt says the party starts at six."
+      }
+    ],
+    "decoys": [
+      "receipt",
+      "map"
+    ],
+    "hebrew": "הזמנה"
   },
   {
     "lemma": "transition",
@@ -5841,16 +5974,43 @@
     "hebrew": "יועץ"
   },
   {
-    "lemma": "stem",
-    "level": 4,
-    "chillSentence": "The long green stem of the flower started to droop slightly.",
-    "sharpSentence": "Most cardiovascular diseases stem from chronic inflammation and poor metabolic regulation.",
-    "l2Rephrase": "to originate from or plant part",
-    "synonymDistractors": [
-      "to finish completely",
-      "to cover upward"
+    "word": "stem",
+    "difficulty": 4,
+    "sentences": [
+      "The bee sat on the stem.",
+      "She cut the stem with scissors.",
+      "The stem bent in the wind."
     ],
-    "l1Hebrew": "גבעול / לנבוע מ-"
+    "plainMeaning": "the long thin part of a plant that holds up the flower",
+    "everyday": "long thin part of a plant that holds the flower",
+    "everydays": [
+      "long thin part of a plant that holds the flower",
+      "long thin part of a plant that holds the flower",
+      "long thin part of a plant that holds the flower"
+    ],
+    "trueMeaningPair": {
+      "correct": "The bee sat on the long thin part of a plant that holds the flower.",
+      "flippedLogic": "The bee sat on the petal."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The bee sat on the long thin part of a plant that holds the flower.",
+        "flippedLogic": "The bee sat on the petal."
+      },
+      {
+        "correct": "She cut the long thin part of a plant that holds the flower with scissors.",
+        "flippedLogic": "She cut the seed with scissors."
+      },
+      {
+        "correct": "The long thin part of a plant that holds the flower bent in the wind.",
+        "flippedLogic": "The petal bent in the wind."
+      }
+    ],
+    "decoys": [
+      "petal",
+      "seed"
+    ],
+    "hebrew": "גבעול"
   },
   {
     "word": "reverse",
@@ -6544,16 +6704,43 @@
     "hebrew": "קורים"
   },
   {
-    "lemma": "depth",
-    "level": 4,
-    "chillSentence": "We measured the depth of the pool before diving in.",
-    "sharpSentence": "Marine biologists calculate the depth of the ocean floor using sonar technology.",
-    "l2Rephrase": "Distance from top to bottom.",
-    "synonymDistractors": [
-      "surface area",
-      "horizontal length"
+    "word": "depth",
+    "difficulty": 4,
+    "sentences": [
+      "The depth of the lake is ten meters.",
+      "The divers measured the depth.",
+      "The well reached a great depth."
     ],
-    "l1Hebrew": "עומק"
+    "plainMeaning": "how deep something is",
+    "everyday": "deepness",
+    "everydays": [
+      "deepness",
+      "deepness",
+      "deepness"
+    ],
+    "trueMeaningPair": {
+      "correct": "The deepness of the lake is ten meters.",
+      "flippedLogic": "The weight of the lake is ten meters."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The deepness of the lake is ten meters.",
+        "flippedLogic": "The weight of the lake is ten meters."
+      },
+      {
+        "correct": "The divers measured the deepness.",
+        "flippedLogic": "The divers measured the age."
+      },
+      {
+        "correct": "The well reached a great deepness.",
+        "flippedLogic": "The well reached a great weight."
+      }
+    ],
+    "decoys": [
+      "weight",
+      "age"
+    ],
+    "hebrew": "עומק"
   },
   {
     "word": "entrance",
@@ -8616,16 +8803,43 @@
     "l1Hebrew": "התנגדות"
   },
   {
-    "lemma": "bath",
-    "level": 4,
-    "chillSentence": "I like to take a warm bath after work.",
-    "sharpSentence": "Researchers immersed the semiconductor sample in an acid bath to remove surface impurities.",
-    "l2Rephrase": "washing the body in water",
-    "synonymDistractors": [
-      "swimming pool",
-      "kitchen sink"
+    "word": "bath",
+    "difficulty": 4,
+    "sentences": [
+      "The baby had a bath.",
+      "The bath was too hot.",
+      "He felt better after a bath."
     ],
-    "l1Hebrew": "אמבטיה"
+    "plainMeaning": "a wash in a tub filled with water",
+    "everyday": "wash in a tub of water",
+    "everydays": [
+      "wash in a tub of water",
+      "wash in a tub of water",
+      "wash in a tub of water"
+    ],
+    "trueMeaningPair": {
+      "correct": "The baby had a wash in a tub of water.",
+      "flippedLogic": "The baby had a nap."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The baby had a wash in a tub of water.",
+        "flippedLogic": "The baby had a nap."
+      },
+      {
+        "correct": "The wash in a tub of water was too hot.",
+        "flippedLogic": "The meal was too hot."
+      },
+      {
+        "correct": "He felt better after a wash in a tub of water.",
+        "flippedLogic": "He felt better after a nap."
+      }
+    ],
+    "decoys": [
+      "meal",
+      "nap"
+    ],
+    "hebrew": "אמבטיה"
   },
   {
     "lemma": "frequency",
@@ -8730,16 +8944,43 @@
     "l1Hebrew": "פילוסופיה"
   },
   {
-    "lemma": "lip",
-    "level": 4,
-    "chillSentence": "She bit her lower lip while thinking about the answer.",
-    "sharpSentence": "Microfluidic devices utilize a hydrophobic lip to prevent sample overflow.",
-    "l2Rephrase": "edge of the mouth",
-    "synonymDistractors": [
-      "cheek bone",
-      "nose tip"
+    "word": "lip",
+    "difficulty": 4,
+    "sentences": [
+      "She bit her lip.",
+      "He has a cut on his lip.",
+      "The cold made her lip crack."
     ],
-    "l1Hebrew": "שפה"
+    "plainMeaning": "one of the two soft red edges of the mouth",
+    "everyday": "soft red edge of the mouth",
+    "everydays": [
+      "soft red edge of the mouth",
+      "soft red edge of the mouth",
+      "soft red edge of the mouth"
+    ],
+    "trueMeaningPair": {
+      "correct": "She bit her soft red edge of the mouth.",
+      "flippedLogic": "She bit her knee."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She bit her soft red edge of the mouth.",
+        "flippedLogic": "She bit her knee."
+      },
+      {
+        "correct": "He has a cut on his soft red edge of the mouth.",
+        "flippedLogic": "He has a cut on his ear."
+      },
+      {
+        "correct": "The cold made her soft red edge of the mouth crack.",
+        "flippedLogic": "The cold made her ear crack."
+      }
+    ],
+    "decoys": [
+      "knee",
+      "ear"
+    ],
+    "hebrew": "שפה"
   },
   {
     "word": "attribute",
@@ -10203,16 +10444,43 @@
     "l1Hebrew": "חשיבות"
   },
   {
-    "lemma": "shower",
-    "level": 4,
-    "chillSentence": "I take a quick shower every morning before heading out.",
-    "sharpSentence": "Meteorologists tracked a sudden rain shower moving across the radar toward the valley.",
-    "l2Rephrase": "A brief fall of water for washing.",
-    "synonymDistractors": [
-      "dry drought",
-      "frozen glacier"
+    "word": "shower",
+    "difficulty": 4,
+    "sentences": [
+      "I take a shower every morning.",
+      "The shower was cold.",
+      "He sang during the shower."
     ],
-    "l1Hebrew": "מקלחת"
+    "plainMeaning": "a wash in which water falls on your body from above",
+    "everyday": "wash under running water",
+    "everydays": [
+      "wash under running water",
+      "wash under running water",
+      "wash under running water"
+    ],
+    "trueMeaningPair": {
+      "correct": "I take a wash under running water every morning.",
+      "flippedLogic": "I take a nap every morning."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I take a wash under running water every morning.",
+        "flippedLogic": "I take a nap every morning."
+      },
+      {
+        "correct": "The wash under running water was cold.",
+        "flippedLogic": "The walk was cold."
+      },
+      {
+        "correct": "He sang during the wash under running water.",
+        "flippedLogic": "He sang during the walk."
+      }
+    ],
+    "decoys": [
+      "nap",
+      "walk"
+    ],
+    "hebrew": "מקלחת"
   },
   {
     "word": "illegal",
@@ -10668,16 +10936,43 @@
     "hebrew": "אתני"
   },
   {
-    "lemma": "twin",
-    "level": 4,
-    "chillSentence": "My sister gave birth to a healthy twin boy.",
-    "sharpSentence": "Researchers often study identical twin subjects to analyze the influence of genetics versus environmental factors.",
-    "l2Rephrase": "one of two children born together",
-    "synonymDistractors": [
-      "a single copy",
-      "an adult relative"
+    "word": "twin",
+    "difficulty": 4,
+    "sentences": [
+      "My twin looks just like me.",
+      "She has a twin.",
+      "Her twin went to the same school."
     ],
-    "l1Hebrew": "תְּאוֹם"
+    "plainMeaning": "one of two children born to the same mother at the same time",
+    "everyday": "brother or sister born at the same time",
+    "everydays": [
+      "brother or sister born at the same time",
+      "brother or sister born at the same time",
+      "brother or sister born at the same time"
+    ],
+    "trueMeaningPair": {
+      "correct": "My brother or sister born at the same time looks just like me.",
+      "flippedLogic": "My cousin looks just like me."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "My brother or sister born at the same time looks just like me.",
+        "flippedLogic": "My cousin looks just like me."
+      },
+      {
+        "correct": "She has a brother or sister born at the same time.",
+        "flippedLogic": "She has a stranger."
+      },
+      {
+        "correct": "Her brother or sister born at the same time went to the same school.",
+        "flippedLogic": "Her cousin went to the same school."
+      }
+    ],
+    "decoys": [
+      "cousin",
+      "stranger"
+    ],
+    "hebrew": "תאום"
   },
   {
     "word": "clinical",
@@ -20346,16 +20641,43 @@
     "l1Hebrew": "להישבע"
   },
   {
-    "lemma": "refugee",
-    "level": 4,
-    "chillSentence": "The local community welcomed every refugee with warmth and hot food.",
-    "sharpSentence": "International law provides specific legal protections for any recognized refugee fleeing violent conflict.",
-    "l2Rephrase": "person fleeing danger abroad",
-    "synonymDistractors": [
-      "tourist visiting briefly",
-      "local business owner"
+    "word": "refugee",
+    "difficulty": 4,
+    "sentences": [
+      "The refugee crossed the border.",
+      "The country welcomed each refugee.",
+      "A refugee told us his story."
     ],
-    "l1Hebrew": "פליט"
+    "plainMeaning": "a person who has to leave their country because of war or danger",
+    "everyday": "person who escapes from war to another country",
+    "everydays": [
+      "person who escapes from war to another country",
+      "person who escapes from war to another country",
+      "person who escapes from war to another country"
+    ],
+    "trueMeaningPair": {
+      "correct": "The person who escapes from war to another country crossed the border.",
+      "flippedLogic": "The tourist crossed the border."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The person who escapes from war to another country crossed the border.",
+        "flippedLogic": "The tourist crossed the border."
+      },
+      {
+        "correct": "The country welcomed each person who escapes from war to another country.",
+        "flippedLogic": "The country welcomed each soldier."
+      },
+      {
+        "correct": "A person who escapes from war to another country told us his story.",
+        "flippedLogic": "A tourist told us his story."
+      }
+    ],
+    "decoys": [
+      "tourist",
+      "soldier"
+    ],
+    "hebrew": "פליט"
   },
   {
     "word": "shore",
@@ -21711,16 +22033,43 @@
     "hebrew": "סתיו"
   },
   {
-    "lemma": "cheek",
-    "level": 4,
-    "chillSentence": "A single tear slowly rolled down her tired left cheek.",
-    "sharpSentence": "Facial recognition algorithms analyze landmarks around the jawline and cheek for identity verification.",
-    "l2Rephrase": "the side of the face below",
-    "synonymDistractors": [
-      "forehead",
-      "chin"
+    "word": "cheek",
+    "difficulty": 4,
+    "sentences": [
+      "She kissed him on the cheek.",
+      "A tear ran down his cheek.",
+      "The baby has a round cheek."
     ],
-    "l1Hebrew": "לחי"
+    "plainMeaning": "the soft part on each side of the face",
+    "everyday": "soft side of the face",
+    "everydays": [
+      "soft side of the face",
+      "soft side of the face",
+      "soft side of the face"
+    ],
+    "trueMeaningPair": {
+      "correct": "She kissed him on the soft side of the face.",
+      "flippedLogic": "She kissed him on the elbow."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She kissed him on the soft side of the face.",
+        "flippedLogic": "She kissed him on the elbow."
+      },
+      {
+        "correct": "A tear ran down his soft side of the face.",
+        "flippedLogic": "A tear ran down his elbow."
+      },
+      {
+        "correct": "The baby has a round soft side of the face.",
+        "flippedLogic": "The baby has a round ear."
+      }
+    ],
+    "decoys": [
+      "elbow",
+      "ear"
+    ],
+    "hebrew": "לחי"
   },
   {
     "lemma": "attachment",
