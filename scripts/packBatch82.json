@@ -7,11 +7,11 @@
    "Their resistance delayed the project."
   ],
   "plainMeaning": "refusal to accept or support a change or idea",
-  "everyday": "refusal to accept something",
+  "everyday": "opposition",
   "everydays": [
    "opposition",
    "opposition",
-   "refusal to accept the plan"
+   "opposition"
   ],
   "hebrew": "התנגדות",
   "decoys": [
@@ -28,7 +28,7 @@
     "There was little interest to the change."
    ],
    [
-    "Their refusal to accept the plan delayed the project.",
+    "Their opposition delayed the project.",
     "Their support delayed the project."
    ]
   ]
@@ -41,11 +41,11 @@
    "She nodded in approval."
   ],
   "plainMeaning": "agreement that something is acceptable or may go ahead",
-  "everyday": "agreement that something is acceptable",
+  "everyday": "consent",
   "everydays": [
-   "agreement",
-   "permission to go ahead",
-   "agreement"
+   "consent",
+   "consent",
+   "consent"
   ],
   "hebrew": "אישור",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "We need your agreement before we begin.",
+    "We need your consent before we begin.",
     "We need your rejection before we begin."
    ],
    [
-    "The plan received official permission to go ahead.",
+    "The plan received official consent.",
     "The plan received official criticism."
    ],
    [
-    "She nodded in agreement.",
+    "She nodded in consent.",
     "She nodded in rejection."
    ]
   ]
@@ -109,11 +109,11 @@
    "Sleep is important during recovery."
   ],
   "plainMeaning": "the process of becoming healthy again after an illness or injury",
-  "everyday": "return to health",
+  "everyday": "healing",
   "everydays": [
-   "return to health",
-   "return to health",
-   "the return to health"
+   "healing",
+   "healing",
+   "healing"
   ],
   "hebrew": "החלמה",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "Her return to health took several months.",
+    "Her healing took several months.",
     "Her treatment took several months."
    ],
    [
-    "We wish him a full return to health.",
+    "We wish him a full healing.",
     "We wish him a full relapse."
    ],
    [
-    "Sleep is important during the return to health.",
+    "Sleep is important during healing.",
     "Sleep is important during treatment."
    ]
   ]
@@ -143,11 +143,11 @@
    "Each operator must complete safety training."
   ],
   "plainMeaning": "a person whose job is to control a machine or piece of equipment",
-  "everyday": "person who runs a machine",
+  "everyday": "handler",
   "everydays": [
-   "controller",
-   "person who runs the machine",
-   "person who runs a machine"
+   "handler",
+   "handler",
+   "handler"
   ],
   "hebrew": "מפעיל",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "The crane controller lifted the beam.",
+    "The crane handler lifted the beam.",
     "The crane designer lifted the beam."
    ],
    [
-    "Ask the person who runs the machine to stop the machine.",
+    "Ask the handler to stop the machine.",
     "Ask the owner to stop the machine."
    ],
    [
-    "Each person who runs a machine must complete safety training.",
+    "Each handler must complete safety training.",
     "Each designer must complete safety training."
    ]
   ]
@@ -211,10 +211,10 @@
    "She works as a business consultant."
   ],
   "plainMeaning": "a person paid to give expert advice on a particular subject",
-  "everyday": "person paid to give expert advice",
+  "everyday": "adviser",
   "everydays": [
-   "person who gives expert advice",
-   "person paid to give expert advice",
+   "adviser",
+   "adviser",
    "adviser"
   ],
   "hebrew": "יועץ",
@@ -224,11 +224,11 @@
   ],
   "pairs": [
    [
-    "They hired a person who gives expert advice to improve sales.",
+    "They hired an adviser to improve sales.",
     "They hired a trainee to improve sales."
    ],
    [
-    "The person paid to give expert advice recommended a new system.",
+    "The adviser recommended a new system.",
     "The customer recommended a new system."
    ],
    [
@@ -279,11 +279,11 @@
    "His preference was clear."
   ],
   "plainMeaning": "a feeling of liking one thing more than another",
-  "everyday": "greater liking for one thing than another",
+  "everyday": "liking",
   "everydays": [
-   "greater liking",
-   "stronger liking for one option",
-   "greater liking for one option"
+   "liking",
+   "liking",
+   "liking"
   ],
   "hebrew": "העדפה",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "She has a greater liking for tea over coffee.",
+    "She has a liking for tea over coffee.",
     "She has a need for tea over coffee."
    ],
    [
-    "Do you have a stronger liking for one option?",
+    "Do you have a liking?",
     "Do you have a dislike?"
    ],
    [
-    "His greater liking for one option was clear.",
+    "His liking was clear.",
     "His need was clear."
    ]
   ]
@@ -313,11 +313,11 @@
    "There is little incentive to change."
   ],
   "plainMeaning": "something that encourages someone to do something",
-  "everyday": "reason to do something",
+  "everyday": "motive",
   "everydays": [
-   "extra reason",
-   "reward to encourage action",
-   "reason"
+   "motive",
+   "motive",
+   "motive"
   ],
   "hebrew": "תמריץ",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "The bonus is an extra reason to work harder.",
+    "The bonus is a motive to work harder.",
     "The bonus is a warning to work harder."
    ],
    [
-    "They offered a financial reward to encourage action.",
+    "They offered a financial motive.",
     "They offered a financial barrier."
    ],
    [
-    "There is little reason to change.",
+    "There is little motive to change.",
     "There is little barrier to change."
    ]
   ]
@@ -381,11 +381,11 @@
    "We need greater awareness of this problem."
   ],
   "plainMeaning": "knowledge or understanding of a situation or fact",
-  "everyday": "knowledge that something exists",
+  "everyday": "consciousness",
   "everydays": [
-   "public knowledge",
-   "knowledge",
-   "knowledge"
+   "consciousness",
+   "consciousness",
+   "consciousness"
   ],
   "hebrew": "מודעות",
   "decoys": [
@@ -394,15 +394,15 @@
   ],
   "pairs": [
    [
-    "The campaign raised public knowledge of the disease.",
+    "The campaign raised consciousness of the disease.",
     "The campaign raised fear of the disease."
    ],
    [
-    "Her knowledge of the risks saved her.",
+    "Her consciousness of the risks saved her.",
     "Her avoidance of the risks saved her."
    ],
    [
-    "We need greater knowledge of this problem.",
+    "We need greater consciousness of this problem.",
     "We need greater fear of this problem."
    ]
   ]

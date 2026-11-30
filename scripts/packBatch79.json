@@ -7,11 +7,11 @@
    "Read his profile before the interview."
   ],
   "plainMeaning": "a short description that gives the main facts about a person",
-  "everyday": "short description of a person",
+  "everyday": "sketch",
   "everydays": [
-   "short description of a person",
-   "short description of her",
-   "short description"
+   "sketch",
+   "sketch",
+   "sketch"
   ],
   "hebrew": "פרופיל",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The magazine published a short description of a person of the actor.",
+    "The magazine published a sketch of the actor.",
     "The magazine published a review of the actor."
    ],
    [
-    "Her online short description of her lists her skills.",
+    "Her online sketch lists her skills.",
     "Her online advertisement lists her skills."
    ],
    [
-    "Read his short description before the interview.",
+    "Read his sketch before the interview.",
     "Read his review before the interview."
    ]
   ]
@@ -41,11 +41,11 @@
    "We watched the coverage on television."
   ],
   "plainMeaning": "reporting about an event in newspapers, on television or online",
-  "everyday": "news reporting",
+  "everyday": "reporting",
   "everydays": [
-   "news reporting",
-   "news reporting",
-   "news reporting"
+   "reporting",
+   "reporting",
+   "reporting"
   ],
   "hebrew": "סיקור",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "The election received live news reporting.",
+    "The election received live reporting.",
     "The election received live entertainment."
    ],
    [
-    "Their news reporting of the storm lasted all night.",
+    "Their reporting of the storm lasted all night.",
     "Their advertising of the storm lasted all night."
    ],
    [
-    "We watched the news reporting on television.",
+    "We watched the reporting on television.",
     "We watched the advertising on television."
    ]
   ]
@@ -75,11 +75,11 @@
    "She tried to ease the tension."
   ],
   "plainMeaning": "a feeling of worry or stress that makes it hard to relax",
-  "everyday": "feeling of worry or stress",
+  "everyday": "unease",
   "everydays": [
-   "feeling of worry or stress",
-   "a feeling of worry or stress",
-   "feeling of worry or stress"
+   "unease",
+   "unease",
+   "unease"
   ],
   "hebrew": "מתח",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "You could feel the feeling of worry or stress in the room.",
+    "You could feel the unease in the room.",
     "You could feel the excitement in the room."
    ],
    [
-    "The argument created a feeling of worry or stress between them.",
+    "The argument created unease between them.",
     "The argument created relief between them."
    ],
    [
-    "She tried to ease the feeling of worry or stress.",
+    "She tried to ease the unease.",
     "She tried to ease the excitement."
    ]
   ]
@@ -109,11 +109,11 @@
    "Their welfare is our main concern."
   ],
   "plainMeaning": "the health, happiness and good living conditions of people or animals",
-  "everyday": "health and happiness",
+  "everyday": "wellbeing",
   "everydays": [
-   "health and happiness",
-   "health and happiness",
-   "health and happiness"
+   "wellbeing",
+   "wellbeing",
+   "wellbeing"
   ],
   "hebrew": "רווחה",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The charity protects the health and happiness of children.",
+    "The charity protects the wellbeing of children.",
     "The charity protects the popularity of children."
    ],
    [
-    "Animal health and happiness matters to her.",
+    "Animal wellbeing matters to her.",
     "Animal appearance matters to her."
    ],
    [
-    "Their health and happiness is our main concern.",
+    "Their wellbeing is our main concern.",
     "Their popularity is our main concern."
    ]
   ]
@@ -143,11 +143,11 @@
    "The expansion of the city continued."
   ],
   "plainMeaning": "an increase in the size or amount of something",
-  "everyday": "growth in size",
+  "everyday": "growth",
   "everydays": [
-   "growth in size",
-   "growth in size",
-   "growth in size"
+   "growth",
+   "growth",
+   "growth"
   ],
   "hebrew": "התרחבות",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "The company plans further growth in size.",
+    "The company plans further growth.",
     "The company plans further decline."
    ],
    [
-    "Rapid growth in size brought new problems.",
+    "Rapid growth brought new problems.",
     "Rapid replacement brought new problems."
    ],
    [
-    "The growth in size of the city continued.",
+    "The growth of the city continued.",
     "The decline of the city continued."
    ]
   ]
@@ -177,11 +177,11 @@
    "They removed the restriction last week."
   ],
   "plainMeaning": "a rule that limits what someone can do",
-  "everyday": "rule that limits what you can do",
+  "everyday": "limit",
   "everydays": [
-   "rule that limits what you can do",
-   "rule that limits what you can do",
-   "rule that limits what you can do"
+   "limit",
+   "limit",
+   "limit"
   ],
   "hebrew": "הגבלה",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "There is a rule that limits what you can do on parking here.",
+    "There is a limit on parking here.",
     "There is a reward on parking here."
    ],
    [
-    "The new rule that limits what you can do affects all drivers.",
+    "The new limit affects all drivers.",
     "The new suggestion affects all drivers."
    ],
    [
-    "They removed the rule that limits what you can do last week.",
+    "They removed the limit last week.",
     "They removed the reward last week."
    ]
   ]
@@ -211,11 +211,11 @@
    "They checked the foundation for cracks."
   ],
   "plainMeaning": "a strong base on which something is built or developed",
-  "everyday": "solid base",
+  "everyday": "base",
   "everydays": [
-   "solid base",
-   "solid base",
-   "solid base"
+   "base",
+   "base",
+   "base"
   ],
   "hebrew": "יסוד",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "The house needs a strong solid base.",
+    "The house needs a strong base.",
     "The house needs a strong roof."
    ],
    [
-    "Trust is the solid base of their friendship.",
+    "Trust is the base of their friendship.",
     "Trust is the decoration of their friendship."
    ],
    [
-    "They checked the solid base for cracks.",
+    "They checked the base for cracks.",
     "They checked the roof for cracks."
    ]
   ]
@@ -245,11 +245,11 @@
    "We need more innovation in medicine."
   ],
   "plainMeaning": "a new idea, product or way of doing something",
-  "everyday": "new idea or way of doing something",
+  "everyday": "new idea",
   "everydays": [
-   "new idea or way of doing something",
-   "new ideas and ways of doing things",
-   "new ideas and ways of doing things"
+   "new idea",
+   "new idea",
+   "new idea"
   ],
   "hebrew": "חדשנות",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "This new idea or way of doing something saves time.",
+    "This new idea saves time.",
     "This tradition saves time."
    ],
    [
-    "The award celebrates new ideas and ways of doing things.",
+    "The award celebrates new idea.",
     "The award celebrates imitation."
    ],
    [
-    "We need more new ideas and ways of doing things in medicine.",
+    "We need more new idea in medicine.",
     "We need more imitation in medicine."
    ]
   ]
@@ -279,11 +279,11 @@
    "Their home needs an extension."
   ],
   "plainMeaning": "an extra part that is added to a building",
-  "everyday": "extra part added to a building",
+  "everyday": "add-on",
   "everydays": [
-   "extra part of the building",
-   "extra part added to the building",
-   "extra part added to the building"
+   "add-on",
+   "add-on",
+   "add-on"
   ],
   "hebrew": "הרחבה",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "They built an extra part of the building behind the house.",
+    "They built an add-on behind the house.",
     "They built a fence behind the house."
    ],
    [
-    "The extra part added to the building contains a new kitchen.",
+    "The add-on contains a new kitchen.",
     "The garden contains a new kitchen."
    ],
    [
-    "Their home needs an extra part added to the building.",
+    "Their home needs an add-on.",
     "Their home needs a garden."
    ]
   ]
@@ -313,11 +313,11 @@
    "The country is going through a transition."
   ],
   "plainMeaning": "a change from one state, situation or activity to another",
-  "everyday": "change from one state to another",
+  "everyday": "shift",
   "everydays": [
-   "change",
-   "change",
-   "change from one state to another"
+   "shift",
+   "shift",
+   "shift"
   ],
   "hebrew": "מעבר",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "The change from school to work was hard.",
+    "The shift from school to work was hard.",
     "The delay from school to work was hard."
    ],
    [
-    "We want a smooth change to the new system.",
+    "We want a smooth shift to the new system.",
     "We want a smooth repetition to the new system."
    ],
    [
-    "The country is going through a change from one state to another.",
+    "The country is going through a shift.",
     "The country is going through a repetition."
    ]
   ]
@@ -347,11 +347,11 @@
    "Her efficiency impressed the manager."
   ],
   "plainMeaning": "the ability to do something well without wasting time, money or energy",
-  "everyday": "ability to work well without wasting time or energy",
+  "everyday": "productivity",
   "everydays": [
-   "working ability",
-   "performance",
-   "ability to work well without wasting time"
+   "productivity",
+   "productivity",
+   "productivity"
   ],
   "hebrew": "יעילות",
   "decoys": [
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "The new machine improves working ability.",
+    "The new machine improves productivity.",
     "The new machine improves size."
    ],
    [
-    "We measured the performance of the engine.",
+    "We measured the productivity of the engine.",
     "We measured the size of the engine."
    ],
    [
-    "Her ability to work well without wasting time impressed the manager.",
+    "Her productivity impressed the manager.",
     "Her speed impressed the manager."
    ]
   ]
@@ -381,11 +381,11 @@
    "The fee includes membership for one year."
   ],
   "plainMeaning": "the status of belonging to a club or organization",
-  "everyday": "status of being a member",
+  "everyday": "enrollment",
   "everydays": [
-   "the right to be a member",
-   "right to be a member",
-   "the right to be a member"
+   "enrollment",
+   "enrollment",
+   "enrollment"
   ],
   "hebrew": "חברות",
   "decoys": [
@@ -394,15 +394,15 @@
   ],
   "pairs": [
    [
-    "She applied for the right to be a member in the club.",
+    "She applied for enrollment in the club.",
     "She applied for leadership in the club."
    ],
    [
-    "His right to be a member expires in June.",
+    "His enrollment expires in June.",
     "His ownership expires in June."
    ],
    [
-    "The fee includes the right to be a member for one year.",
+    "The fee includes enrollment for one year.",
     "The fee includes leadership for one year."
    ]
   ]

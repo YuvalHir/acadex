@@ -109,11 +109,11 @@
    "They updated the database yesterday."
   ],
   "plainMeaning": "an organized collection of information stored on a computer",
-  "everyday": "organized collection of information",
+  "everyday": "data store",
   "everydays": [
-   "organized collection of information",
-   "organized collection of information",
-   "organized collection of information"
+   "data store",
+   "data store",
+   "data store"
   ],
   "hebrew": "מסד נתונים",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The organized collection of information contains customer names.",
+    "The data store contains customer names.",
     "The website contains customer names."
    ],
    [
-    "We searched the organized collection of information for her address.",
+    "We searched the data store for her address.",
     "We searched the program for her address."
    ],
    [
-    "They updated the organized collection of information yesterday.",
+    "They updated the data store yesterday.",
     "They updated the website yesterday."
    ]
   ]
@@ -143,11 +143,11 @@
    "The ratio remained the same."
   ],
   "plainMeaning": "the relationship between two amounts, showing how much of one there is compared with the other",
-  "everyday": "relative amount",
+  "everyday": "proportion",
   "everydays": [
-   "relative number",
    "proportion",
-   "relative amount"
+   "proportion",
+   "proportion"
   ],
   "hebrew": "יחס",
   "decoys": [
@@ -156,7 +156,7 @@
   ],
   "pairs": [
    [
-    "The relative number of teachers to students is one to twenty.",
+    "The proportion of teachers to students is one to twenty.",
     "The sum of teachers to students is one to twenty."
    ],
    [
@@ -164,7 +164,7 @@
     "Mix flour and water in a sum of two to one."
    ],
    [
-    "The relative amount remained the same.",
+    "The proportion remained the same.",
     "The average remained the same."
    ]
   ]
@@ -177,11 +177,11 @@
    "The river is suffering from pollution."
   ],
   "plainMeaning": "harmful substances or waste in the air, water or land",
-  "everyday": "harmful waste in the environment",
+  "everyday": "contamination",
   "everydays": [
-   "harm to the environment from waste",
    "contamination",
-   "harmful waste"
+   "contamination",
+   "contamination"
   ],
   "hebrew": "זיהום",
   "decoys": [
@@ -190,7 +190,7 @@
   ],
   "pairs": [
    [
-    "The factory caused serious harm to the environment from waste.",
+    "The factory caused serious contamination.",
     "The factory caused serious wildlife."
    ],
    [
@@ -198,7 +198,7 @@
     "Air sunlight affects our health."
    ],
    [
-    "The river is suffering from harmful waste.",
+    "The river is suffering from contamination.",
     "The river is suffering from sunlight."
    ]
   ]
@@ -211,11 +211,11 @@
    "We asked the analyst to explain the results."
   ],
   "plainMeaning": "a person whose job is to study information and explain what it means",
-  "everyday": "person who studies information carefully",
+  "everyday": "examiner",
   "everydays": [
-   "person who studies information carefully",
-   "data expert",
-   "person who studies information carefully"
+   "examiner",
+   "examiner",
+   "examiner"
   ],
   "hebrew": "אנליסט",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "The person who studies information carefully studied the sales figures.",
+    "The examiner studied the sales figures.",
     "The manager studied the sales figures."
    ],
    [
-    "She works as a financial data expert.",
+    "She works as a financial examiner.",
     "She works as a financial reporter."
    ],
    [
-    "We asked the person who studies information carefully to explain the results.",
+    "We asked the examiner to explain the results.",
     "We asked the reporter to explain the results."
    ]
   ]
@@ -245,11 +245,11 @@
    "She values her independence."
   ],
   "plainMeaning": "freedom from being controlled by another person or country",
-  "everyday": "freedom to act without being controlled",
+  "everyday": "autonomy",
   "everydays": [
-   "freedom from outside control",
-   "freedom to make their own choices",
-   "freedom to make her own choices"
+   "autonomy",
+   "autonomy",
+   "autonomy"
   ],
   "hebrew": "עצמאות",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "The country gained freedom from outside control.",
+    "The country gained autonomy.",
     "The country gained wealth."
    ],
    [
-    "Young people often want more freedom to make their own choices.",
+    "Young people often want more autonomy.",
     "Young people often want more wealth."
    ],
    [
-    "She values her freedom to make her own choices.",
+    "She values her autonomy.",
     "She values her power."
    ]
   ]
@@ -279,11 +279,11 @@
    "Her intervention stopped the argument."
   ],
   "plainMeaning": "action taken to influence or improve a situation",
-  "everyday": "action taken to change a situation",
+  "everyday": "rescue action",
   "everydays": [
-   "action to help",
-   "action",
-   "action to help"
+   "rescue action",
+   "rescue action",
+   "rescue action"
   ],
   "hebrew": "התערבות",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "Early action to help saved his life.",
+    "Early rescue action saved his life.",
     "Early observation saved his life."
    ],
    [
-    "The crisis required government action.",
+    "The crisis required government rescue action.",
     "The crisis required government withdrawal."
    ],
    [
-    "Her action to help stopped the argument.",
+    "Her rescue action stopped the argument.",
     "Her observation stopped the argument."
    ]
   ]
@@ -313,11 +313,11 @@
    "The final dimension on the plan is the height."
   ],
   "plainMeaning": "a measurement of length, width or height",
-  "everyday": "measurement in one direction",
+  "everyday": "measure",
   "everydays": [
-   "measurement",
-   "length, width or height",
-   "measurement"
+   "measure",
+   "measure",
+   "measure"
   ],
   "hebrew": "ממד",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "Length is one measurement of the box.",
+    "Length is one measure of the box.",
     "Length is one temperature of the box."
    ],
    [
-    "Measure each length, width or height before ordering the shelf.",
+    "Measure each measure before ordering the shelf.",
     "Measure each weight before ordering the shelf."
    ],
    [
-    "The final measurement on the plan is the height.",
+    "The final measure on the plan is the height.",
     "The final temperature on the plan is the height."
    ]
   ]
@@ -381,11 +381,11 @@
    "The buses run with greater frequency now."
   ],
   "plainMeaning": "how often something happens within a period of time",
-  "everyday": "number of times something happens",
+  "everyday": "rate",
   "everydays": [
-   "number of occurrences",
-   "number of occurrences",
-   "regularity"
+   "rate",
+   "rate",
+   "rate"
   ],
   "hebrew": "תדירות",
   "decoys": [
@@ -394,15 +394,15 @@
   ],
   "pairs": [
    [
-    "The number of occurrences of storms has increased.",
+    "The rate of storms has increased.",
     "The duration of storms has increased."
    ],
    [
-    "We measured the number of occurrences of these events.",
+    "We measured the rate of these events.",
     "We measured the speed of these events."
    ],
    [
-    "The buses run with greater regularity now.",
+    "The buses run with greater rate now.",
     "The buses run with greater duration now."
    ]
   ]

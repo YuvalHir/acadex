@@ -41,11 +41,11 @@
    "Advertising can change public perception."
   ],
   "plainMeaning": "the way you notice or understand something",
-  "everyday": "way of seeing or understanding",
+  "everyday": "view",
   "everydays": [
    "view",
-   "understanding",
-   "understanding"
+   "view",
+   "view"
   ],
   "hebrew": "תפיסה",
   "decoys": [
@@ -58,11 +58,11 @@
     "Our memory of risk changes with age."
    ],
    [
-    "Her understanding of the problem was clear.",
+    "Her view of the problem was clear.",
     "Her mistake of the problem was clear."
    ],
    [
-    "Advertising can change public understanding.",
+    "Advertising can change public view.",
     "Advertising can change public memory."
    ]
   ]
@@ -75,11 +75,11 @@
    "Doctors treated the rare disorder."
   ],
   "plainMeaning": "an illness that stops part of the body or mind from working normally",
-  "everyday": "medical condition that disturbs normal function",
+  "everyday": "condition",
   "everydays": [
-   "medical problem",
-   "medical condition",
-   "medical condition"
+   "condition",
+   "condition",
+   "condition"
   ],
   "hebrew": "הפרעה",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "He suffers from a serious medical problem.",
+    "He suffers from a serious condition.",
     "He suffers from a serious habit."
    ],
    [
-    "The medical condition affects the nervous system.",
+    "The condition affects the nervous system.",
     "The habit affects the nervous system."
    ],
    [
-    "Doctors treated the rare medical condition.",
+    "Doctors treated the rare condition.",
     "Doctors treated the rare habit."
    ]
   ]
@@ -109,11 +109,11 @@
    "The demonstration made the idea easy to understand."
   ],
   "plainMeaning": "an act of showing clearly how something works or is done",
-  "everyday": "showing how something works",
+  "everyday": "display",
   "everydays": [
-   "clear showing",
-   "clear showing",
-   "clear showing"
+   "display",
+   "display",
+   "display"
   ],
   "hebrew": "הדגמה",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The teacher gave a clear showing of the experiment.",
+    "The teacher gave a display of the experiment.",
     "The teacher gave a rumor of the experiment."
    ],
    [
-    "We watched a clear showing of baking.",
+    "We watched a display of baking.",
     "We watched a lecture on baking."
    ],
    [
-    "The clear showing made the idea easy to understand.",
+    "The display made the idea easy to understand.",
     "The lecture made the idea easy to understand."
    ]
   ]
@@ -143,10 +143,10 @@
    "Scientists tested the unknown substance."
   ],
   "plainMeaning": "a particular type of matter with fixed qualities",
-  "everyday": "type of material",
+  "everyday": "material",
   "everydays": [
    "material",
-   "type of material",
+   "material",
    "material"
   ],
   "hebrew": "חומר",
@@ -160,7 +160,7 @@
     "The shape is poisonous."
    ],
    [
-    "Water is a common type of material.",
+    "Water is a common material.",
     "Water is a common color."
    ],
    [
@@ -177,7 +177,7 @@
    "Smoking does great harm to the lungs."
   ],
   "plainMeaning": "damage or injury caused to a person or thing",
-  "everyday": "damage or injury",
+  "everyday": "damage",
   "everydays": [
    "damage",
    "damage",
@@ -211,11 +211,11 @@
    "Constant exposure damages hearing."
   ],
   "plainMeaning": "the state of being in contact with something, often something harmful",
-  "everyday": "being in contact with something harmful or new",
+  "everyday": "contact",
   "everydays": [
    "contact",
-   "contact with languages",
-   "contact with loud noise"
+   "contact",
+   "contact"
   ],
   "hebrew": "חשיפה",
   "decoys": [
@@ -228,11 +228,11 @@
     "Long protection to the sun is dangerous."
    ],
    [
-    "Early contact with languages helps children learn.",
+    "Early contact helps children learn.",
     "Early absence helps children learn."
    ],
    [
-    "Constant contact with loud noise damages hearing.",
+    "Constant contact damages hearing.",
     "Constant protection damages hearing."
    ]
   ]
@@ -245,11 +245,11 @@
    "The formation of habits takes time."
   ],
   "plainMeaning": "the process by which something takes shape",
-  "everyday": "process of coming into being",
+  "everyday": "creation",
   "everydays": [
-   "forming",
-   "forming",
-   "forming"
+   "creation",
+   "creation",
+   "creation"
   ],
   "hebrew": "היווצרות",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "The forming of the canyon took millions of years.",
+    "The creation of the canyon took millions of years.",
     "The collapse of the canyon took millions of years."
    ],
    [
-    "Scientists study the forming of stars.",
+    "Scientists study the creation of stars.",
     "Scientists study the removal of stars."
    ],
    [
-    "The forming of habits takes time.",
+    "The creation of habits takes time.",
     "The collapse of habits takes time."
    ]
   ]
@@ -279,10 +279,10 @@
    "They celebrated the establishment of the town."
   ],
   "plainMeaning": "the act of starting or creating something that will last",
-  "everyday": "act of setting up",
+  "everyday": "founding",
   "everydays": [
-   "setting up",
-   "starting",
+   "founding",
+   "founding",
    "founding"
   ],
   "hebrew": "הקמה",
@@ -292,11 +292,11 @@
   ],
   "pairs": [
    [
-    "The setting up of the school was in 1950.",
+    "The founding of the school was in 1950.",
     "The closure of the school was in 1950."
    ],
    [
-    "The starting of the company took two years.",
+    "The founding of the company took two years.",
     "The delay of the company took two years."
    ],
    [
@@ -313,11 +313,11 @@
    "Her tendency is to worry too much."
   ],
   "plainMeaning": "a likely behavior or direction that happens often",
-  "everyday": "habit of tending to do something",
+  "everyday": "inclination",
   "everydays": [
-   "usual habit",
-   "usual habit",
-   "usual habit"
+   "inclination",
+   "inclination",
+   "inclination"
   ],
   "hebrew": "נטייה",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "His usual habit is to arrive late.",
+    "His inclination is to arrive late.",
     "His decision is to arrive late."
    ],
    [
-    "The usual habit is to forget names.",
+    "The inclination is to forget names.",
     "The exception is to forget names."
    ],
    [
-    "Her usual habit is to worry too much.",
+    "Her inclination is to worry too much.",
     "Her decision is to worry too much."
    ]
   ]

@@ -7,7 +7,7 @@
    "His depression lasted for months."
   ],
   "plainMeaning": "a medical condition of deep sadness and loss of energy",
-  "everyday": "long period of deep sadness",
+  "everyday": "deep sadness",
   "everydays": [
    "deep sadness",
    "deep sadness",
@@ -41,10 +41,10 @@
    "Money problems caused strain in their marriage."
   ],
   "plainMeaning": "a state of stress or pressure that is hard to bear",
-  "everyday": "pressure that causes stress or damage",
+  "everyday": "stress",
   "everydays": [
-   "heavy pressure",
-   "heavy pressure",
+   "stress",
+   "stress",
    "stress"
   ],
   "hebrew": "לחץ",
@@ -54,11 +54,11 @@
   ],
   "pairs": [
    [
-    "The long hours put a heavy pressure on her health.",
+    "The long hours put a stress on her health.",
     "The long hours put a relief on her health."
    ],
    [
-    "The bridge cracked under the heavy pressure.",
+    "The bridge cracked under the stress.",
     "The bridge cracked under the relief."
    ],
    [
@@ -75,11 +75,11 @@
    "Each statistic comes from a national survey."
   ],
   "plainMeaning": "a number that shows a fact about a large group",
-  "everyday": "number that describes a fact",
+  "everyday": "figure",
   "everydays": [
-   "number",
-   "number",
-   "number"
+   "figure",
+   "figure",
+   "figure"
   ],
   "hebrew": "נתון",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "That number surprised the experts.",
+    "That figure surprised the experts.",
     "That opinion surprised the experts."
    ],
    [
-    "The report gave one striking number.",
+    "The report gave one striking figure.",
     "The report gave one striking story."
    ],
    [
-    "Each number comes from a national survey.",
+    "Each figure comes from a national survey.",
     "Each opinion comes from a national survey."
    ]
   ]
@@ -109,11 +109,11 @@
    "The broadcast was about the election."
   ],
   "plainMeaning": "a program that is sent out on television or radio",
-  "everyday": "program sent out on TV or radio",
+  "everyday": "telecast",
   "everydays": [
-   "TV or radio program",
-   "TV program",
-   "radio program"
+   "telecast",
+   "telecast",
+   "telecast"
   ],
   "hebrew": "שידור",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The live TV or radio program began at noon.",
+    "The live telecast began at noon.",
     "The live letter began at noon."
    ],
    [
-    "Millions watched the TV program.",
+    "Millions watched the telecast.",
     "Millions watched the recording."
    ],
    [
-    "The radio program was about the election.",
+    "The telecast was about the election.",
     "The letter was about the election."
    ]
   ]
@@ -177,11 +177,11 @@
    "She went out with her school mate."
   ],
   "plainMeaning": "a close friend or a partner",
-  "everyday": "partner or friend",
+  "everyday": "buddy",
   "everydays": [
-   "partner",
-   "friend",
-   "close friend"
+   "buddy",
+   "buddy",
+   "buddy"
   ],
   "hebrew": "בן זוג",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "Birds often keep the same partner for life.",
+    "Birds often keep the same buddy for life.",
     "Birds often keep the same enemy for life."
    ],
    [
-    "He is my best friend.",
+    "He is my best buddy.",
     "He is my best enemy."
    ],
    [
-    "She went out with her school close friend.",
+    "She went out with her school buddy.",
     "She went out with her school stranger."
    ]
   ]
@@ -211,11 +211,11 @@
    "Her charm made her popular."
   ],
   "plainMeaning": "a quality that makes people like you",
-  "everyday": "pleasing quality that attracts people",
+  "everyday": "appeal",
   "everydays": [
-   "pleasing manner",
-   "attractive quality",
-   "pleasing manner"
+   "appeal",
+   "appeal",
+   "appeal"
   ],
   "hebrew": "קסם",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "He won them over with his pleasing manner.",
+    "He won them over with his appeal.",
     "He won them over with his rudeness."
    ],
    [
-    "The old town has great attractive quality.",
+    "The old town has great appeal.",
     "The old town has great weakness."
    ],
    [
-    "Her pleasing manner made her popular.",
+    "Her appeal made her popular.",
     "Her rudeness made her popular."
    ]
   ]
@@ -245,11 +245,11 @@
    "This compound is used in medicine."
   ],
   "plainMeaning": "a substance made of two or more elements joined together",
-  "everyday": "substance made of joined parts",
+  "everyday": "chemical mix",
   "everydays": [
-   "substance made of joined parts",
-   "joined substance",
-   "joined substance"
+   "chemical mix",
+   "chemical mix",
+   "chemical mix"
   ],
   "hebrew": "תרכובת",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "Water is a substance made of joined parts of hydrogen and oxygen.",
+    "Water is a chemical mix of hydrogen and oxygen.",
     "Water is a tool of hydrogen and oxygen."
    ],
    [
-    "The chemist tested the joined substance.",
+    "The chemist tested the chemical mix.",
     "The chemist tested the tool."
    ],
    [
-    "This joined substance is used in medicine.",
+    "This chemical mix is used in medicine.",
     "This tool is used in medicine."
    ]
   ]
@@ -279,11 +279,11 @@
    "She went through a painful divorce."
   ],
   "plainMeaning": "the legal end of a marriage",
-  "everyday": "legal end of a marriage",
+  "everyday": "split",
   "everydays": [
-   "legal end of their marriage",
-   "legal end of the marriage",
-   "end of her marriage"
+   "split",
+   "split",
+   "split"
   ],
   "hebrew": "גירושין",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "They filed for legal end of their marriage last year.",
+    "They filed for split last year.",
     "They filed for wedding last year."
    ],
    [
-    "The legal end of the marriage was difficult for the children.",
+    "The split was difficult for the children.",
     "The wedding was difficult for the children."
    ],
    [
-    "She went through a painful end of her marriage.",
+    "She went through a painful split.",
     "She went through a painful engagement."
    ]
   ]
@@ -313,11 +313,11 @@
    "The slave dreamed of freedom."
   ],
   "plainMeaning": "a person who is legally owned by another person and forced to work",
-  "everyday": "person owned by another",
+  "everyday": "bondsman",
   "everydays": [
-   "person owned by another",
-   "person owned by another",
-   "person owned by another"
+   "bondsman",
+   "bondsman",
+   "bondsman"
   ],
   "hebrew": "עבד",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "The person owned by another was forced to work without pay.",
+    "The bondsman was forced to work without pay.",
     "The master was forced to work without pay."
    ],
    [
-    "He was born a person owned by another.",
+    "He was born a bondsman.",
     "He was born a citizen."
    ],
    [
-    "The person owned by another dreamed of freedom.",
+    "The bondsman dreamed of freedom.",
     "The master dreamed of freedom."
    ]
   ]
@@ -347,11 +347,11 @@
    "They tried to reduce the deficit."
   ],
   "plainMeaning": "the amount by which money spent is greater than money received",
-  "everyday": "shortage of money",
+  "everyday": "shortfall",
   "everydays": [
-   "shortage of money",
-   "money shortage",
-   "money shortage"
+   "shortfall",
+   "shortfall",
+   "shortfall"
   ],
   "hebrew": "גירעון",
   "decoys": [
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "The country has a large budget shortage of money.",
+    "The country has a large budget shortfall.",
     "The country has a large budget surplus."
    ],
    [
-    "The money shortage grew this year.",
+    "The shortfall grew this year.",
     "The profit grew this year."
    ],
    [
-    "They tried to reduce the money shortage.",
+    "They tried to reduce the shortfall.",
     "They tried to reduce the surplus."
    ]
   ]
@@ -381,11 +381,11 @@
    "The study offers new insight into the brain."
   ],
   "plainMeaning": "a clear and deep understanding of something",
-  "everyday": "deep understanding",
+  "everyday": "understanding",
   "everydays": [
-   "deep understanding",
-   "deep understanding",
-   "deep understanding"
+   "understanding",
+   "understanding",
+   "understanding"
   ],
   "hebrew": "תובנה",
   "decoys": [
@@ -394,15 +394,15 @@
   ],
   "pairs": [
    [
-    "The book gives valuable deep understanding into history.",
+    "The book gives valuable understanding into history.",
     "The book gives valuable confusion into history."
    ],
    [
-    "Her deep understanding solved the problem.",
+    "Her understanding solved the problem.",
     "Her guess solved the problem."
    ],
    [
-    "The study offers new deep understanding into the brain.",
+    "The study offers new understanding into the brain.",
     "The study offers new confusion into the brain."
    ]
   ]

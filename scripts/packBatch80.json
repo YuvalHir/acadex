@@ -7,11 +7,11 @@
    "Their efforts received little recognition."
   ],
   "plainMeaning": "praise given to someone for their work or achievements",
-  "everyday": "public praise",
+  "everyday": "praise",
   "everydays": [
-   "public praise",
-   "public praise",
-   "public praise"
+   "praise",
+   "praise",
+   "praise"
   ],
   "hebrew": "הכרה",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "She deserves public praise for her work.",
+    "She deserves praise for her work.",
     "She deserves criticism for her work."
    ],
    [
-    "The award gave him public praise.",
+    "The award gave him praise.",
     "The award gave him payment."
    ],
    [
-    "Their efforts received little public praise.",
+    "Their efforts received little praise.",
     "Their efforts received little criticism."
    ]
   ]
@@ -109,11 +109,11 @@
    "Good preparation made the trip easier."
   ],
   "plainMeaning": "work you do before an event or task so you are ready for it",
-  "everyday": "work done to get ready",
+  "everyday": "readiness",
   "everydays": [
-   "work to get ready",
-   "work to get ready",
-   "work done to get ready"
+   "readiness",
+   "readiness",
+   "readiness"
   ],
   "hebrew": "הכנה",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The exam requires careful work to get ready.",
+    "The exam requires careful readiness.",
     "The exam requires careful celebration."
    ],
    [
-    "They spent hours on work to get ready.",
+    "They spent hours on readiness.",
     "They spent hours on celebration."
    ],
    [
-    "Good work done to get ready made the trip easier.",
+    "Good readiness made the trip easier.",
     "Good delay made the trip easier."
    ]
   ]
@@ -211,11 +211,11 @@
    "Music is a popular form of entertainment."
   ],
   "plainMeaning": "activities or performances that people enjoy for fun",
-  "everyday": "fun activities or performances",
+  "everyday": "amusement",
   "everydays": [
-   "fun activities and performances",
-   "fun activities",
-   "fun"
+   "amusement",
+   "amusement",
+   "amusement"
   ],
   "hebrew": "בידור",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "The hotel offers evening fun activities and performances.",
+    "The hotel offers evening amusement.",
     "The hotel offers evening work."
    ],
    [
-    "We spent little on fun activities.",
+    "We spent little on amusement.",
     "We spent little on education."
    ],
    [
-    "Music is a popular form of fun.",
+    "Music is a popular form of amusement.",
     "Music is a popular form of work."
    ]
   ]
@@ -245,11 +245,11 @@
    "This law creates the framework for reform."
   ],
   "plainMeaning": "a basic structure that supports a plan, system or set of ideas",
-  "everyday": "basic structure",
+  "everyday": "structure",
   "everydays": [
-   "basic structure",
-   "basic structure",
-   "basic structure"
+   "structure",
+   "structure",
+   "structure"
   ],
   "hebrew": "מסגרת",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "The report provides a basic structure for discussion.",
+    "The report provides a structure for discussion.",
     "The report provides a detail for discussion."
    ],
    [
-    "We need a clear basic structure for the project.",
+    "We need a clear structure for the project.",
     "We need a clear exception for the project."
    ],
    [
-    "This law creates the basic structure for reform.",
+    "This law creates the structure for reform.",
     "This law creates the exception for reform."
    ]
   ]
@@ -279,11 +279,11 @@
    "This phenomenon occurs every winter."
   ],
   "plainMeaning": "an event or fact that can be seen or studied",
-  "everyday": "event or fact that can be observed",
+  "everyday": "occurrence",
   "everydays": [
-   "event",
-   "event that can be observed",
-   "event"
+   "occurrence",
+   "occurrence",
+   "occurrence"
   ],
   "hebrew": "תופעה",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "Scientists studied this natural event.",
+    "Scientists studied this natural occurrence.",
     "Scientists studied this natural prediction."
    ],
    [
-    "The northern lights are a remarkable event that can be observed.",
+    "The northern lights are a remarkable occurrence.",
     "The northern lights are a remarkable theory."
    ],
    [
-    "This event occurs every winter.",
+    "This occurrence occurs every winter.",
     "This prediction occurs every winter."
    ]
   ]
@@ -347,11 +347,11 @@
    "Customer satisfaction is our priority."
   ],
   "plainMeaning": "a feeling of pleasure because something is as good as you wanted",
-  "everyday": "pleasure from getting what you wanted",
+  "everyday": "contentment",
   "everydays": [
-   "a feeling of pleasure",
-   "pleasure",
-   "happiness with our service"
+   "contentment",
+   "contentment",
+   "contentment"
   ],
   "hebrew": "סיפוק",
   "decoys": [
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "Finishing the work gave her a feeling of pleasure.",
+    "Finishing the work gave her contentment.",
     "Finishing the work gave her fear."
    ],
    [
-    "He smiled with pleasure.",
+    "He smiled with contentment.",
     "He smiled with disappointment."
    ],
    [
-    "Customer happiness with our service is our priority.",
+    "Customer contentment is our priority.",
     "Customer fear is our priority."
    ]
   ]

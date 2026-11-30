@@ -745,27 +745,27 @@
       "Their efforts received little recognition."
     ],
     "plainMeaning": "praise given to someone for their work or achievements",
-    "everyday": "public praise",
+    "everyday": "praise",
     "everydays": [
-      "public praise",
-      "public praise",
-      "public praise"
+      "praise",
+      "praise",
+      "praise"
     ],
     "trueMeaningPair": {
-      "correct": "She deserves public praise for her work.",
+      "correct": "She deserves praise for her work.",
       "flippedLogic": "She deserves criticism for her work."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She deserves public praise for her work.",
+        "correct": "She deserves praise for her work.",
         "flippedLogic": "She deserves criticism for her work."
       },
       {
-        "correct": "The award gave him public praise.",
+        "correct": "The award gave him praise.",
         "flippedLogic": "The award gave him payment."
       },
       {
-        "correct": "Their efforts received little public praise.",
+        "correct": "Their efforts received little praise.",
         "flippedLogic": "Their efforts received little criticism."
       }
     ],
@@ -1250,27 +1250,27 @@
       "Good preparation made the trip easier."
     ],
     "plainMeaning": "work you do before an event or task so you are ready for it",
-    "everyday": "work done to get ready",
+    "everyday": "readiness",
     "everydays": [
-      "work to get ready",
-      "work to get ready",
-      "work done to get ready"
+      "readiness",
+      "readiness",
+      "readiness"
     ],
     "trueMeaningPair": {
-      "correct": "The exam requires careful work to get ready.",
+      "correct": "The exam requires careful readiness.",
       "flippedLogic": "The exam requires careful celebration."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The exam requires careful work to get ready.",
+        "correct": "The exam requires careful readiness.",
         "flippedLogic": "The exam requires careful celebration."
       },
       {
-        "correct": "They spent hours on work to get ready.",
+        "correct": "They spent hours on readiness.",
         "flippedLogic": "They spent hours on celebration."
       },
       {
-        "correct": "Good work done to get ready made the trip easier.",
+        "correct": "Good readiness made the trip easier.",
         "flippedLogic": "Good delay made the trip easier."
       }
     ],
@@ -1484,27 +1484,27 @@
       "Music is a popular form of entertainment."
     ],
     "plainMeaning": "activities or performances that people enjoy for fun",
-    "everyday": "fun activities or performances",
+    "everyday": "amusement",
     "everydays": [
-      "fun activities and performances",
-      "fun activities",
-      "fun"
+      "amusement",
+      "amusement",
+      "amusement"
     ],
     "trueMeaningPair": {
-      "correct": "The hotel offers evening fun activities and performances.",
+      "correct": "The hotel offers evening amusement.",
       "flippedLogic": "The hotel offers evening work."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The hotel offers evening fun activities and performances.",
+        "correct": "The hotel offers evening amusement.",
         "flippedLogic": "The hotel offers evening work."
       },
       {
-        "correct": "We spent little on fun activities.",
+        "correct": "We spent little on amusement.",
         "flippedLogic": "We spent little on education."
       },
       {
-        "correct": "Music is a popular form of fun.",
+        "correct": "Music is a popular form of amusement.",
         "flippedLogic": "Music is a popular form of work."
       }
     ],
@@ -1837,27 +1837,27 @@
       "This law creates the framework for reform."
     ],
     "plainMeaning": "a basic structure that supports a plan, system or set of ideas",
-    "everyday": "basic structure",
+    "everyday": "structure",
     "everydays": [
-      "basic structure",
-      "basic structure",
-      "basic structure"
+      "structure",
+      "structure",
+      "structure"
     ],
     "trueMeaningPair": {
-      "correct": "The report provides a basic structure for discussion.",
+      "correct": "The report provides a structure for discussion.",
       "flippedLogic": "The report provides a detail for discussion."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The report provides a basic structure for discussion.",
+        "correct": "The report provides a structure for discussion.",
         "flippedLogic": "The report provides a detail for discussion."
       },
       {
-        "correct": "We need a clear basic structure for the project.",
+        "correct": "We need a clear structure for the project.",
         "flippedLogic": "We need a clear exception for the project."
       },
       {
-        "correct": "This law creates the basic structure for reform.",
+        "correct": "This law creates the structure for reform.",
         "flippedLogic": "This law creates the exception for reform."
       }
     ],
@@ -2593,27 +2593,27 @@
       "Read his profile before the interview."
     ],
     "plainMeaning": "a short description that gives the main facts about a person",
-    "everyday": "short description of a person",
+    "everyday": "sketch",
     "everydays": [
-      "short description of a person",
-      "short description of her",
-      "short description"
+      "sketch",
+      "sketch",
+      "sketch"
     ],
     "trueMeaningPair": {
-      "correct": "The magazine published a short description of a person of the actor.",
+      "correct": "The magazine published a sketch of the actor.",
       "flippedLogic": "The magazine published a review of the actor."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The magazine published a short description of a person of the actor.",
+        "correct": "The magazine published a sketch of the actor.",
         "flippedLogic": "The magazine published a review of the actor."
       },
       {
-        "correct": "Her online short description of her lists her skills.",
+        "correct": "Her online sketch lists her skills.",
         "flippedLogic": "Her online advertisement lists her skills."
       },
       {
-        "correct": "Read his short description before the interview.",
+        "correct": "Read his sketch before the interview.",
         "flippedLogic": "Read his review before the interview."
       }
     ],
@@ -2934,27 +2934,27 @@
       "We watched the coverage on television."
     ],
     "plainMeaning": "reporting about an event in newspapers, on television or online",
-    "everyday": "news reporting",
+    "everyday": "reporting",
     "everydays": [
-      "news reporting",
-      "news reporting",
-      "news reporting"
+      "reporting",
+      "reporting",
+      "reporting"
     ],
     "trueMeaningPair": {
-      "correct": "The election received live news reporting.",
+      "correct": "The election received live reporting.",
       "flippedLogic": "The election received live entertainment."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The election received live news reporting.",
+        "correct": "The election received live reporting.",
         "flippedLogic": "The election received live entertainment."
       },
       {
-        "correct": "Their news reporting of the storm lasted all night.",
+        "correct": "Their reporting of the storm lasted all night.",
         "flippedLogic": "Their advertising of the storm lasted all night."
       },
       {
-        "correct": "We watched the news reporting on television.",
+        "correct": "We watched the reporting on television.",
         "flippedLogic": "We watched the advertising on television."
       }
     ],
@@ -2973,27 +2973,27 @@
       "She tried to ease the tension."
     ],
     "plainMeaning": "a feeling of worry or stress that makes it hard to relax",
-    "everyday": "feeling of worry or stress",
+    "everyday": "unease",
     "everydays": [
-      "feeling of worry or stress",
-      "a feeling of worry or stress",
-      "feeling of worry or stress"
+      "unease",
+      "unease",
+      "unease"
     ],
     "trueMeaningPair": {
-      "correct": "You could feel the feeling of worry or stress in the room.",
+      "correct": "You could feel the unease in the room.",
       "flippedLogic": "You could feel the excitement in the room."
     },
     "trueMeaningPairs": [
       {
-        "correct": "You could feel the feeling of worry or stress in the room.",
+        "correct": "You could feel the unease in the room.",
         "flippedLogic": "You could feel the excitement in the room."
       },
       {
-        "correct": "The argument created a feeling of worry or stress between them.",
+        "correct": "The argument created unease between them.",
         "flippedLogic": "The argument created relief between them."
       },
       {
-        "correct": "She tried to ease the feeling of worry or stress.",
+        "correct": "She tried to ease the unease.",
         "flippedLogic": "She tried to ease the excitement."
       }
     ],
@@ -3397,27 +3397,27 @@
       "Their welfare is our main concern."
     ],
     "plainMeaning": "the health, happiness and good living conditions of people or animals",
-    "everyday": "health and happiness",
+    "everyday": "wellbeing",
     "everydays": [
-      "health and happiness",
-      "health and happiness",
-      "health and happiness"
+      "wellbeing",
+      "wellbeing",
+      "wellbeing"
     ],
     "trueMeaningPair": {
-      "correct": "The charity protects the health and happiness of children.",
+      "correct": "The charity protects the wellbeing of children.",
       "flippedLogic": "The charity protects the popularity of children."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The charity protects the health and happiness of children.",
+        "correct": "The charity protects the wellbeing of children.",
         "flippedLogic": "The charity protects the popularity of children."
       },
       {
-        "correct": "Animal health and happiness matters to her.",
+        "correct": "Animal wellbeing matters to her.",
         "flippedLogic": "Animal appearance matters to her."
       },
       {
-        "correct": "Their health and happiness is our main concern.",
+        "correct": "Their wellbeing is our main concern.",
         "flippedLogic": "Their popularity is our main concern."
       }
     ],
@@ -3745,27 +3745,27 @@
       "This phenomenon occurs every winter."
     ],
     "plainMeaning": "an event or fact that can be seen or studied",
-    "everyday": "event or fact that can be observed",
+    "everyday": "occurrence",
     "everydays": [
-      "event",
-      "event that can be observed",
-      "event"
+      "occurrence",
+      "occurrence",
+      "occurrence"
     ],
     "trueMeaningPair": {
-      "correct": "Scientists studied this natural event.",
+      "correct": "Scientists studied this natural occurrence.",
       "flippedLogic": "Scientists studied this natural prediction."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Scientists studied this natural event.",
+        "correct": "Scientists studied this natural occurrence.",
         "flippedLogic": "Scientists studied this natural prediction."
       },
       {
-        "correct": "The northern lights are a remarkable event that can be observed.",
+        "correct": "The northern lights are a remarkable occurrence.",
         "flippedLogic": "The northern lights are a remarkable theory."
       },
       {
-        "correct": "This event occurs every winter.",
+        "correct": "This occurrence occurs every winter.",
         "flippedLogic": "This prediction occurs every winter."
       }
     ],
@@ -4845,7 +4845,7 @@
       "His depression lasted for months."
     ],
     "plainMeaning": "a medical condition of deep sadness and loss of energy",
-    "everyday": "long period of deep sadness",
+    "everyday": "deep sadness",
     "everydays": [
       "deep sadness",
       "deep sadness",
@@ -5013,27 +5013,27 @@
       "Customer satisfaction is our priority."
     ],
     "plainMeaning": "a feeling of pleasure because something is as good as you wanted",
-    "everyday": "pleasure from getting what you wanted",
+    "everyday": "contentment",
     "everydays": [
-      "a feeling of pleasure",
-      "pleasure",
-      "happiness with our service"
+      "contentment",
+      "contentment",
+      "contentment"
     ],
     "trueMeaningPair": {
-      "correct": "Finishing the work gave her a feeling of pleasure.",
+      "correct": "Finishing the work gave her contentment.",
       "flippedLogic": "Finishing the work gave her fear."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Finishing the work gave her a feeling of pleasure.",
+        "correct": "Finishing the work gave her contentment.",
         "flippedLogic": "Finishing the work gave her fear."
       },
       {
-        "correct": "He smiled with pleasure.",
+        "correct": "He smiled with contentment.",
         "flippedLogic": "He smiled with disappointment."
       },
       {
-        "correct": "Customer happiness with our service is our priority.",
+        "correct": "Customer contentment is our priority.",
         "flippedLogic": "Customer fear is our priority."
       }
     ],
@@ -5315,11 +5315,11 @@
       "Advertising can change public perception."
     ],
     "plainMeaning": "the way you notice or understand something",
-    "everyday": "way of seeing or understanding",
+    "everyday": "view",
     "everydays": [
       "view",
-      "understanding",
-      "understanding"
+      "view",
+      "view"
     ],
     "trueMeaningPair": {
       "correct": "Our view of risk changes with age.",
@@ -5331,11 +5331,11 @@
         "flippedLogic": "Our memory of risk changes with age."
       },
       {
-        "correct": "Her understanding of the problem was clear.",
+        "correct": "Her view of the problem was clear.",
         "flippedLogic": "Her mistake of the problem was clear."
       },
       {
-        "correct": "Advertising can change public understanding.",
+        "correct": "Advertising can change public view.",
         "flippedLogic": "Advertising can change public memory."
       }
     ],
@@ -5432,27 +5432,27 @@
       "They updated the database yesterday."
     ],
     "plainMeaning": "an organized collection of information stored on a computer",
-    "everyday": "organized collection of information",
+    "everyday": "data store",
     "everydays": [
-      "organized collection of information",
-      "organized collection of information",
-      "organized collection of information"
+      "data store",
+      "data store",
+      "data store"
     ],
     "trueMeaningPair": {
-      "correct": "The organized collection of information contains customer names.",
+      "correct": "The data store contains customer names.",
       "flippedLogic": "The website contains customer names."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The organized collection of information contains customer names.",
+        "correct": "The data store contains customer names.",
         "flippedLogic": "The website contains customer names."
       },
       {
-        "correct": "We searched the organized collection of information for her address.",
+        "correct": "We searched the data store for her address.",
         "flippedLogic": "We searched the program for her address."
       },
       {
-        "correct": "They updated the organized collection of information yesterday.",
+        "correct": "They updated the data store yesterday.",
         "flippedLogic": "They updated the website yesterday."
       }
     ],
@@ -5712,27 +5712,27 @@
       "The expansion of the city continued."
     ],
     "plainMeaning": "an increase in the size or amount of something",
-    "everyday": "growth in size",
+    "everyday": "growth",
     "everydays": [
-      "growth in size",
-      "growth in size",
-      "growth in size"
+      "growth",
+      "growth",
+      "growth"
     ],
     "trueMeaningPair": {
-      "correct": "The company plans further growth in size.",
+      "correct": "The company plans further growth.",
       "flippedLogic": "The company plans further decline."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The company plans further growth in size.",
+        "correct": "The company plans further growth.",
         "flippedLogic": "The company plans further decline."
       },
       {
-        "correct": "Rapid growth in size brought new problems.",
+        "correct": "Rapid growth brought new problems.",
         "flippedLogic": "Rapid replacement brought new problems."
       },
       {
-        "correct": "The growth in size of the city continued.",
+        "correct": "The growth of the city continued.",
         "flippedLogic": "The decline of the city continued."
       }
     ],
@@ -5953,19 +5953,19 @@
       "The ratio remained the same."
     ],
     "plainMeaning": "the relationship between two amounts, showing how much of one there is compared with the other",
-    "everyday": "relative amount",
+    "everyday": "proportion",
     "everydays": [
-      "relative number",
       "proportion",
-      "relative amount"
+      "proportion",
+      "proportion"
     ],
     "trueMeaningPair": {
-      "correct": "The relative number of teachers to students is one to twenty.",
+      "correct": "The proportion of teachers to students is one to twenty.",
       "flippedLogic": "The sum of teachers to students is one to twenty."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The relative number of teachers to students is one to twenty.",
+        "correct": "The proportion of teachers to students is one to twenty.",
         "flippedLogic": "The sum of teachers to students is one to twenty."
       },
       {
@@ -5973,7 +5973,7 @@
         "flippedLogic": "Mix flour and water in a sum of two to one."
       },
       {
-        "correct": "The relative amount remained the same.",
+        "correct": "The proportion remained the same.",
         "flippedLogic": "The average remained the same."
       }
     ],
@@ -6104,19 +6104,19 @@
       "The river is suffering from pollution."
     ],
     "plainMeaning": "harmful substances or waste in the air, water or land",
-    "everyday": "harmful waste in the environment",
+    "everyday": "contamination",
     "everydays": [
-      "harm to the environment from waste",
       "contamination",
-      "harmful waste"
+      "contamination",
+      "contamination"
     ],
     "trueMeaningPair": {
-      "correct": "The factory caused serious harm to the environment from waste.",
+      "correct": "The factory caused serious contamination.",
       "flippedLogic": "The factory caused serious wildlife."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The factory caused serious harm to the environment from waste.",
+        "correct": "The factory caused serious contamination.",
         "flippedLogic": "The factory caused serious wildlife."
       },
       {
@@ -6124,7 +6124,7 @@
         "flippedLogic": "Air sunlight affects our health."
       },
       {
-        "correct": "The river is suffering from harmful waste.",
+        "correct": "The river is suffering from contamination.",
         "flippedLogic": "The river is suffering from sunlight."
       }
     ],
@@ -6143,27 +6143,27 @@
       "Doctors treated the rare disorder."
     ],
     "plainMeaning": "an illness that stops part of the body or mind from working normally",
-    "everyday": "medical condition that disturbs normal function",
+    "everyday": "condition",
     "everydays": [
-      "medical problem",
-      "medical condition",
-      "medical condition"
+      "condition",
+      "condition",
+      "condition"
     ],
     "trueMeaningPair": {
-      "correct": "He suffers from a serious medical problem.",
+      "correct": "He suffers from a serious condition.",
       "flippedLogic": "He suffers from a serious habit."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He suffers from a serious medical problem.",
+        "correct": "He suffers from a serious condition.",
         "flippedLogic": "He suffers from a serious habit."
       },
       {
-        "correct": "The medical condition affects the nervous system.",
+        "correct": "The condition affects the nervous system.",
         "flippedLogic": "The habit affects the nervous system."
       },
       {
-        "correct": "Doctors treated the rare medical condition.",
+        "correct": "Doctors treated the rare condition.",
         "flippedLogic": "Doctors treated the rare habit."
       }
     ],
@@ -6299,27 +6299,27 @@
       "The demonstration made the idea easy to understand."
     ],
     "plainMeaning": "an act of showing clearly how something works or is done",
-    "everyday": "showing how something works",
+    "everyday": "display",
     "everydays": [
-      "clear showing",
-      "clear showing",
-      "clear showing"
+      "display",
+      "display",
+      "display"
     ],
     "trueMeaningPair": {
-      "correct": "The teacher gave a clear showing of the experiment.",
+      "correct": "The teacher gave a display of the experiment.",
       "flippedLogic": "The teacher gave a rumor of the experiment."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The teacher gave a clear showing of the experiment.",
+        "correct": "The teacher gave a display of the experiment.",
         "flippedLogic": "The teacher gave a rumor of the experiment."
       },
       {
-        "correct": "We watched a clear showing of baking.",
+        "correct": "We watched a display of baking.",
         "flippedLogic": "We watched a lecture on baking."
       },
       {
-        "correct": "The clear showing made the idea easy to understand.",
+        "correct": "The display made the idea easy to understand.",
         "flippedLogic": "The lecture made the idea easy to understand."
       }
     ],
@@ -6338,27 +6338,27 @@
       "We asked the analyst to explain the results."
     ],
     "plainMeaning": "a person whose job is to study information and explain what it means",
-    "everyday": "person who studies information carefully",
+    "everyday": "examiner",
     "everydays": [
-      "person who studies information carefully",
-      "data expert",
-      "person who studies information carefully"
+      "examiner",
+      "examiner",
+      "examiner"
     ],
     "trueMeaningPair": {
-      "correct": "The person who studies information carefully studied the sales figures.",
+      "correct": "The examiner studied the sales figures.",
       "flippedLogic": "The manager studied the sales figures."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The person who studies information carefully studied the sales figures.",
+        "correct": "The examiner studied the sales figures.",
         "flippedLogic": "The manager studied the sales figures."
       },
       {
-        "correct": "She works as a financial data expert.",
+        "correct": "She works as a financial examiner.",
         "flippedLogic": "She works as a financial reporter."
       },
       {
-        "correct": "We asked the person who studies information carefully to explain the results.",
+        "correct": "We asked the examiner to explain the results.",
         "flippedLogic": "We asked the reporter to explain the results."
       }
     ],
@@ -6572,27 +6572,27 @@
       "They removed the restriction last week."
     ],
     "plainMeaning": "a rule that limits what someone can do",
-    "everyday": "rule that limits what you can do",
+    "everyday": "limit",
     "everydays": [
-      "rule that limits what you can do",
-      "rule that limits what you can do",
-      "rule that limits what you can do"
+      "limit",
+      "limit",
+      "limit"
     ],
     "trueMeaningPair": {
-      "correct": "There is a rule that limits what you can do on parking here.",
+      "correct": "There is a limit on parking here.",
       "flippedLogic": "There is a reward on parking here."
     },
     "trueMeaningPairs": [
       {
-        "correct": "There is a rule that limits what you can do on parking here.",
+        "correct": "There is a limit on parking here.",
         "flippedLogic": "There is a reward on parking here."
       },
       {
-        "correct": "The new rule that limits what you can do affects all drivers.",
+        "correct": "The new limit affects all drivers.",
         "flippedLogic": "The new suggestion affects all drivers."
       },
       {
-        "correct": "They removed the rule that limits what you can do last week.",
+        "correct": "They removed the limit last week.",
         "flippedLogic": "They removed the reward last week."
       }
     ],
@@ -6611,27 +6611,27 @@
       "They checked the foundation for cracks."
     ],
     "plainMeaning": "a strong base on which something is built or developed",
-    "everyday": "solid base",
+    "everyday": "base",
     "everydays": [
-      "solid base",
-      "solid base",
-      "solid base"
+      "base",
+      "base",
+      "base"
     ],
     "trueMeaningPair": {
-      "correct": "The house needs a strong solid base.",
+      "correct": "The house needs a strong base.",
       "flippedLogic": "The house needs a strong roof."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The house needs a strong solid base.",
+        "correct": "The house needs a strong base.",
         "flippedLogic": "The house needs a strong roof."
       },
       {
-        "correct": "Trust is the solid base of their friendship.",
+        "correct": "Trust is the base of their friendship.",
         "flippedLogic": "Trust is the decoration of their friendship."
       },
       {
-        "correct": "They checked the solid base for cracks.",
+        "correct": "They checked the base for cracks.",
         "flippedLogic": "They checked the roof for cracks."
       }
     ],
@@ -6689,23 +6689,23 @@
       "Money problems caused strain in their marriage."
     ],
     "plainMeaning": "a state of stress or pressure that is hard to bear",
-    "everyday": "pressure that causes stress or damage",
+    "everyday": "stress",
     "everydays": [
-      "heavy pressure",
-      "heavy pressure",
+      "stress",
+      "stress",
       "stress"
     ],
     "trueMeaningPair": {
-      "correct": "The long hours put a heavy pressure on her health.",
+      "correct": "The long hours put a stress on her health.",
       "flippedLogic": "The long hours put a relief on her health."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The long hours put a heavy pressure on her health.",
+        "correct": "The long hours put a stress on her health.",
         "flippedLogic": "The long hours put a relief on her health."
       },
       {
-        "correct": "The bridge cracked under the heavy pressure.",
+        "correct": "The bridge cracked under the stress.",
         "flippedLogic": "The bridge cracked under the relief."
       },
       {
@@ -6728,27 +6728,27 @@
       "We need more innovation in medicine."
     ],
     "plainMeaning": "a new idea, product or way of doing something",
-    "everyday": "new idea or way of doing something",
+    "everyday": "new idea",
     "everydays": [
-      "new idea or way of doing something",
-      "new ideas and ways of doing things",
-      "new ideas and ways of doing things"
+      "new idea",
+      "new idea",
+      "new idea"
     ],
     "trueMeaningPair": {
-      "correct": "This new idea or way of doing something saves time.",
+      "correct": "This new idea saves time.",
       "flippedLogic": "This tradition saves time."
     },
     "trueMeaningPairs": [
       {
-        "correct": "This new idea or way of doing something saves time.",
+        "correct": "This new idea saves time.",
         "flippedLogic": "This tradition saves time."
       },
       {
-        "correct": "The award celebrates new ideas and ways of doing things.",
+        "correct": "The award celebrates new idea.",
         "flippedLogic": "The award celebrates imitation."
       },
       {
-        "correct": "We need more new ideas and ways of doing things in medicine.",
+        "correct": "We need more new idea in medicine.",
         "flippedLogic": "We need more imitation in medicine."
       }
     ],
@@ -6962,27 +6962,27 @@
       "Their home needs an extension."
     ],
     "plainMeaning": "an extra part that is added to a building",
-    "everyday": "extra part added to a building",
+    "everyday": "add-on",
     "everydays": [
-      "extra part of the building",
-      "extra part added to the building",
-      "extra part added to the building"
+      "add-on",
+      "add-on",
+      "add-on"
     ],
     "trueMeaningPair": {
-      "correct": "They built an extra part of the building behind the house.",
+      "correct": "They built an add-on behind the house.",
       "flippedLogic": "They built a fence behind the house."
     },
     "trueMeaningPairs": [
       {
-        "correct": "They built an extra part of the building behind the house.",
+        "correct": "They built an add-on behind the house.",
         "flippedLogic": "They built a fence behind the house."
       },
       {
-        "correct": "The extra part added to the building contains a new kitchen.",
+        "correct": "The add-on contains a new kitchen.",
         "flippedLogic": "The garden contains a new kitchen."
       },
       {
-        "correct": "Their home needs an extra part added to the building.",
+        "correct": "Their home needs an add-on.",
         "flippedLogic": "Their home needs a garden."
       }
     ],
@@ -7308,27 +7308,27 @@
       "The country is going through a transition."
     ],
     "plainMeaning": "a change from one state, situation or activity to another",
-    "everyday": "change from one state to another",
+    "everyday": "shift",
     "everydays": [
-      "change",
-      "change",
-      "change from one state to another"
+      "shift",
+      "shift",
+      "shift"
     ],
     "trueMeaningPair": {
-      "correct": "The change from school to work was hard.",
+      "correct": "The shift from school to work was hard.",
       "flippedLogic": "The delay from school to work was hard."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The change from school to work was hard.",
+        "correct": "The shift from school to work was hard.",
         "flippedLogic": "The delay from school to work was hard."
       },
       {
-        "correct": "We want a smooth change to the new system.",
+        "correct": "We want a smooth shift to the new system.",
         "flippedLogic": "We want a smooth repetition to the new system."
       },
       {
-        "correct": "The country is going through a change from one state to another.",
+        "correct": "The country is going through a shift.",
         "flippedLogic": "The country is going through a repetition."
       }
     ],
@@ -8567,10 +8567,10 @@
       "Scientists tested the unknown substance."
     ],
     "plainMeaning": "a particular type of matter with fixed qualities",
-    "everyday": "type of material",
+    "everyday": "material",
     "everydays": [
       "material",
-      "type of material",
+      "material",
       "material"
     ],
     "trueMeaningPair": {
@@ -8583,7 +8583,7 @@
         "flippedLogic": "The shape is poisonous."
       },
       {
-        "correct": "Water is a common type of material.",
+        "correct": "Water is a common material.",
         "flippedLogic": "Water is a common color."
       },
       {
@@ -8674,27 +8674,27 @@
       "She values her independence."
     ],
     "plainMeaning": "freedom from being controlled by another person or country",
-    "everyday": "freedom to act without being controlled",
+    "everyday": "autonomy",
     "everydays": [
-      "freedom from outside control",
-      "freedom to make their own choices",
-      "freedom to make her own choices"
+      "autonomy",
+      "autonomy",
+      "autonomy"
     ],
     "trueMeaningPair": {
-      "correct": "The country gained freedom from outside control.",
+      "correct": "The country gained autonomy.",
       "flippedLogic": "The country gained wealth."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The country gained freedom from outside control.",
+        "correct": "The country gained autonomy.",
         "flippedLogic": "The country gained wealth."
       },
       {
-        "correct": "Young people often want more freedom to make their own choices.",
+        "correct": "Young people often want more autonomy.",
         "flippedLogic": "Young people often want more wealth."
       },
       {
-        "correct": "She values her freedom to make her own choices.",
+        "correct": "She values her autonomy.",
         "flippedLogic": "She values her power."
       }
     ],
@@ -8791,7 +8791,7 @@
       "Smoking does great harm to the lungs."
     ],
     "plainMeaning": "damage or injury caused to a person or thing",
-    "everyday": "damage or injury",
+    "everyday": "damage",
     "everydays": [
       "damage",
       "damage",
@@ -8999,27 +8999,27 @@
       "Her intervention stopped the argument."
     ],
     "plainMeaning": "action taken to influence or improve a situation",
-    "everyday": "action taken to change a situation",
+    "everyday": "rescue action",
     "everydays": [
-      "action to help",
-      "action",
-      "action to help"
+      "rescue action",
+      "rescue action",
+      "rescue action"
     ],
     "trueMeaningPair": {
-      "correct": "Early action to help saved his life.",
+      "correct": "Early rescue action saved his life.",
       "flippedLogic": "Early observation saved his life."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Early action to help saved his life.",
+        "correct": "Early rescue action saved his life.",
         "flippedLogic": "Early observation saved his life."
       },
       {
-        "correct": "The crisis required government action.",
+        "correct": "The crisis required government rescue action.",
         "flippedLogic": "The crisis required government withdrawal."
       },
       {
-        "correct": "Her action to help stopped the argument.",
+        "correct": "Her rescue action stopped the argument.",
         "flippedLogic": "Her observation stopped the argument."
       }
     ],
@@ -9274,27 +9274,27 @@
       "The final dimension on the plan is the height."
     ],
     "plainMeaning": "a measurement of length, width or height",
-    "everyday": "measurement in one direction",
+    "everyday": "measure",
     "everydays": [
-      "measurement",
-      "length, width or height",
-      "measurement"
+      "measure",
+      "measure",
+      "measure"
     ],
     "trueMeaningPair": {
-      "correct": "Length is one measurement of the box.",
+      "correct": "Length is one measure of the box.",
       "flippedLogic": "Length is one temperature of the box."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Length is one measurement of the box.",
+        "correct": "Length is one measure of the box.",
         "flippedLogic": "Length is one temperature of the box."
       },
       {
-        "correct": "Measure each length, width or height before ordering the shelf.",
+        "correct": "Measure each measure before ordering the shelf.",
         "flippedLogic": "Measure each weight before ordering the shelf."
       },
       {
-        "correct": "The final measurement on the plan is the height.",
+        "correct": "The final measure on the plan is the height.",
         "flippedLogic": "The final temperature on the plan is the height."
       }
     ],
@@ -9425,27 +9425,27 @@
       "Her efficiency impressed the manager."
     ],
     "plainMeaning": "the ability to do something well without wasting time, money or energy",
-    "everyday": "ability to work well without wasting time or energy",
+    "everyday": "productivity",
     "everydays": [
-      "working ability",
-      "performance",
-      "ability to work well without wasting time"
+      "productivity",
+      "productivity",
+      "productivity"
     ],
     "trueMeaningPair": {
-      "correct": "The new machine improves working ability.",
+      "correct": "The new machine improves productivity.",
       "flippedLogic": "The new machine improves size."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The new machine improves working ability.",
+        "correct": "The new machine improves productivity.",
         "flippedLogic": "The new machine improves size."
       },
       {
-        "correct": "We measured the performance of the engine.",
+        "correct": "We measured the productivity of the engine.",
         "flippedLogic": "We measured the size of the engine."
       },
       {
-        "correct": "Her ability to work well without wasting time impressed the manager.",
+        "correct": "Her productivity impressed the manager.",
         "flippedLogic": "Her speed impressed the manager."
       }
     ],
@@ -9503,27 +9503,27 @@
       "Each statistic comes from a national survey."
     ],
     "plainMeaning": "a number that shows a fact about a large group",
-    "everyday": "number that describes a fact",
+    "everyday": "figure",
     "everydays": [
-      "number",
-      "number",
-      "number"
+      "figure",
+      "figure",
+      "figure"
     ],
     "trueMeaningPair": {
-      "correct": "That number surprised the experts.",
+      "correct": "That figure surprised the experts.",
       "flippedLogic": "That opinion surprised the experts."
     },
     "trueMeaningPairs": [
       {
-        "correct": "That number surprised the experts.",
+        "correct": "That figure surprised the experts.",
         "flippedLogic": "That opinion surprised the experts."
       },
       {
-        "correct": "The report gave one striking number.",
+        "correct": "The report gave one striking figure.",
         "flippedLogic": "The report gave one striking story."
       },
       {
-        "correct": "Each number comes from a national survey.",
+        "correct": "Each figure comes from a national survey.",
         "flippedLogic": "Each opinion comes from a national survey."
       }
     ],
@@ -9659,27 +9659,27 @@
       "The broadcast was about the election."
     ],
     "plainMeaning": "a program that is sent out on television or radio",
-    "everyday": "program sent out on TV or radio",
+    "everyday": "telecast",
     "everydays": [
-      "TV or radio program",
-      "TV program",
-      "radio program"
+      "telecast",
+      "telecast",
+      "telecast"
     ],
     "trueMeaningPair": {
-      "correct": "The live TV or radio program began at noon.",
+      "correct": "The live telecast began at noon.",
       "flippedLogic": "The live letter began at noon."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The live TV or radio program began at noon.",
+        "correct": "The live telecast began at noon.",
         "flippedLogic": "The live letter began at noon."
       },
       {
-        "correct": "Millions watched the TV program.",
+        "correct": "Millions watched the telecast.",
         "flippedLogic": "Millions watched the recording."
       },
       {
-        "correct": "The radio program was about the election.",
+        "correct": "The telecast was about the election.",
         "flippedLogic": "The letter was about the election."
       }
     ],
@@ -9698,27 +9698,27 @@
       "The fee includes membership for one year."
     ],
     "plainMeaning": "the status of belonging to a club or organization",
-    "everyday": "status of being a member",
+    "everyday": "enrollment",
     "everydays": [
-      "the right to be a member",
-      "right to be a member",
-      "the right to be a member"
+      "enrollment",
+      "enrollment",
+      "enrollment"
     ],
     "trueMeaningPair": {
-      "correct": "She applied for the right to be a member in the club.",
+      "correct": "She applied for enrollment in the club.",
       "flippedLogic": "She applied for leadership in the club."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She applied for the right to be a member in the club.",
+        "correct": "She applied for enrollment in the club.",
         "flippedLogic": "She applied for leadership in the club."
       },
       {
-        "correct": "His right to be a member expires in June.",
+        "correct": "His enrollment expires in June.",
         "flippedLogic": "His ownership expires in June."
       },
       {
-        "correct": "The fee includes the right to be a member for one year.",
+        "correct": "The fee includes enrollment for one year.",
         "flippedLogic": "The fee includes leadership for one year."
       }
     ],
@@ -10687,27 +10687,27 @@
       "She went out with her school mate."
     ],
     "plainMeaning": "a close friend or a partner",
-    "everyday": "partner or friend",
+    "everyday": "buddy",
     "everydays": [
-      "partner",
-      "friend",
-      "close friend"
+      "buddy",
+      "buddy",
+      "buddy"
     ],
     "trueMeaningPair": {
-      "correct": "Birds often keep the same partner for life.",
+      "correct": "Birds often keep the same buddy for life.",
       "flippedLogic": "Birds often keep the same enemy for life."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Birds often keep the same partner for life.",
+        "correct": "Birds often keep the same buddy for life.",
         "flippedLogic": "Birds often keep the same enemy for life."
       },
       {
-        "correct": "He is my best friend.",
+        "correct": "He is my best buddy.",
         "flippedLogic": "He is my best enemy."
       },
       {
-        "correct": "She went out with her school close friend.",
+        "correct": "She went out with her school buddy.",
         "flippedLogic": "She went out with her school stranger."
       }
     ],
@@ -10882,11 +10882,11 @@
       "Their resistance delayed the project."
     ],
     "plainMeaning": "refusal to accept or support a change or idea",
-    "everyday": "refusal to accept something",
+    "everyday": "opposition",
     "everydays": [
       "opposition",
       "opposition",
-      "refusal to accept the plan"
+      "opposition"
     ],
     "trueMeaningPair": {
       "correct": "The plan met strong opposition.",
@@ -10902,7 +10902,7 @@
         "flippedLogic": "There was little interest to the change."
       },
       {
-        "correct": "Their refusal to accept the plan delayed the project.",
+        "correct": "Their opposition delayed the project.",
         "flippedLogic": "Their support delayed the project."
       }
     ],
@@ -10960,27 +10960,27 @@
       "The buses run with greater frequency now."
     ],
     "plainMeaning": "how often something happens within a period of time",
-    "everyday": "number of times something happens",
+    "everyday": "rate",
     "everydays": [
-      "number of occurrences",
-      "number of occurrences",
-      "regularity"
+      "rate",
+      "rate",
+      "rate"
     ],
     "trueMeaningPair": {
-      "correct": "The number of occurrences of storms has increased.",
+      "correct": "The rate of storms has increased.",
       "flippedLogic": "The duration of storms has increased."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The number of occurrences of storms has increased.",
+        "correct": "The rate of storms has increased.",
         "flippedLogic": "The duration of storms has increased."
       },
       {
-        "correct": "We measured the number of occurrences of these events.",
+        "correct": "We measured the rate of these events.",
         "flippedLogic": "We measured the speed of these events."
       },
       {
-        "correct": "The buses run with greater regularity now.",
+        "correct": "The buses run with greater rate now.",
         "flippedLogic": "The buses run with greater duration now."
       }
     ],
@@ -11223,27 +11223,27 @@
       "She nodded in approval."
     ],
     "plainMeaning": "agreement that something is acceptable or may go ahead",
-    "everyday": "agreement that something is acceptable",
+    "everyday": "consent",
     "everydays": [
-      "agreement",
-      "permission to go ahead",
-      "agreement"
+      "consent",
+      "consent",
+      "consent"
     ],
     "trueMeaningPair": {
-      "correct": "We need your agreement before we begin.",
+      "correct": "We need your consent before we begin.",
       "flippedLogic": "We need your rejection before we begin."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We need your agreement before we begin.",
+        "correct": "We need your consent before we begin.",
         "flippedLogic": "We need your rejection before we begin."
       },
       {
-        "correct": "The plan received official permission to go ahead.",
+        "correct": "The plan received official consent.",
         "flippedLogic": "The plan received official criticism."
       },
       {
-        "correct": "She nodded in agreement.",
+        "correct": "She nodded in consent.",
         "flippedLogic": "She nodded in rejection."
       }
     ],
@@ -11391,11 +11391,11 @@
       "Constant exposure damages hearing."
     ],
     "plainMeaning": "the state of being in contact with something, often something harmful",
-    "everyday": "being in contact with something harmful or new",
+    "everyday": "contact",
     "everydays": [
       "contact",
-      "contact with languages",
-      "contact with loud noise"
+      "contact",
+      "contact"
     ],
     "trueMeaningPair": {
       "correct": "Long contact to the sun is dangerous.",
@@ -11407,11 +11407,11 @@
         "flippedLogic": "Long protection to the sun is dangerous."
       },
       {
-        "correct": "Early contact with languages helps children learn.",
+        "correct": "Early contact helps children learn.",
         "flippedLogic": "Early absence helps children learn."
       },
       {
-        "correct": "Constant contact with loud noise damages hearing.",
+        "correct": "Constant contact damages hearing.",
         "flippedLogic": "Constant protection damages hearing."
       }
     ],
@@ -11586,27 +11586,27 @@
       "The formation of habits takes time."
     ],
     "plainMeaning": "the process by which something takes shape",
-    "everyday": "process of coming into being",
+    "everyday": "creation",
     "everydays": [
-      "forming",
-      "forming",
-      "forming"
+      "creation",
+      "creation",
+      "creation"
     ],
     "trueMeaningPair": {
-      "correct": "The forming of the canyon took millions of years.",
+      "correct": "The creation of the canyon took millions of years.",
       "flippedLogic": "The collapse of the canyon took millions of years."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The forming of the canyon took millions of years.",
+        "correct": "The creation of the canyon took millions of years.",
         "flippedLogic": "The collapse of the canyon took millions of years."
       },
       {
-        "correct": "Scientists study the forming of stars.",
+        "correct": "Scientists study the creation of stars.",
         "flippedLogic": "Scientists study the removal of stars."
       },
       {
-        "correct": "The forming of habits takes time.",
+        "correct": "The creation of habits takes time.",
         "flippedLogic": "The collapse of habits takes time."
       }
     ],
@@ -11710,23 +11710,23 @@
       "They celebrated the establishment of the town."
     ],
     "plainMeaning": "the act of starting or creating something that will last",
-    "everyday": "act of setting up",
+    "everyday": "founding",
     "everydays": [
-      "setting up",
-      "starting",
+      "founding",
+      "founding",
       "founding"
     ],
     "trueMeaningPair": {
-      "correct": "The setting up of the school was in 1950.",
+      "correct": "The founding of the school was in 1950.",
       "flippedLogic": "The closure of the school was in 1950."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The setting up of the school was in 1950.",
+        "correct": "The founding of the school was in 1950.",
         "flippedLogic": "The closure of the school was in 1950."
       },
       {
-        "correct": "The starting of the company took two years.",
+        "correct": "The founding of the company took two years.",
         "flippedLogic": "The delay of the company took two years."
       },
       {
@@ -11866,27 +11866,27 @@
       "Sleep is important during recovery."
     ],
     "plainMeaning": "the process of becoming healthy again after an illness or injury",
-    "everyday": "return to health",
+    "everyday": "healing",
     "everydays": [
-      "return to health",
-      "return to health",
-      "the return to health"
+      "healing",
+      "healing",
+      "healing"
     ],
     "trueMeaningPair": {
-      "correct": "Her return to health took several months.",
+      "correct": "Her healing took several months.",
       "flippedLogic": "Her treatment took several months."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Her return to health took several months.",
+        "correct": "Her healing took several months.",
         "flippedLogic": "Her treatment took several months."
       },
       {
-        "correct": "We wish him a full return to health.",
+        "correct": "We wish him a full healing.",
         "flippedLogic": "We wish him a full relapse."
       },
       {
-        "correct": "Sleep is important during the return to health.",
+        "correct": "Sleep is important during healing.",
         "flippedLogic": "Sleep is important during treatment."
       }
     ],
@@ -12173,27 +12173,27 @@
       "Each operator must complete safety training."
     ],
     "plainMeaning": "a person whose job is to control a machine or piece of equipment",
-    "everyday": "person who runs a machine",
+    "everyday": "handler",
     "everydays": [
-      "controller",
-      "person who runs the machine",
-      "person who runs a machine"
+      "handler",
+      "handler",
+      "handler"
     ],
     "trueMeaningPair": {
-      "correct": "The crane controller lifted the beam.",
+      "correct": "The crane handler lifted the beam.",
       "flippedLogic": "The crane designer lifted the beam."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The crane controller lifted the beam.",
+        "correct": "The crane handler lifted the beam.",
         "flippedLogic": "The crane designer lifted the beam."
       },
       {
-        "correct": "Ask the person who runs the machine to stop the machine.",
+        "correct": "Ask the handler to stop the machine.",
         "flippedLogic": "Ask the owner to stop the machine."
       },
       {
-        "correct": "Each person who runs a machine must complete safety training.",
+        "correct": "Each handler must complete safety training.",
         "flippedLogic": "Each designer must complete safety training."
       }
     ],
@@ -13191,23 +13191,23 @@
       "She works as a business consultant."
     ],
     "plainMeaning": "a person paid to give expert advice on a particular subject",
-    "everyday": "person paid to give expert advice",
+    "everyday": "adviser",
     "everydays": [
-      "person who gives expert advice",
-      "person paid to give expert advice",
+      "adviser",
+      "adviser",
       "adviser"
     ],
     "trueMeaningPair": {
-      "correct": "They hired a person who gives expert advice to improve sales.",
+      "correct": "They hired an adviser to improve sales.",
       "flippedLogic": "They hired a trainee to improve sales."
     },
     "trueMeaningPairs": [
       {
-        "correct": "They hired a person who gives expert advice to improve sales.",
+        "correct": "They hired an adviser to improve sales.",
         "flippedLogic": "They hired a trainee to improve sales."
       },
       {
-        "correct": "The person paid to give expert advice recommended a new system.",
+        "correct": "The adviser recommended a new system.",
         "flippedLogic": "The customer recommended a new system."
       },
       {
@@ -13827,27 +13827,27 @@
       "Her charm made her popular."
     ],
     "plainMeaning": "a quality that makes people like you",
-    "everyday": "pleasing quality that attracts people",
+    "everyday": "appeal",
     "everydays": [
-      "pleasing manner",
-      "attractive quality",
-      "pleasing manner"
+      "appeal",
+      "appeal",
+      "appeal"
     ],
     "trueMeaningPair": {
-      "correct": "He won them over with his pleasing manner.",
+      "correct": "He won them over with his appeal.",
       "flippedLogic": "He won them over with his rudeness."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He won them over with his pleasing manner.",
+        "correct": "He won them over with his appeal.",
         "flippedLogic": "He won them over with his rudeness."
       },
       {
-        "correct": "The old town has great attractive quality.",
+        "correct": "The old town has great appeal.",
         "flippedLogic": "The old town has great weakness."
       },
       {
-        "correct": "Her pleasing manner made her popular.",
+        "correct": "Her appeal made her popular.",
         "flippedLogic": "Her rudeness made her popular."
       }
     ],
@@ -13983,27 +13983,27 @@
       "This compound is used in medicine."
     ],
     "plainMeaning": "a substance made of two or more elements joined together",
-    "everyday": "substance made of joined parts",
+    "everyday": "chemical mix",
     "everydays": [
-      "substance made of joined parts",
-      "joined substance",
-      "joined substance"
+      "chemical mix",
+      "chemical mix",
+      "chemical mix"
     ],
     "trueMeaningPair": {
-      "correct": "Water is a substance made of joined parts of hydrogen and oxygen.",
+      "correct": "Water is a chemical mix of hydrogen and oxygen.",
       "flippedLogic": "Water is a tool of hydrogen and oxygen."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Water is a substance made of joined parts of hydrogen and oxygen.",
+        "correct": "Water is a chemical mix of hydrogen and oxygen.",
         "flippedLogic": "Water is a tool of hydrogen and oxygen."
       },
       {
-        "correct": "The chemist tested the joined substance.",
+        "correct": "The chemist tested the chemical mix.",
         "flippedLogic": "The chemist tested the tool."
       },
       {
-        "correct": "This joined substance is used in medicine.",
+        "correct": "This chemical mix is used in medicine.",
         "flippedLogic": "This tool is used in medicine."
       }
     ],
@@ -14100,27 +14100,27 @@
       "His preference was clear."
     ],
     "plainMeaning": "a feeling of liking one thing more than another",
-    "everyday": "greater liking for one thing than another",
+    "everyday": "liking",
     "everydays": [
-      "greater liking",
-      "stronger liking for one option",
-      "greater liking for one option"
+      "liking",
+      "liking",
+      "liking"
     ],
     "trueMeaningPair": {
-      "correct": "She has a greater liking for tea over coffee.",
+      "correct": "She has a liking for tea over coffee.",
       "flippedLogic": "She has a need for tea over coffee."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She has a greater liking for tea over coffee.",
+        "correct": "She has a liking for tea over coffee.",
         "flippedLogic": "She has a need for tea over coffee."
       },
       {
-        "correct": "Do you have a stronger liking for one option?",
+        "correct": "Do you have a liking?",
         "flippedLogic": "Do you have a dislike?"
       },
       {
-        "correct": "His greater liking for one option was clear.",
+        "correct": "His liking was clear.",
         "flippedLogic": "His need was clear."
       }
     ],
@@ -14178,27 +14178,27 @@
       "There is little incentive to change."
     ],
     "plainMeaning": "something that encourages someone to do something",
-    "everyday": "reason to do something",
+    "everyday": "motive",
     "everydays": [
-      "extra reason",
-      "reward to encourage action",
-      "reason"
+      "motive",
+      "motive",
+      "motive"
     ],
     "trueMeaningPair": {
-      "correct": "The bonus is an extra reason to work harder.",
+      "correct": "The bonus is a motive to work harder.",
       "flippedLogic": "The bonus is a warning to work harder."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The bonus is an extra reason to work harder.",
+        "correct": "The bonus is a motive to work harder.",
         "flippedLogic": "The bonus is a warning to work harder."
       },
       {
-        "correct": "They offered a financial reward to encourage action.",
+        "correct": "They offered a financial motive.",
         "flippedLogic": "They offered a financial barrier."
       },
       {
-        "correct": "There is little reason to change.",
+        "correct": "There is little motive to change.",
         "flippedLogic": "There is little barrier to change."
       }
     ],
@@ -14828,27 +14828,27 @@
       "She went through a painful divorce."
     ],
     "plainMeaning": "the legal end of a marriage",
-    "everyday": "legal end of a marriage",
+    "everyday": "split",
     "everydays": [
-      "legal end of their marriage",
-      "legal end of the marriage",
-      "end of her marriage"
+      "split",
+      "split",
+      "split"
     ],
     "trueMeaningPair": {
-      "correct": "They filed for legal end of their marriage last year.",
+      "correct": "They filed for split last year.",
       "flippedLogic": "They filed for wedding last year."
     },
     "trueMeaningPairs": [
       {
-        "correct": "They filed for legal end of their marriage last year.",
+        "correct": "They filed for split last year.",
         "flippedLogic": "They filed for wedding last year."
       },
       {
-        "correct": "The legal end of the marriage was difficult for the children.",
+        "correct": "The split was difficult for the children.",
         "flippedLogic": "The wedding was difficult for the children."
       },
       {
-        "correct": "She went through a painful end of her marriage.",
+        "correct": "She went through a painful split.",
         "flippedLogic": "She went through a painful engagement."
       }
     ],
@@ -14984,27 +14984,27 @@
       "Her tendency is to worry too much."
     ],
     "plainMeaning": "a likely behavior or direction that happens often",
-    "everyday": "habit of tending to do something",
+    "everyday": "inclination",
     "everydays": [
-      "usual habit",
-      "usual habit",
-      "usual habit"
+      "inclination",
+      "inclination",
+      "inclination"
     ],
     "trueMeaningPair": {
-      "correct": "His usual habit is to arrive late.",
+      "correct": "His inclination is to arrive late.",
       "flippedLogic": "His decision is to arrive late."
     },
     "trueMeaningPairs": [
       {
-        "correct": "His usual habit is to arrive late.",
+        "correct": "His inclination is to arrive late.",
         "flippedLogic": "His decision is to arrive late."
       },
       {
-        "correct": "The usual habit is to forget names.",
+        "correct": "The inclination is to forget names.",
         "flippedLogic": "The exception is to forget names."
       },
       {
-        "correct": "Her usual habit is to worry too much.",
+        "correct": "Her inclination is to worry too much.",
         "flippedLogic": "Her decision is to worry too much."
       }
     ],
@@ -15488,27 +15488,27 @@
       "We need greater awareness of this problem."
     ],
     "plainMeaning": "knowledge or understanding of a situation or fact",
-    "everyday": "knowledge that something exists",
+    "everyday": "consciousness",
     "everydays": [
-      "public knowledge",
-      "knowledge",
-      "knowledge"
+      "consciousness",
+      "consciousness",
+      "consciousness"
     ],
     "trueMeaningPair": {
-      "correct": "The campaign raised public knowledge of the disease.",
+      "correct": "The campaign raised consciousness of the disease.",
       "flippedLogic": "The campaign raised fear of the disease."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The campaign raised public knowledge of the disease.",
+        "correct": "The campaign raised consciousness of the disease.",
         "flippedLogic": "The campaign raised fear of the disease."
       },
       {
-        "correct": "Her knowledge of the risks saved her.",
+        "correct": "Her consciousness of the risks saved her.",
         "flippedLogic": "Her avoidance of the risks saved her."
       },
       {
-        "correct": "We need greater knowledge of this problem.",
+        "correct": "We need greater consciousness of this problem.",
         "flippedLogic": "We need greater fear of this problem."
       }
     ],
@@ -15566,27 +15566,27 @@
       "The slave dreamed of freedom."
     ],
     "plainMeaning": "a person who is legally owned by another person and forced to work",
-    "everyday": "person owned by another",
+    "everyday": "bondsman",
     "everydays": [
-      "person owned by another",
-      "person owned by another",
-      "person owned by another"
+      "bondsman",
+      "bondsman",
+      "bondsman"
     ],
     "trueMeaningPair": {
-      "correct": "The person owned by another was forced to work without pay.",
+      "correct": "The bondsman was forced to work without pay.",
       "flippedLogic": "The master was forced to work without pay."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The person owned by another was forced to work without pay.",
+        "correct": "The bondsman was forced to work without pay.",
         "flippedLogic": "The master was forced to work without pay."
       },
       {
-        "correct": "He was born a person owned by another.",
+        "correct": "He was born a bondsman.",
         "flippedLogic": "He was born a citizen."
       },
       {
-        "correct": "The person owned by another dreamed of freedom.",
+        "correct": "The bondsman dreamed of freedom.",
         "flippedLogic": "The master dreamed of freedom."
       }
     ],
@@ -15795,27 +15795,27 @@
       "We repeated the measurement of the room."
     ],
     "plainMeaning": "the act of finding the size, length or amount of something",
-    "everyday": "finding the size or amount of something",
+    "everyday": "reading",
     "everydays": [
-      "checking of size",
-      "checking of the size",
-      "checking of the size"
+      "reading",
+      "reading",
+      "reading"
     ],
     "trueMeaningPair": {
-      "correct": "Accurate checking of size is essential.",
+      "correct": "Accurate reading is essential.",
       "flippedLogic": "Accurate estimation is essential."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Accurate checking of size is essential.",
+        "correct": "Accurate reading is essential.",
         "flippedLogic": "Accurate estimation is essential."
       },
       {
-        "correct": "The checking of the size took only a minute.",
+        "correct": "The reading took only a minute.",
         "flippedLogic": "The calculation took only a minute."
       },
       {
-        "correct": "We repeated the checking of the size of the room.",
+        "correct": "We repeated the reading of the room.",
         "flippedLogic": "We repeated the estimate of the room."
       }
     ],
@@ -16221,27 +16221,27 @@
       "The promotion brought a higher salary."
     ],
     "plainMeaning": "a move to a job with a higher rank or more responsibility",
-    "everyday": "move to a higher position at work",
+    "everyday": "step up",
     "everydays": [
-      "move to a higher position",
-      "move to a higher position",
-      "move to a higher position"
+      "step up",
+      "step up",
+      "step up"
     ],
     "trueMeaningPair": {
-      "correct": "She received a move to a higher position at work.",
+      "correct": "She received a step up at work.",
       "flippedLogic": "She received a transfer at work."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She received a move to a higher position at work.",
+        "correct": "She received a step up at work.",
         "flippedLogic": "She received a transfer at work."
       },
       {
-        "correct": "His move to a higher position came after years of hard work.",
+        "correct": "His step up came after years of hard work.",
         "flippedLogic": "His dismissal came after years of hard work."
       },
       {
-        "correct": "The move to a higher position brought a higher salary.",
+        "correct": "The step up brought a higher salary.",
         "flippedLogic": "The transfer brought a higher salary."
       }
     ],
@@ -16260,27 +16260,27 @@
       "Cooking is her greatest passion."
     ],
     "plainMeaning": "a very strong feeling of interest in or love for something",
-    "everyday": "very strong interest or love",
+    "everyday": "fervor",
     "everydays": [
-      "deep love",
-      "strong feeling",
-      "love"
+      "fervor",
+      "fervor",
+      "fervor"
     ],
     "trueMeaningPair": {
-      "correct": "She has a deep love for music.",
+      "correct": "She has a fervor for music.",
       "flippedLogic": "She has a dislike for music."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She has a deep love for music.",
+        "correct": "She has a fervor for music.",
         "flippedLogic": "She has a dislike for music."
       },
       {
-        "correct": "He spoke with strong feeling about his work.",
+        "correct": "He spoke with fervor about his work.",
         "flippedLogic": "He spoke with curiosity about his work."
       },
       {
-        "correct": "Cooking is her greatest love.",
+        "correct": "Cooking is her greatest fervor.",
         "flippedLogic": "Cooking is her greatest dislike."
       }
     ],
@@ -16530,27 +16530,27 @@
       "Her evaluation helped us improve."
     ],
     "plainMeaning": "the process of judging the quality, value or success of something",
-    "everyday": "careful judgment",
+    "everyday": "assessment",
     "everydays": [
-      "careful judgment",
       "assessment",
-      "careful judgment"
+      "assessment",
+      "assessment"
     ],
     "trueMeaningPair": {
-      "correct": "The careful judgment of the program took a month.",
+      "correct": "The assessment of the program took a month.",
       "flippedLogic": "The description of the program took a month."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The careful judgment of the program took a month.",
+        "correct": "The assessment of the program took a month.",
         "flippedLogic": "The description of the program took a month."
       },
       {
-        "correct": "We need an honest assessment.",
+        "correct": "We need a honest assessment.",
         "flippedLogic": "We need an honest prediction."
       },
       {
-        "correct": "Her careful judgment helped us improve.",
+        "correct": "Her assessment helped us improve.",
         "flippedLogic": "Her description helped us improve."
       }
     ],
@@ -16632,27 +16632,27 @@
       "Her announcement surprised everyone."
     ],
     "plainMeaning": "a statement that tells people about something",
-    "everyday": "public statement",
+    "everyday": "notice",
     "everydays": [
-      "official statement",
-      "public statement",
-      "public statement"
+      "notice",
+      "notice",
+      "notice"
     ],
     "trueMeaningPair": {
-      "correct": "The school made an official statement.",
+      "correct": "The school made a notice.",
       "flippedLogic": "The school made a rumor."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The school made an official statement.",
+        "correct": "The school made a notice.",
         "flippedLogic": "The school made a rumor."
       },
       {
-        "correct": "We heard the public statement on the radio.",
+        "correct": "We heard the notice on the radio.",
         "flippedLogic": "We heard the question on the radio."
       },
       {
-        "correct": "Her public statement surprised everyone.",
+        "correct": "Her notice surprised everyone.",
         "flippedLogic": "Her rumor surprised everyone."
       }
     ],
@@ -17316,27 +17316,27 @@
       "She demanded fair compensation."
     ],
     "plainMeaning": "money paid to someone for injury, loss or damage",
-    "everyday": "payment for loss or harm",
+    "everyday": "reimbursement",
     "everydays": [
-      "money for the harm he suffered",
-      "money for the harm caused",
-      "payment for her loss"
+      "reimbursement",
+      "reimbursement",
+      "reimbursement"
     ],
     "trueMeaningPair": {
-      "correct": "He received money for the harm he suffered for his injury.",
+      "correct": "He received reimbursement for his injury.",
       "flippedLogic": "He received salary for his injury."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He received money for the harm he suffered for his injury.",
+        "correct": "He received reimbursement for his injury.",
         "flippedLogic": "He received salary for his injury."
       },
       {
-        "correct": "The company paid money for the harm caused to the victims.",
+        "correct": "The company paid reimbursement to the victims.",
         "flippedLogic": "The company paid salary to the victims."
       },
       {
-        "correct": "She demanded fair payment for her loss.",
+        "correct": "She demanded fair reimbursement.",
         "flippedLogic": "She demanded fair fine."
       }
     ],
@@ -17418,27 +17418,27 @@
       "They tried to reduce the deficit."
     ],
     "plainMeaning": "the amount by which money spent is greater than money received",
-    "everyday": "shortage of money",
+    "everyday": "shortfall",
     "everydays": [
-      "shortage of money",
-      "money shortage",
-      "money shortage"
+      "shortfall",
+      "shortfall",
+      "shortfall"
     ],
     "trueMeaningPair": {
-      "correct": "The country has a large budget shortage of money.",
+      "correct": "The country has a large budget shortfall.",
       "flippedLogic": "The country has a large budget surplus."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The country has a large budget shortage of money.",
+        "correct": "The country has a large budget shortfall.",
         "flippedLogic": "The country has a large budget surplus."
       },
       {
-        "correct": "The money shortage grew this year.",
+        "correct": "The shortfall grew this year.",
         "flippedLogic": "The profit grew this year."
       },
       {
-        "correct": "They tried to reduce the money shortage.",
+        "correct": "They tried to reduce the shortfall.",
         "flippedLogic": "They tried to reduce the surplus."
       }
     ],
@@ -17547,27 +17547,27 @@
       "Medicine is a demanding profession."
     ],
     "plainMeaning": "a type of work that requires special training or education",
-    "everyday": "job requiring special training",
+    "everyday": "career",
     "everydays": [
-      "trained occupation",
-      "occupation",
-      "job requiring special training"
+      "career",
+      "career",
+      "career"
     ],
     "trueMeaningPair": {
-      "correct": "She chose teaching as her trained occupation.",
+      "correct": "She chose teaching as her career.",
       "flippedLogic": "She chose teaching as her hobby."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She chose teaching as her trained occupation.",
+        "correct": "She chose teaching as her career.",
         "flippedLogic": "She chose teaching as her hobby."
       },
       {
-        "correct": "He is a lawyer by occupation.",
+        "correct": "He is a lawyer by career.",
         "flippedLogic": "He is a lawyer by hobby."
       },
       {
-        "correct": "Medicine is a demanding job requiring special training.",
+        "correct": "Medicine is a demanding career.",
         "flippedLogic": "Medicine is a demanding business."
       }
     ],
@@ -17997,27 +17997,27 @@
       "His imagination has no limits."
     ],
     "plainMeaning": "the ability to form new ideas or mental pictures",
-    "everyday": "ability to form ideas or pictures in your mind",
+    "everyday": "creativity",
     "everydays": [
-      "ability to picture things in her mind",
-      "ability to form new ideas",
-      "ability to form new ideas"
+      "creativity",
+      "creativity",
+      "creativity"
     ],
     "trueMeaningPair": {
-      "correct": "The story captured her ability to picture things in her mind.",
+      "correct": "The story captured her creativity.",
       "flippedLogic": "The story captured her memory."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The story captured her ability to picture things in her mind.",
+        "correct": "The story captured her creativity.",
         "flippedLogic": "The story captured her memory."
       },
       {
-        "correct": "Use your ability to form new ideas to design a new toy.",
+        "correct": "Use your creativity to design a new toy.",
         "flippedLogic": "Use your memory to design a new toy."
       },
       {
-        "correct": "His ability to form new ideas has no limits.",
+        "correct": "His creativity has no limits.",
         "flippedLogic": "His knowledge has no limits."
       }
     ],
@@ -18087,27 +18087,27 @@
       "The study offers new insight into the brain."
     ],
     "plainMeaning": "a clear and deep understanding of something",
-    "everyday": "deep understanding",
+    "everyday": "understanding",
     "everydays": [
-      "deep understanding",
-      "deep understanding",
-      "deep understanding"
+      "understanding",
+      "understanding",
+      "understanding"
     ],
     "trueMeaningPair": {
-      "correct": "The book gives valuable deep understanding into history.",
+      "correct": "The book gives valuable understanding into history.",
       "flippedLogic": "The book gives valuable confusion into history."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The book gives valuable deep understanding into history.",
+        "correct": "The book gives valuable understanding into history.",
         "flippedLogic": "The book gives valuable confusion into history."
       },
       {
-        "correct": "Her deep understanding solved the problem.",
+        "correct": "Her understanding solved the problem.",
         "flippedLogic": "Her guess solved the problem."
       },
       {
-        "correct": "The study offers new deep understanding into the brain.",
+        "correct": "The study offers new understanding into the brain.",
         "flippedLogic": "The study offers new confusion into the brain."
       }
     ],
@@ -18596,27 +18596,27 @@
       "Pour the mixture into the pan."
     ],
     "plainMeaning": "a substance made by combining two or more different things",
-    "everyday": "combination",
+    "everyday": "blend",
     "everydays": [
-      "combination of ingredients",
-      "combination",
-      "combined ingredients"
+      "blend",
+      "blend",
+      "blend"
     ],
     "trueMeaningPair": {
-      "correct": "Stir the combination of ingredients until it is smooth.",
+      "correct": "Stir the blend until it is smooth.",
       "flippedLogic": "Stir the container until it is smooth."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Stir the combination of ingredients until it is smooth.",
+        "correct": "Stir the blend until it is smooth.",
         "flippedLogic": "Stir the container until it is smooth."
       },
       {
-        "correct": "The drink is a combination of fruit juices.",
+        "correct": "The drink is a blend of fruit juices.",
         "flippedLogic": "The drink is a layer of fruit juices."
       },
       {
-        "correct": "Pour the combined ingredients into the pan.",
+        "correct": "Pour the blend into the pan.",
         "flippedLogic": "Pour the container into the pan."
       }
     ],
@@ -18674,27 +18674,27 @@
       "A scholar gave a lecture on the poem."
     ],
     "plainMeaning": "a person with a lot of knowledge about a subject, gained through study",
-    "everyday": "person who studies a subject deeply",
+    "everyday": "learned person",
     "everydays": [
-      "person with deep knowledge",
-      "expert",
-      "person who studies a subject deeply"
+      "learned person",
+      "learned person",
+      "learned person"
     ],
     "trueMeaningPair": {
-      "correct": "The person with deep knowledge studied ancient texts.",
+      "correct": "The learned person studied ancient texts.",
       "flippedLogic": "The student studied ancient texts."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The person with deep knowledge studied ancient texts.",
+        "correct": "The learned person studied ancient texts.",
         "flippedLogic": "The student studied ancient texts."
       },
       {
-        "correct": "She is a leading expert of history.",
+        "correct": "She is a leading learned person of history.",
         "flippedLogic": "She is a leading teacher of history."
       },
       {
-        "correct": "A person who studies a subject deeply gave a lecture on the poem.",
+        "correct": "A learned person gave a lecture on the poem.",
         "flippedLogic": "A student gave a lecture on the poem."
       }
     ],
@@ -18842,27 +18842,27 @@
       "We work in partnership with local schools."
     ],
     "plainMeaning": "a relationship in which people or organizations work together",
-    "everyday": "working relationship",
+    "everyday": "alliance",
     "everydays": [
-      "working relationship",
-      "working relationship",
-      "cooperation"
+      "alliance",
+      "alliance",
+      "alliance"
     ],
     "trueMeaningPair": {
-      "correct": "The two companies formed a working relationship.",
+      "correct": "The two companies formed an alliance.",
       "flippedLogic": "The two companies formed a competition."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The two companies formed a working relationship.",
+        "correct": "The two companies formed an alliance.",
         "flippedLogic": "The two companies formed a competition."
       },
       {
-        "correct": "Their working relationship lasted twenty years.",
+        "correct": "Their alliance lasted twenty years.",
         "flippedLogic": "Their competition lasted twenty years."
       },
       {
-        "correct": "We work in cooperation with local schools.",
+        "correct": "We work in alliance with local schools.",
         "flippedLogic": "We work in competition with local schools."
       }
     ],
