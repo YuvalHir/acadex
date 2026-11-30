@@ -722,11 +722,11 @@
         "flippedLogic": "She was barely moved by the film."
       },
       {
-        "correct": "He breathed fully.",
+        "correct": "He breathed from deep in his chest.",
         "flippedLogic": "He breathed lightly."
       },
       {
-        "correct": "They are badly in debt.",
+        "correct": "They owe a huge amount of money.",
         "flippedLogic": "They are free of debt."
       }
     ],
@@ -1007,11 +1007,11 @@
         "flippedLogic": "At first, the choice is yours."
       },
       {
-        "correct": "The plan in the end failed.",
+        "correct": "The plan failed in the end.",
         "flippedLogic": "The plan quickly succeeded."
       },
       {
-        "correct": "He in the end agreed to help.",
+        "correct": "In the end, he agreed to help.",
         "flippedLogic": "He never agreed to help."
       }
     ],
@@ -3378,7 +3378,7 @@
         "flippedLogic": "The road is the main route."
       },
       {
-        "correct": "Looks are less important to skill.",
+        "correct": "Looks are less important than skill.",
         "flippedLogic": "Looks come before skill."
       }
     ],
@@ -4904,7 +4904,7 @@
         "flippedLogic": "I feel proud about lying."
       },
       {
-        "correct": "She is at fault of theft.",
+        "correct": "She is to blame for the theft.",
         "flippedLogic": "She is innocent of theft."
       }
     ],
@@ -5370,11 +5370,11 @@
         "flippedLogic": "Strangely, we were happy."
       },
       {
-        "correct": "Some people are by nature shy.",
+        "correct": "Some people are shy by nature.",
         "flippedLogic": "Some people are shy after training."
       },
       {
-        "correct": "She smiled easily.",
+        "correct": "She smiled without trying.",
         "flippedLogic": "She smiled with effort."
       }
     ],
@@ -5478,20 +5478,20 @@
       "at first"
     ],
     "trueMeaningPair": {
-      "correct": "I was at first afraid of dogs.",
+      "correct": "At first, I was afraid of dogs.",
       "flippedLogic": "I was finally afraid of dogs."
     },
     "trueMeaningPairs": [
       {
-        "correct": "I was at first afraid of dogs.",
+        "correct": "At first, I was afraid of dogs.",
         "flippedLogic": "I was finally afraid of dogs."
       },
       {
-        "correct": "The plan at first seemed easy.",
+        "correct": "At first, the plan seemed easy.",
         "flippedLogic": "The plan later seemed easy."
       },
       {
-        "correct": "Prices were at first low.",
+        "correct": "At first, prices were low.",
         "flippedLogic": "Prices were finally low."
       }
     ],
@@ -5758,16 +5758,16 @@
       "all the time"
     ],
     "trueMeaningPair": {
-      "correct": "The phone all the time rings.",
+      "correct": "The phone rings all the time.",
       "flippedLogic": "The phone rarely rings."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The phone all the time rings.",
+        "correct": "The phone rings all the time.",
         "flippedLogic": "The phone rarely rings."
       },
       {
-        "correct": "He all the time checks his email.",
+        "correct": "He checks his email all the time.",
         "flippedLogic": "He rarely checks his email."
       },
       {
@@ -7047,20 +7047,20 @@
       "bit by bit"
     ],
     "trueMeaningPair": {
-      "correct": "The sky bit by bit cleared.",
+      "correct": "The sky cleared bit by bit.",
       "flippedLogic": "The sky suddenly cleared."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The sky bit by bit cleared.",
+        "correct": "The sky cleared bit by bit.",
         "flippedLogic": "The sky suddenly cleared."
       },
       {
-        "correct": "Prices bit by bit rose.",
+        "correct": "Prices rose bit by bit.",
         "flippedLogic": "Prices suddenly rose."
       },
       {
-        "correct": "She bit by bit got better.",
+        "correct": "She got better bit by bit.",
         "flippedLogic": "She suddenly got better."
       }
     ],
@@ -10322,7 +10322,7 @@
         "flippedLogic": "A long married couple arrived."
       },
       {
-        "correct": "She is recently appointed.",
+        "correct": "She was appointed recently.",
         "flippedLogic": "She was appointed long ago."
       }
     ],
@@ -10733,20 +10733,20 @@
       "now and then"
     ],
     "trueMeaningPair": {
-      "correct": "We now and then eat out.",
+      "correct": "We eat out now and then.",
       "flippedLogic": "We always eat out."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We now and then eat out.",
+        "correct": "We eat out now and then.",
         "flippedLogic": "We always eat out."
       },
       {
-        "correct": "He now and then visits.",
+        "correct": "He visits now and then.",
         "flippedLogic": "He visits every day."
       },
       {
-        "correct": "It now and then rains in July.",
+        "correct": "It rains now and then in July.",
         "flippedLogic": "It rains daily in July."
       }
     ],

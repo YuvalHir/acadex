@@ -11,7 +11,7 @@ Separate from conversion. Conversion counts live in docs/PACK_MIGRATION.md. This
 ## Counts (updated each checkpoint)
 - Converted: see PACK_MIGRATION.md.
 - Heuristic-scanned: all authored batches (1 to current).
-- Read in full in the review pass: batches 1 to 16 (about 310 words; fixes embed, characterize). Review continues in order: batches 17 to 60 next, then 61 to current.
+- Read in full in the review pass: batches 1 to 19, with 16 to 19 re-read in corrected form (about 370 words; fixes embed, characterize). Review continues in order: batches 20 to 60 next, then 61 to current.
 - Authored and checked under the stricter rules (not yet a separate review read): batches 84 to 105.
 
 ## Known mismatch patterns
@@ -31,3 +31,4 @@ eliminate (b9), consult (b9), pour (b11), trap (b12), activate (b13), translate 
 - Fixed with scripts/fixTargetInPairs.py (replaces the word with that sentence's everyday phrase, repairs a/an), plus manual fixes for bread (b28), mood (b33, now "frame of mind") and owe (b34).
 - Regression test added in packLanguage.test.ts: no paraphrase may contain its own target word. It passes for all 111 batches.
 - Batches 16 to 34 should still be read again in their corrected form (the per-sentence everyday phrases for some words carry context words, so check the substituted text reads well).
+- Paraphrase hand fixes live in scripts/applyPairFixes.py (batches 16 to 19 done: adverb word order such as "bit by bit", "at first", "all the time"). Run it after fixTargetInPairs.py, then re-apply batches. Batches 20 to 34 still need the corrected-form read.

@@ -1,0 +1,33 @@
+# Hand fixes for Meaning paraphrase texts (pair[0]) where a mechanical everyday substitution read badly.
+# Format: (batch, old pair[0] text, new pair[0] text). Run before re-applying batches.
+import json,sys
+FIX=[
+(16,"He breathed fully.","He breathed from deep in his chest."),
+(16,"They are badly in debt.","They owe a huge amount of money."),
+(16,"The plan in the end failed.","The plan failed in the end."),
+(16,"He in the end agreed to help.","In the end, he agreed to help."),
+(16,"Some people are by nature shy.","Some people are shy by nature."),
+(16,"She smiled easily.","She smiled without trying."),
+(16,"I was at first afraid of dogs.","At first, I was afraid of dogs."),
+(16,"The plan at first seemed easy.","At first, the plan seemed easy."),
+(16,"Prices were at first low.","At first, prices were low."),
+(16,"The phone all the time rings.","The phone rings all the time."),
+(16,"He all the time checks his email.","He checks his email all the time."),
+(16,"The sky bit by bit cleared.","The sky cleared bit by bit."),
+(16,"Prices bit by bit rose.","Prices rose bit by bit."),
+(16,"She bit by bit got better.","She got better bit by bit."),
+(16,"We now and then eat out.","We eat out now and then."),
+(16,"He now and then visits.","He visits now and then."),
+(16,"It now and then rains in July.","It rains now and then in July."),
+(16,"She is recently appointed.","She was appointed recently."),
+(19,"She is at fault of theft.","She is to blame for the theft."),
+(19,"Looks are less important to skill.","Looks are less important than skill."),
+(18,"Shortly later, it began to rain.","A little later, it began to rain."),
+]
+for n,old,new in FIX:
+    f=f'scripts/packBatch{n}.json'; d=json.load(open(f)); hit=0
+    for e in d:
+        for p in e['pairs']:
+            if p[0]==old: p[0]=new; hit+=1
+    if hit==0 and not any(p[0]==new for e in d for p in e['pairs']): print('MISS',n,old)
+    json.dump(d,open(f,'w'),ensure_ascii=False,indent=1)
