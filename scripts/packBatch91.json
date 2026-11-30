@@ -1,0 +1,410 @@
+[
+ {
+  "word": "competence",
+  "sentences": [
+   "Her competence impressed the manager.",
+   "He showed great competence in his work.",
+   "Doctors must prove their competence."
+  ],
+  "plainMeaning": "the ability to do something well or properly",
+  "everyday": "ability to do something well",
+  "everydays": [
+   "skill",
+   "skill",
+   "ability"
+  ],
+  "hebrew": "כשירות",
+  "decoys": [
+   "clumsiness",
+   "laziness"
+  ],
+  "pairs": [
+   [
+    "Her skill impressed the manager.",
+    "Her clumsiness impressed the manager."
+   ],
+   [
+    "He showed great skill in his work.",
+    "He showed great laziness in his work."
+   ],
+   [
+    "Doctors must prove their ability.",
+    "Doctors must prove their laziness."
+   ]
+  ]
+ },
+ {
+  "word": "complication",
+  "sentences": [
+   "The surgery had a serious complication.",
+   "The delay was a major complication.",
+   "Each new rule adds one more complication."
+  ],
+  "plainMeaning": "a new problem that makes a situation more difficult",
+  "everyday": "extra problem that makes things harder",
+  "everydays": [
+   "extra problem",
+   "extra problem",
+   "extra problem"
+  ],
+  "hebrew": "סיבוך",
+  "decoys": [
+   "solution",
+   "benefit"
+  ],
+  "pairs": [
+   [
+    "The surgery had a serious extra problem.",
+    "The surgery had a serious solution."
+   ],
+   [
+    "The delay was a major extra problem.",
+    "The delay was a major benefit."
+   ],
+   [
+    "Each new rule adds one more extra problem.",
+    "Each new rule adds one more benefit."
+   ]
+  ]
+ },
+ {
+  "word": "comprehension",
+  "sentences": [
+   "Reading comprehension improves with practice.",
+   "The test checks listening comprehension.",
+   "His comprehension of the text was poor."
+  ],
+  "plainMeaning": "the ability to understand something",
+  "everyday": "understanding of what is read or heard",
+  "everydays": [
+   "understanding",
+   "understanding",
+   "understanding"
+  ],
+  "hebrew": "הבנה",
+  "decoys": [
+   "confusion",
+   "memory"
+  ],
+  "pairs": [
+   [
+    "Reading understanding improves with practice.",
+    "Reading confusion improves with practice."
+   ],
+   [
+    "The test checks listening understanding.",
+    "The test checks listening memory."
+   ],
+   [
+    "His understanding of the text was poor.",
+    "His memory of the text was poor."
+   ]
+  ]
+ },
+ {
+  "word": "consensus",
+  "sentences": [
+   "The committee reached a consensus.",
+   "There is no consensus on the issue.",
+   "Scientists share a consensus about climate change."
+  ],
+  "plainMeaning": "agreement among all the people in a group",
+  "everyday": "general agreement",
+  "everydays": [
+   "general agreement",
+   "general agreement",
+   "general agreement"
+  ],
+  "hebrew": "קונצנזוס",
+  "decoys": [
+   "dispute",
+   "majority"
+  ],
+  "pairs": [
+   [
+    "The committee reached a general agreement.",
+    "The committee reached a dispute."
+   ],
+   [
+    "There is no general agreement on the issue.",
+    "There is no dispute on the issue."
+   ],
+   [
+    "Scientists share a general agreement about climate change.",
+    "Scientists share a dispute about climate change."
+   ]
+  ]
+ },
+ {
+  "word": "consent",
+  "sentences": [
+   "She gave her consent to the surgery.",
+   "You need written consent from your parents.",
+   "Nothing happens without their consent."
+  ],
+  "plainMeaning": "permission to do something, or agreement to it",
+  "everyday": "permission to do something",
+  "everydays": [
+   "permission",
+   "permission",
+   "permission"
+  ],
+  "hebrew": "הסכמה",
+  "decoys": [
+   "refusal",
+   "demand"
+  ],
+  "pairs": [
+   [
+    "She gave her permission to the surgery.",
+    "She gave her refusal to the surgery."
+   ],
+   [
+    "You need written permission from your parents.",
+    "You need written refusal from your parents."
+   ],
+   [
+    "Nothing happens without their permission.",
+    "Nothing happens without their demand."
+   ]
+  ]
+ },
+ {
+  "word": "conservation",
+  "sentences": [
+   "Water conservation is important in dry places.",
+   "The group works on wildlife conservation.",
+   "Energy conservation lowers your bills."
+  ],
+  "plainMeaning": "the protection of nature and natural resources",
+  "everyday": "protection of nature",
+  "everydays": [
+   "saving",
+   "protection",
+   "saving"
+  ],
+  "hebrew": "שימור",
+  "decoys": [
+   "destruction",
+   "pollution"
+  ],
+  "pairs": [
+   [
+    "Water saving is important in dry places.",
+    "Water destruction is important in dry places."
+   ],
+   [
+    "The group works on wildlife protection.",
+    "The group works on wildlife destruction."
+   ],
+   [
+    "Energy saving lowers your bills.",
+    "Energy pollution lowers your bills."
+   ]
+  ]
+ },
+ {
+  "word": "consumption",
+  "sentences": [
+   "Energy consumption rose last year.",
+   "The car has low fuel consumption.",
+   "Sugar consumption should be limited."
+  ],
+  "plainMeaning": "the amount of something that is used, eaten or bought",
+  "everyday": "using up of goods or energy",
+  "everydays": [
+   "use",
+   "use",
+   "eating and drinking"
+  ],
+  "hebrew": "צריכה",
+  "decoys": [
+   "production",
+   "storage"
+  ],
+  "pairs": [
+   [
+    "Energy use rose last year.",
+    "Energy production rose last year."
+   ],
+   [
+    "The car has low fuel use.",
+    "The car has low fuel storage."
+   ],
+   [
+    "Sugar eating and drinking should be limited.",
+    "Sugar storage should be limited."
+   ]
+  ]
+ },
+ {
+  "word": "contradiction",
+  "sentences": [
+   "There is a clear contradiction in his story.",
+   "Her words were a direct contradiction of the facts.",
+   "The report contains one contradiction."
+  ],
+  "plainMeaning": "a difference between two statements that cannot both be true",
+  "everyday": "statement that conflicts with another",
+  "everydays": [
+   "conflict",
+   "conflict",
+   "conflicting statement"
+  ],
+  "hebrew": "סתירה",
+  "decoys": [
+   "agreement",
+   "proof"
+  ],
+  "pairs": [
+   [
+    "There is a clear conflict in his story.",
+    "There is a clear agreement in his story."
+   ],
+   [
+    "Her words were a direct conflict of the facts.",
+    "Her words were a direct proof of the facts."
+   ],
+   [
+    "The report contains one conflicting statement.",
+    "The report contains one agreement."
+   ]
+  ]
+ },
+ {
+  "word": "controversy",
+  "sentences": [
+   "The new law caused great controversy.",
+   "The film sparked controversy.",
+   "The controversy lasted for months."
+  ],
+  "plainMeaning": "a long public argument about something",
+  "everyday": "public disagreement",
+  "everydays": [
+   "public argument",
+   "public argument",
+   "public argument"
+  ],
+  "hebrew": "מחלוקת",
+  "decoys": [
+   "agreement",
+   "celebration"
+  ],
+  "pairs": [
+   [
+    "The new law caused great public argument.",
+    "The new law caused great agreement."
+   ],
+   [
+    "The film sparked public argument.",
+    "The film sparked celebration."
+   ],
+   [
+    "The public argument lasted for months.",
+    "The celebration lasted for months."
+   ]
+  ]
+ },
+ {
+  "word": "corruption",
+  "sentences": [
+   "The mayor was charged with corruption.",
+   "Widespread corruption harms the economy.",
+   "The police fought corruption in the city."
+  ],
+  "plainMeaning": "dishonest behavior by people in power",
+  "everyday": "dishonest use of power",
+  "everydays": [
+   "dishonest behavior",
+   "dishonest behavior",
+   "dishonest behavior"
+  ],
+  "hebrew": "שחיתות",
+  "decoys": [
+   "honesty",
+   "loyalty"
+  ],
+  "pairs": [
+   [
+    "The mayor was charged with dishonest behavior.",
+    "The mayor was charged with honesty."
+   ],
+   [
+    "Widespread dishonest behavior harms the economy.",
+    "Widespread loyalty harms the economy."
+   ],
+   [
+    "The police fought dishonest behavior in the city.",
+    "The police fought loyalty in the city."
+   ]
+  ]
+ },
+ {
+  "word": "dilemma",
+  "sentences": [
+   "She faced a difficult dilemma.",
+   "The dilemma kept him awake.",
+   "This is a real dilemma for the company."
+  ],
+  "plainMeaning": "a situation in which you must choose between two bad options",
+  "everyday": "hard choice between two options",
+  "everydays": [
+   "hard choice",
+   "hard choice",
+   "hard choice"
+  ],
+  "hebrew": "דילמה",
+  "decoys": [
+   "solution",
+   "opportunity"
+  ],
+  "pairs": [
+   [
+    "She faced a difficult hard choice.",
+    "She faced a difficult solution."
+   ],
+   [
+    "The hard choice kept him awake.",
+    "The solution kept him awake."
+   ],
+   [
+    "This is a real hard choice for the company.",
+    "This is a real opportunity for the company."
+   ]
+  ]
+ },
+ {
+  "word": "disadvantage",
+  "sentences": [
+   "Being short is a disadvantage in basketball.",
+   "The main disadvantage is the cost.",
+   "He started the race at a disadvantage."
+  ],
+  "plainMeaning": "something that makes your situation worse than others",
+  "everyday": "unfavorable condition",
+  "everydays": [
+   "drawback",
+   "drawback",
+   "weaker position"
+  ],
+  "hebrew": "חיסרון",
+  "decoys": [
+   "advantage",
+   "benefit"
+  ],
+  "pairs": [
+   [
+    "Being short is a drawback in basketball.",
+    "Being short is a benefit in basketball."
+   ],
+   [
+    "The main drawback is the cost.",
+    "The main advantage is the cost."
+   ],
+   [
+    "He started the race at a weaker position.",
+    "He started the race at a benefit."
+   ]
+  ]
+ }
+]

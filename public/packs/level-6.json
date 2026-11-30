@@ -1,15 +1,42 @@
 [
   {
-    "lemma": "competence",
-    "level": 6,
-    "chillSentence": "Her musical competence was obvious the moment she played the piano.",
-    "sharpSentence": "Demonstrating core technical competence is vital for securing employment in software engineering roles.",
-    "l2Rephrase": "ability to do something well",
-    "synonymDistractors": [
-      "competitive spirit",
-      "complete failure"
+    "word": "competence",
+    "difficulty": 6,
+    "sentences": [
+      "Her competence impressed the manager.",
+      "He showed great competence in his work.",
+      "Doctors must prove their competence."
     ],
-    "l1Hebrew": "כשירות, מיומנות"
+    "plainMeaning": "the ability to do something well or properly",
+    "everyday": "ability to do something well",
+    "everydays": [
+      "skill",
+      "skill",
+      "ability"
+    ],
+    "trueMeaningPair": {
+      "correct": "Her skill impressed the manager.",
+      "flippedLogic": "Her clumsiness impressed the manager."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Her skill impressed the manager.",
+        "flippedLogic": "Her clumsiness impressed the manager."
+      },
+      {
+        "correct": "He showed great skill in his work.",
+        "flippedLogic": "He showed great laziness in his work."
+      },
+      {
+        "correct": "Doctors must prove their ability.",
+        "flippedLogic": "Doctors must prove their laziness."
+      }
+    ],
+    "decoys": [
+      "clumsiness",
+      "laziness"
+    ],
+    "hebrew": "כשירות"
   },
   {
     "word": "competent",
@@ -63,16 +90,43 @@
     "l1Hebrew": "להשלים, תוספת משלימה"
   },
   {
-    "lemma": "complication",
-    "level": 6,
-    "chillSentence": "A sudden flat tire added a major complication to our trip.",
-    "sharpSentence": "Unexpected tissue inflammation introduced a severe clinical complication during the post-operative recovery phase.",
-    "l2Rephrase": "a problem making things harder",
-    "synonymDistractors": [
-      "a simple solution",
-      "a complete collapse"
+    "word": "complication",
+    "difficulty": 6,
+    "sentences": [
+      "The surgery had a serious complication.",
+      "The delay was a major complication.",
+      "Each new rule adds one more complication."
     ],
-    "l1Hebrew": "סיבוך"
+    "plainMeaning": "a new problem that makes a situation more difficult",
+    "everyday": "extra problem that makes things harder",
+    "everydays": [
+      "extra problem",
+      "extra problem",
+      "extra problem"
+    ],
+    "trueMeaningPair": {
+      "correct": "The surgery had a serious extra problem.",
+      "flippedLogic": "The surgery had a serious solution."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The surgery had a serious extra problem.",
+        "flippedLogic": "The surgery had a serious solution."
+      },
+      {
+        "correct": "The delay was a major extra problem.",
+        "flippedLogic": "The delay was a major benefit."
+      },
+      {
+        "correct": "Each new rule adds one more extra problem.",
+        "flippedLogic": "Each new rule adds one more benefit."
+      }
+    ],
+    "decoys": [
+      "solution",
+      "benefit"
+    ],
+    "hebrew": "סיבוך"
   },
   {
     "word": "comply",
@@ -160,16 +214,43 @@
     "l1Hebrew": "מרוכב, מורכב מכמה חלקים"
   },
   {
-    "lemma": "comprehension",
-    "level": 6,
-    "chillSentence": "His reading comprehension improved a lot after practicing every single evening.",
-    "sharpSentence": "Advanced neural network architectures now rival human language comprehension in specific constrained semantic domains.",
-    "l2Rephrase": "ability to understand something",
-    "synonymDistractors": [
-      "comprehensive plan",
-      "complete confusion"
+    "word": "comprehension",
+    "difficulty": 6,
+    "sentences": [
+      "Reading comprehension improves with practice.",
+      "The test checks listening comprehension.",
+      "His comprehension of the text was poor."
     ],
-    "l1Hebrew": "הבנה"
+    "plainMeaning": "the ability to understand something",
+    "everyday": "understanding of what is read or heard",
+    "everydays": [
+      "understanding",
+      "understanding",
+      "understanding"
+    ],
+    "trueMeaningPair": {
+      "correct": "Reading understanding improves with practice.",
+      "flippedLogic": "Reading confusion improves with practice."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Reading understanding improves with practice.",
+        "flippedLogic": "Reading confusion improves with practice."
+      },
+      {
+        "correct": "The test checks listening understanding.",
+        "flippedLogic": "The test checks listening memory."
+      },
+      {
+        "correct": "His understanding of the text was poor.",
+        "flippedLogic": "His memory of the text was poor."
+      }
+    ],
+    "decoys": [
+      "confusion",
+      "memory"
+    ],
+    "hebrew": "הבנה"
   },
   {
     "lemma": "computation",
@@ -467,40 +548,121 @@
     "l1Hebrew": "תודעה, הכרה"
   },
   {
-    "lemma": "consensus",
-    "level": 6,
-    "chillSentence": "The team reached a consensus on the new project timeline.",
-    "sharpSentence": "Scientific consensus on climate change is supported by decades of empirical observation data.",
-    "l2Rephrase": "general agreement among a group",
-    "synonymDistractors": [
-      "sharp division",
-      "individual opinion"
+    "word": "consensus",
+    "difficulty": 6,
+    "sentences": [
+      "The committee reached a consensus.",
+      "There is no consensus on the issue.",
+      "Scientists share a consensus about climate change."
     ],
-    "l1Hebrew": "קונצנזוס, הסכמה רחבה"
+    "plainMeaning": "agreement among all the people in a group",
+    "everyday": "general agreement",
+    "everydays": [
+      "general agreement",
+      "general agreement",
+      "general agreement"
+    ],
+    "trueMeaningPair": {
+      "correct": "The committee reached a general agreement.",
+      "flippedLogic": "The committee reached a dispute."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The committee reached a general agreement.",
+        "flippedLogic": "The committee reached a dispute."
+      },
+      {
+        "correct": "There is no general agreement on the issue.",
+        "flippedLogic": "There is no dispute on the issue."
+      },
+      {
+        "correct": "Scientists share a general agreement about climate change.",
+        "flippedLogic": "Scientists share a dispute about climate change."
+      }
+    ],
+    "decoys": [
+      "dispute",
+      "majority"
+    ],
+    "hebrew": "קונצנזוס"
   },
   {
-    "lemma": "consent",
-    "level": 6,
-    "chillSentence": "You need parental consent to join the after-school club trip.",
-    "sharpSentence": "Informed consent is a mandatory ethical requirement in modern biomedical research trials.",
-    "l2Rephrase": "permission to do something",
-    "synonymDistractors": [
-      "direct refusal",
-      "forced mandate"
+    "word": "consent",
+    "difficulty": 6,
+    "sentences": [
+      "She gave her consent to the surgery.",
+      "You need written consent from your parents.",
+      "Nothing happens without their consent."
     ],
-    "l1Hebrew": "הסכמה, רשות"
+    "plainMeaning": "permission to do something, or agreement to it",
+    "everyday": "permission to do something",
+    "everydays": [
+      "permission",
+      "permission",
+      "permission"
+    ],
+    "trueMeaningPair": {
+      "correct": "She gave her permission to the surgery.",
+      "flippedLogic": "She gave her refusal to the surgery."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She gave her permission to the surgery.",
+        "flippedLogic": "She gave her refusal to the surgery."
+      },
+      {
+        "correct": "You need written permission from your parents.",
+        "flippedLogic": "You need written refusal from your parents."
+      },
+      {
+        "correct": "Nothing happens without their permission.",
+        "flippedLogic": "Nothing happens without their demand."
+      }
+    ],
+    "decoys": [
+      "refusal",
+      "demand"
+    ],
+    "hebrew": "הסכמה"
   },
   {
-    "lemma": "conservation",
-    "level": 6,
-    "chillSentence": "Water conservation is crucial during the dry summer months here.",
-    "sharpSentence": "Energy conservation principles dictate that total energy within an isolated system remains constant.",
-    "l2Rephrase": "protection of natural resources",
-    "synonymDistractors": [
-      "rapid depletion",
-      "reckless waste"
+    "word": "conservation",
+    "difficulty": 6,
+    "sentences": [
+      "Water conservation is important in dry places.",
+      "The group works on wildlife conservation.",
+      "Energy conservation lowers your bills."
     ],
-    "l1Hebrew": "שימור"
+    "plainMeaning": "the protection of nature and natural resources",
+    "everyday": "protection of nature",
+    "everydays": [
+      "saving",
+      "protection",
+      "saving"
+    ],
+    "trueMeaningPair": {
+      "correct": "Water saving is important in dry places.",
+      "flippedLogic": "Water destruction is important in dry places."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Water saving is important in dry places.",
+        "flippedLogic": "Water destruction is important in dry places."
+      },
+      {
+        "correct": "The group works on wildlife protection.",
+        "flippedLogic": "The group works on wildlife destruction."
+      },
+      {
+        "correct": "Energy saving lowers your bills.",
+        "flippedLogic": "Energy pollution lowers your bills."
+      }
+    ],
+    "decoys": [
+      "destruction",
+      "pollution"
+    ],
+    "hebrew": "שימור"
   },
   {
     "word": "conserve",
@@ -578,16 +740,43 @@
     "l1Hebrew": "התייעצות"
   },
   {
-    "lemma": "consumption",
-    "level": 6,
-    "chillSentence": "Reducing plastic consumption helps protect our oceans and wildlife.",
-    "sharpSentence": "Energy consumption models help urban planners optimize smart grid electrical distribution networks.",
-    "l2Rephrase": "The act of using resources up.",
-    "synonymDistractors": [
-      "financial savings",
-      "waste disposal"
+    "word": "consumption",
+    "difficulty": 6,
+    "sentences": [
+      "Energy consumption rose last year.",
+      "The car has low fuel consumption.",
+      "Sugar consumption should be limited."
     ],
-    "l1Hebrew": "צריכה"
+    "plainMeaning": "the amount of something that is used, eaten or bought",
+    "everyday": "using up of goods or energy",
+    "everydays": [
+      "use",
+      "use",
+      "eating and drinking"
+    ],
+    "trueMeaningPair": {
+      "correct": "Energy use rose last year.",
+      "flippedLogic": "Energy production rose last year."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Energy use rose last year.",
+        "flippedLogic": "Energy production rose last year."
+      },
+      {
+        "correct": "The car has low fuel use.",
+        "flippedLogic": "The car has low fuel storage."
+      },
+      {
+        "correct": "Sugar eating and drinking should be limited.",
+        "flippedLogic": "Sugar storage should be limited."
+      }
+    ],
+    "decoys": [
+      "production",
+      "storage"
+    ],
+    "hebrew": "צריכה"
   },
   {
     "word": "container",
@@ -726,16 +915,43 @@
     "hebrew": "לסתור"
   },
   {
-    "lemma": "contradiction",
-    "level": 6,
-    "chillSentence": "Her actions were in direct contradiction to her previous promises.",
-    "sharpSentence": "Logical contradiction occurs when a formal statement simultaneously asserts both truth and falsity.",
-    "l2Rephrase": "A combination of opposing statements.",
-    "synonymDistractors": [
-      "perfect harmony",
-      "clear verification"
+    "word": "contradiction",
+    "difficulty": 6,
+    "sentences": [
+      "There is a clear contradiction in his story.",
+      "Her words were a direct contradiction of the facts.",
+      "The report contains one contradiction."
     ],
-    "l1Hebrew": "סתירה"
+    "plainMeaning": "a difference between two statements that cannot both be true",
+    "everyday": "statement that conflicts with another",
+    "everydays": [
+      "conflict",
+      "conflict",
+      "conflicting statement"
+    ],
+    "trueMeaningPair": {
+      "correct": "There is a clear conflict in his story.",
+      "flippedLogic": "There is a clear agreement in his story."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There is a clear conflict in his story.",
+        "flippedLogic": "There is a clear agreement in his story."
+      },
+      {
+        "correct": "Her words were a direct conflict of the facts.",
+        "flippedLogic": "Her words were a direct proof of the facts."
+      },
+      {
+        "correct": "The report contains one conflicting statement.",
+        "flippedLogic": "The report contains one agreement."
+      }
+    ],
+    "decoys": [
+      "agreement",
+      "proof"
+    ],
+    "hebrew": "סתירה"
   },
   {
     "word": "contradictory",
@@ -789,16 +1005,43 @@
     "l1Hebrew": "מנוגד"
   },
   {
-    "lemma": "controversy",
-    "level": 6,
-    "chillSentence": "The new school rule caused a big controversy among students.",
-    "sharpSentence": "The ethical controversy surrounding genetic editing sparked global debate among scientists and legislators.",
-    "l2Rephrase": "A long public disagreement or debate.",
-    "synonymDistractors": [
-      "Agreement",
-      "Celebration"
+    "word": "controversy",
+    "difficulty": 6,
+    "sentences": [
+      "The new law caused great controversy.",
+      "The film sparked controversy.",
+      "The controversy lasted for months."
     ],
-    "l1Hebrew": "מחלוקת"
+    "plainMeaning": "a long public argument about something",
+    "everyday": "public disagreement",
+    "everydays": [
+      "public argument",
+      "public argument",
+      "public argument"
+    ],
+    "trueMeaningPair": {
+      "correct": "The new law caused great public argument.",
+      "flippedLogic": "The new law caused great agreement."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The new law caused great public argument.",
+        "flippedLogic": "The new law caused great agreement."
+      },
+      {
+        "correct": "The film sparked public argument.",
+        "flippedLogic": "The film sparked celebration."
+      },
+      {
+        "correct": "The public argument lasted for months.",
+        "flippedLogic": "The celebration lasted for months."
+      }
+    ],
+    "decoys": [
+      "agreement",
+      "celebration"
+    ],
+    "hebrew": "מחלוקת"
   },
   {
     "lemma": "convergence",
@@ -1009,16 +1252,43 @@
     "l1Hebrew": "התכתבות / התאמה"
   },
   {
-    "lemma": "corruption",
-    "level": 6,
-    "chillSentence": "The political scandal involved widespread corruption among local city officials.",
-    "sharpSentence": "File encryption prevents data corruption during transmission across the network.",
-    "l2Rephrase": "dishonest behavior or damaged data",
-    "synonymDistractors": [
-      "complete purity",
-      "honest leadership"
+    "word": "corruption",
+    "difficulty": 6,
+    "sentences": [
+      "The mayor was charged with corruption.",
+      "Widespread corruption harms the economy.",
+      "The police fought corruption in the city."
     ],
-    "l1Hebrew": "שחיתות / פגימה"
+    "plainMeaning": "dishonest behavior by people in power",
+    "everyday": "dishonest use of power",
+    "everydays": [
+      "dishonest behavior",
+      "dishonest behavior",
+      "dishonest behavior"
+    ],
+    "trueMeaningPair": {
+      "correct": "The mayor was charged with dishonest behavior.",
+      "flippedLogic": "The mayor was charged with honesty."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The mayor was charged with dishonest behavior.",
+        "flippedLogic": "The mayor was charged with honesty."
+      },
+      {
+        "correct": "Widespread dishonest behavior harms the economy.",
+        "flippedLogic": "Widespread loyalty harms the economy."
+      },
+      {
+        "correct": "The police fought dishonest behavior in the city.",
+        "flippedLogic": "The police fought loyalty in the city."
+      }
+    ],
+    "decoys": [
+      "honesty",
+      "loyalty"
+    ],
+    "hebrew": "שחיתות"
   },
   {
     "word": "cortex",
@@ -2261,16 +2531,43 @@
     "l1Hebrew": "דיפוזיה"
   },
   {
-    "lemma": "dilemma",
-    "level": 6,
-    "chillSentence": "Choosing between pizza and sushi tonight is a real dilemma.",
-    "sharpSentence": "Researchers faced an ethical dilemma regarding patient privacy in the clinical trial.",
-    "l2Rephrase": "A difficult choice between options",
-    "synonymDistractors": [
-      "an easy solution",
-      "a clear rule"
+    "word": "dilemma",
+    "difficulty": 6,
+    "sentences": [
+      "She faced a difficult dilemma.",
+      "The dilemma kept him awake.",
+      "This is a real dilemma for the company."
     ],
-    "l1Hebrew": "דילמה"
+    "plainMeaning": "a situation in which you must choose between two bad options",
+    "everyday": "hard choice between two options",
+    "everydays": [
+      "hard choice",
+      "hard choice",
+      "hard choice"
+    ],
+    "trueMeaningPair": {
+      "correct": "She faced a difficult hard choice.",
+      "flippedLogic": "She faced a difficult solution."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She faced a difficult hard choice.",
+        "flippedLogic": "She faced a difficult solution."
+      },
+      {
+        "correct": "The hard choice kept him awake.",
+        "flippedLogic": "The solution kept him awake."
+      },
+      {
+        "correct": "This is a real hard choice for the company.",
+        "flippedLogic": "This is a real opportunity for the company."
+      }
+    ],
+    "decoys": [
+      "solution",
+      "opportunity"
+    ],
+    "hebrew": "דילמה"
   },
   {
     "word": "dilute",
@@ -2355,16 +2652,43 @@
     "l1Hebrew": "מוגבלות"
   },
   {
-    "lemma": "disadvantage",
-    "level": 6,
-    "chillSentence": "Playing games in the dark is a big disadvantage.",
-    "sharpSentence": "Lack of reliable internet access puts rural students at a severe educational disadvantage.",
-    "l2Rephrase": "An unfavorable condition or circumstance",
-    "synonymDistractors": [
-      "a hidden benefit",
-      "an unfair prize"
+    "word": "disadvantage",
+    "difficulty": 6,
+    "sentences": [
+      "Being short is a disadvantage in basketball.",
+      "The main disadvantage is the cost.",
+      "He started the race at a disadvantage."
     ],
-    "l1Hebrew": "חיסרון"
+    "plainMeaning": "something that makes your situation worse than others",
+    "everyday": "unfavorable condition",
+    "everydays": [
+      "drawback",
+      "drawback",
+      "weaker position"
+    ],
+    "trueMeaningPair": {
+      "correct": "Being short is a drawback in basketball.",
+      "flippedLogic": "Being short is a benefit in basketball."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Being short is a drawback in basketball.",
+        "flippedLogic": "Being short is a benefit in basketball."
+      },
+      {
+        "correct": "The main drawback is the cost.",
+        "flippedLogic": "The main advantage is the cost."
+      },
+      {
+        "correct": "He started the race at a weaker position.",
+        "flippedLogic": "He started the race at a benefit."
+      }
+    ],
+    "decoys": [
+      "advantage",
+      "benefit"
+    ],
+    "hebrew": "חיסרון"
   },
   {
     "lemma": "discharge",
