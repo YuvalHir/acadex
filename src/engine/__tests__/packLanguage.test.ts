@@ -51,7 +51,7 @@ describe('Phase 7 pack language', () => {
       for (const p of e.trueMeaningPairs ?? []) {
         for (const s of [p.correct, p.flippedLogic]) {
           if (/(^|\s)a\s+(?=[aeiou])(?!(uni|use|eu|one|once))/i.test(s) && !/like a or e/.test(s)) bad.push(`${e.word}: a+vowel: ${s}`);
-          if (/(^|\s)an\s+(?=[bcdfghjklmnpqrstvwxyz])(?!(hour|honest|heir))/i.test(s)) bad.push(`${e.word}: an+consonant: ${s}`);
+          if (/(^|\s)an\s+(?=[bcdfghjklmnpqrstvwxyz])(?!(hour|honest|honou?r|heir))/i.test(s)) bad.push(`${e.word}: an+consonant: ${s}`);
           if (/\b(\w+)\s+\1\b/i.test(s) && !/\b(had had|that that)\b/i.test(s)) bad.push(`${e.word}: repeated word: ${s}`);
           if (/^[a-z]/.test(s)) bad.push(`${e.word}: lowercase start: ${s}`);
         }

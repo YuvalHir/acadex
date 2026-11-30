@@ -10,7 +10,7 @@ export function flags(sentence, everyday, word) {
   const f = [];
   const s = sentence;
   if (/\ba\s+(?=[aeiou])/i.test(s) && !/\ba\s+(uni|use|eu|one|once|ubiq)/i.test(s)) f.push('a-before-vowel');
-  if (/\ban\s+(?=[bcdfghjklmnpqrstvwxyz])/i.test(s) && !/\ban\s+(hour|honest|heir)/i.test(s)) f.push('an-before-consonant');
+  if (/\ban\s+(?=[bcdfghjklmnpqrstvwxyz])/i.test(s) && !/\ban\s+(hour|honest|honou?r|heir)/i.test(s)) f.push('an-before-consonant');
   if (/\b(\w+)\s+\1\b/i.test(s)) f.push('repeated-word');
   if (/^[a-z]/.test(s)) f.push('lowercase-start');
   if (everyday && NP_LEAD.test(everyday)) f.push('noun-phrase-lead:' + everyday);
