@@ -436,20 +436,20 @@
       "squirt"
     ],
     "trueMeaningPair": {
-      "correct": "Spray the plants with water.",
+      "correct": "Squirt the plants with water.",
       "flippedLogic": "Pour the plants into water."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Spray the plants with water.",
+        "correct": "Squirt the plants with water.",
         "flippedLogic": "Pour the plants into water."
       },
       {
-        "correct": "Please spray the room with perfume.",
+        "correct": "Please squirt the room with perfume.",
         "flippedLogic": "Please sweep the room with a broom."
       },
       {
-        "correct": "He used a hose to spray the car.",
+        "correct": "He used a hose to squirt the car.",
         "flippedLogic": "He used a cloth to dry the car."
       }
     ],
@@ -514,20 +514,20 @@
       "pile"
     ],
     "trueMeaningPair": {
-      "correct": "Stack the plates neatly.",
+      "correct": "Pile the plates neatly.",
       "flippedLogic": "Scatter the plates around."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Stack the plates neatly.",
+        "correct": "Pile the plates neatly.",
         "flippedLogic": "Scatter the plates around."
       },
       {
-        "correct": "He began to stack the boxes.",
+        "correct": "He began to pile the boxes.",
         "flippedLogic": "He began to scatter the boxes."
       },
       {
-        "correct": "Please stack the books by the door.",
+        "correct": "Please pile the books by the door.",
         "flippedLogic": "Please spread the books across the floor."
       }
     ],
@@ -553,20 +553,20 @@
       "sports arena"
     ],
     "trueMeaningPair": {
-      "correct": "The team walked into the stadium.",
+      "correct": "The team walked into the sports arena.",
       "flippedLogic": "The team walked into the kitchen."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The team walked into the stadium.",
+        "correct": "The team walked into the sports arena.",
         "flippedLogic": "The team walked into the kitchen."
       },
       {
-        "correct": "The stadium holds fifty thousand fans.",
+        "correct": "The sports arena holds fifty thousand fans.",
         "flippedLogic": "The market holds fifty thousand fans."
       },
       {
-        "correct": "A new stadium opened last year.",
+        "correct": "A new sports arena opened last year.",
         "flippedLogic": "A new market opened last year."
       }
     ],
@@ -1157,20 +1157,20 @@
       "mild"
     ],
     "trueMeaningPair": {
-      "correct": "There is a subtle difference.",
+      "correct": "There is a slight difference.",
       "flippedLogic": "There is an obvious difference."
     },
     "trueMeaningPairs": [
       {
-        "correct": "There is a subtle difference.",
+        "correct": "There is a slight difference.",
         "flippedLogic": "There is an obvious difference."
       },
       {
-        "correct": "She gave a subtle hint.",
+        "correct": "She gave a slight hint.",
         "flippedLogic": "She gave an obvious hint."
       },
       {
-        "correct": "The soup has a subtle flavour.",
+        "correct": "The soup has a mild flavour.",
         "flippedLogic": "The soup has a strong flavour."
       }
     ],
@@ -1318,20 +1318,20 @@
       "operating doctor"
     ],
     "trueMeaningPair": {
-      "correct": "The surgeon washed her hands.",
+      "correct": "The operating doctor washed her hands.",
       "flippedLogic": "The patient washed her hands."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The surgeon washed her hands.",
+        "correct": "The operating doctor washed her hands.",
         "flippedLogic": "The patient washed her hands."
       },
       {
-        "correct": "He trained to become a surgeon.",
+        "correct": "He trained to become an operating doctor.",
         "flippedLogic": "He trained to become a pilot."
       },
       {
-        "correct": "A surgeon explained the risks.",
+        "correct": "An operating doctor explained the risks.",
         "flippedLogic": "A baker explained the risks."
       }
     ],
@@ -1542,20 +1542,20 @@
       "get bigger"
     ],
     "trueMeaningPair": {
-      "correct": "Her ankle began to swell.",
+      "correct": "Her ankle began to get bigger.",
       "flippedLogic": "Her ankle began to shrink."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Her ankle began to swell.",
+        "correct": "Her ankle began to get bigger.",
         "flippedLogic": "Her ankle began to shrink."
       },
       {
-        "correct": "Rivers swell after heavy rain.",
+        "correct": "Rivers get bigger after heavy rain.",
         "flippedLogic": "Rivers shrink after heavy rain."
       },
       {
-        "correct": "Beans swell in water.",
+        "correct": "Beans get bigger in water.",
         "flippedLogic": "Beans shrink in water."
       }
     ],
@@ -1581,20 +1581,20 @@
       "long blade"
     ],
     "trueMeaningPair": {
-      "correct": "The knight drew his sword.",
+      "correct": "The knight drew his long blade.",
       "flippedLogic": "The knight drew his shield."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The knight drew his sword.",
+        "correct": "The knight drew his long blade.",
         "flippedLogic": "The knight drew his shield."
       },
       {
-        "correct": "A sword hung on the wall.",
+        "correct": "A long blade hung on the wall.",
         "flippedLogic": "A shield hung on the wall."
       },
       {
-        "correct": "The sword was sharp.",
+        "correct": "The long blade was sharp.",
         "flippedLogic": "The shield was sharp."
       }
     ],
@@ -2092,20 +2092,20 @@
       "very"
     ],
     "trueMeaningPair": {
-      "correct": "I am terribly sorry.",
+      "correct": "I am very sorry.",
       "flippedLogic": "I am slightly sorry."
     },
     "trueMeaningPairs": [
       {
-        "correct": "I am terribly sorry.",
+        "correct": "I am very sorry.",
         "flippedLogic": "I am slightly sorry."
       },
       {
-        "correct": "It was terribly cold.",
+        "correct": "It was very cold.",
         "flippedLogic": "It was barely cold."
       },
       {
-        "correct": "She was terribly tired.",
+        "correct": "She was very tired.",
         "flippedLogic": "She was hardly tired."
       }
     ],
@@ -2428,20 +2428,20 @@
       "short thick finger"
     ],
     "trueMeaningPair": {
-      "correct": "She hurt her thumb in the door.",
+      "correct": "She hurt her short thick finger in the door.",
       "flippedLogic": "She hurt her toe in the door."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She hurt her thumb in the door.",
+        "correct": "She hurt her short thick finger in the door.",
         "flippedLogic": "She hurt her toe in the door."
       },
       {
-        "correct": "The thumb was swollen.",
+        "correct": "The short thick finger was swollen.",
         "flippedLogic": "The toe was swollen."
       },
       {
-        "correct": "He pressed it with his thumb.",
+        "correct": "He pressed it with his short thick finger.",
         "flippedLogic": "He pressed it with his wrist."
       }
     ],
@@ -2518,20 +2518,20 @@
       "poisonous"
     ],
     "trueMeaningPair": {
-      "correct": "The fumes are toxic.",
+      "correct": "The fumes are poisonous.",
       "flippedLogic": "The fumes are harmless."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The fumes are toxic.",
+        "correct": "The fumes are poisonous.",
         "flippedLogic": "The fumes are harmless."
       },
       {
-        "correct": "Some plants are toxic.",
+        "correct": "Some plants are poisonous.",
         "flippedLogic": "Some plants are harmless."
       },
       {
-        "correct": "The factory dumped toxic waste.",
+        "correct": "The factory dumped poisonous waste.",
         "flippedLogic": "The factory dumped harmless waste."
       }
     ],
@@ -2878,20 +2878,20 @@
       "carry"
     ],
     "trueMeaningPair": {
-      "correct": "Towers transmit radio signals.",
+      "correct": "Towers send radio signals.",
       "flippedLogic": "Towers block radio signals."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Towers transmit radio signals.",
+        "correct": "Towers send radio signals.",
         "flippedLogic": "Towers block radio signals."
       },
       {
-        "correct": "Mosquitoes can transmit disease.",
+        "correct": "Mosquitoes can pass on disease.",
         "flippedLogic": "Mosquitoes can cure disease."
       },
       {
-        "correct": "The cable will transmit data.",
+        "correct": "The cable will carry data.",
         "flippedLogic": "The cable will delete data."
       }
     ],
@@ -3073,20 +3073,20 @@
       "huge"
     ],
     "trueMeaningPair": {
-      "correct": "It was a tremendous success.",
+      "correct": "It was a huge success.",
       "flippedLogic": "It was a tiny success."
     },
     "trueMeaningPairs": [
       {
-        "correct": "It was a tremendous success.",
+        "correct": "It was a huge success.",
         "flippedLogic": "It was a tiny success."
       },
       {
-        "correct": "She showed tremendous courage.",
+        "correct": "She showed great courage.",
         "flippedLogic": "She showed little courage."
       },
       {
-        "correct": "A tremendous noise woke us.",
+        "correct": "A huge noise woke us.",
         "flippedLogic": "A faint noise woke us."
       }
     ],
@@ -3465,20 +3465,20 @@
       "weaken"
     ],
     "trueMeaningPair": {
-      "correct": "Rumours undermine trust.",
+      "correct": "Rumours weaken trust.",
       "flippedLogic": "Rumours build trust."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Rumours undermine trust.",
+        "correct": "Rumours weaken trust.",
         "flippedLogic": "Rumours build trust."
       },
       {
-        "correct": "Waves undermine the cliffs.",
+        "correct": "Waves wear away the cliffs.",
         "flippedLogic": "Waves protect the cliffs."
       },
       {
-        "correct": "Do not undermine her efforts.",
+        "correct": "Do not weaken her efforts.",
         "flippedLogic": "Do not praise her efforts."
       }
     ],
@@ -3504,20 +3504,20 @@
       "Below"
     ],
     "trueMeaningPair": {
-      "correct": "The keys are underneath the book.",
+      "correct": "The keys are below the book.",
       "flippedLogic": "The keys are above the book."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The keys are underneath the book.",
+        "correct": "The keys are below the book.",
         "flippedLogic": "The keys are above the book."
       },
       {
-        "correct": "He wore a vest underneath his shirt.",
+        "correct": "He wore a vest under his shirt.",
         "flippedLogic": "He wore a vest over his shirt."
       },
       {
-        "correct": "Underneath, the water was cold.",
+        "correct": "Below, the water was cold.",
         "flippedLogic": "On top, the water was cold."
       }
     ],
@@ -3667,20 +3667,20 @@
       "changeable"
     ],
     "trueMeaningPair": {
-      "correct": "The ladder is unstable.",
+      "correct": "The ladder is shaky.",
       "flippedLogic": "The ladder is steady."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The ladder is unstable.",
+        "correct": "The ladder is shaky.",
         "flippedLogic": "The ladder is steady."
       },
       {
-        "correct": "The country is politically unstable.",
+        "correct": "The country is politically shaky.",
         "flippedLogic": "The country is politically steady."
       },
       {
-        "correct": "He has an unstable temper.",
+        "correct": "He has a changeable temper.",
         "flippedLogic": "He has a steady temper."
       }
     ],
@@ -3745,20 +3745,20 @@
       "up"
     ],
     "trueMeaningPair": {
-      "correct": "The smoke rose upward.",
+      "correct": "The smoke rose higher.",
       "flippedLogic": "The smoke fell downward."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The smoke rose upward.",
+        "correct": "The smoke rose higher.",
         "flippedLogic": "The smoke fell downward."
       },
       {
-        "correct": "Prices moved upward.",
+        "correct": "Prices moved higher.",
         "flippedLogic": "Prices moved downward."
       },
       {
-        "correct": "She looked upward.",
+        "correct": "She looked up.",
         "flippedLogic": "She looked downward."
       }
     ],
@@ -4444,16 +4444,16 @@
       "workable"
     ],
     "trueMeaningPair": {
-      "correct": "It is a viable plan.",
+      "correct": "It is a workable plan.",
       "flippedLogic": "It is a hopeless plan."
     },
     "trueMeaningPairs": [
       {
-        "correct": "It is a viable plan.",
+        "correct": "It is a workable plan.",
         "flippedLogic": "It is a hopeless plan."
       },
       {
-        "correct": "Solar power is now viable.",
+        "correct": "Solar power is now workable.",
         "flippedLogic": "Solar power is now useless."
       },
       {
@@ -4531,11 +4531,11 @@
         "flippedLogic": "She takes a metal every day."
       },
       {
-        "correct": "Her diet lacks a vitamin.",
+        "correct": "Her diet lacks a health nutrient.",
         "flippedLogic": "Her diet lacks a metal."
       },
       {
-        "correct": "The doctor suggested a vitamin.",
+        "correct": "The doctor suggested a health nutrient.",
         "flippedLogic": "The doctor suggested a fuel."
       }
     ],
@@ -4756,16 +4756,16 @@
       "make cloth"
     ],
     "trueMeaningPair": {
-      "correct": "They weave baskets from reeds.",
+      "correct": "They make baskets from reeds.",
       "flippedLogic": "They cut baskets from reeds."
     },
     "trueMeaningPairs": [
       {
-        "correct": "They weave baskets from reeds.",
+        "correct": "They make baskets from reeds.",
         "flippedLogic": "They cut baskets from reeds."
       },
       {
-        "correct": "Spiders weave webs at night.",
+        "correct": "Spiders spin webs at night.",
         "flippedLogic": "Spiders break webs at night."
       },
       {
@@ -4795,20 +4795,20 @@
       "bread grain"
     ],
     "trueMeaningPair": {
-      "correct": "Farmers sow wheat in autumn.",
+      "correct": "Farmers sow bread grain in autumn.",
       "flippedLogic": "Farmers sow rice in autumn."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Farmers sow wheat in autumn.",
+        "correct": "Farmers sow bread grain in autumn.",
         "flippedLogic": "Farmers sow rice in autumn."
       },
       {
-        "correct": "The wheat was ready to cut.",
+        "correct": "The bread grain was ready to cut.",
         "flippedLogic": "The rice was ready to cut."
       },
       {
-        "correct": "They ground the wheat into flour.",
+        "correct": "They ground the bread grain into flour.",
         "flippedLogic": "They ground the rice into flour."
       }
     ],
@@ -4982,16 +4982,16 @@
       "rising agent"
     ],
     "trueMeaningPair": {
-      "correct": "Add yeast to the dough.",
+      "correct": "Add rising agent to the dough.",
       "flippedLogic": "Add salt to the dough."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Add yeast to the dough.",
+        "correct": "Add rising agent to the dough.",
         "flippedLogic": "Add salt to the dough."
       },
       {
-        "correct": "The yeast made the bread rise.",
+        "correct": "The rising agent made the bread rise.",
         "flippedLogic": "The salt made the bread rise."
       },
       {

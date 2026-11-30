@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "We met at the pub after work.",
+    "We met at the bar after work.",
     "We met at the bank after work."
    ],
    [
-    "The pub serves cold drinks.",
+    "The bar serves cold drinks.",
     "The library serves cold drinks."
    ],
    [
-    "He owns a pub in the village.",
+    "He owns a bar in the village.",
     "He owns a bank in the village."
    ]
   ]
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "They rent an apartment downtown.",
+    "They rent a flat downtown.",
     "They rent a farm downtown."
    ],
    [
-    "The apartment has two bedrooms.",
+    "The flat has two bedrooms.",
     "The barn has two bedrooms."
    ],
    [
-    "She moved into a new apartment.",
+    "She moved into a new flat.",
     "She moved into a new tent."
    ]
   ]
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "The band released a new album.",
+    "The band released a new record.",
     "The band released a new novel."
    ],
    [
-    "I listened to the whole album.",
+    "I listened to the whole record.",
     "I read the whole novel."
    ],
    [
-    "Her first album sold well.",
+    "Her first record sold well.",
     "Her first poster sold well."
    ]
   ]
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The town holds a festival every June.",
+    "The town holds a celebration every June.",
     "The town holds a funeral every June."
    ],
    [
-    "Thousands attended the music festival.",
+    "Thousands attended the music celebration.",
     "Thousands attended the music exam."
    ],
    [
-    "We went to the film festival.",
+    "We went to the film celebration.",
     "We went to the film exam."
    ]
   ]
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "She wrote a poem for him.",
+    "She wrote a verse for him.",
     "She wrote a recipe for him."
    ],
    [
-    "The poem rhymes.",
+    "The verse rhymes.",
     "The report rhymes."
    ],
    [
-    "Children learned the poem by heart.",
+    "Children learned the verse by heart.",
     "Children learned the recipe by heart."
    ]
   ]
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "Mars is a red planet.",
+    "Mars is a red world.",
     "Mars is a red star."
    ],
    [
-    "Scientists found a new planet.",
+    "Scientists found a new world.",
     "Scientists found a new star."
    ],
    [
-    "Earth is our home planet.",
+    "Earth is our home world.",
     "Earth is our home moon."
    ]
   ]
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "Students must hand in an essay on Friday.",
+    "Students must hand in a written piece on Friday.",
     "Students must hand in a poem on Friday."
    ],
    [
-    "The essay argues for change.",
+    "The written piece argues for change.",
     "The poem argues for change."
    ],
    [
-    "She wrote an essay about her trip.",
+    "She wrote a written piece about her trip.",
     "She wrote a novel about her trip."
    ]
   ]
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "A van delivered the parcels.",
+    "A small lorry delivered the parcels.",
     "A plane delivered the parcels."
    ],
    [
-    "He drives a white van.",
+    "He drives a white small lorry.",
     "He drives a white bicycle."
    ],
    [
-    "They loaded the van with boxes.",
+    "They loaded the small lorry with boxes.",
     "They loaded the bicycle with boxes."
    ]
   ]

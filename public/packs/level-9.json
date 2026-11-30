@@ -306,20 +306,20 @@
       "believable"
     ],
     "trueMeaningPair": {
-      "correct": "That is a plausible excuse.",
+      "correct": "That is a believable excuse.",
       "flippedLogic": "That is an absurd excuse."
     },
     "trueMeaningPairs": [
       {
-        "correct": "That is a plausible excuse.",
+        "correct": "That is a believable excuse.",
         "flippedLogic": "That is an absurd excuse."
       },
       {
-        "correct": "The story sounds plausible.",
+        "correct": "The story sounds believable.",
         "flippedLogic": "The story sounds absurd."
       },
       {
-        "correct": "A plausible theory was offered.",
+        "correct": "A believable theory was offered.",
         "flippedLogic": "An absurd theory was offered."
       }
     ],
@@ -1627,20 +1627,20 @@
       "say"
     ],
     "trueMeaningPair": {
-      "correct": "How do you pronounce this word?",
+      "correct": "How do you say this word?",
       "flippedLogic": "How do you spell this word?"
     },
     "trueMeaningPairs": [
       {
-        "correct": "How do you pronounce this word?",
+        "correct": "How do you say this word?",
         "flippedLogic": "How do you spell this word?"
       },
       {
-        "correct": "She cannot pronounce his name.",
+        "correct": "She cannot say his name.",
         "flippedLogic": "She cannot write his name."
       },
       {
-        "correct": "Please pronounce each letter.",
+        "correct": "Please say each letter.",
         "flippedLogic": "Please copy each letter."
       }
     ],
@@ -1874,20 +1874,20 @@
       "print"
     ],
     "trueMeaningPair": {
-      "correct": "The firm will publish her novel.",
+      "correct": "The firm will print her novel.",
       "flippedLogic": "The firm will hide her novel."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The firm will publish her novel.",
+        "correct": "The firm will print her novel.",
         "flippedLogic": "The firm will hide her novel."
       },
       {
-        "correct": "Scientists publish their results.",
+        "correct": "Scientists share their results.",
         "flippedLogic": "Scientists hide their results."
       },
       {
-        "correct": "They publish a weekly magazine.",
+        "correct": "They print a weekly magazine.",
         "flippedLogic": "They delete a weekly magazine."
       }
     ],
@@ -1991,20 +1991,20 @@
       "penalize"
     ],
     "trueMeaningPair": {
-      "correct": "Schools punish cheating.",
+      "correct": "Schools penalize cheating.",
       "flippedLogic": "Schools reward cheating."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Schools punish cheating.",
+        "correct": "Schools penalize cheating.",
         "flippedLogic": "Schools reward cheating."
       },
       {
-        "correct": "They did not punish the child.",
+        "correct": "They did not penalize the child.",
         "flippedLogic": "They did not praise the child."
       },
       {
-        "correct": "Judges may punish crimes with prison.",
+        "correct": "Judges may penalize crimes with prison.",
         "flippedLogic": "Judges may excuse crimes with prison."
       }
     ],
@@ -2069,20 +2069,20 @@
       "only"
     ],
     "trueMeaningPair": {
-      "correct": "It was purely a matter of luck.",
+      "correct": "It was only a matter of luck.",
       "flippedLogic": "It was partly a matter of luck."
     },
     "trueMeaningPairs": [
       {
-        "correct": "It was purely a matter of luck.",
+        "correct": "It was only a matter of luck.",
         "flippedLogic": "It was partly a matter of luck."
       },
       {
-        "correct": "She did it purely for fun.",
+        "correct": "She did it only for fun.",
         "flippedLogic": "She did it partly for fun."
       },
       {
-        "correct": "The story is purely invented.",
+        "correct": "The story is only invented.",
         "flippedLogic": "The story is partly invented."
       }
     ],
@@ -2420,16 +2420,16 @@
       "echo detector"
     ],
     "trueMeaningPair": {
-      "correct": "The radar showed a plane.",
+      "correct": "The echo detector showed a plane.",
       "flippedLogic": "The compass showed a plane."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The radar showed a plane.",
+        "correct": "The echo detector showed a plane.",
         "flippedLogic": "The compass showed a plane."
       },
       {
-        "correct": "The ship has a radar.",
+        "correct": "The ship has an echo detector.",
         "flippedLogic": "The ship has a compass."
       },
       {
@@ -2615,20 +2615,20 @@
       "by chance"
     ],
     "trueMeaningPair": {
-      "correct": "Names were picked randomly.",
+      "correct": "Names were picked by chance.",
       "flippedLogic": "Names were picked carefully."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Names were picked randomly.",
+        "correct": "Names were picked by chance.",
         "flippedLogic": "Names were picked carefully."
       },
       {
-        "correct": "The dots appear randomly.",
+        "correct": "The dots appear by chance.",
         "flippedLogic": "The dots appear in rows."
       },
       {
-        "correct": "He randomly opened a book.",
+        "correct": "He by chance opened a book.",
         "flippedLogic": "He carefully opened a book."
       }
     ],
@@ -2844,20 +2844,20 @@
       "gladly"
     ],
     "trueMeaningPair": {
-      "correct": "She readily agreed.",
+      "correct": "She gladly agreed.",
       "flippedLogic": "She reluctantly agreed."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She readily agreed.",
+        "correct": "She gladly agreed.",
         "flippedLogic": "She reluctantly agreed."
       },
       {
-        "correct": "Tickets are readily available.",
+        "correct": "Tickets are easily available.",
         "flippedLogic": "Tickets are barely available."
       },
       {
-        "correct": "He readily admitted the error.",
+        "correct": "He gladly admitted the error.",
         "flippedLogic": "He reluctantly admitted the error."
       }
     ],
@@ -2922,20 +2922,20 @@
       "practical"
     ],
     "trueMeaningPair": {
-      "correct": "Set a realistic goal.",
+      "correct": "Set a practical goal.",
       "flippedLogic": "Set a dreamy goal."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Set a realistic goal.",
+        "correct": "Set a practical goal.",
         "flippedLogic": "Set a dreamy goal."
       },
       {
-        "correct": "The plan is not realistic.",
+        "correct": "The plan is not practical.",
         "flippedLogic": "The plan is dreamy."
       },
       {
-        "correct": "Be realistic about the cost.",
+        "correct": "Be practical about the cost.",
         "flippedLogic": "Be dreamy about the cost."
       }
     ],
@@ -3013,20 +3013,20 @@
       "cooking instructions"
     ],
     "trueMeaningPair": {
-      "correct": "She followed the recipe carefully.",
+      "correct": "She followed the cooking instructions carefully.",
       "flippedLogic": "She followed the map carefully."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She followed the recipe carefully.",
+        "correct": "She followed the cooking instructions carefully.",
         "flippedLogic": "She followed the map carefully."
       },
       {
-        "correct": "My grandmother gave me the recipe.",
+        "correct": "My grandmother gave me the cooking instructions.",
         "flippedLogic": "My grandmother gave me the bill."
       },
       {
-        "correct": "The recipe needs three eggs.",
+        "correct": "The cooking instructions needs three eggs.",
         "flippedLogic": "The bill needs three eggs."
       }
     ],
@@ -3181,20 +3181,20 @@
       "strengthen"
     ],
     "trueMeaningPair": {
-      "correct": "Workers will reinforce the wall.",
+      "correct": "Workers will strengthen the wall.",
       "flippedLogic": "Workers will weaken the wall."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Workers will reinforce the wall.",
+        "correct": "Workers will strengthen the wall.",
         "flippedLogic": "Workers will weaken the wall."
       },
       {
-        "correct": "Practice helps reinforce learning.",
+        "correct": "Practice helps strengthen learning.",
         "flippedLogic": "Practice helps weaken learning."
       },
       {
-        "correct": "Steel bars reinforce concrete.",
+        "correct": "Steel bars strengthen concrete.",
         "flippedLogic": "Steel bars weaken concrete."
       }
     ],
@@ -3438,11 +3438,11 @@
         "flippedLogic": "It is easy to destroy the result."
       },
       {
-        "correct": "Artists reproduce famous paintings.",
+        "correct": "Artists copy famous paintings.",
         "flippedLogic": "Artists burn famous paintings."
       },
       {
-        "correct": "The machine can reproduce any sound.",
+        "correct": "The machine can copy any sound.",
         "flippedLogic": "The machine can erase any sound."
       }
     ],
@@ -4011,20 +4011,20 @@
       "machine worker"
     ],
     "trueMeaningPair": {
-      "correct": "A robot cleaned the floor.",
+      "correct": "A machine worker cleaned the floor.",
       "flippedLogic": "A statue cleaned the floor."
     },
     "trueMeaningPairs": [
       {
-        "correct": "A robot cleaned the floor.",
+        "correct": "A machine worker cleaned the floor.",
         "flippedLogic": "A statue cleaned the floor."
       },
       {
-        "correct": "The robot moved its arm.",
+        "correct": "The machine worker moved its arm.",
         "flippedLogic": "The statue moved its arm."
       },
       {
-        "correct": "They built a robot for the factory.",
+        "correct": "They built a machine worker for the factory.",
         "flippedLogic": "They built a statue for the factory."
       }
     ],
@@ -4050,20 +4050,20 @@
       "thick cord"
     ],
     "trueMeaningPair": {
-      "correct": "He tied the boat with a rope.",
+      "correct": "He tied the boat with a thick cord.",
       "flippedLogic": "He tied the boat with a ribbon."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He tied the boat with a rope.",
+        "correct": "He tied the boat with a thick cord.",
         "flippedLogic": "He tied the boat with a ribbon."
       },
       {
-        "correct": "The rope snapped.",
+        "correct": "The thick cord snapped.",
         "flippedLogic": "The chain snapped."
       },
       {
-        "correct": "They climbed up a rope.",
+        "correct": "They climbed up a thick cord.",
         "flippedLogic": "They climbed up a ribbon."
       }
     ],
@@ -4089,16 +4089,16 @@
       "switch"
     ],
     "trueMeaningPair": {
-      "correct": "The Earth will rotate once a day.",
+      "correct": "The Earth will turn once a day.",
       "flippedLogic": "The Earth will stop once a day."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The Earth will rotate once a day.",
+        "correct": "The Earth will turn once a day.",
         "flippedLogic": "The Earth will stop once a day."
       },
       {
-        "correct": "Rotate the wheel slowly.",
+        "correct": "Turn the wheel slowly.",
         "flippedLogic": "Hold the wheel still."
       },
       {
@@ -4180,7 +4180,7 @@
         "flippedLogic": "He began to open his eyes wide."
       },
       {
-        "correct": "Rub the glass until it shines.",
+        "correct": "Polish the glass until it shines.",
         "flippedLogic": "Break the glass until it shines."
       }
     ],
@@ -4827,12 +4827,12 @@
       "apart"
     ],
     "trueMeaningPair": {
-      "correct": "The two groups travelled separately.",
+      "correct": "The two groups travelled apart.",
       "flippedLogic": "The two groups travelled together."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The two groups travelled separately.",
+        "correct": "The two groups travelled apart.",
         "flippedLogic": "The two groups travelled together."
       },
       {
@@ -4840,7 +4840,7 @@
         "flippedLogic": "Please pay together."
       },
       {
-        "correct": "They live separately now.",
+        "correct": "They live apart now.",
         "flippedLogic": "They live together now."
       }
     ],
@@ -4918,20 +4918,20 @@
       "not deep"
     ],
     "trueMeaningPair": {
-      "correct": "The river is shallow here.",
+      "correct": "The river is not deep here.",
       "flippedLogic": "The river is deep here."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The river is shallow here.",
+        "correct": "The river is not deep here.",
         "flippedLogic": "The river is deep here."
       },
       {
-        "correct": "He dug a shallow hole.",
+        "correct": "He dug a small hole.",
         "flippedLogic": "He dug a deep hole."
       },
       {
-        "correct": "Children play in the shallow end.",
+        "correct": "Children play in the not deep end.",
         "flippedLogic": "Children play in the deep end."
       }
     ],
@@ -4957,20 +4957,20 @@
       "Soon"
     ],
     "trueMeaningPair": {
-      "correct": "The show starts shortly.",
+      "correct": "The show starts soon.",
       "flippedLogic": "The show started long ago."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The show starts shortly.",
+        "correct": "The show starts soon.",
         "flippedLogic": "The show started long ago."
       },
       {
-        "correct": "She left shortly after noon.",
+        "correct": "She left soon after noon.",
         "flippedLogic": "She left long after noon."
       },
       {
-        "correct": "Shortly, you will hear a bell.",
+        "correct": "Soon, you will hear a bell.",
         "flippedLogic": "Never, you will hear a bell."
       }
     ],
@@ -5082,20 +5082,20 @@
       "imitate"
     ],
     "trueMeaningPair": {
-      "correct": "Pilots simulate a storm in training.",
+      "correct": "Pilots imitate a storm in training.",
       "flippedLogic": "Pilots ignore a storm in training."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Pilots simulate a storm in training.",
+        "correct": "Pilots imitate a storm in training.",
         "flippedLogic": "Pilots ignore a storm in training."
       },
       {
-        "correct": "The game will simulate city life.",
+        "correct": "The game will imitate city life.",
         "flippedLogic": "The game will ruin city life."
       },
       {
-        "correct": "Computers simulate the weather.",
+        "correct": "Computers imitate the weather.",
         "flippedLogic": "Computers ignore the weather."
       }
     ],
@@ -5160,20 +5160,20 @@
       "at the same time"
     ],
     "trueMeaningPair": {
-      "correct": "They spoke simultaneously.",
+      "correct": "They spoke at the same time.",
       "flippedLogic": "They spoke one after another."
     },
     "trueMeaningPairs": [
       {
-        "correct": "They spoke simultaneously.",
+        "correct": "They spoke at the same time.",
         "flippedLogic": "They spoke one after another."
       },
       {
-        "correct": "Two lights flashed simultaneously.",
+        "correct": "Two lights flashed at the same time.",
         "flippedLogic": "Two lights flashed one by one."
       },
       {
-        "correct": "She cooks and reads simultaneously.",
+        "correct": "She cooks and reads at the same time.",
         "flippedLogic": "She cooks and reads one after the other."
       }
     ],
@@ -5316,20 +5316,20 @@
       "miss"
     ],
     "trueMeaningPair": {
-      "correct": "Do not skip breakfast.",
+      "correct": "Do not miss out on breakfast.",
       "flippedLogic": "Do not enjoy breakfast."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Do not skip breakfast.",
+        "correct": "Do not miss out on breakfast.",
         "flippedLogic": "Do not enjoy breakfast."
       },
       {
-        "correct": "You can skip this chapter.",
+        "correct": "You can leave out this chapter.",
         "flippedLogic": "You can study this chapter."
       },
       {
-        "correct": "He decided to skip the meeting.",
+        "correct": "He decided to miss the meeting.",
         "flippedLogic": "He decided to lead the meeting."
       }
     ],
@@ -5511,20 +5511,20 @@
       "long legless reptile"
     ],
     "trueMeaningPair": {
-      "correct": "A snake slid under the rock.",
+      "correct": "A long legless reptile slid under the rock.",
       "flippedLogic": "A lizard slid under the rock."
     },
     "trueMeaningPairs": [
       {
-        "correct": "A snake slid under the rock.",
+        "correct": "A long legless reptile slid under the rock.",
         "flippedLogic": "A lizard slid under the rock."
       },
       {
-        "correct": "The snake shed its skin.",
+        "correct": "The long legless reptile shed its skin.",
         "flippedLogic": "The worm shed its skin."
       },
       {
-        "correct": "She saw a snake in the grass.",
+        "correct": "She saw a long legless reptile in the grass.",
         "flippedLogic": "She saw a worm in the grass."
       }
     ],

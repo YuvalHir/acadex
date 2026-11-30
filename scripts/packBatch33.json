@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "Laughter filled the room.",
+    "The sound of amusement filled the room.",
     "Silence filled the room."
    ],
    [
-    "We heard laughter from the garden.",
+    "We heard the sound of amusement from the garden.",
     "We heard silence from the garden."
    ],
    [
-    "His joke was met with laughter.",
+    "His joke was met with the sound of amusement.",
     "His joke was met with silence."
    ]
   ]
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "He lives on a small pension.",
+    "He lives on a small retirement income.",
     "He lives on a small salary."
    ],
    [
-    "She will get a pension at sixty-five.",
+    "She will get a retirement income at sixty-five.",
     "She will get a salary at sixty-five."
    ],
    [
-    "The pension was paid monthly.",
+    "The retirement income was paid monthly.",
     "The salary was paid monthly."
    ]
   ]
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The ring is made of silver.",
+    "The ring is made of shiny grey metal.",
     "The ring is made of gold."
    ],
    [
-    "She polished the silver.",
+    "She polished the shiny grey metal.",
     "She polished the gold."
    ],
    [
-    "They sell silver at the market.",
+    "They sell shiny grey metal at the market.",
     "They sell gold at the market."
    ]
   ]
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "The ship reached the port at dawn.",
+    "The ship reached the harbour town at dawn.",
     "The ship reached the airport at dawn."
    ],
    [
-    "The port is busy in summer.",
+    "The harbour town is busy in summer.",
     "The airport is busy in summer."
    ],
    [
-    "He works at the port.",
+    "He works at the harbour town.",
     "He works at the airport."
    ]
   ]
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "The players walked onto the pitch.",
+    "The players walked onto the sports field.",
     "The players walked onto the stage."
    ],
    [
-    "The pitch was wet and muddy.",
+    "The sports field was wet and muddy.",
     "The stage was wet and muddy."
    ],
    [
-    "Fans ran onto the pitch.",
+    "Fans ran onto the sports field.",
     "Fans ran onto the stage."
    ]
   ]
@@ -211,11 +211,11 @@
    "The music improved her mood."
   ],
   "plainMeaning": "the way someone feels at a particular time",
-  "everyday": "state of feeling",
+  "everyday": "frame of mind",
   "everydays": [
-   "state of feeling",
-   "state of feeling",
-   "state of feeling"
+   "frame of mind",
+   "frame of mind",
+   "frame of mind"
   ],
   "hebrew": "מצב רוח",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "She was in a good mood.",
+    "She was in a good frame of mind.",
     "She was in a good costume."
    ],
    [
-    "His mood changed quickly.",
+    "His frame of mind changed quickly.",
     "His costume changed quickly."
    ],
    [
-    "The music improved her mood.",
+    "The music improved her frame of mind.",
     "The music improved her habit."
    ]
   ]
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "There is a crack in the cup.",
+    "There is a thin split in the cup.",
     "There is a hole in the cup."
    ],
    [
-    "A crack ran across the wall.",
+    "A thin split ran across the wall.",
     "A hole ran across the wall."
    ],
    [
-    "The crack grew wider.",
+    "The thin split grew wider.",
     "The hole grew wider."
    ]
   ]
@@ -330,11 +330,11 @@
     "A cough can be a cure."
    ],
    [
-    "The doctor asked about the symptom.",
+    "The doctor asked about the sign of illness.",
     "The doctor asked about the cure."
    ],
    [
-    "Fever is a common symptom.",
+    "Fever is a common sign of illness.",
     "Fever is a common cure."
    ]
   ]
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "It was the era of steam trains.",
+    "It was the long period of steam trains.",
     "It was the minute of steam trains."
    ],
    [
-    "A new era began after the war.",
+    "A new long period began after the war.",
     "A new moment began after the war."
    ],
    [
-    "Her music defined an era.",
+    "Her music defined a long period.",
     "Her music defined a moment."
    ]
   ]
@@ -394,15 +394,15 @@
   ],
   "pairs": [
    [
-    "There was no trace of the thief.",
+    "There was no tiny sign of the thief.",
     "There was no pile of the thief."
    ],
    [
-    "The test found a trace of poison.",
+    "The test found a tiny sign of poison.",
     "The test found a pile of poison."
    ],
    [
-    "A trace of smoke remained.",
+    "A tiny sign of smoke remained.",
     "A pile of smoke remained."
    ]
   ]

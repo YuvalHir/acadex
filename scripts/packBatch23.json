@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "Prices inevitably rise.",
+    "Prices unavoidably rise.",
     "Prices rarely rise."
    ],
    [
-    "Inevitably, someone complained.",
+    "Unavoidably, someone complained.",
     "Luckily, nobody complained."
    ],
    [
-    "The delay inevitably caused anger.",
+    "The delay unavoidably caused anger.",
     "The delay luckily caused calm."
    ]
   ]
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "The cake was incredibly sweet.",
+    "The cake was extremely sweet.",
     "The cake was slightly sweet."
    ],
    [
-    "She is incredibly brave.",
+    "She is extremely brave.",
     "She is slightly brave."
    ],
    [
-    "It was incredibly cold.",
+    "It was extremely cold.",
     "It was mildly cold."
    ]
   ]
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "Interestingly, the smallest team won.",
+    "Curiously, the smallest team won.",
     "Predictably, the smallest team won."
    ],
    [
-    "The data, interestingly, show no change.",
+    "The data, curiously, show no change.",
     "The data, sadly, show no change."
    ],
    [
-    "Interestingly, he never replied.",
+    "Curiously, he never replied.",
     "Sadly, he never replied."
    ]
   ]
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The two groups worked independently.",
+    "The two groups worked on their own.",
     "The two groups worked together."
    ],
    [
-    "She lives independently.",
+    "She lives on her own.",
     "She lives with her parents."
    ],
    [
-    "Each part runs independently.",
+    "Each part runs on its own.",
     "Each part runs together."
    ]
   ]
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "Each page was checked individually.",
+    "Each page was checked one by one.",
     "Each page was checked all at once."
    ],
    [
-    "The teacher spoke to us individually.",
+    "The teacher spoke to us one by one.",
     "The teacher spoke to us together."
    ],
    [
-    "The parts are sold individually.",
+    "The parts are sold one by one.",
     "The parts are sold as a set."
    ]
   ]
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "Historically, the town was poor.",
+    "In the past, the town was poor.",
     "Recently, the town was poor."
    ],
    [
-    "Historically, the river has flooded often.",
+    "In the past, the river has flooded often.",
     "Recently, the river has flooded often."
    ],
    [
-    "Historically, wool was a major export.",
+    "In the past, wool was a major export.",
     "Recently, wool was a major export."
    ]
   ]
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "Children grasp the idea quickly.",
+    "Children understand the idea quickly.",
     "Children miss the idea quickly."
    ],
    [
-    "I cannot grasp this rule.",
+    "I cannot understand this rule.",
     "I cannot forget this rule."
    ],
    [
-    "She did not grasp the problem.",
+    "She did not understand the problem.",
     "She did not forget the problem."
    ]
   ]
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "Insert the key and turn it.",
+    "Put in the key and turn it.",
     "Remove the key and turn it."
    ],
    [
-    "Please insert a coin.",
+    "Please put in a coin.",
     "Please remove a coin."
    ],
    [
-    "Insert a sentence after line three.",
+    "Add a sentence after line three.",
     "Delete a sentence after line three."
    ]
   ]
@@ -296,11 +296,11 @@
     "Nurses spill the vaccine."
    ],
    [
-    "Doctors inject patients with medicine.",
+    "Doctors treat patients with medicine.",
     "Doctors ignore patients with medicine."
    ],
    [
-    "They inject fluid into the vein.",
+    "They push fluid into the vein.",
     "They pour fluid on the floor."
    ]
   ]
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "Invert the bowl onto a plate.",
+    "Flip the bowl onto a plate.",
     "Place the bowl on a plate."
    ],
    [
-    "You can invert the image.",
+    "You can flip the image.",
     "You can crop the image."
    ],
    [
-    "Invert the cup to drain it.",
+    "Flip the cup to drain it.",
     "Fill the cup to drain it."
    ]
   ]
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "The kitchen smelled gross.",
+    "The kitchen smelled disgusting.",
     "The kitchen smelled lovely."
    ],
    [
-    "That soup looks gross.",
+    "That soup looks disgusting.",
     "That soup looks lovely."
    ],
    [
-    "The bathroom was gross.",
+    "The bathroom was disgusting.",
     "The bathroom was spotless."
    ]
   ]
@@ -394,15 +394,15 @@
   ],
   "pairs": [
    [
-    "Sunlight can degrade plastic.",
+    "Sunlight can wear down plastic.",
     "Sunlight can improve plastic."
    ],
    [
-    "Noise will degrade the signal.",
+    "Noise will weaken the signal.",
     "Noise will improve the signal."
    ],
    [
-    "Pollution can degrade the soil.",
+    "Pollution can wear down the soil.",
     "Pollution can improve the soil."
    ]
   ]
@@ -462,15 +462,15 @@
   ],
   "pairs": [
    [
-    "They will execute the plan tonight.",
+    "They will carry out the plan tonight.",
     "They will cancel the plan tonight."
    ],
    [
-    "Can the team execute the strategy?",
+    "Can the team carry out the strategy?",
     "Can the team abandon the strategy?"
    ],
    [
-    "She will execute every step.",
+    "She will carry out every step.",
     "She will skip every step."
    ]
   ]

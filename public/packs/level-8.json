@@ -171,20 +171,20 @@
       "university teacher"
     ],
     "trueMeaningPair": {
-      "correct": "The lecturer handed back the essays.",
+      "correct": "The university teacher handed back the essays.",
       "flippedLogic": "The student handed back the essays."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The lecturer handed back the essays.",
+        "correct": "The university teacher handed back the essays.",
         "flippedLogic": "The student handed back the essays."
       },
       {
-        "correct": "She is a lecturer in physics.",
+        "correct": "She is a university teacher in physics.",
         "flippedLogic": "She is a student in physics."
       },
       {
-        "correct": "A lecturer gave a talk on bees.",
+        "correct": "A university teacher gave a talk on bees.",
         "flippedLogic": "A cook gave a talk on bees."
       }
     ],
@@ -1507,20 +1507,20 @@
       "increase"
     ],
     "trueMeaningPair": {
-      "correct": "Firms maximize profit.",
+      "correct": "Firms increase profit.",
       "flippedLogic": "Firms ignore profit."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Firms maximize profit.",
+        "correct": "Firms increase profit.",
         "flippedLogic": "Firms ignore profit."
       },
       {
-        "correct": "Sit near the window to maximize the view.",
+        "correct": "Sit near the window to get the most from the view.",
         "flippedLogic": "Sit near the wall to hide the view."
       },
       {
-        "correct": "We want to maximize results.",
+        "correct": "We want to increase results.",
         "flippedLogic": "We want to waste results."
       }
     ],
@@ -1699,20 +1699,20 @@
       "learn by heart"
     ],
     "trueMeaningPair": {
-      "correct": "Actors memorize their lines.",
+      "correct": "Actors learn by heart their lines.",
       "flippedLogic": "Actors forget their lines."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Actors memorize their lines.",
+        "correct": "Actors learn by heart their lines.",
         "flippedLogic": "Actors forget their lines."
       },
       {
-        "correct": "I tried to memorize the poem.",
+        "correct": "I tried to learn by heart the poem.",
         "flippedLogic": "I tried to forget the poem."
       },
       {
-        "correct": "You must memorize the code.",
+        "correct": "You must learn by heart the code.",
         "flippedLogic": "You must forget the code."
       }
     ],
@@ -2865,16 +2865,16 @@
       "bare"
     ],
     "trueMeaningPair": {
-      "correct": "The baby was naked.",
+      "correct": "The baby was bare.",
       "flippedLogic": "The baby was dressed."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The baby was naked.",
+        "correct": "The baby was bare.",
         "flippedLogic": "The baby was dressed."
       },
       {
-        "correct": "The naked tree stood alone.",
+        "correct": "The bare tree stood alone.",
         "flippedLogic": "The leafy tree stood alone."
       },
       {
@@ -2904,20 +2904,20 @@
       "that is"
     ],
     "trueMeaningPair": {
-      "correct": "One thing mattered, namely speed.",
+      "correct": "One thing mattered, that is speed.",
       "flippedLogic": "One thing mattered, perhaps speed."
     },
     "trueMeaningPairs": [
       {
-        "correct": "One thing mattered, namely speed.",
+        "correct": "One thing mattered, that is speed.",
         "flippedLogic": "One thing mattered, perhaps speed."
       },
       {
-        "correct": "Two cities, namely Rome and Paris, joined.",
+        "correct": "Two cities, that is Rome and Paris, joined.",
         "flippedLogic": "Two cities, maybe Rome and Paris, joined."
       },
       {
-        "correct": "He lacked one skill, namely patience.",
+        "correct": "He lacked one skill, that is patience.",
         "flippedLogic": "He lacked one skill, maybe patience."
       }
     ],
@@ -2943,20 +2943,20 @@
       "unkind"
     ],
     "trueMeaningPair": {
-      "correct": "That was a nasty surprise.",
+      "correct": "That was an unpleasant surprise.",
       "flippedLogic": "That was a pleasant surprise."
     },
     "trueMeaningPairs": [
       {
-        "correct": "That was a nasty surprise.",
+        "correct": "That was an unpleasant surprise.",
         "flippedLogic": "That was a pleasant surprise."
       },
       {
-        "correct": "She has a nasty cough.",
+        "correct": "She has a bad cough.",
         "flippedLogic": "She has a mild cough."
       },
       {
-        "correct": "He made a nasty remark.",
+        "correct": "He made an unkind remark.",
         "flippedLogic": "He made a kind remark."
       }
     ],
@@ -3021,20 +3021,20 @@
       "tidy"
     ],
     "trueMeaningPair": {
-      "correct": "Her room is always neat.",
+      "correct": "Her room is always tidy.",
       "flippedLogic": "Her room is always messy."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Her room is always neat.",
+        "correct": "Her room is always tidy.",
         "flippedLogic": "Her room is always messy."
       },
       {
-        "correct": "He has neat handwriting.",
+        "correct": "He has tidy handwriting.",
         "flippedLogic": "He has messy handwriting."
       },
       {
-        "correct": "Keep the desk neat.",
+        "correct": "Keep the desk tidy.",
         "flippedLogic": "Keep the desk messy."
       }
     ],
@@ -3262,20 +3262,20 @@
       "politely"
     ],
     "trueMeaningPair": {
-      "correct": "She dresses nicely.",
+      "correct": "She dresses well.",
       "flippedLogic": "She dresses badly."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She dresses nicely.",
+        "correct": "She dresses well.",
         "flippedLogic": "She dresses badly."
       },
       {
-        "correct": "The plan worked out nicely.",
+        "correct": "The plan worked out well.",
         "flippedLogic": "The plan worked out badly."
       },
       {
-        "correct": "Ask nicely.",
+        "correct": "Ask politely.",
         "flippedLogic": "Ask rudely."
       }
     ],
@@ -3379,20 +3379,20 @@
       "honourable"
     ],
     "trueMeaningPair": {
-      "correct": "It was a noble act.",
+      "correct": "It was a honourable act.",
       "flippedLogic": "It was a selfish act."
     },
     "trueMeaningPairs": [
       {
-        "correct": "It was a noble act.",
+        "correct": "It was a honourable act.",
         "flippedLogic": "It was a selfish act."
       },
       {
-        "correct": "She had a noble aim.",
+        "correct": "She had a honourable aim.",
         "flippedLogic": "She had a selfish aim."
       },
       {
-        "correct": "He is a noble man.",
+        "correct": "He is a honourable man.",
         "flippedLogic": "He is a selfish man."
       }
     ],
@@ -3457,20 +3457,20 @@
       "loud"
     ],
     "trueMeaningPair": {
-      "correct": "The street is noisy at night.",
+      "correct": "The street is loud at night.",
       "flippedLogic": "The street is quiet at night."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The street is noisy at night.",
+        "correct": "The street is loud at night.",
         "flippedLogic": "The street is quiet at night."
       },
       {
-        "correct": "A noisy crowd gathered.",
+        "correct": "A loud crowd gathered.",
         "flippedLogic": "A silent crowd gathered."
       },
       {
-        "correct": "The kids were noisy.",
+        "correct": "The kids were loud.",
         "flippedLogic": "The kids were quiet."
       }
     ],
@@ -3529,11 +3529,11 @@
         "flippedLogic": "It was hard, so she lost."
       },
       {
-        "correct": "The test is short, but nonetheless useful.",
+        "correct": "The test is short, but still useful.",
         "flippedLogic": "The test is short, therefore useless."
       },
       {
-        "correct": "He was tired and nonetheless smiled.",
+        "correct": "He was tired and still smiled.",
         "flippedLogic": "He was tired and therefore wept."
       }
     ],
@@ -4320,20 +4320,20 @@
       "far-out"
     ],
     "trueMeaningPair": {
-      "correct": "Paint the outer walls.",
+      "correct": "Paint the outside walls.",
       "flippedLogic": "Paint the inner walls."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Paint the outer walls.",
+        "correct": "Paint the outside walls.",
         "flippedLogic": "Paint the inner walls."
       },
       {
-        "correct": "The outer layer is hard.",
+        "correct": "The outside layer is hard.",
         "flippedLogic": "The inner layer is hard."
       },
       {
-        "correct": "She lives in the outer suburbs.",
+        "correct": "She lives in the far-out suburbs.",
         "flippedLogic": "She lives in the central suburbs."
       }
     ],
@@ -4398,20 +4398,20 @@
       "above"
     ],
     "trueMeaningPair": {
-      "correct": "A plane flew overhead.",
+      "correct": "A plane flew above.",
       "flippedLogic": "A plane flew below."
     },
     "trueMeaningPairs": [
       {
-        "correct": "A plane flew overhead.",
+        "correct": "A plane flew above.",
         "flippedLogic": "A plane flew below."
       },
       {
-        "correct": "The lamp hangs overhead.",
+        "correct": "The lamp hangs above.",
         "flippedLogic": "The lamp hangs below."
       },
       {
-        "correct": "Birds circled overhead.",
+        "correct": "Birds circled above.",
         "flippedLogic": "Birds circled underground."
       }
     ],
@@ -4570,11 +4570,11 @@
         "flippedLogic": "I felt a gentle touch."
       },
       {
-        "correct": "It was a painful goodbye.",
+        "correct": "It was a hard goodbye.",
         "flippedLogic": "It was a cheerful goodbye."
       },
       {
-        "correct": "My knee feels painful.",
+        "correct": "My knee feels sore.",
         "flippedLogic": "My knee feels fine."
       }
     ],
@@ -4816,20 +4816,20 @@
       "in part"
     ],
     "trueMeaningPair": {
-      "correct": "The road is partially closed.",
+      "correct": "The road is in part closed.",
       "flippedLogic": "The road is fully closed."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The road is partially closed.",
+        "correct": "The road is in part closed.",
         "flippedLogic": "The road is fully closed."
       },
       {
-        "correct": "She was partially right.",
+        "correct": "She was in part right.",
         "flippedLogic": "She was fully right."
       },
       {
-        "correct": "The bridge partially collapsed.",
+        "correct": "The bridge in part collapsed.",
         "flippedLogic": "The bridge fully collapsed."
       }
     ],
@@ -5011,20 +5011,20 @@
       "regular"
     ],
     "trueMeaningPair": {
-      "correct": "Make periodic checks.",
+      "correct": "Make regular checks.",
       "flippedLogic": "Make constant checks."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Make periodic checks.",
+        "correct": "Make regular checks.",
         "flippedLogic": "Make constant checks."
       },
       {
-        "correct": "She gets periodic headaches.",
+        "correct": "She gets regular headaches.",
         "flippedLogic": "She gets constant headaches."
       },
       {
-        "correct": "The report has periodic updates.",
+        "correct": "The report has regular updates.",
         "flippedLogic": "The report has no updates."
       }
     ],

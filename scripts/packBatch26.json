@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "Spray the plants with water.",
+    "Squirt the plants with water.",
     "Pour the plants into water."
    ],
    [
-    "Please spray the room with perfume.",
+    "Please squirt the room with perfume.",
     "Please sweep the room with a broom."
    ],
    [
-    "He used a hose to spray the car.",
+    "He used a hose to squirt the car.",
     "He used a cloth to dry the car."
    ]
   ]
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "Her ankle began to swell.",
+    "Her ankle began to get bigger.",
     "Her ankle began to shrink."
    ],
    [
-    "Rivers swell after heavy rain.",
+    "Rivers get bigger after heavy rain.",
     "Rivers shrink after heavy rain."
    ],
    [
-    "Beans swell in water.",
+    "Beans get bigger in water.",
     "Beans shrink in water."
    ]
   ]
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "There is a subtle difference.",
+    "There is a slight difference.",
     "There is an obvious difference."
    ],
    [
-    "She gave a subtle hint.",
+    "She gave a slight hint.",
     "She gave an obvious hint."
    ],
    [
-    "The soup has a subtle flavour.",
+    "The soup has a mild flavour.",
     "The soup has a strong flavour."
    ]
   ]
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "It was a tremendous success.",
+    "It was a huge success.",
     "It was a tiny success."
    ],
    [
-    "She showed tremendous courage.",
+    "She showed great courage.",
     "She showed little courage."
    ],
    [
-    "A tremendous noise woke us.",
+    "A huge noise woke us.",
     "A faint noise woke us."
    ]
   ]
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "I am terribly sorry.",
+    "I am very sorry.",
     "I am slightly sorry."
    ],
    [
-    "It was terribly cold.",
+    "It was very cold.",
     "It was barely cold."
    ],
    [
-    "She was terribly tired.",
+    "She was very tired.",
     "She was hardly tired."
    ]
   ]
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "The ladder is unstable.",
+    "The ladder is shaky.",
     "The ladder is steady."
    ],
    [
-    "The country is politically unstable.",
+    "The country is politically shaky.",
     "The country is politically steady."
    ],
    [
-    "He has an unstable temper.",
+    "He has a changeable temper.",
     "He has a steady temper."
    ]
   ]
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "The smoke rose upward.",
+    "The smoke rose higher.",
     "The smoke fell downward."
    ],
    [
-    "Prices moved upward.",
+    "Prices moved higher.",
     "Prices moved downward."
    ],
    [
-    "She looked upward.",
+    "She looked up.",
     "She looked downward."
    ]
   ]
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "The keys are underneath the book.",
+    "The keys are below the book.",
     "The keys are above the book."
    ],
    [
-    "He wore a vest underneath his shirt.",
+    "He wore a vest under his shirt.",
     "He wore a vest over his shirt."
    ],
    [
-    "Underneath, the water was cold.",
+    "Below, the water was cold.",
     "On top, the water was cold."
    ]
   ]
@@ -292,11 +292,11 @@
   ],
   "pairs": [
    [
-    "They weave baskets from reeds.",
+    "They make baskets from reeds.",
     "They cut baskets from reeds."
    ],
    [
-    "Spiders weave webs at night.",
+    "Spiders spin webs at night.",
     "Spiders break webs at night."
    ],
    [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "Rumours undermine trust.",
+    "Rumours weaken trust.",
     "Rumours build trust."
    ],
    [
-    "Waves undermine the cliffs.",
+    "Waves wear away the cliffs.",
     "Waves protect the cliffs."
    ],
    [
-    "Do not undermine her efforts.",
+    "Do not weaken her efforts.",
     "Do not praise her efforts."
    ]
   ]
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "Towers transmit radio signals.",
+    "Towers send radio signals.",
     "Towers block radio signals."
    ],
    [
-    "Mosquitoes can transmit disease.",
+    "Mosquitoes can pass on disease.",
     "Mosquitoes can cure disease."
    ],
    [
-    "The cable will transmit data.",
+    "The cable will carry data.",
     "The cable will delete data."
    ]
   ]
@@ -394,15 +394,15 @@
   ],
   "pairs": [
    [
-    "Stack the plates neatly.",
+    "Pile the plates neatly.",
     "Scatter the plates around."
    ],
    [
-    "He began to stack the boxes.",
+    "He began to pile the boxes.",
     "He began to scatter the boxes."
    ],
    [
-    "Please stack the books by the door.",
+    "Please pile the books by the door.",
     "Please spread the books across the floor."
    ]
   ]
@@ -428,15 +428,15 @@
   ],
   "pairs": [
    [
-    "The fumes are toxic.",
+    "The fumes are poisonous.",
     "The fumes are harmless."
    ],
    [
-    "Some plants are toxic.",
+    "Some plants are poisonous.",
     "Some plants are harmless."
    ],
    [
-    "The factory dumped toxic waste.",
+    "The factory dumped poisonous waste.",
     "The factory dumped harmless waste."
    ]
   ]
@@ -462,11 +462,11 @@
   ],
   "pairs": [
    [
-    "It is a viable plan.",
+    "It is a workable plan.",
     "It is a hopeless plan."
    ],
    [
-    "Solar power is now viable.",
+    "Solar power is now workable.",
     "Solar power is now useless."
    ],
    [

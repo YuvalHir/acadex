@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "We went to the cinema on Friday.",
+    "We went to the film theatre on Friday.",
     "We went to the library on Friday."
    ],
    [
-    "The cinema was full.",
+    "The film theatre was full.",
     "The museum was full."
    ],
    [
-    "A new cinema opened downtown.",
+    "A new film theatre opened downtown.",
     "A new museum opened downtown."
    ]
   ]
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "She works at a clinic near the station.",
+    "She works at a small medical centre near the station.",
     "She works at a bank near the station."
    ],
    [
-    "The clinic opens at eight.",
+    "The small medical centre opens at eight.",
     "The bank opens at eight."
    ],
    [
-    "He visited the clinic for a check-up.",
+    "He visited the small medical centre for a check-up.",
     "He visited the school for a check-up."
    ]
   ]
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "Students walk across the campus.",
+    "Students walk across the university grounds.",
     "Students walk across the airport."
    ],
    [
-    "The campus has a large library.",
+    "The university grounds has a large library.",
     "The factory has a large library."
    ],
    [
-    "She lives on campus.",
+    "She lives on university grounds.",
     "She lives on the airport."
    ]
   ]
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "She filled the bucket with water.",
+    "She filled the open pail with water.",
     "She filled the bottle with water."
    ],
    [
-    "The bucket was full of sand.",
+    "The open pail was full of sand.",
     "The lid was full of sand."
    ],
    [
-    "He carried a bucket to the well.",
+    "He carried an open pail to the well.",
     "He carried a lid to the well."
    ]
   ]
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "The wine is stored in a barrel.",
+    "The wine is stored in a round wooden cask.",
     "The wine is stored in a bag."
    ],
    [
-    "The barrel rolled down the hill.",
+    "The round wooden cask rolled down the hill.",
     "The box rolled down the hill."
    ],
    [
-    "They filled the barrel with oil.",
+    "They filled the round wooden cask with oil.",
     "They filled the bag with oil."
    ]
   ]
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "The bullet missed him.",
+    "The gun projectile missed him.",
     "The arrow missed him."
    ],
    [
-    "A bullet hit the wall.",
+    "A gun projectile hit the wall.",
     "A stone hit the wall."
    ],
    [
-    "The police found a bullet.",
+    "The police found a gun projectile.",
     "The police found a stone."
    ]
   ]
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "The potter shaped the clay.",
+    "The potter shaped the sticky earth.",
     "The potter shaped the glass."
    ],
    [
-    "The clay was wet and soft.",
+    "The sticky earth was wet and soft.",
     "The glass was wet and soft."
    ],
    [
-    "They made a bowl from clay.",
+    "They made a bowl from sticky earth.",
     "They made a bowl from gravel."
    ]
   ]
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "The archer shot an arrow.",
+    "The archer shot a pointed shot stick.",
     "The archer shot a stone."
    ],
    [
-    "An arrow hit the target.",
+    "A pointed shot stick hit the target.",
     "A stone hit the target."
    ],
    [
-    "He pulled the arrow from his bag.",
+    "He pulled the pointed shot stick from his bag.",
     "He pulled the spear from his bag."
    ]
   ]
@@ -292,11 +292,11 @@
   ],
   "pairs": [
    [
-    "We played chess all afternoon.",
+    "We played board game of kings all afternoon.",
     "We played football all afternoon."
    ],
    [
-    "Chess takes years to master.",
+    "The board game of kings takes years to master.",
     "Football takes years to master."
    ],
    [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "She listens to jazz in the evening.",
+    "She listens to improvised music in the evening.",
     "She listens to opera in the evening."
    ],
    [
-    "The band plays jazz on Fridays.",
+    "The band plays improvised music on Fridays.",
     "The band plays opera on Fridays."
    ],
    [
-    "He studied jazz at college.",
+    "He studied improvised music at college.",
     "He studied opera at college."
    ]
   ]
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "The goat ate the grass.",
+    "The horned farm animal ate the grass.",
     "The pig ate the grass."
    ],
    [
-    "A goat gave birth in spring.",
+    "A horned farm animal gave birth in spring.",
     "A pig gave birth in spring."
    ],
    [
-    "They keep a goat for milk.",
+    "They keep a horned farm animal for milk.",
     "They keep a pig for milk."
    ]
   ]

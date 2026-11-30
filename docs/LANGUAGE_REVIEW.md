@@ -25,3 +25,9 @@ eliminate (b9), consult (b9), pour (b11), trap (b12), activate (b13), translate 
 
 ## Still open
 - Batches 4 to 83 not yet read in full. Heuristic flags remaining are person phrases ("the person who ...") that read correctly but are wordy.
+
+## Defect found and fixed: target word left inside Meaning paraphrases (batches 16 to 34)
+- In batches 16 to 34, 730 Meaning pair texts (pair[0], rarely pair[1]) still contained the target word itself, so the "paraphrase" was identical to the sentence. Found while reading batch 17.
+- Fixed with scripts/fixTargetInPairs.py (replaces the word with that sentence's everyday phrase, repairs a/an), plus manual fixes for bread (b28), mood (b33, now "frame of mind") and owe (b34).
+- Regression test added in packLanguage.test.ts: no paraphrase may contain its own target word. It passes for all 111 batches.
+- Batches 16 to 34 should still be read again in their corrected form (the per-sentence everyday phrases for some words carry context words, so check the substituted text reads well).

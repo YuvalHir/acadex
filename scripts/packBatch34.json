@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "I owe you ten shekels.",
+    "I have to pay you ten shekels.",
     "I lend you ten shekels."
    ],
    [
-    "They owe the bank a lot of money.",
+    "They have to pay the bank a lot of money.",
     "They lend the bank a lot of money."
    ],
    [
-    "How much do we owe?",
+    "How much do we have to pay?",
     "How much do we earn?"
    ]
   ]
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "Wood will float.",
+    "Wood will stay on top of the water.",
     "Wood will sink."
    ],
    [
-    "The boat began to float away.",
+    "The boat began to drift away.",
     "The boat began to sink down."
    ],
    [
-    "Can you float?",
+    "Can you stay up on the water?",
     "Can you sink?"
    ]
   ]
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "The balloon will burst.",
+    "The balloon will split open.",
     "The balloon will inflate."
    ],
    [
-    "A pipe can burst in winter.",
+    "A pipe can split open in winter.",
     "A pipe can melt in winter."
    ],
    [
-    "The bubble began to burst.",
+    "The bubble began to split open.",
     "The bubble began to grow."
    ]
   ]
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "Teachers praise hard work.",
+    "Teachers say good things about hard work.",
     "Teachers blame hard work."
    ],
    [
-    "The critics will praise the film.",
+    "The critics will say good things about the film.",
     "The critics will blame the film."
    ],
    [
-    "She did not praise anyone.",
+    "She did not say good things about anyone.",
     "She did not blame anyone."
    ]
   ]
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "Please whisper in the library.",
+    "Please speak very softly in the library.",
     "Please shout in the library."
    ],
    [
-    "He began to whisper a secret.",
+    "He began to speak very softly a secret.",
     "He began to shout a secret."
    ],
    [
-    "The children whisper during the film.",
+    "The children speak very softly during the film.",
     "The children shout during the film."
    ]
   ]
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "Do not hesitate to call.",
+    "Do not pause to call.",
     "Do not rush to call."
    ],
    [
-    "She did not hesitate for a second.",
+    "She did not pause for a second.",
     "She did not rush for a second."
    ],
    [
-    "He began to hesitate at the door.",
+    "He began to pause at the door.",
     "He began to rush at the door."
    ]
   ]
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "The host will greet the guests.",
+    "The host will say hello to the guests.",
     "The host will ignore the guests."
    ],
    [
-    "She went to greet her uncle.",
+    "She went to say hello to her uncle.",
     "She went to ignore her uncle."
    ],
    [
-    "Dogs greet their owners with joy.",
+    "Dogs say hello to their owners with joy.",
     "Dogs ignore their owners with joy."
    ]
   ]
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "The sun began to shine.",
+    "The sun began to give out light.",
     "The sun began to fade."
    ],
    [
-    "Stars shine at night.",
+    "Stars give out light at night.",
     "Stars fade at night."
    ],
    [
-    "Her shoes shine like glass.",
+    "Her shoes gleam like glass.",
     "Her shoes fade like glass."
    ]
   ]
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "She tried to glance at the clock.",
+    "She tried to take a quick look at the clock.",
     "She tried to stare at the clock."
    ],
    [
-    "He did not even glance at me.",
+    "He did not even take a quick look at me.",
     "He did not even stare at me."
    ],
    [
-    "I will glance at the report.",
+    "I will take a quick look at the report.",
     "I will study the report."
    ]
   ]
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "The dog did not bite me.",
+    "The dog did not nip me.",
     "The dog did not lick me."
    ],
    [
-    "Do not bite your nails.",
+    "Do not chew your nails.",
     "Do not kiss your nails."
    ],
    [
-    "Mosquitoes bite at night.",
+    "Mosquitoes sting at night.",
     "Mosquitoes sleep at night."
    ]
   ]
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "We have to hurry to catch the bus.",
+    "We have to move quickly to catch the bus.",
     "We have to stroll to catch the bus."
    ],
    [
-    "There is no need to hurry.",
+    "There is no need to move quickly.",
     "There is no need to stroll."
    ],
    [
-    "She began to hurry down the stairs.",
+    "She began to move quickly down the stairs.",
     "She began to stroll down the stairs."
    ]
   ]
@@ -394,15 +394,15 @@
   ],
   "pairs": [
    [
-    "The dog will chase the ball.",
+    "The dog will run after the ball.",
     "The dog will flee the ball."
    ],
    [
-    "Police chase the thief.",
+    "Police run after the thief.",
     "Police wait for the thief."
    ],
    [
-    "Children chase each other.",
+    "Children run after each other.",
     "Children flee each other."
    ]
   ]
@@ -428,15 +428,15 @@
   ],
   "pairs": [
    [
-    "The cat can leap onto the roof.",
+    "The cat can jump high onto the roof.",
     "The cat can crawl onto the roof."
    ],
    [
-    "He was ready to leap into the pool.",
+    "He was ready to jump into the pool.",
     "He was ready to crawl into the pool."
    ],
    [
-    "Frogs leap from stone to stone.",
+    "Frogs jump from stone to stone.",
     "Frogs crawl from stone to stone."
    ]
   ]
@@ -462,15 +462,15 @@
   ],
   "pairs": [
    [
-    "Children like to pretend they are pirates.",
+    "Children like to act as if they are pirates.",
     "Children like to admit they are pirates."
    ],
    [
-    "Do not pretend you did not hear.",
+    "Do not act as if you did not hear.",
     "Do not admit you did not hear."
    ],
    [
-    "He tried to pretend he was asleep.",
+    "He tried to act as if he was asleep.",
     "He tried to admit he was asleep."
    ]
   ]
@@ -496,15 +496,15 @@
   ],
   "pairs": [
    [
-    "Do not neglect your teeth.",
+    "Do not fail to look after your teeth.",
     "Do not protect your teeth."
    ],
    [
-    "They neglect the garden.",
+    "They fail to look after the garden.",
     "They protect the garden."
    ],
    [
-    "She would never neglect her duty.",
+    "She would never fail in her duty.",
     "She would never guard her duty."
    ]
   ]
@@ -530,15 +530,15 @@
   ],
   "pairs": [
    [
-    "Falling can injure your back.",
+    "Falling can hurt your back.",
     "Falling can heal your back."
    ],
    [
-    "The crash did injure three people.",
+    "The crash did hurt three people.",
     "The crash did heal three people."
    ],
    [
-    "Be careful not to injure yourself.",
+    "Be careful not to hurt yourself.",
     "Be careful not to heal yourself."
    ]
   ]
@@ -564,15 +564,15 @@
   ],
   "pairs": [
    [
-    "Costs may exceed the budget.",
+    "Costs may go beyond the budget.",
     "Costs may fall short of the budget."
    ],
    [
-    "Do not exceed the speed limit.",
+    "Do not go beyond the speed limit.",
     "Do not reach the speed limit."
    ],
    [
-    "The results exceed our hopes.",
+    "The results go beyond our hopes.",
     "The results fall short of our hopes."
    ]
   ]
@@ -598,15 +598,15 @@
   ],
   "pairs": [
    [
-    "She is mad at her brother.",
+    "She is angry at her brother.",
     "She is happy with her brother."
    ],
    [
-    "He got mad and shouted.",
+    "He got angry and shouted.",
     "He got calm and smiled."
    ],
    [
-    "Don't be mad at me.",
+    "Don't be angry at me.",
     "Don't be kind to me."
    ]
   ]
@@ -632,15 +632,15 @@
   ],
   "pairs": [
    [
-    "That was a silly mistake.",
+    "That was a foolish mistake.",
     "That was a wise mistake."
    ],
    [
-    "Don't be silly.",
+    "Don't be foolish.",
     "Don't be wise."
    ],
    [
-    "He wore a silly hat.",
+    "He wore a foolish hat.",
     "He wore a clever hat."
    ]
   ]
@@ -666,15 +666,15 @@
   ],
   "pairs": [
    [
-    "She comes from a wealthy family.",
+    "She comes from a rich family.",
     "She comes from a poor family."
    ],
    [
-    "The wealthy man gave to charity.",
+    "The rich man gave to charity.",
     "The poor man gave to charity."
    ],
    [
-    "They live in a wealthy suburb.",
+    "They live in a rich suburb.",
     "They live in a poor suburb."
    ]
   ]
@@ -700,15 +700,15 @@
   ],
   "pairs": [
    [
-    "The room fell silent.",
+    "The room fell quiet.",
     "The room fell noisy."
    ],
    [
-    "He stayed silent during dinner.",
+    "He stayed quiet during dinner.",
     "He stayed noisy during dinner."
    ],
    [
-    "The streets were silent at dawn.",
+    "The streets were quiet at dawn.",
     "The streets were noisy at dawn."
    ]
   ]
@@ -734,15 +734,15 @@
   ],
   "pairs": [
    [
-    "The smell was horrible.",
+    "The smell was dreadful.",
     "The smell was lovely."
    ],
    [
-    "He had a horrible dream.",
+    "He had a dreadful dream.",
     "He had a lovely dream."
    ],
    [
-    "The weather was horrible.",
+    "The weather was dreadful.",
     "The weather was lovely."
    ]
   ]
@@ -768,15 +768,15 @@
   ],
   "pairs": [
    [
-    "The jury found her innocent.",
+    "The jury found her not guilty.",
     "The jury found her guilty."
    ],
    [
-    "An innocent man went to prison.",
+    "A not guilty man went to prison.",
     "A guilty man went to prison."
    ],
    [
-    "He claims he is innocent.",
+    "He claims he is not guilty.",
     "He claims he is guilty."
    ]
   ]
@@ -802,15 +802,15 @@
   ],
   "pairs": [
    [
-    "Do not eat raw chicken.",
+    "Do not eat uncooked chicken.",
     "Do not eat cooked chicken."
    ],
    [
-    "She likes raw carrots.",
+    "She likes uncooked carrots.",
     "She likes boiled carrots."
    ],
    [
-    "The meat was still raw.",
+    "The meat was still uncooked.",
     "The meat was still hot."
    ]
   ]
@@ -836,15 +836,15 @@
   ],
   "pairs": [
    [
-    "It is a genuine diamond.",
+    "It is a real diamond.",
     "It is a fake diamond."
    ],
    [
-    "She showed genuine concern.",
+    "She showed real concern.",
     "She showed false concern."
    ],
    [
-    "Is the signature genuine?",
+    "Is the signature real?",
     "Is the signature fake?"
    ]
   ]
@@ -870,15 +870,15 @@
   ],
   "pairs": [
    [
-    "She felt anxious before the exam.",
+    "She felt worried before the exam.",
     "She felt calm before the exam."
    ],
    [
-    "The anxious parents waited.",
+    "The worried parents waited.",
     "The calm parents waited."
    ],
    [
-    "I am anxious about the result.",
+    "I am worried about the result.",
     "I am calm about the result."
    ]
   ]
@@ -904,15 +904,15 @@
   ],
   "pairs": [
    [
-    "We had a fantastic holiday.",
+    "We had a wonderful holiday.",
     "We had a terrible holiday."
    ],
    [
-    "The food was fantastic.",
+    "The food was wonderful.",
     "The food was terrible."
    ],
    [
-    "It was a fantastic goal.",
+    "It was a wonderful goal.",
     "It was an average goal."
    ]
   ]
@@ -938,15 +938,15 @@
   ],
   "pairs": [
    [
-    "The mountain is visible from here.",
+    "The mountain is able to be seen from here.",
     "The mountain is hidden from here."
    ],
    [
-    "The stain was clearly visible.",
+    "The stain was clearly able to be seen.",
     "The stain was clearly hidden."
    ],
    [
-    "Stars are visible tonight.",
+    "Stars are able to be seen tonight.",
     "Stars are hidden tonight."
    ]
   ]

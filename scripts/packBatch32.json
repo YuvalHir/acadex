@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The bird hurt its wing.",
+    "The bird hurt its flying limb.",
     "The bird hurt its leg."
    ],
    [
-    "A wing of the plane was damaged.",
+    "A flying limb of the plane was damaged.",
     "A tail of the plane was damaged."
    ],
    [
-    "The wing flapped in the wind.",
+    "The flying limb flapped in the wind.",
     "The tail flapped in the wind."
    ]
   ]
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "He opened the gate and walked in.",
+    "He opened the entrance barrier and walked in.",
     "He opened the window and walked in."
    ],
    [
-    "The gate was locked.",
+    "The entrance barrier was locked.",
     "The window was locked."
    ],
    [
-    "A gate stands at the end of the lane.",
+    "An entrance barrier stands at the end of the lane.",
     "A roof stands at the end of the lane."
    ]
   ]
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "A cable connects the two buildings.",
+    "A thick wire connects the two buildings.",
     "A string connects the two buildings."
    ],
    [
-    "The cable was cut by accident.",
+    "The thick wire was cut by accident.",
     "The string was cut by accident."
    ],
    [
-    "He plugged in the cable.",
+    "He plugged in the thick wire.",
     "He plugged in the string."
    ]
   ]
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The tank holds fifty litres of water.",
+    "The large container holds fifty litres of water.",
     "The cup holds fifty litres of water."
    ],
    [
-    "A tank leaked on the roof.",
+    "A large container leaked on the roof.",
     "A cup leaked on the roof."
    ],
    [
-    "He filled the tank with petrol.",
+    "He filled the large container with petrol.",
     "He filled the cup with petrol."
    ]
   ]
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "A button fell off her coat.",
+    "A small fastener fell off her coat.",
     "A zip fell off her coat."
    ],
    [
-    "He pushed the button.",
+    "He pushed the small fastener.",
     "He pushed the zip."
    ],
    [
-    "The button was loose.",
+    "The small fastener was loose.",
     "The belt was loose."
    ]
   ]
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "The firefighter became a hero.",
+    "The firefighter became a brave person.",
     "The firefighter became a coward."
    ],
    [
-    "Every child needs a hero.",
+    "Every child needs a brave person.",
     "Every child needs a villain."
    ],
    [
-    "The hero saved the village.",
+    "The brave person saved the village.",
     "The villain saved the village."
    ]
   ]
@@ -224,7 +224,7 @@
   ],
   "pairs": [
    [
-    "The crew prepared for take-off.",
+    "The team of workers prepared for take-off.",
     "The audience prepared for take-off."
    ],
    [
@@ -232,7 +232,7 @@
     "The audience was tired after the storm."
    ],
    [
-    "The film crew arrived early.",
+    "The film team of workers arrived early.",
     "The film audience arrived early."
    ]
   ]
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "He does not drink alcohol.",
+    "He does not drink strong drink.",
     "He does not drink milk."
    ],
    [
-    "Alcohol is banned at the school.",
+    "Strong drink is banned at the school.",
     "Milk is banned at the school."
    ],
    [
-    "They sell alcohol in the shop.",
+    "They sell strong drink in the shop.",
     "They sell milk in the shop."
    ]
   ]
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "She cooked a vegetable for dinner.",
+    "She cooked a plant food for dinner.",
     "She cooked a meat for dinner."
    ],
    [
-    "Each vegetable was washed twice.",
+    "Each plant food was washed twice.",
     "Each meat was washed twice."
    ],
    [
-    "The vegetable was fresh.",
+    "The plant food was fresh.",
     "The meat was fresh."
    ]
   ]
@@ -326,7 +326,7 @@
   ],
   "pairs": [
    [
-    "They bought new furniture for the flat.",
+    "They bought new tables and chairs for the flat.",
     "They bought new clothes for the flat."
    ],
    [
@@ -334,7 +334,7 @@
     "He cannot afford any clothes."
    ],
    [
-    "She sells old furniture.",
+    "She sells old tables and chairs.",
     "She sells old clothes."
    ]
   ]
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "My cousin lives in Haifa.",
+    "My aunt's child lives in Haifa.",
     "My grandfather lives in Haifa."
    ],
    [
-    "I visited my cousin last week.",
+    "I visited my aunt's child last week.",
     "I visited my grandfather last week."
    ],
    [
-    "Her cousin came to the wedding.",
+    "Her aunt's child came to the wedding.",
     "Her grandfather came to the wedding."
    ]
   ]

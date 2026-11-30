@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "May I borrow your pen?",
+    "May I borrow your writing tool?",
     "May I borrow your sword?"
    ],
    [
-    "He signed with a blue pen.",
+    "He signed with a blue ink writing tool.",
     "He signed with a blue brush."
    ],
    [
-    "The pen ran out of ink.",
+    "The writing tool ran out of ink.",
     "The brush ran out of ink."
    ]
   ]
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "She filled the bowl with soup.",
+    "She filled the deep dish with soup.",
     "She filled the fork with soup."
    ],
    [
-    "The bowl fell and broke.",
+    "The deep dish fell and broke.",
     "The fork fell and broke."
    ],
    [
-    "A bowl of fruit sat on the table.",
+    "A deep dish of fruit sat on the table.",
     "A fork of fruit sat on the table."
    ]
   ]
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "She checked her hair in the mirror.",
+    "She checked her hair in the reflecting glass.",
     "She checked her hair in the window."
    ],
    [
-    "The mirror was cracked.",
+    "The reflecting glass was cracked.",
     "The lamp was cracked."
    ],
    [
-    "A big mirror hangs in the hall.",
+    "A big reflecting glass hangs in the hall.",
     "A big lamp hangs in the hall."
    ]
   ]
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The roof leaked in the rain.",
+    "The top covering of the building leaked in the rain.",
     "The floor leaked in the rain."
    ],
    [
-    "Workers repaired the roof.",
+    "Workers repaired the top covering of the house.",
     "Workers repaired the floor."
    ],
    [
-    "Snow covered the roof.",
+    "Snow covered the top covering of the cabin.",
     "Snow covered the wall."
    ]
   ]
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "He hurt his knee playing football.",
+    "He hurt his leg joint playing football.",
     "He hurt his elbow playing football."
    ],
    [
-    "The knee swelled up.",
+    "The leg joint swelled up.",
     "The elbow swelled up."
    ],
    [
-    "She bent her knee and sat down.",
+    "She bent her leg joint and sat down.",
     "She bent her elbow and sat down."
    ]
   ]
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "A cold made her nose run.",
+    "A cold made her smelling organ run.",
     "A cold made her ear run."
    ],
    [
-    "The dog sniffed with its nose.",
+    "The dog sniffed with its smelling organ.",
     "The dog sniffed with its tongue."
    ],
    [
-    "He broke his nose in a fall.",
+    "He broke his smelling organ in a fall.",
     "He broke his ear in a fall."
    ]
   ]
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "Do you take sugar in your tea?",
+    "Do you take sweet crystals in your tea?",
     "Do you take salt in your tea?"
    ],
    [
-    "Too much sugar is bad for teeth.",
+    "Too much sweet crystals is bad for teeth.",
     "Too much salt is bad for teeth."
    ],
    [
-    "She added sugar to the cake.",
+    "She added sweet crystals to the cake.",
     "She added salt to the cake."
    ]
   ]
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "He bought fresh bread this morning.",
+    "He bought fresh baked dough this morning.",
     "He bought fresh cheese this morning."
    ],
    [
-    "She cut the bread into slices.",
+    "She cut the baked dough into slices.",
     "She cut the cheese into slices."
    ],
    [
-    "They ate bread and soup.",
+    "They ate baked dough and soup.",
     "They ate rice and soup."
    ]
   ]
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "The chicken laid an egg.",
+    "The farm bird laid an egg.",
     "The fish laid an egg."
    ],
    [
-    "We had chicken for dinner.",
+    "We had farm bird meat for dinner.",
     "We had fish for dinner."
    ],
    [
-    "A chicken ran across the yard.",
+    "A farm bird ran across the yard.",
     "A fish ran across the yard."
    ]
   ]
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "We climbed the tower for the view.",
+    "We climbed the tall narrow building for the view.",
     "We climbed the cellar for the view."
    ],
    [
-    "The tower is two hundred metres high.",
+    "The tall narrow building is two hundred metres high.",
     "The tunnel is two hundred metres high."
    ],
    [
-    "A clock tower stands in the square.",
+    "A clock tall narrow building stands in the square.",
     "A clock cellar stands in the square."
    ]
   ]
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "The fence is made of wire.",
+    "The fence is made of metal thread.",
     "The fence is made of rope."
    ],
    [
-    "He cut the wire with pliers.",
+    "He cut the metal thread with pliers.",
     "He cut the rope with pliers."
    ],
    [
-    "A wire connects the lamp to the socket.",
+    "A metal thread connects the lamp to the socket.",
     "A pipe connects the lamp to the socket."
    ]
   ]

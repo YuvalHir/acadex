@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "An elderly man helped us.",
+    "An old man helped us.",
     "A young man helped us."
    ],
    [
-    "The clinic cares for elderly patients.",
+    "The clinic cares for older patients.",
     "The clinic cares for young patients."
    ],
    [
-    "She visits her elderly aunt weekly.",
+    "She visits her old aunt weekly.",
     "She visits her young aunt weekly."
    ]
   ]
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "Rain is unlikely today.",
+    "Rain is improbable today.",
     "Rain is certain today."
    ],
    [
-    "It is unlikely that he will come.",
+    "It is improbable that he will come.",
     "It is certain that he will come."
    ],
    [
-    "An unlikely hero saved the day.",
+    "A surprising hero saved the day.",
     "An obvious hero saved the day."
    ]
   ]
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "Cost is a secondary concern.",
+    "Cost is a less important concern.",
     "Cost is the main concern."
    ],
    [
-    "The road is a secondary route.",
+    "The road is a less important route.",
     "The road is the main route."
    ],
    [
-    "Looks are secondary to skill.",
+    "Looks are less important to skill.",
     "Looks come before skill."
    ]
   ]
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "Check the external walls.",
+    "Check the outside walls.",
     "Check the internal walls."
    ],
    [
-    "We hired an external consultant.",
+    "We hired an outside consultant.",
     "We hired an internal consultant."
    ],
    [
-    "External noise kept us awake.",
+    "Outside noise kept us awake.",
     "Internal noise kept us awake."
    ]
   ]
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "Do you have a spare key?",
+    "Do you have an extra key?",
     "Do you have the only key?"
    ],
    [
-    "He keeps a spare tyre in the boot.",
+    "He keeps an extra tyre in the boot.",
     "He keeps the main tyre in the boot."
    ],
    [
-    "I use my spare time to read.",
+    "I use my free time to read.",
     "I use my busy time to read."
    ]
   ]
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "The jury found him guilty.",
+    "The jury found him at fault.",
     "The jury found him innocent."
    ],
    [
-    "I feel guilty about lying.",
+    "I feel bad about lying.",
     "I feel proud about lying."
    ],
    [
-    "She is guilty of theft.",
+    "She is at fault of theft.",
     "She is innocent of theft."
    ]
   ]
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "The film has an evil villain.",
+    "The film has a wicked villain.",
     "The film has a kind villain."
    ],
    [
-    "It was an evil plan.",
+    "It was a wicked plan.",
     "It was a noble plan."
    ],
    [
-    "He had an evil laugh.",
+    "He had a wicked laugh.",
     "He had a warm laugh."
    ]
   ]
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "The city has many ethnic restaurants.",
+    "The city has many cultural restaurants.",
     "The city has many chain restaurants."
    ],
    [
-    "They celebrate their ethnic traditions.",
+    "They celebrate their cultural traditions.",
     "They celebrate their school traditions."
    ],
    [
-    "The country has several ethnic groups.",
+    "The country has several cultural groups.",
     "The country has several sports groups."
    ]
   ]
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "The drug is in clinical trials.",
+    "The drug is in medical trials.",
     "The drug is in legal trials."
    ],
    [
-    "She works in clinical research.",
+    "She works in medical research.",
     "She works in artistic research."
    ],
    [
-    "He has clinical training.",
+    "He has medical training.",
     "He has artistic training."
    ]
   ]
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "She likes contemporary art.",
+    "She likes modern art.",
     "She likes ancient art."
    ],
    [
-    "The museum shows contemporary design.",
+    "The museum shows modern design.",
     "The museum shows ancient design."
    ],
    [
-    "He writes contemporary music.",
+    "He writes modern music.",
     "He writes medieval music."
    ]
   ]
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "The road is smooth.",
+    "The road is even.",
     "The road is bumpy."
    ],
    [
-    "Her skin felt smooth.",
+    "Her skin felt soft.",
     "Her skin felt rough."
    ],
    [
-    "Stir until the sauce is smooth.",
+    "Stir until the sauce is lump-free.",
     "Stir until the sauce is lumpy."
    ]
   ]
@@ -394,15 +394,15 @@
   ],
   "pairs": [
    [
-    "Twins often dress similarly.",
+    "Twins often dress in the same way.",
     "Twins often dress differently."
    ],
    [
-    "Similarly, the second test failed.",
+    "In the same way, the second test failed.",
     "However, the second test passed."
    ],
    [
-    "The two cases were treated similarly.",
+    "The two cases were treated in the same way.",
     "The two cases were treated differently."
    ]
   ]
@@ -428,15 +428,15 @@
   ],
   "pairs": [
    [
-    "The cat slept beneath the table.",
+    "The cat slept under the table.",
     "The cat slept on the table."
    ],
    [
-    "A river runs beneath the bridge.",
+    "A river runs under the bridge.",
     "A river runs above the bridge."
    ],
    [
-    "He hid it beneath his coat.",
+    "He hid it under his coat.",
     "He hid it on his coat."
    ]
   ]

@@ -34,6 +34,17 @@ describe('Phase 7 pack language', () => {
     expect(entries.length).toBeGreaterThan(1000);
   });
 
+  it('true-meaning paraphrases do not contain the target word itself', () => {
+    const bad: string[] = [];
+    for (const e of entries) {
+      const re = new RegExp(`\\b${e.word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i');
+      for (const p of e.trueMeaningPairs ?? []) {
+        if (re.test(p.correct) || re.test(p.flippedLogic)) bad.push(`${e.word}: ${p.correct}`);
+      }
+    }
+    expect(bad).toEqual([]);
+  });
+
   it('true-meaning sentences have correct a/an, no repeated words, and start with a capital', () => {
     const bad: string[] = [];
     for (const e of entries) {

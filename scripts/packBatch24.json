@@ -20,11 +20,11 @@
   ],
   "pairs": [
    [
-    "The baby was naked.",
+    "The baby was bare.",
     "The baby was dressed."
    ],
    [
-    "The naked tree stood alone.",
+    "The bare tree stood alone.",
     "The leafy tree stood alone."
    ],
    [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "That was a nasty surprise.",
+    "That was an unpleasant surprise.",
     "That was a pleasant surprise."
    ],
    [
-    "She has a nasty cough.",
+    "She has a bad cough.",
     "She has a mild cough."
    ],
    [
-    "He made a nasty remark.",
+    "He made an unkind remark.",
     "He made a kind remark."
    ]
   ]
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "Her room is always neat.",
+    "Her room is always tidy.",
     "Her room is always messy."
    ],
    [
-    "He has neat handwriting.",
+    "He has tidy handwriting.",
     "He has messy handwriting."
    ],
    [
-    "Keep the desk neat.",
+    "Keep the desk tidy.",
     "Keep the desk messy."
    ]
   ]
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "She dresses nicely.",
+    "She dresses well.",
     "She dresses badly."
    ],
    [
-    "The plan worked out nicely.",
+    "The plan worked out well.",
     "The plan worked out badly."
    ],
    [
-    "Ask nicely.",
+    "Ask politely.",
     "Ask rudely."
    ]
   ]
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "It was a noble act.",
+    "It was a honourable act.",
     "It was a selfish act."
    ],
    [
-    "She had a noble aim.",
+    "She had a honourable aim.",
     "She had a selfish aim."
    ],
    [
-    "He is a noble man.",
+    "He is a honourable man.",
     "He is a selfish man."
    ]
   ]
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "The street is noisy at night.",
+    "The street is loud at night.",
     "The street is quiet at night."
    ],
    [
-    "A noisy crowd gathered.",
+    "A loud crowd gathered.",
     "A silent crowd gathered."
    ],
    [
-    "The kids were noisy.",
+    "The kids were loud.",
     "The kids were quiet."
    ]
   ]
@@ -228,11 +228,11 @@
     "I felt a gentle touch."
    ],
    [
-    "It was a painful goodbye.",
+    "It was a hard goodbye.",
     "It was a cheerful goodbye."
    ],
    [
-    "My knee feels painful.",
+    "My knee feels sore.",
     "My knee feels fine."
    ]
   ]
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "The road is partially closed.",
+    "The road is in part closed.",
     "The road is fully closed."
    ],
    [
-    "She was partially right.",
+    "She was in part right.",
     "She was fully right."
    ],
    [
-    "The bridge partially collapsed.",
+    "The bridge in part collapsed.",
     "The bridge fully collapsed."
    ]
   ]
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "Make periodic checks.",
+    "Make regular checks.",
     "Make constant checks."
    ],
    [
-    "She gets periodic headaches.",
+    "She gets regular headaches.",
     "She gets constant headaches."
    ],
    [
-    "The report has periodic updates.",
+    "The report has regular updates.",
     "The report has no updates."
    ]
   ]
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "Paint the outer walls.",
+    "Paint the outside walls.",
     "Paint the inner walls."
    ],
    [
-    "The outer layer is hard.",
+    "The outside layer is hard.",
     "The inner layer is hard."
    ],
    [
-    "She lives in the outer suburbs.",
+    "She lives in the far-out suburbs.",
     "She lives in the central suburbs."
    ]
   ]
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "A plane flew overhead.",
+    "A plane flew above.",
     "A plane flew below."
    ],
    [
-    "The lamp hangs overhead.",
+    "The lamp hangs above.",
     "The lamp hangs below."
    ],
    [
-    "Birds circled overhead.",
+    "Birds circled above.",
     "Birds circled underground."
    ]
   ]
@@ -394,15 +394,15 @@
   ],
   "pairs": [
    [
-    "One thing mattered, namely speed.",
+    "One thing mattered, that is speed.",
     "One thing mattered, perhaps speed."
    ],
    [
-    "Two cities, namely Rome and Paris, joined.",
+    "Two cities, that is Rome and Paris, joined.",
     "Two cities, maybe Rome and Paris, joined."
    ],
    [
-    "He lacked one skill, namely patience.",
+    "He lacked one skill, that is patience.",
     "He lacked one skill, maybe patience."
    ]
   ]
@@ -432,11 +432,11 @@
     "It was hard, so she lost."
    ],
    [
-    "The test is short, but nonetheless useful.",
+    "The test is short, but still useful.",
     "The test is short, therefore useless."
    ],
    [
-    "He was tired and nonetheless smiled.",
+    "He was tired and still smiled.",
     "He was tired and therefore wept."
    ]
   ]
@@ -462,15 +462,15 @@
   ],
   "pairs": [
    [
-    "Actors memorize their lines.",
+    "Actors learn by heart their lines.",
     "Actors forget their lines."
    ],
    [
-    "I tried to memorize the poem.",
+    "I tried to learn by heart the poem.",
     "I tried to forget the poem."
    ],
    [
-    "You must memorize the code.",
+    "You must learn by heart the code.",
     "You must forget the code."
    ]
   ]
@@ -496,15 +496,15 @@
   ],
   "pairs": [
    [
-    "Firms maximize profit.",
+    "Firms increase profit.",
     "Firms ignore profit."
    ],
    [
-    "Sit near the window to maximize the view.",
+    "Sit near the window to get the most from the view.",
     "Sit near the wall to hide the view."
    ],
    [
-    "We want to maximize results.",
+    "We want to increase results.",
     "We want to waste results."
    ]
   ]
@@ -530,15 +530,15 @@
   ],
   "pairs": [
    [
-    "It was purely a matter of luck.",
+    "It was only a matter of luck.",
     "It was partly a matter of luck."
    ],
    [
-    "She did it purely for fun.",
+    "She did it only for fun.",
     "She did it partly for fun."
    ],
    [
-    "The story is purely invented.",
+    "The story is only invented.",
     "The story is partly invented."
    ]
   ]
@@ -564,15 +564,15 @@
   ],
   "pairs": [
    [
-    "Names were picked randomly.",
+    "Names were picked by chance.",
     "Names were picked carefully."
    ],
    [
-    "The dots appear randomly.",
+    "The dots appear by chance.",
     "The dots appear in rows."
    ],
    [
-    "He randomly opened a book.",
+    "He by chance opened a book.",
     "He carefully opened a book."
    ]
   ]
@@ -598,15 +598,15 @@
   ],
   "pairs": [
    [
-    "She readily agreed.",
+    "She gladly agreed.",
     "She reluctantly agreed."
    ],
    [
-    "Tickets are readily available.",
+    "Tickets are easily available.",
     "Tickets are barely available."
    ],
    [
-    "He readily admitted the error.",
+    "He gladly admitted the error.",
     "He reluctantly admitted the error."
    ]
   ]
@@ -632,15 +632,15 @@
   ],
   "pairs": [
    [
-    "The show starts shortly.",
+    "The show starts soon.",
     "The show started long ago."
    ],
    [
-    "She left shortly after noon.",
+    "She left soon after noon.",
     "She left long after noon."
    ],
    [
-    "Shortly, you will hear a bell.",
+    "Soon, you will hear a bell.",
     "Never, you will hear a bell."
    ]
   ]
@@ -666,15 +666,15 @@
   ],
   "pairs": [
    [
-    "They spoke simultaneously.",
+    "They spoke at the same time.",
     "They spoke one after another."
    ],
    [
-    "Two lights flashed simultaneously.",
+    "Two lights flashed at the same time.",
     "Two lights flashed one by one."
    ],
    [
-    "She cooks and reads simultaneously.",
+    "She cooks and reads at the same time.",
     "She cooks and reads one after the other."
    ]
   ]
@@ -700,7 +700,7 @@
   ],
   "pairs": [
    [
-    "The two groups travelled separately.",
+    "The two groups travelled apart.",
     "The two groups travelled together."
    ],
    [
@@ -708,7 +708,7 @@
     "Please pay together."
    ],
    [
-    "They live separately now.",
+    "They live apart now.",
     "They live together now."
    ]
   ]
@@ -734,15 +734,15 @@
   ],
   "pairs": [
    [
-    "The river is shallow here.",
+    "The river is not deep here.",
     "The river is deep here."
    ],
    [
-    "He dug a shallow hole.",
+    "He dug a small hole.",
     "He dug a deep hole."
    ],
    [
-    "Children play in the shallow end.",
+    "Children play in the not deep end.",
     "Children play in the deep end."
    ]
   ]
@@ -768,15 +768,15 @@
   ],
   "pairs": [
    [
-    "That is a plausible excuse.",
+    "That is a believable excuse.",
     "That is an absurd excuse."
    ],
    [
-    "The story sounds plausible.",
+    "The story sounds believable.",
     "The story sounds absurd."
    ],
    [
-    "A plausible theory was offered.",
+    "A believable theory was offered.",
     "An absurd theory was offered."
    ]
   ]
@@ -802,15 +802,15 @@
   ],
   "pairs": [
    [
-    "Set a realistic goal.",
+    "Set a practical goal.",
     "Set a dreamy goal."
    ],
    [
-    "The plan is not realistic.",
+    "The plan is not practical.",
     "The plan is dreamy."
    ],
    [
-    "Be realistic about the cost.",
+    "Be practical about the cost.",
     "Be dreamy about the cost."
    ]
   ]

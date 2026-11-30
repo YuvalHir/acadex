@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "Every pupil received a book.",
+    "Every student received a book.",
     "Every teacher received a book."
    ],
    [
-    "The pupil raised her hand.",
+    "The student raised her hand.",
     "The teacher raised her hand."
    ],
    [
-    "A new pupil joined our class.",
+    "A new student joined our class.",
     "A new teacher joined our class."
    ]
   ]
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "Each supporter wore a red scarf.",
+    "Each fan wore a red scarf.",
     "Each rival wore a red scarf."
    ],
    [
-    "She is a loyal supporter of the club.",
+    "She is a loyal fan of the club.",
     "She is a loyal rival of the club."
    ],
    [
-    "The leader thanked every supporter.",
+    "The leader thanked every fan.",
     "The leader thanked every critic."
    ]
   ]
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "A truck blocked the road.",
+    "A lorry blocked the road.",
     "A bicycle blocked the road."
    ],
    [
-    "The truck carried bricks.",
+    "The lorry carried bricks.",
     "The boat carried bricks."
    ],
    [
-    "He drives a truck for a living.",
+    "He drives a lorry for a living.",
     "He drives a taxi for a living."
    ]
   ]
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "My mom cooks every night.",
+    "My mother cooks every night.",
     "My father cooks every night."
    ],
    [
-    "Her mom picked her up from school.",
+    "Her mother picked her up from school.",
     "Her sister picked her up from school."
    ],
    [
-    "I called my mom today.",
+    "I called my mother today.",
     "I called my uncle today."
    ]
   ]
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "Take a jacket, it is cold.",
+    "Take a short coat, it is cold.",
     "Take a swimsuit, it is cold."
    ],
    [
-    "He hung his jacket on the hook.",
+    "He hung his short coat on the hook.",
     "He hung his sandwich on the hook."
    ],
    [
-    "The jacket has two pockets.",
+    "The short coat has two pockets.",
     "The shirt has no pockets."
    ]
   ]
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "The prisoner escaped at night.",
+    "The inmate escaped at night.",
     "The guard escaped at night."
    ],
    [
-    "Each prisoner has a small cell.",
+    "Each inmate has a small cell.",
     "Each guard has a small cell."
    ],
    [
-    "A prisoner may write one letter a week.",
+    "An inmate may write one letter a week.",
     "A judge may write one letter a week."
    ]
   ]
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "She is the mayor's adviser.",
+    "She is the mayor's counsellor.",
     "She is the mayor's rival."
    ],
    [
-    "Ask your adviser before you choose.",
+    "Ask your counsellor before you choose.",
     "Ask your rival before you choose."
    ],
    [
-    "The adviser suggested a delay.",
+    "The counsellor suggested a delay.",
     "The student suggested a delay."
    ]
   ]
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "Each teenager needs sleep.",
+    "Each young person needs sleep.",
     "Each toddler needs sleep."
    ],
    [
-    "A teenager found the wallet.",
+    "A young person found the wallet.",
     "A toddler found the wallet."
    ],
    [
-    "My neighbour is a teenager.",
+    "My neighbour is a young person.",
     "My neighbour is a baby."
    ]
   ]
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "The singer forgot the words.",
+    "The vocalist forgot the words.",
     "The painter forgot the words."
    ],
    [
-    "She wants to be a singer.",
+    "She wants to be a vocalist.",
     "She wants to be a painter."
    ],
    [
-    "A famous singer opened the show.",
+    "A famous vocalist opened the show.",
     "A famous dancer opened the show."
    ]
   ]
@@ -326,7 +326,7 @@
   ],
   "pairs": [
    [
-    "He beat his rival in the final.",
+    "He beat his competitor in the final.",
     "He thanked his friend in the final."
    ],
    [
@@ -334,7 +334,7 @@
     "She is his oldest friend."
    ],
    [
-    "Her rival won the prize.",
+    "Her competitor won the prize.",
     "Her friend won the prize."
    ]
   ]

@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "Winters here are typically mild.",
+    "Winters here are usually mild.",
     "Winters here are never mild."
    ],
    [
-    "She typically wakes at six.",
+    "She usually wakes at six.",
     "She rarely wakes at six."
    ],
    [
-    "Prices typically rise in summer.",
+    "Prices usually rise in summer.",
     "Prices never rise in summer."
    ]
   ]
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "She was deeply moved by the film.",
+    "She was very much moved by the film.",
     "She was barely moved by the film."
    ],
    [
-    "He breathed deeply.",
+    "He breathed fully.",
     "He breathed lightly."
    ],
    [
-    "They are deeply in debt.",
+    "They are badly in debt.",
     "They are free of debt."
    ]
   ]
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "Ultimately, the choice is yours.",
+    "In the end, the choice is yours.",
     "At first, the choice is yours."
    ],
    [
-    "The plan ultimately failed.",
+    "The plan in the end failed.",
     "The plan quickly succeeded."
    ],
    [
-    "He ultimately agreed to help.",
+    "He in the end agreed to help.",
     "He never agreed to help."
    ]
   ]
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The room was virtually empty.",
+    "The room was almost empty.",
     "The room was totally full."
    ],
    [
-    "It is virtually impossible to win.",
+    "It is almost impossible to win.",
     "It is easy to win."
    ],
    [
-    "Virtually everyone came to the party.",
+    "Almost everyone came to the party.",
     "Nobody came to the party."
    ]
   ]
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "It rained heavily all night.",
+    "It rained hard all night.",
     "It rained lightly all night."
    ],
    [
-    "The firm relies heavily on tourists.",
+    "The firm relies a great deal on tourists.",
     "The firm hardly relies on tourists."
    ],
    [
-    "He leaned heavily on the table.",
+    "He leaned hard on the table.",
     "He leaned lightly on the table."
    ]
   ]
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "Naturally, we were upset.",
+    "Of course, we were upset.",
     "Strangely, we were happy."
    ],
    [
-    "Some people are naturally shy.",
+    "Some people are by nature shy.",
     "Some people are shy after training."
    ],
    [
-    "She smiled naturally.",
+    "She smiled easily.",
     "She smiled with effort."
    ]
   ]
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "I was initially afraid of dogs.",
+    "I was at first afraid of dogs.",
     "I was finally afraid of dogs."
    ],
    [
-    "The plan initially seemed easy.",
+    "The plan at first seemed easy.",
     "The plan later seemed easy."
    ],
    [
-    "Prices were initially low.",
+    "Prices were at first low.",
     "Prices were finally low."
    ]
   ]
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "He rarely eats meat.",
+    "He hardly ever eats meat.",
     "He often eats meat."
    ],
    [
-    "It rarely snows here.",
+    "It hardly ever snows here.",
     "It often snows here."
    ],
    [
-    "She rarely complains.",
+    "She hardly ever complains.",
     "She always complains."
    ]
   ]
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "The phone constantly rings.",
+    "The phone all the time rings.",
     "The phone rarely rings."
    ],
    [
-    "He constantly checks his email.",
+    "He all the time checks his email.",
     "He rarely checks his email."
    ],
    [
-    "Prices change constantly.",
+    "Prices change all the time.",
     "Prices never change."
    ]
   ]
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "He slept badly.",
+    "He slept poorly.",
     "He slept well."
    ],
    [
-    "The team played badly.",
+    "The team played poorly.",
     "The team played well."
    ],
    [
-    "The roof was badly damaged.",
+    "The roof was seriously damaged.",
     "The roof was slightly damaged."
    ]
   ]
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "The sky gradually cleared.",
+    "The sky bit by bit cleared.",
     "The sky suddenly cleared."
    ],
    [
-    "Prices gradually rose.",
+    "Prices bit by bit rose.",
     "Prices suddenly rose."
    ],
    [
-    "She gradually got better.",
+    "She bit by bit got better.",
     "She suddenly got better."
    ]
   ]
@@ -394,15 +394,15 @@
   ],
   "pairs": [
    [
-    "We occasionally eat out.",
+    "We now and then eat out.",
     "We always eat out."
    ],
    [
-    "He occasionally visits.",
+    "He now and then visits.",
     "He visits every day."
    ],
    [
-    "It occasionally rains in July.",
+    "It now and then rains in July.",
     "It rains daily in July."
    ]
   ]
@@ -428,15 +428,15 @@
   ],
   "pairs": [
    [
-    "The newly built bridge opened.",
+    "The recently built bridge opened.",
     "The long-ruined bridge opened."
    ],
    [
-    "A newly married couple arrived.",
+    "A recently married couple arrived.",
     "A long married couple arrived."
    ],
    [
-    "She is newly appointed.",
+    "She is recently appointed.",
     "She was appointed long ago."
    ]
   ]
@@ -462,15 +462,15 @@
   ],
   "pairs": [
    [
-    "It is precisely noon.",
+    "It is exactly noon.",
     "It is roughly noon."
    ],
    [
-    "Measure it precisely.",
+    "Measure it exactly.",
     "Measure it roughly."
    ],
    [
-    "That is precisely what I meant.",
+    "That is exactly what I meant.",
     "That is nearly what I meant."
    ]
   ]
@@ -496,15 +496,15 @@
   ],
   "pairs": [
    [
-    "Nowadays most people use phones.",
+    "These days most people use phones.",
     "Long ago most people used phones."
    ],
    [
-    "Nowadays it is easy to travel.",
+    "These days it is easy to travel.",
     "In the past it was easy to travel."
    ],
    [
-    "Few write letters nowadays.",
+    "Few write letters these days.",
     "Few wrote letters long ago."
    ]
   ]

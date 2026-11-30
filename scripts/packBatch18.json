@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The scale weighs accurately.",
+    "The scale weighs correctly.",
     "The scale weighs roughly."
    ],
    [
-    "She described the crash accurately.",
+    "She described the crash correctly.",
     "She described the crash vaguely."
    ],
    [
-    "Can you spell it accurately?",
+    "Can you spell it correctly?",
     "Can you spell it carelessly?"
    ]
   ]
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "She actively seeks new ideas.",
+    "She eagerly seeks new ideas.",
     "She passively waits for new ideas."
    ],
    [
-    "Students should actively join in.",
+    "Students should eagerly join in.",
     "Students should passively watch."
    ],
    [
-    "The police are actively looking for him.",
+    "The police are busily looking for him.",
     "The police are not looking for him."
    ]
   ]
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "We ate dinner and walked afterward.",
+    "We ate dinner and walked later.",
     "We walked and ate dinner before."
    ],
    [
-    "Shortly afterward, it began to rain.",
+    "Shortly later, it began to rain.",
     "Shortly before, it began to rain."
    ],
    [
-    "He felt better afterward.",
+    "He felt better after that.",
     "He felt better before."
    ]
   ]
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "She took a step backward.",
+    "She took a step back.",
     "She took a step forward."
    ],
    [
-    "The car rolled backward.",
+    "The car rolled back.",
     "The car rolled forward."
    ],
    [
-    "Please do not look backward.",
+    "Please do not look behind.",
     "Please keep looking forward."
    ]
   ]
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "The cut began to bleed.",
+    "The cut began to lose blood.",
     "The cut began to heal."
    ],
    [
-    "Noses often bleed in dry air.",
+    "Noses often lose blood in dry air.",
     "Noses often freeze in dry air."
    ],
    [
-    "Press hard so it does not bleed.",
+    "Press hard so it does not lose blood.",
     "Press hard so it does not heal."
    ]
   ]
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "She grew up bilingual.",
+    "She grew up speaking two languages.",
     "She grew up speaking one language."
    ],
    [
-    "The school runs a bilingual class.",
+    "The school runs a two-language class.",
     "The school runs a one-language class."
    ],
    [
-    "A bilingual guide helped us.",
+    "A two-language guide helped us.",
     "A one-language guide helped us."
    ]
   ]
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "He suffered bodily harm.",
+    "He suffered physical harm.",
     "He suffered mental harm."
    ],
    [
-    "Hunger is a bodily need.",
+    "Hunger is a physical need.",
     "Hunger is a mental need."
    ],
    [
-    "Sleep restores bodily strength.",
+    "Sleep restores physical strength.",
     "Sleep restores mental strength."
    ]
   ]
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "It was a collective decision.",
+    "It was a shared decision.",
     "It was a private decision."
    ],
    [
-    "The group made a collective effort.",
+    "The group made a joint effort.",
     "The group made a lone effort."
    ],
    [
-    "They felt collective guilt.",
+    "They felt shared guilt.",
     "They felt personal guilt."
    ]
   ]
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "The camera is compact.",
+    "The camera is small and neat.",
     "The camera is huge."
    ],
    [
-    "They live in a compact flat.",
+    "They live in a small flat.",
     "They live in a huge flat."
    ],
    [
-    "A compact car is easy to park.",
+    "A small car is easy to park.",
     "A large car is easy to park."
    ]
   ]
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "They lived in comparative comfort.",
+    "They lived in relative comfort.",
     "They lived in total misery."
    ],
    [
-    "It was a comparative study of two cities.",
+    "It was a side-by-side study of two cities.",
     "It was a study of one city."
    ],
    [
-    "She works with comparative ease.",
+    "She works with relative ease.",
     "She works with great difficulty."
    ]
   ]

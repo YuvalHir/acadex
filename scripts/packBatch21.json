@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The musician tuned her guitar.",
+    "The player of music tuned her guitar.",
     "The painter tuned her guitar."
    ],
    [
-    "He wants to be a musician.",
+    "He wants to be a music player.",
     "He wants to be a painter."
    ],
    [
-    "A young musician won the prize.",
+    "A young music maker won the prize.",
     "A young painter won the prize."
    ]
   ]
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "The historian wrote a book on Rome.",
+    "The expert on the past wrote a book on Rome.",
     "The poet wrote a book on Rome."
    ],
    [
-    "She works as a historian.",
+    "She works as an expert on history.",
     "She works as a poet."
    ],
    [
-    "A historian checked the old letters.",
+    "An expert on the past checked the old letters.",
     "A poet checked the old letters."
    ]
   ]
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "The architect drew the plans.",
+    "The building designer drew the plans.",
     "The painter drew the plans."
    ],
    [
-    "She is a famous architect.",
+    "She is a famous building designer.",
     "She is a famous painter."
    ],
    [
-    "An architect visited the site.",
+    "A building designer visited the site.",
     "A farmer visited the site."
    ]
   ]
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The surgeon washed her hands.",
+    "The operating doctor washed her hands.",
     "The patient washed her hands."
    ],
    [
-    "He trained to become a surgeon.",
+    "He trained to become an operating doctor.",
     "He trained to become a pilot."
    ],
    [
-    "A surgeon explained the risks.",
+    "An operating doctor explained the risks.",
     "A baker explained the risks."
    ]
   ]
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "The lecturer handed back the essays.",
+    "The university teacher handed back the essays.",
     "The student handed back the essays."
    ],
    [
-    "She is a lecturer in physics.",
+    "She is a university teacher in physics.",
     "She is a student in physics."
    ],
    [
-    "A lecturer gave a talk on bees.",
+    "A university teacher gave a talk on bees.",
     "A cook gave a talk on bees."
    ]
   ]
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "He shook hands with his opponent.",
+    "He shook hands with his rival.",
     "He shook hands with his teammate."
    ],
    [
-    "An opponent criticised the plan.",
+    "A rival criticised the plan.",
     "A supporter criticised the plan."
    ],
    [
-    "Her opponent made a mistake.",
+    "Her rival made a mistake.",
     "Her partner made a mistake."
    ]
   ]
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "France was an ally in the war.",
+    "France was a partner in the war.",
     "France was an enemy in the war."
    ],
    [
-    "She found an ally in her sister.",
+    "She found a supporter in her sister.",
     "She found an enemy in her sister."
    ],
    [
-    "The ally sent troops.",
+    "The partner sent troops.",
     "The enemy sent troops."
    ]
   ]
@@ -262,11 +262,11 @@
     "The voter gave a speech."
    ],
    [
-    "Each candidate answered five questions.",
+    "Each applicant answered five questions.",
     "Each voter answered five questions."
    ],
    [
-    "A strong candidate applied.",
+    "A strong applicant applied.",
     "A strong customer applied."
    ]
   ]
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "The lawyer met her client.",
+    "The lawyer met her customer.",
     "The lawyer met her boss."
    ],
    [
-    "Each client gets a free review.",
+    "Each customer gets a free review.",
     "Each employee gets a free review."
    ],
    [
-    "A client called about the bill.",
+    "A customer called about the bill.",
     "A neighbour called about the bill."
    ]
   ]
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "Each shareholder got a dividend.",
+    "Each part-owner got a dividend.",
     "Each employee got a dividend."
    ],
    [
-    "The shareholder voted against it.",
+    "The part-owner voted against it.",
     "The customer voted against it."
    ],
    [
-    "A shareholder asked about profit.",
+    "A part-owner asked about profit.",
     "A visitor asked about profit."
    ]
   ]

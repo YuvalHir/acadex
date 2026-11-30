@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The knight drew his sword.",
+    "The knight drew his long blade.",
     "The knight drew his shield."
    ],
    [
-    "A sword hung on the wall.",
+    "A long blade hung on the wall.",
     "A shield hung on the wall."
    ],
    [
-    "The sword was sharp.",
+    "The long blade was sharp.",
     "The shield was sharp."
    ]
   ]
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "The team walked into the stadium.",
+    "The team walked into the sports arena.",
     "The team walked into the kitchen."
    ],
    [
-    "The stadium holds fifty thousand fans.",
+    "The sports arena holds fifty thousand fans.",
     "The market holds fifty thousand fans."
    ],
    [
-    "A new stadium opened last year.",
+    "A new sports arena opened last year.",
     "A new market opened last year."
    ]
   ]
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "A robot cleaned the floor.",
+    "A machine worker cleaned the floor.",
     "A statue cleaned the floor."
    ],
    [
-    "The robot moved its arm.",
+    "The machine worker moved its arm.",
     "The statue moved its arm."
    ],
    [
-    "They built a robot for the factory.",
+    "They built a machine worker for the factory.",
     "They built a statue for the factory."
    ]
   ]
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "A snake slid under the rock.",
+    "A long legless reptile slid under the rock.",
     "A lizard slid under the rock."
    ],
    [
-    "The snake shed its skin.",
+    "The long legless reptile shed its skin.",
     "The worm shed its skin."
    ],
    [
-    "She saw a snake in the grass.",
+    "She saw a long legless reptile in the grass.",
     "She saw a worm in the grass."
    ]
   ]
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "He tied the boat with a rope.",
+    "He tied the boat with a thick cord.",
     "He tied the boat with a ribbon."
    ],
    [
-    "The rope snapped.",
+    "The thick cord snapped.",
     "The chain snapped."
    ],
    [
-    "They climbed up a rope.",
+    "They climbed up a thick cord.",
     "They climbed up a ribbon."
    ]
   ]
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "She hurt her thumb in the door.",
+    "She hurt her short thick finger in the door.",
     "She hurt her toe in the door."
    ],
    [
-    "The thumb was swollen.",
+    "The short thick finger was swollen.",
     "The toe was swollen."
    ],
    [
-    "He pressed it with his thumb.",
+    "He pressed it with his short thick finger.",
     "He pressed it with his wrist."
    ]
   ]
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "Farmers sow wheat in autumn.",
+    "Farmers sow bread grain in autumn.",
     "Farmers sow rice in autumn."
    ],
    [
-    "The wheat was ready to cut.",
+    "The bread grain was ready to cut.",
     "The rice was ready to cut."
    ],
    [
-    "They ground the wheat into flour.",
+    "They ground the bread grain into flour.",
     "They ground the rice into flour."
    ]
   ]
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "She followed the recipe carefully.",
+    "She followed the cooking instructions carefully.",
     "She followed the map carefully."
    ],
    [
-    "My grandmother gave me the recipe.",
+    "My grandmother gave me the cooking instructions.",
     "My grandmother gave me the bill."
    ],
    [
-    "The recipe needs three eggs.",
+    "The cooking instructions needs three eggs.",
     "The bill needs three eggs."
    ]
   ]
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "The kidney filters the blood.",
+    "The bean-shaped organ filters the blood.",
     "The lung filters the blood."
    ],
    [
-    "She donated a kidney.",
+    "She donated a bean-shaped organ.",
     "She donated a lung."
    ],
    [
-    "A kidney can stop working.",
+    "A bean-shaped organ can stop working.",
     "A heart can stop working."
    ]
   ]
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "The child had a fever all night.",
+    "The child had a high temperature all night.",
     "The child had a rash all night."
    ],
    [
-    "A fever made her shiver.",
+    "A high temperature made her shiver.",
     "A rash made her shiver."
    ],
    [
-    "The fever finally broke.",
+    "The high temperature finally broke.",
     "The rash finally broke."
    ]
   ]
@@ -364,11 +364,11 @@
     "She takes a metal every day."
    ],
    [
-    "Her diet lacks a vitamin.",
+    "Her diet lacks a health nutrient.",
     "Her diet lacks a metal."
    ],
    [
-    "The doctor suggested a vitamin.",
+    "The doctor suggested a health nutrient.",
     "The doctor suggested a fuel."
    ]
   ]
@@ -394,11 +394,11 @@
   ],
   "pairs": [
    [
-    "Add yeast to the dough.",
+    "Add rising agent to the dough.",
     "Add salt to the dough."
    ],
    [
-    "The yeast made the bread rise.",
+    "The rising agent made the bread rise.",
     "The salt made the bread rise."
    ],
    [
@@ -428,11 +428,11 @@
   ],
   "pairs": [
    [
-    "The radar showed a plane.",
+    "The echo detector showed a plane.",
     "The compass showed a plane."
    ],
    [
-    "The ship has a radar.",
+    "The ship has an echo detector.",
     "The ship has a compass."
    ],
    [

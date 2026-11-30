@@ -54,20 +54,20 @@
       "good"
     ],
     "trueMeaningPair": {
-      "correct": "She is a competent driver.",
+      "correct": "She is a skilled driver.",
       "flippedLogic": "She is a reckless driver."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She is a competent driver.",
+        "correct": "She is a skilled driver.",
         "flippedLogic": "She is a reckless driver."
       },
       {
-        "correct": "We need a competent nurse.",
+        "correct": "We need a skilled nurse.",
         "flippedLogic": "We need a clumsy nurse."
       },
       {
-        "correct": "He is competent at his job.",
+        "correct": "He is good at his job.",
         "flippedLogic": "He is hopeless at his job."
       }
     ],
@@ -538,20 +538,20 @@
       "keep"
     ],
     "trueMeaningPair": {
-      "correct": "Guards confine the prisoners at night.",
+      "correct": "Guards keep the prisoners at night.",
       "flippedLogic": "Guards free the prisoners at night."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Guards confine the prisoners at night.",
+        "correct": "Guards keep the prisoners at night.",
         "flippedLogic": "Guards free the prisoners at night."
       },
       {
-        "correct": "Please confine your answer to one page.",
+        "correct": "Please keep your answer to one page.",
         "flippedLogic": "Please stretch your answer to ten pages."
       },
       {
-        "correct": "The illness can confine him to bed.",
+        "correct": "The illness can keep him to bed.",
         "flippedLogic": "The illness can drag him out of bed."
       }
     ],
@@ -842,20 +842,20 @@
       "protect"
     ],
     "trueMeaningPair": {
-      "correct": "We must conserve water in summer.",
+      "correct": "We must save water in summer.",
       "flippedLogic": "We must waste water in summer."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We must conserve water in summer.",
+        "correct": "We must save water in summer.",
         "flippedLogic": "We must waste water in summer."
       },
       {
-        "correct": "Turn off lights to conserve energy.",
+        "correct": "Turn off lights to save energy.",
         "flippedLogic": "Turn on lights to waste energy."
       },
       {
-        "correct": "Parks help conserve wildlife.",
+        "correct": "Parks help protect wildlife.",
         "flippedLogic": "Parks help destroy wildlife."
       }
     ],
@@ -1266,20 +1266,20 @@
       "opposing"
     ],
     "trueMeaningPair": {
-      "correct": "The two reports were contradictory.",
+      "correct": "The two reports were opposing.",
       "flippedLogic": "The two reports were consistent."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The two reports were contradictory.",
+        "correct": "The two reports were opposing.",
         "flippedLogic": "The two reports were consistent."
       },
       {
-        "correct": "He gave contradictory answers.",
+        "correct": "He gave opposing answers.",
         "flippedLogic": "He gave consistent answers."
       },
       {
-        "correct": "The advice seems contradictory.",
+        "correct": "The advice seems opposing.",
         "flippedLogic": "The advice seems consistent."
       }
     ],
@@ -1575,20 +1575,20 @@
       "properly"
     ],
     "trueMeaningPair": {
-      "correct": "She answered correctly.",
+      "correct": "She answered properly.",
       "flippedLogic": "She answered wrongly."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She answered correctly.",
+        "correct": "She answered properly.",
         "flippedLogic": "She answered wrongly."
       },
       {
-        "correct": "Is the machine working correctly?",
+        "correct": "Is the machine working properly?",
         "flippedLogic": "Is the machine working badly?"
       },
       {
-        "correct": "He spelled every word correctly.",
+        "correct": "He spelled every word properly.",
         "flippedLogic": "He spelled every word wrongly."
       }
     ],
@@ -1882,20 +1882,20 @@
       "dangerously"
     ],
     "trueMeaningPair": {
-      "correct": "He was critically ill.",
+      "correct": "He was dangerously ill.",
       "flippedLogic": "He was mildly ill."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He was critically ill.",
+        "correct": "He was dangerously ill.",
         "flippedLogic": "He was mildly ill."
       },
       {
-        "correct": "Oil is critically important here.",
+        "correct": "Oil is very important here.",
         "flippedLogic": "Oil is slightly important here."
       },
       {
-        "correct": "Supplies were critically low.",
+        "correct": "Supplies were dangerously low.",
         "flippedLogic": "Supplies were comfortably high."
       }
     ],
@@ -2072,20 +2072,20 @@
       "heal"
     ],
     "trueMeaningPair": {
-      "correct": "Rest can cure a cold.",
+      "correct": "Rest can heal a cold.",
       "flippedLogic": "Rest can cause a cold."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Rest can cure a cold.",
+        "correct": "Rest can heal a cold.",
         "flippedLogic": "Rest can cause a cold."
       },
       {
-        "correct": "Doctors hope to cure the disease.",
+        "correct": "Doctors hope to heal the disease.",
         "flippedLogic": "Doctors hope to spread the disease."
       },
       {
-        "correct": "No pill will cure her fear.",
+        "correct": "No pill will heal her fear.",
         "flippedLogic": "No pill will cause her fear."
       }
     ],
@@ -2201,20 +2201,20 @@
       "slightly wet"
     ],
     "trueMeaningPair": {
-      "correct": "The towel was still damp.",
+      "correct": "The towel was still slightly wet.",
       "flippedLogic": "The towel was bone dry."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The towel was still damp.",
+        "correct": "The towel was still slightly wet.",
         "flippedLogic": "The towel was bone dry."
       },
       {
-        "correct": "The cellar smells damp.",
+        "correct": "The cellar smells slightly wet.",
         "flippedLogic": "The cellar smells dry."
       },
       {
-        "correct": "Wipe it with a damp cloth.",
+        "correct": "Wipe it with a slightly wet cloth.",
         "flippedLogic": "Wipe it with a dry cloth."
       }
     ],
@@ -2471,20 +2471,20 @@
       "wear down"
     ],
     "trueMeaningPair": {
-      "correct": "Sunlight can degrade plastic.",
+      "correct": "Sunlight can wear down plastic.",
       "flippedLogic": "Sunlight can improve plastic."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Sunlight can degrade plastic.",
+        "correct": "Sunlight can wear down plastic.",
         "flippedLogic": "Sunlight can improve plastic."
       },
       {
-        "correct": "Noise will degrade the signal.",
+        "correct": "Noise will weaken the signal.",
         "flippedLogic": "Noise will improve the signal."
       },
       {
-        "correct": "Pollution can degrade the soil.",
+        "correct": "Pollution can wear down the soil.",
         "flippedLogic": "Pollution can improve the soil."
       }
     ],
@@ -3658,20 +3658,20 @@
       "melt away"
     ],
     "trueMeaningPair": {
-      "correct": "Sugar will dissolve in tea.",
+      "correct": "Sugar will melt away in tea.",
       "flippedLogic": "Sugar will freeze in tea."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Sugar will dissolve in tea.",
+        "correct": "Sugar will melt away in tea.",
         "flippedLogic": "Sugar will freeze in tea."
       },
       {
-        "correct": "Stir until the salt can dissolve.",
+        "correct": "Stir until the salt can melt away.",
         "flippedLogic": "Stir until the salt can harden."
       },
       {
-        "correct": "The tablet should dissolve quickly.",
+        "correct": "The tablet should melt away quickly.",
         "flippedLogic": "The tablet should harden quickly."
       }
     ],
@@ -4020,11 +4020,11 @@
         "flippedLogic": "Please fill the sink."
       },
       {
-        "correct": "Workers will drain the pond.",
+        "correct": "Workers will empty the pond.",
         "flippedLogic": "Workers will fill the pond."
       },
       {
-        "correct": "You must drain the tank first.",
+        "correct": "You must empty the tank first.",
         "flippedLogic": "You must fill the tank first."
       }
     ],
@@ -4162,20 +4162,20 @@
       "energetic"
     ],
     "trueMeaningPair": {
-      "correct": "She is a dynamic leader.",
+      "correct": "She is an energetic leader.",
       "flippedLogic": "She is a dull leader."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She is a dynamic leader.",
+        "correct": "She is an energetic leader.",
         "flippedLogic": "She is a dull leader."
       },
       {
-        "correct": "The city has a dynamic economy.",
+        "correct": "The city has a lively economy.",
         "flippedLogic": "The city has a stagnant economy."
       },
       {
-        "correct": "It is a dynamic and growing firm.",
+        "correct": "It is an energetic and growing firm.",
         "flippedLogic": "It is a dull and shrinking firm."
       }
     ],
@@ -4466,20 +4466,20 @@
       "basic"
     ],
     "trueMeaningPair": {
-      "correct": "She teaches an elementary course.",
+      "correct": "She teaches a basic course.",
       "flippedLogic": "She teaches an advanced course."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She teaches an elementary course.",
+        "correct": "She teaches a basic course.",
         "flippedLogic": "She teaches an advanced course."
       },
       {
-        "correct": "That is an elementary mistake.",
+        "correct": "That is a basic mistake.",
         "flippedLogic": "That is an advanced mistake."
       },
       {
-        "correct": "He has elementary French.",
+        "correct": "He has basic French.",
         "flippedLogic": "He has advanced French."
       }
     ],
@@ -4505,20 +4505,20 @@
       "boost"
     ],
     "trueMeaningPair": {
-      "correct": "Elevate your feet to rest them.",
+      "correct": "Raise your feet to rest them.",
       "flippedLogic": "Lower your feet to rest them."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Elevate your feet to rest them.",
+        "correct": "Raise your feet to rest them.",
         "flippedLogic": "Lower your feet to rest them."
       },
       {
-        "correct": "Good food can elevate your mood.",
+        "correct": "Good food can raise your mood.",
         "flippedLogic": "Good food can lower your mood."
       },
       {
-        "correct": "The prize will elevate her career.",
+        "correct": "The prize will boost her career.",
         "flippedLogic": "The prize will ruin her career."
       }
     ],

@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "She is a competent driver.",
+    "She is a skilled driver.",
     "She is a reckless driver."
    ],
    [
-    "We need a competent nurse.",
+    "We need a skilled nurse.",
     "We need a clumsy nurse."
    ],
    [
-    "He is competent at his job.",
+    "He is good at his job.",
     "He is hopeless at his job."
    ]
   ]
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "We must conserve water in summer.",
+    "We must save water in summer.",
     "We must waste water in summer."
    ],
    [
-    "Turn off lights to conserve energy.",
+    "Turn off lights to save energy.",
     "Turn on lights to waste energy."
    ],
    [
-    "Parks help conserve wildlife.",
+    "Parks help protect wildlife.",
     "Parks help destroy wildlife."
    ]
   ]
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "Guards confine the prisoners at night.",
+    "Guards keep the prisoners at night.",
     "Guards free the prisoners at night."
    ],
    [
-    "Please confine your answer to one page.",
+    "Please keep your answer to one page.",
     "Please stretch your answer to ten pages."
    ],
    [
-    "The illness can confine him to bed.",
+    "The illness can keep him to bed.",
     "The illness can drag him out of bed."
    ]
   ]
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The two reports were contradictory.",
+    "The two reports were opposing.",
     "The two reports were consistent."
    ],
    [
-    "He gave contradictory answers.",
+    "He gave opposing answers.",
     "He gave consistent answers."
    ],
    [
-    "The advice seems contradictory.",
+    "The advice seems opposing.",
     "The advice seems consistent."
    ]
   ]
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "She answered correctly.",
+    "She answered properly.",
     "She answered wrongly."
    ],
    [
-    "Is the machine working correctly?",
+    "Is the machine working properly?",
     "Is the machine working badly?"
    ],
    [
-    "He spelled every word correctly.",
+    "He spelled every word properly.",
     "He spelled every word wrongly."
    ]
   ]
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "He was critically ill.",
+    "He was dangerously ill.",
     "He was mildly ill."
    ],
    [
-    "Oil is critically important here.",
+    "Oil is very important here.",
     "Oil is slightly important here."
    ],
    [
-    "Supplies were critically low.",
+    "Supplies were dangerously low.",
     "Supplies were comfortably high."
    ]
   ]
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "Rest can cure a cold.",
+    "Rest can heal a cold.",
     "Rest can cause a cold."
    ],
    [
-    "Doctors hope to cure the disease.",
+    "Doctors hope to heal the disease.",
     "Doctors hope to spread the disease."
    ],
    [
-    "No pill will cure her fear.",
+    "No pill will heal her fear.",
     "No pill will cause her fear."
    ]
   ]
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "The towel was still damp.",
+    "The towel was still slightly wet.",
     "The towel was bone dry."
    ],
    [
-    "The cellar smells damp.",
+    "The cellar smells slightly wet.",
     "The cellar smells dry."
    ],
    [
-    "Wipe it with a damp cloth.",
+    "Wipe it with a slightly wet cloth.",
     "Wipe it with a dry cloth."
    ]
   ]
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "Sugar will dissolve in tea.",
+    "Sugar will melt away in tea.",
     "Sugar will freeze in tea."
    ],
    [
-    "Stir until the salt can dissolve.",
+    "Stir until the salt can melt away.",
     "Stir until the salt can harden."
    ],
    [
-    "The tablet should dissolve quickly.",
+    "The tablet should melt away quickly.",
     "The tablet should harden quickly."
    ]
   ]
@@ -330,11 +330,11 @@
     "Please fill the sink."
    ],
    [
-    "Workers will drain the pond.",
+    "Workers will empty the pond.",
     "Workers will fill the pond."
    ],
    [
-    "You must drain the tank first.",
+    "You must empty the tank first.",
     "You must fill the tank first."
    ]
   ]
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "She is a dynamic leader.",
+    "She is an energetic leader.",
     "She is a dull leader."
    ],
    [
-    "The city has a dynamic economy.",
+    "The city has a lively economy.",
     "The city has a stagnant economy."
    ],
    [
-    "It is a dynamic and growing firm.",
+    "It is an energetic and growing firm.",
     "It is a dull and shrinking firm."
    ]
   ]
@@ -394,15 +394,15 @@
   ],
   "pairs": [
    [
-    "She teaches an elementary course.",
+    "She teaches a basic course.",
     "She teaches an advanced course."
    ],
    [
-    "That is an elementary mistake.",
+    "That is a basic mistake.",
     "That is an advanced mistake."
    ],
    [
-    "He has elementary French.",
+    "He has basic French.",
     "He has advanced French."
    ]
   ]
@@ -428,15 +428,15 @@
   ],
   "pairs": [
    [
-    "Elevate your feet to rest them.",
+    "Raise your feet to rest them.",
     "Lower your feet to rest them."
    ],
    [
-    "Good food can elevate your mood.",
+    "Good food can raise your mood.",
     "Good food can lower your mood."
    ],
    [
-    "The prize will elevate her career.",
+    "The prize will boost her career.",
     "The prize will ruin her career."
    ]
   ]
@@ -462,15 +462,15 @@
   ],
   "pairs": [
    [
-    "Erase the old answer.",
+    "Wipe out the old answer.",
     "Write the old answer."
    ],
    [
-    "You can erase the file.",
+    "You can wipe out the file.",
     "You can print the file."
    ],
    [
-    "Time cannot erase the memory.",
+    "Time cannot wipe out the memory.",
     "Time cannot keep the memory."
    ]
   ]
@@ -496,15 +496,15 @@
   ],
   "pairs": [
    [
-    "The rules explicitly ban phones.",
+    "The rules clearly ban phones.",
     "The rules vaguely ban phones."
    ],
    [
-    "He explicitly asked for help.",
+    "He clearly asked for help.",
     "He secretly asked for help."
    ],
    [
-    "She did not explicitly say no.",
+    "She did not clearly say no.",
     "She did not secretly say no."
    ]
   ]
@@ -564,15 +564,15 @@
   ],
   "pairs": [
    [
-    "She was formally appointed.",
+    "She was officially appointed.",
     "She was casually appointed."
    ],
    [
-    "They dressed formally for dinner.",
+    "They dressed smartly for dinner.",
     "They dressed casually for dinner."
    ],
    [
-    "He formally apologised.",
+    "He officially apologised.",
     "He casually apologised."
    ]
   ]
@@ -598,15 +598,15 @@
   ],
   "pairs": [
    [
-    "Birds fly freely.",
+    "Birds fly without limits.",
     "Birds fly in cages."
    ],
    [
-    "You may speak freely here.",
+    "You may speak openly here.",
     "You may speak only when told."
    ],
    [
-    "Water flowed freely.",
+    "Water flowed without limits.",
     "Water barely trickled."
    ]
   ]
@@ -632,15 +632,15 @@
   ],
   "pairs": [
    [
-    "Farmers harvest wheat in summer.",
+    "Farmers gather wheat in summer.",
     "Farmers plant wheat in summer."
    ],
    [
-    "They harvest the grapes by hand.",
+    "They gather the grapes by hand.",
     "They plant the grapes by hand."
    ],
    [
-    "It is time to harvest the corn.",
+    "It is time to gather the corn.",
     "It is time to plant the corn."
    ]
   ]
@@ -666,15 +666,15 @@
   ],
   "pairs": [
    [
-    "Draw a horizontal line.",
+    "Draw a flat line.",
     "Draw a vertical line."
    ],
    [
-    "The shelf must be horizontal.",
+    "The shelf must be level.",
     "The shelf must be vertical."
    ],
    [
-    "Lie in a horizontal position.",
+    "Lie in a flat position.",
     "Lie in an upright position."
    ]
   ]
@@ -700,7 +700,7 @@
   ],
   "pairs": [
    [
-    "Mosquitoes can infect people.",
+    "Mosquitoes can give a disease to people.",
     "Mosquitoes can cure people."
    ],
    [
@@ -708,7 +708,7 @@
     "The virus can protect children."
    ],
    [
-    "A dirty cut can infect easily.",
+    "A dirty cut can become diseased easily.",
     "A clean cut can heal easily."
    ]
   ]
@@ -734,15 +734,15 @@
   ],
   "pairs": [
    [
-    "It is rude to interrupt a speaker.",
+    "It is rude to cut in on a speaker.",
     "It is polite to hear a speaker."
    ],
    [
-    "Sorry to interrupt, but dinner is ready.",
+    "Sorry to cut in, but dinner is ready.",
     "Sorry to wait, but dinner is ready."
    ],
    [
-    "Do not interrupt her work.",
+    "Do not break into her work.",
     "Do not praise her work."
    ]
   ]
@@ -768,15 +768,15 @@
   ],
   "pairs": [
    [
-    "The army planned to invade the island.",
+    "The army planned to attack the island.",
     "The army planned to defend the island."
    ],
    [
-    "Weeds invade the garden every spring.",
+    "Weeds take over the garden every spring.",
     "Weeds leave the garden every spring."
    ],
    [
-    "Troops could invade at dawn.",
+    "Troops could attack at dawn.",
     "Troops could leave at dawn."
    ]
   ]

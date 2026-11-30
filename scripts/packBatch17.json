@@ -20,11 +20,11 @@
   ],
   "pairs": [
    [
-    "Can you clarify what you mean?",
+    "Can you explain what you mean?",
     "Can you confuse what you mean?"
    ],
    [
-    "The teacher will clarify the rules.",
+    "The teacher will explain the rules.",
     "The teacher will hide the rules."
    ],
    [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "The firm will compensate the victims.",
+    "The firm will pay back the victims.",
     "The firm will blame the victims."
    ],
    [
-    "Extra effort cannot compensate for poor planning.",
+    "Extra effort cannot make up for poor planning.",
     "Extra effort cannot cause poor planning."
    ],
    [
-    "Strong lenses compensate for weak eyesight.",
+    "Strong lenses make up for weak eyesight.",
     "Strong lenses cause weak eyesight."
    ]
   ]
@@ -92,11 +92,11 @@
     "He was caught trying to win fairly."
    ],
    [
-    "Do not cheat your customers.",
+    "Do not trick your customers.",
     "Do not thank your customers."
    ],
    [
-    "Some players cheat at cards.",
+    "Some players play unfairly at cards.",
     "Some players always win at cards."
    ]
   ]
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "Fans cheer when the team scores.",
+    "Fans shout when the team scores.",
     "Fans boo when the team scores."
    ],
    [
-    "The crowd began to cheer.",
+    "The crowd began to shout with joy.",
     "The crowd began to boo."
    ],
    [
-    "Nothing could cheer him up.",
+    "Nothing could lift him up.",
     "Nothing could ruin him."
    ]
   ]
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "She is a clever student.",
+    "She is a smart student.",
     "She is a foolish student."
    ],
    [
-    "That was a clever trick.",
+    "That was a smart trick.",
     "That was a silly trick."
    ],
    [
-    "The fox is a clever animal.",
+    "The fox is a smart animal.",
     "The fox is a slow animal."
    ]
   ]
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "The lake is artificial.",
+    "The lake is man-made.",
     "The lake is natural."
    ],
    [
-    "They use artificial flowers.",
+    "They use fake flowers.",
     "They use fresh flowers."
    ],
    [
-    "Many drinks contain artificial sweeteners.",
+    "Many drinks contain man-made sweeteners.",
     "Many drinks contain natural sweeteners."
    ]
   ]
@@ -224,7 +224,7 @@
   ],
   "pairs": [
    [
-    "The choice seemed arbitrary.",
+    "The choice seemed random.",
     "The choice seemed planned."
    ],
    [
@@ -232,7 +232,7 @@
     "A clear rule is easy to accept."
    ],
    [
-    "The judge made an arbitrary decision.",
+    "The judge made a random decision.",
     "The judge made a careful decision."
    ]
   ]
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "She has real artistic talent.",
+    "She has real creative talent.",
     "She has real athletic talent."
    ],
    [
-    "He comes from an artistic family.",
+    "He comes from a creative family.",
     "He comes from a dull family."
    ],
    [
-    "The room has an artistic feel.",
+    "The room has a creative feel.",
     "The room has a plain feel."
    ]
   ]
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "He has an athletic build.",
+    "He has a sporty build.",
     "He has a frail build."
    ],
    [
-    "She is tall and athletic.",
+    "She is tall and sporty.",
     "She is tall and frail."
    ],
    [
-    "The school has an athletic club.",
+    "The school has a sports club.",
     "The school has a chess club."
    ]
   ]
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "Leave the last page blank.",
+    "Leave the last page empty.",
     "Fill the last page."
    ],
    [
-    "He handed in a blank sheet.",
+    "He handed in an empty sheet.",
     "He handed in a full sheet."
    ],
    [
-    "My mind went blank.",
+    "My mind went empty.",
     "My mind filled up."
    ]
   ]
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "I broadly agree with you.",
+    "I mostly agree with you.",
     "I narrowly disagree with you."
    ],
    [
-    "The term is broadly used.",
+    "The term is widely used.",
     "The term is rarely used."
    ],
    [
-    "She smiled broadly.",
+    "She smiled widely.",
     "She frowned."
    ]
   ]
@@ -394,15 +394,15 @@
   ],
   "pairs": [
    [
-    "The plant is commonly found here.",
+    "The plant is often found here.",
     "The plant is rarely found here."
    ],
    [
-    "The word is commonly misspelled.",
+    "The word is often misspelled.",
     "The word is never misspelled."
    ],
    [
-    "This illness commonly affects children.",
+    "This illness often affects children.",
     "This illness rarely affects children."
    ]
   ]
