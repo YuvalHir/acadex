@@ -1,0 +1,478 @@
+[
+ {
+  "word": "leaf",
+  "sentences": [
+   "A leaf fell on my head.",
+   "The leaf turned yellow in autumn.",
+   "She picked up the leaf from the ground."
+  ],
+  "plainMeaning": "the flat green part of a plant that grows from a stem",
+  "everyday": "flat green part of a plant",
+  "everydays": [
+   "flat green part of a plant",
+   "flat green part of a plant",
+   "flat green part of a plant"
+  ],
+  "hebrew": "עלה",
+  "decoys": [
+   "root",
+   "branch"
+  ],
+  "pairs": [
+   [
+    "A flat green part of a plant fell on my head.",
+    "A root fell on my head."
+   ],
+   [
+    "The flat green part of a plant turned yellow in autumn.",
+    "The branch turned yellow in autumn."
+   ],
+   [
+    "She picked up the flat green part of a plant from the ground.",
+    "She picked up the root from the ground."
+   ]
+  ]
+ },
+ {
+  "word": "lung",
+  "sentences": [
+   "The doctor listened to his lung.",
+   "Smoke can hurt the lung.",
+   "A healthy lung fills with air."
+  ],
+  "plainMeaning": "the body part inside the chest that you use to breathe",
+  "everyday": "body part used for breathing",
+  "everydays": [
+   "body part used for breathing",
+   "body part used for breathing",
+   "body part used for breathing"
+  ],
+  "hebrew": "ריאה",
+  "decoys": [
+   "kidney",
+   "stomach"
+  ],
+  "pairs": [
+   [
+    "The doctor listened to his body part used for breathing.",
+    "The doctor listened to his kidney."
+   ],
+   [
+    "Smoke can hurt the body part used for breathing.",
+    "Smoke can hurt the stomach."
+   ],
+   [
+    "A healthy body part used for breathing fills with air.",
+    "A healthy kidney fills with air."
+   ]
+  ]
+ },
+ {
+  "word": "liver",
+  "sentences": [
+   "The doctor checked his liver.",
+   "Her liver is healthy.",
+   "Too much alcohol can hurt the liver."
+  ],
+  "plainMeaning": "the big body part that cleans the blood and helps with digestion",
+  "everyday": "body part that cleans the blood",
+  "everydays": [
+   "body part that cleans the blood",
+   "body part that cleans the blood",
+   "body part that cleans the blood"
+  ],
+  "hebrew": "כבד",
+  "decoys": [
+   "heart",
+   "bone"
+  ],
+  "pairs": [
+   [
+    "The doctor checked his body part that cleans the blood.",
+    "The doctor checked his heart."
+   ],
+   [
+    "Her body part that cleans the blood is healthy.",
+    "Her bone is healthy."
+   ],
+   [
+    "Too much alcohol can hurt the body part that cleans the blood.",
+    "Too much alcohol can hurt the heart."
+   ]
+  ]
+ },
+ {
+  "word": "nest",
+  "sentences": [
+   "The bird sat in the nest.",
+   "We saw a nest in the tree.",
+   "The wind knocked the nest down."
+  ],
+  "plainMeaning": "a home that a bird builds for its eggs",
+  "everyday": "home that a bird builds",
+  "everydays": [
+   "home that a bird builds",
+   "home that a bird builds",
+   "home that a bird builds"
+  ],
+  "hebrew": "קן",
+  "decoys": [
+   "cage",
+   "tent"
+  ],
+  "pairs": [
+   [
+    "The bird sat in the home that a bird builds.",
+    "The bird sat in the cage."
+   ],
+   [
+    "We saw a home that a bird builds in the tree.",
+    "We saw a tent in the tree."
+   ],
+   [
+    "The wind knocked the home that a bird builds down.",
+    "The wind knocked the tent down."
+   ]
+  ]
+ },
+ {
+  "word": "monkey",
+  "sentences": [
+   "The monkey climbed the tree.",
+   "A monkey ate the banana.",
+   "We fed the monkey at the zoo."
+  ],
+  "plainMeaning": "a furry animal with a long tail that climbs trees",
+  "everyday": "furry animal that climbs trees",
+  "everydays": [
+   "furry animal that climbs trees",
+   "furry animal that climbs trees",
+   "furry animal that climbs trees"
+  ],
+  "hebrew": "קוף",
+  "decoys": [
+   "rabbit",
+   "turtle"
+  ],
+  "pairs": [
+   [
+    "The furry animal that climbs trees climbed the tree.",
+    "The turtle climbed the tree."
+   ],
+   [
+    "A furry animal that climbs trees ate the banana.",
+    "A rabbit ate the banana."
+   ],
+   [
+    "We fed the furry animal that climbs trees at the zoo.",
+    "We fed the rabbit at the zoo."
+   ]
+  ]
+ },
+ {
+  "word": "mall",
+  "sentences": [
+   "We went to the mall to buy shoes.",
+   "The mall is crowded on Saturday.",
+   "She works at the mall."
+  ],
+  "plainMeaning": "a big building with many shops inside",
+  "everyday": "big building with many shops",
+  "everydays": [
+   "big building with many shops",
+   "big building with many shops",
+   "big building with many shops"
+  ],
+  "hebrew": "קניון",
+  "decoys": [
+   "museum",
+   "hospital"
+  ],
+  "pairs": [
+   [
+    "We went to the big building with many shops to buy shoes.",
+    "We went to the museum to buy shoes."
+   ],
+   [
+    "The big building with many shops is crowded on Saturday.",
+    "The hospital is crowded on Saturday."
+   ],
+   [
+    "She works at the big building with many shops.",
+    "She works at the museum."
+   ]
+  ]
+ },
+ {
+  "word": "marble",
+  "sentences": [
+   "He lost his marble.",
+   "The marble rolled under the bed.",
+   "She found a marble in the garden."
+  ],
+  "plainMeaning": "a small glass ball that children play with",
+  "everyday": "small glass ball for games",
+  "everydays": [
+   "small glass ball for games",
+   "small glass ball for games",
+   "small glass ball for games"
+  ],
+  "hebrew": "גולה",
+  "decoys": [
+   "coin",
+   "button"
+  ],
+  "pairs": [
+   [
+    "He lost his small glass ball for games.",
+    "He lost his coin."
+   ],
+   [
+    "The small glass ball for games rolled under the bed.",
+    "The button rolled under the bed."
+   ],
+   [
+    "She found a small glass ball for games in the garden.",
+    "She found a coin in the garden."
+   ]
+  ]
+ },
+ {
+  "word": "mineral",
+  "sentences": [
+   "Salt is a mineral.",
+   "The rock contains a rare mineral.",
+   "The miner found a valuable mineral."
+  ],
+  "plainMeaning": "a natural substance found in the ground, such as salt",
+  "everyday": "natural substance found in the ground",
+  "everydays": [
+   "natural substance found in the ground",
+   "natural substance found in the ground",
+   "natural substance found in the ground"
+  ],
+  "hebrew": "מינרל",
+  "decoys": [
+   "fruit",
+   "insect"
+  ],
+  "pairs": [
+   [
+    "Salt is a natural substance found in the ground.",
+    "Salt is a fruit."
+   ],
+   [
+    "The rock contains a rare natural substance found in the ground.",
+    "The rock contains a rare insect."
+   ],
+   [
+    "The miner found a valuable natural substance found in the ground.",
+    "The miner found a valuable fruit."
+   ]
+  ]
+ },
+ {
+  "word": "poster",
+  "sentences": [
+   "She hung a poster above her bed.",
+   "The poster advertised the concert.",
+   "I saw the poster on the wall."
+  ],
+  "plainMeaning": "a large printed picture that you put on a wall",
+  "everyday": "large printed picture",
+  "everydays": [
+   "large printed picture",
+   "large printed picture",
+   "large printed picture"
+  ],
+  "hebrew": "פוסטר",
+  "decoys": [
+   "window",
+   "shelf"
+  ],
+  "pairs": [
+   [
+    "She hung a large printed picture above her bed.",
+    "She hung a window above her bed."
+   ],
+   [
+    "The large printed picture advertised the concert.",
+    "The shelf advertised the concert."
+   ],
+   [
+    "I saw the large printed picture on the wall.",
+    "I saw the window on the wall."
+   ]
+  ]
+ },
+ {
+  "word": "powder",
+  "sentences": [
+   "She mixed the powder with milk.",
+   "The powder spilled on the floor.",
+   "Add the powder to the water."
+  ],
+  "plainMeaning": "a dry substance made of very small pieces",
+  "everyday": "very fine dry dust",
+  "everydays": [
+   "very fine dry dust",
+   "very fine dry dust",
+   "very fine dry dust"
+  ],
+  "hebrew": "אבקה",
+  "decoys": [
+   "liquid",
+   "stone"
+  ],
+  "pairs": [
+   [
+    "She mixed the very fine dry dust with milk.",
+    "She mixed the stone with milk."
+   ],
+   [
+    "The very fine dry dust spilled on the floor.",
+    "The liquid spilled on the floor."
+   ],
+   [
+    "Add the very fine dry dust to the water.",
+    "Add the liquid to the water."
+   ]
+  ]
+ },
+ {
+  "word": "ruler",
+  "sentences": [
+   "He measured the paper with a ruler.",
+   "I left my ruler at school.",
+   "The teacher gave me a ruler."
+  ],
+  "plainMeaning": "a flat stick with numbers that you use to measure and draw straight lines",
+  "everyday": "flat stick with numbers",
+  "everydays": [
+   "flat stick with numbers",
+   "flat stick with numbers",
+   "flat stick with numbers"
+  ],
+  "hebrew": "סרגל",
+  "decoys": [
+   "needle",
+   "rope"
+  ],
+  "pairs": [
+   [
+    "He measured the paper with a flat stick with numbers.",
+    "He measured the paper with a needle."
+   ],
+   [
+    "I left my flat stick with numbers at school.",
+    "I left my rope at school."
+   ],
+   [
+    "The teacher gave me a flat stick with numbers.",
+    "The teacher gave me a needle."
+   ]
+  ]
+ },
+ {
+  "word": "quiz",
+  "sentences": [
+   "We have a quiz on Friday.",
+   "The teacher gave a quiz today.",
+   "She passed the quiz."
+  ],
+  "plainMeaning": "a short test with a few questions",
+  "everyday": "short test",
+  "everydays": [
+   "short test",
+   "short test",
+   "short test"
+  ],
+  "hebrew": "חידון",
+  "decoys": [
+   "lesson",
+   "holiday"
+  ],
+  "pairs": [
+   [
+    "We have a short test on Friday.",
+    "We have a lesson on Friday."
+   ],
+   [
+    "The teacher gave a short test today.",
+    "The teacher gave a holiday today."
+   ],
+   [
+    "She passed the short test.",
+    "She passed the holiday."
+   ]
+  ]
+ },
+ {
+  "word": "rhythm",
+  "sentences": [
+   "I like the rhythm of this song.",
+   "The drummer kept a steady rhythm.",
+   "Clap to the rhythm."
+  ],
+  "plainMeaning": "a regular pattern of beats in music",
+  "everyday": "pattern of beats",
+  "everydays": [
+   "pattern of beats",
+   "pattern of beats",
+   "pattern of beats"
+  ],
+  "hebrew": "קצב",
+  "decoys": [
+   "color",
+   "word"
+  ],
+  "pairs": [
+   [
+    "I like the pattern of beats of this song.",
+    "I like the color of this song."
+   ],
+   [
+    "The drummer kept a steady pattern of beats.",
+    "The drummer kept a steady word."
+   ],
+   [
+    "Clap to the pattern of beats.",
+    "Clap to the color."
+   ]
+  ]
+ },
+ {
+  "word": "scroll",
+  "sentences": [
+   "The king read the scroll.",
+   "They found an old scroll in the cave.",
+   "The scroll was written in Hebrew."
+  ],
+  "plainMeaning": "a long roll of paper with writing on it",
+  "everyday": "long roll of paper with writing",
+  "everydays": [
+   "long roll of paper with writing",
+   "long roll of paper with writing",
+   "long roll of paper with writing"
+  ],
+  "hebrew": "מגילה",
+  "decoys": [
+   "envelope",
+   "carpet"
+  ],
+  "pairs": [
+   [
+    "The king read the long roll of paper with writing.",
+    "The king read the envelope."
+   ],
+   [
+    "They found an old long roll of paper with writing in the cave.",
+    "They found an old carpet in the cave."
+   ],
+   [
+    "The long roll of paper with writing was written in Hebrew.",
+    "The envelope was written in Hebrew."
+   ]
+  ]
+ }
+]

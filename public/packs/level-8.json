@@ -36,16 +36,43 @@
     ]
   },
   {
-    "lemma": "leaf",
-    "level": 8,
-    "chillSentence": "A single red leaf drifted slowly down from the tall autumn tree.",
-    "sharpSentence": "Chloroplasts within the plant leaf absorb solar energy to drive the photosynthetic process.",
-    "l1Hebrew": "עלם",
-    "l2Rephrase": "Flat green part of a plant",
-    "synonymDistractors": [
-      "tree root",
-      "stem bark"
-    ]
+    "word": "leaf",
+    "difficulty": 8,
+    "sentences": [
+      "A leaf fell on my head.",
+      "The leaf turned yellow in autumn.",
+      "She picked up the leaf from the ground."
+    ],
+    "plainMeaning": "the flat green part of a plant that grows from a stem",
+    "everyday": "flat green part of a plant",
+    "everydays": [
+      "flat green part of a plant",
+      "flat green part of a plant",
+      "flat green part of a plant"
+    ],
+    "trueMeaningPair": {
+      "correct": "A flat green part of a plant fell on my head.",
+      "flippedLogic": "A root fell on my head."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A flat green part of a plant fell on my head.",
+        "flippedLogic": "A root fell on my head."
+      },
+      {
+        "correct": "The flat green part of a plant turned yellow in autumn.",
+        "flippedLogic": "The branch turned yellow in autumn."
+      },
+      {
+        "correct": "She picked up the flat green part of a plant from the ground.",
+        "flippedLogic": "She picked up the root from the ground."
+      }
+    ],
+    "decoys": [
+      "root",
+      "branch"
+    ],
+    "hebrew": "עלה"
   },
   {
     "word": "lecturer",
@@ -341,16 +368,43 @@
     "l1Hebrew": "ליטר"
   },
   {
-    "lemma": "liver",
-    "level": 8,
-    "chillSentence": "Eating healthy food helps keep your liver clean and strong.",
-    "sharpSentence": "The liver plays a vital role in metabolizing drugs and filtering toxins from human blood.",
-    "l2Rephrase": "Internal organ that filters toxins",
-    "synonymDistractors": [
-      "Digestive enzyme producer",
-      "Blood pumping center"
+    "word": "liver",
+    "difficulty": 8,
+    "sentences": [
+      "The doctor checked his liver.",
+      "Her liver is healthy.",
+      "Too much alcohol can hurt the liver."
     ],
-    "l1Hebrew": "כבד"
+    "plainMeaning": "the big body part that cleans the blood and helps with digestion",
+    "everyday": "body part that cleans the blood",
+    "everydays": [
+      "body part that cleans the blood",
+      "body part that cleans the blood",
+      "body part that cleans the blood"
+    ],
+    "trueMeaningPair": {
+      "correct": "The doctor checked his body part that cleans the blood.",
+      "flippedLogic": "The doctor checked his heart."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The doctor checked his body part that cleans the blood.",
+        "flippedLogic": "The doctor checked his heart."
+      },
+      {
+        "correct": "Her body part that cleans the blood is healthy.",
+        "flippedLogic": "Her bone is healthy."
+      },
+      {
+        "correct": "Too much alcohol can hurt the body part that cleans the blood.",
+        "flippedLogic": "Too much alcohol can hurt the heart."
+      }
+    ],
+    "decoys": [
+      "heart",
+      "bone"
+    ],
+    "hebrew": "כבד"
   },
   {
     "lemma": "locally",
@@ -425,16 +479,43 @@
     "l1Hebrew": "גוש"
   },
   {
-    "lemma": "lung",
-    "level": 8,
-    "chillSentence": "Fresh mountain air fills your lung capacity with clean oxygen daily.",
-    "sharpSentence": "Pneumonia causes severe inflammation within the lung tissue, severely impairing gas exchange processes.",
-    "l2Rephrase": "Breathing organ in the chest",
-    "synonymDistractors": [
-      "Heart chamber",
-      "Muscle fiber"
+    "word": "lung",
+    "difficulty": 8,
+    "sentences": [
+      "The doctor listened to his lung.",
+      "Smoke can hurt the lung.",
+      "A healthy lung fills with air."
     ],
-    "l1Hebrew": "ריאה"
+    "plainMeaning": "the body part inside the chest that you use to breathe",
+    "everyday": "body part used for breathing",
+    "everydays": [
+      "body part used for breathing",
+      "body part used for breathing",
+      "body part used for breathing"
+    ],
+    "trueMeaningPair": {
+      "correct": "The doctor listened to his body part used for breathing.",
+      "flippedLogic": "The doctor listened to his kidney."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The doctor listened to his body part used for breathing.",
+        "flippedLogic": "The doctor listened to his kidney."
+      },
+      {
+        "correct": "Smoke can hurt the body part used for breathing.",
+        "flippedLogic": "Smoke can hurt the stomach."
+      },
+      {
+        "correct": "A healthy body part used for breathing fills with air.",
+        "flippedLogic": "A healthy kidney fills with air."
+      }
+    ],
+    "decoys": [
+      "kidney",
+      "stomach"
+    ],
+    "hebrew": "ריאה"
   },
   {
     "lemma": "machinery",
@@ -474,17 +555,43 @@
     "l1Hebrew": "גּוֹדֶל, חֲשִׁיבוּת"
   },
   {
-    "lemma": "mall",
-    "level": 8,
-    "current_level": 8,
-    "chillSentence": "We spent the entire afternoon walking around the crowded shopping mall.",
-    "sharpSentence": "Urban planners designed the new indoor mall to improve local commercial retail traffic.",
-    "l2Rephrase": "large indoor shopping center",
-    "synonymDistractors": [
-      "open park",
-      "office building"
+    "word": "mall",
+    "difficulty": 8,
+    "sentences": [
+      "We went to the mall to buy shoes.",
+      "The mall is crowded on Saturday.",
+      "She works at the mall."
     ],
-    "l1Hebrew": "קַנְיוֹן"
+    "plainMeaning": "a big building with many shops inside",
+    "everyday": "big building with many shops",
+    "everydays": [
+      "big building with many shops",
+      "big building with many shops",
+      "big building with many shops"
+    ],
+    "trueMeaningPair": {
+      "correct": "We went to the big building with many shops to buy shoes.",
+      "flippedLogic": "We went to the museum to buy shoes."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We went to the big building with many shops to buy shoes.",
+        "flippedLogic": "We went to the museum to buy shoes."
+      },
+      {
+        "correct": "The big building with many shops is crowded on Saturday.",
+        "flippedLogic": "The hospital is crowded on Saturday."
+      },
+      {
+        "correct": "She works at the big building with many shops.",
+        "flippedLogic": "She works at the museum."
+      }
+    ],
+    "decoys": [
+      "museum",
+      "hospital"
+    ],
+    "hebrew": "קניון"
   },
   {
     "word": "manipulate",
@@ -560,17 +667,43 @@
     "l1Hebrew": "כְּתַב-יָד"
   },
   {
-    "lemma": "marble",
-    "level": 8,
-    "current_level": 8,
-    "chillSentence": "The grand hotel lobby featured a shiny white marble floor.",
-    "sharpSentence": "Geologists study marble formation under extreme metamorphic heat and pressure underground.",
-    "l2Rephrase": "hard polished limestone rock",
-    "synonymDistractors": [
-      "soft plastic",
-      "raw wood"
+    "word": "marble",
+    "difficulty": 8,
+    "sentences": [
+      "He lost his marble.",
+      "The marble rolled under the bed.",
+      "She found a marble in the garden."
     ],
-    "l1Hebrew": "שַׁיִשׁ"
+    "plainMeaning": "a small glass ball that children play with",
+    "everyday": "small glass ball for games",
+    "everydays": [
+      "small glass ball for games",
+      "small glass ball for games",
+      "small glass ball for games"
+    ],
+    "trueMeaningPair": {
+      "correct": "He lost his small glass ball for games.",
+      "flippedLogic": "He lost his coin."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He lost his small glass ball for games.",
+        "flippedLogic": "He lost his coin."
+      },
+      {
+        "correct": "The small glass ball for games rolled under the bed.",
+        "flippedLogic": "The button rolled under the bed."
+      },
+      {
+        "correct": "She found a small glass ball for games in the garden.",
+        "flippedLogic": "She found a coin in the garden."
+      }
+    ],
+    "decoys": [
+      "coin",
+      "button"
+    ],
+    "hebrew": "גולה"
   },
   {
     "word": "marginal",
@@ -1007,16 +1140,43 @@
     "l1Hebrew": "מילימטר"
   },
   {
-    "lemma": "mineral",
-    "level": 8,
-    "chillSentence": "Drinking enough water and getting every essential mineral keeps you healthy.",
-    "sharpSentence": "Each mineral crystal exhibits a distinct atomic structure and unique physical properties.",
-    "l2Rephrase": "natural solid inorganic substance",
-    "synonymDistractors": [
-      "liquid fuel source",
-      "synthetic plastic material"
+    "word": "mineral",
+    "difficulty": 8,
+    "sentences": [
+      "Salt is a mineral.",
+      "The rock contains a rare mineral.",
+      "The miner found a valuable mineral."
     ],
-    "l1Hebrew": "מינרל"
+    "plainMeaning": "a natural substance found in the ground, such as salt",
+    "everyday": "natural substance found in the ground",
+    "everydays": [
+      "natural substance found in the ground",
+      "natural substance found in the ground",
+      "natural substance found in the ground"
+    ],
+    "trueMeaningPair": {
+      "correct": "Salt is a natural substance found in the ground.",
+      "flippedLogic": "Salt is a fruit."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Salt is a natural substance found in the ground.",
+        "flippedLogic": "Salt is a fruit."
+      },
+      {
+        "correct": "The rock contains a rare natural substance found in the ground.",
+        "flippedLogic": "The rock contains a rare insect."
+      },
+      {
+        "correct": "The miner found a valuable natural substance found in the ground.",
+        "flippedLogic": "The miner found a valuable fruit."
+      }
+    ],
+    "decoys": [
+      "fruit",
+      "insect"
+    ],
+    "hebrew": "מינרל"
   },
   {
     "word": "minimal",
@@ -1199,17 +1359,43 @@
     "l1Hebrew": "מוניטרי / כספי"
   },
   {
-    "lemma": "monkey",
-    "level": 8,
-    "chill": null,
-    "chillSentence": "A playful monkey swung quickly through the trees at the zoo.",
-    "sharpSentence": "Researchers observed the wild monkey using a stick to extract insects from bark.",
-    "l2Rephrase": "small to medium-sized primate",
-    "synonymDistractors": [
-      "tree rodent",
-      "forest marsupial"
+    "word": "monkey",
+    "difficulty": 8,
+    "sentences": [
+      "The monkey climbed the tree.",
+      "A monkey ate the banana.",
+      "We fed the monkey at the zoo."
     ],
-    "l1Hebrew": "קוף"
+    "plainMeaning": "a furry animal with a long tail that climbs trees",
+    "everyday": "furry animal that climbs trees",
+    "everydays": [
+      "furry animal that climbs trees",
+      "furry animal that climbs trees",
+      "furry animal that climbs trees"
+    ],
+    "trueMeaningPair": {
+      "correct": "The furry animal that climbs trees climbed the tree.",
+      "flippedLogic": "The turtle climbed the tree."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The furry animal that climbs trees climbed the tree.",
+        "flippedLogic": "The turtle climbed the tree."
+      },
+      {
+        "correct": "A furry animal that climbs trees ate the banana.",
+        "flippedLogic": "A rabbit ate the banana."
+      },
+      {
+        "correct": "We fed the furry animal that climbs trees at the zoo.",
+        "flippedLogic": "We fed the rabbit at the zoo."
+      }
+    ],
+    "decoys": [
+      "rabbit",
+      "turtle"
+    ],
+    "hebrew": "קוף"
   },
   {
     "lemma": "monopoly",
@@ -1581,16 +1767,43 @@
     "l1Hebrew": "נאו"
   },
   {
-    "lemma": "nest",
-    "level": 8,
-    "chillSentence": "The small bluebird built a cozy nest in the oak tree.",
-    "sharpSentence": "Biologists monitor the bird nest temperature to understand incubation behaviors under climate stress.",
-    "l2Rephrase": "Bird's home or snug shelter.",
-    "synonymDistractors": [
-      "flight",
-      "feather"
+    "word": "nest",
+    "difficulty": 8,
+    "sentences": [
+      "The bird sat in the nest.",
+      "We saw a nest in the tree.",
+      "The wind knocked the nest down."
     ],
-    "l1Hebrew": "קן"
+    "plainMeaning": "a home that a bird builds for its eggs",
+    "everyday": "home that a bird builds",
+    "everydays": [
+      "home that a bird builds",
+      "home that a bird builds",
+      "home that a bird builds"
+    ],
+    "trueMeaningPair": {
+      "correct": "The bird sat in the home that a bird builds.",
+      "flippedLogic": "The bird sat in the cage."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The bird sat in the home that a bird builds.",
+        "flippedLogic": "The bird sat in the cage."
+      },
+      {
+        "correct": "We saw a home that a bird builds in the tree.",
+        "flippedLogic": "We saw a tent in the tree."
+      },
+      {
+        "correct": "The wind knocked the home that a bird builds down.",
+        "flippedLogic": "The wind knocked the tent down."
+      }
+    ],
+    "decoys": [
+      "cage",
+      "tent"
+    ],
+    "hebrew": "קן"
   },
   {
     "lemma": "neural",

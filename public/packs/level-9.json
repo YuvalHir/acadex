@@ -325,16 +325,43 @@
     "l1Hebrew": "באופן חיובי"
   },
   {
-    "lemma": "poster",
-    "level": 9,
-    "chillSentence": "He put a large music poster on his wall.",
-    "sharpSentence": "The scientific poster displayed detailed charts of the neural pathways.",
-    "l2Rephrase": "a large printed picture on paper",
-    "synonymDistractors": [
-      "a small coin",
-      "a wooden bench"
+    "word": "poster",
+    "difficulty": 9,
+    "sentences": [
+      "She hung a poster above her bed.",
+      "The poster advertised the concert.",
+      "I saw the poster on the wall."
     ],
-    "l1Hebrew": "פוסטר"
+    "plainMeaning": "a large printed picture that you put on a wall",
+    "everyday": "large printed picture",
+    "everydays": [
+      "large printed picture",
+      "large printed picture",
+      "large printed picture"
+    ],
+    "trueMeaningPair": {
+      "correct": "She hung a large printed picture above her bed.",
+      "flippedLogic": "She hung a window above her bed."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She hung a large printed picture above her bed.",
+        "flippedLogic": "She hung a window above her bed."
+      },
+      {
+        "correct": "The large printed picture advertised the concert.",
+        "flippedLogic": "The shelf advertised the concert."
+      },
+      {
+        "correct": "I saw the large printed picture on the wall.",
+        "flippedLogic": "I saw the window on the wall."
+      }
+    ],
+    "decoys": [
+      "window",
+      "shelf"
+    ],
+    "hebrew": "פוסטר"
   },
   {
     "lemma": "postgraduate",
@@ -361,16 +388,43 @@
     "l1Hebrew": "אשלגן"
   },
   {
-    "lemma": "powder",
-    "level": 9,
-    "chillSentence": "She added some baby powder to the soft towel.",
-    "sharpSentence": "The mineral sample was ground into a fine powder for analysis.",
-    "l2Rephrase": "dry dust made of tiny pieces",
-    "synonymDistractors": [
-      "thick syrup",
-      "solid rock"
+    "word": "powder",
+    "difficulty": 9,
+    "sentences": [
+      "She mixed the powder with milk.",
+      "The powder spilled on the floor.",
+      "Add the powder to the water."
     ],
-    "l1Hebrew": "אבקה"
+    "plainMeaning": "a dry substance made of very small pieces",
+    "everyday": "very fine dry dust",
+    "everydays": [
+      "very fine dry dust",
+      "very fine dry dust",
+      "very fine dry dust"
+    ],
+    "trueMeaningPair": {
+      "correct": "She mixed the very fine dry dust with milk.",
+      "flippedLogic": "She mixed the stone with milk."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She mixed the very fine dry dust with milk.",
+        "flippedLogic": "She mixed the stone with milk."
+      },
+      {
+        "correct": "The very fine dry dust spilled on the floor.",
+        "flippedLogic": "The liquid spilled on the floor."
+      },
+      {
+        "correct": "Add the very fine dry dust to the water.",
+        "flippedLogic": "Add the liquid to the water."
+      }
+    ],
+    "decoys": [
+      "liquid",
+      "stone"
+    ],
+    "hebrew": "אבקה"
   },
   {
     "lemma": "practitioner",
@@ -1215,16 +1269,43 @@
     "l1Hebrew": "שאלון"
   },
   {
-    "lemma": "quiz",
-    "level": 9,
-    "chillSentence": "Our teacher gave us a surprise vocabulary quiz this morning.",
-    "sharpSentence": "The interactive online quiz assesses students' comprehension of cellular biology concepts effectively.",
-    "l2Rephrase": "A short and quick test.",
-    "synonymDistractors": [
-      "lengthy final exam",
-      "published textbook chapter"
+    "word": "quiz",
+    "difficulty": 9,
+    "sentences": [
+      "We have a quiz on Friday.",
+      "The teacher gave a quiz today.",
+      "She passed the quiz."
     ],
-    "l1Hebrew": "בחון"
+    "plainMeaning": "a short test with a few questions",
+    "everyday": "short test",
+    "everydays": [
+      "short test",
+      "short test",
+      "short test"
+    ],
+    "trueMeaningPair": {
+      "correct": "We have a short test on Friday.",
+      "flippedLogic": "We have a lesson on Friday."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We have a short test on Friday.",
+        "flippedLogic": "We have a lesson on Friday."
+      },
+      {
+        "correct": "The teacher gave a short test today.",
+        "flippedLogic": "The teacher gave a holiday today."
+      },
+      {
+        "correct": "She passed the short test.",
+        "flippedLogic": "She passed the holiday."
+      }
+    ],
+    "decoys": [
+      "lesson",
+      "holiday"
+    ],
+    "hebrew": "חידון"
   },
   {
     "lemma": "quotation",
@@ -2061,16 +2142,43 @@
     "l1Hebrew": "רטוריקה"
   },
   {
-    "lemma": "rhythm",
-    "level": 9,
-    "chillSentence": "I love dancing to the strong rhythm of this song.",
-    "sharpSentence": "Circadian rhythm regulates the natural sleep-wake cycle in living organisms.",
-    "l2Rephrase": "regular repeated pattern of sound",
-    "synonymDistractors": [
-      "sudden silence",
-      "random noise"
+    "word": "rhythm",
+    "difficulty": 9,
+    "sentences": [
+      "I like the rhythm of this song.",
+      "The drummer kept a steady rhythm.",
+      "Clap to the rhythm."
     ],
-    "l1Hebrew": "קצב"
+    "plainMeaning": "a regular pattern of beats in music",
+    "everyday": "pattern of beats",
+    "everydays": [
+      "pattern of beats",
+      "pattern of beats",
+      "pattern of beats"
+    ],
+    "trueMeaningPair": {
+      "correct": "I like the pattern of beats of this song.",
+      "flippedLogic": "I like the color of this song."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I like the pattern of beats of this song.",
+        "flippedLogic": "I like the color of this song."
+      },
+      {
+        "correct": "The drummer kept a steady pattern of beats.",
+        "flippedLogic": "The drummer kept a steady word."
+      },
+      {
+        "correct": "Clap to the pattern of beats.",
+        "flippedLogic": "Clap to the color."
+      }
+    ],
+    "decoys": [
+      "color",
+      "word"
+    ],
+    "hebrew": "קצב"
   },
   {
     "word": "ridiculous",
@@ -2287,16 +2395,43 @@
     "hebrew": "לשפשף"
   },
   {
-    "lemma": "ruler",
-    "level": 9,
-    "chillSentence": "Use a clear plastic ruler to draw a straight line.",
-    "sharpSentence": "An absolute ruler often maintains power through strict censorship and military control.",
-    "l2Rephrase": "Measuring tool or political leader",
-    "synonymDistractors": [
-      "writing pen",
-      "folded map"
+    "word": "ruler",
+    "difficulty": 9,
+    "sentences": [
+      "He measured the paper with a ruler.",
+      "I left my ruler at school.",
+      "The teacher gave me a ruler."
     ],
-    "l1Hebrew": "סַרְטָה / שַׁלִּיט"
+    "plainMeaning": "a flat stick with numbers that you use to measure and draw straight lines",
+    "everyday": "flat stick with numbers",
+    "everydays": [
+      "flat stick with numbers",
+      "flat stick with numbers",
+      "flat stick with numbers"
+    ],
+    "trueMeaningPair": {
+      "correct": "He measured the paper with a flat stick with numbers.",
+      "flippedLogic": "He measured the paper with a needle."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He measured the paper with a flat stick with numbers.",
+        "flippedLogic": "He measured the paper with a needle."
+      },
+      {
+        "correct": "I left my flat stick with numbers at school.",
+        "flippedLogic": "I left my rope at school."
+      },
+      {
+        "correct": "The teacher gave me a flat stick with numbers.",
+        "flippedLogic": "The teacher gave me a needle."
+      }
+    ],
+    "decoys": [
+      "needle",
+      "rope"
+    ],
+    "hebrew": "סרגל"
   },
   {
     "word": "scatter",
@@ -2369,16 +2504,43 @@
     "l1Hebrew": "כְּתָבֵי הַקּוֹדֶשׁ"
   },
   {
-    "lemma": "scroll",
-    "level": 9,
-    "chillSentence": "Scroll down the webpage to find the contact information.",
-    "sharpSentence": "Archaeologists carefully unrolled the fragile papyrus scroll to read the ancient text.",
-    "l2Rephrase": "Roll of paper or digital view",
-    "synonymDistractors": [
-      "folded letter",
-      "flat tablet"
+    "word": "scroll",
+    "difficulty": 9,
+    "sentences": [
+      "The king read the scroll.",
+      "They found an old scroll in the cave.",
+      "The scroll was written in Hebrew."
     ],
-    "l1Hebrew": "מְגִלָּה / גְּלִילָה"
+    "plainMeaning": "a long roll of paper with writing on it",
+    "everyday": "long roll of paper with writing",
+    "everydays": [
+      "long roll of paper with writing",
+      "long roll of paper with writing",
+      "long roll of paper with writing"
+    ],
+    "trueMeaningPair": {
+      "correct": "The king read the long roll of paper with writing.",
+      "flippedLogic": "The king read the envelope."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The king read the long roll of paper with writing.",
+        "flippedLogic": "The king read the envelope."
+      },
+      {
+        "correct": "They found an old long roll of paper with writing in the cave.",
+        "flippedLogic": "They found an old carpet in the cave."
+      },
+      {
+        "correct": "The long roll of paper with writing was written in Hebrew.",
+        "flippedLogic": "The envelope was written in Hebrew."
+      }
+    ],
+    "decoys": [
+      "envelope",
+      "carpet"
+    ],
+    "hebrew": "מגילה"
   },
   {
     "lemma": "secrete",
