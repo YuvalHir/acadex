@@ -598,16 +598,43 @@
     "l1Hebrew": "מחבר, פלאג"
   },
   {
-    "lemma": "connotation",
-    "level": 6,
-    "chillSentence": "The word has a negative connotation in everyday modern conversation.",
-    "sharpSentence": "Linguistic analysis reveals the subtle emotional connotation embedded within political discourse.",
-    "l2Rephrase": "implied secondary meaning",
-    "synonymDistractors": [
-      "literal definition",
-      "grammatical rule"
+    "word": "connotation",
+    "difficulty": 6,
+    "sentences": [
+      "The word has a negative connotation.",
+      "Each connotation changes the tone of the poem.",
+      "Writers choose words for their connotation."
     ],
-    "l1Hebrew": "קונוטציה, משמעות לוואי"
+    "plainMeaning": "an idea or feeling that a word suggests in addition to its meaning",
+    "everyday": "feeling or idea a word suggests",
+    "everydays": [
+      "suggested feeling",
+      "suggested feeling",
+      "suggested feeling"
+    ],
+    "trueMeaningPair": {
+      "correct": "The word has a negative suggested feeling.",
+      "flippedLogic": "The word has a negative definition."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The word has a negative suggested feeling.",
+        "flippedLogic": "The word has a negative definition."
+      },
+      {
+        "correct": "Each suggested feeling changes the tone of the poem.",
+        "flippedLogic": "Each spelling changes the tone of the poem."
+      },
+      {
+        "correct": "Writers choose words for their suggested feeling.",
+        "flippedLogic": "Writers choose words for their spelling."
+      }
+    ],
+    "decoys": [
+      "definition",
+      "spelling"
+    ],
+    "hebrew": "קונוטציה"
   },
   {
     "word": "conscious",
@@ -1801,16 +1828,43 @@
     "hebrew": "אמינות"
   },
   {
-    "lemma": "criteria",
-    "level": 6,
-    "chillSentence": "What criteria do you use to choose a good restaurant?",
-    "sharpSentence": "Applicants must meet specific academic criteria to qualify for the research fellowship.",
-    "l2Rephrase": "standards used for judging",
-    "synonymDistractors": [
-      "random guesses",
-      "personal feelings"
+    "word": "criteria",
+    "difficulty": 6,
+    "sentences": [
+      "The criteria for the prize are strict.",
+      "Applicants must meet all the criteria.",
+      "These criteria are used to rank schools."
     ],
-    "l1Hebrew": "קריטריונים / תבחינים"
+    "plainMeaning": "the standards or rules used to judge something",
+    "everyday": "standards used to judge",
+    "everydays": [
+      "standards",
+      "standards",
+      "standards"
+    ],
+    "trueMeaningPair": {
+      "correct": "The standards for the prize are strict.",
+      "flippedLogic": "The results for the prize are strict."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The standards for the prize are strict.",
+        "flippedLogic": "The results for the prize are strict."
+      },
+      {
+        "correct": "Applicants must meet all the standards.",
+        "flippedLogic": "Applicants must meet all the opinions."
+      },
+      {
+        "correct": "These standards are used to rank schools.",
+        "flippedLogic": "These opinions are used to rank schools."
+      }
+    ],
+    "decoys": [
+      "results",
+      "opinions"
+    ],
+    "hebrew": "קריטריונים"
   },
   {
     "word": "critically",
@@ -2691,16 +2745,43 @@
     "l1Hebrew": "נִגְזָר"
   },
   {
-    "lemma": "descendent",
-    "level": 6,
-    "chillSentence": "She is a direct relative of the town's founding mayor.",
-    "sharpSentence": "Genetic mapping traces every modern human descendent to a common maternal ancestor.",
-    "l2Rephrase": "a relative born at a later time",
-    "synonymDistractors": [
-      "ancestor from the past",
-      "unrelated stranger"
+    "word": "descendent",
+    "difficulty": 6,
+    "sentences": [
+      "He is a descendent of a famous king.",
+      "Every descendent received a small gift.",
+      "She traced each descendent of the family."
     ],
-    "l1Hebrew": "צֶאֱצָא"
+    "plainMeaning": "a person whose parents or grandparents lived long before",
+    "everyday": "person born into a later generation",
+    "everydays": [
+      "later family member",
+      "later family member",
+      "later family member"
+    ],
+    "trueMeaningPair": {
+      "correct": "He is a later family member of a famous king.",
+      "flippedLogic": "He is a neighbor of a famous king."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He is a later family member of a famous king.",
+        "flippedLogic": "He is a neighbor of a famous king."
+      },
+      {
+        "correct": "Every later family member received a small gift.",
+        "flippedLogic": "Every neighbor received a small gift."
+      },
+      {
+        "correct": "She traced each later family member of the family.",
+        "flippedLogic": "She traced each ancestor of the family."
+      }
+    ],
+    "decoys": [
+      "ancestor",
+      "neighbor"
+    ],
+    "hebrew": "צאצא"
   },
   {
     "lemma": "descriptor",
@@ -3752,16 +3833,43 @@
     "hebrew": "תחום"
   },
   {
-    "lemma": "dominance",
-    "level": 6,
-    "chillSentence": "The older dog showed clear dominance over the new puppy.",
-    "sharpSentence": "Market dominance by a single tech corporation can stifle competition and innovation.",
-    "l2Rephrase": "power and influence over others",
-    "synonymDistractors": [
-      "complete lack of interest",
-      "gentle cooperation and sharing"
+    "word": "dominance",
+    "difficulty": 6,
+    "sentences": [
+      "The team's dominance lasted a decade.",
+      "The company has market dominance.",
+      "Lions show dominance over rivals."
     ],
-    "l1Hebrew": "דומיננטיות"
+    "plainMeaning": "a position of having more power or influence than others",
+    "everyday": "having the most power",
+    "everydays": [
+      "top position",
+      "top position",
+      "power"
+    ],
+    "trueMeaningPair": {
+      "correct": "The team's top position lasted a decade.",
+      "flippedLogic": "The team's weakness lasted a decade."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The team's top position lasted a decade.",
+        "flippedLogic": "The team's weakness lasted a decade."
+      },
+      {
+        "correct": "The company has market top position.",
+        "flippedLogic": "The company has market equality."
+      },
+      {
+        "correct": "Lions show power over rivals.",
+        "flippedLogic": "Lions show weakness over rivals."
+      }
+    ],
+    "decoys": [
+      "weakness",
+      "equality"
+    ],
+    "hebrew": "דומיננטיות"
   },
   {
     "word": "dominant",
@@ -4180,16 +4288,43 @@
     "hebrew": "כלכלן"
   },
   {
-    "lemma": "effectiveness",
-    "level": 6,
-    "chillSentence": "We tested the effectiveness of this new kitchen cleaner.",
-    "sharpSentence": "Clinical trials proved the high effectiveness of the new antiviral medication.",
-    "l2Rephrase": "How well something achieves its goal.",
-    "synonymDistractors": [
-      "cost calculation",
-      "effort level"
+    "word": "effectiveness",
+    "difficulty": 6,
+    "sentences": [
+      "The effectiveness of the drug was proven.",
+      "Tests measured the effectiveness of the method.",
+      "Her effectiveness as a leader is clear."
     ],
-    "l1Hebrew": "יעילות"
+    "plainMeaning": "the quality of producing the result you want",
+    "everyday": "power to produce results",
+    "everydays": [
+      "success",
+      "success",
+      "success"
+    ],
+    "trueMeaningPair": {
+      "correct": "The success of the drug was proven.",
+      "flippedLogic": "The failure of the drug was proven."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The success of the drug was proven.",
+        "flippedLogic": "The failure of the drug was proven."
+      },
+      {
+        "correct": "Tests measured the success of the method.",
+        "flippedLogic": "Tests measured the cost of the method."
+      },
+      {
+        "correct": "Her success as a leader is clear.",
+        "flippedLogic": "Her failure as a leader is clear."
+      }
+    ],
+    "decoys": [
+      "failure",
+      "cost"
+    ],
+    "hebrew": "יעילות"
   },
   {
     "word": "elaborate",
@@ -4238,16 +4373,43 @@
     "l1Hebrew": "אלסטי"
   },
   {
-    "lemma": "elasticity",
-    "level": 6,
-    "chillSentence": "The elasticity of my running shoes has worn out completely.",
-    "sharpSentence": "Price elasticity of demand measures how consumer habits change with cost.",
-    "l2Rephrase": "The ability to stretch and return.",
-    "synonymDistractors": [
-      "rigidity",
-      "density"
+    "word": "elasticity",
+    "difficulty": 6,
+    "sentences": [
+      "Rubber has great elasticity.",
+      "The elasticity of the fabric makes it comfortable.",
+      "Tests measured the elasticity of the skin."
     ],
-    "l1Hebrew": "אלסטיות"
+    "plainMeaning": "the ability of a material to stretch and then return to its shape",
+    "everyday": "ability to stretch and return",
+    "everydays": [
+      "stretchiness",
+      "stretchiness",
+      "stretchiness"
+    ],
+    "trueMeaningPair": {
+      "correct": "Rubber has great stretchiness.",
+      "flippedLogic": "Rubber has great hardness."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Rubber has great stretchiness.",
+        "flippedLogic": "Rubber has great hardness."
+      },
+      {
+        "correct": "The stretchiness of the fabric makes it comfortable.",
+        "flippedLogic": "The weight of the fabric makes it comfortable."
+      },
+      {
+        "correct": "Tests measured the stretchiness of the skin.",
+        "flippedLogic": "Tests measured the hardness of the skin."
+      }
+    ],
+    "decoys": [
+      "hardness",
+      "weight"
+    ],
+    "hebrew": "גמישות"
   },
   {
     "word": "electron",
@@ -4367,28 +4529,82 @@
     "hebrew": "להרים"
   },
   {
-    "lemma": "elevation",
-    "level": 6,
-    "chillSentence": "Our cabin sits at a high elevation in the mountains.",
-    "sharpSentence": "The topographic map shows the exact elevation of the mountain peak.",
-    "l2Rephrase": "height above sea level",
-    "synonymDistractors": [
-      "flat distance",
-      "deep underground"
+    "word": "elevation",
+    "difficulty": 6,
+    "sentences": [
+      "The town sits at high elevation.",
+      "Climbers feel tired at great elevation.",
+      "The map shows the elevation of each peak."
     ],
-    "l1Hebrew": "גובה"
+    "plainMeaning": "the height of a place above sea level",
+    "everyday": "height above sea level",
+    "everydays": [
+      "height",
+      "height",
+      "height"
+    ],
+    "trueMeaningPair": {
+      "correct": "The town sits at high height.",
+      "flippedLogic": "The town sits at high depth."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The town sits at high height.",
+        "flippedLogic": "The town sits at high depth."
+      },
+      {
+        "correct": "Climbers feel tired at great height.",
+        "flippedLogic": "Climbers feel tired at great depth."
+      },
+      {
+        "correct": "The map shows the height of each peak.",
+        "flippedLogic": "The map shows the width of each peak."
+      }
+    ],
+    "decoys": [
+      "depth",
+      "width"
+    ],
+    "hebrew": "גובה"
   },
   {
-    "lemma": "elimination",
-    "level": 6,
-    "chillSentence": "The team celebrated their tournament win after the final elimination.",
-    "sharpSentence": "Kidneys are responsible for the elimination of waste products from blood.",
-    "l2Rephrase": "complete removal or rejection",
-    "synonymDistractors": [
-      "gentle addition",
-      "gradual growth"
+    "word": "elimination",
+    "difficulty": 6,
+    "sentences": [
+      "The elimination of waste saved money.",
+      "The team celebrated its elimination of errors.",
+      "The process of elimination left one answer."
     ],
-    "l1Hebrew": "חיסול"
+    "plainMeaning": "the act of removing or getting rid of something completely",
+    "everyday": "removing completely",
+    "everydays": [
+      "removal",
+      "removal",
+      "removal"
+    ],
+    "trueMeaningPair": {
+      "correct": "The removal of waste saved money.",
+      "flippedLogic": "The addition of waste saved money."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The removal of waste saved money.",
+        "flippedLogic": "The addition of waste saved money."
+      },
+      {
+        "correct": "The team celebrated its removal of errors.",
+        "flippedLogic": "The team celebrated its creation of errors."
+      },
+      {
+        "correct": "The process of removal left one answer.",
+        "flippedLogic": "The process of creation left one answer."
+      }
+    ],
+    "decoys": [
+      "addition",
+      "creation"
+    ],
+    "hebrew": "חיסול"
   },
   {
     "word": "elite",
@@ -4469,28 +4685,82 @@
     "hebrew": "להטמיע"
   },
   {
-    "lemma": "emergence",
-    "level": 6,
-    "chillSentence": "The sudden emergence of spring flowers brightened the whole yard.",
-    "sharpSentence": "The emergence of digital media transformed global communication patterns forever.",
-    "l2Rephrase": "process of coming into view",
-    "synonymDistractors": [
-      "complete disappearance",
-      "slow decay"
+    "word": "emergence",
+    "difficulty": 6,
+    "sentences": [
+      "The emergence of the internet changed life.",
+      "Scientists watched the emergence of new species.",
+      "The emergence of the sun lit the valley."
     ],
-    "l1Hebrew": "הופעה"
+    "plainMeaning": "the act of appearing or coming into existence",
+    "everyday": "coming into view",
+    "everydays": [
+      "coming into being",
+      "coming into being",
+      "coming into view"
+    ],
+    "trueMeaningPair": {
+      "correct": "The coming into being of the internet changed life.",
+      "flippedLogic": "The disappearance of the internet changed life."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The coming into being of the internet changed life.",
+        "flippedLogic": "The disappearance of the internet changed life."
+      },
+      {
+        "correct": "Scientists watched the coming into being of new species.",
+        "flippedLogic": "Scientists watched the decline of new species."
+      },
+      {
+        "correct": "The coming into view of the sun lit the valley.",
+        "flippedLogic": "The disappearance of the sun lit the valley."
+      }
+    ],
+    "decoys": [
+      "disappearance",
+      "decline"
+    ],
+    "hebrew": "הופעה"
   },
   {
-    "lemma": "emission",
-    "level": 6,
-    "chillSentence": "Older cars produce much higher carbon emission levels than electric ones.",
-    "sharpSentence": "The spectroscopic analysis measured each chemical emission from the burning star.",
-    "l2Rephrase": "release of gas or energy",
-    "synonymDistractors": [
-      "energy absorption",
-      "tight containment"
+    "word": "emission",
+    "difficulty": 6,
+    "sentences": [
+      "Each factory must limit its emission.",
+      "The new car has low emission.",
+      "Scientists measured the emission of heat."
     ],
-    "l1Hebrew": "פליטה"
+    "plainMeaning": "the release of gas, light or heat into the air",
+    "everyday": "release of gas or energy",
+    "everydays": [
+      "release of gas",
+      "release of gas",
+      "release"
+    ],
+    "trueMeaningPair": {
+      "correct": "Each factory must limit its release of gas.",
+      "flippedLogic": "Each factory must limit its absorption."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Each factory must limit its release of gas.",
+        "flippedLogic": "Each factory must limit its absorption."
+      },
+      {
+        "correct": "The new car has low release of gas.",
+        "flippedLogic": "The new car has low absorption."
+      },
+      {
+        "correct": "Scientists measured the release of heat.",
+        "flippedLogic": "Scientists measured the storage of heat."
+      }
+    ],
+    "decoys": [
+      "absorption",
+      "storage"
+    ],
+    "hebrew": "פליטה"
   },
   {
     "word": "emit",
@@ -4617,16 +4887,43 @@
     "hebrew": "לקודד"
   },
   {
-    "lemma": "enforcement",
-    "level": 6,
-    "chillSentence": "Strict enforcement of park rules keeps the playground safe for children.",
-    "sharpSentence": "Effective enforcement of environmental regulations reduces industrial pollution in urban watersheds.",
-    "l2Rephrase": "making sure rules are obeyed",
-    "synonymDistractors": [
-      "gentle suggestion",
-      "law creation"
+    "word": "enforcement",
+    "difficulty": 6,
+    "sentences": [
+      "The enforcement of the law is strict.",
+      "Police handle the enforcement of traffic rules.",
+      "Weak enforcement lets crime grow."
     ],
-    "l1Hebrew": "אכיפה"
+    "plainMeaning": "the act of making sure people obey a law or rule",
+    "everyday": "making people obey rules",
+    "everydays": [
+      "making people obey",
+      "making people obey",
+      "rule keeping"
+    ],
+    "trueMeaningPair": {
+      "correct": "The making people obey of the law is strict.",
+      "flippedLogic": "The violation of the law is strict."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The making people obey of the law is strict.",
+        "flippedLogic": "The violation of the law is strict."
+      },
+      {
+        "correct": "Police handle the making people obey of traffic rules.",
+        "flippedLogic": "Police handle the creation of traffic rules."
+      },
+      {
+        "correct": "Weak rule keeping lets crime grow.",
+        "flippedLogic": "Weak violation lets crime grow."
+      }
+    ],
+    "decoys": [
+      "violation",
+      "creation"
+    ],
+    "hebrew": "אכיפה"
   },
   {
     "word": "enormously",
@@ -4663,16 +4960,43 @@
     "hebrew": "באופן עצום"
   },
   {
-    "lemma": "entity",
-    "level": 6,
-    "chillSentence": "Every local business is treated as a separate legal entity.",
-    "sharpSentence": "A corporation operates as a distinct legal entity capable of entering into contracts.",
-    "l2Rephrase": "thing with distinct existence",
-    "synonymDistractors": [
-      "loose concept",
-      "hidden motive"
+    "word": "entity",
+    "difficulty": 6,
+    "sentences": [
+      "The company is a separate legal entity.",
+      "Each entity has its own rules.",
+      "The bank is a single entity."
     ],
-    "l1Hebrew": "ישות"
+    "plainMeaning": "a thing that exists separately, such as a company or a group",
+    "everyday": "separate thing that exists",
+    "everydays": [
+      "existing thing",
+      "existing thing",
+      "existing thing"
+    ],
+    "trueMeaningPair": {
+      "correct": "The company is a separate legal existing thing.",
+      "flippedLogic": "The company is a separate legal part."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The company is a separate legal existing thing.",
+        "flippedLogic": "The company is a separate legal part."
+      },
+      {
+        "correct": "Each existing thing has its own rules.",
+        "flippedLogic": "Each idea has its own rules."
+      },
+      {
+        "correct": "The bank is a single existing thing.",
+        "flippedLogic": "The bank is a single part."
+      }
+    ],
+    "decoys": [
+      "part",
+      "idea"
+    ],
+    "hebrew": "ישות"
   },
   {
     "lemma": "entrant",
