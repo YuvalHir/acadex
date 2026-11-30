@@ -39,16 +39,43 @@
     "hebrew": "התעטשות"
   },
   {
-    "lemma": "sniff",
-    "level": 10,
-    "chillSentence": "The cute puppy stopped to sniff the fresh yellow flowers.",
-    "sharpSentence": "Researchers utilize specialized chemical sensors to sniff out trace residues of prohibited explosives.",
-    "l2Rephrase": "Inhale briefly through the nose",
-    "synonymDistractors": [
-      "taste food",
-      "blow smoke"
+    "word": "sniff",
+    "difficulty": 10,
+    "sentences": [
+      "The dog began to sniff the bag.",
+      "He bent down to sniff the flower.",
+      "Please sniff the milk before you drink it."
     ],
-    "l1Hebrew": "לרחרח"
+    "plainMeaning": "to breathe in through the nose to smell something",
+    "everyday": "smell with short breaths",
+    "everydays": [
+      "smell",
+      "smell",
+      "smell"
+    ],
+    "trueMeaningPair": {
+      "correct": "The dog began to smell the bag.",
+      "flippedLogic": "The dog began to ignore the bag."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The dog began to smell the bag.",
+        "flippedLogic": "The dog began to ignore the bag."
+      },
+      {
+        "correct": "He bent down to smell the flower.",
+        "flippedLogic": "He bent down to lick the flower."
+      },
+      {
+        "correct": "Please smell the milk before you drink it.",
+        "flippedLogic": "Please ignore the milk before you drink it."
+      }
+    ],
+    "decoys": [
+      "ignore",
+      "lick"
+    ],
+    "hebrew": "הרחה"
   },
   {
     "lemma": "socialize",
@@ -1906,16 +1933,43 @@
     "hebrew": "לפתות"
   },
   {
-    "lemma": "tense",
-    "level": 10,
-    "chillSentence": "The atmosphere in the room felt tense before the announcement.",
-    "sharpSentence": "Muscles remain tense during prolonged states of physiological stress.",
-    "l2Rephrase": "Stretched tight or nervous.",
-    "synonymDistractors": [
-      "dense",
-      "intense"
+    "word": "tense",
+    "difficulty": 10,
+    "sentences": [
+      "The room was tense before the vote.",
+      "She felt tense about the exam.",
+      "There was a tense silence at dinner."
     ],
-    "l1Hebrew": "מתוח"
+    "plainMeaning": "nervous, worried, and unable to relax",
+    "everyday": "nervous and not relaxed",
+    "everydays": [
+      "nervous",
+      "nervous",
+      "nervous"
+    ],
+    "trueMeaningPair": {
+      "correct": "The room was nervous before the vote.",
+      "flippedLogic": "The room was relaxed before the vote."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The room was nervous before the vote.",
+        "flippedLogic": "The room was relaxed before the vote."
+      },
+      {
+        "correct": "She felt nervous about the exam.",
+        "flippedLogic": "She felt happy about the exam."
+      },
+      {
+        "correct": "There was a nervous silence at dinner.",
+        "flippedLogic": "There was a happy silence at dinner."
+      }
+    ],
+    "decoys": [
+      "relaxed",
+      "happy"
+    ],
+    "hebrew": "מתוח"
   },
   {
     "lemma": "terminal",
@@ -3237,16 +3291,43 @@
     "hebrew": "מורה פרטי"
   },
   {
-    "lemma": "ultimate",
-    "level": 10,
-    "chillSentence": "Winning the championship game was the ultimate goal this season.",
-    "sharpSentence": "Thermodynamics dictates the ultimate fate of energy dispersion in the universe.",
-    "l2Rephrase": "final or most extreme",
-    "synonymDistractors": [
-      "starting point",
-      "temporary option"
+    "word": "ultimate",
+    "difficulty": 10,
+    "sentences": [
+      "The ultimate goal is to win the cup.",
+      "This is the ultimate test of skill.",
+      "Their ultimate aim is peace."
     ],
-    "l1Hebrew": "סופי"
+    "plainMeaning": "last, or the greatest of its kind",
+    "everyday": "final or greatest",
+    "everydays": [
+      "final",
+      "greatest",
+      "final"
+    ],
+    "trueMeaningPair": {
+      "correct": "The final goal is to win the cup.",
+      "flippedLogic": "The first goal is to win the cup."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The final goal is to win the cup.",
+        "flippedLogic": "The first goal is to win the cup."
+      },
+      {
+        "correct": "This is the greatest test of skill.",
+        "flippedLogic": "This is the minor test of skill."
+      },
+      {
+        "correct": "Their final aim is peace.",
+        "flippedLogic": "Their minor aim is peace."
+      }
+    ],
+    "decoys": [
+      "first",
+      "minor"
+    ],
+    "hebrew": "אולטימטיבי"
   },
   {
     "lemma": "undergraduate",
@@ -3339,16 +3420,43 @@
     "hebrew": "מתחת"
   },
   {
-    "lemma": "unemployed",
-    "level": 10,
-    "chillSentence": "He browsed job boards online after becoming newly unemployed last month.",
-    "sharpSentence": "Economic recessions typically cause rising unemployment rates among industrial manufacturing sectors.",
-    "l2Rephrase": "without a paid job",
-    "synonymDistractors": [
-      "working overtime",
-      "retired early"
+    "word": "unemployed",
+    "difficulty": 10,
+    "sentences": [
+      "He has been unemployed for six months.",
+      "The unemployed workers asked for help.",
+      "Many young people are unemployed here."
     ],
-    "l1Hebrew": "מובטל"
+    "plainMeaning": "without a paid job",
+    "everyday": "without a job",
+    "everydays": [
+      "jobless",
+      "jobless",
+      "jobless"
+    ],
+    "trueMeaningPair": {
+      "correct": "He has been jobless for six months.",
+      "flippedLogic": "He has been retired for six months."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He has been jobless for six months.",
+        "flippedLogic": "He has been retired for six months."
+      },
+      {
+        "correct": "The jobless workers asked for help.",
+        "flippedLogic": "The retired workers asked for help."
+      },
+      {
+        "correct": "Many young people are jobless here.",
+        "flippedLogic": "Many young people are busy here."
+      }
+    ],
+    "decoys": [
+      "retired",
+      "busy"
+    ],
+    "hebrew": "מובטל"
   },
   {
     "word": "unify",

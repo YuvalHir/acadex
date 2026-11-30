@@ -1,0 +1,410 @@
+[
+ {
+  "word": "qualitative",
+  "sentences": [
+   "They ran a qualitative study based on interviews.",
+   "She prefers qualitative research to surveys.",
+   "The qualitative data came from open answers."
+  ],
+  "plainMeaning": "about the quality of things, not numbers",
+  "everyday": "about quality, not numbers",
+  "everydays": [
+   "descriptive",
+   "descriptive",
+   "descriptive"
+  ],
+  "hebrew": "איכותני",
+  "decoys": [
+   "numerical",
+   "measured"
+  ],
+  "pairs": [
+   [
+    "They ran a descriptive study based on interviews.",
+    "They ran a numerical study based on interviews."
+   ],
+   [
+    "She prefers descriptive research to surveys.",
+    "She prefers numerical research to surveys."
+   ],
+   [
+    "The descriptive data came from open answers.",
+    "The numerical data came from open answers."
+   ]
+  ]
+ },
+ {
+  "word": "quantitative",
+  "sentences": [
+   "The team did a quantitative analysis of sales.",
+   "She prefers quantitative methods in science.",
+   "The quantitative results were clear."
+  ],
+  "plainMeaning": "about numbers and amounts that can be measured",
+  "everyday": "about numbers and amounts",
+  "everydays": [
+   "number-based",
+   "number-based",
+   "number-based"
+  ],
+  "hebrew": "כמותי",
+  "decoys": [
+   "descriptive",
+   "verbal"
+  ],
+  "pairs": [
+   [
+    "The team did a number-based analysis of sales.",
+    "The team did a descriptive analysis of sales."
+   ],
+   [
+    "She prefers number-based methods in science.",
+    "She prefers verbal methods in science."
+   ],
+   [
+    "The number-based results were clear.",
+    "The descriptive results were clear."
+   ]
+  ]
+ },
+ {
+  "word": "quantum",
+  "sentences": [
+   "He studies quantum physics at university.",
+   "The quantum computer solved the problem.",
+   "A quantum theory explains how atoms behave."
+  ],
+  "plainMeaning": "relating to the behavior of the smallest particles",
+  "everyday": "of the tiniest particles",
+  "everydays": [
+   "atom-scale",
+   "atom-scale",
+   "particle"
+  ],
+  "hebrew": "קוונטי",
+  "decoys": [
+   "giant",
+   "classical"
+  ],
+  "pairs": [
+   [
+    "He studies atom-scale physics at university.",
+    "He studies giant physics at university."
+   ],
+   [
+    "The atom-scale computer solved the problem.",
+    "The classical computer solved the problem."
+   ],
+   [
+    "A particle theory explains how atoms behave.",
+    "A classical theory explains how atoms behave."
+   ]
+  ]
+ },
+ {
+  "word": "residual",
+  "sentences": [
+   "There was some residual heat in the oven.",
+   "The test found residual chemicals in the water.",
+   "Her residual anger lasted for days."
+  ],
+  "plainMeaning": "remaining after the main part has gone",
+  "everyday": "left over",
+  "everydays": [
+   "leftover",
+   "leftover",
+   "leftover"
+  ],
+  "hebrew": "שיורי",
+  "decoys": [
+   "main",
+   "total"
+  ],
+  "pairs": [
+   [
+    "There was some leftover heat in the oven.",
+    "There was some main heat in the oven."
+   ],
+   [
+    "The test found leftover chemicals in the water.",
+    "The test found main chemicals in the water."
+   ],
+   [
+    "Her leftover anger lasted for days.",
+    "Her total anger lasted for days."
+   ]
+  ]
+ },
+ {
+  "word": "respiratory",
+  "sentences": [
+   "He has a respiratory illness.",
+   "The respiratory system includes the lungs.",
+   "Smoke can cause respiratory problems."
+  ],
+  "plainMeaning": "relating to breathing",
+  "everyday": "of breathing",
+  "everydays": [
+   "breathing",
+   "breathing",
+   "breathing"
+  ],
+  "hebrew": "נשימתי",
+  "decoys": [
+   "digestive",
+   "mental"
+  ],
+  "pairs": [
+   [
+    "He has a breathing illness.",
+    "He has a digestive illness."
+   ],
+   [
+    "The breathing system includes the lungs.",
+    "The digestive system includes the lungs."
+   ],
+   [
+    "Smoke can cause breathing problems.",
+    "Smoke can cause digestive problems."
+   ]
+  ]
+ },
+ {
+  "word": "revolutionary",
+  "sentences": [
+   "The phone had a revolutionary design.",
+   "It was a revolutionary idea in its time.",
+   "They developed a revolutionary treatment."
+  ],
+  "plainMeaning": "completely new and different from what came before",
+  "everyday": "completely new and different",
+  "everydays": [
+   "brand-new",
+   "brand-new",
+   "brand-new"
+  ],
+  "hebrew": "מהפכני",
+  "decoys": [
+   "traditional",
+   "minor"
+  ],
+  "pairs": [
+   [
+    "The phone had a brand-new design.",
+    "The phone had a traditional design."
+   ],
+   [
+    "It was a brand-new idea in its time.",
+    "It was a traditional idea in its time."
+   ],
+   [
+    "They developed a brand-new treatment.",
+    "They developed a traditional treatment."
+   ]
+  ]
+ },
+ {
+  "word": "semantic",
+  "sentences": [
+   "The two words have a semantic difference.",
+   "She studies semantic change in old languages.",
+   "This is a semantic problem, not a factual one."
+  ],
+  "plainMeaning": "relating to the meaning of words and sentences",
+  "everyday": "about meaning in language",
+  "everydays": [
+   "meaning",
+   "meaning",
+   "meaning"
+  ],
+  "hebrew": "סמנטי",
+  "decoys": [
+   "spelling",
+   "visual"
+  ],
+  "pairs": [
+   [
+    "The two words have a meaning difference.",
+    "The two words have a spelling difference."
+   ],
+   [
+    "She studies meaning change in old languages.",
+    "She studies visual change in old languages."
+   ],
+   [
+    "This is a meaning problem, not a factual one.",
+    "This is a visual problem, not a factual one."
+   ]
+  ]
+ },
+ {
+  "word": "singular",
+  "sentences": [
+   "The word \"mouse\" is singular.",
+   "Use the singular form of the noun here.",
+   "\"Child\" is singular, and \"children\" is plural."
+  ],
+  "plainMeaning": "being only one, not plural",
+  "everyday": "single, one only",
+  "everydays": [
+   "single",
+   "single",
+   "one"
+  ],
+  "hebrew": "יחיד",
+  "decoys": [
+   "plural",
+   "common"
+  ],
+  "pairs": [
+   [
+    "The word \"mouse\" is single.",
+    "The word \"mouse\" is plural."
+   ],
+   [
+    "Use the single form of the noun here.",
+    "Use the plural form of the noun here."
+   ],
+   [
+    "\"Child\" is one, and \"children\" is plural.",
+    "\"Child\" is plural, and \"children\" is plural."
+   ]
+  ]
+ },
+ {
+  "word": "unemployed",
+  "sentences": [
+   "He has been unemployed for six months.",
+   "The unemployed workers asked for help.",
+   "Many young people are unemployed here."
+  ],
+  "plainMeaning": "without a paid job",
+  "everyday": "without a job",
+  "everydays": [
+   "jobless",
+   "jobless",
+   "jobless"
+  ],
+  "hebrew": "מובטל",
+  "decoys": [
+   "retired",
+   "busy"
+  ],
+  "pairs": [
+   [
+    "He has been jobless for six months.",
+    "He has been retired for six months."
+   ],
+   [
+    "The jobless workers asked for help.",
+    "The retired workers asked for help."
+   ],
+   [
+    "Many young people are jobless here.",
+    "Many young people are busy here."
+   ]
+  ]
+ },
+ {
+  "word": "ultimate",
+  "sentences": [
+   "The ultimate goal is to win the cup.",
+   "This is the ultimate test of skill.",
+   "Their ultimate aim is peace."
+  ],
+  "plainMeaning": "last, or the greatest of its kind",
+  "everyday": "final or greatest",
+  "everydays": [
+   "final",
+   "greatest",
+   "final"
+  ],
+  "hebrew": "אולטימטיבי",
+  "decoys": [
+   "first",
+   "minor"
+  ],
+  "pairs": [
+   [
+    "The final goal is to win the cup.",
+    "The first goal is to win the cup."
+   ],
+   [
+    "This is the greatest test of skill.",
+    "This is the minor test of skill."
+   ],
+   [
+    "Their final aim is peace.",
+    "Their minor aim is peace."
+   ]
+  ]
+ },
+ {
+  "word": "tense",
+  "sentences": [
+   "The room was tense before the vote.",
+   "She felt tense about the exam.",
+   "There was a tense silence at dinner."
+  ],
+  "plainMeaning": "nervous, worried, and unable to relax",
+  "everyday": "nervous and not relaxed",
+  "everydays": [
+   "nervous",
+   "nervous",
+   "nervous"
+  ],
+  "hebrew": "מתוח",
+  "decoys": [
+   "relaxed",
+   "happy"
+  ],
+  "pairs": [
+   [
+    "The room was nervous before the vote.",
+    "The room was relaxed before the vote."
+   ],
+   [
+    "She felt nervous about the exam.",
+    "She felt happy about the exam."
+   ],
+   [
+    "There was a nervous silence at dinner.",
+    "There was a happy silence at dinner."
+   ]
+  ]
+ },
+ {
+  "word": "sniff",
+  "sentences": [
+   "The dog began to sniff the bag.",
+   "He bent down to sniff the flower.",
+   "Please sniff the milk before you drink it."
+  ],
+  "plainMeaning": "to breathe in through the nose to smell something",
+  "everyday": "smell with short breaths",
+  "everydays": [
+   "smell",
+   "smell",
+   "smell"
+  ],
+  "hebrew": "הרחה",
+  "decoys": [
+   "ignore",
+   "lick"
+  ],
+  "pairs": [
+   [
+    "The dog began to smell the bag.",
+    "The dog began to ignore the bag."
+   ],
+   [
+    "He bent down to smell the flower.",
+    "He bent down to lick the flower."
+   ],
+   [
+    "Please smell the milk before you drink it.",
+    "Please ignore the milk before you drink it."
+   ]
+  ]
+ }
+]

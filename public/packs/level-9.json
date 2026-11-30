@@ -2132,40 +2132,121 @@
     "hebrew": "פאזל"
   },
   {
-    "lemma": "qualitative",
-    "level": 9,
-    "chillSentence": "They had a qualitative discussion about which movie was more entertaining.",
-    "sharpSentence": "The sociological study relies heavily on qualitative interviews rather than statistical survey data alone.",
-    "l2Rephrase": "based on qualities rather than numbers",
-    "synonymDistractors": [
-      "measured numerically",
-      "weighed physically"
+    "word": "qualitative",
+    "difficulty": 9,
+    "sentences": [
+      "They ran a qualitative study based on interviews.",
+      "She prefers qualitative research to surveys.",
+      "The qualitative data came from open answers."
     ],
-    "l1Hebrew": "איכותי"
+    "plainMeaning": "about the quality of things, not numbers",
+    "everyday": "about quality, not numbers",
+    "everydays": [
+      "descriptive",
+      "descriptive",
+      "descriptive"
+    ],
+    "trueMeaningPair": {
+      "correct": "They ran a descriptive study based on interviews.",
+      "flippedLogic": "They ran a numerical study based on interviews."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They ran a descriptive study based on interviews.",
+        "flippedLogic": "They ran a numerical study based on interviews."
+      },
+      {
+        "correct": "She prefers descriptive research to surveys.",
+        "flippedLogic": "She prefers numerical research to surveys."
+      },
+      {
+        "correct": "The descriptive data came from open answers.",
+        "flippedLogic": "The numerical data came from open answers."
+      }
+    ],
+    "decoys": [
+      "numerical",
+      "measured"
+    ],
+    "hebrew": "איכותני"
   },
   {
-    "lemma": "quantitative",
-    "level": 9,
-    "chillSentence": "We need quantitative proof before changing our monthly budget plans.",
-    "sharpSentence": "Advanced financial analysts use quantitative models to predict future stock market volatility and risk.",
-    "l2Rephrase": "expressible in numbers and amounts",
-    "synonymDistractors": [
-      "based on feelings",
-      "described subjectively"
+    "word": "quantitative",
+    "difficulty": 9,
+    "sentences": [
+      "The team did a quantitative analysis of sales.",
+      "She prefers quantitative methods in science.",
+      "The quantitative results were clear."
     ],
-    "l1Hebrew": "כמותי"
+    "plainMeaning": "about numbers and amounts that can be measured",
+    "everyday": "about numbers and amounts",
+    "everydays": [
+      "number-based",
+      "number-based",
+      "number-based"
+    ],
+    "trueMeaningPair": {
+      "correct": "The team did a number-based analysis of sales.",
+      "flippedLogic": "The team did a descriptive analysis of sales."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The team did a number-based analysis of sales.",
+        "flippedLogic": "The team did a descriptive analysis of sales."
+      },
+      {
+        "correct": "She prefers number-based methods in science.",
+        "flippedLogic": "She prefers verbal methods in science."
+      },
+      {
+        "correct": "The number-based results were clear.",
+        "flippedLogic": "The descriptive results were clear."
+      }
+    ],
+    "decoys": [
+      "descriptive",
+      "verbal"
+    ],
+    "hebrew": "כמותי"
   },
   {
-    "lemma": "quantum",
-    "level": 9,
-    "chillSentence": "That major breakthrough felt like a quantum leap for our team.",
-    "sharpSentence": "Modern physicists study quantum mechanics to understand the behavior of subatomic particles.",
-    "l2Rephrase": "relating to advanced physics units",
-    "synonymDistractors": [
-      "classical mechanics",
-      "macro structures"
+    "word": "quantum",
+    "difficulty": 9,
+    "sentences": [
+      "He studies quantum physics at university.",
+      "The quantum computer solved the problem.",
+      "A quantum theory explains how atoms behave."
     ],
-    "l1Hebrew": "קוונטום"
+    "plainMeaning": "relating to the behavior of the smallest particles",
+    "everyday": "of the tiniest particles",
+    "everydays": [
+      "atom-scale",
+      "atom-scale",
+      "particle"
+    ],
+    "trueMeaningPair": {
+      "correct": "He studies atom-scale physics at university.",
+      "flippedLogic": "He studies giant physics at university."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He studies atom-scale physics at university.",
+        "flippedLogic": "He studies giant physics at university."
+      },
+      {
+        "correct": "The atom-scale computer solved the problem.",
+        "flippedLogic": "The classical computer solved the problem."
+      },
+      {
+        "correct": "A particle theory explains how atoms behave.",
+        "flippedLogic": "A classical theory explains how atoms behave."
+      }
+    ],
+    "decoys": [
+      "giant",
+      "classical"
+    ],
+    "hebrew": "קוונטי"
   },
   {
     "word": "questionnaire",
@@ -3496,16 +3577,43 @@
     "hebrew": "מאגר מים"
   },
   {
-    "lemma": "residual",
-    "level": 9,
-    "chillSentence": "I still had residual muscle soreness two days after the heavy workout.",
-    "sharpSentence": "The residual radiation levels near the reactor continued to decline over several months.",
-    "l2Rephrase": "Left over after the main part",
-    "synonymDistractors": [
-      "initial amount",
-      "total loss"
+    "word": "residual",
+    "difficulty": 9,
+    "sentences": [
+      "There was some residual heat in the oven.",
+      "The test found residual chemicals in the water.",
+      "Her residual anger lasted for days."
     ],
-    "l1Hebrew": "שאריתי"
+    "plainMeaning": "remaining after the main part has gone",
+    "everyday": "left over",
+    "everydays": [
+      "leftover",
+      "leftover",
+      "leftover"
+    ],
+    "trueMeaningPair": {
+      "correct": "There was some leftover heat in the oven.",
+      "flippedLogic": "There was some main heat in the oven."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There was some leftover heat in the oven.",
+        "flippedLogic": "There was some main heat in the oven."
+      },
+      {
+        "correct": "The test found leftover chemicals in the water.",
+        "flippedLogic": "The test found main chemicals in the water."
+      },
+      {
+        "correct": "Her leftover anger lasted for days.",
+        "flippedLogic": "Her total anger lasted for days."
+      }
+    ],
+    "decoys": [
+      "main",
+      "total"
+    ],
+    "hebrew": "שיורי"
   },
   {
     "word": "residue",
@@ -3586,16 +3694,43 @@
     "hebrew": "עמיד"
   },
   {
-    "lemma": "respiratory",
-    "level": 9,
-    "chillSentence": "Air pollution can cause serious damage to your human respiratory system.",
-    "sharpSentence": "The novel coronavirus primarily targets the human respiratory tract, causing severe inflammation.",
-    "l2Rephrase": "relating to breathing air",
-    "synonymDistractors": [
-      "digestive process",
-      "circulatory system"
+    "word": "respiratory",
+    "difficulty": 9,
+    "sentences": [
+      "He has a respiratory illness.",
+      "The respiratory system includes the lungs.",
+      "Smoke can cause respiratory problems."
     ],
-    "l1Hebrew": "נשימתי"
+    "plainMeaning": "relating to breathing",
+    "everyday": "of breathing",
+    "everydays": [
+      "breathing",
+      "breathing",
+      "breathing"
+    ],
+    "trueMeaningPair": {
+      "correct": "He has a breathing illness.",
+      "flippedLogic": "He has a digestive illness."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He has a breathing illness.",
+        "flippedLogic": "He has a digestive illness."
+      },
+      {
+        "correct": "The breathing system includes the lungs.",
+        "flippedLogic": "The digestive system includes the lungs."
+      },
+      {
+        "correct": "Smoke can cause breathing problems.",
+        "flippedLogic": "Smoke can cause digestive problems."
+      }
+    ],
+    "decoys": [
+      "digestive",
+      "mental"
+    ],
+    "hebrew": "נשימתי"
   },
   {
     "word": "retrieve",
@@ -3632,16 +3767,43 @@
     "hebrew": "לשלוף / להחזיר"
   },
   {
-    "lemma": "revolutionary",
-    "level": 9,
-    "chillSentence": "The smartphone was a truly revolutionary invention for modern society.",
-    "sharpSentence": "The discovery of quantum mechanics introduced a revolutionary paradigm shift in physics.",
-    "l2Rephrase": "completely new and very impactful",
-    "synonymDistractors": [
-      "old fashioned",
-      "slightly modified"
+    "word": "revolutionary",
+    "difficulty": 9,
+    "sentences": [
+      "The phone had a revolutionary design.",
+      "It was a revolutionary idea in its time.",
+      "They developed a revolutionary treatment."
     ],
-    "l1Hebrew": "מהפכני"
+    "plainMeaning": "completely new and different from what came before",
+    "everyday": "completely new and different",
+    "everydays": [
+      "brand-new",
+      "brand-new",
+      "brand-new"
+    ],
+    "trueMeaningPair": {
+      "correct": "The phone had a brand-new design.",
+      "flippedLogic": "The phone had a traditional design."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The phone had a brand-new design.",
+        "flippedLogic": "The phone had a traditional design."
+      },
+      {
+        "correct": "It was a brand-new idea in its time.",
+        "flippedLogic": "It was a traditional idea in its time."
+      },
+      {
+        "correct": "They developed a brand-new treatment.",
+        "flippedLogic": "They developed a traditional treatment."
+      }
+    ],
+    "decoys": [
+      "traditional",
+      "minor"
+    ],
+    "hebrew": "מהפכני"
   },
   {
     "lemma": "rewrite",
@@ -4316,16 +4478,43 @@
     "hebrew": "בררן / סלקטיבי"
   },
   {
-    "lemma": "semantic",
-    "level": 9,
-    "chillSentence": "We argued about the semantic difference between happy and joyful.",
-    "sharpSentence": "Natural language processing models use semantic analysis to understand the contextual meaning of words.",
-    "l2Rephrase": "relating to meaning in language",
-    "synonymDistractors": [
-      "grammatical structure",
-      "phonetic sound"
+    "word": "semantic",
+    "difficulty": 9,
+    "sentences": [
+      "The two words have a semantic difference.",
+      "She studies semantic change in old languages.",
+      "This is a semantic problem, not a factual one."
     ],
-    "l1Hebrew": "סמנטי"
+    "plainMeaning": "relating to the meaning of words and sentences",
+    "everyday": "about meaning in language",
+    "everydays": [
+      "meaning",
+      "meaning",
+      "meaning"
+    ],
+    "trueMeaningPair": {
+      "correct": "The two words have a meaning difference.",
+      "flippedLogic": "The two words have a spelling difference."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The two words have a meaning difference.",
+        "flippedLogic": "The two words have a spelling difference."
+      },
+      {
+        "correct": "She studies meaning change in old languages.",
+        "flippedLogic": "She studies visual change in old languages."
+      },
+      {
+        "correct": "This is a meaning problem, not a factual one.",
+        "flippedLogic": "This is a visual problem, not a factual one."
+      }
+    ],
+    "decoys": [
+      "spelling",
+      "visual"
+    ],
+    "hebrew": "סמנטי"
   },
   {
     "word": "semester",
@@ -4980,16 +5169,43 @@
     "hebrew": "חטא"
   },
   {
-    "lemma": "singular",
-    "level": 9,
-    "chillSentence": "She showed a singular focus when preparing for the big championship.",
-    "sharpSentence": "The gravitational pull at the center of a black hole creates a true gravitational singularity.",
-    "l2Rephrase": "remarkably unique or existing as one",
-    "synonymDistractors": [
-      "completely ordinary",
-      "plural group"
+    "word": "singular",
+    "difficulty": 9,
+    "sentences": [
+      "The word \"mouse\" is singular.",
+      "Use the singular form of the noun here.",
+      "\"Child\" is singular, and \"children\" is plural."
     ],
-    "l1Hebrew": "יחידאי / יוצא דופן"
+    "plainMeaning": "being only one, not plural",
+    "everyday": "single, one only",
+    "everydays": [
+      "single",
+      "single",
+      "one"
+    ],
+    "trueMeaningPair": {
+      "correct": "The word \"mouse\" is single.",
+      "flippedLogic": "The word \"mouse\" is plural."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The word \"mouse\" is single.",
+        "flippedLogic": "The word \"mouse\" is plural."
+      },
+      {
+        "correct": "Use the single form of the noun here.",
+        "flippedLogic": "Use the plural form of the noun here."
+      },
+      {
+        "correct": "\"Child\" is one, and \"children\" is plural.",
+        "flippedLogic": "\"Child\" is plural, and \"children\" is plural."
+      }
+    ],
+    "decoys": [
+      "plural",
+      "common"
+    ],
+    "hebrew": "יחיד"
   },
   {
     "word": "sketch",
