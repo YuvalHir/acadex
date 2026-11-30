@@ -1678,16 +1678,43 @@
     "l1Hebrew": "לְבַטֵּא בְּבֵרוּר"
   },
   {
-    "lemma": "artifact",
-    "level": 5,
-    "chillSentence": "The museum exhibited a rare clay artifact from the Bronze Age.",
-    "sharpSentence": "Digital signal processing techniques are required to remove unwanted audio artifact sounds from recordings.",
-    "l2Rephrase": "An object made by humans",
-    "synonymDistractors": [
-      "natural rock",
-      "living creature"
+    "word": "artifact",
+    "difficulty": 5,
+    "sentences": [
+      "The museum displays the artifact.",
+      "An archaeologist found an artifact.",
+      "The artifact is three thousand years old."
     ],
-    "l1Hebrew": "מַצְאֵף עַתִּיק"
+    "plainMeaning": "an object made by people long ago, often found by scientists",
+    "everyday": "old object made by people",
+    "everydays": [
+      "old object made by people",
+      "old object made by people",
+      "old object made by people"
+    ],
+    "trueMeaningPair": {
+      "correct": "The museum displays the old object made by people.",
+      "flippedLogic": "The museum displays the plant."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The museum displays the old object made by people.",
+        "flippedLogic": "The museum displays the plant."
+      },
+      {
+        "correct": "An archaeologist found an old object made by people.",
+        "flippedLogic": "An archaeologist found a plant."
+      },
+      {
+        "correct": "The old object made by people is three thousand years old.",
+        "flippedLogic": "The cloud is three thousand years old."
+      }
+    ],
+    "decoys": [
+      "plant",
+      "cloud"
+    ],
+    "hebrew": "חפץ עתיק"
   },
   {
     "word": "artificial",

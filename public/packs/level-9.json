@@ -1272,17 +1272,43 @@
     "l1Hebrew": "פסיכיאטרי"
   },
   {
-    "lemma": "psychologist",
-    "level": 9,
-    "style": "neutral",
-    "chillSentence": "The school psychologist helped the students cope with stress.",
-    "sharpSentence": "The cognitive psychologist published a study on human memory retention.",
-    "l2Rephrase": "an expert in mental processes",
-    "synonymDistractors": [
-      "medical doctor",
-      "neurological surgeon"
+    "word": "psychologist",
+    "difficulty": 9,
+    "sentences": [
+      "She sees a psychologist every week.",
+      "The psychologist asked about his dreams.",
+      "He trained to become a psychologist."
     ],
-    "l1Hebrew": "פסיכולוג"
+    "plainMeaning": "a person who studies the mind and how people think and feel",
+    "everyday": "person who studies how people think and feel",
+    "everydays": [
+      "person who studies how people think and feel",
+      "person who studies how people think and feel",
+      "person who studies how people think and feel"
+    ],
+    "trueMeaningPair": {
+      "correct": "She sees a person who studies how people think and feel every week.",
+      "flippedLogic": "She sees a dentist every week."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She sees a person who studies how people think and feel every week.",
+        "flippedLogic": "She sees a dentist every week."
+      },
+      {
+        "correct": "The person who studies how people think and feel asked about his dreams.",
+        "flippedLogic": "The baker asked about his dreams."
+      },
+      {
+        "correct": "He trained to become a person who studies how people think and feel.",
+        "flippedLogic": "He trained to become a baker."
+      }
+    ],
+    "decoys": [
+      "dentist",
+      "baker"
+    ],
+    "hebrew": "פסיכולוג"
   },
   {
     "lemma": "psychology",
@@ -1454,16 +1480,43 @@
     "hebrew": "להעניש"
   },
   {
-    "lemma": "punishment",
-    "level": 9,
-    "chillSentence": "The teacher gave extra homework as a punishment for talking.",
-    "sharpSentence": "The severity of the criminal punishment should ideally match the gravity of the offense committed.",
-    "l2Rephrase": "a penalty given for wrongdoing",
-    "synonymDistractors": [
-      "a generous reward",
-      "a helpful favor"
+    "word": "punishment",
+    "difficulty": 9,
+    "sentences": [
+      "The punishment was ten days without a phone.",
+      "He accepted the punishment.",
+      "The judge chose a harsh punishment."
     ],
-    "l1Hebrew": "עונש"
+    "plainMeaning": "something unpleasant that is done to a person who did something wrong",
+    "everyday": "penalty for doing something wrong",
+    "everydays": [
+      "penalty for doing something wrong",
+      "penalty for doing something wrong",
+      "penalty for doing something wrong"
+    ],
+    "trueMeaningPair": {
+      "correct": "The penalty for doing something wrong was ten days without a phone.",
+      "flippedLogic": "The reward was ten days without a phone."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The penalty for doing something wrong was ten days without a phone.",
+        "flippedLogic": "The reward was ten days without a phone."
+      },
+      {
+        "correct": "He accepted the penalty for doing something wrong.",
+        "flippedLogic": "He accepted the prize."
+      },
+      {
+        "correct": "The judge chose a harsh penalty for doing something wrong.",
+        "flippedLogic": "The judge chose a harsh reward."
+      }
+    ],
+    "decoys": [
+      "reward",
+      "prize"
+    ],
+    "hebrew": "עונש"
   },
   {
     "word": "purely",
@@ -1580,16 +1633,43 @@
     "l1Hebrew": "קוונטום"
   },
   {
-    "lemma": "questionnaire",
-    "level": 9,
-    "chillSentence": "Please fill out this quick questionnaire about your recent store visit.",
-    "sharpSentence": "Researchers distributed a comprehensive questionnaire to evaluate participants' dietary habits and lifestyle factors.",
-    "l2Rephrase": "A printed list of written questions.",
-    "synonymDistractors": [
-      "oral interview script",
-      "random summary sheet"
+    "word": "questionnaire",
+    "difficulty": 9,
+    "sentences": [
+      "Please fill out the questionnaire.",
+      "The questionnaire has twenty questions.",
+      "We sent the questionnaire to every student."
     ],
-    "l1Hebrew": "שאלון"
+    "plainMeaning": "a list of questions that many people are asked to answer",
+    "everyday": "list of questions for people to answer",
+    "everydays": [
+      "list of questions for people to answer",
+      "list of questions for people to answer",
+      "list of questions for people to answer"
+    ],
+    "trueMeaningPair": {
+      "correct": "Please fill out the list of questions for people to answer.",
+      "flippedLogic": "Please fill out the poster."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Please fill out the list of questions for people to answer.",
+        "flippedLogic": "Please fill out the poster."
+      },
+      {
+        "correct": "The list of questions for people to answer has twenty questions.",
+        "flippedLogic": "The menu has twenty questions."
+      },
+      {
+        "correct": "We sent the list of questions for people to answer to every student.",
+        "flippedLogic": "We sent the poster to every student."
+      }
+    ],
+    "decoys": [
+      "poster",
+      "menu"
+    ],
+    "hebrew": "שאלון"
   },
   {
     "word": "quiz",
@@ -2449,16 +2529,43 @@
     "l1Hebrew": "רבייה"
   },
   {
-    "lemma": "republic",
-    "level": 9,
-    "chillSentence": "Citizens vote for their leaders in this democratic republic by the coast.",
-    "sharpSentence": "The newly established republic drafted a constitution to protect individual civil liberties.",
-    "l2Rephrase": "A state ruled by elected representatives",
-    "synonymDistractors": [
-      "absolute monarchy",
-      "military dictatorship"
+    "word": "republic",
+    "difficulty": 9,
+    "sentences": [
+      "France is a republic.",
+      "The republic holds an election every four years.",
+      "The people of the republic chose a new leader."
     ],
-    "l1Hebrew": "רפובליקה"
+    "plainMeaning": "a country that is led by an elected president and not by a king",
+    "everyday": "country led by an elected president",
+    "everydays": [
+      "country led by an elected president",
+      "country led by an elected president",
+      "country led by an elected president"
+    ],
+    "trueMeaningPair": {
+      "correct": "France is a country led by an elected president.",
+      "flippedLogic": "France is a village."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "France is a country led by an elected president.",
+        "flippedLogic": "France is a village."
+      },
+      {
+        "correct": "The country led by an elected president holds an election every four years.",
+        "flippedLogic": "The island holds an election every four years."
+      },
+      {
+        "correct": "The people of the country led by an elected president chose a new leader.",
+        "flippedLogic": "The people of the village chose a new leader."
+      }
+    ],
+    "decoys": [
+      "village",
+      "island"
+    ],
+    "hebrew": "רפובליקה"
   },
   {
     "word": "resemble",

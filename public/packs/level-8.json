@@ -141,16 +141,43 @@
     "hebrew": "מרצה"
   },
   {
-    "lemma": "legend",
-    "level": 8,
-    "chillSentence": "Local villagers still share the ancient legend about the monster in the lake.",
-    "sharpSentence": "The map legend provides crucial scaling information and symbols necessary for geological interpretation.",
-    "l1Hebrew": "אגדה",
-    "l2Rephrase": "Old story or map key",
-    "synonymDistractors": [
-      "historical fact",
-      "scientific proof"
-    ]
+    "word": "legend",
+    "difficulty": 8,
+    "sentences": [
+      "The villagers told us the legend.",
+      "The legend says a giant lives in the cave.",
+      "Children love to hear the legend."
+    ],
+    "plainMeaning": "an old story, passed down for many years, about a hero or a strange event",
+    "everyday": "old story passed down about a hero",
+    "everydays": [
+      "old story passed down about a hero",
+      "old story passed down about a hero",
+      "old story passed down about a hero"
+    ],
+    "trueMeaningPair": {
+      "correct": "The villagers told us the old story passed down about a hero.",
+      "flippedLogic": "The villagers told us the diary."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The villagers told us the old story passed down about a hero.",
+        "flippedLogic": "The villagers told us the diary."
+      },
+      {
+        "correct": "The old story passed down about a hero says a giant lives in the cave.",
+        "flippedLogic": "The menu says a giant lives in the cave."
+      },
+      {
+        "correct": "Children love to hear the old story passed down about a hero.",
+        "flippedLogic": "Children love to hear the diary."
+      }
+    ],
+    "decoys": [
+      "diary",
+      "menu"
+    ],
+    "hebrew": "אגדה"
   },
   {
     "word": "legitimate",
@@ -2570,17 +2597,43 @@
     "l1Hebrew": "סימון / תיווי"
   },
   {
-    "lemma": "novice",
-    "level": 8,
-    "levelInt": 8,
-    "chillSentence": "The novice gamer struggled to beat the first difficult level.",
-    "sharpSentence": "Even a novice researcher can quickly master this basic laboratory microscopy technique.",
-    "l2Rephrase": "A beginner with little experience.",
-    "synonymDistractors": [
-      "A certified expert",
-      "A silent witness"
+    "word": "novice",
+    "difficulty": 8,
+    "sentences": [
+      "He is a novice at chess.",
+      "She is still a novice.",
+      "The novice made many mistakes."
     ],
-    "l1Hebrew": "מתחיל / טירון"
+    "plainMeaning": "a person who has just started to learn something",
+    "everyday": "person who just started learning",
+    "everydays": [
+      "person who just started learning",
+      "person who just started learning",
+      "person who just started learning"
+    ],
+    "trueMeaningPair": {
+      "correct": "He is a person who just started learning at chess.",
+      "flippedLogic": "He is a master at chess."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He is a person who just started learning at chess.",
+        "flippedLogic": "He is a master at chess."
+      },
+      {
+        "correct": "She is still a person who just started learning.",
+        "flippedLogic": "She is still an expert."
+      },
+      {
+        "correct": "The person who just started learning made many mistakes.",
+        "flippedLogic": "The expert made many mistakes."
+      }
+    ],
+    "decoys": [
+      "expert",
+      "master"
+    ],
+    "hebrew": "טירון"
   },
   {
     "word": "nucleus",
@@ -3684,16 +3737,42 @@
     "hebrew": "מזיק"
   },
   {
-    "lemma": "pesticide",
-    "level": 8,
-    "partOfSpeech": "noun",
-    "chillSentence": "The farmer sprayed a safe pesticide across the crop fields.",
-    "sharpSentence": "Excessive pesticide runoff can severely damage nearby aquatic ecosystems.",
-    "l2Rephrase": "chemical used to kill harmful insects",
-    "synonymDistractors": [
-      "plant fertilizer",
-      "water purifier"
+    "word": "pesticide",
+    "difficulty": 8,
+    "sentences": [
+      "The farmer sprayed the pesticide.",
+      "Some pesticide is dangerous to bees.",
+      "Wash the fruit to remove the pesticide."
     ],
-    "l1Hebrew": "חומר הדברה"
+    "plainMeaning": "a chemical that farmers spray on plants to kill insects",
+    "everyday": "chemical that kills insects on crops",
+    "everydays": [
+      "chemical that kills insects on crops",
+      "chemical that kills insects on crops",
+      "chemical that kills insects on crops"
+    ],
+    "trueMeaningPair": {
+      "correct": "The farmer sprayed the chemical that kills insects on crops.",
+      "flippedLogic": "The farmer sprayed the soap."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The farmer sprayed the chemical that kills insects on crops.",
+        "flippedLogic": "The farmer sprayed the soap."
+      },
+      {
+        "correct": "Some chemical that kills insects on crops is dangerous to bees.",
+        "flippedLogic": "Some soap is dangerous to bees."
+      },
+      {
+        "correct": "Wash the fruit to remove the chemical that kills insects on crops.",
+        "flippedLogic": "Wash the fruit to remove the water."
+      }
+    ],
+    "decoys": [
+      "soap",
+      "water"
+    ],
+    "hebrew": "חומר הדברה"
   }
 ]

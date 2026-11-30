@@ -1353,16 +1353,43 @@
     "hebrew": "ספר לימוד"
   },
   {
-    "lemma": "theorem",
-    "level": 10,
-    "chillSentence": "The math teacher wrote a famous geometric theorem on the board.",
-    "sharpSentence": "Pythagoras theorem establishes the fundamental relationship among triangle sides.",
-    "l2Rephrase": "A proven mathematical proposition.",
-    "synonymDistractors": [
-      "theory",
-      "theme"
+    "word": "theorem",
+    "difficulty": 10,
+    "sentences": [
+      "The class learned the theorem.",
+      "He proved the theorem.",
+      "The theorem is about triangles."
     ],
-    "l1Hebrew": "משפט מתמטי"
+    "plainMeaning": "a statement in math that has been shown to be true by a proof",
+    "everyday": "math statement that has been proved",
+    "everydays": [
+      "math statement that has been proved",
+      "math statement that has been proved",
+      "math statement that has been proved"
+    ],
+    "trueMeaningPair": {
+      "correct": "The class learned the math statement that has been proved.",
+      "flippedLogic": "The class learned the recipe."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The class learned the math statement that has been proved.",
+        "flippedLogic": "The class learned the recipe."
+      },
+      {
+        "correct": "He proved the math statement that has been proved.",
+        "flippedLogic": "He proved the song."
+      },
+      {
+        "correct": "The math statement that has been proved is about triangles.",
+        "flippedLogic": "The recipe is about triangles."
+      }
+    ],
+    "decoys": [
+      "recipe",
+      "song"
+    ],
+    "hebrew": "משפט"
   },
   {
     "lemma": "theorist",
@@ -2883,16 +2910,43 @@
     "hebrew": "ויטמין"
   },
   {
-    "lemma": "vocabulary",
-    "level": 10,
-    "chillSentence": "Reading books every day helps expand your English vocabulary fast.",
-    "sharpSentence": "Computational linguistics utilizes large corpora to analyze shifts in technical vocabulary over time.",
-    "l2Rephrase": "Body of words known.",
-    "synonymDistractors": [
-      "grammar rules",
-      "speech sounds"
+    "word": "vocabulary",
+    "difficulty": 10,
+    "sentences": [
+      "The teacher tested the vocabulary.",
+      "The child has a large vocabulary.",
+      "She learns new vocabulary every day."
     ],
-    "l1Hebrew": "אוצר מילים"
+    "plainMeaning": "all the words that a person knows or uses",
+    "everyday": "set of words a person knows",
+    "everydays": [
+      "set of words a person knows",
+      "set of words a person knows",
+      "set of words a person knows"
+    ],
+    "trueMeaningPair": {
+      "correct": "The teacher tested the set of words a person knows.",
+      "flippedLogic": "The teacher tested the alphabet."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The teacher tested the set of words a person knows.",
+        "flippedLogic": "The teacher tested the alphabet."
+      },
+      {
+        "correct": "The child has a large set of words a person knows.",
+        "flippedLogic": "The child has a large handwriting."
+      },
+      {
+        "correct": "She learns new set of words a person knows every day.",
+        "flippedLogic": "She learns new alphabet every day."
+      }
+    ],
+    "decoys": [
+      "alphabet",
+      "handwriting"
+    ],
+    "hebrew": "אוצר מילים"
   },
   {
     "lemma": "volition",
