@@ -11,7 +11,7 @@ Separate from conversion. Conversion counts live in docs/PACK_MIGRATION.md. This
 ## Counts (updated each checkpoint)
 - Converted: see PACK_MIGRATION.md.
 - Heuristic-scanned: all authored batches (1 to current).
-- Read in full in the review pass: batches 1 to 60, with 16 to 60 re-read in corrected form (about 1450 words; fixes embed, characterize). Review continues in order: batches 61 to 63 phrase-rewritten, 64+ next, then 61 to current.
+- Read in full in the review pass: batches 1 to 60, with 16 to 60 re-read in corrected form (about 1450 words; fixes embed, characterize). Review continues in order: batches 61 to 67 phrase-rewritten, 64+ next, then 61 to current.
 - Authored and checked under the stricter rules (not yet a separate review read): batches 84 to 105.
 
 ## Known mismatch patterns

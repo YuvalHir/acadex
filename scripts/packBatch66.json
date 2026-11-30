@@ -7,11 +7,11 @@
    "He restarted the server."
   ],
   "plainMeaning": "a powerful computer that stores websites and data for other computers",
-  "everyday": "computer that stores websites and data",
+  "everyday": "host computer",
   "everydays": [
-   "computer that stores websites and data",
-   "computer that stores websites and data",
-   "computer that stores websites and data"
+   "host computer",
+   "host computer",
+   "host computer"
   ],
   "hebrew": "שרת",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The website is down because the computer that stores websites and data crashed.",
+    "The website is down because the host computer crashed.",
     "The website is down because the keyboard crashed."
    ],
    [
-    "The computer that stores websites and data stores all our files.",
+    "The host computer stores all our files.",
     "The printer stores all our files."
    ],
    [
-    "He restarted the computer that stores websites and data.",
+    "He restarted the host computer.",
     "He restarted the keyboard."
    ]
   ]
@@ -41,11 +41,11 @@
    "A guard stood at the door of the chamber."
   ],
   "plainMeaning": "a large room used for meetings or another special purpose",
-  "everyday": "large room used for a special purpose",
+  "everyday": "hall",
   "everydays": [
-   "large room used for a special purpose",
-   "large room used for a special purpose",
-   "large room used for a special purpose"
+   "hall",
+   "hall",
+   "hall"
   ],
   "hebrew": "לשכה",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "The senators met in the large room used for a special purpose.",
+    "The senators met in the hall.",
     "The senators met in the garden."
    ],
    [
-    "The large room used for a special purpose was silent.",
+    "The hall was silent.",
     "The tent was silent."
    ],
    [
-    "A guard stood at the door of the large room used for a special purpose.",
+    "A guard stood at the door of the hall.",
     "A guard stood at the door of the garden."
    ]
   ]
@@ -75,11 +75,11 @@
    "I know how he did the trick."
   ],
   "plainMeaning": "a clever act that fools or amuses people",
-  "everyday": "clever act that fools people",
+  "everyday": "ruse",
   "everydays": [
-   "clever act that fools people",
-   "clever act that fools people",
-   "clever act that fools people"
+   "ruse",
+   "ruse",
+   "ruse"
   ],
   "hebrew": "תעלול",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "The magician showed us a clever act that fools people.",
+    "The magician showed us a ruse.",
     "The magician showed us a gift."
    ],
    [
-    "He played a clever act that fools people on his brother.",
+    "He played a ruse on his brother.",
     "He played a rule on his brother."
    ],
    [
-    "I know how he did the clever act that fools people.",
+    "I know how he did the ruse.",
     "I know how he did the gift."
    ]
   ]
@@ -109,11 +109,11 @@
    "She gave old clothing to charity."
   ],
   "plainMeaning": "the things that people wear, such as shirts and pants",
-  "everyday": "things people wear",
+  "everyday": "garments",
   "everydays": [
-   "things people wear",
-   "things people wear",
-   "things people wear"
+   "garments",
+   "garments",
+   "garments"
   ],
   "hebrew": "ביגוד",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "He packed things people wear for the trip.",
+    "He packed garments for the trip.",
     "He packed furniture for the trip."
    ],
    [
-    "The shop sells things people wear.",
+    "The shop sells garments.",
     "The shop sells furniture."
    ],
    [
-    "She gave old things people wear to charity.",
+    "She gave old garments to charity.",
     "She gave old luggage to charity."
    ]
   ]
@@ -143,11 +143,11 @@
    "The gauge was broken."
   ],
   "plainMeaning": "a tool that measures an amount, such as fuel or pressure",
-  "everyday": "tool that measures an amount",
+  "everyday": "meter",
   "everydays": [
-   "tool that measures an amount",
-   "tool that measures an amount",
-   "tool that measures an amount"
+   "meter",
+   "meter",
+   "meter"
   ],
   "hebrew": "מד",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "Check the tool that measures an amount before you drive.",
+    "Check the meter before you drive.",
     "Check the lock before you drive."
    ],
    [
-    "The tool that measures an amount shows how much gas is left.",
+    "The meter shows how much gas is left.",
     "The spring shows how much gas is left."
    ],
    [
-    "The tool that measures an amount was broken.",
+    "The meter was broken.",
     "The lock was broken."
    ]
   ]
@@ -177,11 +177,11 @@
    "The scientists drew a helix."
   ],
   "plainMeaning": "a shape that winds around like a spiral or a spring",
-  "everyday": "spiral shape",
+  "everyday": "coil",
   "everydays": [
-   "spiral shape",
-   "spiral shape",
-   "spiral shape"
+   "coil",
+   "coil",
+   "coil"
   ],
   "hebrew": "סליל",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "DNA has the shape of a spiral shape.",
+    "DNA has the shape of a coil.",
     "DNA has the shape of a line."
    ],
    [
-    "The stairs wound up like a spiral shape.",
+    "The stairs wound up like a coil.",
     "The stairs wound up like a circle."
    ],
    [
-    "The scientists drew a spiral shape.",
+    "The scientists drew a coil.",
     "The scientists drew a line."
    ]
   ]
@@ -211,11 +211,11 @@
    "The forum was open to everyone."
   ],
   "plainMeaning": "a place, often online, where people discuss a subject",
-  "everyday": "place for public discussion",
+  "everyday": "debate venue",
   "everydays": [
-   "place for public discussion",
-   "place for public discussion",
-   "place for public discussion"
+   "debate venue",
+   "debate venue",
+   "debate venue"
   ],
   "hebrew": "פורום",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "He posted a question on the place for public discussion.",
+    "He posted a question on the debate venue.",
     "He posted a question on the bakery."
    ],
    [
-    "She joined an online place for public discussion.",
+    "She joined an online debate venue.",
     "She joined an online garage."
    ],
    [
-    "The place for public discussion was open to everyone.",
+    "The debate venue was open to everyone.",
     "The garage was open to everyone."
    ]
   ]
@@ -245,11 +245,11 @@
    "The scripture is many years old."
   ],
   "plainMeaning": "the holy book or holy writings of a religion",
-  "everyday": "holy book of a religion",
+  "everyday": "holy text",
   "everydays": [
-   "holy book of a religion",
-   "holy book of a religion",
-   "holy book of a religion"
+   "holy text",
+   "holy text",
+   "holy text"
   ],
   "hebrew": "כתבי קודש",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "The priest read from the holy book of a religion.",
+    "The priest read from the holy text.",
     "The priest read from the newspaper."
    ],
    [
-    "They studied the holy book of a religion each week.",
+    "They studied the holy text each week.",
     "They studied the comic each week."
    ],
    [
-    "The holy book of a religion is many years old.",
+    "The holy text is many years old.",
     "The newspaper is many years old."
    ]
   ]
@@ -279,11 +279,11 @@
    "Many birds live in the delta."
   ],
   "plainMeaning": "the flat land where a river splits and flows into the sea",
-  "everyday": "flat land where a river meets the sea",
+  "everyday": "river mouth",
   "everydays": [
-   "flat land where a river meets the sea",
-   "flat land where a river meets the sea",
-   "flat land where a river meets the sea"
+   "river mouth",
+   "river mouth",
+   "river mouth"
   ],
   "hebrew": "דלתא",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "The river formed a flat land where a river meets the sea.",
+    "The river formed a river mouth.",
     "The river formed a mountain."
    ],
    [
-    "Sand and mud build up in the flat land where a river meets the sea.",
+    "Sand and mud build up in the river mouth.",
     "Sand and mud build up in the cave."
    ],
    [
-    "Many birds live in the flat land where a river meets the sea.",
+    "Many birds live in the river mouth.",
     "Many birds live in the cave."
    ]
   ]

@@ -7,11 +7,11 @@
    "She is caring for the infant."
   ],
   "plainMeaning": "a very young baby",
-  "everyday": "very young baby",
+  "everyday": "baby",
   "everydays": [
-   "very young baby",
-   "very young baby",
-   "very young baby"
+   "baby",
+   "baby",
+   "baby"
   ],
   "hebrew": "תינוק",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The very young baby slept all night.",
+    "The baby slept all night.",
     "The teenager slept all night."
    ],
    [
-    "The mother held the very young baby.",
+    "The mother held the baby.",
     "The mother held the grandfather."
    ],
    [
-    "She is caring for the very young baby.",
+    "She is caring for the baby.",
     "She is caring for the teenager."
    ]
   ]
@@ -41,11 +41,11 @@
    "The doctor said it was a virus."
   ],
   "plainMeaning": "a tiny germ that can make people or animals sick",
-  "everyday": "tiny germ that makes people sick",
+  "everyday": "germ",
   "everydays": [
-   "tiny germ that makes people sick",
-   "tiny germ that makes people sick",
-   "tiny germ that makes people sick"
+   "germ",
+   "germ",
+   "germ"
   ],
   "hebrew": "וירוס",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "The tiny germ that makes people sick spread quickly.",
+    "The germ spread quickly.",
     "The medicine spread quickly."
    ],
    [
-    "A tiny germ that makes people sick caused the fever.",
+    "A germ caused the fever.",
     "A bandage caused the fever."
    ],
    [
-    "The doctor said it was a tiny germ that makes people sick.",
+    "The doctor said it was a germ.",
     "The doctor said it was a bandage."
    ]
   ]
@@ -75,11 +75,11 @@
    "The teacher drew the angle on the board."
   ],
   "plainMeaning": "the space between two lines that meet, measured in degrees",
-  "everyday": "space between two lines that meet",
+  "everyday": "corner",
   "everydays": [
-   "space between two lines that meet",
-   "space between two lines that meet",
-   "space between two lines that meet"
+   "corner",
+   "corner",
+   "corner"
   ],
   "hebrew": "זווית",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "Measure the space between two lines that meet with a protractor.",
+    "Measure the corner with a protractor.",
     "Measure the color with a protractor."
    ],
    [
-    "The space between two lines that meet is ninety degrees.",
+    "The corner is ninety degrees.",
     "The length is ninety degrees."
    ],
    [
-    "The teacher drew the space between two lines that meet on the board.",
+    "The teacher drew the corner on the board.",
     "The teacher drew the color on the board."
    ]
   ]
@@ -109,11 +109,11 @@
    "The motor started with a loud noise."
   ],
   "plainMeaning": "a machine that uses power to make things move",
-  "everyday": "machine that makes things move",
+  "everyday": "engine",
   "everydays": [
-   "machine that makes things move",
-   "machine that makes things move",
-   "machine that makes things move"
+   "engine",
+   "engine",
+   "engine"
   ],
   "hebrew": "מנוע",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The boat has a small machine that makes things move.",
+    "The boat has a small engine.",
     "The boat has a small seat."
    ],
    [
-    "He fixed the machine that makes things move.",
+    "He fixed the engine.",
     "He fixed the window."
    ],
    [
-    "The machine that makes things move started with a loud noise.",
+    "The engine started with a loud noise.",
     "The seat started with a loud noise."
    ]
   ]
@@ -143,11 +143,11 @@
    "The forecast was wrong."
   ],
   "plainMeaning": "a statement about what the weather will be like",
-  "everyday": "prediction of future weather",
+  "everyday": "prediction",
   "everydays": [
-   "prediction of future weather",
-   "prediction of future weather",
-   "prediction of future weather"
+   "prediction",
+   "prediction",
+   "prediction"
   ],
   "hebrew": "תחזית",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "The prediction of future weather says it will rain.",
+    "The prediction says it will rain.",
     "The diary says it will rain."
    ],
    [
-    "Check the prediction of future weather before the hike.",
+    "Check the prediction before the hike.",
     "Check the postcard before the hike."
    ],
    [
-    "The prediction of future weather was wrong.",
+    "The prediction was wrong.",
     "The diary was wrong."
    ]
   ]
@@ -177,11 +177,11 @@
    "The surgery took three hours."
   ],
   "plainMeaning": "medical treatment in which a doctor cuts the body to fix a problem",
-  "everyday": "operation by a doctor",
+  "everyday": "operation",
   "everydays": [
-   "operation by a doctor",
-   "operation by a doctor",
-   "operation by a doctor"
+   "an operation",
+   "an operation",
+   "operation"
   ],
   "hebrew": "ניתוח",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "He needs operation by a doctor on his knee.",
+    "He needs an operation on his knee.",
     "He needs vacation on his knee."
    ],
    [
-    "She recovered after operation by a doctor.",
+    "She recovered after an operation.",
     "She recovered after vacation."
    ],
    [
-    "The operation by a doctor took three hours.",
+    "The operation took three hours.",
     "The exam took three hours."
    ]
   ]
@@ -211,11 +211,11 @@
    "The composer sat at the piano."
   ],
   "plainMeaning": "a person who writes music",
-  "everyday": "person who writes music",
+  "everyday": "songwriter",
   "everydays": [
-   "person who writes music",
-   "person who writes music",
-   "person who writes music"
+   "songwriter",
+   "songwriter",
+   "songwriter"
   ],
   "hebrew": "מלחין",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "Mozart was a famous person who writes music.",
+    "Mozart was a famous songwriter.",
     "Mozart was a famous painter."
    ],
    [
-    "The person who writes music wrote the song in one day.",
+    "The songwriter wrote the song in one day.",
     "The poet wrote the song in one day."
    ],
    [
-    "The person who writes music sat at the piano.",
+    "The songwriter sat at the piano.",
     "The painter sat at the piano."
    ]
   ]
@@ -279,11 +279,11 @@
    "The antibiotic cured the infection."
   ],
   "plainMeaning": "a medicine that kills the germs that cause infections",
-  "everyday": "medicine that kills germs",
+  "everyday": "germ killer",
   "everydays": [
-   "medicine that kills germs",
-   "medicine that kills germs",
-   "medicine that kills germs"
+   "germ killer",
+   "germ killer",
+   "germ killer"
   ],
   "hebrew": "אנטיביוטיקה",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "The doctor prescribed the medicine that kills germs.",
+    "The doctor prescribed the germ killer.",
     "The doctor prescribed the bandage."
    ],
    [
-    "Take the medicine that kills germs twice a day.",
+    "Take the germ killer twice a day.",
     "Take the cream twice a day."
    ],
    [
-    "The medicine that kills germs cured the infection.",
+    "The germ killer cured the infection.",
     "The bandage cured the infection."
    ]
   ]
@@ -313,11 +313,11 @@
    "The scientist looked at the nucleus under the microscope."
   ],
   "plainMeaning": "the central part of a cell or an atom",
-  "everyday": "center of a cell or an atom",
+  "everyday": "core",
   "everydays": [
-   "center of a cell or an atom",
-   "center of a cell or an atom",
-   "center of a cell or an atom"
+   "core",
+   "core",
+   "core"
   ],
   "hebrew": "גרעין",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "The center of a cell or an atom controls the cell.",
+    "The core controls the cell.",
     "The skin controls the cell."
    ],
    [
-    "Electrons move around the center of a cell or an atom.",
+    "Electrons move around the core.",
     "Electrons move around the tail."
    ],
    [
-    "The scientist looked at the center of a cell or an atom under the microscope.",
+    "The scientist looked at the core under the microscope.",
     "The scientist looked at the skin under the microscope."
    ]
   ]

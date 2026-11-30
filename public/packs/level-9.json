@@ -2052,27 +2052,27 @@
       "One punch knocked him down."
     ],
     "plainMeaning": "a hard hit with a closed hand",
-    "everyday": "hard hit with the fist",
+    "everyday": "blow",
     "everydays": [
-      "hard hit with the fist",
-      "hard hit with the fist",
-      "hard hit with the fist"
+      "blow",
+      "blow",
+      "blow"
     ],
     "trueMeaningPair": {
-      "correct": "He threw a hard hit with the fist.",
+      "correct": "He threw a blow.",
       "flippedLogic": "He threw a kiss."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He threw a hard hit with the fist.",
+        "correct": "He threw a blow.",
         "flippedLogic": "He threw a kiss."
       },
       {
-        "correct": "The boxer took a hard hit with the fist to the face.",
+        "correct": "The boxer took a blow to the face.",
         "flippedLogic": "The boxer took a hug to the face."
       },
       {
-        "correct": "One hard hit with the fist knocked him down.",
+        "correct": "One blow knocked him down.",
         "flippedLogic": "One kiss knocked him down."
       }
     ],
@@ -2905,27 +2905,27 @@
       "The reactor was built near the sea."
     ],
     "plainMeaning": "a large machine that makes nuclear energy",
-    "everyday": "machine that makes nuclear energy",
+    "everyday": "power unit",
     "everydays": [
-      "machine that makes nuclear energy",
-      "machine that makes nuclear energy",
-      "machine that makes nuclear energy"
+      "power unit",
+      "power unit",
+      "power unit"
     ],
     "trueMeaningPair": {
-      "correct": "The machine that makes nuclear energy produces electricity.",
+      "correct": "The power unit produces electricity.",
       "flippedLogic": "The bicycle produces electricity."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The machine that makes nuclear energy produces electricity.",
+        "correct": "The power unit produces electricity.",
         "flippedLogic": "The bicycle produces electricity."
       },
       {
-        "correct": "Workers shut down the machine that makes nuclear energy.",
+        "correct": "Workers shut down the power unit.",
         "flippedLogic": "Workers shut down the oven."
       },
       {
-        "correct": "The machine that makes nuclear energy was built near the sea.",
+        "correct": "The power unit was built near the sea.",
         "flippedLogic": "The bicycle was built near the sea."
       }
     ],
@@ -4457,27 +4457,27 @@
       "The scripture is many years old."
     ],
     "plainMeaning": "the holy book or holy writings of a religion",
-    "everyday": "holy book of a religion",
+    "everyday": "holy text",
     "everydays": [
-      "holy book of a religion",
-      "holy book of a religion",
-      "holy book of a religion"
+      "holy text",
+      "holy text",
+      "holy text"
     ],
     "trueMeaningPair": {
-      "correct": "The priest read from the holy book of a religion.",
+      "correct": "The priest read from the holy text.",
       "flippedLogic": "The priest read from the newspaper."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The priest read from the holy book of a religion.",
+        "correct": "The priest read from the holy text.",
         "flippedLogic": "The priest read from the newspaper."
       },
       {
-        "correct": "They studied the holy book of a religion each week.",
+        "correct": "They studied the holy text each week.",
         "flippedLogic": "They studied the comic each week."
       },
       {
-        "correct": "The holy book of a religion is many years old.",
+        "correct": "The holy text is many years old.",
         "flippedLogic": "The newspaper is many years old."
       }
     ],

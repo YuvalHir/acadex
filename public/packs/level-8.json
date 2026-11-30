@@ -1332,27 +1332,27 @@
       "I need a marker for the poster."
     ],
     "plainMeaning": "a thick pen with colored ink",
-    "everyday": "thick colored pen",
+    "everyday": "felt pen",
     "everydays": [
-      "thick colored pen",
-      "thick colored pen",
-      "thick colored pen"
+      "felt pen",
+      "felt pen",
+      "felt pen"
     ],
     "trueMeaningPair": {
-      "correct": "She wrote on the board with a thick colored pen.",
+      "correct": "She wrote on the board with a felt pen.",
       "flippedLogic": "She wrote on the board with an eraser."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She wrote on the board with a thick colored pen.",
+        "correct": "She wrote on the board with a felt pen.",
         "flippedLogic": "She wrote on the board with an eraser."
       },
       {
-        "correct": "The thick colored pen ran out of ink.",
+        "correct": "The felt pen ran out of ink.",
         "flippedLogic": "The stamp ran out of ink."
       },
       {
-        "correct": "I need a thick colored pen for the poster.",
+        "correct": "I need a felt pen for the poster.",
         "flippedLogic": "I need a stamp for the poster."
       }
     ],
@@ -2927,27 +2927,27 @@
       "The myth tells how the world began."
     ],
     "plainMeaning": "an old story about gods or heroes that people told long ago",
-    "everyday": "old story about gods or heroes",
+    "everyday": "legend",
     "everydays": [
-      "old story about gods or heroes",
-      "old story about gods or heroes",
-      "old story about gods or heroes"
+      "legend",
+      "legend",
+      "legend"
     ],
     "trueMeaningPair": {
-      "correct": "We read the old story about gods or heroes in class.",
+      "correct": "We read the legend in class.",
       "flippedLogic": "We read the report in class."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We read the old story about gods or heroes in class.",
+        "correct": "We read the legend in class.",
         "flippedLogic": "We read the report in class."
       },
       {
-        "correct": "The old story about gods or heroes is thousands of years old.",
+        "correct": "The legend is thousands of years old.",
         "flippedLogic": "The recipe is thousands of years old."
       },
       {
-        "correct": "The old story about gods or heroes tells how the world began.",
+        "correct": "The legend tells how the world began.",
         "flippedLogic": "The report tells how the world began."
       }
     ],
@@ -3816,27 +3816,27 @@
       "The scientist looked at the nucleus under the microscope."
     ],
     "plainMeaning": "the central part of a cell or an atom",
-    "everyday": "center of a cell or an atom",
+    "everyday": "core",
     "everydays": [
-      "center of a cell or an atom",
-      "center of a cell or an atom",
-      "center of a cell or an atom"
+      "core",
+      "core",
+      "core"
     ],
     "trueMeaningPair": {
-      "correct": "The center of a cell or an atom controls the cell.",
+      "correct": "The core controls the cell.",
       "flippedLogic": "The skin controls the cell."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The center of a cell or an atom controls the cell.",
+        "correct": "The core controls the cell.",
         "flippedLogic": "The skin controls the cell."
       },
       {
-        "correct": "Electrons move around the center of a cell or an atom.",
+        "correct": "Electrons move around the core.",
         "flippedLogic": "Electrons move around the tail."
       },
       {
-        "correct": "The scientist looked at the center of a cell or an atom under the microscope.",
+        "correct": "The scientist looked at the core under the microscope.",
         "flippedLogic": "The scientist looked at the skin under the microscope."
       }
     ],

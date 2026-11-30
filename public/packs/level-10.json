@@ -3030,27 +3030,27 @@
       "The surgeon performed the transplant."
     ],
     "plainMeaning": "an operation in which a body part is replaced with a healthy one",
-    "everyday": "operation to replace a body part",
+    "everyday": "organ swap",
     "everydays": [
-      "operation to replace a body part",
-      "operation to replace a body part",
-      "operation to replace a body part"
+      "organ swap",
+      "organ swap",
+      "organ swap"
     ],
     "trueMeaningPair": {
-      "correct": "The patient is waiting for the operation to replace a body part.",
+      "correct": "The patient is waiting for the organ swap.",
       "flippedLogic": "The patient is waiting for the haircut."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The patient is waiting for the operation to replace a body part.",
+        "correct": "The patient is waiting for the organ swap.",
         "flippedLogic": "The patient is waiting for the haircut."
       },
       {
-        "correct": "She recovered after the operation to replace a body part.",
+        "correct": "She recovered after the organ swap.",
         "flippedLogic": "She recovered after the checkup."
       },
       {
-        "correct": "The surgeon performed the operation to replace a body part.",
+        "correct": "The surgeon performed the organ swap.",
         "flippedLogic": "The surgeon performed the haircut."
       }
     ],
@@ -4377,27 +4377,27 @@
       "Fire destroyed the vegetation."
     ],
     "plainMeaning": "all the plants that grow in a place",
-    "everyday": "plant life",
+    "everyday": "greenery",
     "everydays": [
-      "plant life",
-      "plant life",
-      "plant life"
+      "greenery",
+      "greenery",
+      "greenery"
     ],
     "trueMeaningPair": {
-      "correct": "The jungle has thick plant life.",
+      "correct": "The jungle has thick greenery.",
       "flippedLogic": "The jungle has thick traffic."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The jungle has thick plant life.",
+        "correct": "The jungle has thick greenery.",
         "flippedLogic": "The jungle has thick traffic."
       },
       {
-        "correct": "The desert has little plant life.",
+        "correct": "The desert has little greenery.",
         "flippedLogic": "The desert has little furniture."
       },
       {
-        "correct": "Fire destroyed the plant life.",
+        "correct": "Fire destroyed the greenery.",
         "flippedLogic": "Fire destroyed the furniture."
       }
     ],

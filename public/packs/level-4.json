@@ -12212,27 +12212,27 @@
       "She is caring for the infant."
     ],
     "plainMeaning": "a very young baby",
-    "everyday": "very young baby",
+    "everyday": "baby",
     "everydays": [
-      "very young baby",
-      "very young baby",
-      "very young baby"
+      "baby",
+      "baby",
+      "baby"
     ],
     "trueMeaningPair": {
-      "correct": "The very young baby slept all night.",
+      "correct": "The baby slept all night.",
       "flippedLogic": "The teenager slept all night."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The very young baby slept all night.",
+        "correct": "The baby slept all night.",
         "flippedLogic": "The teenager slept all night."
       },
       {
-        "correct": "The mother held the very young baby.",
+        "correct": "The mother held the baby.",
         "flippedLogic": "The mother held the grandfather."
       },
       {
-        "correct": "She is caring for the very young baby.",
+        "correct": "She is caring for the baby.",
         "flippedLogic": "She is caring for the teenager."
       }
     ],
@@ -12465,27 +12465,27 @@
       "The teacher drew the angle on the board."
     ],
     "plainMeaning": "the space between two lines that meet, measured in degrees",
-    "everyday": "space between two lines that meet",
+    "everyday": "corner",
     "everydays": [
-      "space between two lines that meet",
-      "space between two lines that meet",
-      "space between two lines that meet"
+      "corner",
+      "corner",
+      "corner"
     ],
     "trueMeaningPair": {
-      "correct": "Measure the space between two lines that meet with a protractor.",
+      "correct": "Measure the corner with a protractor.",
       "flippedLogic": "Measure the color with a protractor."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Measure the space between two lines that meet with a protractor.",
+        "correct": "Measure the corner with a protractor.",
         "flippedLogic": "Measure the color with a protractor."
       },
       {
-        "correct": "The space between two lines that meet is ninety degrees.",
+        "correct": "The corner is ninety degrees.",
         "flippedLogic": "The length is ninety degrees."
       },
       {
-        "correct": "The teacher drew the space between two lines that meet on the board.",
+        "correct": "The teacher drew the corner on the board.",
         "flippedLogic": "The teacher drew the color on the board."
       }
     ],
@@ -12582,27 +12582,27 @@
       "The doctor said it was a virus."
     ],
     "plainMeaning": "a tiny germ that can make people or animals sick",
-    "everyday": "tiny germ that makes people sick",
+    "everyday": "germ",
     "everydays": [
-      "tiny germ that makes people sick",
-      "tiny germ that makes people sick",
-      "tiny germ that makes people sick"
+      "germ",
+      "germ",
+      "germ"
     ],
     "trueMeaningPair": {
-      "correct": "The tiny germ that makes people sick spread quickly.",
+      "correct": "The germ spread quickly.",
       "flippedLogic": "The medicine spread quickly."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The tiny germ that makes people sick spread quickly.",
+        "correct": "The germ spread quickly.",
         "flippedLogic": "The medicine spread quickly."
       },
       {
-        "correct": "A tiny germ that makes people sick caused the fever.",
+        "correct": "A germ caused the fever.",
         "flippedLogic": "A bandage caused the fever."
       },
       {
-        "correct": "The doctor said it was a tiny germ that makes people sick.",
+        "correct": "The doctor said it was a germ.",
         "flippedLogic": "The doctor said it was a bandage."
       }
     ],
@@ -12828,27 +12828,27 @@
       "The surgery took three hours."
     ],
     "plainMeaning": "medical treatment in which a doctor cuts the body to fix a problem",
-    "everyday": "operation by a doctor",
+    "everyday": "operation",
     "everydays": [
-      "operation by a doctor",
-      "operation by a doctor",
-      "operation by a doctor"
+      "an operation",
+      "an operation",
+      "operation"
     ],
     "trueMeaningPair": {
-      "correct": "He needs operation by a doctor on his knee.",
+      "correct": "He needs an operation on his knee.",
       "flippedLogic": "He needs vacation on his knee."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He needs operation by a doctor on his knee.",
+        "correct": "He needs an operation on his knee.",
         "flippedLogic": "He needs vacation on his knee."
       },
       {
-        "correct": "She recovered after operation by a doctor.",
+        "correct": "She recovered after an operation.",
         "flippedLogic": "She recovered after vacation."
       },
       {
-        "correct": "The operation by a doctor took three hours.",
+        "correct": "The operation took three hours.",
         "flippedLogic": "The exam took three hours."
       }
     ],
@@ -13554,27 +13554,27 @@
       "The forecast was wrong."
     ],
     "plainMeaning": "a statement about what the weather will be like",
-    "everyday": "prediction of future weather",
+    "everyday": "prediction",
     "everydays": [
-      "prediction of future weather",
-      "prediction of future weather",
-      "prediction of future weather"
+      "prediction",
+      "prediction",
+      "prediction"
     ],
     "trueMeaningPair": {
-      "correct": "The prediction of future weather says it will rain.",
+      "correct": "The prediction says it will rain.",
       "flippedLogic": "The diary says it will rain."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The prediction of future weather says it will rain.",
+        "correct": "The prediction says it will rain.",
         "flippedLogic": "The diary says it will rain."
       },
       {
-        "correct": "Check the prediction of future weather before the hike.",
+        "correct": "Check the prediction before the hike.",
         "flippedLogic": "Check the postcard before the hike."
       },
       {
-        "correct": "The prediction of future weather was wrong.",
+        "correct": "The prediction was wrong.",
         "flippedLogic": "The diary was wrong."
       }
     ],
@@ -15062,27 +15062,27 @@
       "The motor started with a loud noise."
     ],
     "plainMeaning": "a machine that uses power to make things move",
-    "everyday": "machine that makes things move",
+    "everyday": "engine",
     "everydays": [
-      "machine that makes things move",
-      "machine that makes things move",
-      "machine that makes things move"
+      "engine",
+      "engine",
+      "engine"
     ],
     "trueMeaningPair": {
-      "correct": "The boat has a small machine that makes things move.",
+      "correct": "The boat has a small engine.",
       "flippedLogic": "The boat has a small seat."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The boat has a small machine that makes things move.",
+        "correct": "The boat has a small engine.",
         "flippedLogic": "The boat has a small seat."
       },
       {
-        "correct": "He fixed the machine that makes things move.",
+        "correct": "He fixed the engine.",
         "flippedLogic": "He fixed the window."
       },
       {
-        "correct": "The machine that makes things move started with a loud noise.",
+        "correct": "The engine started with a loud noise.",
         "flippedLogic": "The seat started with a loud noise."
       }
     ],
@@ -17277,27 +17277,27 @@
       "My father loves golf."
     ],
     "plainMeaning": "a game in which people hit a small ball into holes with a club",
-    "everyday": "game played with clubs and a small ball",
+    "everyday": "fairway sport",
     "everydays": [
-      "game played with clubs and a small ball",
-      "game played with clubs and a small ball",
-      "game played with clubs and a small ball"
+      "fairway sport",
+      "fairway sport",
+      "fairway sport"
     ],
     "trueMeaningPair": {
-      "correct": "He plays game played with clubs and a small ball every Sunday.",
+      "correct": "He plays fairway sport every Sunday.",
       "flippedLogic": "He plays chess every Sunday."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He plays game played with clubs and a small ball every Sunday.",
+        "correct": "He plays fairway sport every Sunday.",
         "flippedLogic": "He plays chess every Sunday."
       },
       {
-        "correct": "We watched game played with clubs and a small ball on TV.",
+        "correct": "We watched fairway sport on TV.",
         "flippedLogic": "We watched soccer on TV."
       },
       {
-        "correct": "My father loves game played with clubs and a small ball.",
+        "correct": "My father loves fairway sport.",
         "flippedLogic": "My father loves chess."
       }
     ],
@@ -18998,27 +18998,27 @@
       "A guard stood at the door of the chamber."
     ],
     "plainMeaning": "a large room used for meetings or another special purpose",
-    "everyday": "large room used for a special purpose",
+    "everyday": "hall",
     "everydays": [
-      "large room used for a special purpose",
-      "large room used for a special purpose",
-      "large room used for a special purpose"
+      "hall",
+      "hall",
+      "hall"
     ],
     "trueMeaningPair": {
-      "correct": "The senators met in the large room used for a special purpose.",
+      "correct": "The senators met in the hall.",
       "flippedLogic": "The senators met in the garden."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The senators met in the large room used for a special purpose.",
+        "correct": "The senators met in the hall.",
         "flippedLogic": "The senators met in the garden."
       },
       {
-        "correct": "The large room used for a special purpose was silent.",
+        "correct": "The hall was silent.",
         "flippedLogic": "The tent was silent."
       },
       {
-        "correct": "A guard stood at the door of the large room used for a special purpose.",
+        "correct": "A guard stood at the door of the hall.",
         "flippedLogic": "A guard stood at the door of the garden."
       }
     ],
@@ -19076,27 +19076,27 @@
       "The class studied poetry."
     ],
     "plainMeaning": "writing in short lines that often have rhythm and rhyme",
-    "everyday": "writing in lines with rhythm",
+    "everyday": "verse",
     "everydays": [
-      "writing in lines with rhythm",
-      "writing in lines with rhythm",
-      "writing in lines with rhythm"
+      "verse",
+      "verse",
+      "verse"
     ],
     "trueMeaningPair": {
-      "correct": "She reads writing in lines with rhythm every night.",
+      "correct": "She reads verse every night.",
       "flippedLogic": "She reads news every night."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She reads writing in lines with rhythm every night.",
+        "correct": "She reads verse every night.",
         "flippedLogic": "She reads news every night."
       },
       {
-        "correct": "He writes writing in lines with rhythm.",
+        "correct": "He writes verse.",
         "flippedLogic": "He writes math."
       },
       {
-        "correct": "The class studied writing in lines with rhythm.",
+        "correct": "The class studied verse.",
         "flippedLogic": "The class studied math."
       }
     ],
@@ -19154,27 +19154,27 @@
       "She gave old clothing to charity."
     ],
     "plainMeaning": "the things that people wear, such as shirts and pants",
-    "everyday": "things people wear",
+    "everyday": "garments",
     "everydays": [
-      "things people wear",
-      "things people wear",
-      "things people wear"
+      "garments",
+      "garments",
+      "garments"
     ],
     "trueMeaningPair": {
-      "correct": "He packed things people wear for the trip.",
+      "correct": "He packed garments for the trip.",
       "flippedLogic": "He packed furniture for the trip."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He packed things people wear for the trip.",
+        "correct": "He packed garments for the trip.",
         "flippedLogic": "He packed furniture for the trip."
       },
       {
-        "correct": "The shop sells things people wear.",
+        "correct": "The shop sells garments.",
         "flippedLogic": "The shop sells furniture."
       },
       {
-        "correct": "She gave old things people wear to charity.",
+        "correct": "She gave old garments to charity.",
         "flippedLogic": "She gave old luggage to charity."
       }
     ],
@@ -20400,27 +20400,27 @@
       "All living things contain carbon."
     ],
     "plainMeaning": "a black substance found in coal, diamonds and all living things",
-    "everyday": "black substance found in coal",
+    "everyday": "soot",
     "everydays": [
-      "black substance found in coal",
-      "black substance found in coal",
-      "black substance found in coal"
+      "soot",
+      "soot",
+      "soot"
     ],
     "trueMeaningPair": {
-      "correct": "Diamonds are made of black substance found in coal.",
+      "correct": "Diamonds are made of soot.",
       "flippedLogic": "Diamonds are made of glass."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Diamonds are made of black substance found in coal.",
+        "correct": "Diamonds are made of soot.",
         "flippedLogic": "Diamonds are made of glass."
       },
       {
-        "correct": "Coal is mostly black substance found in coal.",
+        "correct": "Coal is mostly soot.",
         "flippedLogic": "Coal is mostly iron."
       },
       {
-        "correct": "All living things contain black substance found in coal.",
+        "correct": "All living things contain soot.",
         "flippedLogic": "All living things contain glass."
       }
     ],
@@ -20670,27 +20670,27 @@
       "The trick looked like magic."
     ],
     "plainMeaning": "a special power that makes impossible things happen",
-    "everyday": "power to do impossible things",
+    "everyday": "sorcery",
     "everydays": [
-      "power to do impossible things",
-      "power to do impossible things",
-      "power to do impossible things"
+      "sorcery",
+      "sorcery",
+      "sorcery"
     ],
     "trueMeaningPair": {
-      "correct": "The wizard used power to do impossible things.",
+      "correct": "The wizard used sorcery.",
       "flippedLogic": "The wizard used luck."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The wizard used power to do impossible things.",
+        "correct": "The wizard used sorcery.",
         "flippedLogic": "The wizard used luck."
       },
       {
-        "correct": "She believes in power to do impossible things.",
+        "correct": "She believes in sorcery.",
         "flippedLogic": "She believes in music."
       },
       {
-        "correct": "The trick looked like power to do impossible things.",
+        "correct": "The trick looked like sorcery.",
         "flippedLogic": "The trick looked like luck."
       }
     ],
@@ -20709,27 +20709,27 @@
       "The cause of the fire is still a mystery."
     ],
     "plainMeaning": "something strange that nobody can explain",
-    "everyday": "strange thing nobody can explain",
+    "everyday": "enigma",
     "everydays": [
-      "strange thing nobody can explain",
-      "strange thing nobody can explain",
-      "strange thing nobody can explain"
+      "enigma",
+      "enigma",
+      "enigma"
     ],
     "trueMeaningPair": {
-      "correct": "The missing key is a strange thing nobody can explain.",
+      "correct": "The missing key is an enigma.",
       "flippedLogic": "The missing key is a gift."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The missing key is a strange thing nobody can explain.",
+        "correct": "The missing key is an enigma.",
         "flippedLogic": "The missing key is a gift."
       },
       {
-        "correct": "The police solved the strange thing nobody can explain.",
+        "correct": "The police solved the enigma.",
         "flippedLogic": "The police solved the habit."
       },
       {
-        "correct": "The cause of the fire is still a strange thing nobody can explain.",
+        "correct": "The cause of the fire is still an enigma.",
         "flippedLogic": "The cause of the fire is still a gift."
       }
     ],
@@ -20748,27 +20748,27 @@
       "She waxed her ski."
     ],
     "plainMeaning": "one of two long narrow boards that you wear to slide on snow",
-    "everyday": "long narrow board for sliding on snow",
+    "everyday": "snow plank",
     "everydays": [
-      "long narrow board for sliding on snow",
-      "long narrow board for sliding on snow",
-      "long narrow board for sliding on snow"
+      "snow plank",
+      "snow plank",
+      "snow plank"
     ],
     "trueMeaningPair": {
-      "correct": "He broke his long narrow board for sliding on snow on a rock.",
+      "correct": "He broke his snow plank on a rock.",
       "flippedLogic": "He broke his hat on a rock."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He broke his long narrow board for sliding on snow on a rock.",
+        "correct": "He broke his snow plank on a rock.",
         "flippedLogic": "He broke his hat on a rock."
       },
       {
-        "correct": "The long narrow board for sliding on snow slid down the hill.",
+        "correct": "The snow plank slid down the hill.",
         "flippedLogic": "The glove slid down the hill."
       },
       {
-        "correct": "She waxed her long narrow board for sliding on snow.",
+        "correct": "She waxed her snow plank.",
         "flippedLogic": "She waxed her hat."
       }
     ],
@@ -21294,27 +21294,27 @@
       "I know how he did the trick."
     ],
     "plainMeaning": "a clever act that fools or amuses people",
-    "everyday": "clever act that fools people",
+    "everyday": "ruse",
     "everydays": [
-      "clever act that fools people",
-      "clever act that fools people",
-      "clever act that fools people"
+      "ruse",
+      "ruse",
+      "ruse"
     ],
     "trueMeaningPair": {
-      "correct": "The magician showed us a clever act that fools people.",
+      "correct": "The magician showed us a ruse.",
       "flippedLogic": "The magician showed us a gift."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The magician showed us a clever act that fools people.",
+        "correct": "The magician showed us a ruse.",
         "flippedLogic": "The magician showed us a gift."
       },
       {
-        "correct": "He played a clever act that fools people on his brother.",
+        "correct": "He played a ruse on his brother.",
         "flippedLogic": "He played a rule on his brother."
       },
       {
-        "correct": "I know how he did the clever act that fools people.",
+        "correct": "I know how he did the ruse.",
         "flippedLogic": "I know how he did the gift."
       }
     ],
@@ -25191,27 +25191,27 @@
       "He restarted the server."
     ],
     "plainMeaning": "a powerful computer that stores websites and data for other computers",
-    "everyday": "computer that stores websites and data",
+    "everyday": "host computer",
     "everydays": [
-      "computer that stores websites and data",
-      "computer that stores websites and data",
-      "computer that stores websites and data"
+      "host computer",
+      "host computer",
+      "host computer"
     ],
     "trueMeaningPair": {
-      "correct": "The website is down because the computer that stores websites and data crashed.",
+      "correct": "The website is down because the host computer crashed.",
       "flippedLogic": "The website is down because the keyboard crashed."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The website is down because the computer that stores websites and data crashed.",
+        "correct": "The website is down because the host computer crashed.",
         "flippedLogic": "The website is down because the keyboard crashed."
       },
       {
-        "correct": "The computer that stores websites and data stores all our files.",
+        "correct": "The host computer stores all our files.",
         "flippedLogic": "The printer stores all our files."
       },
       {
-        "correct": "He restarted the computer that stores websites and data.",
+        "correct": "He restarted the host computer.",
         "flippedLogic": "He restarted the keyboard."
       }
     ],

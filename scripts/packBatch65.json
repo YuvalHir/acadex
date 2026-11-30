@@ -7,11 +7,11 @@
    "The rope is made of strong fiber."
   ],
   "plainMeaning": "a thin thread-like material in cloth, plants and food",
-  "everyday": "thin thread-like material",
+  "everyday": "filament",
   "everydays": [
-   "thin thread-like material",
-   "thin thread-like material",
-   "thin thread-like material"
+   "filament",
+   "filament",
+   "filament"
   ],
   "hebrew": "סיב",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "Cotton is a natural thin thread-like material.",
+    "Cotton is a natural filament.",
     "Cotton is a natural stone."
    ],
    [
-    "Vegetables are full of thin thread-like material.",
+    "Vegetables are full of filament.",
     "Vegetables are full of glass."
    ],
    [
-    "The rope is made of strong thin thread-like material.",
+    "The rope is made of strong filament.",
     "The rope is made of strong stone."
    ]
   ]
@@ -41,11 +41,11 @@
    "Write the answer as a fraction."
   ],
   "plainMeaning": "a number that shows a part of a whole, such as one half",
-  "everyday": "number that is a part of a whole",
+  "everyday": "part",
   "everydays": [
-   "number that is a part of a whole",
-   "number that is a part of a whole",
-   "number that is a part of a whole"
+   "part",
+   "part",
+   "part"
   ],
   "hebrew": "שבר",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "One half is a number that is a part of a whole.",
+    "One half is a part.",
     "One half is a circle."
    ],
    [
-    "The teacher wrote a number that is a part of a whole on the board.",
+    "The teacher wrote a part on the board.",
     "The teacher wrote a symbol on the board."
    ],
    [
-    "Write the answer as a number that is a part of a whole.",
+    "Write the answer as a part.",
     "Write the answer as a circle."
    ]
   ]
@@ -75,11 +75,11 @@
    "The fracture will heal in six weeks."
   ],
   "plainMeaning": "a break or crack in a bone",
-  "everyday": "break in a bone",
+  "everyday": "break",
   "everydays": [
-   "break in a bone",
-   "break in a bone",
-   "break in a bone"
+   "break",
+   "break",
+   "break"
   ],
   "hebrew": "שבר",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "The X-ray showed a break in a bone in his arm.",
+    "The X-ray showed a break in his arm.",
     "The X-ray showed a cut in his arm."
    ],
    [
-    "She has a break in a bone in her leg.",
+    "She has a break in her leg.",
     "She has a rash in her leg."
    ],
    [
-    "The break in a bone will heal in six weeks.",
+    "The break will heal in six weeks.",
     "The rash will heal in six weeks."
    ]
   ]
@@ -109,11 +109,11 @@
    "Long flights cause fatigue."
   ],
   "plainMeaning": "a feeling of being extremely tired",
-  "everyday": "extreme tiredness",
+  "everyday": "exhaustion",
   "everydays": [
-   "extreme tiredness",
-   "extreme tiredness",
-   "extreme tiredness"
+   "exhaustion",
+   "exhaustion",
+   "exhaustion"
   ],
   "hebrew": "עייפות",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The driver was weak from extreme tiredness.",
+    "The driver was weak from exhaustion.",
     "The driver was weak from anger."
    ],
    [
-    "The doctor said the extreme tiredness would pass.",
+    "The doctor said the exhaustion would pass.",
     "The doctor said the fever would pass."
    ],
    [
-    "Long flights cause extreme tiredness.",
+    "Long flights cause exhaustion.",
     "Long flights cause anger."
    ]
   ]
@@ -143,11 +143,11 @@
    "My instinct told me to leave."
   ],
   "plainMeaning": "a natural feeling that tells you what to do without thinking",
-  "everyday": "natural feeling about what to do",
+  "everyday": "gut feeling",
   "everydays": [
-   "natural feeling about what to do",
-   "natural feeling about what to do",
-   "natural feeling about what to do"
+   "gut feeling",
+   "gut feeling",
+   "gut feeling"
   ],
   "hebrew": "אינסטינקט",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "Trust your natural feeling about what to do.",
+    "Trust your gut feeling.",
     "Trust your rule."
    ],
    [
-    "She followed her natural feeling about what to do.",
+    "She followed her gut feeling.",
     "She followed her lesson."
    ],
    [
-    "My natural feeling about what to do told me to leave.",
+    "My gut feeling told me to leave.",
     "My rule told me to leave."
    ]
   ]
@@ -177,11 +177,11 @@
    "The surgeon performed the transplant."
   ],
   "plainMeaning": "an operation in which a body part is replaced with a healthy one",
-  "everyday": "operation to replace a body part",
+  "everyday": "organ swap",
   "everydays": [
-   "operation to replace a body part",
-   "operation to replace a body part",
-   "operation to replace a body part"
+   "organ swap",
+   "organ swap",
+   "organ swap"
   ],
   "hebrew": "השתלה",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "The patient is waiting for the operation to replace a body part.",
+    "The patient is waiting for the organ swap.",
     "The patient is waiting for the haircut."
    ],
    [
-    "She recovered after the operation to replace a body part.",
+    "She recovered after the organ swap.",
     "She recovered after the checkup."
    ],
    [
-    "The surgeon performed the operation to replace a body part.",
+    "The surgeon performed the organ swap.",
     "The surgeon performed the haircut."
    ]
   ]
@@ -211,11 +211,11 @@
    "One punch knocked him down."
   ],
   "plainMeaning": "a hard hit with a closed hand",
-  "everyday": "hard hit with the fist",
+  "everyday": "blow",
   "everydays": [
-   "hard hit with the fist",
-   "hard hit with the fist",
-   "hard hit with the fist"
+   "blow",
+   "blow",
+   "blow"
   ],
   "hebrew": "אגרוף",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "He threw a hard hit with the fist.",
+    "He threw a blow.",
     "He threw a kiss."
    ],
    [
-    "The boxer took a hard hit with the fist to the face.",
+    "The boxer took a blow to the face.",
     "The boxer took a hug to the face."
    ],
    [
-    "One hard hit with the fist knocked him down.",
+    "One blow knocked him down.",
     "One kiss knocked him down."
    ]
   ]
@@ -245,11 +245,11 @@
    "The reactor was built near the sea."
   ],
   "plainMeaning": "a large machine that makes nuclear energy",
-  "everyday": "machine that makes nuclear energy",
+  "everyday": "power unit",
   "everydays": [
-   "machine that makes nuclear energy",
-   "machine that makes nuclear energy",
-   "machine that makes nuclear energy"
+   "power unit",
+   "power unit",
+   "power unit"
   ],
   "hebrew": "כור",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "The machine that makes nuclear energy produces electricity.",
+    "The power unit produces electricity.",
     "The bicycle produces electricity."
    ],
    [
-    "Workers shut down the machine that makes nuclear energy.",
+    "Workers shut down the power unit.",
     "Workers shut down the oven."
    ],
    [
-    "The machine that makes nuclear energy was built near the sea.",
+    "The power unit was built near the sea.",
     "The bicycle was built near the sea."
    ]
   ]
@@ -279,11 +279,11 @@
    "She waxed her ski."
   ],
   "plainMeaning": "one of two long narrow boards that you wear to slide on snow",
-  "everyday": "long narrow board for sliding on snow",
+  "everyday": "snow plank",
   "everydays": [
-   "long narrow board for sliding on snow",
-   "long narrow board for sliding on snow",
-   "long narrow board for sliding on snow"
+   "snow plank",
+   "snow plank",
+   "snow plank"
   ],
   "hebrew": "סקי",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "He broke his long narrow board for sliding on snow on a rock.",
+    "He broke his snow plank on a rock.",
     "He broke his hat on a rock."
    ],
    [
-    "The long narrow board for sliding on snow slid down the hill.",
+    "The snow plank slid down the hill.",
     "The glove slid down the hill."
    ],
    [
-    "She waxed her long narrow board for sliding on snow.",
+    "She waxed her snow plank.",
     "She waxed her hat."
    ]
   ]
@@ -313,11 +313,11 @@
    "The class studied poetry."
   ],
   "plainMeaning": "writing in short lines that often have rhythm and rhyme",
-  "everyday": "writing in lines with rhythm",
+  "everyday": "verse",
   "everydays": [
-   "writing in lines with rhythm",
-   "writing in lines with rhythm",
-   "writing in lines with rhythm"
+   "verse",
+   "verse",
+   "verse"
   ],
   "hebrew": "שירה",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "She reads writing in lines with rhythm every night.",
+    "She reads verse every night.",
     "She reads news every night."
    ],
    [
-    "He writes writing in lines with rhythm.",
+    "He writes verse.",
     "He writes math."
    ],
    [
-    "The class studied writing in lines with rhythm.",
+    "The class studied verse.",
     "The class studied math."
    ]
   ]

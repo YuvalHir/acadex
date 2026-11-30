@@ -198,27 +198,27 @@
       "The composer sat at the piano."
     ],
     "plainMeaning": "a person who writes music",
-    "everyday": "person who writes music",
+    "everyday": "songwriter",
     "everydays": [
-      "person who writes music",
-      "person who writes music",
-      "person who writes music"
+      "songwriter",
+      "songwriter",
+      "songwriter"
     ],
     "trueMeaningPair": {
-      "correct": "Mozart was a famous person who writes music.",
+      "correct": "Mozart was a famous songwriter.",
       "flippedLogic": "Mozart was a famous painter."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Mozart was a famous person who writes music.",
+        "correct": "Mozart was a famous songwriter.",
         "flippedLogic": "Mozart was a famous painter."
       },
       {
-        "correct": "The person who writes music wrote the song in one day.",
+        "correct": "The songwriter wrote the song in one day.",
         "flippedLogic": "The poet wrote the song in one day."
       },
       {
-        "correct": "The person who writes music sat at the piano.",
+        "correct": "The songwriter sat at the piano.",
         "flippedLogic": "The painter sat at the piano."
       }
     ],
@@ -2537,27 +2537,27 @@
       "Many birds live in the delta."
     ],
     "plainMeaning": "the flat land where a river splits and flows into the sea",
-    "everyday": "flat land where a river meets the sea",
+    "everyday": "river mouth",
     "everydays": [
-      "flat land where a river meets the sea",
-      "flat land where a river meets the sea",
-      "flat land where a river meets the sea"
+      "river mouth",
+      "river mouth",
+      "river mouth"
     ],
     "trueMeaningPair": {
-      "correct": "The river formed a flat land where a river meets the sea.",
+      "correct": "The river formed a river mouth.",
       "flippedLogic": "The river formed a mountain."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The river formed a flat land where a river meets the sea.",
+        "correct": "The river formed a river mouth.",
         "flippedLogic": "The river formed a mountain."
       },
       {
-        "correct": "Sand and mud build up in the flat land where a river meets the sea.",
+        "correct": "Sand and mud build up in the river mouth.",
         "flippedLogic": "Sand and mud build up in the cave."
       },
       {
-        "correct": "Many birds live in the flat land where a river meets the sea.",
+        "correct": "Many birds live in the river mouth.",
         "flippedLogic": "Many birds live in the cave."
       }
     ],

@@ -1739,27 +1739,27 @@
       "The antibiotic cured the infection."
     ],
     "plainMeaning": "a medicine that kills the germs that cause infections",
-    "everyday": "medicine that kills germs",
+    "everyday": "germ killer",
     "everydays": [
-      "medicine that kills germs",
-      "medicine that kills germs",
-      "medicine that kills germs"
+      "germ killer",
+      "germ killer",
+      "germ killer"
     ],
     "trueMeaningPair": {
-      "correct": "The doctor prescribed the medicine that kills germs.",
+      "correct": "The doctor prescribed the germ killer.",
       "flippedLogic": "The doctor prescribed the bandage."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The doctor prescribed the medicine that kills germs.",
+        "correct": "The doctor prescribed the germ killer.",
         "flippedLogic": "The doctor prescribed the bandage."
       },
       {
-        "correct": "Take the medicine that kills germs twice a day.",
+        "correct": "Take the germ killer twice a day.",
         "flippedLogic": "Take the cream twice a day."
       },
       {
-        "correct": "The medicine that kills germs cured the infection.",
+        "correct": "The germ killer cured the infection.",
         "flippedLogic": "The bandage cured the infection."
       }
     ],

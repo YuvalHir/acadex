@@ -813,27 +813,27 @@
       "Long flights cause fatigue."
     ],
     "plainMeaning": "a feeling of being extremely tired",
-    "everyday": "extreme tiredness",
+    "everyday": "exhaustion",
     "everydays": [
-      "extreme tiredness",
-      "extreme tiredness",
-      "extreme tiredness"
+      "exhaustion",
+      "exhaustion",
+      "exhaustion"
     ],
     "trueMeaningPair": {
-      "correct": "The driver was weak from extreme tiredness.",
+      "correct": "The driver was weak from exhaustion.",
       "flippedLogic": "The driver was weak from anger."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The driver was weak from extreme tiredness.",
+        "correct": "The driver was weak from exhaustion.",
         "flippedLogic": "The driver was weak from anger."
       },
       {
-        "correct": "The doctor said the extreme tiredness would pass.",
+        "correct": "The doctor said the exhaustion would pass.",
         "flippedLogic": "The doctor said the fever would pass."
       },
       {
-        "correct": "Long flights cause extreme tiredness.",
+        "correct": "Long flights cause exhaustion.",
         "flippedLogic": "Long flights cause anger."
       }
     ],
@@ -981,27 +981,27 @@
       "The rope is made of strong fiber."
     ],
     "plainMeaning": "a thin thread-like material in cloth, plants and food",
-    "everyday": "thin thread-like material",
+    "everyday": "filament",
     "everydays": [
-      "thin thread-like material",
-      "thin thread-like material",
-      "thin thread-like material"
+      "filament",
+      "filament",
+      "filament"
     ],
     "trueMeaningPair": {
-      "correct": "Cotton is a natural thin thread-like material.",
+      "correct": "Cotton is a natural filament.",
       "flippedLogic": "Cotton is a natural stone."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Cotton is a natural thin thread-like material.",
+        "correct": "Cotton is a natural filament.",
         "flippedLogic": "Cotton is a natural stone."
       },
       {
-        "correct": "Vegetables are full of thin thread-like material.",
+        "correct": "Vegetables are full of filament.",
         "flippedLogic": "Vegetables are full of glass."
       },
       {
-        "correct": "The rope is made of strong thin thread-like material.",
+        "correct": "The rope is made of strong filament.",
         "flippedLogic": "The rope is made of strong stone."
       }
     ],
@@ -1234,27 +1234,27 @@
       "He added a footnote."
     ],
     "plainMeaning": "a short note at the bottom of a page that gives more information",
-    "everyday": "note at the bottom of a page",
+    "everyday": "page note",
     "everydays": [
-      "note at the bottom of a page",
-      "note at the bottom of a page",
-      "note at the bottom of a page"
+      "page note",
+      "page note",
+      "page note"
     ],
     "trueMeaningPair": {
-      "correct": "Read the note at the bottom of a page on page ten.",
+      "correct": "Read the page note on page ten.",
       "flippedLogic": "Read the headline on page ten."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Read the note at the bottom of a page on page ten.",
+        "correct": "Read the page note on page ten.",
         "flippedLogic": "Read the headline on page ten."
       },
       {
-        "correct": "The note at the bottom of a page explains the word.",
+        "correct": "The page note explains the word.",
         "flippedLogic": "The title explains the word."
       },
       {
-        "correct": "He added a note at the bottom of a page.",
+        "correct": "He added a page note.",
         "flippedLogic": "He added a title."
       }
     ],
@@ -1351,27 +1351,27 @@
       "The forum was open to everyone."
     ],
     "plainMeaning": "a place, often online, where people discuss a subject",
-    "everyday": "place for public discussion",
+    "everyday": "debate venue",
     "everydays": [
-      "place for public discussion",
-      "place for public discussion",
-      "place for public discussion"
+      "debate venue",
+      "debate venue",
+      "debate venue"
     ],
     "trueMeaningPair": {
-      "correct": "He posted a question on the place for public discussion.",
+      "correct": "He posted a question on the debate venue.",
       "flippedLogic": "He posted a question on the bakery."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He posted a question on the place for public discussion.",
+        "correct": "He posted a question on the debate venue.",
         "flippedLogic": "He posted a question on the bakery."
       },
       {
-        "correct": "She joined an online place for public discussion.",
+        "correct": "She joined an online debate venue.",
         "flippedLogic": "She joined an online garage."
       },
       {
-        "correct": "The place for public discussion was open to everyone.",
+        "correct": "The debate venue was open to everyone.",
         "flippedLogic": "The garage was open to everyone."
       }
     ],
@@ -1441,27 +1441,27 @@
       "Write the answer as a fraction."
     ],
     "plainMeaning": "a number that shows a part of a whole, such as one half",
-    "everyday": "number that is a part of a whole",
+    "everyday": "part",
     "everydays": [
-      "number that is a part of a whole",
-      "number that is a part of a whole",
-      "number that is a part of a whole"
+      "part",
+      "part",
+      "part"
     ],
     "trueMeaningPair": {
-      "correct": "One half is a number that is a part of a whole.",
+      "correct": "One half is a part.",
       "flippedLogic": "One half is a circle."
     },
     "trueMeaningPairs": [
       {
-        "correct": "One half is a number that is a part of a whole.",
+        "correct": "One half is a part.",
         "flippedLogic": "One half is a circle."
       },
       {
-        "correct": "The teacher wrote a number that is a part of a whole on the board.",
+        "correct": "The teacher wrote a part on the board.",
         "flippedLogic": "The teacher wrote a symbol on the board."
       },
       {
-        "correct": "Write the answer as a number that is a part of a whole.",
+        "correct": "Write the answer as a part.",
         "flippedLogic": "Write the answer as a circle."
       }
     ],
@@ -1480,27 +1480,27 @@
       "The fracture will heal in six weeks."
     ],
     "plainMeaning": "a break or crack in a bone",
-    "everyday": "break in a bone",
+    "everyday": "break",
     "everydays": [
-      "break in a bone",
-      "break in a bone",
-      "break in a bone"
+      "break",
+      "break",
+      "break"
     ],
     "trueMeaningPair": {
-      "correct": "The X-ray showed a break in a bone in his arm.",
+      "correct": "The X-ray showed a break in his arm.",
       "flippedLogic": "The X-ray showed a cut in his arm."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The X-ray showed a break in a bone in his arm.",
+        "correct": "The X-ray showed a break in his arm.",
         "flippedLogic": "The X-ray showed a cut in his arm."
       },
       {
-        "correct": "She has a break in a bone in her leg.",
+        "correct": "She has a break in her leg.",
         "flippedLogic": "She has a rash in her leg."
       },
       {
-        "correct": "The break in a bone will heal in six weeks.",
+        "correct": "The break will heal in six weeks.",
         "flippedLogic": "The rash will heal in six weeks."
       }
     ],
@@ -1558,27 +1558,27 @@
       "The brakes use friction to stop the car."
     ],
     "plainMeaning": "a force that slows down things that rub against each other",
-    "everyday": "force that slows things that rub together",
+    "everyday": "drag",
     "everydays": [
-      "force that slows things that rub together",
-      "force that slows things that rub together",
-      "force that slows things that rub together"
+      "drag",
+      "drag",
+      "drag"
     ],
     "trueMeaningPair": {
-      "correct": "Ice has little force that slows things that rub together.",
+      "correct": "Ice has little drag.",
       "flippedLogic": "Ice has little light."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Ice has little force that slows things that rub together.",
+        "correct": "Ice has little drag.",
         "flippedLogic": "Ice has little light."
       },
       {
-        "correct": "Rubbing your hands creates force that slows things that rub together.",
+        "correct": "Rubbing your hands creates drag.",
         "flippedLogic": "Rubbing your hands creates sound."
       },
       {
-        "correct": "The brakes use force that slows things that rub together to stop the car.",
+        "correct": "The brakes use drag to stop the car.",
         "flippedLogic": "The brakes use light to stop the car."
       }
     ],
@@ -1748,27 +1748,27 @@
       "The gauge was broken."
     ],
     "plainMeaning": "a tool that measures an amount, such as fuel or pressure",
-    "everyday": "tool that measures an amount",
+    "everyday": "meter",
     "everydays": [
-      "tool that measures an amount",
-      "tool that measures an amount",
-      "tool that measures an amount"
+      "meter",
+      "meter",
+      "meter"
     ],
     "trueMeaningPair": {
-      "correct": "Check the tool that measures an amount before you drive.",
+      "correct": "Check the meter before you drive.",
       "flippedLogic": "Check the lock before you drive."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Check the tool that measures an amount before you drive.",
+        "correct": "Check the meter before you drive.",
         "flippedLogic": "Check the lock before you drive."
       },
       {
-        "correct": "The tool that measures an amount shows how much gas is left.",
+        "correct": "The meter shows how much gas is left.",
         "flippedLogic": "The spring shows how much gas is left."
       },
       {
-        "correct": "The tool that measures an amount was broken.",
+        "correct": "The meter was broken.",
         "flippedLogic": "The lock was broken."
       }
     ],
@@ -2220,27 +2220,27 @@
       "Astronauts float because there is no gravity."
     ],
     "plainMeaning": "the force that pulls things down toward the Earth",
-    "everyday": "force that pulls things toward the Earth",
+    "everyday": "weight force",
     "everydays": [
-      "force that pulls things toward the Earth",
-      "force that pulls things toward the Earth",
-      "force that pulls things toward the Earth"
+      "weight force",
+      "weight force",
+      "weight force"
     ],
     "trueMeaningPair": {
-      "correct": "The apple fell because of force that pulls things toward the Earth.",
+      "correct": "The apple fell because of weight force.",
       "flippedLogic": "The apple fell because of wind."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The apple fell because of force that pulls things toward the Earth.",
+        "correct": "The apple fell because of weight force.",
         "flippedLogic": "The apple fell because of wind."
       },
       {
-        "correct": "There is less force that pulls things toward the Earth on the moon.",
+        "correct": "There is less weight force on the moon.",
         "flippedLogic": "There is less heat on the moon."
       },
       {
-        "correct": "Astronauts float because there is no force that pulls things toward the Earth.",
+        "correct": "Astronauts float because there is no weight force.",
         "flippedLogic": "Astronauts float because there is no heat."
       }
     ],
@@ -2571,27 +2571,27 @@
       "The scientists drew a helix."
     ],
     "plainMeaning": "a shape that winds around like a spiral or a spring",
-    "everyday": "spiral shape",
+    "everyday": "coil",
     "everydays": [
-      "spiral shape",
-      "spiral shape",
-      "spiral shape"
+      "coil",
+      "coil",
+      "coil"
     ],
     "trueMeaningPair": {
-      "correct": "DNA has the shape of a spiral shape.",
+      "correct": "DNA has the shape of a coil.",
       "flippedLogic": "DNA has the shape of a line."
     },
     "trueMeaningPairs": [
       {
-        "correct": "DNA has the shape of a spiral shape.",
+        "correct": "DNA has the shape of a coil.",
         "flippedLogic": "DNA has the shape of a line."
       },
       {
-        "correct": "The stairs wound up like a spiral shape.",
+        "correct": "The stairs wound up like a coil.",
         "flippedLogic": "The stairs wound up like a circle."
       },
       {
-        "correct": "The scientists drew a spiral shape.",
+        "correct": "The scientists drew a coil.",
         "flippedLogic": "The scientists drew a line."
       }
     ],
@@ -4357,27 +4357,27 @@
       "My instinct told me to leave."
     ],
     "plainMeaning": "a natural feeling that tells you what to do without thinking",
-    "everyday": "natural feeling about what to do",
+    "everyday": "gut feeling",
     "everydays": [
-      "natural feeling about what to do",
-      "natural feeling about what to do",
-      "natural feeling about what to do"
+      "gut feeling",
+      "gut feeling",
+      "gut feeling"
     ],
     "trueMeaningPair": {
-      "correct": "Trust your natural feeling about what to do.",
+      "correct": "Trust your gut feeling.",
       "flippedLogic": "Trust your rule."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Trust your natural feeling about what to do.",
+        "correct": "Trust your gut feeling.",
         "flippedLogic": "Trust your rule."
       },
       {
-        "correct": "She followed her natural feeling about what to do.",
+        "correct": "She followed her gut feeling.",
         "flippedLogic": "She followed her lesson."
       },
       {
-        "correct": "My natural feeling about what to do told me to leave.",
+        "correct": "My gut feeling told me to leave.",
         "flippedLogic": "My rule told me to leave."
       }
     ],
