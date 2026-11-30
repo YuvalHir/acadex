@@ -620,16 +620,43 @@
     "hebrew": "כנף"
   },
   {
-    "lemma": "acquisition",
-    "level": 4,
-    "chillSentence": "The museum announced the exciting acquisition of a rare painting.",
-    "sharpSentence": "Data acquisition systems record high-frequency sensor signals during structural vibration testing.",
-    "l2Rephrase": "The act of getting something new.",
-    "synonymDistractors": [
-      "sudden deletion",
-      "complete loss"
+    "word": "acquisition",
+    "difficulty": 4,
+    "sentences": [
+      "The acquisition of the company took months.",
+      "They announced a new acquisition.",
+      "This acquisition doubled their business."
     ],
-    "l1Hebrew": "רכישה"
+    "plainMeaning": "the act of buying or getting something",
+    "everyday": "purchase",
+    "everydays": [
+      "purchase",
+      "purchase",
+      "purchase"
+    ],
+    "trueMeaningPair": {
+      "correct": "The purchase of the company took months.",
+      "flippedLogic": "The sale of the company took months."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The purchase of the company took months.",
+        "flippedLogic": "The sale of the company took months."
+      },
+      {
+        "correct": "They announced a new purchase.",
+        "flippedLogic": "They announced a new loan."
+      },
+      {
+        "correct": "This purchase doubled their business.",
+        "flippedLogic": "This loan doubled their business."
+      }
+    ],
+    "decoys": [
+      "sale",
+      "loan"
+    ],
+    "hebrew": "רכישה"
   },
   {
     "word": "laughter",
@@ -1935,16 +1962,43 @@
     "hebrew": "מוצק"
   },
   {
-    "lemma": "enterprise",
-    "level": 4,
-    "chillSentence": "Starting a local bakery is an exciting new community enterprise.",
-    "sharpSentence": "Software developers created an enterprise application to manage global corporate logistics.",
-    "l2Rephrase": "a business project or venture",
-    "synonymDistractors": [
-      "small hobby",
-      "lazy vacation"
+    "word": "enterprise",
+    "difficulty": 4,
+    "sentences": [
+      "She started a small enterprise.",
+      "The enterprise employs fifty people.",
+      "They invested in a local enterprise."
     ],
-    "l1Hebrew": "מיזם / עסק"
+    "plainMeaning": "a business or company",
+    "everyday": "business",
+    "everydays": [
+      "business",
+      "business",
+      "business"
+    ],
+    "trueMeaningPair": {
+      "correct": "She started a small business.",
+      "flippedLogic": "She started a small school."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She started a small business.",
+        "flippedLogic": "She started a small school."
+      },
+      {
+        "correct": "The business employs fifty people.",
+        "flippedLogic": "The charity employs fifty people."
+      },
+      {
+        "correct": "They invested in a local business.",
+        "flippedLogic": "They invested in a local school."
+      }
+    ],
+    "decoys": [
+      "charity",
+      "school"
+    ],
+    "hebrew": "מיזם"
   },
   {
     "word": "elderly",
@@ -2350,17 +2404,43 @@
     "hebrew": "בירה"
   },
   {
-    "lemma": "specialist",
-    "level": 4,
-    "current_level": 4,
-    "chillSentence": "My doctor referred me to a specialist for my back pain.",
-    "sharpSentence": "The cybersecurity specialist identified a critical vulnerability in the corporate network firewall.",
-    "l2Rephrase": "An expert in a specific field.",
-    "synonymDistractors": [
-      "general doctor",
-      "common worker"
+    "word": "specialist",
+    "difficulty": 4,
+    "sentences": [
+      "The doctor sent me to a specialist.",
+      "She is a specialist in ancient history.",
+      "Ask a specialist about the problem."
     ],
-    "l1Hebrew": "מומחה"
+    "plainMeaning": "a person who knows a lot about one particular subject",
+    "everyday": "expert",
+    "everydays": [
+      "medical expert",
+      "leading expert",
+      "trained expert"
+    ],
+    "trueMeaningPair": {
+      "correct": "The doctor sent me to a medical expert.",
+      "flippedLogic": "The doctor sent me to a beginner."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The doctor sent me to a medical expert.",
+        "flippedLogic": "The doctor sent me to a beginner."
+      },
+      {
+        "correct": "She is a leading expert in ancient history.",
+        "flippedLogic": "She is a beginner in ancient history."
+      },
+      {
+        "correct": "Ask a trained expert about the problem.",
+        "flippedLogic": "Ask a customer about the problem."
+      }
+    ],
+    "decoys": [
+      "beginner",
+      "customer"
+    ],
+    "hebrew": "מומחה"
   },
   {
     "word": "assure",
@@ -5123,16 +5203,43 @@
     "hebrew": "מטבע"
   },
   {
-    "lemma": "database",
-    "level": 4,
-    "chillSentence": "She saved all her favorite recipes inside a digital database.",
-    "sharpSentence": "The relational database management system efficiently processes millions of complex transactional queries daily.",
-    "l2Rephrase": "organized collection of electronic data",
-    "synonymDistractors": [
-      "computer hardware",
-      "internet router"
+    "word": "database",
+    "difficulty": 4,
+    "sentences": [
+      "The database contains customer names.",
+      "We searched the database for her address.",
+      "They updated the database yesterday."
     ],
-    "l1Hebrew": "מסד נתונים"
+    "plainMeaning": "an organized collection of information stored on a computer",
+    "everyday": "organized collection of information",
+    "everydays": [
+      "organized collection of information",
+      "organized collection of information",
+      "organized collection of information"
+    ],
+    "trueMeaningPair": {
+      "correct": "The organized collection of information contains customer names.",
+      "flippedLogic": "The website contains customer names."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The organized collection of information contains customer names.",
+        "flippedLogic": "The website contains customer names."
+      },
+      {
+        "correct": "We searched the organized collection of information for her address.",
+        "flippedLogic": "We searched the program for her address."
+      },
+      {
+        "correct": "They updated the organized collection of information yesterday.",
+        "flippedLogic": "They updated the website yesterday."
+      }
+    ],
+    "decoys": [
+      "website",
+      "program"
+    ],
+    "hebrew": "מסד נתונים"
   },
   {
     "word": "initially",
@@ -5617,16 +5724,43 @@
     "hebrew": "גבול"
   },
   {
-    "lemma": "ratio",
-    "level": 4,
-    "chillSentence": "The recipe uses a simple ratio of two cups to one.",
-    "sharpSentence": "Scientists calculated the surface-to-volume ratio to determine the cooling rate of the asteroid.",
-    "l2Rephrase": "relationship in size between two amounts",
-    "synonymDistractors": [
-      "total amount",
-      "random guess"
+    "word": "ratio",
+    "difficulty": 4,
+    "sentences": [
+      "The ratio of teachers to students is one to twenty.",
+      "Mix flour and water in a ratio of two to one.",
+      "The ratio remained the same."
     ],
-    "l1Hebrew": "יחס"
+    "plainMeaning": "the relationship between two amounts, showing how much of one there is compared with the other",
+    "everyday": "relative amount",
+    "everydays": [
+      "relative number",
+      "proportion",
+      "relative amount"
+    ],
+    "trueMeaningPair": {
+      "correct": "The relative number of teachers to students is one to twenty.",
+      "flippedLogic": "The sum of teachers to students is one to twenty."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The relative number of teachers to students is one to twenty.",
+        "flippedLogic": "The sum of teachers to students is one to twenty."
+      },
+      {
+        "correct": "Mix flour and water in a proportion of two to one.",
+        "flippedLogic": "Mix flour and water in a sum of two to one."
+      },
+      {
+        "correct": "The relative amount remained the same.",
+        "flippedLogic": "The average remained the same."
+      }
+    ],
+    "decoys": [
+      "sum",
+      "average"
+    ],
+    "hebrew": "יחס"
   },
   {
     "word": "essay",
@@ -5741,16 +5875,43 @@
     "hebrew": "לסגת / למשוך"
   },
   {
-    "lemma": "pollution",
-    "level": 4,
-    "chillSentence": "City pollution makes it hard to see the stars tonight.",
-    "sharpSentence": "Industrial pollution significantly degrades regional water quality and harms local aquatic ecosystems.",
-    "l2Rephrase": "harmful waste in the environment",
-    "synonymDistractors": [
-      "population growth",
-      "political friction"
+    "word": "pollution",
+    "difficulty": 4,
+    "sentences": [
+      "The factory caused serious pollution.",
+      "Air pollution affects our health.",
+      "The river is suffering from pollution."
     ],
-    "l1Hebrew": "זיהום"
+    "plainMeaning": "harmful substances or waste in the air, water or land",
+    "everyday": "harmful waste in the environment",
+    "everydays": [
+      "harm to the environment from waste",
+      "contamination",
+      "harmful waste"
+    ],
+    "trueMeaningPair": {
+      "correct": "The factory caused serious harm to the environment from waste.",
+      "flippedLogic": "The factory caused serious wildlife."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The factory caused serious harm to the environment from waste.",
+        "flippedLogic": "The factory caused serious wildlife."
+      },
+      {
+        "correct": "Air contamination affects our health.",
+        "flippedLogic": "Air sunlight affects our health."
+      },
+      {
+        "correct": "The river is suffering from harmful waste.",
+        "flippedLogic": "The river is suffering from sunlight."
+      }
+    ],
+    "decoys": [
+      "wildlife",
+      "sunlight"
+    ],
+    "hebrew": "זיהום"
   },
   {
     "lemma": "disorder",
@@ -5894,16 +6055,43 @@
     "l1Hebrew": "הדגמה / הפגנה"
   },
   {
-    "lemma": "analyst",
-    "level": 4,
-    "chillSentence": "The financial analyst advised us to invest in green energy.",
-    "sharpSentence": "A senior data analyst evaluates market trends to guide strategic corporate investments.",
-    "l2Rephrase": "person who studies data",
-    "synonymDistractors": [
-      "ancient writer",
-      "medical doctor"
+    "word": "analyst",
+    "difficulty": 4,
+    "sentences": [
+      "The analyst studied the sales figures.",
+      "She works as a financial analyst.",
+      "We asked the analyst to explain the results."
     ],
-    "l1Hebrew": "אנליסט / מנתח"
+    "plainMeaning": "a person whose job is to study information and explain what it means",
+    "everyday": "person who studies information carefully",
+    "everydays": [
+      "person who studies information carefully",
+      "data expert",
+      "person who studies information carefully"
+    ],
+    "trueMeaningPair": {
+      "correct": "The person who studies information carefully studied the sales figures.",
+      "flippedLogic": "The manager studied the sales figures."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The person who studies information carefully studied the sales figures.",
+        "flippedLogic": "The manager studied the sales figures."
+      },
+      {
+        "correct": "She works as a financial data expert.",
+        "flippedLogic": "She works as a financial reporter."
+      },
+      {
+        "correct": "We asked the person who studies information carefully to explain the results.",
+        "flippedLogic": "We asked the reporter to explain the results."
+      }
+    ],
+    "decoys": [
+      "reporter",
+      "manager"
+    ],
+    "hebrew": "אנליסט"
   },
   {
     "word": "platform",
@@ -8095,16 +8283,43 @@
     "hebrew": "לפרש"
   },
   {
-    "lemma": "independence",
-    "level": 4,
-    "chillSentence": "Moving to a new city gave her a sense of independence.",
-    "sharpSentence": "Colonial nations fought for political independence throughout the twentieth century.",
-    "l2Rephrase": "Freedom from control by others.",
-    "synonymDistractors": [
-      "total control",
-      "strict obedience"
+    "word": "independence",
+    "difficulty": 4,
+    "sentences": [
+      "The country gained independence.",
+      "Young people often want more independence.",
+      "She values her independence."
     ],
-    "l1Hebrew": "עצמאות"
+    "plainMeaning": "freedom from being controlled by another person or country",
+    "everyday": "freedom to act without being controlled",
+    "everydays": [
+      "freedom from outside control",
+      "freedom to make their own choices",
+      "freedom to make her own choices"
+    ],
+    "trueMeaningPair": {
+      "correct": "The country gained freedom from outside control.",
+      "flippedLogic": "The country gained wealth."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The country gained freedom from outside control.",
+        "flippedLogic": "The country gained wealth."
+      },
+      {
+        "correct": "Young people often want more freedom to make their own choices.",
+        "flippedLogic": "Young people often want more wealth."
+      },
+      {
+        "correct": "She values her freedom to make her own choices.",
+        "flippedLogic": "She values her power."
+      }
+    ],
+    "decoys": [
+      "power",
+      "wealth"
+    ],
+    "hebrew": "עצמאות"
   },
   {
     "word": "sugar",
@@ -8362,17 +8577,43 @@
     "hebrew": "חלק"
   },
   {
-    "lemma": "intervention",
-    "level": 4,
-    "levelInteger": 4,
-    "chillSentence": "His friends organized an intervention to help him stop smoking.",
-    "sharpSentence": "Early educational intervention significantly improves cognitive development in young children.",
-    "l2Rephrase": "action taken to improve a situation",
-    "synonymDistractors": [
-      "passive neglect",
-      "natural progress"
+    "word": "intervention",
+    "difficulty": 4,
+    "sentences": [
+      "Early intervention saved his life.",
+      "The crisis required government intervention.",
+      "Her intervention stopped the argument."
     ],
-    "l1Hebrew": "התערבות"
+    "plainMeaning": "action taken to influence or improve a situation",
+    "everyday": "action taken to change a situation",
+    "everydays": [
+      "action to help",
+      "action",
+      "action to help"
+    ],
+    "trueMeaningPair": {
+      "correct": "Early action to help saved his life.",
+      "flippedLogic": "Early observation saved his life."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Early action to help saved his life.",
+        "flippedLogic": "Early observation saved his life."
+      },
+      {
+        "correct": "The crisis required government action.",
+        "flippedLogic": "The crisis required government withdrawal."
+      },
+      {
+        "correct": "Her action to help stopped the argument.",
+        "flippedLogic": "Her observation stopped the argument."
+      }
+    ],
+    "decoys": [
+      "observation",
+      "withdrawal"
+    ],
+    "hebrew": "התערבות"
   },
   {
     "word": "impress",
@@ -8611,16 +8852,43 @@
     "hebrew": "רועש"
   },
   {
-    "lemma": "dimension",
-    "level": 4,
-    "chillSentence": "We measured every dimension of the old wooden table.",
-    "sharpSentence": "String theory requires physicists to calculate phenomena across multiple hidden spatial dimensions.",
-    "l2Rephrase": "A measurable extent or aspect",
-    "synonymDistractors": [
-      "flat surface area",
-      "total heavy weight"
+    "word": "dimension",
+    "difficulty": 4,
+    "sentences": [
+      "Length is one dimension of the box.",
+      "Measure each dimension before ordering the shelf.",
+      "The final dimension on the plan is the height."
     ],
-    "l1Hebrew": "ממד"
+    "plainMeaning": "a measurement of length, width or height",
+    "everyday": "measurement in one direction",
+    "everydays": [
+      "measurement",
+      "length, width or height",
+      "measurement"
+    ],
+    "trueMeaningPair": {
+      "correct": "Length is one measurement of the box.",
+      "flippedLogic": "Length is one temperature of the box."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Length is one measurement of the box.",
+        "flippedLogic": "Length is one temperature of the box."
+      },
+      {
+        "correct": "Measure each length, width or height before ordering the shelf.",
+        "flippedLogic": "Measure each weight before ordering the shelf."
+      },
+      {
+        "correct": "The final measurement on the plan is the height.",
+        "flippedLogic": "The final temperature on the plan is the height."
+      }
+    ],
+    "decoys": [
+      "weight",
+      "temperature"
+    ],
+    "hebrew": "ממד"
   },
   {
     "word": "subsequent",
@@ -9149,16 +9417,43 @@
     "hebrew": "בעל ברית"
   },
   {
-    "lemma": "quantity",
-    "level": 4,
-    "chillSentence": "We need to buy a large quantity of fresh milk.",
-    "sharpSentence": "Researchers measured the exact quantity of reactant consumed during the chemical process.",
-    "l2Rephrase": "an amount or number",
-    "synonymDistractors": [
-      "high quality",
-      "estimated value"
+    "word": "quantity",
+    "difficulty": 4,
+    "sentences": [
+      "We need a large quantity of water.",
+      "Check the quantity before you pay.",
+      "The recipe gives the exact quantity."
     ],
-    "l1Hebrew": "כמות"
+    "plainMeaning": "how much or how many of something there is",
+    "everyday": "amount",
+    "everydays": [
+      "amount",
+      "amount",
+      "amount"
+    ],
+    "trueMeaningPair": {
+      "correct": "We need a large amount of water.",
+      "flippedLogic": "We need a large quality of water."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We need a large amount of water.",
+        "flippedLogic": "We need a large quality of water."
+      },
+      {
+        "correct": "Check the amount before you pay.",
+        "flippedLogic": "Check the price before you pay."
+      },
+      {
+        "correct": "The recipe gives the exact amount.",
+        "flippedLogic": "The recipe gives the exact quality."
+      }
+    ],
+    "decoys": [
+      "quality",
+      "price"
+    ],
+    "hebrew": "כמות"
   },
   {
     "word": "bend",
@@ -10108,16 +10403,43 @@
     "hebrew": "אמבטיה"
   },
   {
-    "lemma": "frequency",
-    "level": 4,
-    "chillSentence": "We check our phones with high frequency every single day.",
-    "sharpSentence": "The radio transmitter broadcasts signals at a specific frequency for optimal transmission.",
-    "l2Rephrase": "how often something happens",
-    "synonymDistractors": [
-      "sound volume",
-      "signal strength"
+    "word": "frequency",
+    "difficulty": 4,
+    "sentences": [
+      "The frequency of storms has increased.",
+      "We measured the frequency of these events.",
+      "The buses run with greater frequency now."
     ],
-    "l1Hebrew": "תדירות"
+    "plainMeaning": "how often something happens within a period of time",
+    "everyday": "number of times something happens",
+    "everydays": [
+      "number of occurrences",
+      "number of occurrences",
+      "regularity"
+    ],
+    "trueMeaningPair": {
+      "correct": "The number of occurrences of storms has increased.",
+      "flippedLogic": "The duration of storms has increased."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The number of occurrences of storms has increased.",
+        "flippedLogic": "The duration of storms has increased."
+      },
+      {
+        "correct": "We measured the number of occurrences of these events.",
+        "flippedLogic": "We measured the speed of these events."
+      },
+      {
+        "correct": "The buses run with greater regularity now.",
+        "flippedLogic": "The buses run with greater duration now."
+      }
+    ],
+    "decoys": [
+      "speed",
+      "duration"
+    ],
+    "hebrew": "תדירות"
   },
   {
     "word": "criticize",

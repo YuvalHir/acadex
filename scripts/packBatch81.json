@@ -1,0 +1,410 @@
+[
+ {
+  "word": "acquisition",
+  "sentences": [
+   "The acquisition of the company took months.",
+   "They announced a new acquisition.",
+   "This acquisition doubled their business."
+  ],
+  "plainMeaning": "the act of buying or getting something",
+  "everyday": "purchase",
+  "everydays": [
+   "purchase",
+   "purchase",
+   "purchase"
+  ],
+  "hebrew": "רכישה",
+  "decoys": [
+   "sale",
+   "loan"
+  ],
+  "pairs": [
+   [
+    "The purchase of the company took months.",
+    "The sale of the company took months."
+   ],
+   [
+    "They announced a new purchase.",
+    "They announced a new loan."
+   ],
+   [
+    "This purchase doubled their business.",
+    "This loan doubled their business."
+   ]
+  ]
+ },
+ {
+  "word": "enterprise",
+  "sentences": [
+   "She started a small enterprise.",
+   "The enterprise employs fifty people.",
+   "They invested in a local enterprise."
+  ],
+  "plainMeaning": "a business or company",
+  "everyday": "business",
+  "everydays": [
+   "business",
+   "business",
+   "business"
+  ],
+  "hebrew": "מיזם",
+  "decoys": [
+   "charity",
+   "school"
+  ],
+  "pairs": [
+   [
+    "She started a small business.",
+    "She started a small school."
+   ],
+   [
+    "The business employs fifty people.",
+    "The charity employs fifty people."
+   ],
+   [
+    "They invested in a local business.",
+    "They invested in a local school."
+   ]
+  ]
+ },
+ {
+  "word": "specialist",
+  "sentences": [
+   "The doctor sent me to a specialist.",
+   "She is a specialist in ancient history.",
+   "Ask a specialist about the problem."
+  ],
+  "plainMeaning": "a person who knows a lot about one particular subject",
+  "everyday": "expert",
+  "everydays": [
+   "medical expert",
+   "leading expert",
+   "trained expert"
+  ],
+  "hebrew": "מומחה",
+  "decoys": [
+   "beginner",
+   "customer"
+  ],
+  "pairs": [
+   [
+    "The doctor sent me to a medical expert.",
+    "The doctor sent me to a beginner."
+   ],
+   [
+    "She is a leading expert in ancient history.",
+    "She is a beginner in ancient history."
+   ],
+   [
+    "Ask a trained expert about the problem.",
+    "Ask a customer about the problem."
+   ]
+  ]
+ },
+ {
+  "word": "database",
+  "sentences": [
+   "The database contains customer names.",
+   "We searched the database for her address.",
+   "They updated the database yesterday."
+  ],
+  "plainMeaning": "an organized collection of information stored on a computer",
+  "everyday": "organized collection of information",
+  "everydays": [
+   "organized collection of information",
+   "organized collection of information",
+   "organized collection of information"
+  ],
+  "hebrew": "מסד נתונים",
+  "decoys": [
+   "website",
+   "program"
+  ],
+  "pairs": [
+   [
+    "The organized collection of information contains customer names.",
+    "The website contains customer names."
+   ],
+   [
+    "We searched the organized collection of information for her address.",
+    "We searched the program for her address."
+   ],
+   [
+    "They updated the organized collection of information yesterday.",
+    "They updated the website yesterday."
+   ]
+  ]
+ },
+ {
+  "word": "ratio",
+  "sentences": [
+   "The ratio of teachers to students is one to twenty.",
+   "Mix flour and water in a ratio of two to one.",
+   "The ratio remained the same."
+  ],
+  "plainMeaning": "the relationship between two amounts, showing how much of one there is compared with the other",
+  "everyday": "relative amount",
+  "everydays": [
+   "relative number",
+   "proportion",
+   "relative amount"
+  ],
+  "hebrew": "יחס",
+  "decoys": [
+   "sum",
+   "average"
+  ],
+  "pairs": [
+   [
+    "The relative number of teachers to students is one to twenty.",
+    "The sum of teachers to students is one to twenty."
+   ],
+   [
+    "Mix flour and water in a proportion of two to one.",
+    "Mix flour and water in a sum of two to one."
+   ],
+   [
+    "The relative amount remained the same.",
+    "The average remained the same."
+   ]
+  ]
+ },
+ {
+  "word": "pollution",
+  "sentences": [
+   "The factory caused serious pollution.",
+   "Air pollution affects our health.",
+   "The river is suffering from pollution."
+  ],
+  "plainMeaning": "harmful substances or waste in the air, water or land",
+  "everyday": "harmful waste in the environment",
+  "everydays": [
+   "harm to the environment from waste",
+   "contamination",
+   "harmful waste"
+  ],
+  "hebrew": "זיהום",
+  "decoys": [
+   "wildlife",
+   "sunlight"
+  ],
+  "pairs": [
+   [
+    "The factory caused serious harm to the environment from waste.",
+    "The factory caused serious wildlife."
+   ],
+   [
+    "Air contamination affects our health.",
+    "Air sunlight affects our health."
+   ],
+   [
+    "The river is suffering from harmful waste.",
+    "The river is suffering from sunlight."
+   ]
+  ]
+ },
+ {
+  "word": "analyst",
+  "sentences": [
+   "The analyst studied the sales figures.",
+   "She works as a financial analyst.",
+   "We asked the analyst to explain the results."
+  ],
+  "plainMeaning": "a person whose job is to study information and explain what it means",
+  "everyday": "person who studies information carefully",
+  "everydays": [
+   "person who studies information carefully",
+   "data expert",
+   "person who studies information carefully"
+  ],
+  "hebrew": "אנליסט",
+  "decoys": [
+   "reporter",
+   "manager"
+  ],
+  "pairs": [
+   [
+    "The person who studies information carefully studied the sales figures.",
+    "The manager studied the sales figures."
+   ],
+   [
+    "She works as a financial data expert.",
+    "She works as a financial reporter."
+   ],
+   [
+    "We asked the person who studies information carefully to explain the results.",
+    "We asked the reporter to explain the results."
+   ]
+  ]
+ },
+ {
+  "word": "independence",
+  "sentences": [
+   "The country gained independence.",
+   "Young people often want more independence.",
+   "She values her independence."
+  ],
+  "plainMeaning": "freedom from being controlled by another person or country",
+  "everyday": "freedom to act without being controlled",
+  "everydays": [
+   "freedom from outside control",
+   "freedom to make their own choices",
+   "freedom to make her own choices"
+  ],
+  "hebrew": "עצמאות",
+  "decoys": [
+   "power",
+   "wealth"
+  ],
+  "pairs": [
+   [
+    "The country gained freedom from outside control.",
+    "The country gained wealth."
+   ],
+   [
+    "Young people often want more freedom to make their own choices.",
+    "Young people often want more wealth."
+   ],
+   [
+    "She values her freedom to make her own choices.",
+    "She values her power."
+   ]
+  ]
+ },
+ {
+  "word": "intervention",
+  "sentences": [
+   "Early intervention saved his life.",
+   "The crisis required government intervention.",
+   "Her intervention stopped the argument."
+  ],
+  "plainMeaning": "action taken to influence or improve a situation",
+  "everyday": "action taken to change a situation",
+  "everydays": [
+   "action to help",
+   "action",
+   "action to help"
+  ],
+  "hebrew": "התערבות",
+  "decoys": [
+   "observation",
+   "withdrawal"
+  ],
+  "pairs": [
+   [
+    "Early action to help saved his life.",
+    "Early observation saved his life."
+   ],
+   [
+    "The crisis required government action.",
+    "The crisis required government withdrawal."
+   ],
+   [
+    "Her action to help stopped the argument.",
+    "Her observation stopped the argument."
+   ]
+  ]
+ },
+ {
+  "word": "dimension",
+  "sentences": [
+   "Length is one dimension of the box.",
+   "Measure each dimension before ordering the shelf.",
+   "The final dimension on the plan is the height."
+  ],
+  "plainMeaning": "a measurement of length, width or height",
+  "everyday": "measurement in one direction",
+  "everydays": [
+   "measurement",
+   "length, width or height",
+   "measurement"
+  ],
+  "hebrew": "ממד",
+  "decoys": [
+   "weight",
+   "temperature"
+  ],
+  "pairs": [
+   [
+    "Length is one measurement of the box.",
+    "Length is one temperature of the box."
+   ],
+   [
+    "Measure each length, width or height before ordering the shelf.",
+    "Measure each weight before ordering the shelf."
+   ],
+   [
+    "The final measurement on the plan is the height.",
+    "The final temperature on the plan is the height."
+   ]
+  ]
+ },
+ {
+  "word": "quantity",
+  "sentences": [
+   "We need a large quantity of water.",
+   "Check the quantity before you pay.",
+   "The recipe gives the exact quantity."
+  ],
+  "plainMeaning": "how much or how many of something there is",
+  "everyday": "amount",
+  "everydays": [
+   "amount",
+   "amount",
+   "amount"
+  ],
+  "hebrew": "כמות",
+  "decoys": [
+   "quality",
+   "price"
+  ],
+  "pairs": [
+   [
+    "We need a large amount of water.",
+    "We need a large quality of water."
+   ],
+   [
+    "Check the amount before you pay.",
+    "Check the price before you pay."
+   ],
+   [
+    "The recipe gives the exact amount.",
+    "The recipe gives the exact quality."
+   ]
+  ]
+ },
+ {
+  "word": "frequency",
+  "sentences": [
+   "The frequency of storms has increased.",
+   "We measured the frequency of these events.",
+   "The buses run with greater frequency now."
+  ],
+  "plainMeaning": "how often something happens within a period of time",
+  "everyday": "number of times something happens",
+  "everydays": [
+   "number of occurrences",
+   "number of occurrences",
+   "regularity"
+  ],
+  "hebrew": "תדירות",
+  "decoys": [
+   "speed",
+   "duration"
+  ],
+  "pairs": [
+   [
+    "The number of occurrences of storms has increased.",
+    "The duration of storms has increased."
+   ],
+   [
+    "We measured the number of occurrences of these events.",
+    "We measured the speed of these events."
+   ],
+   [
+    "The buses run with greater regularity now.",
+    "The buses run with greater duration now."
+   ]
+  ]
+ }
+]
