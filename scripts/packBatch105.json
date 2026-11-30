@@ -1,0 +1,410 @@
+[
+ {
+  "word": "sponsorship",
+  "sentences": [
+   "The race received generous sponsorship.",
+   "Her sponsorship deal covers all travel costs.",
+   "The team lost its sponsorship."
+  ],
+  "plainMeaning": "financial support given by a company in return for publicity",
+  "everyday": "money support from a company",
+  "everydays": [
+   "paid backing",
+   "paid backing",
+   "paid backing"
+  ],
+  "hebrew": "חסות",
+  "decoys": [
+   "theft",
+   "tax"
+  ],
+  "pairs": [
+   [
+    "The race received generous paid backing.",
+    "The race received generous theft."
+   ],
+   [
+    "Her paid backing deal covers all travel costs.",
+    "Her tax deal covers all travel costs."
+   ],
+   [
+    "The team lost its paid backing.",
+    "The team lost its tax."
+   ]
+  ]
+ },
+ {
+  "word": "stance",
+  "sentences": [
+   "The mayor took a strong stance on crime.",
+   "Her stance on the issue surprised everyone.",
+   "The party softened its stance."
+  ],
+  "plainMeaning": "a firm opinion or position on something",
+  "everyday": "position or attitude on an issue",
+  "everydays": [
+   "firm position",
+   "firm position",
+   "firm position"
+  ],
+  "hebrew": "עמדה",
+  "decoys": [
+   "silence",
+   "mistake"
+  ],
+  "pairs": [
+   [
+    "The mayor took a strong firm position on crime.",
+    "The mayor took a strong silence on crime."
+   ],
+   [
+    "Her firm position on the issue surprised everyone.",
+    "Her mistake on the issue surprised everyone."
+   ],
+   [
+    "The party softened its firm position.",
+    "The party softened its silence."
+   ]
+  ]
+ },
+ {
+  "word": "stereotype",
+  "sentences": [
+   "The film relies on a tired stereotype.",
+   "He tried to break the stereotype.",
+   "Each stereotype ignores individual differences."
+  ],
+  "plainMeaning": "a fixed and oversimplified idea about a type of person",
+  "everyday": "fixed idea about a group",
+  "everydays": [
+   "fixed idea",
+   "fixed idea",
+   "fixed idea"
+  ],
+  "hebrew": "סטריאוטיפ",
+  "decoys": [
+   "fact",
+   "portrait"
+  ],
+  "pairs": [
+   [
+    "The film relies on a tired fixed idea.",
+    "The film relies on a tired fact."
+   ],
+   [
+    "He tried to break the fixed idea.",
+    "He tried to break the portrait."
+   ],
+   [
+    "Each fixed idea ignores individual differences.",
+    "Each portrait ignores individual differences."
+   ]
+  ]
+ },
+ {
+  "word": "subset",
+  "sentences": [
+   "The study looked at a small subset of patients.",
+   "Only a subset of the data was used.",
+   "Cats are a subset of animals."
+  ],
+  "plainMeaning": "a smaller group of things taken from a larger group",
+  "everyday": "smaller group within a larger one",
+  "everydays": [
+   "smaller part",
+   "smaller part",
+   "smaller group"
+  ],
+  "hebrew": "תת קבוצה",
+  "decoys": [
+   "whole",
+   "total"
+  ],
+  "pairs": [
+   [
+    "The study looked at a small smaller part of patients.",
+    "The study looked at a small whole of patients."
+   ],
+   [
+    "Only a smaller part of the data was used.",
+    "Only a total of the data was used."
+   ],
+   [
+    "Cats are a smaller group of animals.",
+    "Cats are a total of animals."
+   ]
+  ]
+ },
+ {
+  "word": "substitution",
+  "sentences": [
+   "The coach made a late substitution.",
+   "The recipe allows substitution of butter by oil.",
+   "The substitution of old pipes cost a lot."
+  ],
+  "plainMeaning": "the act of putting one thing in place of another",
+  "everyday": "replacing one thing with another",
+  "everydays": [
+   "replacement",
+   "replacement",
+   "replacement"
+  ],
+  "hebrew": "החלפה",
+  "decoys": [
+   "addition",
+   "repair"
+  ],
+  "pairs": [
+   [
+    "The coach made a late replacement.",
+    "The coach made a late addition."
+   ],
+   [
+    "The recipe allows replacement of butter by oil.",
+    "The recipe allows addition of butter by oil."
+   ],
+   [
+    "The replacement of old pipes cost a lot.",
+    "The repair of old pipes cost a lot."
+   ]
+  ]
+ },
+ {
+  "word": "syndrome",
+  "sentences": [
+   "Doctors named the new syndrome.",
+   "The rare syndrome affects the nerves.",
+   "Stress can lead to a burnout syndrome."
+  ],
+  "plainMeaning": "a set of signs that together show a medical condition",
+  "everyday": "group of signs of a condition",
+  "everydays": [
+   "medical pattern",
+   "medical pattern",
+   "medical pattern"
+  ],
+  "hebrew": "תסמונת",
+  "decoys": [
+   "cure",
+   "symptom"
+  ],
+  "pairs": [
+   [
+    "Doctors named the new medical pattern.",
+    "Doctors named the new cure."
+   ],
+   [
+    "The rare medical pattern affects the nerves.",
+    "The rare cure affects the nerves."
+   ],
+   [
+    "Stress can lead to a burnout medical pattern.",
+    "Stress can lead to a burnout cure."
+   ]
+  ]
+ },
+ {
+  "word": "synthesis",
+  "sentences": [
+   "The book is a synthesis of many studies.",
+   "The synthesis of the drug took years.",
+   "Plants use light for food synthesis."
+  ],
+  "plainMeaning": "the act of combining separate parts into a new whole",
+  "everyday": "combining parts into a whole",
+  "everydays": [
+   "combination",
+   "making",
+   "making"
+  ],
+  "hebrew": "סינתזה",
+  "decoys": [
+   "analysis",
+   "breakdown"
+  ],
+  "pairs": [
+   [
+    "The book is a combination of many studies.",
+    "The book is a breakdown of many studies."
+   ],
+   [
+    "The making of the drug took years.",
+    "The breakdown of the drug took years."
+   ],
+   [
+    "Plants use light for food making.",
+    "Plants use light for food breakdown."
+   ]
+  ]
+ },
+ {
+  "word": "terminology",
+  "sentences": [
+   "Medical terminology is hard to learn.",
+   "The report uses legal terminology.",
+   "She explained the terminology to the class."
+  ],
+  "plainMeaning": "the special words and phrases used in a particular subject",
+  "everyday": "special words used in a field",
+  "everydays": [
+   "special words",
+   "special words",
+   "special words"
+  ],
+  "hebrew": "מינוח",
+  "decoys": [
+   "grammar",
+   "slang"
+  ],
+  "pairs": [
+   [
+    "Medical special words is hard to learn.",
+    "Medical slang is hard to learn."
+   ],
+   [
+    "The report uses legal special words.",
+    "The report uses legal slang."
+   ],
+   [
+    "She explained the special words to the class.",
+    "She explained the slang to the class."
+   ]
+  ]
+ },
+ {
+  "word": "threshold",
+  "sentences": [
+   "He stood on the threshold of the house.",
+   "The pain passed her threshold.",
+   "Sales passed the threshold for a bonus."
+  ],
+  "plainMeaning": "the level or point at which something starts to happen",
+  "everyday": "point where something begins",
+  "everydays": [
+   "doorway",
+   "limit of endurance",
+   "starting level"
+  ],
+  "hebrew": "סף",
+  "decoys": [
+   "limit",
+   "ceiling"
+  ],
+  "pairs": [
+   [
+    "He stood on the doorway of the house.",
+    "He stood on the ceiling of the house."
+   ],
+   [
+    "The pain passed her limit of endurance.",
+    "The pain passed her ceiling."
+   ],
+   [
+    "Sales passed the starting level for a bonus.",
+    "Sales passed the ceiling for a bonus."
+   ]
+  ]
+ },
+ {
+  "word": "tolerance",
+  "sentences": [
+   "The school teaches tolerance of others.",
+   "Her tolerance made her popular.",
+   "Public tolerance grew over time."
+  ],
+  "plainMeaning": "the ability to accept people or things that you dislike",
+  "everyday": "willingness to accept differences",
+  "everydays": [
+   "acceptance",
+   "acceptance",
+   "acceptance"
+  ],
+  "hebrew": "סובלנות",
+  "decoys": [
+   "anger",
+   "prejudice"
+  ],
+  "pairs": [
+   [
+    "The school teaches acceptance of others.",
+    "The school teaches anger of others."
+   ],
+   [
+    "Her acceptance made her popular.",
+    "Her prejudice made her popular."
+   ],
+   [
+    "Public acceptance grew over time.",
+    "Public prejudice grew over time."
+   ]
+  ]
+ },
+ {
+  "word": "transaction",
+  "sentences": [
+   "The bank recorded each transaction.",
+   "The transaction took only a minute.",
+   "Every transaction has a small fee."
+  ],
+  "plainMeaning": "an act of buying, selling or exchanging something",
+  "everyday": "act of buying or selling",
+  "everydays": [
+   "purchase or sale",
+   "purchase or sale",
+   "purchase or sale"
+  ],
+  "hebrew": "עסקה",
+  "decoys": [
+   "refund",
+   "gift"
+  ],
+  "pairs": [
+   [
+    "The bank recorded each purchase or sale.",
+    "The bank recorded each refund."
+   ],
+   [
+    "The purchase or sale took only a minute.",
+    "The gift took only a minute."
+   ],
+   [
+    "Every purchase or sale has a small fee.",
+    "Every gift has a small fee."
+   ]
+  ]
+ },
+ {
+  "word": "transparency",
+  "sentences": [
+   "Voters demand transparency from the government.",
+   "The company promised full transparency.",
+   "The transparency of the process built trust."
+  ],
+  "plainMeaning": "the quality of being open and easy to understand",
+  "everyday": "openness",
+  "everydays": [
+   "openness",
+   "openness",
+   "openness"
+  ],
+  "hebrew": "שקיפות",
+  "decoys": [
+   "secrecy",
+   "delay"
+  ],
+  "pairs": [
+   [
+    "Voters demand openness from the government.",
+    "Voters demand secrecy from the government."
+   ],
+   [
+    "The company promised full openness.",
+    "The company promised full secrecy."
+   ],
+   [
+    "The openness of the process built trust.",
+    "The secrecy of the process built trust."
+   ]
+  ]
+ }
+]

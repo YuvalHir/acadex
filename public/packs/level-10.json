@@ -213,16 +213,43 @@
     "l1Hebrew": "לחבר, להדביק"
   },
   {
-    "lemma": "sponsorship",
-    "level": 10,
-    "chillSentence": "Her running career depends entirely on corporate sponsorship deals.",
-    "sharpSentence": "The clinical trial received financial sponsorship from a major pharmaceutical research institute.",
-    "l2Rephrase": "financial support in exchange for publicity",
-    "synonymDistractors": [
-      "free public funding",
-      "volunteer community work"
+    "word": "sponsorship",
+    "difficulty": 10,
+    "sentences": [
+      "The race received generous sponsorship.",
+      "Her sponsorship deal covers all travel costs.",
+      "The team lost its sponsorship."
     ],
-    "l1Hebrew": "חסות"
+    "plainMeaning": "financial support given by a company in return for publicity",
+    "everyday": "money support from a company",
+    "everydays": [
+      "paid backing",
+      "paid backing",
+      "paid backing"
+    ],
+    "trueMeaningPair": {
+      "correct": "The race received generous paid backing.",
+      "flippedLogic": "The race received generous theft."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The race received generous paid backing.",
+        "flippedLogic": "The race received generous theft."
+      },
+      {
+        "correct": "Her paid backing deal covers all travel costs.",
+        "flippedLogic": "Her tax deal covers all travel costs."
+      },
+      {
+        "correct": "The team lost its paid backing.",
+        "flippedLogic": "The team lost its tax."
+      }
+    ],
+    "decoys": [
+      "theft",
+      "tax"
+    ],
+    "hebrew": "חסות"
   },
   {
     "word": "spontaneous",
@@ -388,16 +415,43 @@
     "hebrew": "אצטדיון"
   },
   {
-    "lemma": "stance",
-    "level": 10,
-    "chillSentence": "She maintained a firm stance on recycling in our neighborhood.",
-    "sharpSentence": "The scientific committee revised its theoretical stance following recent empirical discoveries.",
-    "l2Rephrase": "an opinion or physical posture",
-    "synonymDistractors": [
-      "physical movement",
-      "hidden agenda"
+    "word": "stance",
+    "difficulty": 10,
+    "sentences": [
+      "The mayor took a strong stance on crime.",
+      "Her stance on the issue surprised everyone.",
+      "The party softened its stance."
     ],
-    "l1Hebrew": "עמדה, יציבה"
+    "plainMeaning": "a firm opinion or position on something",
+    "everyday": "position or attitude on an issue",
+    "everydays": [
+      "firm position",
+      "firm position",
+      "firm position"
+    ],
+    "trueMeaningPair": {
+      "correct": "The mayor took a strong firm position on crime.",
+      "flippedLogic": "The mayor took a strong silence on crime."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The mayor took a strong firm position on crime.",
+        "flippedLogic": "The mayor took a strong silence on crime."
+      },
+      {
+        "correct": "Her firm position on the issue surprised everyone.",
+        "flippedLogic": "Her mistake on the issue surprised everyone."
+      },
+      {
+        "correct": "The party softened its firm position.",
+        "flippedLogic": "The party softened its silence."
+      }
+    ],
+    "decoys": [
+      "silence",
+      "mistake"
+    ],
+    "hebrew": "עמדה"
   },
   {
     "lemma": "standardize",
@@ -463,17 +517,43 @@
     "l1Hebrew": "סטטיסטיקה"
   },
   {
-    "lemma": "stereotype",
-    "level": 10,
-    "elliptical": false,
-    "chillSentence": "We should never let a stereotype judge anyone in our community.",
-    "sharpSentence": "Social psychologists study how a cultural stereotype can unconsciously bias human decision-making processes.",
-    "l2Rephrase": "a generalized belief about a group",
-    "synonymDistractors": [
-      "precise blueprint",
-      "complex organism"
+    "word": "stereotype",
+    "difficulty": 10,
+    "sentences": [
+      "The film relies on a tired stereotype.",
+      "He tried to break the stereotype.",
+      "Each stereotype ignores individual differences."
     ],
-    "l1Hebrew": "סטראוטיפ"
+    "plainMeaning": "a fixed and oversimplified idea about a type of person",
+    "everyday": "fixed idea about a group",
+    "everydays": [
+      "fixed idea",
+      "fixed idea",
+      "fixed idea"
+    ],
+    "trueMeaningPair": {
+      "correct": "The film relies on a tired fixed idea.",
+      "flippedLogic": "The film relies on a tired fact."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The film relies on a tired fixed idea.",
+        "flippedLogic": "The film relies on a tired fact."
+      },
+      {
+        "correct": "He tried to break the fixed idea.",
+        "flippedLogic": "He tried to break the portrait."
+      },
+      {
+        "correct": "Each fixed idea ignores individual differences.",
+        "flippedLogic": "Each portrait ignores individual differences."
+      }
+    ],
+    "decoys": [
+      "fact",
+      "portrait"
+    ],
+    "hebrew": "סטריאוטיפ"
   },
   {
     "word": "stimulus",
@@ -677,28 +757,82 @@
     "l1Hebrew": "סובייקטיבי"
   },
   {
-    "lemma": "subset",
-    "level": 10,
-    "chillSentence": "Only a small subset of our club members attended the meeting.",
-    "sharpSentence": "This specialized dataset represents a subset of the larger climate observation records.",
-    "l2Rephrase": "A smaller group within a set.",
-    "synonymDistractors": [
-      "complete union",
-      "entire total"
+    "word": "subset",
+    "difficulty": 10,
+    "sentences": [
+      "The study looked at a small subset of patients.",
+      "Only a subset of the data was used.",
+      "Cats are a subset of animals."
     ],
-    "l1Hebrew": "תת-קבוצה"
+    "plainMeaning": "a smaller group of things taken from a larger group",
+    "everyday": "smaller group within a larger one",
+    "everydays": [
+      "smaller part",
+      "smaller part",
+      "smaller group"
+    ],
+    "trueMeaningPair": {
+      "correct": "The study looked at a small smaller part of patients.",
+      "flippedLogic": "The study looked at a small whole of patients."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The study looked at a small smaller part of patients.",
+        "flippedLogic": "The study looked at a small whole of patients."
+      },
+      {
+        "correct": "Only a smaller part of the data was used.",
+        "flippedLogic": "Only a total of the data was used."
+      },
+      {
+        "correct": "Cats are a smaller group of animals.",
+        "flippedLogic": "Cats are a total of animals."
+      }
+    ],
+    "decoys": [
+      "whole",
+      "total"
+    ],
+    "hebrew": "תת קבוצה"
   },
   {
-    "lemma": "substitution",
-    "level": 10,
-    "chillSentence": "The coach made a smart substitution right before the final quarter.",
-    "sharpSentence": "Algebraic substitution allows us to simplify complex equations by replacing variables.",
-    "l2Rephrase": "Replacing one thing with another.",
-    "synonymDistractors": [
-      "permanent addition",
-      "original creation"
+    "word": "substitution",
+    "difficulty": 10,
+    "sentences": [
+      "The coach made a late substitution.",
+      "The recipe allows substitution of butter by oil.",
+      "The substitution of old pipes cost a lot."
     ],
-    "l1Hebrew": "החלפה / הצבה"
+    "plainMeaning": "the act of putting one thing in place of another",
+    "everyday": "replacing one thing with another",
+    "everydays": [
+      "replacement",
+      "replacement",
+      "replacement"
+    ],
+    "trueMeaningPair": {
+      "correct": "The coach made a late replacement.",
+      "flippedLogic": "The coach made a late addition."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The coach made a late replacement.",
+        "flippedLogic": "The coach made a late addition."
+      },
+      {
+        "correct": "The recipe allows replacement of butter by oil.",
+        "flippedLogic": "The recipe allows addition of butter by oil."
+      },
+      {
+        "correct": "The replacement of old pipes cost a lot.",
+        "flippedLogic": "The repair of old pipes cost a lot."
+      }
+    ],
+    "decoys": [
+      "addition",
+      "repair"
+    ],
+    "hebrew": "החלפה"
   },
   {
     "lemma": "substrate",
@@ -1176,16 +1310,43 @@
     "hebrew": "סילבוס"
   },
   {
-    "lemma": "syndrome",
-    "level": 10,
-    "chillSentence": "Working too much can sometimes lead to chronic fatigue syndrome.",
-    "sharpSentence": "Medical researchers identified a rare genetic syndrome affecting neurological development in infants.",
-    "l2Rephrase": "A group of medical symptoms",
-    "synonymDistractors": [
-      "A contagious disease",
-      "A surgical procedure"
+    "word": "syndrome",
+    "difficulty": 10,
+    "sentences": [
+      "Doctors named the new syndrome.",
+      "The rare syndrome affects the nerves.",
+      "Stress can lead to a burnout syndrome."
     ],
-    "l1Hebrew": "תסמונת"
+    "plainMeaning": "a set of signs that together show a medical condition",
+    "everyday": "group of signs of a condition",
+    "everydays": [
+      "medical pattern",
+      "medical pattern",
+      "medical pattern"
+    ],
+    "trueMeaningPair": {
+      "correct": "Doctors named the new medical pattern.",
+      "flippedLogic": "Doctors named the new cure."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Doctors named the new medical pattern.",
+        "flippedLogic": "Doctors named the new cure."
+      },
+      {
+        "correct": "The rare medical pattern affects the nerves.",
+        "flippedLogic": "The rare cure affects the nerves."
+      },
+      {
+        "correct": "Stress can lead to a burnout medical pattern.",
+        "flippedLogic": "Stress can lead to a burnout cure."
+      }
+    ],
+    "decoys": [
+      "cure",
+      "symptom"
+    ],
+    "hebrew": "תסמונת"
   },
   {
     "lemma": "syntactic",
@@ -1239,16 +1400,43 @@
     "hebrew": "תחביר"
   },
   {
-    "lemma": "synthesis",
-    "level": 10,
-    "chillSentence": "His final art piece is a synthesis of different cultures.",
-    "sharpSentence": "Chemical synthesis of the new pharmaceutical compound required extreme temperature and pressure conditions.",
-    "l2Rephrase": "Combining parts into a whole",
-    "synonymDistractors": [
-      "Breaking things apart",
-      "Random separation"
+    "word": "synthesis",
+    "difficulty": 10,
+    "sentences": [
+      "The book is a synthesis of many studies.",
+      "The synthesis of the drug took years.",
+      "Plants use light for food synthesis."
     ],
-    "l1Hebrew": "סינתזה"
+    "plainMeaning": "the act of combining separate parts into a new whole",
+    "everyday": "combining parts into a whole",
+    "everydays": [
+      "combination",
+      "making",
+      "making"
+    ],
+    "trueMeaningPair": {
+      "correct": "The book is a combination of many studies.",
+      "flippedLogic": "The book is a breakdown of many studies."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The book is a combination of many studies.",
+        "flippedLogic": "The book is a breakdown of many studies."
+      },
+      {
+        "correct": "The making of the drug took years.",
+        "flippedLogic": "The breakdown of the drug took years."
+      },
+      {
+        "correct": "Plants use light for food making.",
+        "flippedLogic": "Plants use light for food breakdown."
+      }
+    ],
+    "decoys": [
+      "analysis",
+      "breakdown"
+    ],
+    "hebrew": "סינתזה"
   },
   {
     "lemma": "synthetic",
@@ -1369,16 +1557,43 @@
     "l1Hebrew": "מסוף / סופני"
   },
   {
-    "lemma": "terminology",
-    "level": 10,
-    "chillSentence": "Medical terminology can be very confusing for regular patients.",
-    "sharpSentence": "Standardized terminology ensures clarity across multidisciplinary scientific research.",
-    "l2Rephrase": "Specialized vocabulary of a field.",
-    "synonymDistractors": [
-      "technology",
-      "ideology"
+    "word": "terminology",
+    "difficulty": 10,
+    "sentences": [
+      "Medical terminology is hard to learn.",
+      "The report uses legal terminology.",
+      "She explained the terminology to the class."
     ],
-    "l1Hebrew": "מינוח"
+    "plainMeaning": "the special words and phrases used in a particular subject",
+    "everyday": "special words used in a field",
+    "everydays": [
+      "special words",
+      "special words",
+      "special words"
+    ],
+    "trueMeaningPair": {
+      "correct": "Medical special words is hard to learn.",
+      "flippedLogic": "Medical slang is hard to learn."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Medical special words is hard to learn.",
+        "flippedLogic": "Medical slang is hard to learn."
+      },
+      {
+        "correct": "The report uses legal special words.",
+        "flippedLogic": "The report uses legal slang."
+      },
+      {
+        "correct": "She explained the special words to the class.",
+        "flippedLogic": "She explained the slang to the class."
+      }
+    ],
+    "decoys": [
+      "grammar",
+      "slang"
+    ],
+    "hebrew": "מינוח"
   },
   {
     "word": "terribly",
@@ -1624,16 +1839,43 @@
     "hebrew": "חוט"
   },
   {
-    "lemma": "threshold",
-    "level": 10,
-    "chillSentence": "Please wipe your feet on the mat before crossing the threshold.",
-    "sharpSentence": "The alarm triggers automatically once the radiation exceeds a predetermined safety threshold.",
-    "l2Rephrase": "A limit or starting point",
-    "synonymDistractors": [
-      "perimeter",
-      "boundary"
+    "word": "threshold",
+    "difficulty": 10,
+    "sentences": [
+      "He stood on the threshold of the house.",
+      "The pain passed her threshold.",
+      "Sales passed the threshold for a bonus."
     ],
-    "l1Hebrew": "סַף"
+    "plainMeaning": "the level or point at which something starts to happen",
+    "everyday": "point where something begins",
+    "everydays": [
+      "doorway",
+      "limit of endurance",
+      "starting level"
+    ],
+    "trueMeaningPair": {
+      "correct": "He stood on the doorway of the house.",
+      "flippedLogic": "He stood on the ceiling of the house."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He stood on the doorway of the house.",
+        "flippedLogic": "He stood on the ceiling of the house."
+      },
+      {
+        "correct": "The pain passed her limit of endurance.",
+        "flippedLogic": "The pain passed her ceiling."
+      },
+      {
+        "correct": "Sales passed the starting level for a bonus.",
+        "flippedLogic": "Sales passed the ceiling for a bonus."
+      }
+    ],
+    "decoys": [
+      "limit",
+      "ceiling"
+    ],
+    "hebrew": "סף"
   },
   {
     "word": "thumb",
@@ -1675,16 +1917,43 @@
     "hebrew": "אגודל"
   },
   {
-    "lemma": "tolerance",
-    "level": 10,
-    "chillSentence": "Building a good friendship requires patience and a high tolerance for quirks.",
-    "sharpSentence": "Engineers must account for thermal expansion within strict manufacturing error tolerance limits.",
-    "l2Rephrase": "Acceptance of differences or limits",
-    "synonymDistractors": [
-      "resistance",
-      "endurance"
+    "word": "tolerance",
+    "difficulty": 10,
+    "sentences": [
+      "The school teaches tolerance of others.",
+      "Her tolerance made her popular.",
+      "Public tolerance grew over time."
     ],
-    "l1Hebrew": "סוֹבְלָנוּת"
+    "plainMeaning": "the ability to accept people or things that you dislike",
+    "everyday": "willingness to accept differences",
+    "everydays": [
+      "acceptance",
+      "acceptance",
+      "acceptance"
+    ],
+    "trueMeaningPair": {
+      "correct": "The school teaches acceptance of others.",
+      "flippedLogic": "The school teaches anger of others."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The school teaches acceptance of others.",
+        "flippedLogic": "The school teaches anger of others."
+      },
+      {
+        "correct": "Her acceptance made her popular.",
+        "flippedLogic": "Her prejudice made her popular."
+      },
+      {
+        "correct": "Public acceptance grew over time.",
+        "flippedLogic": "Public prejudice grew over time."
+      }
+    ],
+    "decoys": [
+      "anger",
+      "prejudice"
+    ],
+    "hebrew": "סובלנות"
   },
   {
     "lemma": "ton",
@@ -1852,16 +2121,43 @@
     "l1Hebrew": "טרנס (מעבר ל... / דרך)"
   },
   {
-    "lemma": "transaction",
-    "level": 10,
-    "chillSentence": "I completed the online transaction to buy my new shoes.",
-    "sharpSentence": "Cryptographic protocols ensure that every digital financial transaction remains completely secure.",
-    "l2Rephrase": "an exchange of money or business",
-    "synonymDistractors": [
-      "a transmission error",
-      "a sudden transition"
+    "word": "transaction",
+    "difficulty": 10,
+    "sentences": [
+      "The bank recorded each transaction.",
+      "The transaction took only a minute.",
+      "Every transaction has a small fee."
     ],
-    "l1Hebrew": "עסקה / פעולת רכישה"
+    "plainMeaning": "an act of buying, selling or exchanging something",
+    "everyday": "act of buying or selling",
+    "everydays": [
+      "purchase or sale",
+      "purchase or sale",
+      "purchase or sale"
+    ],
+    "trueMeaningPair": {
+      "correct": "The bank recorded each purchase or sale.",
+      "flippedLogic": "The bank recorded each refund."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The bank recorded each purchase or sale.",
+        "flippedLogic": "The bank recorded each refund."
+      },
+      {
+        "correct": "The purchase or sale took only a minute.",
+        "flippedLogic": "The gift took only a minute."
+      },
+      {
+        "correct": "Every purchase or sale has a small fee.",
+        "flippedLogic": "Every gift has a small fee."
+      }
+    ],
+    "decoys": [
+      "refund",
+      "gift"
+    ],
+    "hebrew": "עסקה"
   },
   {
     "lemma": "transcribe",
@@ -1964,17 +2260,43 @@
     "hebrew": "לשדר"
   },
   {
-    "lemma": "transparency",
-    "level": 10,
-    "c1hll": "transparency",
-    "chillSentence": "Citizens demanded more financial transparency from their elected local government.",
-    "sharpSentence": "Corporate transparency fosters public trust and ensures accountability in financial reporting.",
-    "l2Rephrase": "Openness and clarity in actions.",
-    "synonymDistractors": [
-      "hidden complexity",
-      "rigid structure"
+    "word": "transparency",
+    "difficulty": 10,
+    "sentences": [
+      "Voters demand transparency from the government.",
+      "The company promised full transparency.",
+      "The transparency of the process built trust."
     ],
-    "l1Hebrew": "שְׂקִיפוּת"
+    "plainMeaning": "the quality of being open and easy to understand",
+    "everyday": "openness",
+    "everydays": [
+      "openness",
+      "openness",
+      "openness"
+    ],
+    "trueMeaningPair": {
+      "correct": "Voters demand openness from the government.",
+      "flippedLogic": "Voters demand secrecy from the government."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Voters demand openness from the government.",
+        "flippedLogic": "Voters demand secrecy from the government."
+      },
+      {
+        "correct": "The company promised full openness.",
+        "flippedLogic": "The company promised full secrecy."
+      },
+      {
+        "correct": "The openness of the process built trust.",
+        "flippedLogic": "The secrecy of the process built trust."
+      }
+    ],
+    "decoys": [
+      "secrecy",
+      "delay"
+    ],
+    "hebrew": "שקיפות"
   },
   {
     "word": "transplant",
