@@ -847,17 +847,43 @@
     "l1Hebrew": "כירורגי"
   },
   {
-    "lemma": "surplus",
-    "level": 10,
-    "selectedMeaning": "An amount of something left over when requirements have been met.",
-    "chillSentence": "We donated our surplus apples to the local community food bank.",
-    "sharpSentence": "Economic analysts noted a significant budgetary surplus resulting from unexpected revenue growth in technology sectors.",
-    "l2Rephrase": "extra amount remaining",
-    "synonymDistractors": [
-      "deficit",
-      "shortage"
+    "word": "surplus",
+    "difficulty": 10,
+    "sentences": [
+      "The farm had a surplus of wheat.",
+      "The country sold its surplus.",
+      "The surplus was given to the poor."
     ],
-    "l1Hebrew": "עודף"
+    "plainMeaning": "an amount of something that is more than you need",
+    "everyday": "leftover supply",
+    "everydays": [
+      "leftover supply",
+      "leftover supply",
+      "leftover supply"
+    ],
+    "trueMeaningPair": {
+      "correct": "The farm had a leftover supply of wheat.",
+      "flippedLogic": "The farm had a debt of wheat."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The farm had a leftover supply of wheat.",
+        "flippedLogic": "The farm had a debt of wheat."
+      },
+      {
+        "correct": "The country sold its leftover supply.",
+        "flippedLogic": "The country sold its loss."
+      },
+      {
+        "correct": "The leftover supply was given to the poor.",
+        "flippedLogic": "The loss was given to the poor."
+      }
+    ],
+    "decoys": [
+      "debt",
+      "loss"
+    ],
+    "hebrew": "עודף"
   },
   {
     "word": "susceptible",
@@ -1695,16 +1721,43 @@
     "hebrew": "תכונה"
   },
   {
-    "lemma": "trajectory",
-    "level": 10,
-    "chillSentence": "The rocket changed its flight trajectory to avoid space debris.",
-    "sharpSentence": "Economists analyzed the upward growth trajectory of emerging renewable energy markets.",
-    "l2Rephrase": "the path of a moving object",
-    "synonymDistractors": [
-      "a sudden obstacle",
-      "a financial setback"
+    "word": "trajectory",
+    "difficulty": 10,
+    "sentences": [
+      "The rocket changed its trajectory.",
+      "The trajectory of the ball was high.",
+      "Scientists calculated the trajectory."
     ],
-    "l1Hebrew": "מסלול תנועה / טג'קטוריה"
+    "plainMeaning": "the curved path that a flying object follows",
+    "everyday": "path of a flying object",
+    "everydays": [
+      "path of a flying object",
+      "path of a flying object",
+      "path of a flying object"
+    ],
+    "trueMeaningPair": {
+      "correct": "The rocket changed its path of a flying object.",
+      "flippedLogic": "The rocket changed its weight."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The rocket changed its path of a flying object.",
+        "flippedLogic": "The rocket changed its weight."
+      },
+      {
+        "correct": "The path of a flying object of the ball was high.",
+        "flippedLogic": "The weight of the ball was high."
+      },
+      {
+        "correct": "Scientists calculated the path of a flying object.",
+        "flippedLogic": "Scientists calculated the name."
+      }
+    ],
+    "decoys": [
+      "weight",
+      "name"
+    ],
+    "hebrew": "מסלול"
   },
   {
     "lemma": "trans",

@@ -51,16 +51,43 @@
     ]
   },
   {
-    "lemma": "layout",
-    "level": 8,
-    "chillSentence": "She changed the furniture layout in her bedroom to create more open space.",
-    "sharpSentence": "The graphic designer finalized the magazine layout before sending it to the print shop.",
-    "l1Hebrew": "פריסה",
-    "l2Rephrase": "The arrangement of items or space",
-    "synonymDistractors": [
-      "color scheme",
-      "font style"
-    ]
+    "word": "layout",
+    "difficulty": 8,
+    "sentences": [
+      "The designer changed the layout.",
+      "The new layout makes the room bigger.",
+      "Check the layout of the page before printing."
+    ],
+    "plainMeaning": "the way the parts of something are arranged",
+    "everyday": "arrangement of the parts",
+    "everydays": [
+      "arrangement of the parts",
+      "arrangement of the parts",
+      "arrangement of the parts"
+    ],
+    "trueMeaningPair": {
+      "correct": "The designer changed the arrangement of the parts.",
+      "flippedLogic": "The designer changed the topic."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The designer changed the arrangement of the parts.",
+        "flippedLogic": "The designer changed the topic."
+      },
+      {
+        "correct": "The new arrangement of the parts makes the room bigger.",
+        "flippedLogic": "The new price makes the room bigger."
+      },
+      {
+        "correct": "Check the arrangement of the parts of the page before printing.",
+        "flippedLogic": "Check the topic of the page before printing."
+      }
+    ],
+    "decoys": [
+      "topic",
+      "price"
+    ],
+    "hebrew": "פריסה"
   },
   {
     "word": "leaf",
@@ -214,16 +241,43 @@
     "hebrew": "לגיטימי / חוקי"
   },
   {
-    "lemma": "leisure",
-    "level": 8,
-    "chillSentence": "He enjoys reading mystery novels during his leisure time on the weekend.",
-    "sharpSentence": "Sociologists study how modern work patterns influence the distribution of daily leisure hours.",
-    "l1Hebrew": "פנאי",
-    "l2Rephrase": "Free time for relaxation",
-    "synonymDistractors": [
-      "work shift",
-      "busy schedule"
-    ]
+    "word": "leisure",
+    "difficulty": 8,
+    "sentences": [
+      "He reads for leisure.",
+      "She has little leisure.",
+      "They spent their leisure at the beach."
+    ],
+    "plainMeaning": "time when you are free to do what you enjoy",
+    "everyday": "free time",
+    "everydays": [
+      "free time",
+      "free time",
+      "free time"
+    ],
+    "trueMeaningPair": {
+      "correct": "He reads for free time.",
+      "flippedLogic": "He reads for traffic."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He reads for free time.",
+        "flippedLogic": "He reads for traffic."
+      },
+      {
+        "correct": "She has little free time.",
+        "flippedLogic": "She has little danger."
+      },
+      {
+        "correct": "They spent their free time at the beach.",
+        "flippedLogic": "They spent their danger at the beach."
+      }
+    ],
+    "decoys": [
+      "traffic",
+      "danger"
+    ],
+    "hebrew": "פנאי"
   },
   {
     "word": "lever",
@@ -2446,16 +2500,43 @@
     "hebrew": "אציל"
   },
   {
-    "lemma": "node",
-    "level": 8,
-    "chillSentence": "Every single computer on the network functions as a data node.",
-    "sharpSentence": "Data packets route efficiently through each operational network node.",
-    "l2Rephrase": "A connection point in a network.",
-    "synonymDistractors": [
-      "terminal edge",
-      "power source"
+    "word": "node",
+    "difficulty": 8,
+    "sentences": [
+      "Each node connects to three others.",
+      "The network has a broken node.",
+      "Draw a dot at the node."
     ],
-    "l1Hebrew": "צומת"
+    "plainMeaning": "a point where two or more lines meet",
+    "everyday": "point where lines meet",
+    "everydays": [
+      "point where lines meet",
+      "point where lines meet",
+      "point where lines meet"
+    ],
+    "trueMeaningPair": {
+      "correct": "Each point where lines meet connects to three others.",
+      "flippedLogic": "Each line connects to three others."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Each point where lines meet connects to three others.",
+        "flippedLogic": "Each line connects to three others."
+      },
+      {
+        "correct": "The network has a broken point where lines meet.",
+        "flippedLogic": "The network has a broken circle."
+      },
+      {
+        "correct": "Draw a dot at the point where lines meet.",
+        "flippedLogic": "Draw a dot at the circle."
+      }
+    ],
+    "decoys": [
+      "line",
+      "circle"
+    ],
+    "hebrew": "צומת"
   },
   {
     "word": "noisy",

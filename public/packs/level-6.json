@@ -1468,16 +1468,43 @@
     "hebrew": "להונות"
   },
   {
-    "lemma": "defect",
-    "level": 6,
-    "chillSentence": "There was a small defect in the new coffee mug.",
-    "sharpSentence": "Engineers discovered a critical manufacturing defect within the semiconductor processing unit.",
-    "l2Rephrase": "A flaw or imperfection.",
-    "synonymDistractors": [
-      "optimal feature",
-      "heavy weight"
+    "word": "defect",
+    "difficulty": 6,
+    "sentences": [
+      "The car has a defect in the brakes.",
+      "The company found a defect.",
+      "We returned the toy because of a defect."
     ],
-    "l1Hebrew": "פגם"
+    "plainMeaning": "a fault or problem in something that was made",
+    "everyday": "fault in how something was made",
+    "everydays": [
+      "fault in how something was made",
+      "fault in how something was made",
+      "fault in how something was made"
+    ],
+    "trueMeaningPair": {
+      "correct": "The car has a fault in how something was made in the brakes.",
+      "flippedLogic": "The car has a label in the brakes."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The car has a fault in how something was made in the brakes.",
+        "flippedLogic": "The car has a label in the brakes."
+      },
+      {
+        "correct": "The company found a fault in how something was made.",
+        "flippedLogic": "The company found a price."
+      },
+      {
+        "correct": "We returned the toy because of a fault in how something was made.",
+        "flippedLogic": "We returned the toy because of a label."
+      }
+    ],
+    "decoys": [
+      "label",
+      "price"
+    ],
+    "hebrew": "פגם"
   },
   {
     "lemma": "deficiency",

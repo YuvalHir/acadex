@@ -1,0 +1,376 @@
+[
+ {
+  "word": "assembly",
+  "sentences": [
+   "The principal spoke at the assembly.",
+   "The students gathered for the assembly.",
+   "We sat in the hall during the assembly."
+  ],
+  "plainMeaning": "a meeting of all the students and teachers in a school",
+  "everyday": "meeting of the whole school",
+  "everydays": [
+   "meeting of the whole school",
+   "meeting of the whole school",
+   "meeting of the whole school"
+  ],
+  "hebrew": "אסיפה",
+  "decoys": [
+   "lunch",
+   "exam"
+  ],
+  "pairs": [
+   [
+    "The principal spoke at the meeting of the whole school.",
+    "The principal spoke at the lunch."
+   ],
+   [
+    "The students gathered for the meeting of the whole school.",
+    "The students gathered for the exam."
+   ],
+   [
+    "We sat in the hall during the meeting of the whole school.",
+    "We sat in the hall during the lunch."
+   ]
+  ]
+ },
+ {
+  "word": "defect",
+  "sentences": [
+   "The car has a defect in the brakes.",
+   "The company found a defect.",
+   "We returned the toy because of a defect."
+  ],
+  "plainMeaning": "a fault or problem in something that was made",
+  "everyday": "fault in how something was made",
+  "everydays": [
+   "fault in how something was made",
+   "fault in how something was made",
+   "fault in how something was made"
+  ],
+  "hebrew": "פגם",
+  "decoys": [
+   "label",
+   "price"
+  ],
+  "pairs": [
+   [
+    "The car has a fault in how something was made in the brakes.",
+    "The car has a label in the brakes."
+   ],
+   [
+    "The company found a fault in how something was made.",
+    "The company found a price."
+   ],
+   [
+    "We returned the toy because of a fault in how something was made.",
+    "We returned the toy because of a label."
+   ]
+  ]
+ },
+ {
+  "word": "invasion",
+  "sentences": [
+   "The invasion began at dawn.",
+   "The country prepared for the invasion.",
+   "Thousands fled during the invasion."
+  ],
+  "plainMeaning": "an attack in which an army enters another country",
+  "everyday": "attack that sends an army into another country",
+  "everydays": [
+   "attack that sends an army into another country",
+   "attack that sends an army into another country",
+   "attack that sends an army into another country"
+  ],
+  "hebrew": "פלישה",
+  "decoys": [
+   "holiday",
+   "trade"
+  ],
+  "pairs": [
+   [
+    "The attack that sends an army into another country began at dawn.",
+    "The holiday began at dawn."
+   ],
+   [
+    "The country prepared for the attack that sends an army into another country.",
+    "The country prepared for the holiday."
+   ],
+   [
+    "Thousands fled during the attack that sends an army into another country.",
+    "Thousands fled during the trade."
+   ]
+  ]
+ },
+ {
+  "word": "layout",
+  "sentences": [
+   "The designer changed the layout.",
+   "The new layout makes the room bigger.",
+   "Check the layout of the page before printing."
+  ],
+  "plainMeaning": "the way the parts of something are arranged",
+  "everyday": "arrangement of the parts",
+  "everydays": [
+   "arrangement of the parts",
+   "arrangement of the parts",
+   "arrangement of the parts"
+  ],
+  "hebrew": "פריסה",
+  "decoys": [
+   "topic",
+   "price"
+  ],
+  "pairs": [
+   [
+    "The designer changed the arrangement of the parts.",
+    "The designer changed the topic."
+   ],
+   [
+    "The new arrangement of the parts makes the room bigger.",
+    "The new price makes the room bigger."
+   ],
+   [
+    "Check the arrangement of the parts of the page before printing.",
+    "Check the topic of the page before printing."
+   ]
+  ]
+ },
+ {
+  "word": "leisure",
+  "sentences": [
+   "He reads for leisure.",
+   "She has little leisure.",
+   "They spent their leisure at the beach."
+  ],
+  "plainMeaning": "time when you are free to do what you enjoy",
+  "everyday": "free time",
+  "everydays": [
+   "free time",
+   "free time",
+   "free time"
+  ],
+  "hebrew": "פנאי",
+  "decoys": [
+   "traffic",
+   "danger"
+  ],
+  "pairs": [
+   [
+    "He reads for free time.",
+    "He reads for traffic."
+   ],
+   [
+    "She has little free time.",
+    "She has little danger."
+   ],
+   [
+    "They spent their free time at the beach.",
+    "They spent their danger at the beach."
+   ]
+  ]
+ },
+ {
+  "word": "node",
+  "sentences": [
+   "Each node connects to three others.",
+   "The network has a broken node.",
+   "Draw a dot at the node."
+  ],
+  "plainMeaning": "a point where two or more lines meet",
+  "everyday": "point where lines meet",
+  "everydays": [
+   "point where lines meet",
+   "point where lines meet",
+   "point where lines meet"
+  ],
+  "hebrew": "צומת",
+  "decoys": [
+   "line",
+   "circle"
+  ],
+  "pairs": [
+   [
+    "Each point where lines meet connects to three others.",
+    "Each line connects to three others."
+   ],
+   [
+    "The network has a broken point where lines meet.",
+    "The network has a broken circle."
+   ],
+   [
+    "Draw a dot at the point where lines meet.",
+    "Draw a dot at the circle."
+   ]
+  ]
+ },
+ {
+  "word": "probe",
+  "sentences": [
+   "The probe landed on Mars.",
+   "NASA launched a probe to Jupiter.",
+   "The probe sent back pictures."
+  ],
+  "plainMeaning": "a device sent into space or the sea to explore and send back information",
+  "everyday": "device sent to explore a place",
+  "everydays": [
+   "device sent to explore a place",
+   "device sent to explore a place",
+   "device sent to explore a place"
+  ],
+  "hebrew": "גשושית",
+  "decoys": [
+   "kettle",
+   "carpet"
+  ],
+  "pairs": [
+   [
+    "The device sent to explore a place landed on Mars.",
+    "The kettle landed on Mars."
+   ],
+   [
+    "NASA launched a device sent to explore a place to Jupiter.",
+    "NASA launched a carpet to Jupiter."
+   ],
+   [
+    "The device sent to explore a place sent back pictures.",
+    "The kettle sent back pictures."
+   ]
+  ]
+ },
+ {
+  "word": "realm",
+  "sentences": [
+   "The king ruled the realm.",
+   "Peace came to the realm.",
+   "Dragons lived in the realm."
+  ],
+  "plainMeaning": "a kingdom or country ruled by a king or queen",
+  "everyday": "kingdom",
+  "everydays": [
+   "kingdom",
+   "kingdom",
+   "kingdom"
+  ],
+  "hebrew": "ממלכה",
+  "decoys": [
+   "kitchen",
+   "sandwich"
+  ],
+  "pairs": [
+   [
+    "The king ruled the kingdom.",
+    "The king ruled the kitchen."
+   ],
+   [
+    "Peace came to the kingdom.",
+    "Peace came to the sandwich."
+   ],
+   [
+    "Dragons lived in the kingdom.",
+    "Dragons lived in the kitchen."
+   ]
+  ]
+ },
+ {
+  "word": "scenario",
+  "sentences": [
+   "In the worst scenario, we lose everything.",
+   "The teacher described a scenario.",
+   "The scenario is not likely."
+  ],
+  "plainMeaning": "a situation that you imagine might happen",
+  "everyday": "situation that might happen",
+  "everydays": [
+   "situation that might happen",
+   "situation that might happen",
+   "situation that might happen"
+  ],
+  "hebrew": "תרחיש",
+  "decoys": [
+   "building",
+   "spoon"
+  ],
+  "pairs": [
+   [
+    "In the worst situation that might happen, we lose everything.",
+    "In the worst building, we lose everything."
+   ],
+   [
+    "The teacher described a situation that might happen.",
+    "The teacher described a spoon."
+   ],
+   [
+    "The situation that might happen is not likely.",
+    "The building is not likely."
+   ]
+  ]
+ },
+ {
+  "word": "surplus",
+  "sentences": [
+   "The farm had a surplus of wheat.",
+   "The country sold its surplus.",
+   "The surplus was given to the poor."
+  ],
+  "plainMeaning": "an amount of something that is more than you need",
+  "everyday": "leftover supply",
+  "everydays": [
+   "leftover supply",
+   "leftover supply",
+   "leftover supply"
+  ],
+  "hebrew": "עודף",
+  "decoys": [
+   "debt",
+   "loss"
+  ],
+  "pairs": [
+   [
+    "The farm had a leftover supply of wheat.",
+    "The farm had a debt of wheat."
+   ],
+   [
+    "The country sold its leftover supply.",
+    "The country sold its loss."
+   ],
+   [
+    "The leftover supply was given to the poor.",
+    "The loss was given to the poor."
+   ]
+  ]
+ },
+ {
+  "word": "trajectory",
+  "sentences": [
+   "The rocket changed its trajectory.",
+   "The trajectory of the ball was high.",
+   "Scientists calculated the trajectory."
+  ],
+  "plainMeaning": "the curved path that a flying object follows",
+  "everyday": "path of a flying object",
+  "everydays": [
+   "path of a flying object",
+   "path of a flying object",
+   "path of a flying object"
+  ],
+  "hebrew": "מסלול",
+  "decoys": [
+   "weight",
+   "name"
+  ],
+  "pairs": [
+   [
+    "The rocket changed its path of a flying object.",
+    "The rocket changed its weight."
+   ],
+   [
+    "The path of a flying object of the ball was high.",
+    "The weight of the ball was high."
+   ],
+   [
+    "Scientists calculated the path of a flying object.",
+    "Scientists calculated the name."
+   ]
+  ]
+ }
+]

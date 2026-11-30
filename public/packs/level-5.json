@@ -1846,16 +1846,43 @@
     "l1Hebrew": "היבט"
   },
   {
-    "lemma": "assembly",
-    "level": 5,
-    "chillSentence": "All the students gathered in the gymnasium for the morning school assembly.",
-    "sharpSentence": "Automated robotics streamline the vehicle assembly process on the modern manufacturing factory floor.",
-    "l2Rephrase": "A gathering or putting parts together",
-    "synonymDistractors": [
-      "Quiet solitude",
-      "Spontaneous breakdown"
+    "word": "assembly",
+    "difficulty": 5,
+    "sentences": [
+      "The principal spoke at the assembly.",
+      "The students gathered for the assembly.",
+      "We sat in the hall during the assembly."
     ],
-    "l1Hebrew": "אסיפה / הרכבה"
+    "plainMeaning": "a meeting of all the students and teachers in a school",
+    "everyday": "meeting of the whole school",
+    "everydays": [
+      "meeting of the whole school",
+      "meeting of the whole school",
+      "meeting of the whole school"
+    ],
+    "trueMeaningPair": {
+      "correct": "The principal spoke at the meeting of the whole school.",
+      "flippedLogic": "The principal spoke at the lunch."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The principal spoke at the meeting of the whole school.",
+        "flippedLogic": "The principal spoke at the lunch."
+      },
+      {
+        "correct": "The students gathered for the meeting of the whole school.",
+        "flippedLogic": "The students gathered for the exam."
+      },
+      {
+        "correct": "We sat in the hall during the meeting of the whole school.",
+        "flippedLogic": "We sat in the hall during the lunch."
+      }
+    ],
+    "decoys": [
+      "lunch",
+      "exam"
+    ],
+    "hebrew": "אסיפה"
   },
   {
     "word": "assignment",

@@ -3791,16 +3791,43 @@
     "hebrew": "לפלוש"
   },
   {
-    "lemma": "invasion",
-    "level": 7,
-    "chillSentence": "Reading my diary is a total invasion of my privacy.",
-    "sharpSentence": "The viral invasion triggered a massive immune response within the organism.",
-    "l2Rephrase": "An unwanted entrance.",
-    "synonymDistractors": [
-      "Defense",
-      "Retreat"
+    "word": "invasion",
+    "difficulty": 7,
+    "sentences": [
+      "The invasion began at dawn.",
+      "The country prepared for the invasion.",
+      "Thousands fled during the invasion."
     ],
-    "l1Hebrew": "פלישה"
+    "plainMeaning": "an attack in which an army enters another country",
+    "everyday": "attack that sends an army into another country",
+    "everydays": [
+      "attack that sends an army into another country",
+      "attack that sends an army into another country",
+      "attack that sends an army into another country"
+    ],
+    "trueMeaningPair": {
+      "correct": "The attack that sends an army into another country began at dawn.",
+      "flippedLogic": "The holiday began at dawn."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The attack that sends an army into another country began at dawn.",
+        "flippedLogic": "The holiday began at dawn."
+      },
+      {
+        "correct": "The country prepared for the attack that sends an army into another country.",
+        "flippedLogic": "The country prepared for the holiday."
+      },
+      {
+        "correct": "Thousands fled during the attack that sends an army into another country.",
+        "flippedLogic": "Thousands fled during the trade."
+      }
+    ],
+    "decoys": [
+      "holiday",
+      "trade"
+    ],
+    "hebrew": "פלישה"
   },
   {
     "lemma": "inversion",

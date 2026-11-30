@@ -967,16 +967,43 @@
     "hebrew": "פרימיטיבי"
   },
   {
-    "lemma": "probe",
-    "level": 9,
-    "chillSentence": "Detectives used a long camera to probe the dark pipe.",
-    "sharpSentence": "Researchers launched a deep space probe to analyze atmospheric conditions on Mars.",
-    "l2Rephrase": "to investigate or a tool for testing",
-    "synonymDistractors": [
-      "protective shield",
-      "solid anchor"
+    "word": "probe",
+    "difficulty": 9,
+    "sentences": [
+      "The probe landed on Mars.",
+      "NASA launched a probe to Jupiter.",
+      "The probe sent back pictures."
     ],
-    "l1Hebrew": "חָקַר / גַּשָּׁשׁ"
+    "plainMeaning": "a device sent into space or the sea to explore and send back information",
+    "everyday": "device sent to explore a place",
+    "everydays": [
+      "device sent to explore a place",
+      "device sent to explore a place",
+      "device sent to explore a place"
+    ],
+    "trueMeaningPair": {
+      "correct": "The device sent to explore a place landed on Mars.",
+      "flippedLogic": "The kettle landed on Mars."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The device sent to explore a place landed on Mars.",
+        "flippedLogic": "The kettle landed on Mars."
+      },
+      {
+        "correct": "NASA launched a device sent to explore a place to Jupiter.",
+        "flippedLogic": "NASA launched a carpet to Jupiter."
+      },
+      {
+        "correct": "The device sent to explore a place sent back pictures.",
+        "flippedLogic": "The kettle sent back pictures."
+      }
+    ],
+    "decoys": [
+      "kettle",
+      "carpet"
+    ],
+    "hebrew": "גשושית"
   },
   {
     "word": "problematic",
@@ -2198,17 +2225,43 @@
     "hebrew": "ריאליסטי"
   },
   {
-    "lemma": "realm",
-    "level": 9,
-    "passCode": null,
-    "chillSentence": "Fantasy books always transport readers into a magical and exciting realm.",
-    "sharpSentence": "Quantum mechanics operates in the realm of subatomic particles and extremely small scales.",
-    "l2Rephrase": "an area of study or activity",
-    "synonymDistractors": [
-      "physical boundary",
-      "concrete object"
+    "word": "realm",
+    "difficulty": 9,
+    "sentences": [
+      "The king ruled the realm.",
+      "Peace came to the realm.",
+      "Dragons lived in the realm."
     ],
-    "l1Hebrew": "תחום"
+    "plainMeaning": "a kingdom or country ruled by a king or queen",
+    "everyday": "kingdom",
+    "everydays": [
+      "kingdom",
+      "kingdom",
+      "kingdom"
+    ],
+    "trueMeaningPair": {
+      "correct": "The king ruled the kingdom.",
+      "flippedLogic": "The king ruled the kitchen."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The king ruled the kingdom.",
+        "flippedLogic": "The king ruled the kitchen."
+      },
+      {
+        "correct": "Peace came to the kingdom.",
+        "flippedLogic": "Peace came to the sandwich."
+      },
+      {
+        "correct": "Dragons lived in the kingdom.",
+        "flippedLogic": "Dragons lived in the kitchen."
+      }
+    ],
+    "decoys": [
+      "kitchen",
+      "sandwich"
+    ],
+    "hebrew": "ממלכה"
   },
   {
     "lemma": "receptor",
@@ -3112,16 +3165,43 @@
     "hebrew": "לפזר"
   },
   {
-    "lemma": "scenario",
-    "level": 9,
-    "chillSentence": "Let us consider a happy scenario where we finish early.",
-    "sharpSentence": "Emergency response teams must prepare for every possible catastrophic scenario during drills.",
-    "l2Rephrase": "A planned sequence of events",
-    "synonymDistractors": [
-      "random guess",
-      "historical fact"
+    "word": "scenario",
+    "difficulty": 9,
+    "sentences": [
+      "In the worst scenario, we lose everything.",
+      "The teacher described a scenario.",
+      "The scenario is not likely."
     ],
-    "l1Hebrew": "תַּרְחִישׁ"
+    "plainMeaning": "a situation that you imagine might happen",
+    "everyday": "situation that might happen",
+    "everydays": [
+      "situation that might happen",
+      "situation that might happen",
+      "situation that might happen"
+    ],
+    "trueMeaningPair": {
+      "correct": "In the worst situation that might happen, we lose everything.",
+      "flippedLogic": "In the worst building, we lose everything."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "In the worst situation that might happen, we lose everything.",
+        "flippedLogic": "In the worst building, we lose everything."
+      },
+      {
+        "correct": "The teacher described a situation that might happen.",
+        "flippedLogic": "The teacher described a spoon."
+      },
+      {
+        "correct": "The situation that might happen is not likely.",
+        "flippedLogic": "The building is not likely."
+      }
+    ],
+    "decoys": [
+      "building",
+      "spoon"
+    ],
+    "hebrew": "תרחיש"
   },
   {
     "word": "scholarship",
