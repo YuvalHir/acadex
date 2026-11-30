@@ -3463,16 +3463,43 @@
     "hebrew": "לתפוס / לראות"
   },
   {
-    "lemma": "routine",
-    "level": 4,
-    "chillSentence": "My morning routine always includes a hot cup of fresh coffee.",
-    "sharpSentence": "Establishing a consistent experimental routine ensures reliable and reproducible data collection.",
-    "l2Rephrase": "A regular sequence of actions",
-    "synonymDistractors": [
-      "Random event",
-      "Sudden change"
+    "word": "routine",
+    "difficulty": 4,
+    "sentences": [
+      "He broke his routine.",
+      "Exercise is part of her routine.",
+      "The new job changed his routine."
     ],
-    "l1Hebrew": "שגרה"
+    "plainMeaning": "the usual way that you do things every day",
+    "everyday": "usual way of doing things every day",
+    "everydays": [
+      "usual way of doing things every day",
+      "usual way of doing things every day",
+      "usual way of doing things every day"
+    ],
+    "trueMeaningPair": {
+      "correct": "He broke his usual way of doing things every day.",
+      "flippedLogic": "He broke his surprise."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He broke his usual way of doing things every day.",
+        "flippedLogic": "He broke his surprise."
+      },
+      {
+        "correct": "Exercise is part of her usual way of doing things every day.",
+        "flippedLogic": "Exercise is part of her accident."
+      },
+      {
+        "correct": "The new job changed his usual way of doing things every day.",
+        "flippedLogic": "The new job changed his surprise."
+      }
+    ],
+    "decoys": [
+      "surprise",
+      "accident"
+    ],
+    "hebrew": "שגרה"
   },
   {
     "word": "sink",
@@ -9937,16 +9964,43 @@
     "l1Hebrew": "היווצרות"
   },
   {
-    "lemma": "deposit",
-    "level": 4,
-    "chillSentence": "I need to deposit some cash at the local bank.",
-    "sharpSentence": "Rivers deposit rich alluvial sediment along their floodplains during seasonal flooding events.",
-    "l2Rephrase": "to put money into an account",
-    "synonymDistractors": [
-      "to withdraw funds",
-      "to spend freely"
+    "word": "deposit",
+    "difficulty": 4,
+    "sentences": [
+      "He made a deposit at the bank.",
+      "The deposit reached her account.",
+      "She checked the deposit on her phone."
     ],
-    "l1Hebrew": "להפקיד"
+    "plainMeaning": "money that you put into a bank account",
+    "everyday": "payment into a bank account",
+    "everydays": [
+      "payment into a bank account",
+      "payment into a bank account",
+      "payment into a bank account"
+    ],
+    "trueMeaningPair": {
+      "correct": "He made a payment into a bank account at the bank.",
+      "flippedLogic": "He made a bill at the bank."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He made a payment into a bank account at the bank.",
+        "flippedLogic": "He made a bill at the bank."
+      },
+      {
+        "correct": "The payment into a bank account reached her account.",
+        "flippedLogic": "The tax reached her account."
+      },
+      {
+        "correct": "She checked the payment into a bank account on her phone.",
+        "flippedLogic": "She checked the bill on her phone."
+      }
+    ],
+    "decoys": [
+      "bill",
+      "tax"
+    ],
+    "hebrew": "הפקדה"
   },
   {
     "word": "pleasant",
@@ -10007,16 +10061,43 @@
     "l1Hebrew": "הקמה / מוסד"
   },
   {
-    "lemma": "summary",
-    "level": 4,
-    "chillSentence": "Please read the chapter summary before our group meeting tonight.",
-    "sharpSentence": "The executive summary highlights the primary findings of the comprehensive environmental impact report.",
-    "l2Rephrase": "A brief statement of main points.",
-    "synonymDistractors": [
-      "Full transcript",
-      "Complex puzzle"
+    "word": "summary",
+    "difficulty": 4,
+    "sentences": [
+      "Write a summary of the story.",
+      "She read a summary of the book.",
+      "The summary is only one page."
     ],
-    "l1Hebrew": "סיכום"
+    "plainMeaning": "a short version of something that gives only the main points",
+    "everyday": "short version with the main points",
+    "everydays": [
+      "short version with the main points",
+      "short version with the main points",
+      "short version with the main points"
+    ],
+    "trueMeaningPair": {
+      "correct": "Write a short version with the main points of the story.",
+      "flippedLogic": "Write a headline of the story."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Write a short version with the main points of the story.",
+        "flippedLogic": "Write a headline of the story."
+      },
+      {
+        "correct": "She read a short version with the main points of the book.",
+        "flippedLogic": "She read a question of the book."
+      },
+      {
+        "correct": "The short version with the main points is only one page.",
+        "flippedLogic": "The headline is only one page."
+      }
+    ],
+    "decoys": [
+      "headline",
+      "question"
+    ],
+    "hebrew": "סיכום"
   },
   {
     "word": "rough",
@@ -10715,16 +10796,43 @@
     "hebrew": "עוף"
   },
   {
-    "lemma": "anxiety",
-    "level": 4,
-    "chillSentence": "Public speaking always brings a lot of anxiety for me.",
-    "sharpSentence": "Chronic workplace stress can trigger severe clinical anxiety and insomnia.",
-    "l2Rephrase": "feeling of worry or nervousness",
-    "synonymDistractors": [
-      "calm relaxation",
-      "sudden joy"
+    "word": "anxiety",
+    "difficulty": 4,
+    "sentences": [
+      "She felt anxiety before the exam.",
+      "His anxiety kept him awake.",
+      "Music can reduce anxiety."
     ],
-    "l1Hebrew": "חרדה"
+    "plainMeaning": "a strong feeling of worry or fear",
+    "everyday": "strong worry",
+    "everydays": [
+      "strong worry",
+      "strong worry",
+      "strong worry"
+    ],
+    "trueMeaningPair": {
+      "correct": "She felt strong worry before the exam.",
+      "flippedLogic": "She felt joy before the exam."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She felt strong worry before the exam.",
+        "flippedLogic": "She felt joy before the exam."
+      },
+      {
+        "correct": "His strong worry kept him awake.",
+        "flippedLogic": "His hunger kept him awake."
+      },
+      {
+        "correct": "Music can reduce strong worry.",
+        "flippedLogic": "Music can reduce hunger."
+      }
+    ],
+    "decoys": [
+      "joy",
+      "hunger"
+    ],
+    "hebrew": "חרדה"
   },
   {
     "word": "virus",
@@ -11696,16 +11804,43 @@
     "l1Hebrew": "קֶטַע"
   },
   {
-    "lemma": "custom",
-    "level": 4,
-    "chillSentence": "It is an old family custom to bake bread together.",
-    "sharpSentence": "Local craftspeople preserve traditional manufacturing methods as an important cultural custom for future generations.",
-    "l2Rephrase": "a traditional practice or habit",
-    "synonymDistractors": [
-      "a strict law",
-      "a random event"
+    "word": "custom",
+    "difficulty": 4,
+    "sentences": [
+      "It is a custom to remove your shoes.",
+      "This custom began long ago.",
+      "Each country has its own custom."
     ],
-    "l1Hebrew": "מִנְהָג"
+    "plainMeaning": "a tradition that people in a place or group follow",
+    "everyday": "tradition that a group follows",
+    "everydays": [
+      "tradition that a group follows",
+      "tradition that a group follows",
+      "tradition that a group follows"
+    ],
+    "trueMeaningPair": {
+      "correct": "It is a tradition that a group follows to remove your shoes.",
+      "flippedLogic": "It is a machine to remove your shoes."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It is a tradition that a group follows to remove your shoes.",
+        "flippedLogic": "It is a machine to remove your shoes."
+      },
+      {
+        "correct": "This tradition that a group follows began long ago.",
+        "flippedLogic": "This coin began long ago."
+      },
+      {
+        "correct": "Each country has its own tradition that a group follows.",
+        "flippedLogic": "Each country has its own coin."
+      }
+    ],
+    "decoys": [
+      "machine",
+      "coin"
+    ],
+    "hebrew": "מנהג"
   },
   {
     "word": "adapt",
@@ -12124,16 +12259,43 @@
     "l1Hebrew": "תִּמְרֵץ"
   },
   {
-    "lemma": "league",
-    "level": 4,
-    "chillSentence": "Our local soccer team joined a competitive regional sports league.",
-    "sharpSentence": "The research institution operates in a completely different league regarding quantum computing advancements.",
-    "l2Rephrase": "A group of competing teams or organizations",
-    "synonymDistractors": [
-      "Heavy physical weight",
-      "Long distance measurement"
+    "word": "league",
+    "difficulty": 4,
+    "sentences": [
+      "Our team won the league.",
+      "She plays in a local league.",
+      "The league has twelve teams."
     ],
-    "l1Hebrew": "ליגה"
+    "plainMeaning": "a group of sports teams that play against each other",
+    "everyday": "group of teams that play each other",
+    "everydays": [
+      "group of teams that play each other",
+      "group of teams that play each other",
+      "group of teams that play each other"
+    ],
+    "trueMeaningPair": {
+      "correct": "Our team won the group of teams that play each other.",
+      "flippedLogic": "Our team won the stadium."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Our team won the group of teams that play each other.",
+        "flippedLogic": "Our team won the stadium."
+      },
+      {
+        "correct": "She plays in a local group of teams that play each other.",
+        "flippedLogic": "She plays in a local stadium."
+      },
+      {
+        "correct": "The group of teams that play each other has twelve teams.",
+        "flippedLogic": "The whistle has twelve teams."
+      }
+    ],
+    "decoys": [
+      "stadium",
+      "whistle"
+    ],
+    "hebrew": "ליגה"
   },
   {
     "lemma": "dialog",
@@ -12338,16 +12500,43 @@
     "hebrew": "לדחות / לפטר"
   },
   {
-    "lemma": "margin",
-    "level": 4,
-    "chillSentence": "Please write your name clearly in the left page margin.",
-    "sharpSentence": "The narrow profit margin requires companies to optimize their supply chain logistics continuously.",
-    "l2Rephrase": "The empty space at the edge",
-    "synonymDistractors": [
-      "Central core",
-      "Maximum capacity"
+    "word": "margin",
+    "difficulty": 4,
+    "sentences": [
+      "He wrote a note in the margin.",
+      "Leave a wide margin on the page.",
+      "The margin is two centimeters."
     ],
-    "l1Hebrew": "שוליים"
+    "plainMeaning": "the empty space at the edge of a page",
+    "everyday": "empty space at the edge of a page",
+    "everydays": [
+      "empty space at the edge of a page",
+      "empty space at the edge of a page",
+      "empty space at the edge of a page"
+    ],
+    "trueMeaningPair": {
+      "correct": "He wrote a note in the empty space at the edge of a page.",
+      "flippedLogic": "He wrote a note in the title."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He wrote a note in the empty space at the edge of a page.",
+        "flippedLogic": "He wrote a note in the title."
+      },
+      {
+        "correct": "Leave a wide empty space at the edge of a page on the page.",
+        "flippedLogic": "Leave a wide title on the page."
+      },
+      {
+        "correct": "The empty space at the edge of a page is two centimeters.",
+        "flippedLogic": "The photo is two centimeters."
+      }
+    ],
+    "decoys": [
+      "title",
+      "photo"
+    ],
+    "hebrew": "שוליים"
   },
   {
     "word": "beneath",
@@ -12576,16 +12765,43 @@
     "hebrew": "להעז"
   },
   {
-    "lemma": "barrier",
-    "level": 4,
-    "chillSentence": "Language can sometimes be a tough barrier during international travel.",
-    "sharpSentence": "The blood-brain barrier protects neural tissue from circulating pathogens and toxins.",
-    "l2Rephrase": "an obstacle that prevents progress",
-    "synonymDistractors": [
-      "an open pathway",
-      "a helpful bridge"
+    "word": "barrier",
+    "difficulty": 4,
+    "sentences": [
+      "The police put up a barrier.",
+      "The car crashed into the barrier.",
+      "A barrier stopped the crowd."
     ],
-    "l1Hebrew": "מחסום"
+    "plainMeaning": "a fence, wall or other thing that blocks the way",
+    "everyday": "fence or wall that blocks the way",
+    "everydays": [
+      "fence or wall that blocks the way",
+      "fence or wall that blocks the way",
+      "fence or wall that blocks the way"
+    ],
+    "trueMeaningPair": {
+      "correct": "The police put up a fence or wall that blocks the way.",
+      "flippedLogic": "The police put up a ladder."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The police put up a fence or wall that blocks the way.",
+        "flippedLogic": "The police put up a ladder."
+      },
+      {
+        "correct": "The car crashed into the fence or wall that blocks the way.",
+        "flippedLogic": "The car crashed into the bridge."
+      },
+      {
+        "correct": "A fence or wall that blocks the way stopped the crowd.",
+        "flippedLogic": "A ladder stopped the crowd."
+      }
+    ],
+    "decoys": [
+      "ladder",
+      "bridge"
+    ],
+    "hebrew": "מחסום"
   },
   {
     "lemma": "rid",
@@ -12855,16 +13071,43 @@
     "l1Hebrew": "להחזיק, להיות בעלים של"
   },
   {
-    "lemma": "permission",
-    "level": 4,
-    "chillSentence": "You need to ask for permission before leaving early.",
-    "sharpSentence": "Access control policies ensure that only authorized personnel obtain permission to modify the database.",
-    "l2Rephrase": "official consent to do something",
-    "synonymDistractors": [
-      "a written ticket",
-      "a polite greeting"
+    "word": "permission",
+    "difficulty": 4,
+    "sentences": [
+      "You need my permission.",
+      "She asked for permission to leave early.",
+      "He got permission from his parents."
     ],
-    "l1Hebrew": "רשות"
+    "plainMeaning": "the act of allowing someone to do something",
+    "everyday": "approval",
+    "everydays": [
+      "approval",
+      "approval",
+      "approval"
+    ],
+    "trueMeaningPair": {
+      "correct": "You need my approval.",
+      "flippedLogic": "You need my mistake."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "You need my approval.",
+        "flippedLogic": "You need my mistake."
+      },
+      {
+        "correct": "She asked for approval to leave early.",
+        "flippedLogic": "She asked for gift to leave early."
+      },
+      {
+        "correct": "He got approval from his parents.",
+        "flippedLogic": "He got mistake from his parents."
+      }
+    ],
+    "decoys": [
+      "mistake",
+      "gift"
+    ],
+    "hebrew": "רשות"
   },
   {
     "word": "valley",
@@ -13531,28 +13774,82 @@
     "hebrew": "להתפוצץ"
   },
   {
-    "lemma": "privilege",
-    "level": 4,
-    "chillSentence": "Driving a car feels like a special privilege today.",
-    "sharpSentence": "Access to the classified archives remains a restricted privilege reserved for senior researchers.",
-    "l2Rephrase": "a special advantage or right",
-    "synonymDistractors": [
-      "a heavy daily duty",
-      "an unavoidable penalty"
+    "word": "privilege",
+    "difficulty": 4,
+    "sentences": [
+      "Voting is a privilege.",
+      "He enjoyed the privilege of meeting the king.",
+      "Wealth gave her every privilege."
     ],
-    "l1Hebrew": "זכות יתר"
+    "plainMeaning": "a special right or advantage that only some people have",
+    "everyday": "special right that few people have",
+    "everydays": [
+      "special right that few people have",
+      "special right that few people have",
+      "special right that few people have"
+    ],
+    "trueMeaningPair": {
+      "correct": "Voting is a special right that few people have.",
+      "flippedLogic": "Voting is a chore."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Voting is a special right that few people have.",
+        "flippedLogic": "Voting is a chore."
+      },
+      {
+        "correct": "He enjoyed the special right that few people have of meeting the king.",
+        "flippedLogic": "He enjoyed the insult of meeting the king."
+      },
+      {
+        "correct": "Wealth gave her every special right that few people have.",
+        "flippedLogic": "Wealth gave her every chore."
+      }
+    ],
+    "decoys": [
+      "chore",
+      "insult"
+    ],
+    "hebrew": "זכות יתר"
   },
   {
-    "lemma": "buyer",
-    "level": 4,
-    "chillSentence": "The eager buyer offered a great price for our house.",
-    "sharpSentence": "The corporate buyer secured exclusive rights to the newly developed software protocol.",
-    "l2Rephrase": "a person who purchases something",
-    "synonymDistractors": [
-      "a wholesale supplier",
-      "a strict regulator"
+    "word": "buyer",
+    "difficulty": 4,
+    "sentences": [
+      "The buyer paid in cash.",
+      "We found a buyer for our house.",
+      "The buyer asked for a discount."
     ],
-    "l1Hebrew": "קונה"
+    "plainMeaning": "a person who buys something",
+    "everyday": "person who is buying something",
+    "everydays": [
+      "person who is buying something",
+      "person who is buying something",
+      "person who is buying something"
+    ],
+    "trueMeaningPair": {
+      "correct": "The person who is buying something paid in cash.",
+      "flippedLogic": "The thief paid in cash."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The person who is buying something paid in cash.",
+        "flippedLogic": "The thief paid in cash."
+      },
+      {
+        "correct": "We found a person who is buying something for our house.",
+        "flippedLogic": "We found a guard for our house."
+      },
+      {
+        "correct": "The person who is buying something asked for a discount.",
+        "flippedLogic": "The guard asked for a discount."
+      }
+    ],
+    "decoys": [
+      "thief",
+      "guard"
+    ],
+    "hebrew": "קונה"
   },
   {
     "word": "mutual",

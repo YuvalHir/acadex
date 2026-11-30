@@ -1,0 +1,376 @@
+[
+ {
+  "word": "routine",
+  "sentences": [
+   "He broke his routine.",
+   "Exercise is part of her routine.",
+   "The new job changed his routine."
+  ],
+  "plainMeaning": "the usual way that you do things every day",
+  "everyday": "usual way of doing things every day",
+  "everydays": [
+   "usual way of doing things every day",
+   "usual way of doing things every day",
+   "usual way of doing things every day"
+  ],
+  "hebrew": "שגרה",
+  "decoys": [
+   "surprise",
+   "accident"
+  ],
+  "pairs": [
+   [
+    "He broke his usual way of doing things every day.",
+    "He broke his surprise."
+   ],
+   [
+    "Exercise is part of her usual way of doing things every day.",
+    "Exercise is part of her accident."
+   ],
+   [
+    "The new job changed his usual way of doing things every day.",
+    "The new job changed his surprise."
+   ]
+  ]
+ },
+ {
+  "word": "summary",
+  "sentences": [
+   "Write a summary of the story.",
+   "She read a summary of the book.",
+   "The summary is only one page."
+  ],
+  "plainMeaning": "a short version of something that gives only the main points",
+  "everyday": "short version with the main points",
+  "everydays": [
+   "short version with the main points",
+   "short version with the main points",
+   "short version with the main points"
+  ],
+  "hebrew": "סיכום",
+  "decoys": [
+   "headline",
+   "question"
+  ],
+  "pairs": [
+   [
+    "Write a short version with the main points of the story.",
+    "Write a headline of the story."
+   ],
+   [
+    "She read a short version with the main points of the book.",
+    "She read a question of the book."
+   ],
+   [
+    "The short version with the main points is only one page.",
+    "The headline is only one page."
+   ]
+  ]
+ },
+ {
+  "word": "buyer",
+  "sentences": [
+   "The buyer paid in cash.",
+   "We found a buyer for our house.",
+   "The buyer asked for a discount."
+  ],
+  "plainMeaning": "a person who buys something",
+  "everyday": "person who is buying something",
+  "everydays": [
+   "person who is buying something",
+   "person who is buying something",
+   "person who is buying something"
+  ],
+  "hebrew": "קונה",
+  "decoys": [
+   "thief",
+   "guard"
+  ],
+  "pairs": [
+   [
+    "The person who is buying something paid in cash.",
+    "The thief paid in cash."
+   ],
+   [
+    "We found a person who is buying something for our house.",
+    "We found a guard for our house."
+   ],
+   [
+    "The person who is buying something asked for a discount.",
+    "The guard asked for a discount."
+   ]
+  ]
+ },
+ {
+  "word": "league",
+  "sentences": [
+   "Our team won the league.",
+   "She plays in a local league.",
+   "The league has twelve teams."
+  ],
+  "plainMeaning": "a group of sports teams that play against each other",
+  "everyday": "group of teams that play each other",
+  "everydays": [
+   "group of teams that play each other",
+   "group of teams that play each other",
+   "group of teams that play each other"
+  ],
+  "hebrew": "ליגה",
+  "decoys": [
+   "stadium",
+   "whistle"
+  ],
+  "pairs": [
+   [
+    "Our team won the group of teams that play each other.",
+    "Our team won the stadium."
+   ],
+   [
+    "She plays in a local group of teams that play each other.",
+    "She plays in a local stadium."
+   ],
+   [
+    "The group of teams that play each other has twelve teams.",
+    "The whistle has twelve teams."
+   ]
+  ]
+ },
+ {
+  "word": "barrier",
+  "sentences": [
+   "The police put up a barrier.",
+   "The car crashed into the barrier.",
+   "A barrier stopped the crowd."
+  ],
+  "plainMeaning": "a fence, wall or other thing that blocks the way",
+  "everyday": "fence or wall that blocks the way",
+  "everydays": [
+   "fence or wall that blocks the way",
+   "fence or wall that blocks the way",
+   "fence or wall that blocks the way"
+  ],
+  "hebrew": "מחסום",
+  "decoys": [
+   "ladder",
+   "bridge"
+  ],
+  "pairs": [
+   [
+    "The police put up a fence or wall that blocks the way.",
+    "The police put up a ladder."
+   ],
+   [
+    "The car crashed into the fence or wall that blocks the way.",
+    "The car crashed into the bridge."
+   ],
+   [
+    "A fence or wall that blocks the way stopped the crowd.",
+    "A ladder stopped the crowd."
+   ]
+  ]
+ },
+ {
+  "word": "permission",
+  "sentences": [
+   "You need my permission.",
+   "She asked for permission to leave early.",
+   "He got permission from his parents."
+  ],
+  "plainMeaning": "the act of allowing someone to do something",
+  "everyday": "approval",
+  "everydays": [
+   "approval",
+   "approval",
+   "approval"
+  ],
+  "hebrew": "רשות",
+  "decoys": [
+   "mistake",
+   "gift"
+  ],
+  "pairs": [
+   [
+    "You need my approval.",
+    "You need my mistake."
+   ],
+   [
+    "She asked for approval to leave early.",
+    "She asked for gift to leave early."
+   ],
+   [
+    "He got approval from his parents.",
+    "He got mistake from his parents."
+   ]
+  ]
+ },
+ {
+  "word": "deposit",
+  "sentences": [
+   "He made a deposit at the bank.",
+   "The deposit reached her account.",
+   "She checked the deposit on her phone."
+  ],
+  "plainMeaning": "money that you put into a bank account",
+  "everyday": "payment into a bank account",
+  "everydays": [
+   "payment into a bank account",
+   "payment into a bank account",
+   "payment into a bank account"
+  ],
+  "hebrew": "הפקדה",
+  "decoys": [
+   "bill",
+   "tax"
+  ],
+  "pairs": [
+   [
+    "He made a payment into a bank account at the bank.",
+    "He made a bill at the bank."
+   ],
+   [
+    "The payment into a bank account reached her account.",
+    "The tax reached her account."
+   ],
+   [
+    "She checked the payment into a bank account on her phone.",
+    "She checked the bill on her phone."
+   ]
+  ]
+ },
+ {
+  "word": "anxiety",
+  "sentences": [
+   "She felt anxiety before the exam.",
+   "His anxiety kept him awake.",
+   "Music can reduce anxiety."
+  ],
+  "plainMeaning": "a strong feeling of worry or fear",
+  "everyday": "strong worry",
+  "everydays": [
+   "strong worry",
+   "strong worry",
+   "strong worry"
+  ],
+  "hebrew": "חרדה",
+  "decoys": [
+   "joy",
+   "hunger"
+  ],
+  "pairs": [
+   [
+    "She felt strong worry before the exam.",
+    "She felt joy before the exam."
+   ],
+   [
+    "His strong worry kept him awake.",
+    "His hunger kept him awake."
+   ],
+   [
+    "Music can reduce strong worry.",
+    "Music can reduce hunger."
+   ]
+  ]
+ },
+ {
+  "word": "custom",
+  "sentences": [
+   "It is a custom to remove your shoes.",
+   "This custom began long ago.",
+   "Each country has its own custom."
+  ],
+  "plainMeaning": "a tradition that people in a place or group follow",
+  "everyday": "tradition that a group follows",
+  "everydays": [
+   "tradition that a group follows",
+   "tradition that a group follows",
+   "tradition that a group follows"
+  ],
+  "hebrew": "מנהג",
+  "decoys": [
+   "machine",
+   "coin"
+  ],
+  "pairs": [
+   [
+    "It is a tradition that a group follows to remove your shoes.",
+    "It is a machine to remove your shoes."
+   ],
+   [
+    "This tradition that a group follows began long ago.",
+    "This coin began long ago."
+   ],
+   [
+    "Each country has its own tradition that a group follows.",
+    "Each country has its own coin."
+   ]
+  ]
+ },
+ {
+  "word": "privilege",
+  "sentences": [
+   "Voting is a privilege.",
+   "He enjoyed the privilege of meeting the king.",
+   "Wealth gave her every privilege."
+  ],
+  "plainMeaning": "a special right or advantage that only some people have",
+  "everyday": "special right that few people have",
+  "everydays": [
+   "special right that few people have",
+   "special right that few people have",
+   "special right that few people have"
+  ],
+  "hebrew": "זכות יתר",
+  "decoys": [
+   "chore",
+   "insult"
+  ],
+  "pairs": [
+   [
+    "Voting is a special right that few people have.",
+    "Voting is a chore."
+   ],
+   [
+    "He enjoyed the special right that few people have of meeting the king.",
+    "He enjoyed the insult of meeting the king."
+   ],
+   [
+    "Wealth gave her every special right that few people have.",
+    "Wealth gave her every chore."
+   ]
+  ]
+ },
+ {
+  "word": "margin",
+  "sentences": [
+   "He wrote a note in the margin.",
+   "Leave a wide margin on the page.",
+   "The margin is two centimeters."
+  ],
+  "plainMeaning": "the empty space at the edge of a page",
+  "everyday": "empty space at the edge of a page",
+  "everydays": [
+   "empty space at the edge of a page",
+   "empty space at the edge of a page",
+   "empty space at the edge of a page"
+  ],
+  "hebrew": "שוליים",
+  "decoys": [
+   "title",
+   "photo"
+  ],
+  "pairs": [
+   [
+    "He wrote a note in the empty space at the edge of a page.",
+    "He wrote a note in the title."
+   ],
+   [
+    "Leave a wide empty space at the edge of a page on the page.",
+    "Leave a wide title on the page."
+   ],
+   [
+    "The empty space at the edge of a page is two centimeters.",
+    "The photo is two centimeters."
+   ]
+  ]
+ }
+]
