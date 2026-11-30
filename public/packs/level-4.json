@@ -1798,27 +1798,27 @@
       "The writer is still unknown."
     ],
     "plainMeaning": "not known by anyone",
-    "everyday": "not known",
+    "everyday": "a mystery",
     "everydays": [
-      "not known",
-      "not known",
-      "not known"
+      "a mystery",
+      "a mystery",
+      "a mystery"
     ],
     "trueMeaningPair": {
-      "correct": "The cause of the fire is not known.",
+      "correct": "The cause of the fire is a mystery.",
       "flippedLogic": "The cause of the fire is clear."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The cause of the fire is not known.",
+        "correct": "The cause of the fire is a mystery.",
         "flippedLogic": "The cause of the fire is clear."
       },
       {
-        "correct": "His name is not known.",
+        "correct": "His name is a mystery.",
         "flippedLogic": "His name is famous."
       },
       {
-        "correct": "The writer is still not known.",
+        "correct": "The writer is still a mystery.",
         "flippedLogic": "The writer is still famous."
       }
     ],
@@ -3504,27 +3504,27 @@
       "She cut the string with scissors."
     ],
     "plainMeaning": "a thin rope used for tying things",
-    "everyday": "thin rope for tying things",
+    "everyday": "rope",
     "everydays": [
-      "thin rope for tying things",
-      "thin rope",
-      "thin rope"
+      "rope",
+      "rope",
+      "rope"
     ],
     "trueMeaningPair": {
-      "correct": "He tied the box with a thin rope for tying things.",
+      "correct": "He tied the box with a rope.",
       "flippedLogic": "He tied the box with a chain."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He tied the box with a thin rope for tying things.",
+        "correct": "He tied the box with a rope.",
         "flippedLogic": "He tied the box with a chain."
       },
       {
-        "correct": "The kite hangs on a long thin rope.",
+        "correct": "The kite hangs on a long rope.",
         "flippedLogic": "The kite hangs on a long chain."
       },
       {
-        "correct": "She cut the thin rope with scissors.",
+        "correct": "She cut the rope with scissors.",
         "flippedLogic": "She cut the chain with scissors."
       }
     ],
@@ -3543,27 +3543,27 @@
       "The plane flew above the cloud."
     ],
     "plainMeaning": "a white or gray mass of water drops in the sky",
-    "everyday": "white or gray mass in the sky",
+    "everyday": "fog bank",
     "everydays": [
-      "white or gray mass in the sky",
-      "white or gray mass",
-      "white or gray mass in the sky"
+      "fog bank",
+      "fog bank",
+      "fog bank"
     ],
     "trueMeaningPair": {
-      "correct": "The sun went behind a white or gray mass in the sky.",
+      "correct": "The sun went behind a fog bank.",
       "flippedLogic": "The sun went behind a rock."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The sun went behind a white or gray mass in the sky.",
+        "correct": "The sun went behind a fog bank.",
         "flippedLogic": "The sun went behind a rock."
       },
       {
-        "correct": "There is not a white or gray mass in the sky.",
+        "correct": "There is not a fog bank in the sky.",
         "flippedLogic": "There is not a rock in the sky."
       },
       {
-        "correct": "The plane flew above the white or gray mass in the sky.",
+        "correct": "The plane flew above the fog bank.",
         "flippedLogic": "The plane flew above the wave."
       }
     ],
@@ -3655,27 +3655,27 @@
       "The hall was grand and full of light."
     ],
     "plainMeaning": "very large and impressive",
-    "everyday": "very large and impressive",
+    "everyday": "majestic",
     "everydays": [
-      "very large and impressive",
-      "very large and impressive",
-      "magnificent"
+      "majestic",
+      "majestic",
+      "majestic"
     ],
     "trueMeaningPair": {
-      "correct": "The hotel was very large and impressive.",
+      "correct": "The hotel was majestic.",
       "flippedLogic": "The hotel was tiny."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The hotel was very large and impressive.",
+        "correct": "The hotel was majestic.",
         "flippedLogic": "The hotel was tiny."
       },
       {
-        "correct": "The palace looks very large and impressive.",
+        "correct": "The palace looks majestic.",
         "flippedLogic": "The palace looks plain."
       },
       {
-        "correct": "The hall was magnificent and full of light.",
+        "correct": "The hall was majestic and full of light.",
         "flippedLogic": "The hall was plain and full of light."
       }
     ],
@@ -5549,27 +5549,27 @@
       "The children played by the stream."
     ],
     "plainMeaning": "a small, narrow river",
-    "everyday": "small narrow river",
+    "everyday": "brook",
     "everydays": [
-      "small narrow river",
-      "small narrow river",
-      "small narrow river"
+      "brook",
+      "brook",
+      "brook"
     ],
     "trueMeaningPair": {
-      "correct": "We crossed the small narrow river on stones.",
+      "correct": "We crossed the brook on stones.",
       "flippedLogic": "We crossed the lake on stones."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We crossed the small narrow river on stones.",
+        "correct": "We crossed the brook on stones.",
         "flippedLogic": "We crossed the lake on stones."
       },
       {
-        "correct": "A small narrow river runs through the village.",
+        "correct": "A brook runs through the village.",
         "flippedLogic": "A lake runs through the village."
       },
       {
-        "correct": "The children played by the small narrow river.",
+        "correct": "The children played by the brook.",
         "flippedLogic": "The children played by the ocean."
       }
     ],
@@ -8321,27 +8321,27 @@
       "There is a web in the corner."
     ],
     "plainMeaning": "a thin net of threads that a spider makes",
-    "everyday": "net that a spider makes",
+    "everyday": "silk net",
     "everydays": [
-      "net that a spider makes",
-      "net that a spider makes",
-      "net that a spider makes"
+      "silk net",
+      "silk net",
+      "silk net"
     ],
     "trueMeaningPair": {
-      "correct": "A spider sat in the middle of its net that a spider makes.",
+      "correct": "A spider sat in the middle of its silk net.",
       "flippedLogic": "A spider sat in the middle of its nest."
     },
     "trueMeaningPairs": [
       {
-        "correct": "A spider sat in the middle of its net that a spider makes.",
+        "correct": "A spider sat in the middle of its silk net.",
         "flippedLogic": "A spider sat in the middle of its nest."
       },
       {
-        "correct": "The fly got caught in the net that a spider makes.",
+        "correct": "The fly got caught in the silk net.",
         "flippedLogic": "The fly got caught in the cage."
       },
       {
-        "correct": "There is a net that a spider makes in the corner.",
+        "correct": "There is a silk net in the corner.",
         "flippedLogic": "There is a nest in the corner."
       }
     ],
@@ -8477,27 +8477,27 @@
       "The boy was afraid of the giant."
     ],
     "plainMeaning": "a creature in stories that is much bigger than a person",
-    "everyday": "person or creature that is much bigger than normal",
+    "everyday": "ogre",
     "everydays": [
-      "creature much bigger than a person",
-      "creature much bigger than a person",
-      "creature much bigger than a person"
+      "ogre",
+      "ogre",
+      "ogre"
     ],
     "trueMeaningPair": {
-      "correct": "In the story, a creature much bigger than a person lived on the hill.",
+      "correct": "In the story, an ogre lived on the hill.",
       "flippedLogic": "In the story, a dwarf lived on the hill."
     },
     "trueMeaningPairs": [
       {
-        "correct": "In the story, a creature much bigger than a person lived on the hill.",
+        "correct": "In the story, an ogre lived on the hill.",
         "flippedLogic": "In the story, a dwarf lived on the hill."
       },
       {
-        "correct": "The creature much bigger than a person stepped over the house.",
+        "correct": "The ogre stepped over the house.",
         "flippedLogic": "The dwarf stepped over the house."
       },
       {
-        "correct": "The boy was afraid of the creature much bigger than a person.",
+        "correct": "The boy was afraid of the ogre.",
         "flippedLogic": "The boy was afraid of the dwarf."
       }
     ],
@@ -8908,27 +8908,27 @@
       "A shadow moved across the floor."
     ],
     "plainMeaning": "the dark shape on a surface where light is blocked",
-    "everyday": "dark shape made when light is blocked",
+    "everyday": "silhouette",
     "everydays": [
-      "dark shape made when light is blocked",
-      "dark shape made when light is blocked",
-      "dark shape made when light is blocked"
+      "silhouette",
+      "silhouette",
+      "silhouette"
     ],
     "trueMeaningPair": {
-      "correct": "The tree made a long dark shape made when light is blocked.",
+      "correct": "The tree made a long silhouette.",
       "flippedLogic": "The tree made a long mirror."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The tree made a long dark shape made when light is blocked.",
+        "correct": "The tree made a long silhouette.",
         "flippedLogic": "The tree made a long mirror."
       },
       {
-        "correct": "I saw my dark shape made when light is blocked on the wall.",
+        "correct": "I saw my silhouette on the wall.",
         "flippedLogic": "I saw my mirror on the wall."
       },
       {
-        "correct": "A dark shape made when light is blocked moved across the floor.",
+        "correct": "A silhouette moved across the floor.",
         "flippedLogic": "A mirror moved across the floor."
       }
     ],
@@ -9620,27 +9620,27 @@
       "The bridge was built with iron."
     ],
     "plainMeaning": "a hard, heavy, gray metal",
-    "everyday": "hard gray metal",
+    "everyday": "steel",
     "everydays": [
-      "hard gray metal",
-      "hard gray metal",
-      "hard gray metal"
+      "steel",
+      "steel",
+      "steel"
     ],
     "trueMeaningPair": {
-      "correct": "The gate is made of hard gray metal.",
+      "correct": "The gate is made of steel.",
       "flippedLogic": "The gate is made of wood."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The gate is made of hard gray metal.",
+        "correct": "The gate is made of steel.",
         "flippedLogic": "The gate is made of wood."
       },
       {
-        "correct": "Blood contains hard gray metal.",
+        "correct": "Blood contains steel.",
         "flippedLogic": "Blood contains wood."
       },
       {
-        "correct": "The bridge was built with hard gray metal.",
+        "correct": "The bridge was built with steel.",
         "flippedLogic": "The bridge was built with glass."
       }
     ],
@@ -11788,27 +11788,27 @@
       "The surface of the wall is rough."
     ],
     "plainMeaning": "not smooth; having a bumpy surface",
-    "everyday": "not smooth",
+    "everyday": "bumpy",
     "everydays": [
-      "uneven",
-      "dry and bumpy",
-      "uneven"
+      "bumpy",
+      "bumpy",
+      "bumpy"
     ],
     "trueMeaningPair": {
-      "correct": "The road was very uneven.",
+      "correct": "The road was very bumpy.",
       "flippedLogic": "The road was very smooth."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The road was very uneven.",
+        "correct": "The road was very bumpy.",
         "flippedLogic": "The road was very smooth."
       },
       {
-        "correct": "His hands felt dry and bumpy.",
+        "correct": "His hands felt bumpy.",
         "flippedLogic": "His hands felt soft."
       },
       {
-        "correct": "The surface of the wall is uneven.",
+        "correct": "The surface of the wall is bumpy.",
         "flippedLogic": "The surface of the wall is smooth."
       }
     ],
@@ -13788,27 +13788,27 @@
       "Their reply was very prompt."
     ],
     "plainMeaning": "done quickly and without delay",
-    "everyday": "quick and on time",
+    "everyday": "speedy",
     "everydays": [
-      "quick and on time",
-      "quick and on time",
-      "quick and on time"
+      "speedy",
+      "speedy",
+      "speedy"
     ],
     "trueMeaningPair": {
-      "correct": "Her answer was quick and on time.",
+      "correct": "Her answer was speedy.",
       "flippedLogic": "Her answer was slow."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Her answer was quick and on time.",
+        "correct": "Her answer was speedy.",
         "flippedLogic": "Her answer was slow."
       },
       {
-        "correct": "The service was quick and on time.",
+        "correct": "The service was speedy.",
         "flippedLogic": "The service was slow."
       },
       {
-        "correct": "Their reply was very quick and on time.",
+        "correct": "Their reply was very speedy.",
         "flippedLogic": "Their reply was very late."
       }
     ],
@@ -14139,27 +14139,27 @@
       "The guide is very comprehensive."
     ],
     "plainMeaning": "including all or almost all the parts",
-    "everyday": "including everything",
+    "everyday": "thorough",
     "everydays": [
-      "complete",
-      "complete",
-      "complete"
+      "thorough",
+      "thorough",
+      "thorough"
     ],
     "trueMeaningPair": {
-      "correct": "The report was complete.",
+      "correct": "The report was thorough.",
       "flippedLogic": "The report was partial."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The report was complete.",
+        "correct": "The report was thorough.",
         "flippedLogic": "The report was partial."
       },
       {
-        "correct": "Her knowledge of history is complete.",
+        "correct": "Her knowledge of history is thorough.",
         "flippedLogic": "Her knowledge of history is partial."
       },
       {
-        "correct": "The guide is very complete.",
+        "correct": "The guide is very thorough.",
         "flippedLogic": "The guide is very brief."
       }
     ],
@@ -15203,27 +15203,27 @@
       "Fog filled the valley."
     ],
     "plainMeaning": "low land between hills or mountains",
-    "everyday": "low land between hills or mountains",
+    "everyday": "lowland",
     "everydays": [
-      "low land between hills",
-      "low land between hills",
-      "low land between hills"
+      "lowland",
+      "lowland",
+      "lowland"
     ],
     "trueMeaningPair": {
-      "correct": "The village lies in a green low land between hills.",
+      "correct": "The village lies in a green lowland.",
       "flippedLogic": "The village lies in a green peak."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The village lies in a green low land between hills.",
+        "correct": "The village lies in a green lowland.",
         "flippedLogic": "The village lies in a green peak."
       },
       {
-        "correct": "A river runs through the low land between hills.",
+        "correct": "A river runs through the lowland.",
         "flippedLogic": "A river runs through the peak."
       },
       {
-        "correct": "Fog filled the low land between hills.",
+        "correct": "Fog filled the lowland.",
         "flippedLogic": "Fog filled the cliff."
       }
     ],
@@ -15756,27 +15756,27 @@
       "The fire was made of coal."
     ],
     "plainMeaning": "a hard black rock that people burn for heat",
-    "everyday": "black rock that people burn for heat",
+    "everyday": "black fuel",
     "everydays": [
-      "black rock that people burn for heat",
-      "black rock that people burn for heat",
-      "black rock that people burn for heat"
+      "black fuel",
+      "black fuel",
+      "black fuel"
     ],
     "trueMeaningPair": {
-      "correct": "The old train burned black rock that people burn for heat.",
+      "correct": "The old train burned black fuel.",
       "flippedLogic": "The old train burned sand."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The old train burned black rock that people burn for heat.",
+        "correct": "The old train burned black fuel.",
         "flippedLogic": "The old train burned sand."
       },
       {
-        "correct": "They dug for black rock that people burn for heat in the mine.",
+        "correct": "They dug for black fuel in the mine.",
         "flippedLogic": "They dug for sand in the mine."
       },
       {
-        "correct": "The fire was made of black rock that people burn for heat.",
+        "correct": "The fire was made of black fuel.",
         "flippedLogic": "The fire was made of clay."
       }
     ],
@@ -16092,27 +16092,27 @@
       "The old rail goes through the forest."
     ],
     "plainMeaning": "a long metal bar that a train runs on",
-    "everyday": "metal bar that a train runs on",
+    "everyday": "track",
     "everydays": [
-      "metal track",
-      "metal track",
-      "metal track"
+      "track",
+      "track",
+      "track"
     ],
     "trueMeaningPair": {
-      "correct": "The train left the metal track.",
+      "correct": "The train left the track.",
       "flippedLogic": "The train left the road."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The train left the metal track.",
+        "correct": "The train left the track.",
         "flippedLogic": "The train left the road."
       },
       {
-        "correct": "A worker fixed the metal track.",
+        "correct": "A worker fixed the track.",
         "flippedLogic": "A worker fixed the road."
       },
       {
-        "correct": "The old metal track goes through the forest.",
+        "correct": "The old track goes through the forest.",
         "flippedLogic": "The old road goes through the forest."
       }
     ],
@@ -16929,27 +16929,27 @@
       "The player was too aggressive."
     ],
     "plainMeaning": "ready to attack or argue with others",
-    "everyday": "ready to attack others",
+    "everyday": "hostile",
     "everydays": [
-      "ready to attack",
-      "ready to attack",
-      "ready to attack"
+      "hostile",
+      "hostile",
+      "hostile"
     ],
     "trueMeaningPair": {
-      "correct": "The dog looked ready to attack.",
+      "correct": "The dog looked hostile.",
       "flippedLogic": "The dog looked friendly."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The dog looked ready to attack.",
+        "correct": "The dog looked hostile.",
         "flippedLogic": "The dog looked friendly."
       },
       {
-        "correct": "He became ready to attack when he lost.",
+        "correct": "He became hostile when he lost.",
         "flippedLogic": "He became calm when he lost."
       },
       {
-        "correct": "The player was too ready to attack.",
+        "correct": "The player was too hostile.",
         "flippedLogic": "The player was too friendly."
       }
     ],
@@ -17805,27 +17805,27 @@
       "The town center is historic."
     ],
     "plainMeaning": "important in the history of a place or people",
-    "everyday": "important in history",
+    "everyday": "memorable",
     "everydays": [
-      "important in history",
-      "important in history",
-      "important in history"
+      "memorable",
+      "memorable",
+      "memorable"
     ],
     "trueMeaningPair": {
-      "correct": "The old bridge is important in history.",
+      "correct": "The old bridge is memorable.",
       "flippedLogic": "The old bridge is modern."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The old bridge is important in history.",
+        "correct": "The old bridge is memorable.",
         "flippedLogic": "The old bridge is modern."
       },
       {
-        "correct": "That day was important in history.",
+        "correct": "That day was memorable.",
         "flippedLogic": "That day was ordinary."
       },
       {
-        "correct": "The town center is important in history.",
+        "correct": "The town center is memorable.",
         "flippedLogic": "The town center is modern."
       }
     ],
@@ -19193,27 +19193,27 @@
       "Her ideas began to evolve."
     ],
     "plainMeaning": "to change slowly over a long time",
-    "everyday": "change slowly over time",
+    "everyday": "develop",
     "everydays": [
-      "change little by little",
-      "change slowly over time",
-      "change slowly over time"
+      "develop",
+      "develop",
+      "develop"
     ],
     "trueMeaningPair": {
-      "correct": "Animals change little by little over millions of years.",
+      "correct": "Animals develop over millions of years.",
       "flippedLogic": "Animals freeze over millions of years."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Animals change little by little over millions of years.",
+        "correct": "Animals develop over millions of years.",
         "flippedLogic": "Animals freeze over millions of years."
       },
       {
-        "correct": "The language will change slowly over time.",
+        "correct": "The language will develop.",
         "flippedLogic": "The language will vanish."
       },
       {
-        "correct": "Her ideas began to change slowly over time.",
+        "correct": "Her ideas began to develop.",
         "flippedLogic": "Her ideas began to vanish."
       }
     ],
@@ -19283,27 +19283,27 @@
       "Good news can boost your mood."
     ],
     "plainMeaning": "to make something bigger or stronger",
-    "everyday": "make bigger or stronger",
+    "everyday": "lift",
     "everydays": [
-      "raise",
-      "raise",
-      "raise"
+      "lift",
+      "lift",
+      "lift"
     ],
     "trueMeaningPair": {
-      "correct": "Sleep can raise your energy.",
+      "correct": "Sleep can lift your energy.",
       "flippedLogic": "Sleep can lower your energy."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Sleep can raise your energy.",
+        "correct": "Sleep can lift your energy.",
         "flippedLogic": "Sleep can lower your energy."
       },
       {
-        "correct": "This will raise sales.",
+        "correct": "This will lift sales.",
         "flippedLogic": "This will lower sales."
       },
       {
-        "correct": "Good news can raise your mood.",
+        "correct": "Good news can lift your mood.",
         "flippedLogic": "Good news can lower your mood."
       }
     ],
@@ -19536,27 +19536,27 @@
       "The new government is democratic."
     ],
     "plainMeaning": "ruled by the votes of the people",
-    "everyday": "ruled by the people's votes",
+    "everyday": "elected",
     "everydays": [
-      "ruled by the people's votes",
-      "ruled by votes",
-      "ruled by the people's votes"
+      "run by votes",
+      "run by votes",
+      "run by votes"
     ],
     "trueMeaningPair": {
-      "correct": "The country is ruled by the people's votes.",
+      "correct": "The country is run by votes.",
       "flippedLogic": "The country is royal."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The country is ruled by the people's votes.",
+        "correct": "The country is run by votes.",
         "flippedLogic": "The country is royal."
       },
       {
-        "correct": "Our school council is ruled by votes.",
+        "correct": "Our school council is run by votes.",
         "flippedLogic": "Our school council is strict."
       },
       {
-        "correct": "The new government is ruled by the people's votes.",
+        "correct": "The new government is run by votes.",
         "flippedLogic": "The new government is royal."
       }
     ],
@@ -21791,27 +21791,27 @@
       "The evening felt romantic."
     ],
     "plainMeaning": "full of love and strong feelings",
-    "everyday": "full of love",
+    "everyday": "passionate",
     "everydays": [
-      "full of love",
-      "full of love",
-      "full of love"
+      "passionate",
+      "passionate",
+      "passionate"
     ],
     "trueMeaningPair": {
-      "correct": "The dinner was very full of love.",
+      "correct": "The dinner was very passionate.",
       "flippedLogic": "The dinner was very boring."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The dinner was very full of love.",
+        "correct": "The dinner was very passionate.",
         "flippedLogic": "The dinner was very boring."
       },
       {
-        "correct": "The movie is full of love.",
+        "correct": "The movie is passionate.",
         "flippedLogic": "The movie is boring."
       },
       {
-        "correct": "The evening felt full of love.",
+        "correct": "The evening felt passionate.",
         "flippedLogic": "The evening felt boring."
       }
     ],
@@ -22250,27 +22250,27 @@
       "The line of cars looked continuous."
     ],
     "plainMeaning": "going on without any break",
-    "everyday": "never stopping",
+    "everyday": "nonstop",
     "everydays": [
-      "never stopping",
-      "never stopping",
-      "endless"
+      "nonstop",
+      "nonstop",
+      "nonstop"
     ],
     "trueMeaningPair": {
-      "correct": "The noise was never stopping.",
+      "correct": "The noise was nonstop.",
       "flippedLogic": "The noise was brief."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The noise was never stopping.",
+        "correct": "The noise was nonstop.",
         "flippedLogic": "The noise was brief."
       },
       {
-        "correct": "The rain was never stopping all night.",
+        "correct": "The rain was nonstop all night.",
         "flippedLogic": "The rain was brief all night."
       },
       {
-        "correct": "The line of cars looked endless.",
+        "correct": "The line of cars looked nonstop.",
         "flippedLogic": "The line of cars looked broken."
       }
     ],
@@ -23489,19 +23489,19 @@
       "The vessel carried oil across the sea."
     ],
     "plainMeaning": "a large boat or ship",
-    "everyday": "large boat or ship",
+    "everyday": "ship",
     "everydays": [
-      "large boat",
       "ship",
-      "large boat"
+      "ship",
+      "ship"
     ],
     "trueMeaningPair": {
-      "correct": "The large boat left the port at dawn.",
+      "correct": "The ship left the port at dawn.",
       "flippedLogic": "The plane left the port at dawn."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The large boat left the port at dawn.",
+        "correct": "The ship left the port at dawn.",
         "flippedLogic": "The plane left the port at dawn."
       },
       {
@@ -23509,7 +23509,7 @@
         "flippedLogic": "A huge plane sailed past us."
       },
       {
-        "correct": "The large boat carried oil across the sea.",
+        "correct": "The ship carried oil across the sea.",
         "flippedLogic": "The plane carried oil across the sea."
       }
     ],
@@ -24297,27 +24297,27 @@
       "A single grain fell on the floor."
     ],
     "plainMeaning": "a tiny hard seed of wheat, rice or corn",
-    "everyday": "single tiny seed of wheat or rice",
+    "everyday": "speck",
     "everydays": [
-      "tiny seed",
-      "tiny seed",
-      "tiny seed"
+      "speck",
+      "speck",
+      "speck"
     ],
     "trueMeaningPair": {
-      "correct": "There was not a tiny seed of rice left.",
+      "correct": "There was not a speck of rice left.",
       "flippedLogic": "There was not a leaf of rice left."
     },
     "trueMeaningPairs": [
       {
-        "correct": "There was not a tiny seed of rice left.",
+        "correct": "There was not a speck of rice left.",
         "flippedLogic": "There was not a leaf of rice left."
       },
       {
-        "correct": "The farmer stores every tiny seed of wheat.",
+        "correct": "The farmer stores every speck of wheat.",
         "flippedLogic": "The farmer stores every leaf of wheat."
       },
       {
-        "correct": "A single tiny seed fell on the floor.",
+        "correct": "A single speck fell on the floor.",
         "flippedLogic": "A single leaf fell on the floor."
       }
     ],
@@ -24525,27 +24525,27 @@
       "Waves washed up on the shore."
     ],
     "plainMeaning": "the land at the edge of the sea or a lake",
-    "everyday": "land at the edge of the sea",
+    "everyday": "coast",
     "everydays": [
-      "land at the edge of the sea",
-      "land at the edge of the sea",
-      "land at the edge of the sea"
+      "coast",
+      "coast",
+      "coast"
     ],
     "trueMeaningPair": {
-      "correct": "The boat reached the land at the edge of the sea.",
+      "correct": "The boat reached the coast.",
       "flippedLogic": "The boat reached the mountain."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The boat reached the land at the edge of the sea.",
+        "correct": "The boat reached the coast.",
         "flippedLogic": "The boat reached the mountain."
       },
       {
-        "correct": "We walked along the land at the edge of the sea.",
+        "correct": "We walked along the coast.",
         "flippedLogic": "We walked along the mountain."
       },
       {
-        "correct": "Waves washed up on the land at the edge of the sea.",
+        "correct": "Waves washed up on the coast.",
         "flippedLogic": "Waves washed up on the mountain."
       }
     ],
@@ -24729,27 +24729,27 @@
       "He cut a slice of cheese."
     ],
     "plainMeaning": "a thin piece cut from something",
-    "everyday": "thin piece cut from something",
+    "everyday": "portion",
     "everydays": [
-      "thin piece",
-      "thin piece",
-      "thin piece"
+      "portion",
+      "portion",
+      "portion"
     ],
     "trueMeaningPair": {
-      "correct": "She ate a thin piece of bread.",
+      "correct": "She ate a portion of bread.",
       "flippedLogic": "She ate a crumb of bread."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She ate a thin piece of bread.",
+        "correct": "She ate a portion of bread.",
         "flippedLogic": "She ate a crumb of bread."
       },
       {
-        "correct": "Can I have a thin piece of cake?",
+        "correct": "Can I have a portion of cake?",
         "flippedLogic": "Can I have a crumb of cake?"
       },
       {
-        "correct": "He cut a thin piece of cheese.",
+        "correct": "He cut a portion of cheese.",
         "flippedLogic": "He cut a crumb of cheese."
       }
     ],
@@ -24957,27 +24957,27 @@
       "The extra work is voluntary."
     ],
     "plainMeaning": "done by choice, not because someone forces you",
-    "everyday": "done by choice, not forced",
+    "everyday": "optional",
     "everydays": [
-      "done by choice",
-      "done by choice",
-      "done by choice"
+      "optional",
+      "optional",
+      "optional"
     ],
     "trueMeaningPair": {
-      "correct": "The class is done by choice.",
+      "correct": "The class is optional.",
       "flippedLogic": "The class is compulsory."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The class is done by choice.",
+        "correct": "The class is optional.",
         "flippedLogic": "The class is compulsory."
       },
       {
-        "correct": "Joining the club is done by choice.",
+        "correct": "Joining the club is optional.",
         "flippedLogic": "Joining the club is compulsory."
       },
       {
-        "correct": "The extra work is done by choice.",
+        "correct": "The extra work is optional.",
         "flippedLogic": "The extra work is compulsory."
       }
     ],
@@ -25113,27 +25113,27 @@
       "Is the cotton organic?"
     ],
     "plainMeaning": "grown without chemicals",
-    "everyday": "grown without chemicals",
+    "everyday": "chemical-free",
     "everydays": [
-      "grown without chemicals",
-      "from farms without chemicals",
-      "grown without chemicals"
+      "chemical-free",
+      "chemical-free",
+      "chemical-free"
     ],
     "trueMeaningPair": {
-      "correct": "These apples are grown without chemicals.",
+      "correct": "These apples are chemical-free.",
       "flippedLogic": "These apples are artificial."
     },
     "trueMeaningPairs": [
       {
-        "correct": "These apples are grown without chemicals.",
+        "correct": "These apples are chemical-free.",
         "flippedLogic": "These apples are artificial."
       },
       {
-        "correct": "The milk is from farms without chemicals.",
+        "correct": "The milk is chemical-free.",
         "flippedLogic": "The milk is artificial."
       },
       {
-        "correct": "Is the cotton grown without chemicals?",
+        "correct": "Is the cotton chemical-free?",
         "flippedLogic": "Is the cotton artificial?"
       }
     ],
@@ -25482,27 +25482,27 @@
       "The family is royal."
     ],
     "plainMeaning": "connected with a king or queen",
-    "everyday": "of a king or queen",
+    "everyday": "regal",
     "everydays": [
-      "of a king or queen",
-      "of a king or queen",
-      "of a king or queen"
+      "regal",
+      "regal",
+      "regal"
     ],
     "trueMeaningPair": {
-      "correct": "The palace is of a king or queen.",
+      "correct": "The palace is regal.",
       "flippedLogic": "The palace is common."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The palace is of a king or queen.",
+        "correct": "The palace is regal.",
         "flippedLogic": "The palace is common."
       },
       {
-        "correct": "The wedding was of a king or queen.",
+        "correct": "The wedding was regal.",
         "flippedLogic": "The wedding was common."
       },
       {
-        "correct": "The family is of a king or queen.",
+        "correct": "The family is regal.",
         "flippedLogic": "The family is poor."
       }
     ],
@@ -25839,27 +25839,27 @@
       "I like autumn best."
     ],
     "plainMeaning": "the season of the year between summer and winter",
-    "everyday": "season between summer and winter",
+    "everyday": "cooler months",
     "everydays": [
-      "the season between summer and winter",
-      "the season between summer and winter",
-      "the season between summer and winter"
+      "cooler months",
+      "cooler months",
+      "cooler months"
     ],
     "trueMeaningPair": {
-      "correct": "The leaves fall in the season between summer and winter.",
+      "correct": "The leaves fall in cooler months.",
       "flippedLogic": "The leaves fall in spring."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The leaves fall in the season between summer and winter.",
+        "correct": "The leaves fall in cooler months.",
         "flippedLogic": "The leaves fall in spring."
       },
       {
-        "correct": "We go back to school in the season between summer and winter.",
+        "correct": "We go back to school in cooler months.",
         "flippedLogic": "We go back to school in spring."
       },
       {
-        "correct": "I like the season between summer and winter best.",
+        "correct": "I like cooler months best.",
         "flippedLogic": "I like spring best."
       }
     ],
@@ -26121,27 +26121,27 @@
       "She felt hunger after the long walk."
     ],
     "plainMeaning": "the feeling that you need to eat",
-    "everyday": "feeling that you need food",
+    "everyday": "starvation",
     "everydays": [
-      "needing food",
-      "a lack of food",
-      "the need to eat"
+      "starvation",
+      "starvation",
+      "starvation"
     ],
     "trueMeaningPair": {
-      "correct": "He could not sleep because of needing food.",
+      "correct": "He could not sleep because of starvation.",
       "flippedLogic": "He could not sleep because of thirst."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He could not sleep because of needing food.",
+        "correct": "He could not sleep because of starvation.",
         "flippedLogic": "He could not sleep because of thirst."
       },
       {
-        "correct": "Millions of people suffer from a lack of food.",
+        "correct": "Millions of people suffer from starvation.",
         "flippedLogic": "Millions of people suffer from thirst."
       },
       {
-        "correct": "She felt the need to eat after the long walk.",
+        "correct": "She felt starvation after the long walk.",
         "flippedLogic": "She felt thirst after the long walk."
       }
     ],
@@ -26223,27 +26223,27 @@
       "She felt thirst in the desert."
     ],
     "plainMeaning": "the feeling that you need to drink",
-    "everyday": "feeling that you need to drink",
+    "everyday": "need for water",
     "everydays": [
-      "need to drink",
-      "need to drink",
-      "the need to drink"
+      "need for water",
+      "need for water",
+      "need for water"
     ],
     "trueMeaningPair": {
-      "correct": "The hot sun gave us a great need to drink.",
+      "correct": "The hot sun gave us a great need for water.",
       "flippedLogic": "The hot sun gave us a great hunger."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The hot sun gave us a great need to drink.",
+        "correct": "The hot sun gave us a great need for water.",
         "flippedLogic": "The hot sun gave us a great hunger."
       },
       {
-        "correct": "He drank water to stop his need to drink.",
+        "correct": "He drank water to stop his need for water.",
         "flippedLogic": "He drank water to stop his hunger."
       },
       {
-        "correct": "She felt the need to drink in the desert.",
+        "correct": "She felt need for water in the desert.",
         "flippedLogic": "She felt hunger in the desert."
       }
     ],

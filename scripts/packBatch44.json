@@ -7,11 +7,11 @@
    "The surface of the wall is rough."
   ],
   "plainMeaning": "not smooth; having a bumpy surface",
-  "everyday": "not smooth",
+  "everyday": "bumpy",
   "everydays": [
-   "uneven",
-   "dry and bumpy",
-   "uneven"
+   "bumpy",
+   "bumpy",
+   "bumpy"
   ],
   "hebrew": "מחוספס",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The road was very uneven.",
+    "The road was very bumpy.",
     "The road was very smooth."
    ],
    [
-    "His hands felt dry and bumpy.",
+    "His hands felt bumpy.",
     "His hands felt soft."
    ],
    [
-    "The surface of the wall is uneven.",
+    "The surface of the wall is bumpy.",
     "The surface of the wall is smooth."
    ]
   ]
@@ -41,11 +41,11 @@
    "The hall was grand and full of light."
   ],
   "plainMeaning": "very large and impressive",
-  "everyday": "very large and impressive",
+  "everyday": "majestic",
   "everydays": [
-   "very large and impressive",
-   "very large and impressive",
-   "magnificent"
+   "majestic",
+   "majestic",
+   "majestic"
   ],
   "hebrew": "מפואר",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "The hotel was very large and impressive.",
+    "The hotel was majestic.",
     "The hotel was tiny."
    ],
    [
-    "The palace looks very large and impressive.",
+    "The palace looks majestic.",
     "The palace looks plain."
    ],
    [
-    "The hall was magnificent and full of light.",
+    "The hall was majestic and full of light.",
     "The hall was plain and full of light."
    ]
   ]
@@ -75,11 +75,11 @@
    "The player was too aggressive."
   ],
   "plainMeaning": "ready to attack or argue with others",
-  "everyday": "ready to attack others",
+  "everyday": "hostile",
   "everydays": [
-   "ready to attack",
-   "ready to attack",
-   "ready to attack"
+   "hostile",
+   "hostile",
+   "hostile"
   ],
   "hebrew": "תוקפני",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "The dog looked ready to attack.",
+    "The dog looked hostile.",
     "The dog looked friendly."
    ],
    [
-    "He became ready to attack when he lost.",
+    "He became hostile when he lost.",
     "He became calm when he lost."
    ],
    [
-    "The player was too ready to attack.",
+    "The player was too hostile.",
     "The player was too friendly."
    ]
   ]
@@ -109,11 +109,11 @@
    "The guide is very comprehensive."
   ],
   "plainMeaning": "including all or almost all the parts",
-  "everyday": "including everything",
+  "everyday": "thorough",
   "everydays": [
-   "complete",
-   "complete",
-   "complete"
+   "thorough",
+   "thorough",
+   "thorough"
   ],
   "hebrew": "מקיף",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The report was complete.",
+    "The report was thorough.",
     "The report was partial."
    ],
    [
-    "Her knowledge of history is complete.",
+    "Her knowledge of history is thorough.",
     "Her knowledge of history is partial."
    ],
    [
-    "The guide is very complete.",
+    "The guide is very thorough.",
     "The guide is very brief."
    ]
   ]
@@ -143,11 +143,11 @@
    "Their reply was very prompt."
   ],
   "plainMeaning": "done quickly and without delay",
-  "everyday": "quick and on time",
+  "everyday": "speedy",
   "everydays": [
-   "quick and on time",
-   "quick and on time",
-   "quick and on time"
+   "speedy",
+   "speedy",
+   "speedy"
   ],
   "hebrew": "מיידי",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "Her answer was quick and on time.",
+    "Her answer was speedy.",
     "Her answer was slow."
    ],
    [
-    "The service was quick and on time.",
+    "The service was speedy.",
     "The service was slow."
    ],
    [
-    "Their reply was very quick and on time.",
+    "Their reply was very speedy.",
     "Their reply was very late."
    ]
   ]
@@ -177,11 +177,11 @@
    "The bridge was built with iron."
   ],
   "plainMeaning": "a hard, heavy, gray metal",
-  "everyday": "hard gray metal",
+  "everyday": "steel",
   "everydays": [
-   "hard gray metal",
-   "hard gray metal",
-   "hard gray metal"
+   "steel",
+   "steel",
+   "steel"
   ],
   "hebrew": "ברזל",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "The gate is made of hard gray metal.",
+    "The gate is made of steel.",
     "The gate is made of wood."
    ],
    [
-    "Blood contains hard gray metal.",
+    "Blood contains steel.",
     "Blood contains wood."
    ],
    [
-    "The bridge was built with hard gray metal.",
+    "The bridge was built with steel.",
     "The bridge was built with glass."
    ]
   ]
@@ -211,11 +211,11 @@
    "The plane flew above the cloud."
   ],
   "plainMeaning": "a white or gray mass of water drops in the sky",
-  "everyday": "white or gray mass in the sky",
+  "everyday": "fog bank",
   "everydays": [
-   "white or gray mass in the sky",
-   "white or gray mass",
-   "white or gray mass in the sky"
+   "fog bank",
+   "fog bank",
+   "fog bank"
   ],
   "hebrew": "ענן",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "The sun went behind a white or gray mass in the sky.",
+    "The sun went behind a fog bank.",
     "The sun went behind a rock."
    ],
    [
-    "There is not a white or gray mass in the sky.",
+    "There is not a fog bank in the sky.",
     "There is not a rock in the sky."
    ],
    [
-    "The plane flew above the white or gray mass in the sky.",
+    "The plane flew above the fog bank.",
     "The plane flew above the wave."
    ]
   ]
@@ -245,11 +245,11 @@
    "She cut the string with scissors."
   ],
   "plainMeaning": "a thin rope used for tying things",
-  "everyday": "thin rope for tying things",
+  "everyday": "rope",
   "everydays": [
-   "thin rope for tying things",
-   "thin rope",
-   "thin rope"
+   "rope",
+   "rope",
+   "rope"
   ],
   "hebrew": "חוט",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "He tied the box with a thin rope for tying things.",
+    "He tied the box with a rope.",
     "He tied the box with a chain."
    ],
    [
-    "The kite hangs on a long thin rope.",
+    "The kite hangs on a long rope.",
     "The kite hangs on a long chain."
    ],
    [
-    "She cut the thin rope with scissors.",
+    "She cut the rope with scissors.",
     "She cut the chain with scissors."
    ]
   ]
@@ -279,11 +279,11 @@
    "A shadow moved across the floor."
   ],
   "plainMeaning": "the dark shape on a surface where light is blocked",
-  "everyday": "dark shape made when light is blocked",
+  "everyday": "silhouette",
   "everydays": [
-   "dark shape made when light is blocked",
-   "dark shape made when light is blocked",
-   "dark shape made when light is blocked"
+   "silhouette",
+   "silhouette",
+   "silhouette"
   ],
   "hebrew": "צל",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "The tree made a long dark shape made when light is blocked.",
+    "The tree made a long silhouette.",
     "The tree made a long mirror."
    ],
    [
-    "I saw my dark shape made when light is blocked on the wall.",
+    "I saw my silhouette on the wall.",
     "I saw my mirror on the wall."
    ],
    [
-    "A dark shape made when light is blocked moved across the floor.",
+    "A silhouette moved across the floor.",
     "A mirror moved across the floor."
    ]
   ]
@@ -313,11 +313,11 @@
    "There is a web in the corner."
   ],
   "plainMeaning": "a thin net of threads that a spider makes",
-  "everyday": "net that a spider makes",
+  "everyday": "silk net",
   "everydays": [
-   "net that a spider makes",
-   "net that a spider makes",
-   "net that a spider makes"
+   "silk net",
+   "silk net",
+   "silk net"
   ],
   "hebrew": "קורים",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "A spider sat in the middle of its net that a spider makes.",
+    "A spider sat in the middle of its silk net.",
     "A spider sat in the middle of its nest."
    ],
    [
-    "The fly got caught in the net that a spider makes.",
+    "The fly got caught in the silk net.",
     "The fly got caught in the cage."
    ],
    [
-    "There is a net that a spider makes in the corner.",
+    "There is a silk net in the corner.",
     "There is a nest in the corner."
    ]
   ]
@@ -347,11 +347,11 @@
    "The boy was afraid of the giant."
   ],
   "plainMeaning": "a creature in stories that is much bigger than a person",
-  "everyday": "person or creature that is much bigger than normal",
+  "everyday": "ogre",
   "everydays": [
-   "creature much bigger than a person",
-   "creature much bigger than a person",
-   "creature much bigger than a person"
+   "ogre",
+   "ogre",
+   "ogre"
   ],
   "hebrew": "ענק",
   "decoys": [
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "In the story, a creature much bigger than a person lived on the hill.",
+    "In the story, an ogre lived on the hill.",
     "In the story, a dwarf lived on the hill."
    ],
    [
-    "The creature much bigger than a person stepped over the house.",
+    "The ogre stepped over the house.",
     "The dwarf stepped over the house."
    ],
    [
-    "The boy was afraid of the creature much bigger than a person.",
+    "The boy was afraid of the ogre.",
     "The boy was afraid of the dwarf."
    ]
   ]
@@ -381,11 +381,11 @@
    "The children played by the stream."
   ],
   "plainMeaning": "a small, narrow river",
-  "everyday": "small narrow river",
+  "everyday": "brook",
   "everydays": [
-   "small narrow river",
-   "small narrow river",
-   "small narrow river"
+   "brook",
+   "brook",
+   "brook"
   ],
   "hebrew": "נחל",
   "decoys": [
@@ -394,15 +394,15 @@
   ],
   "pairs": [
    [
-    "We crossed the small narrow river on stones.",
+    "We crossed the brook on stones.",
     "We crossed the lake on stones."
    ],
    [
-    "A small narrow river runs through the village.",
+    "A brook runs through the village.",
     "A lake runs through the village."
    ],
    [
-    "The children played by the small narrow river.",
+    "The children played by the brook.",
     "The children played by the ocean."
    ]
   ]
@@ -415,11 +415,11 @@
    "Fog filled the valley."
   ],
   "plainMeaning": "low land between hills or mountains",
-  "everyday": "low land between hills or mountains",
+  "everyday": "lowland",
   "everydays": [
-   "low land between hills",
-   "low land between hills",
-   "low land between hills"
+   "lowland",
+   "lowland",
+   "lowland"
   ],
   "hebrew": "עמק",
   "decoys": [
@@ -428,15 +428,15 @@
   ],
   "pairs": [
    [
-    "The village lies in a green low land between hills.",
+    "The village lies in a green lowland.",
     "The village lies in a green peak."
    ],
    [
-    "A river runs through the low land between hills.",
+    "A river runs through the lowland.",
     "A river runs through the peak."
    ],
    [
-    "Fog filled the low land between hills.",
+    "Fog filled the lowland.",
     "Fog filled the cliff."
    ]
   ]
@@ -449,11 +449,11 @@
    "The fire was made of coal."
   ],
   "plainMeaning": "a hard black rock that people burn for heat",
-  "everyday": "black rock that people burn for heat",
+  "everyday": "black fuel",
   "everydays": [
-   "black rock that people burn for heat",
-   "black rock that people burn for heat",
-   "black rock that people burn for heat"
+   "black fuel",
+   "black fuel",
+   "black fuel"
   ],
   "hebrew": "פחם",
   "decoys": [
@@ -462,15 +462,15 @@
   ],
   "pairs": [
    [
-    "The old train burned black rock that people burn for heat.",
+    "The old train burned black fuel.",
     "The old train burned sand."
    ],
    [
-    "They dug for black rock that people burn for heat in the mine.",
+    "They dug for black fuel in the mine.",
     "They dug for sand in the mine."
    ],
    [
-    "The fire was made of black rock that people burn for heat.",
+    "The fire was made of black fuel.",
     "The fire was made of clay."
    ]
   ]

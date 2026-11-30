@@ -7,11 +7,11 @@
    "The extra work is voluntary."
   ],
   "plainMeaning": "done by choice, not because someone forces you",
-  "everyday": "done by choice, not forced",
+  "everyday": "optional",
   "everydays": [
-   "done by choice",
-   "done by choice",
-   "done by choice"
+   "optional",
+   "optional",
+   "optional"
   ],
   "hebrew": "מרצון",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The class is done by choice.",
+    "The class is optional.",
     "The class is compulsory."
    ],
    [
-    "Joining the club is done by choice.",
+    "Joining the club is optional.",
     "Joining the club is compulsory."
    ],
    [
-    "The extra work is done by choice.",
+    "The extra work is optional.",
     "The extra work is compulsory."
    ]
   ]
@@ -41,11 +41,11 @@
    "Is the cotton organic?"
   ],
   "plainMeaning": "grown without chemicals",
-  "everyday": "grown without chemicals",
+  "everyday": "chemical-free",
   "everydays": [
-   "grown without chemicals",
-   "from farms without chemicals",
-   "grown without chemicals"
+   "chemical-free",
+   "chemical-free",
+   "chemical-free"
   ],
   "hebrew": "אורגני",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "These apples are grown without chemicals.",
+    "These apples are chemical-free.",
     "These apples are artificial."
    ],
    [
-    "The milk is from farms without chemicals.",
+    "The milk is chemical-free.",
     "The milk is artificial."
    ],
    [
-    "Is the cotton grown without chemicals?",
+    "Is the cotton chemical-free?",
     "Is the cotton artificial?"
    ]
   ]
@@ -75,11 +75,11 @@
    "The line of cars looked continuous."
   ],
   "plainMeaning": "going on without any break",
-  "everyday": "never stopping",
+  "everyday": "nonstop",
   "everydays": [
-   "never stopping",
-   "never stopping",
-   "endless"
+   "nonstop",
+   "nonstop",
+   "nonstop"
   ],
   "hebrew": "רצוף",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "The noise was never stopping.",
+    "The noise was nonstop.",
     "The noise was brief."
    ],
    [
-    "The rain was never stopping all night.",
+    "The rain was nonstop all night.",
     "The rain was brief all night."
    ],
    [
-    "The line of cars looked endless.",
+    "The line of cars looked nonstop.",
     "The line of cars looked broken."
    ]
   ]
@@ -109,11 +109,11 @@
    "The family is royal."
   ],
   "plainMeaning": "connected with a king or queen",
-  "everyday": "of a king or queen",
+  "everyday": "regal",
   "everydays": [
-   "of a king or queen",
-   "of a king or queen",
-   "of a king or queen"
+   "regal",
+   "regal",
+   "regal"
   ],
   "hebrew": "מלכותי",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The palace is of a king or queen.",
+    "The palace is regal.",
     "The palace is common."
    ],
    [
-    "The wedding was of a king or queen.",
+    "The wedding was regal.",
     "The wedding was common."
    ],
    [
-    "The family is of a king or queen.",
+    "The family is regal.",
     "The family is poor."
    ]
   ]
@@ -143,11 +143,11 @@
    "The town center is historic."
   ],
   "plainMeaning": "important in the history of a place or people",
-  "everyday": "important in history",
+  "everyday": "memorable",
   "everydays": [
-   "important in history",
-   "important in history",
-   "important in history"
+   "memorable",
+   "memorable",
+   "memorable"
   ],
   "hebrew": "היסטורי",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "The old bridge is important in history.",
+    "The old bridge is memorable.",
     "The old bridge is modern."
    ],
    [
-    "That day was important in history.",
+    "That day was memorable.",
     "That day was ordinary."
    ],
    [
-    "The town center is important in history.",
+    "The town center is memorable.",
     "The town center is modern."
    ]
   ]
@@ -177,11 +177,11 @@
    "The new government is democratic."
   ],
   "plainMeaning": "ruled by the votes of the people",
-  "everyday": "ruled by the people's votes",
+  "everyday": "elected",
   "everydays": [
-   "ruled by the people's votes",
-   "ruled by votes",
-   "ruled by the people's votes"
+   "run by votes",
+   "run by votes",
+   "run by votes"
   ],
   "hebrew": "דמוקרטי",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "The country is ruled by the people's votes.",
+    "The country is run by votes.",
     "The country is royal."
    ],
    [
-    "Our school council is ruled by votes.",
+    "Our school council is run by votes.",
     "Our school council is strict."
    ],
    [
-    "The new government is ruled by the people's votes.",
+    "The new government is run by votes.",
     "The new government is royal."
    ]
   ]
@@ -211,11 +211,11 @@
    "The evening felt romantic."
   ],
   "plainMeaning": "full of love and strong feelings",
-  "everyday": "full of love",
+  "everyday": "passionate",
   "everydays": [
-   "full of love",
-   "full of love",
-   "full of love"
+   "passionate",
+   "passionate",
+   "passionate"
   ],
   "hebrew": "רומנטי",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "The dinner was very full of love.",
+    "The dinner was very passionate.",
     "The dinner was very boring."
    ],
    [
-    "The movie is full of love.",
+    "The movie is passionate.",
     "The movie is boring."
    ],
    [
-    "The evening felt full of love.",
+    "The evening felt passionate.",
     "The evening felt boring."
    ]
   ]
@@ -245,11 +245,11 @@
    "The writer is still unknown."
   ],
   "plainMeaning": "not known by anyone",
-  "everyday": "not known",
+  "everyday": "a mystery",
   "everydays": [
-   "not known",
-   "not known",
-   "not known"
+   "a mystery",
+   "a mystery",
+   "a mystery"
   ],
   "hebrew": "לא ידוע",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "The cause of the fire is not known.",
+    "The cause of the fire is a mystery.",
     "The cause of the fire is clear."
    ],
    [
-    "His name is not known.",
+    "His name is a mystery.",
     "His name is famous."
    ],
    [
-    "The writer is still not known.",
+    "The writer is still a mystery.",
     "The writer is still famous."
    ]
   ]
@@ -279,11 +279,11 @@
    "Good news can boost your mood."
   ],
   "plainMeaning": "to make something bigger or stronger",
-  "everyday": "make bigger or stronger",
+  "everyday": "lift",
   "everydays": [
-   "raise",
-   "raise",
-   "raise"
+   "lift",
+   "lift",
+   "lift"
   ],
   "hebrew": "להגביר",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "Sleep can raise your energy.",
+    "Sleep can lift your energy.",
     "Sleep can lower your energy."
    ],
    [
-    "This will raise sales.",
+    "This will lift sales.",
     "This will lower sales."
    ],
    [
-    "Good news can raise your mood.",
+    "Good news can lift your mood.",
     "Good news can lower your mood."
    ]
   ]
@@ -313,11 +313,11 @@
    "Her ideas began to evolve."
   ],
   "plainMeaning": "to change slowly over a long time",
-  "everyday": "change slowly over time",
+  "everyday": "develop",
   "everydays": [
-   "change little by little",
-   "change slowly over time",
-   "change slowly over time"
+   "develop",
+   "develop",
+   "develop"
   ],
   "hebrew": "להתפתח",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "Animals change little by little over millions of years.",
+    "Animals develop over millions of years.",
     "Animals freeze over millions of years."
    ],
    [
-    "The language will change slowly over time.",
+    "The language will develop.",
     "The language will vanish."
    ],
    [
-    "Her ideas began to change slowly over time.",
+    "Her ideas began to develop.",
     "Her ideas began to vanish."
    ]
   ]

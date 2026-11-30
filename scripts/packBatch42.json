@@ -7,11 +7,11 @@
    "The old rail goes through the forest."
   ],
   "plainMeaning": "a long metal bar that a train runs on",
-  "everyday": "metal bar that a train runs on",
+  "everyday": "track",
   "everydays": [
-   "metal track",
-   "metal track",
-   "metal track"
+   "track",
+   "track",
+   "track"
   ],
   "hebrew": "מסילה",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The train left the metal track.",
+    "The train left the track.",
     "The train left the road."
    ],
    [
-    "A worker fixed the metal track.",
+    "A worker fixed the track.",
     "A worker fixed the road."
    ],
    [
-    "The old metal track goes through the forest.",
+    "The old track goes through the forest.",
     "The old road goes through the forest."
    ]
   ]
@@ -41,11 +41,11 @@
    "The vessel carried oil across the sea."
   ],
   "plainMeaning": "a large boat or ship",
-  "everyday": "large boat or ship",
+  "everyday": "ship",
   "everydays": [
-   "large boat",
    "ship",
-   "large boat"
+   "ship",
+   "ship"
   ],
   "hebrew": "ספינה",
   "decoys": [
@@ -54,7 +54,7 @@
   ],
   "pairs": [
    [
-    "The large boat left the port at dawn.",
+    "The ship left the port at dawn.",
     "The plane left the port at dawn."
    ],
    [
@@ -62,7 +62,7 @@
     "A huge plane sailed past us."
    ],
    [
-    "The large boat carried oil across the sea.",
+    "The ship carried oil across the sea.",
     "The plane carried oil across the sea."
    ]
   ]
@@ -109,11 +109,11 @@
    "He cut a slice of cheese."
   ],
   "plainMeaning": "a thin piece cut from something",
-  "everyday": "thin piece cut from something",
+  "everyday": "portion",
   "everydays": [
-   "thin piece",
-   "thin piece",
-   "thin piece"
+   "portion",
+   "portion",
+   "portion"
   ],
   "hebrew": "פרוסה",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "She ate a thin piece of bread.",
+    "She ate a portion of bread.",
     "She ate a crumb of bread."
    ],
    [
-    "Can I have a thin piece of cake?",
+    "Can I have a portion of cake?",
     "Can I have a crumb of cake?"
    ],
    [
-    "He cut a thin piece of cheese.",
+    "He cut a portion of cheese.",
     "He cut a crumb of cheese."
    ]
   ]
@@ -143,11 +143,11 @@
    "A single grain fell on the floor."
   ],
   "plainMeaning": "a tiny hard seed of wheat, rice or corn",
-  "everyday": "single tiny seed of wheat or rice",
+  "everyday": "speck",
   "everydays": [
-   "tiny seed",
-   "tiny seed",
-   "tiny seed"
+   "speck",
+   "speck",
+   "speck"
   ],
   "hebrew": "גרגר",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "There was not a tiny seed of rice left.",
+    "There was not a speck of rice left.",
     "There was not a leaf of rice left."
    ],
    [
-    "The farmer stores every tiny seed of wheat.",
+    "The farmer stores every speck of wheat.",
     "The farmer stores every leaf of wheat."
    ],
    [
-    "A single tiny seed fell on the floor.",
+    "A single speck fell on the floor.",
     "A single leaf fell on the floor."
    ]
   ]
@@ -177,11 +177,11 @@
    "Waves washed up on the shore."
   ],
   "plainMeaning": "the land at the edge of the sea or a lake",
-  "everyday": "land at the edge of the sea",
+  "everyday": "coast",
   "everydays": [
-   "land at the edge of the sea",
-   "land at the edge of the sea",
-   "land at the edge of the sea"
+   "coast",
+   "coast",
+   "coast"
   ],
   "hebrew": "חוף",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "The boat reached the land at the edge of the sea.",
+    "The boat reached the coast.",
     "The boat reached the mountain."
    ],
    [
-    "We walked along the land at the edge of the sea.",
+    "We walked along the coast.",
     "We walked along the mountain."
    ],
    [
-    "Waves washed up on the land at the edge of the sea.",
+    "Waves washed up on the coast.",
     "Waves washed up on the mountain."
    ]
   ]
@@ -211,11 +211,11 @@
    "I like autumn best."
   ],
   "plainMeaning": "the season of the year between summer and winter",
-  "everyday": "season between summer and winter",
+  "everyday": "cooler months",
   "everydays": [
-   "the season between summer and winter",
-   "the season between summer and winter",
-   "the season between summer and winter"
+   "cooler months",
+   "cooler months",
+   "cooler months"
   ],
   "hebrew": "סתיו",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "The leaves fall in the season between summer and winter.",
+    "The leaves fall in cooler months.",
     "The leaves fall in spring."
    ],
    [
-    "We go back to school in the season between summer and winter.",
+    "We go back to school in cooler months.",
     "We go back to school in spring."
    ],
    [
-    "I like the season between summer and winter best.",
+    "I like cooler months best.",
     "I like spring best."
    ]
   ]
@@ -245,11 +245,11 @@
    "She felt hunger after the long walk."
   ],
   "plainMeaning": "the feeling that you need to eat",
-  "everyday": "feeling that you need food",
+  "everyday": "starvation",
   "everydays": [
-   "needing food",
-   "a lack of food",
-   "the need to eat"
+   "starvation",
+   "starvation",
+   "starvation"
   ],
   "hebrew": "רעב",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "He could not sleep because of needing food.",
+    "He could not sleep because of starvation.",
     "He could not sleep because of thirst."
    ],
    [
-    "Millions of people suffer from a lack of food.",
+    "Millions of people suffer from starvation.",
     "Millions of people suffer from thirst."
    ],
    [
-    "She felt the need to eat after the long walk.",
+    "She felt starvation after the long walk.",
     "She felt thirst after the long walk."
    ]
   ]
@@ -279,11 +279,11 @@
    "She felt thirst in the desert."
   ],
   "plainMeaning": "the feeling that you need to drink",
-  "everyday": "feeling that you need to drink",
+  "everyday": "need for water",
   "everydays": [
-   "need to drink",
-   "need to drink",
-   "the need to drink"
+   "need for water",
+   "need for water",
+   "need for water"
   ],
   "hebrew": "צמא",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "The hot sun gave us a great need to drink.",
+    "The hot sun gave us a great need for water.",
     "The hot sun gave us a great hunger."
    ],
    [
-    "He drank water to stop his need to drink.",
+    "He drank water to stop his need for water.",
     "He drank water to stop his hunger."
    ],
    [
-    "She felt the need to drink in the desert.",
+    "She felt need for water in the desert.",
     "She felt hunger in the desert."
    ]
   ]
