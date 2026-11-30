@@ -8,27 +8,27 @@
       "She tried to stop the sneeze."
     ],
     "plainMeaning": "a sudden loud breath that comes out through the nose",
-    "everyday": "sudden loud breath out through the nose",
+    "everyday": "nasal burst",
     "everydays": [
-      "sudden loud breath out through the nose",
-      "sudden loud breath out through the nose",
-      "sudden loud breath out through the nose"
+      "nasal burst",
+      "nasal burst",
+      "nasal burst"
     ],
     "trueMeaningPair": {
-      "correct": "I felt a sudden loud breath out through the nose coming.",
+      "correct": "I felt a nasal burst coming.",
       "flippedLogic": "I felt a whistle coming."
     },
     "trueMeaningPairs": [
       {
-        "correct": "I felt a sudden loud breath out through the nose coming.",
+        "correct": "I felt a nasal burst coming.",
         "flippedLogic": "I felt a whistle coming."
       },
       {
-        "correct": "His sudden loud breath out through the nose woke the baby.",
+        "correct": "His nasal burst woke the baby.",
         "flippedLogic": "His whistle woke the baby."
       },
       {
-        "correct": "She tried to stop the sudden loud breath out through the nose.",
+        "correct": "She tried to stop the nasal burst.",
         "flippedLogic": "She tried to stop the smile."
       }
     ],
@@ -2163,27 +2163,27 @@
       "The theorem is about triangles."
     ],
     "plainMeaning": "a statement in math that has been shown to be true by a proof",
-    "everyday": "math statement that has been proved",
+    "everyday": "proof",
     "everydays": [
-      "math statement that has been proved",
-      "math statement that has been proved",
-      "math statement that has been proved"
+      "proof",
+      "proof",
+      "proof"
     ],
     "trueMeaningPair": {
-      "correct": "The class learned the math statement that has been proved.",
+      "correct": "The class learned the proof.",
       "flippedLogic": "The class learned the recipe."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The class learned the math statement that has been proved.",
+        "correct": "The class learned the proof.",
         "flippedLogic": "The class learned the recipe."
       },
       {
-        "correct": "He proved the math statement that has been proved.",
+        "correct": "He proved the proof.",
         "flippedLogic": "He proved the song."
       },
       {
-        "correct": "The math statement that has been proved is about triangles.",
+        "correct": "The proof is about triangles.",
         "flippedLogic": "The recipe is about triangles."
       }
     ],
@@ -3885,27 +3885,27 @@
       "The nurse collected the urine."
     ],
     "plainMeaning": "the yellow liquid that the body gets rid of",
-    "everyday": "yellow liquid the body gets rid of",
+    "everyday": "waste fluid",
     "everydays": [
-      "yellow liquid the body gets rid of",
-      "yellow liquid the body gets rid of",
-      "yellow liquid the body gets rid of"
+      "waste fluid",
+      "waste fluid",
+      "waste fluid"
     ],
     "trueMeaningPair": {
-      "correct": "The doctor tested his yellow liquid the body gets rid of.",
+      "correct": "The doctor tested his waste fluid.",
       "flippedLogic": "The doctor tested his milk."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The doctor tested his yellow liquid the body gets rid of.",
+        "correct": "The doctor tested his waste fluid.",
         "flippedLogic": "The doctor tested his milk."
       },
       {
-        "correct": "She gave a sample of yellow liquid the body gets rid of.",
+        "correct": "She gave a sample of waste fluid.",
         "flippedLogic": "She gave a sample of juice."
       },
       {
-        "correct": "The nurse collected the yellow liquid the body gets rid of.",
+        "correct": "The nurse collected the waste fluid.",
         "flippedLogic": "The nurse collected the milk."
       }
     ],
@@ -4689,27 +4689,27 @@
       "She learns new vocabulary every day."
     ],
     "plainMeaning": "all the words that a person knows or uses",
-    "everyday": "set of words a person knows",
+    "everyday": "word stock",
     "everydays": [
-      "set of words a person knows",
-      "set of words a person knows",
-      "set of words a person knows"
+      "word stock",
+      "word stock",
+      "word stock"
     ],
     "trueMeaningPair": {
-      "correct": "The teacher tested the set of words a person knows.",
+      "correct": "The teacher tested the word stock.",
       "flippedLogic": "The teacher tested the alphabet."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The teacher tested the set of words a person knows.",
+        "correct": "The teacher tested the word stock.",
         "flippedLogic": "The teacher tested the alphabet."
       },
       {
-        "correct": "The child has a large set of words a person knows.",
+        "correct": "The child has a large word stock.",
         "flippedLogic": "The child has a large handwriting."
       },
       {
-        "correct": "She learns new set of words a person knows every day.",
+        "correct": "She learns new word stock every day.",
         "flippedLogic": "She learns new alphabet every day."
       }
     ],
@@ -4845,27 +4845,27 @@
       "Scientists measured the wavelength."
     ],
     "plainMeaning": "the distance between the tops of two waves that follow each other",
-    "everyday": "distance between two wave tops",
+    "everyday": "wave span",
     "everydays": [
-      "distance between two wave tops",
-      "distance between two wave tops",
-      "distance between two wave tops"
+      "wave span",
+      "wave span",
+      "wave span"
     ],
     "trueMeaningPair": {
-      "correct": "Red light has a long distance between two wave tops.",
+      "correct": "Red light has a long wave span.",
       "flippedLogic": "Red light has a long price."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Red light has a long distance between two wave tops.",
+        "correct": "Red light has a long wave span.",
         "flippedLogic": "Red light has a long price."
       },
       {
-        "correct": "The distance between two wave tops is measured in meters.",
+        "correct": "The wave span is measured in meters.",
         "flippedLogic": "The volume is measured in meters."
       },
       {
-        "correct": "Scientists measured the distance between two wave tops.",
+        "correct": "Scientists measured the wave span.",
         "flippedLogic": "Scientists measured the price."
       }
     ],

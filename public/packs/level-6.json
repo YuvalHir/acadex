@@ -453,27 +453,27 @@
       "He flew to the conference."
     ],
     "plainMeaning": "a big meeting where experts talk about a subject",
-    "everyday": "big meeting of experts",
+    "everyday": "convention",
     "everydays": [
-      "big meeting of experts",
-      "big meeting of experts",
-      "big meeting of experts"
+      "convention",
+      "convention",
+      "convention"
     ],
     "trueMeaningPair": {
-      "correct": "She spoke at a big meeting of experts in Paris.",
+      "correct": "She spoke at a convention in Paris.",
       "flippedLogic": "She spoke at a holiday in Paris."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She spoke at a big meeting of experts in Paris.",
+        "correct": "She spoke at a convention in Paris.",
         "flippedLogic": "She spoke at a holiday in Paris."
       },
       {
-        "correct": "The big meeting of experts lasts three days.",
+        "correct": "The convention lasts three days.",
         "flippedLogic": "The holiday lasts three days."
       },
       {
-        "correct": "He flew to the big meeting of experts.",
+        "correct": "He flew to the convention.",
         "flippedLogic": "He flew to the lunch."
       }
     ],

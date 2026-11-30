@@ -7,11 +7,11 @@
    "Dolly was the first clone."
   ],
   "plainMeaning": "a living thing made in a lab that is an exact copy of another",
-  "everyday": "perfect copy of a living thing",
+  "everyday": "duplicate",
   "everydays": [
-   "perfect copy of a living thing",
-   "perfect copy of a living thing",
-   "perfect copy of a living thing"
+   "duplicate",
+   "duplicate",
+   "duplicate"
   ],
   "hebrew": "שיבוט",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The scientists made the perfect copy of a living thing in a lab.",
+    "The scientists made the duplicate in a lab.",
     "The scientists made the parent in a lab."
    ],
    [
-    "The perfect copy of a living thing has the same genes as the original.",
+    "The duplicate has the same genes as the original.",
     "The neighbor has the same genes as the original."
    ],
    [
-    "Dolly was the first perfect copy of a living thing.",
+    "Dolly was the first duplicate.",
     "Dolly was the first neighbor."
    ]
   ]
@@ -41,11 +41,11 @@
    "The algorithm finds the shortest road."
   ],
   "plainMeaning": "a set of steps that a computer follows to solve a problem",
-  "everyday": "step-by-step method for solving a problem",
+  "everyday": "procedure",
   "everydays": [
-   "step-by-step method for solving a problem",
-   "step-by-step method for solving a problem",
-   "step-by-step method for solving a problem"
+   "procedure",
+   "procedure",
+   "procedure"
   ],
   "hebrew": "אלגוריתם",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "The computer follows the step-by-step method for solving a problem.",
+    "The computer follows the procedure.",
     "The computer follows the alphabet."
    ],
    [
-    "She wrote the step-by-step method for solving a problem for sorting numbers.",
+    "She wrote the procedure for sorting numbers.",
     "She wrote the calendar for sorting numbers."
    ],
    [
-    "The step-by-step method for solving a problem finds the shortest road.",
+    "The procedure finds the shortest road.",
     "The alphabet finds the shortest road."
    ]
   ]
@@ -75,11 +75,11 @@
    "The interviewer wrote notes."
   ],
   "plainMeaning": "a person who asks someone questions, for example for a job",
-  "everyday": "person who asks questions",
+  "everyday": "questioner",
   "everydays": [
-   "person who asks questions",
-   "person who asks questions",
-   "person who asks questions"
+   "questioner",
+   "questioner",
+   "questioner"
   ],
   "hebrew": "מראיין",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "The person who asks questions asked about his experience.",
+    "The questioner asked about his experience.",
     "The patient asked about his experience."
    ],
    [
-    "She smiled at the person who asks questions.",
+    "She smiled at the questioner.",
     "She smiled at the customer."
    ],
    [
-    "The person who asks questions wrote notes.",
+    "The questioner wrote notes.",
     "The customer wrote notes."
    ]
   ]
@@ -109,11 +109,11 @@
    "The nurse collected the urine."
   ],
   "plainMeaning": "the yellow liquid that the body gets rid of",
-  "everyday": "yellow liquid the body gets rid of",
+  "everyday": "waste fluid",
   "everydays": [
-   "yellow liquid the body gets rid of",
-   "yellow liquid the body gets rid of",
-   "yellow liquid the body gets rid of"
+   "waste fluid",
+   "waste fluid",
+   "waste fluid"
   ],
   "hebrew": "שתן",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The doctor tested his yellow liquid the body gets rid of.",
+    "The doctor tested his waste fluid.",
     "The doctor tested his milk."
    ],
    [
-    "She gave a sample of yellow liquid the body gets rid of.",
+    "She gave a sample of waste fluid.",
     "She gave a sample of juice."
    ],
    [
-    "The nurse collected the yellow liquid the body gets rid of.",
+    "The nurse collected the waste fluid.",
     "The nurse collected the milk."
    ]
   ]
@@ -143,11 +143,11 @@
    "The city is known for its architecture."
   ],
   "plainMeaning": "the art and study of designing buildings",
-  "everyday": "art of designing buildings",
+  "everyday": "building design",
   "everydays": [
-   "art of designing buildings",
-   "art of designing buildings",
-   "art of designing buildings"
+   "building design",
+   "building design",
+   "building design"
   ],
   "hebrew": "ארכיטקטורה",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "She studies art of designing buildings at university.",
+    "She studies building design at university.",
     "She studies farming at university."
    ],
    [
-    "He loves old art of designing buildings.",
+    "He loves old building design.",
     "He loves old cooking."
    ],
    [
-    "The city is known for its art of designing buildings.",
+    "The city is known for its building design.",
     "The city is known for its cooking."
    ]
   ]
@@ -177,11 +177,11 @@
    "The book has a colorful illustration."
   ],
   "plainMeaning": "a picture in a book or magazine that explains or decorates the text",
-  "everyday": "picture in a book",
+  "everyday": "drawing",
   "everydays": [
-   "picture in a book",
-   "picture in a book",
-   "picture in a book"
+   "drawing",
+   "drawing",
+   "drawing"
   ],
   "hebrew": "איור",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "Look at the picture in a book on page five.",
+    "Look at the drawing on page five.",
     "Look at the sentence on page five."
    ],
    [
-    "The artist drew the picture in a book.",
+    "The artist drew the drawing.",
     "The artist drew the index."
    ],
    [
-    "The book has a colorful picture in a book.",
+    "The book has a colorful drawing.",
     "The book has a colorful index."
    ]
   ]
@@ -211,11 +211,11 @@
    "She shared her portion with me."
   ],
   "plainMeaning": "an amount of food that is served to one person",
-  "everyday": "amount of food served to one person",
+  "everyday": "serving",
   "everydays": [
-   "amount of food served to one person",
-   "amount of food served to one person",
-   "amount of food served to one person"
+   "serving",
+   "serving",
+   "serving"
   ],
   "hebrew": "מנה",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "He ate a small amount of food served to one person.",
+    "He ate a small serving.",
     "He ate a small plate."
    ],
    [
-    "The amount of food served to one person was too big.",
+    "The serving was too big.",
     "The fork was too big."
    ],
    [
-    "She shared her amount of food served to one person with me.",
+    "She shared her serving with me.",
     "She shared her plate with me."
    ]
   ]
@@ -245,11 +245,11 @@
    "The coffee left a stain."
   ],
   "plainMeaning": "a dirty mark that is hard to remove",
-  "everyday": "dirty mark that is hard to remove",
+  "everyday": "smudge",
   "everydays": [
-   "dirty mark that is hard to remove",
-   "dirty mark that is hard to remove",
-   "dirty mark that is hard to remove"
+   "smudge",
+   "smudge",
+   "smudge"
   ],
   "hebrew": "כתם",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "There is a dirty mark that is hard to remove on my shirt.",
+    "There is a smudge on my shirt.",
     "There is a hole on my shirt."
    ],
    [
-    "She could not remove the dirty mark that is hard to remove.",
+    "She could not remove the smudge.",
     "She could not remove the scratch."
    ],
    [
-    "The coffee left a dirty mark that is hard to remove.",
+    "The coffee left a smudge.",
     "The coffee left a hole."
    ]
   ]
@@ -279,11 +279,11 @@
    "The capillary burst under his skin."
   ],
   "plainMeaning": "a very small tube in the body that carries blood",
-  "everyday": "tiny blood tube",
+  "everyday": "thin vessel",
   "everydays": [
-   "tiny blood tube",
-   "tiny blood tube",
-   "tiny blood tube"
+   "thin vessel",
+   "thin vessel",
+   "thin vessel"
   ],
   "hebrew": "נימית",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "Blood flows through each tiny blood tube.",
+    "Blood flows through each thin vessel.",
     "Blood flows through each bone."
    ],
    [
-    "A tiny blood tube is thinner than a hair.",
+    "A thin vessel is thinner than a hair.",
     "A muscle is thinner than a hair."
    ],
    [
-    "The tiny blood tube burst under his skin.",
+    "The thin vessel burst under his skin.",
     "The bone burst under his skin."
    ]
   ]

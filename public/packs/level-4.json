@@ -1172,27 +1172,27 @@
       "My tooth hurts."
     ],
     "plainMeaning": "one of the hard white parts in the mouth that you use to bite and chew",
-    "everyday": "hard white thing used for biting",
+    "everyday": "molar",
     "everydays": [
-      "hard white thing used for biting",
-      "hard white thing used for biting",
-      "hard white thing used for biting"
+      "molar",
+      "molar",
+      "molar"
     ],
     "trueMeaningPair": {
-      "correct": "The dentist pulled a hard white thing used for biting.",
+      "correct": "The dentist pulled a molar.",
       "flippedLogic": "The dentist pulled a nail."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The dentist pulled a hard white thing used for biting.",
+        "correct": "The dentist pulled a molar.",
         "flippedLogic": "The dentist pulled a nail."
       },
       {
-        "correct": "She brushes each hard white thing used for biting carefully.",
+        "correct": "She brushes each molar carefully.",
         "flippedLogic": "She brushes each bone carefully."
       },
       {
-        "correct": "My hard white thing used for biting hurts.",
+        "correct": "My molar hurts.",
         "flippedLogic": "My nail hurts."
       }
     ],
@@ -2234,27 +2234,27 @@
       "The uniform is blue."
     ],
     "plainMeaning": "special clothes that everyone in a group wears",
-    "everyday": "set of special clothes",
+    "everyday": "outfit",
     "everydays": [
-      "set of special clothes",
-      "set of special clothes",
-      "set of special clothes"
+      "outfit",
+      "outfit",
+      "outfit"
     ],
     "trueMeaningPair": {
-      "correct": "The nurse put on her set of special clothes.",
+      "correct": "The nurse put on her outfit.",
       "flippedLogic": "The nurse put on her toy."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The nurse put on her set of special clothes.",
+        "correct": "The nurse put on her outfit.",
         "flippedLogic": "The nurse put on her toy."
       },
       {
-        "correct": "Each student wears a set of special clothes.",
+        "correct": "Each student wears an outfit.",
         "flippedLogic": "Each student wears a tool."
       },
       {
-        "correct": "The set of special clothes is blue.",
+        "correct": "The outfit is blue.",
         "flippedLogic": "The toy is blue."
       }
     ],
@@ -7230,27 +7230,27 @@
       "He cut the grass on Friday."
     ],
     "plainMeaning": "short green plants that cover fields and lawns",
-    "everyday": "short green plants in a field",
+    "everyday": "turf",
     "everydays": [
-      "short green plants in a field",
-      "short green plants in a field",
-      "short green plants in a field"
+      "turf",
+      "turf",
+      "turf"
     ],
     "trueMeaningPair": {
-      "correct": "The cows eat short green plants in a field.",
+      "correct": "The cows eat turf.",
       "flippedLogic": "The cows eat sand."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The cows eat short green plants in a field.",
+        "correct": "The cows eat turf.",
         "flippedLogic": "The cows eat sand."
       },
       {
-        "correct": "The children sat on the short green plants in a field.",
+        "correct": "The children sat on the turf.",
         "flippedLogic": "The children sat on the snow."
       },
       {
-        "correct": "He cut the short green plants in a field on Friday.",
+        "correct": "He cut the turf on Friday.",
         "flippedLogic": "He cut the sand on Friday."
       }
     ],
@@ -7269,27 +7269,27 @@
       "The invitation says the party starts at six."
     ],
     "plainMeaning": "a card or message that asks you to come to an event",
-    "everyday": "card asking you to come to a party",
+    "everyday": "party card",
     "everydays": [
-      "card asking you to come to a party",
-      "card asking you to come to a party",
-      "card asking you to come to a party"
+      "party card",
+      "party card",
+      "party card"
     ],
     "trueMeaningPair": {
-      "correct": "She sent the card asking you to come to a party.",
+      "correct": "She sent the party card.",
       "flippedLogic": "She sent the receipt."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She sent the card asking you to come to a party.",
+        "correct": "She sent the party card.",
         "flippedLogic": "She sent the receipt."
       },
       {
-        "correct": "He accepted the card asking you to come to a party.",
+        "correct": "He accepted the party card.",
         "flippedLogic": "He accepted the map."
       },
       {
-        "correct": "The card asking you to come to a party says the party starts at six.",
+        "correct": "The party card says the party starts at six.",
         "flippedLogic": "The receipt says the party starts at six."
       }
     ],
@@ -7549,27 +7549,27 @@
       "The stem bent in the wind."
     ],
     "plainMeaning": "the long thin part of a plant that holds up the flower",
-    "everyday": "long thin part of a plant that holds the flower",
+    "everyday": "stalk",
     "everydays": [
-      "long thin part of a plant that holds the flower",
-      "long thin part of a plant that holds the flower",
-      "long thin part of a plant that holds the flower"
+      "stalk",
+      "stalk",
+      "stalk"
     ],
     "trueMeaningPair": {
-      "correct": "The bee sat on the long thin part of a plant that holds the flower.",
+      "correct": "The bee sat on the stalk.",
       "flippedLogic": "The bee sat on the petal."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The bee sat on the long thin part of a plant that holds the flower.",
+        "correct": "The bee sat on the stalk.",
         "flippedLogic": "The bee sat on the petal."
       },
       {
-        "correct": "She cut the long thin part of a plant that holds the flower with scissors.",
+        "correct": "She cut the stalk with scissors.",
         "flippedLogic": "She cut the seed with scissors."
       },
       {
-        "correct": "The long thin part of a plant that holds the flower bent in the wind.",
+        "correct": "The stalk bent in the wind.",
         "flippedLogic": "The petal bent in the wind."
       }
     ],
@@ -8399,27 +8399,27 @@
       "A guard stood by the entrance."
     ],
     "plainMeaning": "the door or gate where you go into a place",
-    "everyday": "door or gate where you go in",
+    "everyday": "doorway",
     "everydays": [
-      "door or gate where you go in",
-      "door or gate where you go in",
-      "door or gate where you go in"
+      "doorway",
+      "doorway",
+      "doorway"
     ],
     "trueMeaningPair": {
-      "correct": "Meet me at the door or gate where you go in.",
+      "correct": "Meet me at the doorway.",
       "flippedLogic": "Meet me at the roof."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Meet me at the door or gate where you go in.",
+        "correct": "Meet me at the doorway.",
         "flippedLogic": "Meet me at the roof."
       },
       {
-        "correct": "The door or gate where you go in was locked.",
+        "correct": "The doorway was locked.",
         "flippedLogic": "The roof was locked."
       },
       {
-        "correct": "A guard stood by the door or gate where you go in.",
+        "correct": "A guard stood by the doorway.",
         "flippedLogic": "A guard stood by the roof."
       }
     ],
@@ -8438,27 +8438,27 @@
       "They cut the log into pieces."
     ],
     "plainMeaning": "a thick piece of a tree trunk or a big branch",
-    "everyday": "thick piece of a tree trunk",
+    "everyday": "wood block",
     "everydays": [
-      "thick piece of a tree trunk",
-      "thick piece of a tree trunk",
-      "thick piece of a tree trunk"
+      "wood block",
+      "wood block",
+      "wood block"
     ],
     "trueMeaningPair": {
-      "correct": "He sat on a thick piece of a tree trunk by the fire.",
+      "correct": "He sat on a wood block by the fire.",
       "flippedLogic": "He sat on a stone by the fire."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He sat on a thick piece of a tree trunk by the fire.",
+        "correct": "He sat on a wood block by the fire.",
         "flippedLogic": "He sat on a stone by the fire."
       },
       {
-        "correct": "The thick piece of a tree trunk floated down the river.",
+        "correct": "The wood block floated down the river.",
         "flippedLogic": "The rope floated down the river."
       },
       {
-        "correct": "They cut the thick piece of a tree trunk into pieces.",
+        "correct": "They cut the wood block into pieces.",
         "flippedLogic": "They cut the rope into pieces."
       }
     ],
@@ -8528,27 +8528,27 @@
       "She shared her portion with me."
     ],
     "plainMeaning": "an amount of food that is served to one person",
-    "everyday": "amount of food served to one person",
+    "everyday": "serving",
     "everydays": [
-      "amount of food served to one person",
-      "amount of food served to one person",
-      "amount of food served to one person"
+      "serving",
+      "serving",
+      "serving"
     ],
     "trueMeaningPair": {
-      "correct": "He ate a small amount of food served to one person.",
+      "correct": "He ate a small serving.",
       "flippedLogic": "He ate a small plate."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He ate a small amount of food served to one person.",
+        "correct": "He ate a small serving.",
         "flippedLogic": "He ate a small plate."
       },
       {
-        "correct": "The amount of food served to one person was too big.",
+        "correct": "The serving was too big.",
         "flippedLogic": "The fork was too big."
       },
       {
-        "correct": "She shared her amount of food served to one person with me.",
+        "correct": "She shared her serving with me.",
         "flippedLogic": "She shared her plate with me."
       }
     ],
@@ -10921,27 +10921,27 @@
       "He felt better after a bath."
     ],
     "plainMeaning": "a wash in a tub filled with water",
-    "everyday": "wash in a tub of water",
+    "everyday": "soak",
     "everydays": [
-      "wash in a tub of water",
-      "wash in a tub of water",
-      "wash in a tub of water"
+      "soak",
+      "soak",
+      "soak"
     ],
     "trueMeaningPair": {
-      "correct": "The baby had a wash in a tub of water.",
+      "correct": "The baby had a soak.",
       "flippedLogic": "The baby had a nap."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The baby had a wash in a tub of water.",
+        "correct": "The baby had a soak.",
         "flippedLogic": "The baby had a nap."
       },
       {
-        "correct": "The wash in a tub of water was too hot.",
+        "correct": "The soak was too hot.",
         "flippedLogic": "The meal was too hot."
       },
       {
-        "correct": "He felt better after a wash in a tub of water.",
+        "correct": "He felt better after a soak.",
         "flippedLogic": "He felt better after a nap."
       }
     ],
@@ -11116,27 +11116,27 @@
       "The cold made her lip crack."
     ],
     "plainMeaning": "one of the two soft red edges of the mouth",
-    "everyday": "soft red edge of the mouth",
+    "everyday": "mouth edge",
     "everydays": [
-      "soft red edge of the mouth",
-      "soft red edge of the mouth",
-      "soft red edge of the mouth"
+      "mouth edge",
+      "mouth edge",
+      "mouth edge"
     ],
     "trueMeaningPair": {
-      "correct": "She bit her soft red edge of the mouth.",
+      "correct": "She bit her mouth edge.",
       "flippedLogic": "She bit her knee."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She bit her soft red edge of the mouth.",
+        "correct": "She bit her mouth edge.",
         "flippedLogic": "She bit her knee."
       },
       {
-        "correct": "He has a cut on his soft red edge of the mouth.",
+        "correct": "He has a cut on his mouth edge.",
         "flippedLogic": "He has a cut on his ear."
       },
       {
-        "correct": "The cold made her soft red edge of the mouth crack.",
+        "correct": "The cold made her mouth edge crack.",
         "flippedLogic": "The cold made her ear crack."
       }
     ],
@@ -12945,27 +12945,27 @@
       "He sang during the shower."
     ],
     "plainMeaning": "a wash in which water falls on your body from above",
-    "everyday": "wash under running water",
+    "everyday": "rinse",
     "everydays": [
-      "wash under running water",
-      "wash under running water",
-      "wash under running water"
+      "rinse",
+      "rinse",
+      "rinse"
     ],
     "trueMeaningPair": {
-      "correct": "I take a wash under running water every morning.",
+      "correct": "I take a rinse every morning.",
       "flippedLogic": "I take a nap every morning."
     },
     "trueMeaningPairs": [
       {
-        "correct": "I take a wash under running water every morning.",
+        "correct": "I take a rinse every morning.",
         "flippedLogic": "I take a nap every morning."
       },
       {
-        "correct": "The wash under running water was cold.",
+        "correct": "The rinse was cold.",
         "flippedLogic": "The walk was cold."
       },
       {
-        "correct": "He sang during the wash under running water.",
+        "correct": "He sang during the rinse.",
         "flippedLogic": "He sang during the walk."
       }
     ],
@@ -13023,27 +13023,27 @@
       "He works for a charity."
     ],
     "plainMeaning": "a group that collects money and gives help to people in need",
-    "everyday": "group that helps people in need",
+    "everyday": "aid group",
     "everydays": [
-      "group that helps people in need",
-      "group that helps people in need",
-      "group that helps people in need"
+      "aid group",
+      "aid group",
+      "aid group"
     ],
     "trueMeaningPair": {
-      "correct": "She gave money to the group that helps people in need.",
+      "correct": "She gave money to the aid group.",
       "flippedLogic": "She gave money to the bank."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She gave money to the group that helps people in need.",
+        "correct": "She gave money to the aid group.",
         "flippedLogic": "She gave money to the bank."
       },
       {
-        "correct": "The group that helps people in need feeds poor families.",
+        "correct": "The aid group feeds poor families.",
         "flippedLogic": "The theater feeds poor families."
       },
       {
-        "correct": "He works for a group that helps people in need.",
+        "correct": "He works for an aid group.",
         "flippedLogic": "He works for a theater."
       }
     ],
@@ -13464,27 +13464,27 @@
       "Her twin went to the same school."
     ],
     "plainMeaning": "one of two children born to the same mother at the same time",
-    "everyday": "brother or sister born at the same time",
+    "everyday": "sibling",
     "everydays": [
-      "brother or sister born at the same time",
-      "brother or sister born at the same time",
-      "brother or sister born at the same time"
+      "sibling",
+      "sibling",
+      "sibling"
     ],
     "trueMeaningPair": {
-      "correct": "My brother or sister born at the same time looks just like me.",
+      "correct": "My sibling looks just like me.",
       "flippedLogic": "My cousin looks just like me."
     },
     "trueMeaningPairs": [
       {
-        "correct": "My brother or sister born at the same time looks just like me.",
+        "correct": "My sibling looks just like me.",
         "flippedLogic": "My cousin looks just like me."
       },
       {
-        "correct": "She has a brother or sister born at the same time.",
+        "correct": "She has a sibling.",
         "flippedLogic": "She has a stranger."
       },
       {
-        "correct": "Her brother or sister born at the same time went to the same school.",
+        "correct": "Her sibling went to the same school.",
         "flippedLogic": "Her cousin went to the same school."
       }
     ],
@@ -15644,27 +15644,27 @@
       "The city is known for its architecture."
     ],
     "plainMeaning": "the art and study of designing buildings",
-    "everyday": "art of designing buildings",
+    "everyday": "building design",
     "everydays": [
-      "art of designing buildings",
-      "art of designing buildings",
-      "art of designing buildings"
+      "building design",
+      "building design",
+      "building design"
     ],
     "trueMeaningPair": {
-      "correct": "She studies art of designing buildings at university.",
+      "correct": "She studies building design at university.",
       "flippedLogic": "She studies farming at university."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She studies art of designing buildings at university.",
+        "correct": "She studies building design at university.",
         "flippedLogic": "She studies farming at university."
       },
       {
-        "correct": "He loves old art of designing buildings.",
+        "correct": "He loves old building design.",
         "flippedLogic": "He loves old cooking."
       },
       {
-        "correct": "The city is known for its art of designing buildings.",
+        "correct": "The city is known for its building design.",
         "flippedLogic": "The city is known for its cooking."
       }
     ],
@@ -15897,27 +15897,27 @@
       "The book has a colorful illustration."
     ],
     "plainMeaning": "a picture in a book or magazine that explains or decorates the text",
-    "everyday": "picture in a book",
+    "everyday": "drawing",
     "everydays": [
-      "picture in a book",
-      "picture in a book",
-      "picture in a book"
+      "drawing",
+      "drawing",
+      "drawing"
     ],
     "trueMeaningPair": {
-      "correct": "Look at the picture in a book on page five.",
+      "correct": "Look at the drawing on page five.",
       "flippedLogic": "Look at the sentence on page five."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Look at the picture in a book on page five.",
+        "correct": "Look at the drawing on page five.",
         "flippedLogic": "Look at the sentence on page five."
       },
       {
-        "correct": "The artist drew the picture in a book.",
+        "correct": "The artist drew the drawing.",
         "flippedLogic": "The artist drew the index."
       },
       {
-        "correct": "The book has a colorful picture in a book.",
+        "correct": "The book has a colorful drawing.",
         "flippedLogic": "The book has a colorful index."
       }
     ],
@@ -16182,27 +16182,27 @@
       "We pay the mortgage every month."
     ],
     "plainMeaning": "a loan of money from a bank that you use to buy a house",
-    "everyday": "loan for buying a house",
+    "everyday": "home loan",
     "everydays": [
-      "loan for buying a house",
-      "loan for buying a house",
-      "loan for buying a house"
+      "home loan",
+      "home loan",
+      "home loan"
     ],
     "trueMeaningPair": {
-      "correct": "They took out a loan for buying a house.",
+      "correct": "They took out a home loan.",
       "flippedLogic": "They took out a gift."
     },
     "trueMeaningPairs": [
       {
-        "correct": "They took out a loan for buying a house.",
+        "correct": "They took out a home loan.",
         "flippedLogic": "They took out a gift."
       },
       {
-        "correct": "The loan for buying a house is almost paid.",
+        "correct": "The home loan is almost paid.",
         "flippedLogic": "The salary is almost paid."
       },
       {
-        "correct": "We pay the loan for buying a house every month.",
+        "correct": "We pay the home loan every month.",
         "flippedLogic": "We pay the gift every month."
       }
     ],
@@ -17199,27 +17199,27 @@
       "He wrote to the publisher."
     ],
     "plainMeaning": "a company that prints and sells books",
-    "everyday": "company that prints and sells books",
+    "everyday": "book firm",
     "everydays": [
-      "company that prints and sells books",
-      "company that prints and sells books",
-      "company that prints and sells books"
+      "book firm",
+      "book firm",
+      "book firm"
     ],
     "trueMeaningPair": {
-      "correct": "The company that prints and sells books accepted her novel.",
+      "correct": "The book firm accepted her novel.",
       "flippedLogic": "The school accepted her novel."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The company that prints and sells books accepted her novel.",
+        "correct": "The book firm accepted her novel.",
         "flippedLogic": "The school accepted her novel."
       },
       {
-        "correct": "The company that prints and sells books sent us ten copies.",
+        "correct": "The book firm sent us ten copies.",
         "flippedLogic": "The museum sent us ten copies."
       },
       {
-        "correct": "He wrote to the company that prints and sells books.",
+        "correct": "He wrote to the book firm.",
         "flippedLogic": "He wrote to the museum."
       }
     ],
@@ -24486,27 +24486,27 @@
       "A refugee told us his story."
     ],
     "plainMeaning": "a person who has to leave their country because of war or danger",
-    "everyday": "person who escapes from war to another country",
+    "everyday": "exile",
     "everydays": [
-      "person who escapes from war to another country",
-      "person who escapes from war to another country",
-      "person who escapes from war to another country"
+      "exile",
+      "exile",
+      "exile"
     ],
     "trueMeaningPair": {
-      "correct": "The person who escapes from war to another country crossed the border.",
+      "correct": "The exile crossed the border.",
       "flippedLogic": "The tourist crossed the border."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The person who escapes from war to another country crossed the border.",
+        "correct": "The exile crossed the border.",
         "flippedLogic": "The tourist crossed the border."
       },
       {
-        "correct": "The country welcomed each person who escapes from war to another country.",
+        "correct": "The country welcomed each exile.",
         "flippedLogic": "The country welcomed each soldier."
       },
       {
-        "correct": "A person who escapes from war to another country told us his story.",
+        "correct": "An exile told us his story.",
         "flippedLogic": "A tourist told us his story."
       }
     ],
@@ -25035,27 +25035,27 @@
       "The coffee left a stain."
     ],
     "plainMeaning": "a dirty mark that is hard to remove",
-    "everyday": "dirty mark that is hard to remove",
+    "everyday": "smudge",
     "everydays": [
-      "dirty mark that is hard to remove",
-      "dirty mark that is hard to remove",
-      "dirty mark that is hard to remove"
+      "smudge",
+      "smudge",
+      "smudge"
     ],
     "trueMeaningPair": {
-      "correct": "There is a dirty mark that is hard to remove on my shirt.",
+      "correct": "There is a smudge on my shirt.",
       "flippedLogic": "There is a hole on my shirt."
     },
     "trueMeaningPairs": [
       {
-        "correct": "There is a dirty mark that is hard to remove on my shirt.",
+        "correct": "There is a smudge on my shirt.",
         "flippedLogic": "There is a hole on my shirt."
       },
       {
-        "correct": "She could not remove the dirty mark that is hard to remove.",
+        "correct": "She could not remove the smudge.",
         "flippedLogic": "She could not remove the scratch."
       },
       {
-        "correct": "The coffee left a dirty mark that is hard to remove.",
+        "correct": "The coffee left a smudge.",
         "flippedLogic": "The coffee left a hole."
       }
     ],
@@ -25878,27 +25878,27 @@
       "The baby has a round cheek."
     ],
     "plainMeaning": "the soft part on each side of the face",
-    "everyday": "soft side of the face",
+    "everyday": "face side",
     "everydays": [
-      "soft side of the face",
-      "soft side of the face",
-      "soft side of the face"
+      "face side",
+      "face side",
+      "face side"
     ],
     "trueMeaningPair": {
-      "correct": "She kissed him on the soft side of the face.",
+      "correct": "She kissed him on the face side.",
       "flippedLogic": "She kissed him on the elbow."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She kissed him on the soft side of the face.",
+        "correct": "She kissed him on the face side.",
         "flippedLogic": "She kissed him on the elbow."
       },
       {
-        "correct": "A tear ran down his soft side of the face.",
+        "correct": "A tear ran down his face side.",
         "flippedLogic": "A tear ran down his elbow."
       },
       {
-        "correct": "The baby has a round soft side of the face.",
+        "correct": "The baby has a round face side.",
         "flippedLogic": "The baby has a round ear."
       }
     ],

@@ -7,11 +7,11 @@
    "We pay the mortgage every month."
   ],
   "plainMeaning": "a loan of money from a bank that you use to buy a house",
-  "everyday": "loan for buying a house",
+  "everyday": "home loan",
   "everydays": [
-   "loan for buying a house",
-   "loan for buying a house",
-   "loan for buying a house"
+   "home loan",
+   "home loan",
+   "home loan"
   ],
   "hebrew": "משכנתא",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "They took out a loan for buying a house.",
+    "They took out a home loan.",
     "They took out a gift."
    ],
    [
-    "The loan for buying a house is almost paid.",
+    "The home loan is almost paid.",
     "The salary is almost paid."
    ],
    [
-    "We pay the loan for buying a house every month.",
+    "We pay the home loan every month.",
     "We pay the gift every month."
    ]
   ]
@@ -41,11 +41,11 @@
    "I could not understand her accent."
   ],
   "plainMeaning": "the way a person pronounces words, which shows where they are from",
-  "everyday": "way of speaking that shows where you are from",
+  "everyday": "speech style",
   "everydays": [
-   "way of speaking that shows where you are from",
-   "way of speaking that shows where you are from",
-   "way of speaking that shows where you are from"
+   "speech style",
+   "speech style",
+   "speech style"
   ],
   "hebrew": "מבטא",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "She has a French way of speaking that shows where you are from.",
+    "She has a French speech style.",
     "She has a French habit."
    ],
    [
-    "I like his way of speaking that shows where you are from.",
+    "I like his speech style.",
     "I like his costume."
    ],
    [
-    "I could not understand her way of speaking that shows where you are from.",
+    "I could not understand her speech style.",
     "I could not understand her habit."
    ]
   ]
@@ -75,11 +75,11 @@
    "Wear gloves when you touch the acid."
   ],
   "plainMeaning": "a sour substance that can burn things",
-  "everyday": "sour substance that can burn",
+  "everyday": "sour chemical",
   "everydays": [
-   "sour substance that can burn",
-   "sour substance that can burn",
-   "sour substance that can burn"
+   "sour chemical",
+   "sour chemical",
+   "sour chemical"
   ],
   "hebrew": "חומצה",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "Lemon juice contains sour substance that can burn.",
+    "Lemon juice contains sour chemical.",
     "Lemon juice contains honey."
    ],
    [
-    "The sour substance that can burn burned a hole in the cloth.",
+    "The sour chemical burned a hole in the cloth.",
     "The honey burned a hole in the cloth."
    ],
    [
-    "Wear gloves when you touch the sour substance that can burn.",
+    "Wear gloves when you touch the sour chemical.",
     "Wear gloves when you touch the sugar."
    ]
   ]
@@ -109,11 +109,11 @@
    "The vaccine helps the body produce the antibody."
   ],
   "plainMeaning": "a protein that the body makes to fight germs",
-  "everyday": "protein the body makes to fight germs",
+  "everyday": "defense protein",
   "everydays": [
-   "protein the body makes to fight germs",
-   "protein the body makes to fight germs",
-   "protein the body makes to fight germs"
+   "defense protein",
+   "defense protein",
+   "defense protein"
   ],
   "hebrew": "נוגדן",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The blood test found the protein the body makes to fight germs.",
+    "The blood test found the defense protein.",
     "The blood test found the germ."
    ],
    [
-    "Each protein the body makes to fight germs fights one kind of germ.",
+    "Each defense protein fights one kind of germ.",
     "Each bone fights one kind of germ."
    ],
    [
-    "The vaccine helps the body produce the protein the body makes to fight germs.",
+    "The vaccine helps the body produce the defense protein.",
     "The vaccine helps the body produce the bone."
    ]
   ]
@@ -143,11 +143,11 @@
    "He flew to the conference."
   ],
   "plainMeaning": "a big meeting where experts talk about a subject",
-  "everyday": "big meeting of experts",
+  "everyday": "convention",
   "everydays": [
-   "big meeting of experts",
-   "big meeting of experts",
-   "big meeting of experts"
+   "convention",
+   "convention",
+   "convention"
   ],
   "hebrew": "כנס",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "She spoke at a big meeting of experts in Paris.",
+    "She spoke at a convention in Paris.",
     "She spoke at a holiday in Paris."
    ],
    [
-    "The big meeting of experts lasts three days.",
+    "The convention lasts three days.",
     "The holiday lasts three days."
    ],
    [
-    "He flew to the big meeting of experts.",
+    "He flew to the convention.",
     "He flew to the lunch."
    ]
   ]
@@ -177,11 +177,11 @@
    "The tank is full of nitrogen."
   ],
   "plainMeaning": "the gas that makes up most of the air",
-  "everyday": "gas that makes up most of the air",
+  "everyday": "inert gas",
   "everydays": [
-   "gas that makes up most of the air",
-   "gas that makes up most of the air",
-   "gas that makes up most of the air"
+   "inert gas",
+   "inert gas",
+   "inert gas"
   ],
   "hebrew": "חנקן",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "Air is mostly gas that makes up most of the air.",
+    "Air is mostly inert gas.",
     "Air is mostly smoke."
    ],
    [
-    "Plants need gas that makes up most of the air to grow.",
+    "Plants need inert gas to grow.",
     "Plants need steam to grow."
    ],
    [
-    "The tank is full of gas that makes up most of the air.",
+    "The tank is full of inert gas.",
     "The tank is full of smoke."
    ]
   ]
@@ -211,11 +211,11 @@
    "The donor gave her marrow."
   ],
   "plainMeaning": "the soft tissue inside bones where blood cells are made",
-  "everyday": "soft tissue inside bones",
+  "everyday": "bone tissue",
   "everydays": [
-   "soft tissue inside bones",
-   "soft tissue inside bones",
-   "soft tissue inside bones"
+   "bone tissue",
+   "bone tissue",
+   "bone tissue"
   ],
   "hebrew": "מח עצם",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "The doctor tested the soft tissue inside bones.",
+    "The doctor tested the bone tissue.",
     "The doctor tested the shell."
    ],
    [
-    "Blood cells grow in the soft tissue inside bones.",
+    "Blood cells grow in the bone tissue.",
     "Blood cells grow in the skin."
    ],
    [
-    "The donor gave her soft tissue inside bones.",
+    "The donor gave her bone tissue.",
     "The donor gave her skin."
    ]
   ]
@@ -245,11 +245,11 @@
    "He added a quotation to the speech."
   ],
   "plainMeaning": "words that you repeat exactly from what someone else said or wrote",
-  "everyday": "sentence taken from someone else's words",
+  "everyday": "citation",
   "everydays": [
-   "sentence taken from someone else's words",
-   "sentence taken from someone else's words",
-   "sentence taken from someone else's words"
+   "citation",
+   "citation",
+   "citation"
   ],
   "hebrew": "ציטוט",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "The essay opens with a sentence taken from someone else's words.",
+    "The essay opens with a citation.",
     "The essay opens with a picture."
    ],
    [
-    "She read a sentence taken from someone else's words from the poem.",
+    "She read a citation from the poem.",
     "She read a title from the poem."
    ],
    [
-    "He added a sentence taken from someone else's words to the speech.",
+    "He added a citation to the speech.",
     "He added a picture to the speech."
    ]
   ]
@@ -279,11 +279,11 @@
    "Scientists measured the wavelength."
   ],
   "plainMeaning": "the distance between the tops of two waves that follow each other",
-  "everyday": "distance between two wave tops",
+  "everyday": "wave span",
   "everydays": [
-   "distance between two wave tops",
-   "distance between two wave tops",
-   "distance between two wave tops"
+   "wave span",
+   "wave span",
+   "wave span"
   ],
   "hebrew": "אורך גל",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "Red light has a long distance between two wave tops.",
+    "Red light has a long wave span.",
     "Red light has a long price."
    ],
    [
-    "The distance between two wave tops is measured in meters.",
+    "The wave span is measured in meters.",
     "The volume is measured in meters."
    ],
    [
-    "Scientists measured the distance between two wave tops.",
+    "Scientists measured the wave span.",
     "Scientists measured the price."
    ]
   ]
@@ -313,11 +313,11 @@
    "She tried to stop the sneeze."
   ],
   "plainMeaning": "a sudden loud breath that comes out through the nose",
-  "everyday": "sudden loud breath out through the nose",
+  "everyday": "nasal burst",
   "everydays": [
-   "sudden loud breath out through the nose",
-   "sudden loud breath out through the nose",
-   "sudden loud breath out through the nose"
+   "nasal burst",
+   "nasal burst",
+   "nasal burst"
   ],
   "hebrew": "התעטשות",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "I felt a sudden loud breath out through the nose coming.",
+    "I felt a nasal burst coming.",
     "I felt a whistle coming."
    ],
    [
-    "His sudden loud breath out through the nose woke the baby.",
+    "His nasal burst woke the baby.",
     "His whistle woke the baby."
    ],
    [
-    "She tried to stop the sudden loud breath out through the nose.",
+    "She tried to stop the nasal burst.",
     "She tried to stop the smile."
    ]
   ]

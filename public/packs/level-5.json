@@ -526,27 +526,27 @@
       "I could not understand her accent."
     ],
     "plainMeaning": "the way a person pronounces words, which shows where they are from",
-    "everyday": "way of speaking that shows where you are from",
+    "everyday": "speech style",
     "everydays": [
-      "way of speaking that shows where you are from",
-      "way of speaking that shows where you are from",
-      "way of speaking that shows where you are from"
+      "speech style",
+      "speech style",
+      "speech style"
     ],
     "trueMeaningPair": {
-      "correct": "She has a French way of speaking that shows where you are from.",
+      "correct": "She has a French speech style.",
       "flippedLogic": "She has a French habit."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She has a French way of speaking that shows where you are from.",
+        "correct": "She has a French speech style.",
         "flippedLogic": "She has a French habit."
       },
       {
-        "correct": "I like his way of speaking that shows where you are from.",
+        "correct": "I like his speech style.",
         "flippedLogic": "I like his costume."
       },
       {
-        "correct": "I could not understand her way of speaking that shows where you are from.",
+        "correct": "I could not understand her speech style.",
         "flippedLogic": "I could not understand her habit."
       }
     ],
@@ -721,27 +721,27 @@
       "Wear gloves when you touch the acid."
     ],
     "plainMeaning": "a sour substance that can burn things",
-    "everyday": "sour substance that can burn",
+    "everyday": "sour chemical",
     "everydays": [
-      "sour substance that can burn",
-      "sour substance that can burn",
-      "sour substance that can burn"
+      "sour chemical",
+      "sour chemical",
+      "sour chemical"
     ],
     "trueMeaningPair": {
-      "correct": "Lemon juice contains sour substance that can burn.",
+      "correct": "Lemon juice contains sour chemical.",
       "flippedLogic": "Lemon juice contains honey."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Lemon juice contains sour substance that can burn.",
+        "correct": "Lemon juice contains sour chemical.",
         "flippedLogic": "Lemon juice contains honey."
       },
       {
-        "correct": "The sour substance that can burn burned a hole in the cloth.",
+        "correct": "The sour chemical burned a hole in the cloth.",
         "flippedLogic": "The honey burned a hole in the cloth."
       },
       {
-        "correct": "Wear gloves when you touch the sour substance that can burn.",
+        "correct": "Wear gloves when you touch the sour chemical.",
         "flippedLogic": "Wear gloves when you touch the sugar."
       }
     ],
@@ -1313,27 +1313,27 @@
       "The algorithm finds the shortest road."
     ],
     "plainMeaning": "a set of steps that a computer follows to solve a problem",
-    "everyday": "step-by-step method for solving a problem",
+    "everyday": "procedure",
     "everydays": [
-      "step-by-step method for solving a problem",
-      "step-by-step method for solving a problem",
-      "step-by-step method for solving a problem"
+      "procedure",
+      "procedure",
+      "procedure"
     ],
     "trueMeaningPair": {
-      "correct": "The computer follows the step-by-step method for solving a problem.",
+      "correct": "The computer follows the procedure.",
       "flippedLogic": "The computer follows the alphabet."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The computer follows the step-by-step method for solving a problem.",
+        "correct": "The computer follows the procedure.",
         "flippedLogic": "The computer follows the alphabet."
       },
       {
-        "correct": "She wrote the step-by-step method for solving a problem for sorting numbers.",
+        "correct": "She wrote the procedure for sorting numbers.",
         "flippedLogic": "She wrote the calendar for sorting numbers."
       },
       {
-        "correct": "The step-by-step method for solving a problem finds the shortest road.",
+        "correct": "The procedure finds the shortest road.",
         "flippedLogic": "The alphabet finds the shortest road."
       }
     ],
@@ -1508,27 +1508,27 @@
       "The altitude of the town is 800 meters."
     ],
     "plainMeaning": "the height of a place above the level of the sea",
-    "everyday": "height above sea level",
+    "everyday": "elevation",
     "everydays": [
-      "height above sea level",
-      "height above sea level",
-      "height above sea level"
+      "elevation",
+      "elevation",
+      "elevation"
     ],
     "trueMeaningPair": {
-      "correct": "The plane flew at a high height above sea level.",
+      "correct": "The plane flew at a high elevation.",
       "flippedLogic": "The plane flew at a high speed."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The plane flew at a high height above sea level.",
+        "correct": "The plane flew at a high elevation.",
         "flippedLogic": "The plane flew at a high speed."
       },
       {
-        "correct": "It is hard to breathe at this height above sea level.",
+        "correct": "It is hard to breathe at this elevation.",
         "flippedLogic": "It is hard to breathe at this temperature."
       },
       {
-        "correct": "The height above sea level of the town is 800 meters.",
+        "correct": "The elevation of the town is 800 meters.",
         "flippedLogic": "The speed of the town is 800 meters."
       }
     ],
@@ -1778,27 +1778,27 @@
       "The vaccine helps the body produce the antibody."
     ],
     "plainMeaning": "a protein that the body makes to fight germs",
-    "everyday": "protein the body makes to fight germs",
+    "everyday": "defense protein",
     "everydays": [
-      "protein the body makes to fight germs",
-      "protein the body makes to fight germs",
-      "protein the body makes to fight germs"
+      "defense protein",
+      "defense protein",
+      "defense protein"
     ],
     "trueMeaningPair": {
-      "correct": "The blood test found the protein the body makes to fight germs.",
+      "correct": "The blood test found the defense protein.",
       "flippedLogic": "The blood test found the germ."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The blood test found the protein the body makes to fight germs.",
+        "correct": "The blood test found the defense protein.",
         "flippedLogic": "The blood test found the germ."
       },
       {
-        "correct": "Each protein the body makes to fight germs fights one kind of germ.",
+        "correct": "Each defense protein fights one kind of germ.",
         "flippedLogic": "Each bone fights one kind of germ."
       },
       {
-        "correct": "The vaccine helps the body produce the protein the body makes to fight germs.",
+        "correct": "The vaccine helps the body produce the defense protein.",
         "flippedLogic": "The vaccine helps the body produce the bone."
       }
     ],
@@ -2253,27 +2253,27 @@
       "The artifact is three thousand years old."
     ],
     "plainMeaning": "an object made by people long ago, often found by scientists",
-    "everyday": "old object made by people",
+    "everyday": "relic",
     "everydays": [
-      "old object made by people",
-      "old object made by people",
-      "old object made by people"
+      "relic",
+      "relic",
+      "relic"
     ],
     "trueMeaningPair": {
-      "correct": "The museum displays the old object made by people.",
+      "correct": "The museum displays the relic.",
       "flippedLogic": "The museum displays the plant."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The museum displays the old object made by people.",
+        "correct": "The museum displays the relic.",
         "flippedLogic": "The museum displays the plant."
       },
       {
-        "correct": "An archaeologist found an old object made by people.",
+        "correct": "An archaeologist found a relic.",
         "flippedLogic": "An archaeologist found a plant."
       },
       {
-        "correct": "The old object made by people is three thousand years old.",
+        "correct": "The relic is three thousand years old.",
         "flippedLogic": "The cloud is three thousand years old."
       }
     ],
@@ -4027,27 +4027,27 @@
       "The doctor said she needs more calcium."
     ],
     "plainMeaning": "a mineral in milk that makes bones and teeth strong",
-    "everyday": "mineral that makes bones strong",
+    "everyday": "bone mineral",
     "everydays": [
-      "mineral that makes bones strong",
-      "mineral that makes bones strong",
-      "mineral that makes bones strong"
+      "bone mineral",
+      "bone mineral",
+      "bone mineral"
     ],
     "trueMeaningPair": {
-      "correct": "Milk has a lot of mineral that makes bones strong.",
+      "correct": "Milk has a lot of bone mineral.",
       "flippedLogic": "Milk has a lot of sugar."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Milk has a lot of mineral that makes bones strong.",
+        "correct": "Milk has a lot of bone mineral.",
         "flippedLogic": "Milk has a lot of sugar."
       },
       {
-        "correct": "Bones need mineral that makes bones strong.",
+        "correct": "Bones need bone mineral.",
         "flippedLogic": "Bones need salt."
       },
       {
-        "correct": "The doctor said she needs more mineral that makes bones strong.",
+        "correct": "The doctor said she needs more bone mineral.",
         "flippedLogic": "The doctor said she needs more sugar."
       }
     ],
@@ -4261,27 +4261,27 @@
       "The capillary burst under his skin."
     ],
     "plainMeaning": "a very small tube in the body that carries blood",
-    "everyday": "tiny blood tube",
+    "everyday": "thin vessel",
     "everydays": [
-      "tiny blood tube",
-      "tiny blood tube",
-      "tiny blood tube"
+      "thin vessel",
+      "thin vessel",
+      "thin vessel"
     ],
     "trueMeaningPair": {
-      "correct": "Blood flows through each tiny blood tube.",
+      "correct": "Blood flows through each thin vessel.",
       "flippedLogic": "Blood flows through each bone."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Blood flows through each tiny blood tube.",
+        "correct": "Blood flows through each thin vessel.",
         "flippedLogic": "Blood flows through each bone."
       },
       {
-        "correct": "A tiny blood tube is thinner than a hair.",
+        "correct": "A thin vessel is thinner than a hair.",
         "flippedLogic": "A muscle is thinner than a hair."
       },
       {
-        "correct": "The tiny blood tube burst under his skin.",
+        "correct": "The thin vessel burst under his skin.",
         "flippedLogic": "The bone burst under his skin."
       }
     ],
@@ -4768,27 +4768,27 @@
       "A damaged chromosome can cause disease."
     ],
     "plainMeaning": "a thread-like part inside a cell that carries genes",
-    "everyday": "thread-like part of a cell with genes",
+    "everyday": "gene strand",
     "everydays": [
-      "thread-like part of a cell with genes",
-      "thread-like part of a cell with genes",
-      "thread-like part of a cell with genes"
+      "gene strand",
+      "gene strand",
+      "gene strand"
     ],
     "trueMeaningPair": {
-      "correct": "The thread-like part of a cell with genes is inside the nucleus.",
+      "correct": "The gene strand is inside the nucleus.",
       "flippedLogic": "The tooth is inside the nucleus."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The thread-like part of a cell with genes is inside the nucleus.",
+        "correct": "The gene strand is inside the nucleus.",
         "flippedLogic": "The tooth is inside the nucleus."
       },
       {
-        "correct": "The scientist counted each thread-like part of a cell with genes.",
+        "correct": "The scientist counted each gene strand.",
         "flippedLogic": "The scientist counted each feather."
       },
       {
-        "correct": "A damaged thread-like part of a cell with genes can cause disease.",
+        "correct": "A damaged gene strand can cause disease.",
         "flippedLogic": "A damaged tooth can cause disease."
       }
     ],
@@ -5428,27 +5428,27 @@
       "Dolly was the first clone."
     ],
     "plainMeaning": "a living thing made in a lab that is an exact copy of another",
-    "everyday": "perfect copy of a living thing",
+    "everyday": "duplicate",
     "everydays": [
-      "perfect copy of a living thing",
-      "perfect copy of a living thing",
-      "perfect copy of a living thing"
+      "duplicate",
+      "duplicate",
+      "duplicate"
     ],
     "trueMeaningPair": {
-      "correct": "The scientists made the perfect copy of a living thing in a lab.",
+      "correct": "The scientists made the duplicate in a lab.",
       "flippedLogic": "The scientists made the parent in a lab."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The scientists made the perfect copy of a living thing in a lab.",
+        "correct": "The scientists made the duplicate in a lab.",
         "flippedLogic": "The scientists made the parent in a lab."
       },
       {
-        "correct": "The perfect copy of a living thing has the same genes as the original.",
+        "correct": "The duplicate has the same genes as the original.",
         "flippedLogic": "The neighbor has the same genes as the original."
       },
       {
-        "correct": "Dolly was the first perfect copy of a living thing.",
+        "correct": "Dolly was the first duplicate.",
         "flippedLogic": "Dolly was the first neighbor."
       }
     ],

@@ -20,27 +20,27 @@
       "She wants to be a philosopher."
     ],
     "plainMeaning": "a person who thinks and writes about big questions, such as what is true",
-    "everyday": "person who studies big questions about life",
+    "everyday": "thinker",
     "everydays": [
-      "person who studies big questions about life",
-      "person who studies big questions about life",
-      "person who studies big questions about life"
+      "thinker",
+      "thinker",
+      "thinker"
     ],
     "trueMeaningPair": {
-      "correct": "Socrates was a famous person who studies big questions about life.",
+      "correct": "Socrates was a famous thinker.",
       "flippedLogic": "Socrates was a famous soldier."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Socrates was a famous person who studies big questions about life.",
+        "correct": "Socrates was a famous thinker.",
         "flippedLogic": "Socrates was a famous soldier."
       },
       {
-        "correct": "The person who studies big questions about life asked what is truth.",
+        "correct": "The thinker asked what is truth.",
         "flippedLogic": "The baker asked what is truth."
       },
       {
-        "correct": "She wants to be a person who studies big questions about life.",
+        "correct": "She wants to be a thinker.",
         "flippedLogic": "She wants to be a baker."
       }
     ],
@@ -1896,27 +1896,27 @@
       "He trained to become a psychologist."
     ],
     "plainMeaning": "a person who studies the mind and how people think and feel",
-    "everyday": "person who studies how people think and feel",
+    "everyday": "mind expert",
     "everydays": [
-      "person who studies how people think and feel",
-      "person who studies how people think and feel",
-      "person who studies how people think and feel"
+      "mind expert",
+      "mind expert",
+      "mind expert"
     ],
     "trueMeaningPair": {
-      "correct": "She sees a person who studies how people think and feel every week.",
+      "correct": "She sees a mind expert every week.",
       "flippedLogic": "She sees a dentist every week."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She sees a person who studies how people think and feel every week.",
+        "correct": "She sees a mind expert every week.",
         "flippedLogic": "She sees a dentist every week."
       },
       {
-        "correct": "The person who studies how people think and feel asked about his dreams.",
+        "correct": "The mind expert asked about his dreams.",
         "flippedLogic": "The baker asked about his dreams."
       },
       {
-        "correct": "He trained to become a person who studies how people think and feel.",
+        "correct": "He trained to become a mind expert.",
         "flippedLogic": "He trained to become a baker."
       }
     ],
@@ -2130,27 +2130,27 @@
       "The judge chose a harsh punishment."
     ],
     "plainMeaning": "something unpleasant that is done to a person who did something wrong",
-    "everyday": "penalty for doing something wrong",
+    "everyday": "penalty",
     "everydays": [
-      "penalty for doing something wrong",
-      "penalty for doing something wrong",
-      "penalty for doing something wrong"
+      "penalty",
+      "penalty",
+      "penalty"
     ],
     "trueMeaningPair": {
-      "correct": "The penalty for doing something wrong was ten days without a phone.",
+      "correct": "The penalty was ten days without a phone.",
       "flippedLogic": "The reward was ten days without a phone."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The penalty for doing something wrong was ten days without a phone.",
+        "correct": "The penalty was ten days without a phone.",
         "flippedLogic": "The reward was ten days without a phone."
       },
       {
-        "correct": "He accepted the penalty for doing something wrong.",
+        "correct": "He accepted the penalty.",
         "flippedLogic": "He accepted the prize."
       },
       {
-        "correct": "The judge chose a harsh penalty for doing something wrong.",
+        "correct": "The judge chose a harsh penalty.",
         "flippedLogic": "The judge chose a harsh reward."
       }
     ],
@@ -2364,27 +2364,27 @@
       "We sent the questionnaire to every student."
     ],
     "plainMeaning": "a list of questions that many people are asked to answer",
-    "everyday": "list of questions for people to answer",
+    "everyday": "survey form",
     "everydays": [
-      "list of questions for people to answer",
-      "list of questions for people to answer",
-      "list of questions for people to answer"
+      "survey form",
+      "survey form",
+      "survey form"
     ],
     "trueMeaningPair": {
-      "correct": "Please fill out the list of questions for people to answer.",
+      "correct": "Please fill out the survey form.",
       "flippedLogic": "Please fill out the poster."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Please fill out the list of questions for people to answer.",
+        "correct": "Please fill out the survey form.",
         "flippedLogic": "Please fill out the poster."
       },
       {
-        "correct": "The list of questions for people to answer has twenty questions.",
+        "correct": "The survey form has twenty questions.",
         "flippedLogic": "The menu has twenty questions."
       },
       {
-        "correct": "We sent the list of questions for people to answer to every student.",
+        "correct": "We sent the survey form to every student.",
         "flippedLogic": "We sent the poster to every student."
       }
     ],
@@ -2442,27 +2442,27 @@
       "He added a quotation to the speech."
     ],
     "plainMeaning": "words that you repeat exactly from what someone else said or wrote",
-    "everyday": "sentence taken from someone else's words",
+    "everyday": "citation",
     "everydays": [
-      "sentence taken from someone else's words",
-      "sentence taken from someone else's words",
-      "sentence taken from someone else's words"
+      "citation",
+      "citation",
+      "citation"
     ],
     "trueMeaningPair": {
-      "correct": "The essay opens with a sentence taken from someone else's words.",
+      "correct": "The essay opens with a citation.",
       "flippedLogic": "The essay opens with a picture."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The essay opens with a sentence taken from someone else's words.",
+        "correct": "The essay opens with a citation.",
         "flippedLogic": "The essay opens with a picture."
       },
       {
-        "correct": "She read a sentence taken from someone else's words from the poem.",
+        "correct": "She read a citation from the poem.",
         "flippedLogic": "She read a title from the poem."
       },
       {
-        "correct": "He added a sentence taken from someone else's words to the speech.",
+        "correct": "He added a citation to the speech.",
         "flippedLogic": "He added a picture to the speech."
       }
     ],
@@ -3607,27 +3607,27 @@
       "The people of the republic chose a new leader."
     ],
     "plainMeaning": "a country that is led by an elected president and not by a king",
-    "everyday": "country led by an elected president",
+    "everyday": "elected state",
     "everydays": [
-      "country led by an elected president",
-      "country led by an elected president",
-      "country led by an elected president"
+      "elected state",
+      "elected state",
+      "elected state"
     ],
     "trueMeaningPair": {
-      "correct": "France is a country led by an elected president.",
+      "correct": "France is an elected state.",
       "flippedLogic": "France is a village."
     },
     "trueMeaningPairs": [
       {
-        "correct": "France is a country led by an elected president.",
+        "correct": "France is an elected state.",
         "flippedLogic": "France is a village."
       },
       {
-        "correct": "The country led by an elected president holds an election every four years.",
+        "correct": "The elected state holds an election every four years.",
         "flippedLogic": "The island holds an election every four years."
       },
       {
-        "correct": "The people of the country led by an elected president chose a new leader.",
+        "correct": "The people of the elected state chose a new leader.",
         "flippedLogic": "The people of the village chose a new leader."
       }
     ],

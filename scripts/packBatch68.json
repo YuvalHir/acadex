@@ -7,11 +7,11 @@
    "He works for a charity."
   ],
   "plainMeaning": "a group that collects money and gives help to people in need",
-  "everyday": "group that helps people in need",
+  "everyday": "aid group",
   "everydays": [
-   "group that helps people in need",
-   "group that helps people in need",
-   "group that helps people in need"
+   "aid group",
+   "aid group",
+   "aid group"
   ],
   "hebrew": "ארגון צדקה",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "She gave money to the group that helps people in need.",
+    "She gave money to the aid group.",
     "She gave money to the bank."
    ],
    [
-    "The group that helps people in need feeds poor families.",
+    "The aid group feeds poor families.",
     "The theater feeds poor families."
    ],
    [
-    "He works for a group that helps people in need.",
+    "He works for an aid group.",
     "He works for a theater."
    ]
   ]
@@ -41,11 +41,11 @@
    "He wrote to the publisher."
   ],
   "plainMeaning": "a company that prints and sells books",
-  "everyday": "company that prints and sells books",
+  "everyday": "book firm",
   "everydays": [
-   "company that prints and sells books",
-   "company that prints and sells books",
-   "company that prints and sells books"
+   "book firm",
+   "book firm",
+   "book firm"
   ],
   "hebrew": "הוצאה לאור",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "The company that prints and sells books accepted her novel.",
+    "The book firm accepted her novel.",
     "The school accepted her novel."
    ],
    [
-    "The company that prints and sells books sent us ten copies.",
+    "The book firm sent us ten copies.",
     "The museum sent us ten copies."
    ],
    [
-    "He wrote to the company that prints and sells books.",
+    "He wrote to the book firm.",
     "He wrote to the museum."
    ]
   ]
@@ -75,11 +75,11 @@
    "A guard stood by the entrance."
   ],
   "plainMeaning": "the door or gate where you go into a place",
-  "everyday": "door or gate where you go in",
+  "everyday": "doorway",
   "everydays": [
-   "door or gate where you go in",
-   "door or gate where you go in",
-   "door or gate where you go in"
+   "doorway",
+   "doorway",
+   "doorway"
   ],
   "hebrew": "כניסה",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "Meet me at the door or gate where you go in.",
+    "Meet me at the doorway.",
     "Meet me at the roof."
    ],
    [
-    "The door or gate where you go in was locked.",
+    "The doorway was locked.",
     "The roof was locked."
    ],
    [
-    "A guard stood by the door or gate where you go in.",
+    "A guard stood by the doorway.",
     "A guard stood by the roof."
    ]
   ]
@@ -109,11 +109,11 @@
    "They cut the log into pieces."
   ],
   "plainMeaning": "a thick piece of a tree trunk or a big branch",
-  "everyday": "thick piece of a tree trunk",
+  "everyday": "wood block",
   "everydays": [
-   "thick piece of a tree trunk",
-   "thick piece of a tree trunk",
-   "thick piece of a tree trunk"
+   "wood block",
+   "wood block",
+   "wood block"
   ],
   "hebrew": "בול עץ",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "He sat on a thick piece of a tree trunk by the fire.",
+    "He sat on a wood block by the fire.",
     "He sat on a stone by the fire."
    ],
    [
-    "The thick piece of a tree trunk floated down the river.",
+    "The wood block floated down the river.",
     "The rope floated down the river."
    ],
    [
-    "They cut the thick piece of a tree trunk into pieces.",
+    "They cut the wood block into pieces.",
     "They cut the rope into pieces."
    ]
   ]
@@ -143,11 +143,11 @@
    "The doctor said she needs more calcium."
   ],
   "plainMeaning": "a mineral in milk that makes bones and teeth strong",
-  "everyday": "mineral that makes bones strong",
+  "everyday": "bone mineral",
   "everydays": [
-   "mineral that makes bones strong",
-   "mineral that makes bones strong",
-   "mineral that makes bones strong"
+   "bone mineral",
+   "bone mineral",
+   "bone mineral"
   ],
   "hebrew": "סידן",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "Milk has a lot of mineral that makes bones strong.",
+    "Milk has a lot of bone mineral.",
     "Milk has a lot of sugar."
    ],
    [
-    "Bones need mineral that makes bones strong.",
+    "Bones need bone mineral.",
     "Bones need salt."
    ],
    [
-    "The doctor said she needs more mineral that makes bones strong.",
+    "The doctor said she needs more bone mineral.",
     "The doctor said she needs more sugar."
    ]
   ]
@@ -177,11 +177,11 @@
    "A damaged chromosome can cause disease."
   ],
   "plainMeaning": "a thread-like part inside a cell that carries genes",
-  "everyday": "thread-like part of a cell with genes",
+  "everyday": "gene strand",
   "everydays": [
-   "thread-like part of a cell with genes",
-   "thread-like part of a cell with genes",
-   "thread-like part of a cell with genes"
+   "gene strand",
+   "gene strand",
+   "gene strand"
   ],
   "hebrew": "כרומוזום",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "The thread-like part of a cell with genes is inside the nucleus.",
+    "The gene strand is inside the nucleus.",
     "The tooth is inside the nucleus."
    ],
    [
-    "The scientist counted each thread-like part of a cell with genes.",
+    "The scientist counted each gene strand.",
     "The scientist counted each feather."
    ],
    [
-    "A damaged thread-like part of a cell with genes can cause disease.",
+    "A damaged gene strand can cause disease.",
     "A damaged tooth can cause disease."
    ]
   ]
@@ -211,11 +211,11 @@
    "The altitude of the town is 800 meters."
   ],
   "plainMeaning": "the height of a place above the level of the sea",
-  "everyday": "height above sea level",
+  "everyday": "elevation",
   "everydays": [
-   "height above sea level",
-   "height above sea level",
-   "height above sea level"
+   "elevation",
+   "elevation",
+   "elevation"
   ],
   "hebrew": "גובה",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "The plane flew at a high height above sea level.",
+    "The plane flew at a high elevation.",
     "The plane flew at a high speed."
    ],
    [
-    "It is hard to breathe at this height above sea level.",
+    "It is hard to breathe at this elevation.",
     "It is hard to breathe at this temperature."
    ],
    [
-    "The height above sea level of the town is 800 meters.",
+    "The elevation of the town is 800 meters.",
     "The speed of the town is 800 meters."
    ]
   ]
@@ -245,11 +245,11 @@
    "Each neuron is connected to others."
   ],
   "plainMeaning": "a nerve cell that carries signals in the brain and body",
-  "everyday": "cell that carries signals in the brain",
+  "everyday": "nerve cell",
   "everydays": [
-   "cell that carries signals in the brain",
-   "cell that carries signals in the brain",
-   "cell that carries signals in the brain"
+   "nerve cell",
+   "nerve cell",
+   "nerve cell"
   ],
   "hebrew": "נוירון",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "Signals travel along the cell that carries signals in the brain.",
+    "Signals travel along the nerve cell.",
     "Signals travel along the bone."
    ],
    [
-    "The scientist studied a single cell that carries signals in the brain.",
+    "The scientist studied a single nerve cell.",
     "The scientist studied a single hair."
    ],
    [
-    "Each cell that carries signals in the brain is connected to others.",
+    "Each nerve cell is connected to others.",
     "Each bone is connected to others."
    ]
   ]
@@ -279,11 +279,11 @@
    "The mechanic checked the engine."
   ],
   "plainMeaning": "a person whose job is to fix cars and machines",
-  "everyday": "person who fixes cars and machines",
+  "everyday": "repairman",
   "everydays": [
-   "person who fixes cars and machines",
-   "person who fixes cars and machines",
-   "person who fixes cars and machines"
+   "repairman",
+   "repairman",
+   "repairman"
   ],
   "hebrew": "מכונאי",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "The person who fixes cars and machines fixed our car.",
+    "The repairman fixed our car.",
     "The dentist fixed our car."
    ],
    [
-    "My uncle is a person who fixes cars and machines.",
+    "My uncle is a repairman.",
     "My uncle is a farmer."
    ],
    [
-    "The person who fixes cars and machines checked the engine.",
+    "The repairman checked the engine.",
     "The farmer checked the engine."
    ]
   ]
@@ -313,11 +313,11 @@
    "She wants to be a philosopher."
   ],
   "plainMeaning": "a person who thinks and writes about big questions, such as what is true",
-  "everyday": "person who studies big questions about life",
+  "everyday": "thinker",
   "everydays": [
-   "person who studies big questions about life",
-   "person who studies big questions about life",
-   "person who studies big questions about life"
+   "thinker",
+   "thinker",
+   "thinker"
   ],
   "hebrew": "פילוסוף",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "Socrates was a famous person who studies big questions about life.",
+    "Socrates was a famous thinker.",
     "Socrates was a famous soldier."
    ],
    [
-    "The person who studies big questions about life asked what is truth.",
+    "The thinker asked what is truth.",
     "The baker asked what is truth."
    ],
    [
-    "She wants to be a person who studies big questions about life.",
+    "She wants to be a thinker.",
     "She wants to be a baker."
    ]
   ]

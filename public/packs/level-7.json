@@ -4768,27 +4768,27 @@
       "The interviewer wrote notes."
     ],
     "plainMeaning": "a person who asks someone questions, for example for a job",
-    "everyday": "person who asks questions",
+    "everyday": "questioner",
     "everydays": [
-      "person who asks questions",
-      "person who asks questions",
-      "person who asks questions"
+      "questioner",
+      "questioner",
+      "questioner"
     ],
     "trueMeaningPair": {
-      "correct": "The person who asks questions asked about his experience.",
+      "correct": "The questioner asked about his experience.",
       "flippedLogic": "The patient asked about his experience."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The person who asks questions asked about his experience.",
+        "correct": "The questioner asked about his experience.",
         "flippedLogic": "The patient asked about his experience."
       },
       {
-        "correct": "She smiled at the person who asks questions.",
+        "correct": "She smiled at the questioner.",
         "flippedLogic": "She smiled at the customer."
       },
       {
-        "correct": "The person who asks questions wrote notes.",
+        "correct": "The questioner wrote notes.",
         "flippedLogic": "The customer wrote notes."
       }
     ],
