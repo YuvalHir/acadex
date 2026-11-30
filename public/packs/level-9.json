@@ -408,16 +408,43 @@
     "hebrew": "רבים"
   },
   {
-    "lemma": "polar",
-    "level": 9,
-    "chillSentence": "Polar bears depend on sea ice to hunt for their food.",
-    "sharpSentence": "Water is a polar molecule because of the uneven distribution of electron density.",
-    "l2Rephrase": "relating to earth geographic poles",
-    "synonymDistractors": [
-      "tropical climate",
-      "magnetic field"
+    "word": "polar",
+    "difficulty": 9,
+    "sentences": [
+      "The polar bear walked across the ice.",
+      "Scientists study the polar ice.",
+      "The polar night lasts for months."
     ],
-    "l1Hebrew": "קוטבי"
+    "plainMeaning": "relating to the North or South Pole",
+    "everyday": "of the far north or south",
+    "everydays": [
+      "icy",
+      "icy",
+      "icy"
+    ],
+    "trueMeaningPair": {
+      "correct": "The icy bear walked across the ice.",
+      "flippedLogic": "The tropical bear walked across the ice."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The icy bear walked across the ice.",
+        "flippedLogic": "The tropical bear walked across the ice."
+      },
+      {
+        "correct": "Scientists study the icy ice.",
+        "flippedLogic": "Scientists study the local ice."
+      },
+      {
+        "correct": "The icy night lasts for months.",
+        "flippedLogic": "The tropical night lasts for months."
+      }
+    ],
+    "decoys": [
+      "tropical",
+      "local"
+    ],
+    "hebrew": "קוטבי"
   },
   {
     "word": "pole",
@@ -1395,16 +1422,43 @@
     "hebrew": "פריון"
   },
   {
-    "lemma": "profound",
-    "level": 9,
-    "chillSentence": "The touching movie had a profound impact on my perspective.",
-    "sharpSentence": "Quantum mechanics introduced profound conceptual shifts in our understanding of physical reality.",
-    "l2Rephrase": "very deep and meaningful",
-    "synonymDistractors": [
-      "superficially simple",
-      "slightly annoying"
+    "word": "profound",
+    "difficulty": 9,
+    "sentences": [
+      "Her death had a profound effect on him.",
+      "He asked a profound question about life.",
+      "There is a profound difference between the two."
     ],
-    "l1Hebrew": "עָמוֹק / מַשְׁמָעוּתִי"
+    "plainMeaning": "very deep or strong, in feeling or meaning",
+    "everyday": "very deep",
+    "everydays": [
+      "deep",
+      "deep",
+      "deep"
+    ],
+    "trueMeaningPair": {
+      "correct": "Her death had a deep effect on him.",
+      "flippedLogic": "Her death had a shallow effect on him."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Her death had a deep effect on him.",
+        "flippedLogic": "Her death had a shallow effect on him."
+      },
+      {
+        "correct": "He asked a deep question about life.",
+        "flippedLogic": "He asked a trivial question about life."
+      },
+      {
+        "correct": "There is a deep difference between the two.",
+        "flippedLogic": "There is a trivial difference between the two."
+      }
+    ],
+    "decoys": [
+      "shallow",
+      "trivial"
+    ],
+    "hebrew": "עמוק"
   },
   {
     "word": "progression",
@@ -1446,17 +1500,43 @@
     "hebrew": "התקדמות"
   },
   {
-    "lemma": "progressive",
-    "level": 9,
-    "style": "neutral",
-    "chillSentence": "Our company made progressive changes to improve workplace culture.",
-    "sharpSentence": "The progressive neurological disease caused a gradual decline in motor function over time.",
-    "l2Rephrase": "favoring social or gradual political change",
-    "synonymDistractors": [
-      "sudden and shocking",
-      "strictly traditional"
+    "word": "progressive",
+    "difficulty": 9,
+    "sentences": [
+      "She is known for her progressive views.",
+      "The school has a progressive approach to teaching.",
+      "He voted for the progressive candidate."
     ],
-    "l1Hebrew": "פרוגרסיבי"
+    "plainMeaning": "favoring new ideas and social change",
+    "everyday": "favoring change and new ideas",
+    "everydays": [
+      "modern",
+      "modern",
+      "modern"
+    ],
+    "trueMeaningPair": {
+      "correct": "She is known for her modern views.",
+      "flippedLogic": "She is known for her conservative views."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is known for her modern views.",
+        "flippedLogic": "She is known for her conservative views."
+      },
+      {
+        "correct": "The school has a modern approach to teaching.",
+        "flippedLogic": "The school has a conservative approach to teaching."
+      },
+      {
+        "correct": "He voted for the modern candidate.",
+        "flippedLogic": "He voted for the conservative candidate."
+      }
+    ],
+    "decoys": [
+      "conservative",
+      "slow"
+    ],
+    "hebrew": "מתקדם"
   },
   {
     "word": "projection",
@@ -2563,17 +2643,43 @@
     "hebrew": "קרן"
   },
   {
-    "lemma": "reactive",
-    "level": 9,
-    "passCode": null,
-    "chillSentence": "Instead of planning ahead, management took a reactive approach to problems.",
-    "sharpSentence": "Fluorine is extremely reactive and forms compounds with almost all other elements.",
-    "l2Rephrase": "responding quickly to stimuli or changes",
-    "synonymDistractors": [
-      "completely inert",
-      "fully proactive"
+    "word": "reactive",
+    "difficulty": 9,
+    "sentences": [
+      "Sodium is a highly reactive metal.",
+      "The dog is reactive around strangers.",
+      "We need a plan, not a reactive response."
     ],
-    "l1Hebrew": "תגובתי"
+    "plainMeaning": "tending to react quickly to something",
+    "everyday": "quick to react",
+    "everydays": [
+      "quick-changing",
+      "quick to respond",
+      "knee-jerk"
+    ],
+    "trueMeaningPair": {
+      "correct": "Sodium is a highly quick-changing metal.",
+      "flippedLogic": "Sodium is a highly inactive metal."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Sodium is a highly quick-changing metal.",
+        "flippedLogic": "Sodium is a highly inactive metal."
+      },
+      {
+        "correct": "The dog is quick to respond around strangers.",
+        "flippedLogic": "The dog is calm around strangers."
+      },
+      {
+        "correct": "We need a plan, not a knee-jerk response.",
+        "flippedLogic": "We need a plan, not a calm response."
+      }
+    ],
+    "decoys": [
+      "calm",
+      "inactive"
+    ],
+    "hebrew": "תגובתי"
   },
   {
     "word": "reactor",
@@ -4424,17 +4530,43 @@
     "hebrew": "רגישות"
   },
   {
-    "lemma": "sensory",
-    "level": 9,
-    "yomSentence": "The sensory experience of walking through the garden was amazing.",
-    "chillSentence": "The sensory experience of walking through the garden was amazing.",
-    "sharpSentence": "Virtual reality headsets stimulate multiple sensory pathways to create deeply immersive digital environments.",
-    "l2Rephrase": "relating to the physical senses",
-    "synonymDistractors": [
-      "emotional response",
-      "mental logic"
+    "word": "sensory",
+    "difficulty": 9,
+    "sentences": [
+      "The eye is a sensory organ.",
+      "Babies learn through sensory play.",
+      "The museum offers a sensory experience."
     ],
-    "l1Hebrew": "חושי"
+    "plainMeaning": "relating to the senses, such as sight and touch",
+    "everyday": "of the senses",
+    "everydays": [
+      "sense",
+      "sense",
+      "sense"
+    ],
+    "trueMeaningPair": {
+      "correct": "The eye is a sense organ.",
+      "flippedLogic": "The eye is a mental organ."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The eye is a sense organ.",
+        "flippedLogic": "The eye is a mental organ."
+      },
+      {
+        "correct": "Babies learn through sense play.",
+        "flippedLogic": "Babies learn through mental play."
+      },
+      {
+        "correct": "The museum offers a sense experience.",
+        "flippedLogic": "The museum offers a muscular experience."
+      }
+    ],
+    "decoys": [
+      "mental",
+      "muscular"
+    ],
+    "hebrew": "חושי"
   },
   {
     "word": "separately",

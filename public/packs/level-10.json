@@ -574,16 +574,43 @@
     "hebrew": "לתקנן"
   },
   {
-    "lemma": "static",
-    "level": 10,
-    "chillSentence": "I heard a lot of static on the old radio.",
-    "sharpSentence": "The static friction coefficient must be calculated before designing the braking mechanism.",
-    "l2Rephrase": "unchanging or producing electrical noise",
-    "synonymDistractors": [
-      "rapidly moving",
-      "fluid motion"
+    "word": "static",
+    "difficulty": 10,
+    "sentences": [
+      "The picture on the screen stayed static.",
+      "Prices were static all year.",
+      "Her life felt static and dull."
     ],
-    "l1Hebrew": "סטטי, רעש רקע"
+    "plainMeaning": "not moving or changing",
+    "everyday": "not moving or changing",
+    "everydays": [
+      "still",
+      "unchanging",
+      "unchanging"
+    ],
+    "trueMeaningPair": {
+      "correct": "The picture on the screen stayed still.",
+      "flippedLogic": "The picture on the screen stayed active."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The picture on the screen stayed still.",
+        "flippedLogic": "The picture on the screen stayed active."
+      },
+      {
+        "correct": "Prices were unchanging all year.",
+        "flippedLogic": "Prices were changing all year."
+      },
+      {
+        "correct": "Her life felt unchanging and dull.",
+        "flippedLogic": "Her life felt active and dull."
+      }
+    ],
+    "decoys": [
+      "active",
+      "changing"
+    ],
+    "hebrew": "סטטי"
   },
   {
     "word": "statistical",
@@ -802,17 +829,43 @@
     "hebrew": "גדיל"
   },
   {
-    "lemma": "strategic",
-    "level": 10,
-    "elliptical": false,
-    "chillSentence": "They made a strategic decision to open the cafe downtown.",
-    "sharpSentence": "The corporation formed a strategic partnership to expand its market share in Europe.",
-    "l2Rephrase": "done as part of a plan",
-    "synonymDistractors": [
-      "completely random",
-      "purely decorative"
+    "word": "strategic",
+    "difficulty": 10,
+    "sentences": [
+      "It was a strategic move by the company.",
+      "The army took a strategic position on the hill.",
+      "She made a strategic decision to wait."
     ],
-    "l1Hebrew": "אסטרטגי"
+    "plainMeaning": "done as part of a careful plan to reach a goal",
+    "everyday": "planned to reach a goal",
+    "everydays": [
+      "planned",
+      "planned",
+      "planned"
+    ],
+    "trueMeaningPair": {
+      "correct": "It was a planned move by the company.",
+      "flippedLogic": "It was an accidental move by the company."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It was a planned move by the company.",
+        "flippedLogic": "It was an accidental move by the company."
+      },
+      {
+        "correct": "The army took a planned position on the hill.",
+        "flippedLogic": "The army took a pointless position on the hill."
+      },
+      {
+        "correct": "She made a planned decision to wait.",
+        "flippedLogic": "She made a pointless decision to wait."
+      }
+    ],
+    "decoys": [
+      "accidental",
+      "pointless"
+    ],
+    "hebrew": "אסטרטגי"
   },
   {
     "lemma": "strictly",
@@ -2057,16 +2110,43 @@
     "l1Hebrew": "בכך"
   },
   {
-    "lemma": "thermal",
-    "level": 10,
-    "chillSentence": "We wore thick thermal socks to stay warm in the snow.",
-    "sharpSentence": "Advanced thermal imaging cameras detected significant heat loss along the building's exterior insulation.",
-    "l2Rephrase": "Relating to heat or temperature",
-    "synonymDistractors": [
-      "electrical",
-      "magnetic"
+    "word": "thermal",
+    "difficulty": 10,
+    "sentences": [
+      "She wore thermal underwear in winter.",
+      "The spa has thermal springs.",
+      "The camera takes thermal pictures."
     ],
-    "l1Hebrew": "תֶּרְמִי"
+    "plainMeaning": "relating to heat or temperature",
+    "everyday": "of heat",
+    "everydays": [
+      "heat-keeping",
+      "hot",
+      "heat"
+    ],
+    "trueMeaningPair": {
+      "correct": "She wore heat-keeping underwear in winter.",
+      "flippedLogic": "She wore sound underwear in winter."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She wore heat-keeping underwear in winter.",
+        "flippedLogic": "She wore sound underwear in winter."
+      },
+      {
+        "correct": "The spa has hot springs.",
+        "flippedLogic": "The spa has electric springs."
+      },
+      {
+        "correct": "The camera takes heat pictures.",
+        "flippedLogic": "The camera takes sound pictures."
+      }
+    ],
+    "decoys": [
+      "sound",
+      "electric"
+    ],
+    "hebrew": "תרמי"
   },
   {
     "word": "thesis",
@@ -3001,16 +3081,43 @@
     "hebrew": "פעוט / טריוויאלי"
   },
   {
-    "lemma": "tropical",
-    "level": 10,
-    "chillSentence": "We drank fresh coconut water during our tropical beach vacation.",
-    "sharpSentence": "Global warming significantly expands tropical climates toward higher global latitudes.",
-    "l2Rephrase": "relating to hot equatorial regions",
-    "synonymDistractors": [
-      "freezing cold",
-      "mountainous terrain"
+    "word": "tropical",
+    "difficulty": 10,
+    "sentences": [
+      "They spent a week on a tropical island.",
+      "Bananas grow in tropical places.",
+      "The tropical storm hit the coast."
     ],
-    "l1Hebrew": "טרופי"
+    "plainMeaning": "relating to the hot and wet regions near the equator",
+    "everyday": "hot and wet, like near the equator",
+    "everydays": [
+      "hot",
+      "hot",
+      "hot-weather"
+    ],
+    "trueMeaningPair": {
+      "correct": "They spent a week on a hot island.",
+      "flippedLogic": "They spent a week on an arctic island."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They spent a week on a hot island.",
+        "flippedLogic": "They spent a week on an arctic island."
+      },
+      {
+        "correct": "Bananas grow in hot places.",
+        "flippedLogic": "Bananas grow in arctic places."
+      },
+      {
+        "correct": "The hot-weather storm hit the coast.",
+        "flippedLogic": "The arctic storm hit the coast."
+      }
+    ],
+    "decoys": [
+      "arctic",
+      "dry"
+    ],
+    "hebrew": "טרופי"
   },
   {
     "word": "tumor",
@@ -3052,16 +3159,43 @@
     "hebrew": "גידול"
   },
   {
-    "lemma": "turbulent",
-    "level": 10,
-    "chillSentence": "The plane shook hard while flying through turbulent storm clouds.",
-    "sharpSentence": "Fluid dynamics models simulate turbulent airflow across modern aircraft wings.",
-    "l2Rephrase": "moving violently or unstably",
-    "synonymDistractors": [
-      "completely calm",
-      "frozen solid"
+    "word": "turbulent",
+    "difficulty": 10,
+    "sentences": [
+      "The plane shook in the turbulent air.",
+      "It was a turbulent time for the country.",
+      "The turbulent river carried the boat away."
     ],
-    "l1Hebrew": "סוער"
+    "plainMeaning": "rough and unsteady, with sudden changes",
+    "everyday": "rough and unsteady",
+    "everydays": [
+      "rough",
+      "troubled",
+      "rough"
+    ],
+    "trueMeaningPair": {
+      "correct": "The plane shook in the rough air.",
+      "flippedLogic": "The plane shook in the calm air."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The plane shook in the rough air.",
+        "flippedLogic": "The plane shook in the calm air."
+      },
+      {
+        "correct": "It was a troubled time for the country.",
+        "flippedLogic": "It was a calm time for the country."
+      },
+      {
+        "correct": "The rough river carried the boat away.",
+        "flippedLogic": "The steady river carried the boat away."
+      }
+    ],
+    "decoys": [
+      "calm",
+      "steady"
+    ],
+    "hebrew": "סוער"
   },
   {
     "word": "tutor",
@@ -3920,28 +4054,82 @@
     "hebrew": "מהירות"
   },
   {
-    "lemma": "verbal",
-    "level": 10,
-    "chillSentence": "They had a verbal agreement before signing the actual contract.",
-    "sharpSentence": "The psychological evaluation included both verbal and performance-based cognitive subtests.",
-    "l2Rephrase": "Relating to or expressed in words.",
-    "synonymDistractors": [
-      "written text",
-      "visual signal"
+    "word": "verbal",
+    "difficulty": 10,
+    "sentences": [
+      "They made a verbal agreement.",
+      "He gave a verbal warning first.",
+      "The test checks verbal skills."
     ],
-    "l1Hebrew": "מילולי"
+    "plainMeaning": "spoken in words, not written",
+    "everyday": "spoken, not written",
+    "everydays": [
+      "spoken",
+      "spoken",
+      "word"
+    ],
+    "trueMeaningPair": {
+      "correct": "They made a spoken agreement.",
+      "flippedLogic": "They made a written agreement."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They made a spoken agreement.",
+        "flippedLogic": "They made a written agreement."
+      },
+      {
+        "correct": "He gave a spoken warning first.",
+        "flippedLogic": "He gave a silent warning first."
+      },
+      {
+        "correct": "The test checks word skills.",
+        "flippedLogic": "The test checks silent skills."
+      }
+    ],
+    "decoys": [
+      "written",
+      "silent"
+    ],
+    "hebrew": "מילולי"
   },
   {
-    "lemma": "vertical",
-    "level": 10,
-    "chillSentence": "Hang the painting on the wall in a vertical line.",
-    "sharpSentence": "The architectural blueprint requires a perfectly vertical column to support the upper deck.",
-    "l2Rephrase": "Straight up and down position.",
-    "synonymDistractors": [
-      "horizontal flat",
-      "diagonal slant"
+    "word": "vertical",
+    "difficulty": 10,
+    "sentences": [
+      "The wall was almost vertical.",
+      "Draw a vertical line on the page.",
+      "The climbers faced a vertical cliff."
     ],
-    "l1Hebrew": "אנכי"
+    "plainMeaning": "going straight up and down",
+    "everyday": "straight up and down",
+    "everydays": [
+      "straight up",
+      "straight-up",
+      "straight-up"
+    ],
+    "trueMeaningPair": {
+      "correct": "The wall was almost straight up.",
+      "flippedLogic": "The wall was almost flat."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The wall was almost straight up.",
+        "flippedLogic": "The wall was almost flat."
+      },
+      {
+        "correct": "Draw a straight-up line on the page.",
+        "flippedLogic": "Draw a flat line on the page."
+      },
+      {
+        "correct": "The climbers faced a straight-up cliff.",
+        "flippedLogic": "The climbers faced a flat cliff."
+      }
+    ],
+    "decoys": [
+      "flat",
+      "sloping"
+    ],
+    "hebrew": "אנכי"
   },
   {
     "word": "viable",

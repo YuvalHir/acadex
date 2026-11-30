@@ -1,0 +1,410 @@
+[
+ {
+  "word": "thermal",
+  "sentences": [
+   "She wore thermal underwear in winter.",
+   "The spa has thermal springs.",
+   "The camera takes thermal pictures."
+  ],
+  "plainMeaning": "relating to heat or temperature",
+  "everyday": "of heat",
+  "everydays": [
+   "heat-keeping",
+   "hot",
+   "heat"
+  ],
+  "hebrew": "תרמי",
+  "decoys": [
+   "sound",
+   "electric"
+  ],
+  "pairs": [
+   [
+    "She wore heat-keeping underwear in winter.",
+    "She wore sound underwear in winter."
+   ],
+   [
+    "The spa has hot springs.",
+    "The spa has electric springs."
+   ],
+   [
+    "The camera takes heat pictures.",
+    "The camera takes sound pictures."
+   ]
+  ]
+ },
+ {
+  "word": "tropical",
+  "sentences": [
+   "They spent a week on a tropical island.",
+   "Bananas grow in tropical places.",
+   "The tropical storm hit the coast."
+  ],
+  "plainMeaning": "relating to the hot and wet regions near the equator",
+  "everyday": "hot and wet, like near the equator",
+  "everydays": [
+   "hot",
+   "hot",
+   "hot-weather"
+  ],
+  "hebrew": "טרופי",
+  "decoys": [
+   "arctic",
+   "dry"
+  ],
+  "pairs": [
+   [
+    "They spent a week on a hot island.",
+    "They spent a week on an arctic island."
+   ],
+   [
+    "Bananas grow in hot places.",
+    "Bananas grow in arctic places."
+   ],
+   [
+    "The hot-weather storm hit the coast.",
+    "The arctic storm hit the coast."
+   ]
+  ]
+ },
+ {
+  "word": "turbulent",
+  "sentences": [
+   "The plane shook in the turbulent air.",
+   "It was a turbulent time for the country.",
+   "The turbulent river carried the boat away."
+  ],
+  "plainMeaning": "rough and unsteady, with sudden changes",
+  "everyday": "rough and unsteady",
+  "everydays": [
+   "rough",
+   "troubled",
+   "rough"
+  ],
+  "hebrew": "סוער",
+  "decoys": [
+   "calm",
+   "steady"
+  ],
+  "pairs": [
+   [
+    "The plane shook in the rough air.",
+    "The plane shook in the calm air."
+   ],
+   [
+    "It was a troubled time for the country.",
+    "It was a calm time for the country."
+   ],
+   [
+    "The rough river carried the boat away.",
+    "The steady river carried the boat away."
+   ]
+  ]
+ },
+ {
+  "word": "static",
+  "sentences": [
+   "The picture on the screen stayed static.",
+   "Prices were static all year.",
+   "Her life felt static and dull."
+  ],
+  "plainMeaning": "not moving or changing",
+  "everyday": "not moving or changing",
+  "everydays": [
+   "still",
+   "unchanging",
+   "unchanging"
+  ],
+  "hebrew": "סטטי",
+  "decoys": [
+   "active",
+   "changing"
+  ],
+  "pairs": [
+   [
+    "The picture on the screen stayed still.",
+    "The picture on the screen stayed active."
+   ],
+   [
+    "Prices were unchanging all year.",
+    "Prices were changing all year."
+   ],
+   [
+    "Her life felt unchanging and dull.",
+    "Her life felt active and dull."
+   ]
+  ]
+ },
+ {
+  "word": "strategic",
+  "sentences": [
+   "It was a strategic move by the company.",
+   "The army took a strategic position on the hill.",
+   "She made a strategic decision to wait."
+  ],
+  "plainMeaning": "done as part of a careful plan to reach a goal",
+  "everyday": "planned to reach a goal",
+  "everydays": [
+   "planned",
+   "planned",
+   "planned"
+  ],
+  "hebrew": "אסטרטגי",
+  "decoys": [
+   "accidental",
+   "pointless"
+  ],
+  "pairs": [
+   [
+    "It was a planned move by the company.",
+    "It was an accidental move by the company."
+   ],
+   [
+    "The army took a planned position on the hill.",
+    "The army took a pointless position on the hill."
+   ],
+   [
+    "She made a planned decision to wait.",
+    "She made a pointless decision to wait."
+   ]
+  ]
+ },
+ {
+  "word": "vertical",
+  "sentences": [
+   "The wall was almost vertical.",
+   "Draw a vertical line on the page.",
+   "The climbers faced a vertical cliff."
+  ],
+  "plainMeaning": "going straight up and down",
+  "everyday": "straight up and down",
+  "everydays": [
+   "straight up",
+   "straight-up",
+   "straight-up"
+  ],
+  "hebrew": "אנכי",
+  "decoys": [
+   "flat",
+   "sloping"
+  ],
+  "pairs": [
+   [
+    "The wall was almost straight up.",
+    "The wall was almost flat."
+   ],
+   [
+    "Draw a straight-up line on the page.",
+    "Draw a flat line on the page."
+   ],
+   [
+    "The climbers faced a straight-up cliff.",
+    "The climbers faced a flat cliff."
+   ]
+  ]
+ },
+ {
+  "word": "verbal",
+  "sentences": [
+   "They made a verbal agreement.",
+   "He gave a verbal warning first.",
+   "The test checks verbal skills."
+  ],
+  "plainMeaning": "spoken in words, not written",
+  "everyday": "spoken, not written",
+  "everydays": [
+   "spoken",
+   "spoken",
+   "word"
+  ],
+  "hebrew": "מילולי",
+  "decoys": [
+   "written",
+   "silent"
+  ],
+  "pairs": [
+   [
+    "They made a spoken agreement.",
+    "They made a written agreement."
+   ],
+   [
+    "He gave a spoken warning first.",
+    "He gave a silent warning first."
+   ],
+   [
+    "The test checks word skills.",
+    "The test checks silent skills."
+   ]
+  ]
+ },
+ {
+  "word": "polar",
+  "sentences": [
+   "The polar bear walked across the ice.",
+   "Scientists study the polar ice.",
+   "The polar night lasts for months."
+  ],
+  "plainMeaning": "relating to the North or South Pole",
+  "everyday": "of the far north or south",
+  "everydays": [
+   "icy",
+   "icy",
+   "icy"
+  ],
+  "hebrew": "קוטבי",
+  "decoys": [
+   "tropical",
+   "local"
+  ],
+  "pairs": [
+   [
+    "The icy bear walked across the ice.",
+    "The tropical bear walked across the ice."
+   ],
+   [
+    "Scientists study the icy ice.",
+    "Scientists study the local ice."
+   ],
+   [
+    "The icy night lasts for months.",
+    "The tropical night lasts for months."
+   ]
+  ]
+ },
+ {
+  "word": "profound",
+  "sentences": [
+   "Her death had a profound effect on him.",
+   "He asked a profound question about life.",
+   "There is a profound difference between the two."
+  ],
+  "plainMeaning": "very deep or strong, in feeling or meaning",
+  "everyday": "very deep",
+  "everydays": [
+   "deep",
+   "deep",
+   "deep"
+  ],
+  "hebrew": "עמוק",
+  "decoys": [
+   "shallow",
+   "trivial"
+  ],
+  "pairs": [
+   [
+    "Her death had a deep effect on him.",
+    "Her death had a shallow effect on him."
+   ],
+   [
+    "He asked a deep question about life.",
+    "He asked a trivial question about life."
+   ],
+   [
+    "There is a deep difference between the two.",
+    "There is a trivial difference between the two."
+   ]
+  ]
+ },
+ {
+  "word": "progressive",
+  "sentences": [
+   "She is known for her progressive views.",
+   "The school has a progressive approach to teaching.",
+   "He voted for the progressive candidate."
+  ],
+  "plainMeaning": "favoring new ideas and social change",
+  "everyday": "favoring change and new ideas",
+  "everydays": [
+   "modern",
+   "modern",
+   "modern"
+  ],
+  "hebrew": "מתקדם",
+  "decoys": [
+   "conservative",
+   "slow"
+  ],
+  "pairs": [
+   [
+    "She is known for her modern views.",
+    "She is known for her conservative views."
+   ],
+   [
+    "The school has a modern approach to teaching.",
+    "The school has a conservative approach to teaching."
+   ],
+   [
+    "He voted for the modern candidate.",
+    "He voted for the conservative candidate."
+   ]
+  ]
+ },
+ {
+  "word": "sensory",
+  "sentences": [
+   "The eye is a sensory organ.",
+   "Babies learn through sensory play.",
+   "The museum offers a sensory experience."
+  ],
+  "plainMeaning": "relating to the senses, such as sight and touch",
+  "everyday": "of the senses",
+  "everydays": [
+   "sense",
+   "sense",
+   "sense"
+  ],
+  "hebrew": "חושי",
+  "decoys": [
+   "mental",
+   "muscular"
+  ],
+  "pairs": [
+   [
+    "The eye is a sense organ.",
+    "The eye is a mental organ."
+   ],
+   [
+    "Babies learn through sense play.",
+    "Babies learn through mental play."
+   ],
+   [
+    "The museum offers a sense experience.",
+    "The museum offers a muscular experience."
+   ]
+  ]
+ },
+ {
+  "word": "reactive",
+  "sentences": [
+   "Sodium is a highly reactive metal.",
+   "The dog is reactive around strangers.",
+   "We need a plan, not a reactive response."
+  ],
+  "plainMeaning": "tending to react quickly to something",
+  "everyday": "quick to react",
+  "everydays": [
+   "quick-changing",
+   "quick to respond",
+   "knee-jerk"
+  ],
+  "hebrew": "תגובתי",
+  "decoys": [
+   "calm",
+   "inactive"
+  ],
+  "pairs": [
+   [
+    "Sodium is a highly quick-changing metal.",
+    "Sodium is a highly inactive metal."
+   ],
+   [
+    "The dog is quick to respond around strangers.",
+    "The dog is calm around strangers."
+   ],
+   [
+    "We need a plan, not a knee-jerk response.",
+    "We need a plan, not a calm response."
+   ]
+  ]
+ }
+]
