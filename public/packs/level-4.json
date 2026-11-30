@@ -710,16 +710,43 @@
     "hebrew": "מאוד"
   },
   {
-    "lemma": "recognition",
-    "level": 4,
-    "chillSentence": "She finally received official recognition for her years of volunteer work.",
-    "sharpSentence": "Optical character recognition software converts scanned paper documents into editable digital text.",
-    "l2Rephrase": "Appreciation or identifying something previously known.",
-    "synonymDistractors": [
-      "total neglect",
-      "hidden identity"
+    "word": "recognition",
+    "difficulty": 4,
+    "sentences": [
+      "She deserves recognition for her work.",
+      "The award gave him recognition.",
+      "Their efforts received little recognition."
     ],
-    "l1Hebrew": "הכרה"
+    "plainMeaning": "praise given to someone for their work or achievements",
+    "everyday": "public praise",
+    "everydays": [
+      "public praise",
+      "public praise",
+      "public praise"
+    ],
+    "trueMeaningPair": {
+      "correct": "She deserves public praise for her work.",
+      "flippedLogic": "She deserves criticism for her work."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She deserves public praise for her work.",
+        "flippedLogic": "She deserves criticism for her work."
+      },
+      {
+        "correct": "The award gave him public praise.",
+        "flippedLogic": "The award gave him payment."
+      },
+      {
+        "correct": "Their efforts received little public praise.",
+        "flippedLogic": "Their efforts received little criticism."
+      }
+    ],
+    "decoys": [
+      "payment",
+      "criticism"
+    ],
+    "hebrew": "הכרה"
   },
   {
     "word": "electricity",
@@ -761,16 +788,43 @@
     "hebrew": "חשמל"
   },
   {
-    "lemma": "assistance",
-    "level": 4,
-    "chillSentence": "She asked for financial assistance to pay her college tuition.",
-    "sharpSentence": "Automated driving systems provide driver assistance using advanced radar and camera networks.",
-    "l2Rephrase": "help or support given to someone",
-    "synonymDistractors": [
-      "financial debt",
-      "formal permission"
+    "word": "assistance",
+    "difficulty": 4,
+    "sentences": [
+      "Do you need any assistance?",
+      "Thank you for your assistance.",
+      "She completed the task without assistance."
     ],
-    "l1Hebrew": "סיוע"
+    "plainMeaning": "help that someone gives you",
+    "everyday": "help",
+    "everydays": [
+      "help",
+      "help",
+      "help"
+    ],
+    "trueMeaningPair": {
+      "correct": "Do you need any help?",
+      "flippedLogic": "Do you need any permission?"
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Do you need any help?",
+        "flippedLogic": "Do you need any permission?"
+      },
+      {
+        "correct": "Thank you for your help.",
+        "flippedLogic": "Thank you for your advice."
+      },
+      {
+        "correct": "She completed the task without help.",
+        "flippedLogic": "She completed the task without permission."
+      }
+    ],
+    "decoys": [
+      "advice",
+      "permission"
+    ],
+    "hebrew": "סיוע"
   },
   {
     "word": "roof",
@@ -863,16 +917,43 @@
     "l1Hebrew": "בהתאמה"
   },
   {
-    "lemma": "variation",
-    "level": 4,
-    "chillSentence": "There is a slight variation in color between these shirts.",
-    "sharpSentence": "Genetic variation within a population enhances its long-term evolutionary survival capacity.",
-    "l2Rephrase": "a change or difference in condition",
-    "synonymDistractors": [
-      "exact copy",
-      "constant rule"
+    "word": "variation",
+    "difficulty": 4,
+    "sentences": [
+      "There is some variation in price.",
+      "We noticed a small variation in color.",
+      "The chart shows variation between regions."
     ],
-    "l1Hebrew": "שונות / וריאציה"
+    "plainMeaning": "a difference in size, amount, form or other quality",
+    "everyday": "difference",
+    "everydays": [
+      "difference",
+      "difference",
+      "differences"
+    ],
+    "trueMeaningPair": {
+      "correct": "There is some difference in price.",
+      "flippedLogic": "There is some agreement in price."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There is some difference in price.",
+        "flippedLogic": "There is some agreement in price."
+      },
+      {
+        "correct": "We noticed a small difference in color.",
+        "flippedLogic": "We noticed a small similarity in color."
+      },
+      {
+        "correct": "The chart shows differences between regions.",
+        "flippedLogic": "The chart shows agreement between regions."
+      }
+    ],
+    "decoys": [
+      "agreement",
+      "similarity"
+    ],
+    "hebrew": "שונות"
   },
   {
     "word": "ultimately",
@@ -1080,28 +1161,82 @@
     "l1Hebrew": "יִצּוּג"
   },
   {
-    "lemma": "preparation",
-    "level": 4,
-    "chillSentence": "Thorough preparation is the real secret to passing exams easily.",
-    "sharpSentence": "Chemical preparation of the sample requires careful filtration before microscopic analysis.",
-    "l2Rephrase": "getting ready for something",
-    "synonymDistractors": [
-      "sudden decision",
-      "delayed result"
+    "word": "preparation",
+    "difficulty": 4,
+    "sentences": [
+      "The exam requires careful preparation.",
+      "They spent hours on preparation.",
+      "Good preparation made the trip easier."
     ],
-    "l1Hebrew": "הֲכָנָה"
+    "plainMeaning": "work you do before an event or task so you are ready for it",
+    "everyday": "work done to get ready",
+    "everydays": [
+      "work to get ready",
+      "work to get ready",
+      "work done to get ready"
+    ],
+    "trueMeaningPair": {
+      "correct": "The exam requires careful work to get ready.",
+      "flippedLogic": "The exam requires careful celebration."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The exam requires careful work to get ready.",
+        "flippedLogic": "The exam requires careful celebration."
+      },
+      {
+        "correct": "They spent hours on work to get ready.",
+        "flippedLogic": "They spent hours on celebration."
+      },
+      {
+        "correct": "Good work done to get ready made the trip easier.",
+        "flippedLogic": "Good delay made the trip easier."
+      }
+    ],
+    "decoys": [
+      "celebration",
+      "delay"
+    ],
+    "hebrew": "הכנה"
   },
   {
-    "lemma": "dispute",
-    "level": 4,
-    "chillSentence": "They had a loud dispute about who should pay dinner.",
-    "sharpSentence": "The historians entered a fierce academic dispute concerning the medieval manuscript's origin.",
-    "l2Rephrase": "a disagreement or argument",
-    "synonymDistractors": [
-      "friendly talk",
-      "joint agreement"
+    "word": "dispute",
+    "difficulty": 4,
+    "sentences": [
+      "They settled the dispute peacefully.",
+      "A dispute over money divided the family.",
+      "The workers are in a dispute with management."
     ],
-    "l1Hebrew": "סִכְסוּךְ"
+    "plainMeaning": "a serious disagreement or argument",
+    "everyday": "disagreement",
+    "everydays": [
+      "disagreement",
+      "disagreement",
+      "disagreement"
+    ],
+    "trueMeaningPair": {
+      "correct": "They settled the disagreement peacefully.",
+      "flippedLogic": "They settled the deal peacefully."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They settled the disagreement peacefully.",
+        "flippedLogic": "They settled the deal peacefully."
+      },
+      {
+        "correct": "A disagreement over money divided the family.",
+        "flippedLogic": "A promise over money divided the family."
+      },
+      {
+        "correct": "The workers are in a disagreement with management.",
+        "flippedLogic": "The workers are in a deal with management."
+      }
+    ],
+    "decoys": [
+      "deal",
+      "promise"
+    ],
+    "hebrew": "מחלוקת"
   },
   {
     "word": "agenda",
@@ -1143,16 +1278,43 @@
     "hebrew": "סדר יום"
   },
   {
-    "lemma": "emphasis",
-    "level": 4,
-    "chillSentence": "The teacher placed strong emphasis on daily reading practice.",
-    "sharpSentence": "Modern linguistic studies place heavy emphasis on practical spoken communication skills.",
-    "l2Rephrase": "special importance given to something",
-    "synonymDistractors": [
-      "slight mention",
-      "hidden detail"
+    "word": "emphasis",
+    "difficulty": 4,
+    "sentences": [
+      "The course places emphasis on speaking.",
+      "She placed more emphasis on safety.",
+      "His emphasis was on practical skills."
     ],
-    "l1Hebrew": "דָּגֶשׁ"
+    "plainMeaning": "special importance or attention given to something",
+    "everyday": "special importance",
+    "everydays": [
+      "special importance",
+      "special importance",
+      "main focus"
+    ],
+    "trueMeaningPair": {
+      "correct": "The course places special importance on speaking.",
+      "flippedLogic": "The course places pressure on speaking."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The course places special importance on speaking.",
+        "flippedLogic": "The course places pressure on speaking."
+      },
+      {
+        "correct": "She placed more special importance on safety.",
+        "flippedLogic": "She placed more doubt on safety."
+      },
+      {
+        "correct": "His main focus was on practical skills.",
+        "flippedLogic": "His doubt was on practical skills."
+      }
+    ],
+    "decoys": [
+      "doubt",
+      "pressure"
+    ],
+    "hebrew": "דגש"
   },
   {
     "word": "edition",
@@ -1233,16 +1395,43 @@
     "hebrew": "כסף"
   },
   {
-    "lemma": "entertainment",
-    "level": 4,
-    "chillSentence": "We watched a funny movie for our weekend evening entertainment.",
-    "sharpSentence": "Digital entertainment platforms utilize sophisticated algorithms to analyze user engagement patterns and viewing preferences.",
-    "l2Rephrase": "things that amuse or interest people",
-    "synonymDistractors": [
-      "strict regulation",
-      "heavy equipment"
+    "word": "entertainment",
+    "difficulty": 4,
+    "sentences": [
+      "The hotel offers evening entertainment.",
+      "We spent little on entertainment.",
+      "Music is a popular form of entertainment."
     ],
-    "l1Hebrew": "בִּדּוּר"
+    "plainMeaning": "activities or performances that people enjoy for fun",
+    "everyday": "fun activities or performances",
+    "everydays": [
+      "fun activities and performances",
+      "fun activities",
+      "fun"
+    ],
+    "trueMeaningPair": {
+      "correct": "The hotel offers evening fun activities and performances.",
+      "flippedLogic": "The hotel offers evening work."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The hotel offers evening fun activities and performances.",
+        "flippedLogic": "The hotel offers evening work."
+      },
+      {
+        "correct": "We spent little on fun activities.",
+        "flippedLogic": "We spent little on education."
+      },
+      {
+        "correct": "Music is a popular form of fun.",
+        "flippedLogic": "Music is a popular form of work."
+      }
+    ],
+    "decoys": [
+      "education",
+      "work"
+    ],
+    "hebrew": "בידור"
   },
   {
     "word": "honest",
@@ -1532,16 +1721,43 @@
     "hebrew": "לא ידוע"
   },
   {
-    "lemma": "framework",
-    "level": 4,
-    "chillSentence": "We need a strong framework before building our treehouse.",
-    "sharpSentence": "Researchers proposed a new theoretical framework to analyze complex economic data patterns.",
-    "l2Rephrase": "a basic structural support system",
-    "synonymDistractors": [
-      "sudden breakdown",
-      "heavy curtain"
+    "word": "framework",
+    "difficulty": 4,
+    "sentences": [
+      "The report provides a framework for discussion.",
+      "We need a clear framework for the project.",
+      "This law creates the framework for reform."
     ],
-    "l1Hebrew": "מסגרת"
+    "plainMeaning": "a basic structure that supports a plan, system or set of ideas",
+    "everyday": "basic structure",
+    "everydays": [
+      "basic structure",
+      "basic structure",
+      "basic structure"
+    ],
+    "trueMeaningPair": {
+      "correct": "The report provides a basic structure for discussion.",
+      "flippedLogic": "The report provides a detail for discussion."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The report provides a basic structure for discussion.",
+        "flippedLogic": "The report provides a detail for discussion."
+      },
+      {
+        "correct": "We need a clear basic structure for the project.",
+        "flippedLogic": "We need a clear exception for the project."
+      },
+      {
+        "correct": "This law creates the basic structure for reform.",
+        "flippedLogic": "This law creates the exception for reform."
+      }
+    ],
+    "decoys": [
+      "detail",
+      "exception"
+    ],
+    "hebrew": "מסגרת"
   },
   {
     "word": "zone",
@@ -3301,16 +3517,43 @@
     "hebrew": "צוות"
   },
   {
-    "lemma": "phenomenon",
-    "level": 4,
-    "chillSentence": "The Northern Lights are an amazing natural phenomenon to watch.",
-    "sharpSentence": "Quantum entanglement remains a fascinating physical phenomenon studied in modern particle physics.",
-    "l2Rephrase": "an observable event or fact",
-    "synonymDistractors": [
-      "illusion",
-      "disaster"
+    "word": "phenomenon",
+    "difficulty": 4,
+    "sentences": [
+      "Scientists studied this natural phenomenon.",
+      "The northern lights are a remarkable phenomenon.",
+      "This phenomenon occurs every winter."
     ],
-    "l1Hebrew": "תופעה"
+    "plainMeaning": "an event or fact that can be seen or studied",
+    "everyday": "event or fact that can be observed",
+    "everydays": [
+      "event",
+      "event that can be observed",
+      "event"
+    ],
+    "trueMeaningPair": {
+      "correct": "Scientists studied this natural event.",
+      "flippedLogic": "Scientists studied this natural prediction."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Scientists studied this natural event.",
+        "flippedLogic": "Scientists studied this natural prediction."
+      },
+      {
+        "correct": "The northern lights are a remarkable event that can be observed.",
+        "flippedLogic": "The northern lights are a remarkable theory."
+      },
+      {
+        "correct": "This event occurs every winter.",
+        "flippedLogic": "This prediction occurs every winter."
+      }
+    ],
+    "decoys": [
+      "theory",
+      "prediction"
+    ],
+    "hebrew": "תופעה"
   },
   {
     "word": "pupil",
@@ -4449,28 +4692,82 @@
     "hebrew": "אמא"
   },
   {
-    "lemma": "distinction",
-    "level": 4,
-    "chillSentence": "It is hard to see the distinction between these colors.",
-    "sharpSentence": "The clear distinction between correlation and causation is vital in research.",
-    "l2Rephrase": "a difference or contrast",
-    "synonymDistractors": [
-      "total similarity",
-      "hidden meaning"
+    "word": "distinction",
+    "difficulty": 4,
+    "sentences": [
+      "There is a clear distinction between the two.",
+      "She explained the distinction between fact and opinion.",
+      "This distinction is important."
     ],
-    "l1Hebrew": "הבחנה / הבדל"
+    "plainMeaning": "a clear difference between two things",
+    "everyday": "difference",
+    "everydays": [
+      "difference",
+      "difference",
+      "difference"
+    ],
+    "trueMeaningPair": {
+      "correct": "There is a clear difference between the two.",
+      "flippedLogic": "There is a clear connection between the two."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There is a clear difference between the two.",
+        "flippedLogic": "There is a clear connection between the two."
+      },
+      {
+        "correct": "She explained the difference between fact and opinion.",
+        "flippedLogic": "She explained the similarity between fact and opinion."
+      },
+      {
+        "correct": "This difference is important.",
+        "flippedLogic": "This connection is important."
+      }
+    ],
+    "decoys": [
+      "connection",
+      "similarity"
+    ],
+    "hebrew": "הבחנה"
   },
   {
-    "lemma": "satisfaction",
-    "level": 4,
-    "chillSentence": "She felt deep satisfaction after finishing the difficult puzzle.",
-    "sharpSentence": "Customer satisfaction metrics are essential for evaluating digital service platforms.",
-    "l2Rephrase": "feeling pleased with a result",
-    "synonymDistractors": [
-      "deep frustration",
-      "constant worry"
+    "word": "satisfaction",
+    "difficulty": 4,
+    "sentences": [
+      "Finishing the work gave her satisfaction.",
+      "He smiled with satisfaction.",
+      "Customer satisfaction is our priority."
     ],
-    "l1Hebrew": "סיפוק"
+    "plainMeaning": "a feeling of pleasure because something is as good as you wanted",
+    "everyday": "pleasure from getting what you wanted",
+    "everydays": [
+      "a feeling of pleasure",
+      "pleasure",
+      "happiness with our service"
+    ],
+    "trueMeaningPair": {
+      "correct": "Finishing the work gave her a feeling of pleasure.",
+      "flippedLogic": "Finishing the work gave her fear."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Finishing the work gave her a feeling of pleasure.",
+        "flippedLogic": "Finishing the work gave her fear."
+      },
+      {
+        "correct": "He smiled with pleasure.",
+        "flippedLogic": "He smiled with disappointment."
+      },
+      {
+        "correct": "Customer happiness with our service is our priority.",
+        "flippedLogic": "Customer fear is our priority."
+      }
+    ],
+    "decoys": [
+      "disappointment",
+      "fear"
+    ],
+    "hebrew": "סיפוק"
   },
   {
     "word": "incorporate",
@@ -4585,16 +4882,43 @@
     "hebrew": "לטאטא"
   },
   {
-    "lemma": "obligation",
-    "level": 4,
-    "chillSentence": "Paying taxes is a legal obligation for every working citizen.",
-    "sharpSentence": "Smart contracts eliminate the obligation for manual verification between trading partners.",
-    "l2Rephrase": "a duty you have to do",
-    "synonymDistractors": [
-      "an optional choice",
-      "a casual hobby"
+    "word": "obligation",
+    "difficulty": 4,
+    "sentences": [
+      "You have an obligation to tell the truth.",
+      "She felt no obligation to stay.",
+      "Paying taxes is a legal obligation."
     ],
-    "l1Hebrew": "חובה"
+    "plainMeaning": "something that you must do because of a law, rule or promise",
+    "everyday": "duty",
+    "everydays": [
+      "important duty",
+      "duty",
+      "duty"
+    ],
+    "trueMeaningPair": {
+      "correct": "You have an important duty to tell the truth.",
+      "flippedLogic": "You have a choice to tell the truth."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "You have an important duty to tell the truth.",
+        "flippedLogic": "You have a choice to tell the truth."
+      },
+      {
+        "correct": "She felt no duty to stay.",
+        "flippedLogic": "She felt no choice to stay."
+      },
+      {
+        "correct": "Paying taxes is a legal duty.",
+        "flippedLogic": "Paying taxes is a legal privilege."
+      }
+    ],
+    "decoys": [
+      "choice",
+      "privilege"
+    ],
+    "hebrew": "חובה"
   },
   {
     "word": "evaluate",

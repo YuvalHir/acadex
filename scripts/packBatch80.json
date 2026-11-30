@@ -1,0 +1,410 @@
+[
+ {
+  "word": "recognition",
+  "sentences": [
+   "She deserves recognition for her work.",
+   "The award gave him recognition.",
+   "Their efforts received little recognition."
+  ],
+  "plainMeaning": "praise given to someone for their work or achievements",
+  "everyday": "public praise",
+  "everydays": [
+   "public praise",
+   "public praise",
+   "public praise"
+  ],
+  "hebrew": "הכרה",
+  "decoys": [
+   "payment",
+   "criticism"
+  ],
+  "pairs": [
+   [
+    "She deserves public praise for her work.",
+    "She deserves criticism for her work."
+   ],
+   [
+    "The award gave him public praise.",
+    "The award gave him payment."
+   ],
+   [
+    "Their efforts received little public praise.",
+    "Their efforts received little criticism."
+   ]
+  ]
+ },
+ {
+  "word": "assistance",
+  "sentences": [
+   "Do you need any assistance?",
+   "Thank you for your assistance.",
+   "She completed the task without assistance."
+  ],
+  "plainMeaning": "help that someone gives you",
+  "everyday": "help",
+  "everydays": [
+   "help",
+   "help",
+   "help"
+  ],
+  "hebrew": "סיוע",
+  "decoys": [
+   "advice",
+   "permission"
+  ],
+  "pairs": [
+   [
+    "Do you need any help?",
+    "Do you need any permission?"
+   ],
+   [
+    "Thank you for your help.",
+    "Thank you for your advice."
+   ],
+   [
+    "She completed the task without help.",
+    "She completed the task without permission."
+   ]
+  ]
+ },
+ {
+  "word": "variation",
+  "sentences": [
+   "There is some variation in price.",
+   "We noticed a small variation in color.",
+   "The chart shows variation between regions."
+  ],
+  "plainMeaning": "a difference in size, amount, form or other quality",
+  "everyday": "difference",
+  "everydays": [
+   "difference",
+   "difference",
+   "differences"
+  ],
+  "hebrew": "שונות",
+  "decoys": [
+   "agreement",
+   "similarity"
+  ],
+  "pairs": [
+   [
+    "There is some difference in price.",
+    "There is some agreement in price."
+   ],
+   [
+    "We noticed a small difference in color.",
+    "We noticed a small similarity in color."
+   ],
+   [
+    "The chart shows differences between regions.",
+    "The chart shows agreement between regions."
+   ]
+  ]
+ },
+ {
+  "word": "preparation",
+  "sentences": [
+   "The exam requires careful preparation.",
+   "They spent hours on preparation.",
+   "Good preparation made the trip easier."
+  ],
+  "plainMeaning": "work you do before an event or task so you are ready for it",
+  "everyday": "work done to get ready",
+  "everydays": [
+   "work to get ready",
+   "work to get ready",
+   "work done to get ready"
+  ],
+  "hebrew": "הכנה",
+  "decoys": [
+   "celebration",
+   "delay"
+  ],
+  "pairs": [
+   [
+    "The exam requires careful work to get ready.",
+    "The exam requires careful celebration."
+   ],
+   [
+    "They spent hours on work to get ready.",
+    "They spent hours on celebration."
+   ],
+   [
+    "Good work done to get ready made the trip easier.",
+    "Good delay made the trip easier."
+   ]
+  ]
+ },
+ {
+  "word": "dispute",
+  "sentences": [
+   "They settled the dispute peacefully.",
+   "A dispute over money divided the family.",
+   "The workers are in a dispute with management."
+  ],
+  "plainMeaning": "a serious disagreement or argument",
+  "everyday": "disagreement",
+  "everydays": [
+   "disagreement",
+   "disagreement",
+   "disagreement"
+  ],
+  "hebrew": "מחלוקת",
+  "decoys": [
+   "deal",
+   "promise"
+  ],
+  "pairs": [
+   [
+    "They settled the disagreement peacefully.",
+    "They settled the deal peacefully."
+   ],
+   [
+    "A disagreement over money divided the family.",
+    "A promise over money divided the family."
+   ],
+   [
+    "The workers are in a disagreement with management.",
+    "The workers are in a deal with management."
+   ]
+  ]
+ },
+ {
+  "word": "emphasis",
+  "sentences": [
+   "The course places emphasis on speaking.",
+   "She placed more emphasis on safety.",
+   "His emphasis was on practical skills."
+  ],
+  "plainMeaning": "special importance or attention given to something",
+  "everyday": "special importance",
+  "everydays": [
+   "special importance",
+   "special importance",
+   "main focus"
+  ],
+  "hebrew": "דגש",
+  "decoys": [
+   "doubt",
+   "pressure"
+  ],
+  "pairs": [
+   [
+    "The course places special importance on speaking.",
+    "The course places pressure on speaking."
+   ],
+   [
+    "She placed more special importance on safety.",
+    "She placed more doubt on safety."
+   ],
+   [
+    "His main focus was on practical skills.",
+    "His doubt was on practical skills."
+   ]
+  ]
+ },
+ {
+  "word": "entertainment",
+  "sentences": [
+   "The hotel offers evening entertainment.",
+   "We spent little on entertainment.",
+   "Music is a popular form of entertainment."
+  ],
+  "plainMeaning": "activities or performances that people enjoy for fun",
+  "everyday": "fun activities or performances",
+  "everydays": [
+   "fun activities and performances",
+   "fun activities",
+   "fun"
+  ],
+  "hebrew": "בידור",
+  "decoys": [
+   "education",
+   "work"
+  ],
+  "pairs": [
+   [
+    "The hotel offers evening fun activities and performances.",
+    "The hotel offers evening work."
+   ],
+   [
+    "We spent little on fun activities.",
+    "We spent little on education."
+   ],
+   [
+    "Music is a popular form of fun.",
+    "Music is a popular form of work."
+   ]
+  ]
+ },
+ {
+  "word": "framework",
+  "sentences": [
+   "The report provides a framework for discussion.",
+   "We need a clear framework for the project.",
+   "This law creates the framework for reform."
+  ],
+  "plainMeaning": "a basic structure that supports a plan, system or set of ideas",
+  "everyday": "basic structure",
+  "everydays": [
+   "basic structure",
+   "basic structure",
+   "basic structure"
+  ],
+  "hebrew": "מסגרת",
+  "decoys": [
+   "detail",
+   "exception"
+  ],
+  "pairs": [
+   [
+    "The report provides a basic structure for discussion.",
+    "The report provides a detail for discussion."
+   ],
+   [
+    "We need a clear basic structure for the project.",
+    "We need a clear exception for the project."
+   ],
+   [
+    "This law creates the basic structure for reform.",
+    "This law creates the exception for reform."
+   ]
+  ]
+ },
+ {
+  "word": "phenomenon",
+  "sentences": [
+   "Scientists studied this natural phenomenon.",
+   "The northern lights are a remarkable phenomenon.",
+   "This phenomenon occurs every winter."
+  ],
+  "plainMeaning": "an event or fact that can be seen or studied",
+  "everyday": "event or fact that can be observed",
+  "everydays": [
+   "event",
+   "event that can be observed",
+   "event"
+  ],
+  "hebrew": "תופעה",
+  "decoys": [
+   "theory",
+   "prediction"
+  ],
+  "pairs": [
+   [
+    "Scientists studied this natural event.",
+    "Scientists studied this natural prediction."
+   ],
+   [
+    "The northern lights are a remarkable event that can be observed.",
+    "The northern lights are a remarkable theory."
+   ],
+   [
+    "This event occurs every winter.",
+    "This prediction occurs every winter."
+   ]
+  ]
+ },
+ {
+  "word": "distinction",
+  "sentences": [
+   "There is a clear distinction between the two.",
+   "She explained the distinction between fact and opinion.",
+   "This distinction is important."
+  ],
+  "plainMeaning": "a clear difference between two things",
+  "everyday": "difference",
+  "everydays": [
+   "difference",
+   "difference",
+   "difference"
+  ],
+  "hebrew": "הבחנה",
+  "decoys": [
+   "connection",
+   "similarity"
+  ],
+  "pairs": [
+   [
+    "There is a clear difference between the two.",
+    "There is a clear connection between the two."
+   ],
+   [
+    "She explained the difference between fact and opinion.",
+    "She explained the similarity between fact and opinion."
+   ],
+   [
+    "This difference is important.",
+    "This connection is important."
+   ]
+  ]
+ },
+ {
+  "word": "satisfaction",
+  "sentences": [
+   "Finishing the work gave her satisfaction.",
+   "He smiled with satisfaction.",
+   "Customer satisfaction is our priority."
+  ],
+  "plainMeaning": "a feeling of pleasure because something is as good as you wanted",
+  "everyday": "pleasure from getting what you wanted",
+  "everydays": [
+   "a feeling of pleasure",
+   "pleasure",
+   "happiness with our service"
+  ],
+  "hebrew": "סיפוק",
+  "decoys": [
+   "disappointment",
+   "fear"
+  ],
+  "pairs": [
+   [
+    "Finishing the work gave her a feeling of pleasure.",
+    "Finishing the work gave her fear."
+   ],
+   [
+    "He smiled with pleasure.",
+    "He smiled with disappointment."
+   ],
+   [
+    "Customer happiness with our service is our priority.",
+    "Customer fear is our priority."
+   ]
+  ]
+ },
+ {
+  "word": "obligation",
+  "sentences": [
+   "You have an obligation to tell the truth.",
+   "She felt no obligation to stay.",
+   "Paying taxes is a legal obligation."
+  ],
+  "plainMeaning": "something that you must do because of a law, rule or promise",
+  "everyday": "duty",
+  "everydays": [
+   "important duty",
+   "duty",
+   "duty"
+  ],
+  "hebrew": "חובה",
+  "decoys": [
+   "choice",
+   "privilege"
+  ],
+  "pairs": [
+   [
+    "You have an important duty to tell the truth.",
+    "You have a choice to tell the truth."
+   ],
+   [
+    "She felt no duty to stay.",
+    "She felt no choice to stay."
+   ],
+   [
+    "Paying taxes is a legal duty.",
+    "Paying taxes is a legal privilege."
+   ]
+  ]
+ }
+]
