@@ -2561,16 +2561,43 @@
     "hebrew": "כמות גשם"
   },
   {
-    "lemma": "randomize",
-    "level": 9,
-    "chillSentence": "Click this button to randomize the order of the playlist songs.",
-    "sharpSentence": "Researchers must properly randomize participant assignments to eliminate potential bias in clinical trials.",
-    "l2Rephrase": "Make things happen by chance.",
-    "synonymDistractors": [
-      "sort in alphabetical order",
-      "group by category"
+    "word": "randomize",
+    "difficulty": 9,
+    "sentences": [
+      "The teacher will randomize the seating.",
+      "The app can randomize the order of the songs.",
+      "Scientists randomize the groups to be fair."
     ],
-    "l1Hebrew": "להגדיר באקראי"
+    "plainMeaning": "to arrange things in no fixed order, so that any order is equally likely",
+    "everyday": "mix up without a pattern",
+    "everydays": [
+      "shuffle",
+      "shuffle",
+      "shuffle"
+    ],
+    "trueMeaningPair": {
+      "correct": "The teacher will shuffle the seating.",
+      "flippedLogic": "The teacher will sort the seating."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The teacher will shuffle the seating.",
+        "flippedLogic": "The teacher will sort the seating."
+      },
+      {
+        "correct": "The app can shuffle the order of the songs.",
+        "flippedLogic": "The app can repeat the order of the songs."
+      },
+      {
+        "correct": "Scientists shuffle the groups to be fair.",
+        "flippedLogic": "Scientists sort the groups to be fair."
+      }
+    ],
+    "decoys": [
+      "sort",
+      "repeat"
+    ],
+    "hebrew": "לערבב באקראי"
   },
   {
     "word": "randomly",
@@ -4393,16 +4420,43 @@
     "hebrew": "מגילה"
   },
   {
-    "lemma": "secrete",
-    "level": 9,
-    "chillSentence": "Some plants secrete a sticky fluid to trap tiny bugs.",
-    "sharpSentence": "Endocrine glands secrete specific hormones directly into the bloodstream to regulate body functions.",
-    "l2Rephrase": "to produce and release a substance",
-    "synonymDistractors": [
-      "to hide away",
-      "to absorb moisture"
+    "word": "secrete",
+    "difficulty": 9,
+    "sentences": [
+      "Glands secrete sweat to cool the body.",
+      "The plant can secrete a sticky liquid.",
+      "The stomach will secrete acid after a meal."
     ],
-    "l1Hebrew": "להפריש"
+    "plainMeaning": "to produce and let out a liquid from a part of the body or a plant",
+    "everyday": "let out a liquid",
+    "everydays": [
+      "release",
+      "release",
+      "release"
+    ],
+    "trueMeaningPair": {
+      "correct": "Glands release sweat to cool the body.",
+      "flippedLogic": "Glands absorb sweat to cool the body."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Glands release sweat to cool the body.",
+        "flippedLogic": "Glands absorb sweat to cool the body."
+      },
+      {
+        "correct": "The plant can release a sticky liquid.",
+        "flippedLogic": "The plant can swallow a sticky liquid."
+      },
+      {
+        "correct": "The stomach will release acid after a meal.",
+        "flippedLogic": "The stomach will absorb acid after a meal."
+      }
+    ],
+    "decoys": [
+      "absorb",
+      "swallow"
+    ],
+    "hebrew": "להפריש"
   },
   {
     "word": "sediment",
@@ -5325,16 +5379,43 @@
     "hebrew": "לוח אבן"
   },
   {
-    "lemma": "slash",
-    "level": 9,
-    "chillSentence": "The local store had to slash prices to clear out old winter inventory.",
-    "sharpSentence": "System administrators used a forward slash to separate directory paths in the server configuration.",
-    "l2Rephrase": "to cut deeply or reduce drastically",
-    "synonymDistractors": [
-      "to raise higher",
-      "to glue together"
+    "word": "slash",
+    "difficulty": 9,
+    "sentences": [
+      "The stores plan to slash prices this week.",
+      "Vandals tried to slash the tires.",
+      "The company will slash costs next year."
     ],
-    "l1Hebrew": "לקצץ / ללכסן"
+    "plainMeaning": "to cut something with a quick, hard stroke, or to reduce something a lot",
+    "everyday": "cut with a quick stroke",
+    "everydays": [
+      "cut",
+      "cut",
+      "cut"
+    ],
+    "trueMeaningPair": {
+      "correct": "The stores plan to cut prices this week.",
+      "flippedLogic": "The stores plan to raise prices this week."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The stores plan to cut prices this week.",
+        "flippedLogic": "The stores plan to raise prices this week."
+      },
+      {
+        "correct": "Vandals tried to cut the tires.",
+        "flippedLogic": "Vandals tried to mend the tires."
+      },
+      {
+        "correct": "The company will cut costs next year.",
+        "flippedLogic": "The company will raise costs next year."
+      }
+    ],
+    "decoys": [
+      "mend",
+      "raise"
+    ],
+    "hebrew": "לחתוך"
   },
   {
     "word": "slavery",

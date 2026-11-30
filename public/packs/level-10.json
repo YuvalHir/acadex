@@ -78,16 +78,43 @@
     "hebrew": "הרחה"
   },
   {
-    "lemma": "socialize",
-    "level": 10,
-    "chillSentence": "It is healthy for puppies to socialize with other dogs early.",
-    "sharpSentence": "Urban planners design public squares to help residents socialize and build stronger community networks.",
-    "l2Rephrase": "Interact with other people",
-    "synonymDistractors": [
-      "work alone",
-      "stay isolated"
+    "word": "socialize",
+    "difficulty": 10,
+    "sentences": [
+      "Children need time to socialize after class.",
+      "She likes to socialize at parties.",
+      "Dogs must socialize with other dogs when young."
     ],
-    "l1Hebrew": "להתרועע"
+    "plainMeaning": "to spend time with other people in a friendly way",
+    "everyday": "mix with other people",
+    "everydays": [
+      "mix with others",
+      "mingle",
+      "mix with others"
+    ],
+    "trueMeaningPair": {
+      "correct": "Children need time to mix with others after class.",
+      "flippedLogic": "Children need time to hide after class."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Children need time to mix with others after class.",
+        "flippedLogic": "Children need time to hide after class."
+      },
+      {
+        "correct": "She likes to mingle at parties.",
+        "flippedLogic": "She likes to argue at parties."
+      },
+      {
+        "correct": "Dogs must mix with others with other dogs when young.",
+        "flippedLogic": "Dogs must argue with other dogs when young."
+      }
+    ],
+    "decoys": [
+      "hide",
+      "argue"
+    ],
+    "hebrew": "להתחבר חברתית"
   },
   {
     "lemma": "socially",
@@ -282,16 +309,43 @@
     "l1Hebrew": "מתישהו"
   },
   {
-    "lemma": "splice",
-    "level": 10,
-    "chillSentence": "They had to splice the broken rope carefully back together.",
-    "sharpSentence": "Researchers used specialized enzymes to splice the foreign DNA segment into the genome.",
-    "l2Rephrase": "join two pieces together end to end",
-    "synonymDistractors": [
-      "tear apart violently",
-      "measure exact length"
+    "word": "splice",
+    "difficulty": 10,
+    "sentences": [
+      "The sailor will splice the two ropes.",
+      "Editors splice the best scenes into one film.",
+      "He learned to splice wires together."
     ],
-    "l1Hebrew": "לחבר, להדביק"
+    "plainMeaning": "to join two pieces together, such as ropes or film",
+    "everyday": "join by weaving or cutting together",
+    "everydays": [
+      "join",
+      "join",
+      "join"
+    ],
+    "trueMeaningPair": {
+      "correct": "The sailor will join the two ropes.",
+      "flippedLogic": "The sailor will tear the two ropes."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The sailor will join the two ropes.",
+        "flippedLogic": "The sailor will tear the two ropes."
+      },
+      {
+        "correct": "Editors join the best scenes into one film.",
+        "flippedLogic": "Editors cut the best scenes into one film."
+      },
+      {
+        "correct": "He learned to join wires together.",
+        "flippedLogic": "He learned to tear wires together."
+      }
+    ],
+    "decoys": [
+      "cut",
+      "tear"
+    ],
+    "hebrew": "לחבר"
   },
   {
     "word": "sponsorship",
@@ -2242,16 +2296,43 @@
     "hebrew": "תזה"
   },
   {
-    "lemma": "thickness",
-    "level": 10,
-    "chillSentence": "Measure the thickness of the wooden board before you cut it.",
-    "sharpSentence": "The optical microscope measured the film thickness down to a few nanometers.",
-    "l2Rephrase": "How thick something is",
-    "synonymDistractors": [
-      "density",
-      "stiffness"
+    "word": "thickness",
+    "difficulty": 10,
+    "sentences": [
+      "The thickness of the wall is one meter.",
+      "Measure the thickness of the ice.",
+      "The thickness of the book surprised me."
     ],
-    "l1Hebrew": "עוֹבִי"
+    "plainMeaning": "the distance between one side of something and the other",
+    "everyday": "distance through something",
+    "everydays": [
+      "depth",
+      "depth",
+      "size"
+    ],
+    "trueMeaningPair": {
+      "correct": "The depth of the wall is one meter.",
+      "flippedLogic": "The length of the wall is one meter."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The depth of the wall is one meter.",
+        "flippedLogic": "The length of the wall is one meter."
+      },
+      {
+        "correct": "Measure the depth of the ice.",
+        "flippedLogic": "Measure the weight of the ice."
+      },
+      {
+        "correct": "The size of the book surprised me.",
+        "flippedLogic": "The weight of the book surprised me."
+      }
+    ],
+    "decoys": [
+      "length",
+      "weight"
+    ],
+    "hebrew": "עובי"
   },
   {
     "word": "thread",
@@ -2461,16 +2542,43 @@
     "hebrew": "רעיל"
   },
   {
-    "lemma": "tract",
-    "level": 10,
-    "chillSentence": "The doctor explained how food moves down our digestive tract.",
-    "sharpSentence": "An extensive tract of protected wilderness was designated for endangered species research.",
-    "l2Rephrase": "an area of land or body system",
-    "synonymDistractors": [
-      "a sharp contract",
-      "a tiny distraction"
+    "word": "tract",
+    "difficulty": 10,
+    "sentences": [
+      "The farm covers a large tract of land.",
+      "Food moves through the digestive tract.",
+      "A vast tract of forest was burned."
     ],
-    "l1Hebrew": "מערכת צינורות / מרחב אדמה"
+    "plainMeaning": "a large area of land, or a long system of body parts",
+    "everyday": "large area of land",
+    "everydays": [
+      "stretch",
+      "system",
+      "stretch"
+    ],
+    "trueMeaningPair": {
+      "correct": "The farm covers a large stretch of land.",
+      "flippedLogic": "The farm covers a large point of land."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The farm covers a large stretch of land.",
+        "flippedLogic": "The farm covers a large point of land."
+      },
+      {
+        "correct": "Food moves through the digestive system.",
+        "flippedLogic": "Food moves through the digestive building."
+      },
+      {
+        "correct": "A vast stretch of forest was burned.",
+        "flippedLogic": "A vast building of forest was burned."
+      }
+    ],
+    "decoys": [
+      "point",
+      "building"
+    ],
+    "hebrew": "שטח"
   },
   {
     "lemma": "traditionally",
@@ -3583,16 +3691,43 @@
     "hebrew": "לא יציב"
   },
   {
-    "lemma": "uplift",
-    "level": 10,
-    "chillSentence": "A kind compliment can instantly uplift your friend's heavy mood.",
-    "sharpSentence": "Community development programs seek to uplift economically disadvantaged neighborhoods through education.",
-    "l2Rephrase": "Lift up morally or physically.",
-    "synonymDistractors": [
-      "Push down",
-      "Tear apart"
+    "word": "uplift",
+    "difficulty": 10,
+    "sentences": [
+      "Music can uplift a tired crowd.",
+      "Her kind words will uplift him.",
+      "The good news helped uplift the whole town."
     ],
-    "l1Hebrew": "לרומם"
+    "plainMeaning": "to make someone feel happier and more hopeful",
+    "everyday": "lift up in spirit",
+    "everydays": [
+      "cheer up",
+      "cheer up",
+      "cheer up"
+    ],
+    "trueMeaningPair": {
+      "correct": "Music can cheer up a tired crowd.",
+      "flippedLogic": "Music can depress a tired crowd."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Music can cheer up a tired crowd.",
+        "flippedLogic": "Music can depress a tired crowd."
+      },
+      {
+        "correct": "Her kind words will cheer up him.",
+        "flippedLogic": "Her kind words will lower him."
+      },
+      {
+        "correct": "The good news helped cheer up the whole town.",
+        "flippedLogic": "The good news helped depress the whole town."
+      }
+    ],
+    "decoys": [
+      "depress",
+      "lower"
+    ],
+    "hebrew": "להרים"
   },
   {
     "word": "upward",
@@ -3785,16 +3920,43 @@
     "hebrew": "לנצל / להשתמש ב"
   },
   {
-    "lemma": "utterance",
-    "level": 10,
-    "chillSentence": "Every single utterance she made during the meeting sounded very confident.",
-    "sharpSentence": "Phonetic analysis of each verbal utterance reveals subtle regional accents in speech patterns.",
-    "l2Rephrase": "A spoken word or statement.",
-    "synonymDistractors": [
-      "hidden thought",
-      "written document"
+    "word": "utterance",
+    "difficulty": 10,
+    "sentences": [
+      "The baby's first utterance was \"mama.\"",
+      "Every utterance was recorded for the study.",
+      "His last utterance was a joke."
     ],
-    "l1Hebrew": "הֶגֶה, אֲמִירָה"
+    "plainMeaning": "a word or sentence that someone says aloud",
+    "everyday": "something said aloud",
+    "everydays": [
+      "spoken word",
+      "spoken word",
+      "remark"
+    ],
+    "trueMeaningPair": {
+      "correct": "The baby's first spoken word was \"mama.\"",
+      "flippedLogic": "The baby's first silence was \"mama.\""
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The baby's first spoken word was \"mama.\"",
+        "flippedLogic": "The baby's first silence was \"mama.\""
+      },
+      {
+        "correct": "Every spoken word was recorded for the study.",
+        "flippedLogic": "Every writing was recorded for the study."
+      },
+      {
+        "correct": "His last remark was a joke.",
+        "flippedLogic": "His last silence was a joke."
+      }
+    ],
+    "decoys": [
+      "silence",
+      "writing"
+    ],
+    "hebrew": "אמירה"
   },
   {
     "word": "vague",
@@ -3982,16 +4144,43 @@
     "hebrew": "שונות"
   },
   {
-    "lemma": "variance",
-    "level": 10,
-    "chillSentence": "Small variance in the test scores did not surprise the teacher.",
-    "sharpSentence": "High statistical variance among the sample datasets indicated potential measurement errors in the lab.",
-    "l2Rephrase": "The fact or quality of being different.",
-    "synonymDistractors": [
-      "exact match",
-      "solid agreement"
+    "word": "variance",
+    "difficulty": 10,
+    "sentences": [
+      "There is a large variance in test scores.",
+      "The variance between the two reports is small.",
+      "The study measured the variance in height."
     ],
-    "l1Hebrew": "שּׁוֹנוּת, הֶבְדֵּל"
+    "plainMeaning": "the amount by which things differ from each other",
+    "everyday": "amount of difference",
+    "everydays": [
+      "difference",
+      "difference",
+      "difference"
+    ],
+    "trueMeaningPair": {
+      "correct": "There is a large difference in test scores.",
+      "flippedLogic": "There is a large sameness in test scores."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There is a large difference in test scores.",
+        "flippedLogic": "There is a large sameness in test scores."
+      },
+      {
+        "correct": "The difference between the two reports is small.",
+        "flippedLogic": "The sameness between the two reports is small."
+      },
+      {
+        "correct": "The study measured the difference in height.",
+        "flippedLogic": "The study measured the average in height."
+      }
+    ],
+    "decoys": [
+      "sameness",
+      "average"
+    ],
+    "hebrew": "שונות"
   },
   {
     "lemma": "variant",
@@ -4396,16 +4585,43 @@
     "hebrew": "אוצר מילים"
   },
   {
-    "lemma": "volition",
-    "level": 10,
-    "chillSentence": "He left the company of his own free volition.",
-    "sharpSentence": "Neurological studies examine the brain regions responsible for conscious motor volition versus reflex actions.",
-    "l2Rephrase": "Power of making your own choices.",
-    "synonymDistractors": [
-      "external pressure",
-      "random impulse"
+    "word": "volition",
+    "difficulty": 10,
+    "sentences": [
+      "She left of her own volition.",
+      "He acted by his own volition.",
+      "Lost volition is a sign of the illness."
     ],
-    "l1Hebrew": "רצון חופשי"
+    "plainMeaning": "the power to choose and decide for yourself",
+    "everyday": "free will",
+    "everydays": [
+      "free will",
+      "free will",
+      "free will"
+    ],
+    "trueMeaningPair": {
+      "correct": "She left of her own free will.",
+      "flippedLogic": "She left of her own force."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She left of her own free will.",
+        "flippedLogic": "She left of her own force."
+      },
+      {
+        "correct": "He acted by his own free will.",
+        "flippedLogic": "He acted by his own habit."
+      },
+      {
+        "correct": "Lost free will is a sign of the illness.",
+        "flippedLogic": "Lost force is a sign of the illness."
+      }
+    ],
+    "decoys": [
+      "force",
+      "habit"
+    ],
+    "hebrew": "רצון חופשי"
   },
   {
     "word": "vowel",
@@ -4447,16 +4663,43 @@
     "hebrew": "תנועה"
   },
   {
-    "lemma": "watershed",
-    "level": 10,
-    "chillSentence": "This important discovery proved to be a watershed moment for science.",
-    "sharpSentence": "The historic clinical trial marked a critical watershed in modern cancer treatment research.",
-    "l2Rephrase": "A turning point in an event.",
-    "synonymDistractors": [
-      "Water storage",
-      "Heavy rainfall"
+    "word": "watershed",
+    "difficulty": 10,
+    "sentences": [
+      "The law was a watershed for the country.",
+      "The year 1989 was a watershed in history.",
+      "Her speech was a watershed in the campaign."
     ],
-    "l1Hebrew": "נקודת מפנה"
+    "plainMeaning": "an important moment that changes how things develop",
+    "everyday": "turning point",
+    "everydays": [
+      "turning point",
+      "turning point",
+      "turning point"
+    ],
+    "trueMeaningPair": {
+      "correct": "The law was a turning point for the country.",
+      "flippedLogic": "The law was a routine for the country."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The law was a turning point for the country.",
+        "flippedLogic": "The law was a routine for the country."
+      },
+      {
+        "correct": "The year 1989 was a turning point in history.",
+        "flippedLogic": "The year 1989 was an ending in history."
+      },
+      {
+        "correct": "Her speech was a turning point in the campaign.",
+        "flippedLogic": "Her speech was a routine in the campaign."
+      }
+    ],
+    "decoys": [
+      "routine",
+      "ending"
+    ],
+    "hebrew": "נקודת מפנה"
   },
   {
     "word": "wavelength",
