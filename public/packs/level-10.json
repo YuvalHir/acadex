@@ -746,17 +746,43 @@
     "l1Hebrew": "באופן סטטיסטי"
   },
   {
-    "lemma": "statistics",
-    "level": 10,
-    "elliptical": false,
-    "chillSentence": "Sports statistics show that the home team usually wins more games.",
-    "sharpSentence": "Advanced statistics provide the mathematical framework required for modern machine learning algorithms.",
-    "l2Rephrase": "the science of numerical data",
-    "synonymDistractors": [
-      "historic folklore",
-      "written poetry"
+    "word": "statistics",
+    "difficulty": 10,
+    "sentences": [
+      "She studies statistics at university.",
+      "The statistics were collected last year.",
+      "Baseball fans love statistics."
     ],
-    "l1Hebrew": "סטטיסטיקה"
+    "plainMeaning": "the science of collecting and studying numbers and data",
+    "everyday": "study of numbers and data",
+    "everydays": [
+      "number science",
+      "figures",
+      "number facts"
+    ],
+    "trueMeaningPair": {
+      "correct": "She studies number science at university.",
+      "flippedLogic": "She studies recipes at university."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She studies number science at university.",
+        "flippedLogic": "She studies recipes at university."
+      },
+      {
+        "correct": "The figures were collected last year.",
+        "flippedLogic": "The poems were collected last year."
+      },
+      {
+        "correct": "Baseball fans love number facts.",
+        "flippedLogic": "Baseball fans love recipes."
+      }
+    ],
+    "decoys": [
+      "poems",
+      "recipes"
+    ],
+    "hebrew": "סטטיסטיקה"
   },
   {
     "word": "stereotype",

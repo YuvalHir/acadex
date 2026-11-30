@@ -3528,17 +3528,43 @@
     "hebrew": "חיסרון"
   },
   {
-    "lemma": "discharge",
-    "level": 6,
-    "levelInteger": 6,
-    "chillSentence": "The patient received their official discharge papers from the hospital today.",
-    "sharpSentence": "When the battery begins to discharge, the overall system voltage drops significantly.",
-    "l2Rephrase": "to release or send out",
-    "synonymDistractors": [
-      "to absorb liquid",
-      "to hire workers"
+    "word": "discharge",
+    "difficulty": 6,
+    "sentences": [
+      "The hospital will discharge the patient today.",
+      "The factory may discharge waste into the river.",
+      "The judge will discharge the jury."
     ],
-    "l1Hebrew": "שחרור, פריקה"
+    "plainMeaning": "to let a person or thing leave or flow out",
+    "everyday": "let someone or something go",
+    "everydays": [
+      "send home",
+      "release",
+      "dismiss"
+    ],
+    "trueMeaningPair": {
+      "correct": "The hospital will send home the patient today.",
+      "flippedLogic": "The hospital will admit the patient today."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The hospital will send home the patient today.",
+        "flippedLogic": "The hospital will admit the patient today."
+      },
+      {
+        "correct": "The factory may release waste into the river.",
+        "flippedLogic": "The factory may trap waste into the river."
+      },
+      {
+        "correct": "The judge will dismiss the jury.",
+        "flippedLogic": "The judge will trap the jury."
+      }
+    ],
+    "decoys": [
+      "admit",
+      "trap"
+    ],
+    "hebrew": "לשחרר"
   },
   {
     "word": "discourse",
@@ -3580,17 +3606,43 @@
     "hebrew": "שיח"
   },
   {
-    "lemma": "discrete",
-    "level": 6,
-    "levelInteger": 6,
-    "chillSentence": "The puzzle is made of many discrete pieces that fit together.",
-    "sharpSentence": "Digital computers process information using discrete binary values rather than continuous signals.",
-    "l2Rephrase": "separate and distinct individual parts",
-    "synonymDistractors": [
-      "hidden from view",
-      "connected continuously"
+    "word": "discrete",
+    "difficulty": 6,
+    "sentences": [
+      "The data has three discrete groups.",
+      "Each discrete unit works alone.",
+      "Treat them as discrete problems."
     ],
-    "l1Hebrew": "נפרד, מבודד"
+    "plainMeaning": "separate and clearly different from other things",
+    "everyday": "separate and distinct",
+    "everydays": [
+      "separate",
+      "separate",
+      "separate"
+    ],
+    "trueMeaningPair": {
+      "correct": "The data has three separate groups.",
+      "flippedLogic": "The data has three joined groups."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The data has three separate groups.",
+        "flippedLogic": "The data has three joined groups."
+      },
+      {
+        "correct": "Each separate unit works alone.",
+        "flippedLogic": "Each joined unit works alone."
+      },
+      {
+        "correct": "Treat them as separate problems.",
+        "flippedLogic": "Treat them as blurry problems."
+      }
+    ],
+    "decoys": [
+      "joined",
+      "blurry"
+    ],
+    "hebrew": "נפרד"
   },
   {
     "word": "discrimination",

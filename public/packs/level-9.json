@@ -1272,16 +1272,43 @@
     "hebrew": "טרף"
   },
   {
-    "lemma": "primer",
-    "level": 9,
-    "chillSentence": "She read a helpful primer before painting her bedroom walls.",
-    "sharpSentence": "This introductory primer offers essential foundational knowledge regarding molecular biology techniques.",
-    "l2Rephrase": "an introductory guide or base coat",
-    "synonymDistractors": [
-      "complex manual",
-      "final polish"
+    "word": "primer",
+    "difficulty": 9,
+    "sentences": [
+      "Apply a primer before painting the wall.",
+      "The primer dried in an hour.",
+      "This primer covers old stains."
     ],
-    "l1Hebrew": "מבוא / יסוד"
+    "plainMeaning": "a first layer of paint put on before the main color",
+    "everyday": "first coat of paint",
+    "everydays": [
+      "base coat",
+      "base coat",
+      "base coat"
+    ],
+    "trueMeaningPair": {
+      "correct": "Apply a base coat before painting the wall.",
+      "flippedLogic": "Apply a brush before painting the wall."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Apply a base coat before painting the wall.",
+        "flippedLogic": "Apply a brush before painting the wall."
+      },
+      {
+        "correct": "The base coat dried in an hour.",
+        "flippedLogic": "The ladder dried in an hour."
+      },
+      {
+        "correct": "This base coat covers old stains.",
+        "flippedLogic": "This brush covers old stains."
+      }
+    ],
+    "decoys": [
+      "brush",
+      "ladder"
+    ],
+    "hebrew": "תחל"
   },
   {
     "word": "primitive",
@@ -3092,17 +3119,43 @@
     "hebrew": "ממלכה"
   },
   {
-    "lemma": "receptor",
-    "level": 9,
-    "passCode": null,
-    "chillSentence": "The medicine works by binding to a specific receptor in cells.",
-    "sharpSentence": "A sensory receptor converts external physical stimuli into electrical impulses for the nervous system.",
-    "l2Rephrase": "cell protein receiving chemical signals",
-    "synonymDistractors": [
-      "protein transmitter",
-      "cellular wall"
+    "word": "receptor",
+    "difficulty": 9,
+    "sentences": [
+      "Each receptor on the cell detects a signal.",
+      "The nose has a receptor for smell.",
+      "The drug attaches to the receptor."
     ],
-    "l1Hebrew": "קולטן"
+    "plainMeaning": "a part of a cell or nerve that detects a signal",
+    "everyday": "cell sensor",
+    "everydays": [
+      "sensor",
+      "sensor",
+      "sensor"
+    ],
+    "trueMeaningPair": {
+      "correct": "Each sensor on the cell detects a signal.",
+      "flippedLogic": "Each wall on the cell detects a signal."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Each sensor on the cell detects a signal.",
+        "flippedLogic": "Each wall on the cell detects a signal."
+      },
+      {
+        "correct": "The nose has a sensor for smell.",
+        "flippedLogic": "The nose has a bone for smell."
+      },
+      {
+        "correct": "The drug attaches to the sensor.",
+        "flippedLogic": "The drug attaches to the wall."
+      }
+    ],
+    "decoys": [
+      "wall",
+      "bone"
+    ],
+    "hebrew": "קולטן"
   },
   {
     "word": "recipe",
@@ -3563,16 +3616,43 @@
     "hebrew": "לשחזר / לשכפל"
   },
   {
-    "lemma": "replication",
-    "level": 9,
-    "chillSentence": "The artist made a careful replication of the famous oil painting.",
-    "sharpSentence": "DNA replication ensures that each new cell receives an identical genetic code.",
-    "l2Rephrase": "The process of copying something",
-    "synonymDistractors": [
-      "genetic mutation",
-      "cell division"
+    "word": "replication",
+    "difficulty": 9,
+    "sentences": [
+      "DNA replication happens before a cell divides.",
+      "Other labs confirmed the replication of the result.",
+      "Virus replication is very fast."
     ],
-    "l1Hebrew": "שכפול"
+    "plainMeaning": "the act of making an exact copy of something",
+    "everyday": "making a copy",
+    "everydays": [
+      "copying",
+      "copying",
+      "copying"
+    ],
+    "trueMeaningPair": {
+      "correct": "DNA copying happens before a cell divides.",
+      "flippedLogic": "DNA repair happens before a cell divides."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "DNA copying happens before a cell divides.",
+        "flippedLogic": "DNA repair happens before a cell divides."
+      },
+      {
+        "correct": "Other labs confirmed the copying of the result.",
+        "flippedLogic": "Other labs confirmed the erasing of the result."
+      },
+      {
+        "correct": "Virus copying is very fast.",
+        "flippedLogic": "Virus erasing is very fast."
+      }
+    ],
+    "decoys": [
+      "repair",
+      "erasing"
+    ],
+    "hebrew": "שכפול"
   },
   {
     "word": "reproduce",

@@ -1,0 +1,274 @@
+[
+ {
+  "word": "discharge",
+  "sentences": [
+   "The hospital will discharge the patient today.",
+   "The factory may discharge waste into the river.",
+   "The judge will discharge the jury."
+  ],
+  "plainMeaning": "to let a person or thing leave or flow out",
+  "everyday": "let someone or something go",
+  "everydays": [
+   "send home",
+   "release",
+   "dismiss"
+  ],
+  "hebrew": "לשחרר",
+  "decoys": [
+   "admit",
+   "trap"
+  ],
+  "pairs": [
+   [
+    "The hospital will send home the patient today.",
+    "The hospital will admit the patient today."
+   ],
+   [
+    "The factory may release waste into the river.",
+    "The factory may trap waste into the river."
+   ],
+   [
+    "The judge will dismiss the jury.",
+    "The judge will trap the jury."
+   ]
+  ]
+ },
+ {
+  "word": "discrete",
+  "sentences": [
+   "The data has three discrete groups.",
+   "Each discrete unit works alone.",
+   "Treat them as discrete problems."
+  ],
+  "plainMeaning": "separate and clearly different from other things",
+  "everyday": "separate and distinct",
+  "everydays": [
+   "separate",
+   "separate",
+   "separate"
+  ],
+  "hebrew": "נפרד",
+  "decoys": [
+   "joined",
+   "blurry"
+  ],
+  "pairs": [
+   [
+    "The data has three separate groups.",
+    "The data has three joined groups."
+   ],
+   [
+    "Each separate unit works alone.",
+    "Each joined unit works alone."
+   ],
+   [
+    "Treat them as separate problems.",
+    "Treat them as blurry problems."
+   ]
+  ]
+ },
+ {
+  "word": "flux",
+  "sentences": [
+   "The country is in a state of flux.",
+   "Prices are in constant flux.",
+   "The magnetic flux through the coil grew."
+  ],
+  "plainMeaning": "a state of continuous change or movement",
+  "everyday": "constant change",
+  "everydays": [
+   "change",
+   "change",
+   "flow"
+  ],
+  "hebrew": "שטף",
+  "decoys": [
+   "calm",
+   "stillness"
+  ],
+  "pairs": [
+   [
+    "The country is in a state of change.",
+    "The country is in a state of calm."
+   ],
+   [
+    "Prices are in constant change.",
+    "Prices are in constant stillness."
+   ],
+   [
+    "The magnetic flow through the coil grew.",
+    "The magnetic calm through the coil grew."
+   ]
+  ]
+ },
+ {
+  "word": "ion",
+  "sentences": [
+   "Each ion carries an electric charge.",
+   "The ion moved toward the negative plate.",
+   "Sodium forms a positive ion."
+  ],
+  "plainMeaning": "an atom or molecule that has an electric charge",
+  "everyday": "charged atom",
+  "everydays": [
+   "charged atom",
+   "charged atom",
+   "charged atom"
+  ],
+  "hebrew": "יון",
+  "decoys": [
+   "cell",
+   "rock"
+  ],
+  "pairs": [
+   [
+    "Each charged atom carries an electric charge.",
+    "Each rock carries an electric charge."
+   ],
+   [
+    "The charged atom moved toward the negative plate.",
+    "The cell moved toward the negative plate."
+   ],
+   [
+    "Sodium forms a positive charged atom.",
+    "Sodium forms a positive rock."
+   ]
+  ]
+ },
+ {
+  "word": "receptor",
+  "sentences": [
+   "Each receptor on the cell detects a signal.",
+   "The nose has a receptor for smell.",
+   "The drug attaches to the receptor."
+  ],
+  "plainMeaning": "a part of a cell or nerve that detects a signal",
+  "everyday": "cell sensor",
+  "everydays": [
+   "sensor",
+   "sensor",
+   "sensor"
+  ],
+  "hebrew": "קולטן",
+  "decoys": [
+   "wall",
+   "bone"
+  ],
+  "pairs": [
+   [
+    "Each sensor on the cell detects a signal.",
+    "Each wall on the cell detects a signal."
+   ],
+   [
+    "The nose has a sensor for smell.",
+    "The nose has a bone for smell."
+   ],
+   [
+    "The drug attaches to the sensor.",
+    "The drug attaches to the wall."
+   ]
+  ]
+ },
+ {
+  "word": "replication",
+  "sentences": [
+   "DNA replication happens before a cell divides.",
+   "Other labs confirmed the replication of the result.",
+   "Virus replication is very fast."
+  ],
+  "plainMeaning": "the act of making an exact copy of something",
+  "everyday": "making a copy",
+  "everydays": [
+   "copying",
+   "copying",
+   "copying"
+  ],
+  "hebrew": "שכפול",
+  "decoys": [
+   "repair",
+   "erasing"
+  ],
+  "pairs": [
+   [
+    "DNA copying happens before a cell divides.",
+    "DNA repair happens before a cell divides."
+   ],
+   [
+    "Other labs confirmed the copying of the result.",
+    "Other labs confirmed the erasing of the result."
+   ],
+   [
+    "Virus copying is very fast.",
+    "Virus erasing is very fast."
+   ]
+  ]
+ },
+ {
+  "word": "primer",
+  "sentences": [
+   "Apply a primer before painting the wall.",
+   "The primer dried in an hour.",
+   "This primer covers old stains."
+  ],
+  "plainMeaning": "a first layer of paint put on before the main color",
+  "everyday": "first coat of paint",
+  "everydays": [
+   "base coat",
+   "base coat",
+   "base coat"
+  ],
+  "hebrew": "תחל",
+  "decoys": [
+   "brush",
+   "ladder"
+  ],
+  "pairs": [
+   [
+    "Apply a base coat before painting the wall.",
+    "Apply a brush before painting the wall."
+   ],
+   [
+    "The base coat dried in an hour.",
+    "The ladder dried in an hour."
+   ],
+   [
+    "This base coat covers old stains.",
+    "This brush covers old stains."
+   ]
+  ]
+ },
+ {
+  "word": "statistics",
+  "sentences": [
+   "She studies statistics at university.",
+   "The statistics were collected last year.",
+   "Baseball fans love statistics."
+  ],
+  "plainMeaning": "the science of collecting and studying numbers and data",
+  "everyday": "study of numbers and data",
+  "everydays": [
+   "number science",
+   "figures",
+   "number facts"
+  ],
+  "hebrew": "סטטיסטיקה",
+  "decoys": [
+   "poems",
+   "recipes"
+  ],
+  "pairs": [
+   [
+    "She studies number science at university.",
+    "She studies recipes at university."
+   ],
+   [
+    "The figures were collected last year.",
+    "The poems were collected last year."
+   ],
+   [
+    "Baseball fans love number facts.",
+    "Baseball fans love recipes."
+   ]
+  ]
+ }
+]

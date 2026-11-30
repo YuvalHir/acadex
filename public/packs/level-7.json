@@ -1241,16 +1241,43 @@
     "hebrew": "זורם / משתנה"
   },
   {
-    "lemma": "flux",
-    "level": 7,
-    "chillSentence": "Our travel plans are currently in flux because the weather is unpredictable.",
-    "sharpSentence": "Magnetic flux passing through the wire loop induces an electric current according to Faraday's law.",
-    "l2Rephrase": "continuous state of change",
-    "synonymDistractors": [
-      "stable equilibrium state",
-      "complete structural freeze"
+    "word": "flux",
+    "difficulty": 7,
+    "sentences": [
+      "The country is in a state of flux.",
+      "Prices are in constant flux.",
+      "The magnetic flux through the coil grew."
     ],
-    "l1Hebrew": "שצף / שטף"
+    "plainMeaning": "a state of continuous change or movement",
+    "everyday": "constant change",
+    "everydays": [
+      "change",
+      "change",
+      "flow"
+    ],
+    "trueMeaningPair": {
+      "correct": "The country is in a state of change.",
+      "flippedLogic": "The country is in a state of calm."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The country is in a state of change.",
+        "flippedLogic": "The country is in a state of calm."
+      },
+      {
+        "correct": "Prices are in constant change.",
+        "flippedLogic": "Prices are in constant stillness."
+      },
+      {
+        "correct": "The magnetic flow through the coil grew.",
+        "flippedLogic": "The magnetic calm through the coil grew."
+      }
+    ],
+    "decoys": [
+      "calm",
+      "stillness"
+    ],
+    "hebrew": "שטף"
   },
   {
     "word": "footnote",
@@ -4981,16 +5008,43 @@
     "hebrew": "להפוך"
   },
   {
-    "lemma": "ion",
-    "level": 7,
-    "chillSentence": "Lightning creates a charged ion in the stormy night air.",
-    "sharpSentence": "Each sodium ion crosses the cellular membrane through specific protein channels.",
-    "l2Rephrase": "An electrically charged atom or molecule.",
-    "synonymDistractors": [
-      "Neutral particle",
-      "Atomic nucleus"
+    "word": "ion",
+    "difficulty": 7,
+    "sentences": [
+      "Each ion carries an electric charge.",
+      "The ion moved toward the negative plate.",
+      "Sodium forms a positive ion."
     ],
-    "l1Hebrew": "יון"
+    "plainMeaning": "an atom or molecule that has an electric charge",
+    "everyday": "charged atom",
+    "everydays": [
+      "charged atom",
+      "charged atom",
+      "charged atom"
+    ],
+    "trueMeaningPair": {
+      "correct": "Each charged atom carries an electric charge.",
+      "flippedLogic": "Each rock carries an electric charge."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Each charged atom carries an electric charge.",
+        "flippedLogic": "Each rock carries an electric charge."
+      },
+      {
+        "correct": "The charged atom moved toward the negative plate.",
+        "flippedLogic": "The cell moved toward the negative plate."
+      },
+      {
+        "correct": "Sodium forms a positive charged atom.",
+        "flippedLogic": "Sodium forms a positive rock."
+      }
+    ],
+    "decoys": [
+      "cell",
+      "rock"
+    ],
+    "hebrew": "יון"
   },
   {
     "word": "irrelevant",
