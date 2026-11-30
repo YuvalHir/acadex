@@ -7,11 +7,11 @@
    "Milk comes from a cow."
   ],
   "plainMeaning": "a large farm animal that gives milk",
-  "everyday": "large farm animal that gives milk",
+  "everyday": "heifer",
   "everydays": [
-   "large farm animal that gives milk",
-   "large farm animal that gives milk",
-   "large farm animal that gives milk"
+   "heifer",
+   "heifer",
+   "heifer"
   ],
   "hebrew": "פרה",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The farmer milked the large farm animal that gives milk.",
+    "The farmer milked the heifer.",
     "The farmer milked the horse."
    ],
    [
-    "A large farm animal that gives milk was standing in the field.",
+    "A heifer was standing in the field.",
     "A horse was standing in the field."
    ],
    [
-    "Milk comes from a large farm animal that gives milk.",
+    "Milk comes from a heifer.",
     "Milk comes from a horse."
    ]
   ]
@@ -41,11 +41,11 @@
    "We saw a pig at the farm."
   ],
   "plainMeaning": "a farm animal with a short curly tail and a flat nose",
-  "everyday": "pink farm animal with a short curly tail",
+  "everyday": "hog",
   "everydays": [
-   "pink farm animal with a short curly tail",
-   "pink farm animal with a short curly tail",
-   "pink farm animal with a short curly tail"
+   "hog",
+   "hog",
+   "hog"
   ],
   "hebrew": "חזיר",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "The pink farm animal with a short curly tail was rolling in the mud.",
+    "The hog was rolling in the mud.",
     "The goat was rolling in the mud."
    ],
    [
-    "The farmer feeds the pink farm animal with a short curly tail twice a day.",
+    "The farmer feeds the hog twice a day.",
     "The farmer feeds the goat twice a day."
    ],
    [
-    "We saw a pink farm animal with a short curly tail at the farm.",
+    "We saw a hog at the farm.",
     "We saw a goat at the farm."
    ]
   ]
@@ -75,11 +75,11 @@
    "Wool comes from a sheep."
   ],
   "plainMeaning": "a farm animal with thick wool",
-  "everyday": "farm animal with thick wool",
+  "everyday": "ewe",
   "everydays": [
-   "farm animal with thick wool",
-   "farm animal with thick wool",
-   "farm animal with thick wool"
+   "ewe",
+   "ewe",
+   "ewe"
   ],
   "hebrew": "כבשה",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "The shepherd counted every farm animal with thick wool.",
+    "The shepherd counted every ewe.",
     "The shepherd counted every goat."
    ],
    [
-    "We saw a farm animal with thick wool on the hill.",
+    "We saw an ewe on the hill.",
     "We saw a goat on the hill."
    ],
    [
-    "Wool comes from a farm animal with thick wool.",
+    "Wool comes from an ewe.",
     "Wool comes from a goat."
    ]
   ]
@@ -109,11 +109,11 @@
    "They found a rat in the cellar."
   ],
   "plainMeaning": "a small animal with a long tail, like a big mouse",
-  "everyday": "small animal with a long tail that looks like a big mouse",
+  "everyday": "rodent",
   "everydays": [
-   "small animal with a long tail that looks like a big mouse",
-   "small animal with a long tail that looks like a big mouse",
-   "small animal with a long tail that looks like a big mouse"
+   "rodent",
+   "rodent",
+   "rodent"
   ],
   "hebrew": "חולדה",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "A small animal with a long tail that looks like a big mouse ran across the kitchen floor.",
+    "A rodent ran across the kitchen floor.",
     "A rabbit ran across the kitchen floor."
    ],
    [
-    "The cat caught a small animal with a long tail that looks like a big mouse.",
+    "The cat caught a rodent.",
     "The cat caught a rabbit."
    ],
    [
-    "They found a small animal with a long tail that looks like a big mouse in the cellar.",
+    "They found a rodent in the cellar.",
     "They found a rabbit in the cellar."
    ]
   ]
@@ -143,11 +143,11 @@
    "The moon goes around the Earth."
   ],
   "plainMeaning": "the bright round object that you see in the night sky",
-  "everyday": "bright round thing in the sky at night",
+  "everyday": "natural satellite",
   "everydays": [
-   "bright round thing in the sky at night",
-   "bright round thing in the sky at night",
-   "bright round thing in the sky at night"
+   "natural satellite",
+   "natural satellite",
+   "natural satellite"
   ],
   "hebrew": "ירח",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "The bright round thing in the sky at night was bright last night.",
+    "The natural satellite was bright last night.",
     "The sun was bright last night."
    ],
    [
-    "We looked at the bright round thing in the sky at night through a telescope.",
+    "We looked at the natural satellite through a telescope.",
     "We looked at the sun through a telescope."
    ],
    [
-    "The bright round thing in the sky at night goes around the Earth.",
+    "The natural satellite goes around the Earth.",
     "The sun goes around the Earth."
    ]
   ]
@@ -177,11 +177,11 @@
    "She tightened her belt."
   ],
   "plainMeaning": "a strip of leather that you wear around your waist",
-  "everyday": "strip of leather that you wear around your waist",
+  "everyday": "strap",
   "everydays": [
-   "strip of leather that you wear around your waist",
-   "strip of leather that you wear around your waist",
-   "strip of leather that you wear around her waist"
+   "strap",
+   "strap",
+   "strap"
   ],
   "hebrew": "חגורה",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "He wore a black strip of leather that you wear around your waist.",
+    "He wore a black strap.",
     "He wore a black scarf."
    ],
    [
-    "My pants are loose, so I need a strip of leather that you wear around your waist.",
+    "My pants are loose, so I need a strap.",
     "My pants are loose, so I need a scarf."
    ],
    [
-    "She tightened her strip of leather that you wear around her waist.",
+    "She tightened her strap.",
     "She tightened her scarf."
    ]
   ]
@@ -211,11 +211,11 @@
    "The doctor looked in my throat."
   ],
   "plainMeaning": "the tube at the back of your mouth that goes down to your stomach",
-  "everyday": "tube at the back of your mouth",
+  "everyday": "windpipe",
   "everydays": [
-   "tube at the back of my mouth",
-   "tube at the back of his mouth",
-   "tube at the back of my mouth"
+   "windpipe",
+   "windpipe",
+   "windpipe"
   ],
   "hebrew": "גרון",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "I have a sore tube at the back of my mouth.",
+    "I have a sore windpipe.",
     "I have a sore elbow."
    ],
    [
-    "The fish bone got stuck in his tube at the back of his mouth.",
+    "The fish bone got stuck in his windpipe.",
     "The fish bone got stuck in his elbow."
    ],
    [
-    "The doctor looked in my tube at the back of my mouth.",
+    "The doctor looked in my windpipe.",
     "The doctor looked in my elbow."
    ]
   ]
@@ -245,11 +245,11 @@
    "He felt sick in his stomach."
   ],
   "plainMeaning": "the part inside your body where food goes after you eat",
-  "everyday": "part of your body where food goes",
+  "everyday": "belly",
   "everydays": [
-   "part inside my body where food goes",
-   "part inside your body where food goes",
-   "part inside his body where food goes"
+   "belly",
+   "belly",
+   "belly"
   ],
   "hebrew": "קיבה",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "My part inside my body where food goes hurts.",
+    "My belly hurts.",
     "My knee hurts."
    ],
    [
-    "Don't swim on a full part inside your body where food goes.",
+    "Don't swim on a full belly.",
     "Don't swim on a full knee."
    ],
    [
-    "He felt sick in his part inside his body where food goes.",
+    "He felt sick in his belly.",
     "He felt sick in his lung."
    ]
   ]
@@ -279,11 +279,11 @@
    "Crack the shell before you eat the nut."
   ],
   "plainMeaning": "the hard outside cover of an egg, a nut or a sea animal",
-  "everyday": "hard outside cover of a nut, egg or sea animal",
+  "everyday": "carapace",
   "everydays": [
-   "hard outside cover of a sea animal",
-   "hard outside cover of a sea animal",
-   "hard outside cover of a nut"
+   "carapace",
+   "conch",
+   "husk"
   ],
   "hebrew": "קונכייה",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "The snail hid inside its hard outside cover of a sea animal.",
+    "The snail hid inside its carapace.",
     "The snail hid inside its feather."
    ],
    [
-    "She collected a hard outside cover of a sea animal on the beach.",
+    "She collected a conch on the beach.",
     "She collected a feather on the beach."
    ],
    [
-    "Crack the hard outside cover of a nut before you eat the nut.",
+    "Crack the husk before you eat the nut.",
     "Crack the feather before you eat the nut."
    ]
   ]
@@ -313,11 +313,11 @@
    "Water flows through the pipe."
   ],
   "plainMeaning": "a long tube that carries water or gas",
-  "everyday": "long tube that carries water or gas",
+  "everyday": "tube",
   "everydays": [
-   "long tube that carries water or gas",
-   "long tube that carries water or gas",
-   "long tube that carries water or gas"
+   "tube",
+   "tube",
+   "tube"
   ],
   "hebrew": "צינור",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "The long tube that carries water or gas under the sink is leaking.",
+    "The tube under the sink is leaking.",
     "The wire under the sink is leaking."
    ],
    [
-    "A plumber fixed the broken long tube that carries water or gas.",
+    "A plumber fixed the broken tube.",
     "A plumber fixed the broken wire."
    ],
    [
-    "Water flows through the long tube that carries water or gas.",
+    "Water flows through the tube.",
     "Water flows through the rope."
    ]
   ]
@@ -347,11 +347,11 @@
    "Everyone thinks he is a fool."
   ],
   "plainMeaning": "a person who does silly things",
-  "everyday": "person who does silly things",
+  "everyday": "idiot",
   "everydays": [
-   "person who does silly things",
-   "person who does silly things",
-   "person who does silly things"
+   "idiot",
+   "idiot",
+   "idiot"
   ],
   "hebrew": "שוטה",
   "decoys": [
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "He felt like a person who does silly things.",
+    "He felt like an idiot.",
     "He felt like a genius."
    ],
    [
-    "Don't be a person who does silly things.",
+    "Don't be an idiot.",
     "Don't be a genius."
    ],
    [
-    "Everyone thinks he is a person who does silly things.",
+    "Everyone thinks he is an idiot.",
     "Everyone thinks he is a hero."
    ]
   ]
@@ -381,11 +381,11 @@
    "She spoke to a stranger on the bus."
   ],
   "plainMeaning": "a person you have never met before",
-  "everyday": "person you do not know",
+  "everyday": "unknown person",
   "everydays": [
-   "person you do not know",
-   "person you do not know",
-   "person you do not know"
+   "unknown person",
+   "unknown person",
+   "unknown person"
   ],
   "hebrew": "זר",
   "decoys": [
@@ -394,15 +394,15 @@
   ],
   "pairs": [
    [
-    "Never talk to a person you do not know.",
+    "Never talk to an unknown person.",
     "Never talk to a friend."
    ],
    [
-    "A person you do not know knocked on the door.",
+    "An unknown person knocked on the door.",
     "A friend knocked on the door."
    ],
    [
-    "She spoke to a person you do not know on the bus.",
+    "She spoke to an unknown person on the bus.",
     "She spoke to a friend on the bus."
    ]
   ]
@@ -415,11 +415,11 @@
    "Every athlete trains six days a week."
   ],
   "plainMeaning": "a person who is very good at sports",
-  "everyday": "person who is good at sports",
+  "everyday": "sportsperson",
   "everydays": [
-   "person who is good at sports",
-   "person who is good at sports",
-   "person who is good at sports"
+   "sportsperson",
+   "sportsperson",
+   "sportsperson"
   ],
   "hebrew": "ספורטאי",
   "decoys": [
@@ -428,15 +428,15 @@
   ],
   "pairs": [
    [
-    "The person who is good at sports ran faster than everyone.",
+    "The sportsperson ran faster than everyone.",
     "The singer ran faster than everyone."
    ],
    [
-    "She is a famous person who is good at sports.",
+    "She is a famous sportsperson.",
     "She is a famous singer."
    ],
    [
-    "Every person who is good at sports trains six days a week.",
+    "Every sportsperson trains six days a week.",
     "Every singer trains six days a week."
    ]
   ]
@@ -449,11 +449,11 @@
    "The mayor gave a speech in the square."
   ],
   "plainMeaning": "the person who is elected to lead a city",
-  "everyday": "person who leads a city",
+  "everyday": "city leader",
   "everydays": [
-   "person who leads a city",
-   "person who leads a city",
-   "person who leads a city"
+   "city leader",
+   "city leader",
+   "city leader"
   ],
   "hebrew": "ראש עיר",
   "decoys": [
@@ -462,15 +462,15 @@
   ],
   "pairs": [
    [
-    "The person who leads a city opened the new park.",
+    "The city leader opened the new park.",
     "The teacher opened the new park."
    ],
    [
-    "People voted for a new person who leads a city.",
+    "People voted for a new city leader.",
     "People voted for a new judge."
    ],
    [
-    "The person who leads a city gave a speech in the square.",
+    "The city leader gave a speech in the square.",
     "The judge gave a speech in the square."
    ]
   ]
@@ -483,11 +483,11 @@
    "A famous poet lived in that house."
   ],
   "plainMeaning": "a person who writes poems",
-  "everyday": "person who writes poems",
+  "everyday": "verse writer",
   "everydays": [
-   "person who writes poems",
-   "person who writes poems",
-   "person who writes poems"
+   "verse writer",
+   "verse writer",
+   "verse writer"
   ],
   "hebrew": "משורר",
   "decoys": [
@@ -496,15 +496,15 @@
   ],
   "pairs": [
    [
-    "The person who writes poems read her new poem.",
+    "The verse writer read her new poem.",
     "The painter read her new poem."
    ],
    [
-    "He wanted to become a person who writes poems.",
+    "He wanted to become a verse writer.",
     "He wanted to become a pilot."
    ],
    [
-    "A famous person who writes poems lived in that house.",
+    "A famous verse writer lived in that house.",
     "A famous painter lived in that house."
    ]
   ]

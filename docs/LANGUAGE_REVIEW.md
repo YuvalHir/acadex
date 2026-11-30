@@ -11,7 +11,7 @@ Separate from conversion. Conversion counts live in docs/PACK_MIGRATION.md. This
 ## Counts (updated each checkpoint)
 - Converted: see PACK_MIGRATION.md.
 - Heuristic-scanned: all authored batches (1 to current).
-- Read in full in the review pass: batches 1 to 36, with 16 to 36 re-read in corrected form (about 800 words; fixes embed, characterize). Review continues in order: batches 37 to 60 next, then 61 to current.
+- Read in full in the review pass: batches 1 to 38, with 16 to 38 re-read in corrected form (about 850 words; fixes embed, characterize). Review continues in order: batches 39 to 60 next, then 61 to current.
 - Authored and checked under the stricter rules (not yet a separate review read): batches 84 to 105.
 
 ## Known mismatch patterns
@@ -32,5 +32,5 @@ eliminate (b9), consult (b9), pour (b11), trap (b12), activate (b13), translate 
 - Regression test added in packLanguage.test.ts: no paraphrase may contain its own target word. It passes for all 111 batches.
 - Batches 16 to 34 should still be read again in their corrected form (the per-sentence everyday phrases for some words carry context words, so check the substituted text reads well).
 - Paraphrase hand fixes live in scripts/applyPairFixes.py (batches 16 to 19 done: adverb word order such as "bit by bit", "at first", "all the time"). Run it after fixTargetInPairs.py, then re-apply batches. Batches 16 to 34 are all re-read.
-- Second defect class (batches 27 to 29, probably also 30 to 34): concrete nouns whose everyday phrase was a long definition ("farm bird", "sweet crystals", "beach grains") produced broken text in both Meaning and Upgrade ("a clock tall narrow building", "Too much sweet crystals is bad"). scripts/applyPairRewrites.py replaces the everyday phrase per sentence and rebuilds the paraphrase. 68 words fixed in b27 to b36. Order when rebuilding: applyLanguageFixes.py, fixTargetInPairs.py, applyPairFixes.py, applyPairRewrites.py, then re-apply batches 1..N.
-- Batches 36 onward use the full plain meaning as the everyday phrase for many simple nouns and verbs ("big old stone building where a king lived"), which breaks both games. 745 entries across the migration have a 4+ word everyday phrase; most of those from batch 36 to about 60 need a short natural phrase. Rewriting them in order with scripts/applyPairRewrites.py (b35 and b36 done).
+- Second defect class (batches 27 to 29, probably also 30 to 34): concrete nouns whose everyday phrase was a long definition ("farm bird", "sweet crystals", "beach grains") produced broken text in both Meaning and Upgrade ("a clock tall narrow building", "Too much sweet crystals is bad"). scripts/applyPairRewrites.py replaces the everyday phrase per sentence and rebuilds the paraphrase. 96 words fixed in b27 to b38. Order when rebuilding: applyLanguageFixes.py, fixTargetInPairs.py, applyPairFixes.py, applyPairRewrites.py, then re-apply batches 1..N.
+- Batches 36 onward use the full plain meaning as the everyday phrase for many simple nouns and verbs ("big old stone building where a king lived"), which breaks both games. 745 entries across the migration have a 4+ word everyday phrase; most of those from batch 36 to about 60 need a short natural phrase. Rewriting them in order with scripts/applyPairRewrites.py (b35 to b38 done).

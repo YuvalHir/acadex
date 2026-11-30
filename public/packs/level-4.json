@@ -18048,27 +18048,27 @@
       "The doctor looked in my throat."
     ],
     "plainMeaning": "the tube at the back of your mouth that goes down to your stomach",
-    "everyday": "tube at the back of your mouth",
+    "everyday": "windpipe",
     "everydays": [
-      "tube at the back of my mouth",
-      "tube at the back of his mouth",
-      "tube at the back of my mouth"
+      "windpipe",
+      "windpipe",
+      "windpipe"
     ],
     "trueMeaningPair": {
-      "correct": "I have a sore tube at the back of my mouth.",
+      "correct": "I have a sore windpipe.",
       "flippedLogic": "I have a sore elbow."
     },
     "trueMeaningPairs": [
       {
-        "correct": "I have a sore tube at the back of my mouth.",
+        "correct": "I have a sore windpipe.",
         "flippedLogic": "I have a sore elbow."
       },
       {
-        "correct": "The fish bone got stuck in his tube at the back of his mouth.",
+        "correct": "The fish bone got stuck in his windpipe.",
         "flippedLogic": "The fish bone got stuck in his elbow."
       },
       {
-        "correct": "The doctor looked in my tube at the back of my mouth.",
+        "correct": "The doctor looked in my windpipe.",
         "flippedLogic": "The doctor looked in my elbow."
       }
     ],
@@ -18401,27 +18401,27 @@
       "A famous poet lived in that house."
     ],
     "plainMeaning": "a person who writes poems",
-    "everyday": "person who writes poems",
+    "everyday": "verse writer",
     "everydays": [
-      "person who writes poems",
-      "person who writes poems",
-      "person who writes poems"
+      "verse writer",
+      "verse writer",
+      "verse writer"
     ],
     "trueMeaningPair": {
-      "correct": "The person who writes poems read her new poem.",
+      "correct": "The verse writer read her new poem.",
       "flippedLogic": "The painter read her new poem."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The person who writes poems read her new poem.",
+        "correct": "The verse writer read her new poem.",
         "flippedLogic": "The painter read her new poem."
       },
       {
-        "correct": "He wanted to become a person who writes poems.",
+        "correct": "He wanted to become a verse writer.",
         "flippedLogic": "He wanted to become a pilot."
       },
       {
-        "correct": "A famous person who writes poems lived in that house.",
+        "correct": "A famous verse writer lived in that house.",
         "flippedLogic": "A famous painter lived in that house."
       }
     ],
@@ -18557,27 +18557,27 @@
       "We saw a pig at the farm."
     ],
     "plainMeaning": "a farm animal with a short curly tail and a flat nose",
-    "everyday": "pink farm animal with a short curly tail",
+    "everyday": "hog",
     "everydays": [
-      "pink farm animal with a short curly tail",
-      "pink farm animal with a short curly tail",
-      "pink farm animal with a short curly tail"
+      "hog",
+      "hog",
+      "hog"
     ],
     "trueMeaningPair": {
-      "correct": "The pink farm animal with a short curly tail was rolling in the mud.",
+      "correct": "The hog was rolling in the mud.",
       "flippedLogic": "The goat was rolling in the mud."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The pink farm animal with a short curly tail was rolling in the mud.",
+        "correct": "The hog was rolling in the mud.",
         "flippedLogic": "The goat was rolling in the mud."
       },
       {
-        "correct": "The farmer feeds the pink farm animal with a short curly tail twice a day.",
+        "correct": "The farmer feeds the hog twice a day.",
         "flippedLogic": "The farmer feeds the goat twice a day."
       },
       {
-        "correct": "We saw a pink farm animal with a short curly tail at the farm.",
+        "correct": "We saw a hog at the farm.",
         "flippedLogic": "We saw a goat at the farm."
       }
     ],
@@ -19665,27 +19665,27 @@
       "Milk comes from a cow."
     ],
     "plainMeaning": "a large farm animal that gives milk",
-    "everyday": "large farm animal that gives milk",
+    "everyday": "heifer",
     "everydays": [
-      "large farm animal that gives milk",
-      "large farm animal that gives milk",
-      "large farm animal that gives milk"
+      "heifer",
+      "heifer",
+      "heifer"
     ],
     "trueMeaningPair": {
-      "correct": "The farmer milked the large farm animal that gives milk.",
+      "correct": "The farmer milked the heifer.",
       "flippedLogic": "The farmer milked the horse."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The farmer milked the large farm animal that gives milk.",
+        "correct": "The farmer milked the heifer.",
         "flippedLogic": "The farmer milked the horse."
       },
       {
-        "correct": "A large farm animal that gives milk was standing in the field.",
+        "correct": "A heifer was standing in the field.",
         "flippedLogic": "A horse was standing in the field."
       },
       {
-        "correct": "Milk comes from a large farm animal that gives milk.",
+        "correct": "Milk comes from a heifer.",
         "flippedLogic": "Milk comes from a horse."
       }
     ],
@@ -20055,27 +20055,27 @@
       "Crack the shell before you eat the nut."
     ],
     "plainMeaning": "the hard outside cover of an egg, a nut or a sea animal",
-    "everyday": "hard outside cover of a nut, egg or sea animal",
+    "everyday": "carapace",
     "everydays": [
-      "hard outside cover of a sea animal",
-      "hard outside cover of a sea animal",
-      "hard outside cover of a nut"
+      "carapace",
+      "conch",
+      "husk"
     ],
     "trueMeaningPair": {
-      "correct": "The snail hid inside its hard outside cover of a sea animal.",
+      "correct": "The snail hid inside its carapace.",
       "flippedLogic": "The snail hid inside its feather."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The snail hid inside its hard outside cover of a sea animal.",
+        "correct": "The snail hid inside its carapace.",
         "flippedLogic": "The snail hid inside its feather."
       },
       {
-        "correct": "She collected a hard outside cover of a sea animal on the beach.",
+        "correct": "She collected a conch on the beach.",
         "flippedLogic": "She collected a feather on the beach."
       },
       {
-        "correct": "Crack the hard outside cover of a nut before you eat the nut.",
+        "correct": "Crack the husk before you eat the nut.",
         "flippedLogic": "Crack the feather before you eat the nut."
       }
     ],
@@ -20310,27 +20310,27 @@
       "The man escaped from the jail."
     ],
     "plainMeaning": "a place where people who broke the law are kept",
-    "everyday": "place where criminals are kept",
+    "everyday": "prison",
     "everydays": [
-      "place where criminals are kept",
-      "place where criminals are kept",
-      "place where criminals are kept"
+      "prison",
+      "prison",
+      "prison"
     ],
     "trueMeaningPair": {
-      "correct": "The thief was sent to the place where criminals are kept.",
+      "correct": "The thief was sent to the prison.",
       "flippedLogic": "The thief was sent to the school."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The thief was sent to the place where criminals are kept.",
+        "correct": "The thief was sent to the prison.",
         "flippedLogic": "The thief was sent to the school."
       },
       {
-        "correct": "He spent a year in the place where criminals are kept.",
+        "correct": "He spent a year in the prison.",
         "flippedLogic": "He spent a year in the school."
       },
       {
-        "correct": "The man escaped from the place where criminals are kept.",
+        "correct": "The man escaped from the prison.",
         "flippedLogic": "The man escaped from the school."
       }
     ],
@@ -20502,27 +20502,27 @@
       "Water flows through the pipe."
     ],
     "plainMeaning": "a long tube that carries water or gas",
-    "everyday": "long tube that carries water or gas",
+    "everyday": "tube",
     "everydays": [
-      "long tube that carries water or gas",
-      "long tube that carries water or gas",
-      "long tube that carries water or gas"
+      "tube",
+      "tube",
+      "tube"
     ],
     "trueMeaningPair": {
-      "correct": "The long tube that carries water or gas under the sink is leaking.",
+      "correct": "The tube under the sink is leaking.",
       "flippedLogic": "The wire under the sink is leaking."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The long tube that carries water or gas under the sink is leaking.",
+        "correct": "The tube under the sink is leaking.",
         "flippedLogic": "The wire under the sink is leaking."
       },
       {
-        "correct": "A plumber fixed the broken long tube that carries water or gas.",
+        "correct": "A plumber fixed the broken tube.",
         "flippedLogic": "A plumber fixed the broken wire."
       },
       {
-        "correct": "Water flows through the long tube that carries water or gas.",
+        "correct": "Water flows through the tube.",
         "flippedLogic": "Water flows through the rope."
       }
     ],
@@ -20553,27 +20553,27 @@
       "One string on the guitar broke."
     ],
     "plainMeaning": "an instrument with strings that you play with your fingers",
-    "everyday": "musical instrument with strings that you play with your fingers",
+    "everyday": "acoustic",
     "everydays": [
-      "musical instrument with strings that you play with your fingers",
-      "musical instrument with strings that you play with your fingers",
-      "musical instrument with strings that you play with your fingers"
+      "acoustic",
+      "acoustic",
+      "acoustic"
     ],
     "trueMeaningPair": {
-      "correct": "He plays the musical instrument with strings that you play with your fingers in a band.",
+      "correct": "He plays the acoustic in a band.",
       "flippedLogic": "He plays the trumpet in a band."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He plays the musical instrument with strings that you play with your fingers in a band.",
+        "correct": "He plays the acoustic in a band.",
         "flippedLogic": "He plays the trumpet in a band."
       },
       {
-        "correct": "She bought a new musical instrument with strings that you play with your fingers.",
+        "correct": "She bought a new acoustic.",
         "flippedLogic": "She bought a new trumpet."
       },
       {
-        "correct": "One string on the musical instrument with strings that you play with your fingers broke.",
+        "correct": "One string on the acoustic broke.",
         "flippedLogic": "One string on the drum broke."
       }
     ],
@@ -20592,27 +20592,27 @@
       "They raised the flag at the school."
     ],
     "plainMeaning": "a piece of cloth with colors that stands for a country",
-    "everyday": "piece of cloth that stands for a country",
+    "everyday": "banner",
     "everydays": [
-      "piece of cloth that stands for a country",
-      "piece of cloth that stands for a country",
-      "piece of cloth that stands for a country"
+      "banner",
+      "banner",
+      "banner"
     ],
     "trueMeaningPair": {
-      "correct": "The piece of cloth that stands for a country was waving in the wind.",
+      "correct": "The banner was waving in the wind.",
       "flippedLogic": "The map was waving in the wind."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The piece of cloth that stands for a country was waving in the wind.",
+        "correct": "The banner was waving in the wind.",
         "flippedLogic": "The map was waving in the wind."
       },
       {
-        "correct": "Each country has its own piece of cloth that stands for a country.",
+        "correct": "Each country has its own banner.",
         "flippedLogic": "Each country has its own map."
       },
       {
-        "correct": "They raised the piece of cloth that stands for a country at the school.",
+        "correct": "They raised the banner at the school.",
         "flippedLogic": "They raised the map at the school."
       }
     ],
@@ -20631,27 +20631,27 @@
       "He sat down at the piano."
     ],
     "plainMeaning": "a large instrument with black and white keys",
-    "everyday": "large musical instrument with black and white keys",
+    "everyday": "keyboard",
     "everydays": [
-      "large musical instrument with black and white keys",
-      "large musical instrument with black and white keys",
-      "large musical instrument with black and white keys"
+      "keyboard",
+      "keyboard",
+      "keyboard"
     ],
     "trueMeaningPair": {
-      "correct": "She plays the large musical instrument with black and white keys every evening.",
+      "correct": "She plays the keyboard every evening.",
       "flippedLogic": "She plays the flute every evening."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She plays the large musical instrument with black and white keys every evening.",
+        "correct": "She plays the keyboard every evening.",
         "flippedLogic": "She plays the flute every evening."
       },
       {
-        "correct": "The large musical instrument with black and white keys is in the living room.",
+        "correct": "The keyboard is in the living room.",
         "flippedLogic": "The violin is in the living room."
       },
       {
-        "correct": "He sat down at the large musical instrument with black and white keys.",
+        "correct": "He sat down at the keyboard.",
         "flippedLogic": "He sat down at the violin."
       }
     ],
@@ -20916,27 +20916,27 @@
       "The moon goes around the Earth."
     ],
     "plainMeaning": "the bright round object that you see in the night sky",
-    "everyday": "bright round thing in the sky at night",
+    "everyday": "natural satellite",
     "everydays": [
-      "bright round thing in the sky at night",
-      "bright round thing in the sky at night",
-      "bright round thing in the sky at night"
+      "natural satellite",
+      "natural satellite",
+      "natural satellite"
     ],
     "trueMeaningPair": {
-      "correct": "The bright round thing in the sky at night was bright last night.",
+      "correct": "The natural satellite was bright last night.",
       "flippedLogic": "The sun was bright last night."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The bright round thing in the sky at night was bright last night.",
+        "correct": "The natural satellite was bright last night.",
         "flippedLogic": "The sun was bright last night."
       },
       {
-        "correct": "We looked at the bright round thing in the sky at night through a telescope.",
+        "correct": "We looked at the natural satellite through a telescope.",
         "flippedLogic": "We looked at the sun through a telescope."
       },
       {
-        "correct": "The bright round thing in the sky at night goes around the Earth.",
+        "correct": "The natural satellite goes around the Earth.",
         "flippedLogic": "The sun goes around the Earth."
       }
     ],
@@ -21458,27 +21458,27 @@
       "She tightened her belt."
     ],
     "plainMeaning": "a strip of leather that you wear around your waist",
-    "everyday": "strip of leather that you wear around your waist",
+    "everyday": "strap",
     "everydays": [
-      "strip of leather that you wear around your waist",
-      "strip of leather that you wear around your waist",
-      "strip of leather that you wear around her waist"
+      "strap",
+      "strap",
+      "strap"
     ],
     "trueMeaningPair": {
-      "correct": "He wore a black strip of leather that you wear around your waist.",
+      "correct": "He wore a black strap.",
       "flippedLogic": "He wore a black scarf."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He wore a black strip of leather that you wear around your waist.",
+        "correct": "He wore a black strap.",
         "flippedLogic": "He wore a black scarf."
       },
       {
-        "correct": "My pants are loose, so I need a strip of leather that you wear around your waist.",
+        "correct": "My pants are loose, so I need a strap.",
         "flippedLogic": "My pants are loose, so I need a scarf."
       },
       {
-        "correct": "She tightened her strip of leather that you wear around her waist.",
+        "correct": "She tightened her strap.",
         "flippedLogic": "She tightened her scarf."
       }
     ],
@@ -21497,27 +21497,27 @@
       "I cut the potato in half."
     ],
     "plainMeaning": "a round vegetable that grows under the ground",
-    "everyday": "round vegetable that grows under the ground",
+    "everyday": "spud",
     "everydays": [
-      "round vegetable that grows under the ground",
-      "round vegetable that grows under the ground",
-      "round vegetable that grows under the ground"
+      "spud",
+      "spud",
+      "spud"
     ],
     "trueMeaningPair": {
-      "correct": "She peeled the round vegetable that grows under the ground.",
+      "correct": "She peeled the spud.",
       "flippedLogic": "She peeled the tomato."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She peeled the round vegetable that grows under the ground.",
+        "correct": "She peeled the spud.",
         "flippedLogic": "She peeled the tomato."
       },
       {
-        "correct": "He dropped the round vegetable that grows under the ground.",
+        "correct": "He dropped the spud.",
         "flippedLogic": "He dropped the tomato."
       },
       {
-        "correct": "I cut the round vegetable that grows under the ground in half.",
+        "correct": "I cut the spud in half.",
         "flippedLogic": "I cut the tomato in half."
       }
     ],
@@ -21662,27 +21662,27 @@
       "The top stair was broken."
     ],
     "plainMeaning": "one step in a set of steps inside a building",
-    "everyday": "step that you walk up inside a building",
+    "everyday": "step",
     "everydays": [
-      "step that you walk up inside a building",
-      "step that you walk up inside a building",
-      "step that you walk up inside a building"
+      "step",
+      "step",
+      "step"
     ],
     "trueMeaningPair": {
-      "correct": "She sat on the bottom step that you walk up inside a building.",
+      "correct": "She sat on the bottom step.",
       "flippedLogic": "She sat on the bottom ladder."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She sat on the bottom step that you walk up inside a building.",
+        "correct": "She sat on the bottom step.",
         "flippedLogic": "She sat on the bottom ladder."
       },
       {
-        "correct": "He tripped on a step that you walk up inside a building.",
+        "correct": "He tripped on a step.",
         "flippedLogic": "He tripped on a ladder."
       },
       {
-        "correct": "The top step that you walk up inside a building was broken.",
+        "correct": "The top step was broken.",
         "flippedLogic": "The top ladder was broken."
       }
     ],
@@ -21881,27 +21881,27 @@
       "He felt sick in his stomach."
     ],
     "plainMeaning": "the part inside your body where food goes after you eat",
-    "everyday": "part of your body where food goes",
+    "everyday": "belly",
     "everydays": [
-      "part inside my body where food goes",
-      "part inside your body where food goes",
-      "part inside his body where food goes"
+      "belly",
+      "belly",
+      "belly"
     ],
     "trueMeaningPair": {
-      "correct": "My part inside my body where food goes hurts.",
+      "correct": "My belly hurts.",
       "flippedLogic": "My knee hurts."
     },
     "trueMeaningPairs": [
       {
-        "correct": "My part inside my body where food goes hurts.",
+        "correct": "My belly hurts.",
         "flippedLogic": "My knee hurts."
       },
       {
-        "correct": "Don't swim on a full part inside your body where food goes.",
+        "correct": "Don't swim on a full belly.",
         "flippedLogic": "Don't swim on a full knee."
       },
       {
-        "correct": "He felt sick in his part inside his body where food goes.",
+        "correct": "He felt sick in his belly.",
         "flippedLogic": "He felt sick in his lung."
       }
     ],
@@ -22685,27 +22685,27 @@
       "There is a fence behind the house."
     ],
     "plainMeaning": "a wall of wood or wire around a garden or field",
-    "everyday": "wall of wood or wire around a yard",
+    "everyday": "railing",
     "everydays": [
-      "wall of wood or wire around a yard",
-      "wall of wood or wire around a yard",
-      "wall of wood or wire around a yard"
+      "railing",
+      "railing",
+      "railing"
     ],
     "trueMeaningPair": {
-      "correct": "The dog jumped over the wall of wood or wire around a yard.",
+      "correct": "The dog jumped over the railing.",
       "flippedLogic": "The dog jumped over the roof."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The dog jumped over the wall of wood or wire around a yard.",
+        "correct": "The dog jumped over the railing.",
         "flippedLogic": "The dog jumped over the roof."
       },
       {
-        "correct": "They painted the wall of wood or wire around a yard white.",
+        "correct": "They painted the railing white.",
         "flippedLogic": "They painted the roof white."
       },
       {
-        "correct": "There is a wall of wood or wire around a yard behind the house.",
+        "correct": "There is a railing behind the house.",
         "flippedLogic": "There is a roof behind the house."
       }
     ],
@@ -23630,27 +23630,27 @@
       "A small boat entered the harbor."
     ],
     "plainMeaning": "a safe place by the coast where ships stay",
-    "everyday": "place where ships stay near the land",
+    "everyday": "port",
     "everydays": [
-      "place where ships stay near the land",
-      "place where ships stay near the land",
-      "place where ships stay near the land"
+      "port",
+      "port",
+      "port"
     ],
     "trueMeaningPair": {
-      "correct": "The ships stayed in the place where ships stay near the land all night.",
+      "correct": "The ships stayed in the port all night.",
       "flippedLogic": "The ships stayed in the forest all night."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The ships stayed in the place where ships stay near the land all night.",
+        "correct": "The ships stayed in the port all night.",
         "flippedLogic": "The ships stayed in the forest all night."
       },
       {
-        "correct": "We walked along the place where ships stay near the land.",
+        "correct": "We walked along the port.",
         "flippedLogic": "We walked along the forest."
       },
       {
-        "correct": "A small boat entered the place where ships stay near the land.",
+        "correct": "A small boat entered the port.",
         "flippedLogic": "A small boat entered the desert."
       }
     ],
@@ -23888,27 +23888,27 @@
       "They found a rat in the cellar."
     ],
     "plainMeaning": "a small animal with a long tail, like a big mouse",
-    "everyday": "small animal with a long tail that looks like a big mouse",
+    "everyday": "rodent",
     "everydays": [
-      "small animal with a long tail that looks like a big mouse",
-      "small animal with a long tail that looks like a big mouse",
-      "small animal with a long tail that looks like a big mouse"
+      "rodent",
+      "rodent",
+      "rodent"
     ],
     "trueMeaningPair": {
-      "correct": "A small animal with a long tail that looks like a big mouse ran across the kitchen floor.",
+      "correct": "A rodent ran across the kitchen floor.",
       "flippedLogic": "A rabbit ran across the kitchen floor."
     },
     "trueMeaningPairs": [
       {
-        "correct": "A small animal with a long tail that looks like a big mouse ran across the kitchen floor.",
+        "correct": "A rodent ran across the kitchen floor.",
         "flippedLogic": "A rabbit ran across the kitchen floor."
       },
       {
-        "correct": "The cat caught a small animal with a long tail that looks like a big mouse.",
+        "correct": "The cat caught a rodent.",
         "flippedLogic": "The cat caught a rabbit."
       },
       {
-        "correct": "They found a small animal with a long tail that looks like a big mouse in the cellar.",
+        "correct": "They found a rodent in the cellar.",
         "flippedLogic": "They found a rabbit in the cellar."
       }
     ],
@@ -24219,27 +24219,27 @@
       "She spoke to a stranger on the bus."
     ],
     "plainMeaning": "a person you have never met before",
-    "everyday": "person you do not know",
+    "everyday": "unknown person",
     "everydays": [
-      "person you do not know",
-      "person you do not know",
-      "person you do not know"
+      "unknown person",
+      "unknown person",
+      "unknown person"
     ],
     "trueMeaningPair": {
-      "correct": "Never talk to a person you do not know.",
+      "correct": "Never talk to an unknown person.",
       "flippedLogic": "Never talk to a friend."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Never talk to a person you do not know.",
+        "correct": "Never talk to an unknown person.",
         "flippedLogic": "Never talk to a friend."
       },
       {
-        "correct": "A person you do not know knocked on the door.",
+        "correct": "An unknown person knocked on the door.",
         "flippedLogic": "A friend knocked on the door."
       },
       {
-        "correct": "She spoke to a person you do not know on the bus.",
+        "correct": "She spoke to an unknown person on the bus.",
         "flippedLogic": "She spoke to a friend on the bus."
       }
     ],
@@ -24423,27 +24423,27 @@
       "The sofa is covered in soft leather."
     ],
     "plainMeaning": "the skin of an animal, used to make shoes and bags",
-    "everyday": "skin of an animal used to make things",
+    "everyday": "cowhide",
     "everydays": [
-      "skin of an animal used to make things",
-      "skin of an animal used to make things",
-      "skin of an animal used to make things"
+      "cowhide",
+      "cowhide",
+      "cowhide"
     ],
     "trueMeaningPair": {
-      "correct": "These shoes are made of skin of an animal used to make things.",
+      "correct": "These shoes are made of cowhide.",
       "flippedLogic": "These shoes are made of cotton."
     },
     "trueMeaningPairs": [
       {
-        "correct": "These shoes are made of skin of an animal used to make things.",
+        "correct": "These shoes are made of cowhide.",
         "flippedLogic": "These shoes are made of cotton."
       },
       {
-        "correct": "Her bag is made of skin of an animal used to make things.",
+        "correct": "Her bag is made of cowhide.",
         "flippedLogic": "Her bag is made of cotton."
       },
       {
-        "correct": "The sofa is covered in soft skin of an animal used to make things.",
+        "correct": "The sofa is covered in soft cowhide.",
         "flippedLogic": "The sofa is covered in soft cotton."
       }
     ],
@@ -24858,27 +24858,27 @@
       "My grandmother is a gentle woman."
     ],
     "plainMeaning": "soft and kind, not rough",
-    "everyday": "soft and kind",
+    "everyday": "kind",
     "everydays": [
-      "soft and kind",
-      "soft and kind",
-      "soft and kind"
+      "kind",
+      "kind",
+      "kind"
     ],
     "trueMeaningPair": {
-      "correct": "The nurse was very soft and kind.",
+      "correct": "The nurse was very kind.",
       "flippedLogic": "The nurse was very rough."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The nurse was very soft and kind.",
+        "correct": "The nurse was very kind.",
         "flippedLogic": "The nurse was very rough."
       },
       {
-        "correct": "He is soft and kind with the baby.",
+        "correct": "He is kind with the baby.",
         "flippedLogic": "He is rough with the baby."
       },
       {
-        "correct": "My grandmother is a soft and kind woman.",
+        "correct": "My grandmother is a kind woman.",
         "flippedLogic": "My grandmother is a rough woman."
       }
     ],
@@ -25074,27 +25074,27 @@
       "Every athlete trains six days a week."
     ],
     "plainMeaning": "a person who is very good at sports",
-    "everyday": "person who is good at sports",
+    "everyday": "sportsperson",
     "everydays": [
-      "person who is good at sports",
-      "person who is good at sports",
-      "person who is good at sports"
+      "sportsperson",
+      "sportsperson",
+      "sportsperson"
     ],
     "trueMeaningPair": {
-      "correct": "The person who is good at sports ran faster than everyone.",
+      "correct": "The sportsperson ran faster than everyone.",
       "flippedLogic": "The singer ran faster than everyone."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The person who is good at sports ran faster than everyone.",
+        "correct": "The sportsperson ran faster than everyone.",
         "flippedLogic": "The singer ran faster than everyone."
       },
       {
-        "correct": "She is a famous person who is good at sports.",
+        "correct": "She is a famous sportsperson.",
         "flippedLogic": "She is a famous singer."
       },
       {
-        "correct": "Every person who is good at sports trains six days a week.",
+        "correct": "Every sportsperson trains six days a week.",
         "flippedLogic": "Every singer trains six days a week."
       }
     ],
@@ -25152,27 +25152,27 @@
       "The baby stuck out his tongue."
     ],
     "plainMeaning": "the soft part inside your mouth that helps you taste",
-    "everyday": "soft part inside your mouth",
+    "everyday": "taster",
     "everydays": [
-      "soft part inside my mouth",
-      "soft part inside my mouth",
-      "soft part inside his mouth"
+      "taster",
+      "taster",
+      "taster"
     ],
     "trueMeaningPair": {
-      "correct": "The doctor looked at my soft part inside my mouth.",
+      "correct": "The doctor looked at my taster.",
       "flippedLogic": "The doctor looked at my nose."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The doctor looked at my soft part inside my mouth.",
+        "correct": "The doctor looked at my taster.",
         "flippedLogic": "The doctor looked at my nose."
       },
       {
-        "correct": "I burned my soft part inside my mouth on the hot soup.",
+        "correct": "I burned my taster on the hot soup.",
         "flippedLogic": "I burned my nose on the hot soup."
       },
       {
-        "correct": "The baby stuck out his soft part inside his mouth.",
+        "correct": "The baby stuck out his taster.",
         "flippedLogic": "The baby stuck out his nose."
       }
     ],
@@ -25242,27 +25242,27 @@
       "Everyone thinks he is a fool."
     ],
     "plainMeaning": "a person who does silly things",
-    "everyday": "person who does silly things",
+    "everyday": "idiot",
     "everydays": [
-      "person who does silly things",
-      "person who does silly things",
-      "person who does silly things"
+      "idiot",
+      "idiot",
+      "idiot"
     ],
     "trueMeaningPair": {
-      "correct": "He felt like a person who does silly things.",
+      "correct": "He felt like an idiot.",
       "flippedLogic": "He felt like a genius."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He felt like a person who does silly things.",
+        "correct": "He felt like an idiot.",
         "flippedLogic": "He felt like a genius."
       },
       {
-        "correct": "Don't be a person who does silly things.",
+        "correct": "Don't be an idiot.",
         "flippedLogic": "Don't be a genius."
       },
       {
-        "correct": "Everyone thinks he is a person who does silly things.",
+        "correct": "Everyone thinks he is an idiot.",
         "flippedLogic": "Everyone thinks he is a hero."
       }
     ],
@@ -25533,27 +25533,27 @@
       "She hung a new curtain in the bedroom."
     ],
     "plainMeaning": "a piece of cloth that hangs over a window",
-    "everyday": "cloth that covers a window",
+    "everyday": "drape",
     "everydays": [
-      "cloth that covers a window",
-      "cloth that covers a window",
-      "cloth that covers a window"
+      "drape",
+      "drape",
+      "drape"
     ],
     "trueMeaningPair": {
-      "correct": "Please close the cloth that covers a window.",
+      "correct": "Please close the drape.",
       "flippedLogic": "Please close the carpet."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Please close the cloth that covers a window.",
+        "correct": "Please close the drape.",
         "flippedLogic": "Please close the carpet."
       },
       {
-        "correct": "The cloth that covers a window blocked the sunlight.",
+        "correct": "The drape blocked the sunlight.",
         "flippedLogic": "The pillow blocked the sunlight."
       },
       {
-        "correct": "She hung a new cloth that covers a window in the bedroom.",
+        "correct": "She hung a new drape in the bedroom.",
         "flippedLogic": "She hung a new carpet in the bedroom."
       }
     ],
@@ -25572,27 +25572,27 @@
       "The mayor gave a speech in the square."
     ],
     "plainMeaning": "the person who is elected to lead a city",
-    "everyday": "person who leads a city",
+    "everyday": "city leader",
     "everydays": [
-      "person who leads a city",
-      "person who leads a city",
-      "person who leads a city"
+      "city leader",
+      "city leader",
+      "city leader"
     ],
     "trueMeaningPair": {
-      "correct": "The person who leads a city opened the new park.",
+      "correct": "The city leader opened the new park.",
       "flippedLogic": "The teacher opened the new park."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The person who leads a city opened the new park.",
+        "correct": "The city leader opened the new park.",
         "flippedLogic": "The teacher opened the new park."
       },
       {
-        "correct": "People voted for a new person who leads a city.",
+        "correct": "People voted for a new city leader.",
         "flippedLogic": "People voted for a new judge."
       },
       {
-        "correct": "The person who leads a city gave a speech in the square.",
+        "correct": "The city leader gave a speech in the square.",
         "flippedLogic": "The judge gave a speech in the square."
       }
     ],
@@ -25725,27 +25725,27 @@
       "Cook it until it feels tender."
     ],
     "plainMeaning": "soft and easy to cut or chew",
-    "everyday": "soft and easy to cut or chew",
+    "everyday": "soft",
     "everydays": [
-      "soft and easy to chew",
-      "soft and easy to chew",
-      "soft and easy to chew"
+      "soft",
+      "soft",
+      "soft"
     ],
     "trueMeaningPair": {
-      "correct": "The meat was very soft and easy to chew.",
+      "correct": "The meat was very soft.",
       "flippedLogic": "The meat was very tough."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The meat was very soft and easy to chew.",
+        "correct": "The meat was very soft.",
         "flippedLogic": "The meat was very tough."
       },
       {
-        "correct": "The chicken is soft and easy to chew after cooking.",
+        "correct": "The chicken is soft after cooking.",
         "flippedLogic": "The chicken is tough after cooking."
       },
       {
-        "correct": "Cook it until it feels soft and easy to chew.",
+        "correct": "Cook it until it feels soft.",
         "flippedLogic": "Cook it until it feels hard."
       }
     ],
