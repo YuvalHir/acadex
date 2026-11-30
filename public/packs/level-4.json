@@ -12874,16 +12874,16 @@
       "music maker"
     ],
     "trueMeaningPair": {
-      "correct": "The player of music tuned her guitar.",
+      "correct": "The performer tuned her guitar.",
       "flippedLogic": "The painter tuned her guitar."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The player of music tuned her guitar.",
+        "correct": "The performer tuned her guitar.",
         "flippedLogic": "The painter tuned her guitar."
       },
       {
-        "correct": "He wants to be a music player.",
+        "correct": "He wants to play music for a living.",
         "flippedLogic": "He wants to be a painter."
       },
       {

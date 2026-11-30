@@ -22,6 +22,9 @@ FIX=[
 (16,"She is recently appointed.","She was appointed recently."),
 (19,"She is at fault of theft.","She is to blame for the theft."),
 (19,"Looks are less important to skill.","Looks are less important than skill."),
+(21,"The player of music tuned her guitar.","The performer tuned her guitar."),
+(21,"He wants to be a music player.","He wants to play music for a living."),
+(22,"The illness can keep him to bed.","The illness can keep him in bed."),
 (18,"Shortly later, it began to rain.","A little later, it began to rain."),
 ]
 for n,old,new in FIX:
