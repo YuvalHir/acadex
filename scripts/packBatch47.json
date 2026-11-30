@@ -7,11 +7,11 @@
    "The alarm went off in the night."
   ],
   "plainMeaning": "a loud sound that warns you of danger",
-  "everyday": "loud sound that warns you of danger",
+  "everyday": "siren",
   "everydays": [
-   "loud warning sound",
-   "loud warning sound",
-   "loud warning sound"
+   "siren",
+   "siren",
+   "siren"
   ],
   "hebrew": "אזעקה",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The loud warning sound woke everyone up.",
+    "The siren woke everyone up.",
     "The whisper woke everyone up."
    ],
    [
-    "She turned off the loud warning sound.",
+    "She turned off the siren.",
     "She turned off the whisper."
    ],
    [
-    "The loud warning sound went off in the night.",
+    "The siren went off in the night.",
     "The song went off in the night."
    ]
   ]
@@ -41,11 +41,11 @@
    "The village was hit by a flood."
   ],
   "plainMeaning": "a large amount of water that covers dry land",
-  "everyday": "large amount of water covering dry land",
+  "everyday": "deluge",
   "everydays": [
-   "large amount of water over dry land",
-   "large amount of water over dry land",
-   "large amount of water over dry land"
+   "deluge",
+   "deluge",
+   "deluge"
   ],
   "hebrew": "שיטפון",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "The large amount of water over dry land destroyed many houses.",
+    "The deluge destroyed many houses.",
     "The drought destroyed many houses."
    ],
    [
-    "Heavy rain caused a large amount of water over dry land.",
+    "Heavy rain caused a deluge.",
     "Heavy rain caused a drought."
    ],
    [
-    "The village was hit by a large amount of water over dry land.",
+    "The village was hit by a deluge.",
     "The village was hit by a drought."
    ]
   ]
@@ -75,11 +75,11 @@
    "We drove through the desert all day."
   ],
   "plainMeaning": "a very dry area with sand and few plants",
-  "everyday": "very dry area with sand and few plants",
+  "everyday": "dry wasteland",
   "everydays": [
-   "very dry area with sand",
-   "very dry area with sand",
-   "very dry area with sand"
+   "dry wasteland",
+   "dry wasteland",
+   "dry wasteland"
   ],
   "hebrew": "מדבר",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "Camels can cross the very dry area with sand.",
+    "Camels can cross the dry wasteland.",
     "Camels can cross the jungle."
    ],
    [
-    "It hardly rains in the very dry area with sand.",
+    "It hardly rains in the dry wasteland.",
     "It hardly rains in the jungle."
    ],
    [
-    "We drove through the very dry area with sand all day.",
+    "We drove through the dry wasteland all day.",
     "We drove through the jungle all day."
    ]
   ]
@@ -109,11 +109,11 @@
    "The laboratory was full of test tubes."
   ],
   "plainMeaning": "a room where scientists do tests and experiments",
-  "everyday": "room where scientists do experiments",
+  "everyday": "research room",
   "everydays": [
-   "room where scientists do experiments",
-   "room where scientists do experiments",
-   "room where scientists do experiments"
+   "research room",
+   "research room",
+   "research room"
   ],
   "hebrew": "מעבדה",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The scientist works in a room where scientists do experiments.",
+    "The scientist works in a research room.",
     "The scientist works in a library."
    ],
    [
-    "Students visited the room where scientists do experiments.",
+    "Students visited the research room.",
     "Students visited the library."
    ],
    [
-    "The room where scientists do experiments was full of test tubes.",
+    "The research room was full of test tubes.",
     "The library was full of test tubes."
    ]
   ]
@@ -143,11 +143,11 @@
    "He became a champion at fifteen."
   ],
   "plainMeaning": "a person who has won a big contest",
-  "everyday": "person who wins a contest",
+  "everyday": "winner",
   "everydays": [
-   "person who has won a big contest",
-   "person who has won a big contest",
-   "person who wins big contests"
+   "winner",
+   "winner",
+   "winner"
   ],
   "hebrew": "אלוף",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "She is a person who has won a big contest.",
+    "She is a winner.",
     "She is a loser."
    ],
    [
-    "The person who has won a big contest held up the cup.",
+    "The winner held up the cup.",
     "The loser held up the cup."
    ],
    [
-    "He became a person who wins big contests at fifteen.",
+    "He became a winner at fifteen.",
     "He became a loser at fifteen."
    ]
   ]
@@ -177,11 +177,11 @@
    "The children left the mess on the floor."
   ],
   "plainMeaning": "a place that is untidy or dirty",
-  "everyday": "untidy or dirty place",
+  "everyday": "disorder",
   "everydays": [
-   "untidy place",
-   "untidy place",
-   "untidy place"
+   "disorder",
+   "disorder",
+   "disorder"
   ],
   "hebrew": "בלגן",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "Your room is a total untidy place.",
+    "Your room is a total disorder.",
     "Your room is a total order."
    ],
    [
-    "The kitchen was a complete untidy place.",
+    "The kitchen was a complete disorder.",
     "The kitchen was a complete order."
    ],
    [
-    "The children left the untidy place on the floor.",
+    "The children left the disorder on the floor.",
     "The children left the order on the floor."
    ]
   ]
@@ -211,11 +211,11 @@
    "The jury needed two days to decide."
   ],
   "plainMeaning": "a group of people who decide if someone is guilty in a court",
-  "everyday": "group of people who decide in a court case",
+  "everyday": "panel",
   "everydays": [
-   "group who decide in a court case",
-   "group who decide in a court case",
-   "group who decide in a court case"
+   "panel",
+   "panel",
+   "panel"
   ],
   "hebrew": "חבר מושבעים",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "The group who decide in a court case found him guilty.",
+    "The panel found him guilty.",
     "The audience found him guilty."
    ],
    [
-    "The group who decide in a court case listened to the witness.",
+    "The panel listened to the witness.",
     "The audience listened to the witness."
    ],
    [
-    "The group who decide in a court case needed two days to decide.",
+    "The panel needed two days to decide.",
     "The audience needed two days to decide."
    ]
   ]
@@ -245,11 +245,11 @@
    "Children are full of joy."
   ],
   "plainMeaning": "a feeling of great happiness",
-  "everyday": "great happiness",
+  "everyday": "delight",
   "everydays": [
-   "great happiness",
-   "great happiness",
-   "great happiness"
+   "delight",
+   "delight",
+   "delight"
   ],
   "hebrew": "שמחה",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "She jumped for great happiness.",
+    "She jumped for delight.",
     "She jumped for sadness."
    ],
    [
-    "The news filled us with great happiness.",
+    "The news filled us with delight.",
     "The news filled us with sadness."
    ],
    [
-    "Children are full of great happiness.",
+    "Children are full of delight.",
     "Children are full of fear."
    ]
   ]
@@ -279,11 +279,11 @@
    "They could not hide their anger."
   ],
   "plainMeaning": "the strong feeling you have when you are very upset at someone",
-  "everyday": "strong feeling when you are very upset",
+  "everyday": "fury",
   "everydays": [
-   "strong upset feeling",
-   "strong upset feeling",
-   "strong upset feeling"
+   "fury",
+   "fury",
+   "fury"
   ],
   "hebrew": "כעס",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "He shouted in strong upset feeling.",
+    "He shouted in fury.",
     "He shouted in delight."
    ],
    [
-    "Her face was red with strong upset feeling.",
+    "Her face was red with fury.",
     "Her face was red with delight."
    ],
    [
-    "They could not hide their strong upset feeling.",
+    "They could not hide their fury.",
     "They could not hide their delight."
    ]
   ]
@@ -313,11 +313,11 @@
    "The new job helped them escape poverty."
   ],
   "plainMeaning": "the state of having very little money",
-  "everyday": "state of being very poor",
+  "everyday": "hardship",
   "everydays": [
-   "the state of being very poor",
-   "the state of being very poor",
-   "the state of being very poor"
+   "hardship",
+   "hardship",
+   "hardship"
   ],
   "hebrew": "עוני",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "Many families live in the state of being very poor.",
+    "Many families live in hardship.",
     "Many families live in wealth."
    ],
    [
-    "He grew up in the state of being very poor.",
+    "He grew up in hardship.",
     "He grew up in wealth."
    ],
    [
-    "The new job helped them escape the state of being very poor.",
+    "The new job helped them escape hardship.",
     "The new job helped them escape wealth."
    ]
   ]
@@ -347,11 +347,11 @@
    "He used humor to calm everyone down."
   ],
   "plainMeaning": "the quality of being funny",
-  "everyday": "quality of being funny",
+  "everyday": "comedy",
   "everydays": [
-   "fun",
-   "jokes",
-   "jokes"
+   "comedy",
+   "comedy",
+   "comedy"
   ],
   "hebrew": "הומור",
   "decoys": [
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "She has a great sense of fun.",
+    "She has a great sense of comedy.",
     "She has a great sense of anger."
    ],
    [
-    "The movie is full of jokes.",
+    "The movie is full of comedy.",
     "The movie is full of anger."
    ],
    [
-    "He used jokes to calm everyone down.",
+    "He used comedy to calm everyone down.",
     "He used anger to calm everyone down."
    ]
   ]

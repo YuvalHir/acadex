@@ -7,11 +7,11 @@
    "He wants to live forever."
   ],
   "plainMeaning": "for all time, without ever ending",
-  "everyday": "for all time",
+  "everyday": "always",
   "everydays": [
-   "for all time",
-   "for all time",
-   "for all time"
+   "always",
+   "eternally",
+   "eternally"
   ],
   "hebrew": "לנצח",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "I will love you for all time.",
+    "I will love you always.",
     "I will love you briefly."
    ],
    [
-    "The ice will not last for all time.",
+    "The ice will not last eternally.",
     "The ice will not last briefly."
    ],
    [
-    "He wants to live for all time.",
+    "He wants to live eternally.",
     "He wants to live briefly."
    ]
   ]
@@ -41,11 +41,11 @@
    "She was greatly surprised."
   ],
   "plainMeaning": "very much; to a large degree",
-  "everyday": "very much",
+  "everyday": "hugely",
   "everydays": [
-   "very much",
-   "very much",
-   "very much"
+   "hugely",
+   "hugely",
+   "hugely"
   ],
   "hebrew": "מאוד",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "We very much enjoyed the trip.",
+    "We hugely enjoyed the trip.",
     "We slightly enjoyed the trip."
    ],
    [
-    "Prices have very much increased.",
+    "Prices have hugely increased.",
     "Prices have slightly increased."
    ],
    [
-    "She was very much surprised.",
+    "She was hugely surprised.",
     "She was slightly surprised."
    ]
   ]
@@ -75,11 +75,11 @@
    "The soup tasted surprisingly good."
   ],
   "plainMeaning": "in a way that you did not expect",
-  "everyday": "unexpectedly",
+  "everyday": "oddly",
   "everydays": [
-   "unexpectedly",
-   "unexpectedly",
-   "unexpectedly"
+   "oddly",
+   "oddly",
+   "oddly"
   ],
   "hebrew": "באופן מפתיע",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "The test was unexpectedly easy.",
+    "The test was oddly easy.",
     "The test was predictably easy."
    ],
    [
-    "She was unexpectedly calm.",
+    "She was oddly calm.",
     "She was predictably calm."
    ],
    [
-    "The soup tasted unexpectedly good.",
+    "The soup tasted oddly good.",
     "The soup tasted predictably good."
    ]
   ]
@@ -177,11 +177,11 @@
    "Sales fell dramatically."
   ],
   "plainMeaning": "in a sudden and very large way",
-  "everyday": "very quickly and by a large amount",
+  "everyday": "sharply",
   "everydays": [
-   "very quickly and by a large amount",
-   "very quickly and by a large amount",
-   "very quickly and by a large amount"
+   "sharply",
+   "sharply",
+   "sharply"
   ],
   "hebrew": "באופן דרמטי",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "Prices rose very quickly and by a large amount.",
+    "Prices rose sharply.",
     "Prices rose slightly."
    ],
    [
-    "The weather changed very quickly and by a large amount.",
+    "The weather changed sharply.",
     "The weather changed slightly."
    ],
    [
-    "Sales fell very quickly and by a large amount.",
+    "Sales fell sharply.",
     "Sales fell slowly."
    ]
   ]
@@ -211,11 +211,11 @@
    "The shop is presumably closed."
   ],
   "plainMeaning": "as you would expect, without being sure",
-  "everyday": "most likely",
+  "everyday": "probably",
   "everydays": [
-   "most likely",
-   "most likely",
-   "most likely"
+   "probably",
+   "probably",
+   "probably"
   ],
   "hebrew": "ככל הנראה",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "He is most likely at home.",
+    "He is probably at home.",
     "He is never at home."
    ],
    [
-    "She is most likely tired after the trip.",
+    "She is probably tired after the trip.",
     "She is never tired after the trip."
    ],
    [
-    "The shop is most likely closed.",
+    "The shop is probably closed.",
     "The shop is never closed."
    ]
   ]
@@ -245,11 +245,11 @@
    "Her paintings hang in a gallery."
   ],
   "plainMeaning": "a room or building where art is shown",
-  "everyday": "room where art is shown",
+  "everyday": "art museum",
   "everydays": [
-   "room where art is shown",
-   "room where art is shown",
-   "room where art is shown"
+   "art museum",
+   "art museum",
+   "art museum"
   ],
   "hebrew": "גלריה",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "We visited a room where art is shown in Paris.",
+    "We visited an art museum in Paris.",
     "We visited a kitchen in Paris."
    ],
    [
-    "The room where art is shown is open on Sundays.",
+    "The art museum is open on Sundays.",
     "The kitchen is open on Sundays."
    ],
    [
-    "Her paintings hang in a room where art is shown.",
+    "Her paintings hang in an art museum.",
     "Her paintings hang in a garage."
    ]
   ]
@@ -279,11 +279,11 @@
    "The lecture lasted two hours."
   ],
   "plainMeaning": "a long talk that a teacher gives to a class",
-  "everyday": "long talk given to a class",
+  "everyday": "speech",
   "everydays": [
-   "long talk",
-   "long talk",
-   "long talk"
+   "speech",
+   "speech",
+   "speech"
   ],
   "hebrew": "הרצאה",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "The professor gave a long talk on space.",
+    "The professor gave a speech on space.",
     "The professor gave an exam on space."
    ],
    [
-    "I fell asleep during the long talk.",
+    "I fell asleep during the speech.",
     "I fell asleep during the party."
    ],
    [
-    "The long talk lasted two hours.",
+    "The speech lasted two hours.",
     "The party lasted two hours."
    ]
   ]
@@ -347,11 +347,11 @@
    "She played well in the tournament."
   ],
   "plainMeaning": "a contest in which many players or teams play to find a winner",
-  "everyday": "contest with many games to find a winner",
+  "everyday": "competition",
   "everydays": [
-   "contest with many games",
-   "contest with many games",
-   "contest with many games"
+   "competition",
+   "competition",
+   "competition"
   ],
   "hebrew": "טורניר",
   "decoys": [
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "Our team won the contest with many games.",
+    "Our team won the competition.",
     "Our team won the lesson."
    ],
    [
-    "The chess contest with many games starts tomorrow.",
+    "The chess competition starts tomorrow.",
     "The chess lesson starts tomorrow."
    ],
    [
-    "She played well in the contest with many games.",
+    "She played well in the competition.",
     "She played well in the journey."
    ]
   ]
@@ -381,11 +381,11 @@
    "The dog slept in the shade."
   ],
   "plainMeaning": "a cool area where the sun does not reach",
-  "everyday": "cool area out of the sun",
+  "everyday": "cool spot",
   "everydays": [
-   "cool area out of the sun",
-   "cool area out of the sun",
-   "cool area out of the sun"
+   "cool spot",
+   "cool spot",
+   "cool spot"
   ],
   "hebrew": "צל",
   "decoys": [
@@ -394,15 +394,15 @@
   ],
   "pairs": [
    [
-    "We sat in the cool area out of the sun under a tree.",
+    "We sat in the cool spot under a tree.",
     "We sat in the sunshine under a tree."
    ],
    [
-    "It is hot, so let's find some cool area out of the sun.",
+    "It is hot, so let's find some cool spot.",
     "It is hot, so let's find some sunshine."
    ],
    [
-    "The dog slept in the cool area out of the sun.",
+    "The dog slept in the cool spot.",
     "The dog slept in the sunshine."
    ]
   ]

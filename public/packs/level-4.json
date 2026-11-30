@@ -5237,27 +5237,27 @@
       "They could not hide their anger."
     ],
     "plainMeaning": "the strong feeling you have when you are very upset at someone",
-    "everyday": "strong feeling when you are very upset",
+    "everyday": "fury",
     "everydays": [
-      "strong upset feeling",
-      "strong upset feeling",
-      "strong upset feeling"
+      "fury",
+      "fury",
+      "fury"
     ],
     "trueMeaningPair": {
-      "correct": "He shouted in strong upset feeling.",
+      "correct": "He shouted in fury.",
       "flippedLogic": "He shouted in delight."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He shouted in strong upset feeling.",
+        "correct": "He shouted in fury.",
         "flippedLogic": "He shouted in delight."
       },
       {
-        "correct": "Her face was red with strong upset feeling.",
+        "correct": "Her face was red with fury.",
         "flippedLogic": "Her face was red with delight."
       },
       {
-        "correct": "They could not hide their strong upset feeling.",
+        "correct": "They could not hide their fury.",
         "flippedLogic": "They could not hide their delight."
       }
     ],
@@ -5790,27 +5790,27 @@
       "She felt a sharp pain in her muscle."
     ],
     "plainMeaning": "a part of the body that tightens to make you move",
-    "everyday": "body part that makes you move and gives you strength",
+    "everyday": "sinew",
     "everydays": [
-      "body part that makes you move",
-      "body part that makes you move",
-      "body part that makes you move"
+      "sinew",
+      "sinew",
+      "sinew"
     ],
     "trueMeaningPair": {
-      "correct": "He pulled a body part that makes you move in his leg.",
+      "correct": "He pulled a sinew in his leg.",
       "flippedLogic": "He pulled a bone in his leg."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He pulled a body part that makes you move in his leg.",
+        "correct": "He pulled a sinew in his leg.",
         "flippedLogic": "He pulled a bone in his leg."
       },
       {
-        "correct": "Lifting weights makes the body part that makes you move strong.",
+        "correct": "Lifting weights makes the sinew strong.",
         "flippedLogic": "Lifting weights makes the bone strong."
       },
       {
-        "correct": "She felt a sharp pain in her body part that makes you move.",
+        "correct": "She felt a sharp pain in her sinew.",
         "flippedLogic": "She felt a sharp pain in her bone."
       }
     ],
@@ -6533,27 +6533,27 @@
       "The wound was bleeding."
     ],
     "plainMeaning": "an injury where the skin is cut or broken",
-    "everyday": "place where the skin is cut or hurt",
+    "everyday": "injury",
     "everydays": [
-      "place where the skin is cut",
-      "place where the skin is cut",
-      "place where the skin is cut"
+      "injury",
+      "injury",
+      "injury"
     ],
     "trueMeaningPair": {
-      "correct": "The nurse cleaned the place where the skin is cut.",
+      "correct": "The nurse cleaned the injury.",
       "flippedLogic": "The nurse cleaned the bruise."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The nurse cleaned the place where the skin is cut.",
+        "correct": "The nurse cleaned the injury.",
         "flippedLogic": "The nurse cleaned the bruise."
       },
       {
-        "correct": "He had a deep place where the skin is cut on his arm.",
+        "correct": "He had a deep injury on his arm.",
         "flippedLogic": "He had a deep bruise on his arm."
       },
       {
-        "correct": "The place where the skin is cut was bleeding.",
+        "correct": "The injury was bleeding.",
         "flippedLogic": "The bruise was bleeding."
       }
     ],
@@ -6845,27 +6845,27 @@
       "A narrow trail led to the lake."
     ],
     "plainMeaning": "a path through the countryside or forest",
-    "everyday": "path through the countryside",
+    "everyday": "footpath",
     "everydays": [
-      "path through the countryside",
-      "path through the countryside",
-      "path through the countryside"
+      "footpath",
+      "footpath",
+      "footpath"
     ],
     "trueMeaningPair": {
-      "correct": "We followed the path through the countryside up the mountain.",
+      "correct": "We followed the footpath up the mountain.",
       "flippedLogic": "We followed the highway up the mountain."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We followed the path through the countryside up the mountain.",
+        "correct": "We followed the footpath up the mountain.",
         "flippedLogic": "We followed the highway up the mountain."
       },
       {
-        "correct": "The path through the countryside was muddy after the rain.",
+        "correct": "The footpath was muddy after the rain.",
         "flippedLogic": "The highway was muddy after the rain."
       },
       {
-        "correct": "A narrow path through the countryside led to the lake.",
+        "correct": "A narrow footpath led to the lake.",
         "flippedLogic": "A narrow highway led to the lake."
       }
     ],
@@ -8209,27 +8209,27 @@
       "She drew a long curve on the paper."
     ],
     "plainMeaning": "a smooth bend in a line or road",
-    "everyday": "smooth bend in a line or road",
+    "everyday": "bend",
     "everydays": [
-      "smooth bend in the road",
-      "smooth bend",
-      "smooth bend"
+      "bend",
+      "bend",
+      "bend"
     ],
     "trueMeaningPair": {
-      "correct": "The car slowed down at the smooth bend in the road.",
+      "correct": "The car slowed down at the bend.",
       "flippedLogic": "The car slowed down at the corner."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The car slowed down at the smooth bend in the road.",
+        "correct": "The car slowed down at the bend.",
         "flippedLogic": "The car slowed down at the corner."
       },
       {
-        "correct": "There is a smooth bend ahead.",
+        "correct": "There is a bend ahead.",
         "flippedLogic": "There is a corner ahead."
       },
       {
-        "correct": "She drew a long smooth bend on the paper.",
+        "correct": "She drew a long bend on the paper.",
         "flippedLogic": "She drew a long corner on the paper."
       }
     ],
@@ -8869,27 +8869,27 @@
       "Her cheeks are pink from the cold."
     ],
     "plainMeaning": "a light red color",
-    "everyday": "light red color",
+    "everyday": "rosy",
     "everydays": [
-      "light red",
-      "light red",
-      "light red"
+      "rosy",
+      "rosy",
+      "rosy"
     ],
     "trueMeaningPair": {
-      "correct": "She wore a light red dress.",
+      "correct": "She wore a rosy dress.",
       "flippedLogic": "She wore a black dress."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She wore a light red dress.",
+        "correct": "She wore a rosy dress.",
         "flippedLogic": "She wore a black dress."
       },
       {
-        "correct": "The sky turned light red at sunset.",
+        "correct": "The sky turned rosy at sunset.",
         "flippedLogic": "The sky turned black at sunset."
       },
       {
-        "correct": "Her cheeks are light red from the cold.",
+        "correct": "Her cheeks are rosy from the cold.",
         "flippedLogic": "Her cheeks are green from the cold."
       }
     ],
@@ -10044,27 +10044,27 @@
       "The alarm went off in the night."
     ],
     "plainMeaning": "a loud sound that warns you of danger",
-    "everyday": "loud sound that warns you of danger",
+    "everyday": "siren",
     "everydays": [
-      "loud warning sound",
-      "loud warning sound",
-      "loud warning sound"
+      "siren",
+      "siren",
+      "siren"
     ],
     "trueMeaningPair": {
-      "correct": "The loud warning sound woke everyone up.",
+      "correct": "The siren woke everyone up.",
       "flippedLogic": "The whisper woke everyone up."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The loud warning sound woke everyone up.",
+        "correct": "The siren woke everyone up.",
         "flippedLogic": "The whisper woke everyone up."
       },
       {
-        "correct": "She turned off the loud warning sound.",
+        "correct": "She turned off the siren.",
         "flippedLogic": "She turned off the whisper."
       },
       {
-        "correct": "The loud warning sound went off in the night.",
+        "correct": "The siren went off in the night.",
         "flippedLogic": "The song went off in the night."
       }
     ],
@@ -10156,27 +10156,27 @@
       "The village was hit by a flood."
     ],
     "plainMeaning": "a large amount of water that covers dry land",
-    "everyday": "large amount of water covering dry land",
+    "everyday": "deluge",
     "everydays": [
-      "large amount of water over dry land",
-      "large amount of water over dry land",
-      "large amount of water over dry land"
+      "deluge",
+      "deluge",
+      "deluge"
     ],
     "trueMeaningPair": {
-      "correct": "The large amount of water over dry land destroyed many houses.",
+      "correct": "The deluge destroyed many houses.",
       "flippedLogic": "The drought destroyed many houses."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The large amount of water over dry land destroyed many houses.",
+        "correct": "The deluge destroyed many houses.",
         "flippedLogic": "The drought destroyed many houses."
       },
       {
-        "correct": "Heavy rain caused a large amount of water over dry land.",
+        "correct": "Heavy rain caused a deluge.",
         "flippedLogic": "Heavy rain caused a drought."
       },
       {
-        "correct": "The village was hit by a large amount of water over dry land.",
+        "correct": "The village was hit by a deluge.",
         "flippedLogic": "The village was hit by a drought."
       }
     ],
@@ -10195,27 +10195,27 @@
       "The new job helped them escape poverty."
     ],
     "plainMeaning": "the state of having very little money",
-    "everyday": "state of being very poor",
+    "everyday": "hardship",
     "everydays": [
-      "the state of being very poor",
-      "the state of being very poor",
-      "the state of being very poor"
+      "hardship",
+      "hardship",
+      "hardship"
     ],
     "trueMeaningPair": {
-      "correct": "Many families live in the state of being very poor.",
+      "correct": "Many families live in hardship.",
       "flippedLogic": "Many families live in wealth."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Many families live in the state of being very poor.",
+        "correct": "Many families live in hardship.",
         "flippedLogic": "Many families live in wealth."
       },
       {
-        "correct": "He grew up in the state of being very poor.",
+        "correct": "He grew up in hardship.",
         "flippedLogic": "He grew up in wealth."
       },
       {
-        "correct": "The new job helped them escape the state of being very poor.",
+        "correct": "The new job helped them escape hardship.",
         "flippedLogic": "The new job helped them escape wealth."
       }
     ],
@@ -10648,27 +10648,27 @@
       "We drove through the desert all day."
     ],
     "plainMeaning": "a very dry area with sand and few plants",
-    "everyday": "very dry area with sand and few plants",
+    "everyday": "dry wasteland",
     "everydays": [
-      "very dry area with sand",
-      "very dry area with sand",
-      "very dry area with sand"
+      "dry wasteland",
+      "dry wasteland",
+      "dry wasteland"
     ],
     "trueMeaningPair": {
-      "correct": "Camels can cross the very dry area with sand.",
+      "correct": "Camels can cross the dry wasteland.",
       "flippedLogic": "Camels can cross the jungle."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Camels can cross the very dry area with sand.",
+        "correct": "Camels can cross the dry wasteland.",
         "flippedLogic": "Camels can cross the jungle."
       },
       {
-        "correct": "It hardly rains in the very dry area with sand.",
+        "correct": "It hardly rains in the dry wasteland.",
         "flippedLogic": "It hardly rains in the jungle."
       },
       {
-        "correct": "We drove through the very dry area with sand all day.",
+        "correct": "We drove through the dry wasteland all day.",
         "flippedLogic": "We drove through the jungle all day."
       }
     ],
@@ -13905,27 +13905,27 @@
       "The lecture lasted two hours."
     ],
     "plainMeaning": "a long talk that a teacher gives to a class",
-    "everyday": "long talk given to a class",
+    "everyday": "speech",
     "everydays": [
-      "long talk",
-      "long talk",
-      "long talk"
+      "speech",
+      "speech",
+      "speech"
     ],
     "trueMeaningPair": {
-      "correct": "The professor gave a long talk on space.",
+      "correct": "The professor gave a speech on space.",
       "flippedLogic": "The professor gave an exam on space."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The professor gave a long talk on space.",
+        "correct": "The professor gave a speech on space.",
         "flippedLogic": "The professor gave an exam on space."
       },
       {
-        "correct": "I fell asleep during the long talk.",
+        "correct": "I fell asleep during the speech.",
         "flippedLogic": "I fell asleep during the party."
       },
       {
-        "correct": "The long talk lasted two hours.",
+        "correct": "The speech lasted two hours.",
         "flippedLogic": "The party lasted two hours."
       }
     ],
@@ -14061,27 +14061,27 @@
       "The children left the mess on the floor."
     ],
     "plainMeaning": "a place that is untidy or dirty",
-    "everyday": "untidy or dirty place",
+    "everyday": "disorder",
     "everydays": [
-      "untidy place",
-      "untidy place",
-      "untidy place"
+      "disorder",
+      "disorder",
+      "disorder"
     ],
     "trueMeaningPair": {
-      "correct": "Your room is a total untidy place.",
+      "correct": "Your room is a total disorder.",
       "flippedLogic": "Your room is a total order."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Your room is a total untidy place.",
+        "correct": "Your room is a total disorder.",
         "flippedLogic": "Your room is a total order."
       },
       {
-        "correct": "The kitchen was a complete untidy place.",
+        "correct": "The kitchen was a complete disorder.",
         "flippedLogic": "The kitchen was a complete order."
       },
       {
-        "correct": "The children left the untidy place on the floor.",
+        "correct": "The children left the disorder on the floor.",
         "flippedLogic": "The children left the order on the floor."
       }
     ],
@@ -15320,27 +15320,27 @@
       "She was greatly surprised."
     ],
     "plainMeaning": "very much; to a large degree",
-    "everyday": "very much",
+    "everyday": "hugely",
     "everydays": [
-      "very much",
-      "very much",
-      "very much"
+      "hugely",
+      "hugely",
+      "hugely"
     ],
     "trueMeaningPair": {
-      "correct": "We very much enjoyed the trip.",
+      "correct": "We hugely enjoyed the trip.",
       "flippedLogic": "We slightly enjoyed the trip."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We very much enjoyed the trip.",
+        "correct": "We hugely enjoyed the trip.",
         "flippedLogic": "We slightly enjoyed the trip."
       },
       {
-        "correct": "Prices have very much increased.",
+        "correct": "Prices have hugely increased.",
         "flippedLogic": "Prices have slightly increased."
       },
       {
-        "correct": "She was very much surprised.",
+        "correct": "She was hugely surprised.",
         "flippedLogic": "She was slightly surprised."
       }
     ],
@@ -16143,27 +16143,27 @@
       "The laboratory was full of test tubes."
     ],
     "plainMeaning": "a room where scientists do tests and experiments",
-    "everyday": "room where scientists do experiments",
+    "everyday": "research room",
     "everydays": [
-      "room where scientists do experiments",
-      "room where scientists do experiments",
-      "room where scientists do experiments"
+      "research room",
+      "research room",
+      "research room"
     ],
     "trueMeaningPair": {
-      "correct": "The scientist works in a room where scientists do experiments.",
+      "correct": "The scientist works in a research room.",
       "flippedLogic": "The scientist works in a library."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The scientist works in a room where scientists do experiments.",
+        "correct": "The scientist works in a research room.",
         "flippedLogic": "The scientist works in a library."
       },
       {
-        "correct": "Students visited the room where scientists do experiments.",
+        "correct": "Students visited the research room.",
         "flippedLogic": "Students visited the library."
       },
       {
-        "correct": "The room where scientists do experiments was full of test tubes.",
+        "correct": "The research room was full of test tubes.",
         "flippedLogic": "The library was full of test tubes."
       }
     ],
@@ -16299,27 +16299,27 @@
       "He became a champion at fifteen."
     ],
     "plainMeaning": "a person who has won a big contest",
-    "everyday": "person who wins a contest",
+    "everyday": "winner",
     "everydays": [
-      "person who has won a big contest",
-      "person who has won a big contest",
-      "person who wins big contests"
+      "winner",
+      "winner",
+      "winner"
     ],
     "trueMeaningPair": {
-      "correct": "She is a person who has won a big contest.",
+      "correct": "She is a winner.",
       "flippedLogic": "She is a loser."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She is a person who has won a big contest.",
+        "correct": "She is a winner.",
         "flippedLogic": "She is a loser."
       },
       {
-        "correct": "The person who has won a big contest held up the cup.",
+        "correct": "The winner held up the cup.",
         "flippedLogic": "The loser held up the cup."
       },
       {
-        "correct": "He became a person who wins big contests at fifteen.",
+        "correct": "He became a winner at fifteen.",
         "flippedLogic": "He became a loser at fifteen."
       }
     ],
@@ -16851,27 +16851,27 @@
       "Her paintings hang in a gallery."
     ],
     "plainMeaning": "a room or building where art is shown",
-    "everyday": "room where art is shown",
+    "everyday": "art museum",
     "everydays": [
-      "room where art is shown",
-      "room where art is shown",
-      "room where art is shown"
+      "art museum",
+      "art museum",
+      "art museum"
     ],
     "trueMeaningPair": {
-      "correct": "We visited a room where art is shown in Paris.",
+      "correct": "We visited an art museum in Paris.",
       "flippedLogic": "We visited a kitchen in Paris."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We visited a room where art is shown in Paris.",
+        "correct": "We visited an art museum in Paris.",
         "flippedLogic": "We visited a kitchen in Paris."
       },
       {
-        "correct": "The room where art is shown is open on Sundays.",
+        "correct": "The art museum is open on Sundays.",
         "flippedLogic": "The kitchen is open on Sundays."
       },
       {
-        "correct": "Her paintings hang in a room where art is shown.",
+        "correct": "Her paintings hang in an art museum.",
         "flippedLogic": "Her paintings hang in a garage."
       }
     ],
@@ -16968,27 +16968,27 @@
       "She held the baby against her chest."
     ],
     "plainMeaning": "the front part of the body between the neck and the stomach",
-    "everyday": "upper front part of the body",
+    "everyday": "ribcage",
     "everydays": [
-      "upper front part of the body",
-      "upper front part of the body",
-      "upper front part of the body"
+      "ribcage",
+      "ribcage",
+      "ribcage"
     ],
     "trueMeaningPair": {
-      "correct": "He felt a pain in his upper front part of the body.",
+      "correct": "He felt a pain in his ribcage.",
       "flippedLogic": "He felt a pain in his leg."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He felt a pain in his upper front part of the body.",
+        "correct": "He felt a pain in his ribcage.",
         "flippedLogic": "He felt a pain in his leg."
       },
       {
-        "correct": "The doctor listened to my upper front part of the body.",
+        "correct": "The doctor listened to my ribcage.",
         "flippedLogic": "The doctor listened to my leg."
       },
       {
-        "correct": "She held the baby against her upper front part of the body.",
+        "correct": "She held the baby against her ribcage.",
         "flippedLogic": "She held the baby against her leg."
       }
     ],
@@ -18160,27 +18160,27 @@
       "He wants to live forever."
     ],
     "plainMeaning": "for all time, without ever ending",
-    "everyday": "for all time",
+    "everyday": "always",
     "everydays": [
-      "for all time",
-      "for all time",
-      "for all time"
+      "always",
+      "eternally",
+      "eternally"
     ],
     "trueMeaningPair": {
-      "correct": "I will love you for all time.",
+      "correct": "I will love you always.",
       "flippedLogic": "I will love you briefly."
     },
     "trueMeaningPairs": [
       {
-        "correct": "I will love you for all time.",
+        "correct": "I will love you always.",
         "flippedLogic": "I will love you briefly."
       },
       {
-        "correct": "The ice will not last for all time.",
+        "correct": "The ice will not last eternally.",
         "flippedLogic": "The ice will not last briefly."
       },
       {
-        "correct": "He wants to live for all time.",
+        "correct": "He wants to live eternally.",
         "flippedLogic": "He wants to live briefly."
       }
     ],
@@ -18277,27 +18277,27 @@
       "Children are full of joy."
     ],
     "plainMeaning": "a feeling of great happiness",
-    "everyday": "great happiness",
+    "everyday": "delight",
     "everydays": [
-      "great happiness",
-      "great happiness",
-      "great happiness"
+      "delight",
+      "delight",
+      "delight"
     ],
     "trueMeaningPair": {
-      "correct": "She jumped for great happiness.",
+      "correct": "She jumped for delight.",
       "flippedLogic": "She jumped for sadness."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She jumped for great happiness.",
+        "correct": "She jumped for delight.",
         "flippedLogic": "She jumped for sadness."
       },
       {
-        "correct": "The news filled us with great happiness.",
+        "correct": "The news filled us with delight.",
         "flippedLogic": "The news filled us with sadness."
       },
       {
-        "correct": "Children are full of great happiness.",
+        "correct": "Children are full of delight.",
         "flippedLogic": "Children are full of fear."
       }
     ],
@@ -18752,27 +18752,27 @@
       "Sales fell dramatically."
     ],
     "plainMeaning": "in a sudden and very large way",
-    "everyday": "very quickly and by a large amount",
+    "everyday": "sharply",
     "everydays": [
-      "very quickly and by a large amount",
-      "very quickly and by a large amount",
-      "very quickly and by a large amount"
+      "sharply",
+      "sharply",
+      "sharply"
     ],
     "trueMeaningPair": {
-      "correct": "Prices rose very quickly and by a large amount.",
+      "correct": "Prices rose sharply.",
       "flippedLogic": "Prices rose slightly."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Prices rose very quickly and by a large amount.",
+        "correct": "Prices rose sharply.",
         "flippedLogic": "Prices rose slightly."
       },
       {
-        "correct": "The weather changed very quickly and by a large amount.",
+        "correct": "The weather changed sharply.",
         "flippedLogic": "The weather changed slightly."
       },
       {
-        "correct": "Sales fell very quickly and by a large amount.",
+        "correct": "Sales fell sharply.",
         "flippedLogic": "Sales fell slowly."
       }
     ],
@@ -20145,27 +20145,27 @@
       "He used humor to calm everyone down."
     ],
     "plainMeaning": "the quality of being funny",
-    "everyday": "quality of being funny",
+    "everyday": "comedy",
     "everydays": [
-      "fun",
-      "jokes",
-      "jokes"
+      "comedy",
+      "comedy",
+      "comedy"
     ],
     "trueMeaningPair": {
-      "correct": "She has a great sense of fun.",
+      "correct": "She has a great sense of comedy.",
       "flippedLogic": "She has a great sense of anger."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She has a great sense of fun.",
+        "correct": "She has a great sense of comedy.",
         "flippedLogic": "She has a great sense of anger."
       },
       {
-        "correct": "The movie is full of jokes.",
+        "correct": "The movie is full of comedy.",
         "flippedLogic": "The movie is full of anger."
       },
       {
-        "correct": "He used jokes to calm everyone down.",
+        "correct": "He used comedy to calm everyone down.",
         "flippedLogic": "He used anger to calm everyone down."
       }
     ],
@@ -20955,27 +20955,27 @@
       "The shop is presumably closed."
     ],
     "plainMeaning": "as you would expect, without being sure",
-    "everyday": "most likely",
+    "everyday": "probably",
     "everydays": [
-      "most likely",
-      "most likely",
-      "most likely"
+      "probably",
+      "probably",
+      "probably"
     ],
     "trueMeaningPair": {
-      "correct": "He is most likely at home.",
+      "correct": "He is probably at home.",
       "flippedLogic": "He is never at home."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He is most likely at home.",
+        "correct": "He is probably at home.",
         "flippedLogic": "He is never at home."
       },
       {
-        "correct": "She is most likely tired after the trip.",
+        "correct": "She is probably tired after the trip.",
         "flippedLogic": "She is never tired after the trip."
       },
       {
-        "correct": "The shop is most likely closed.",
+        "correct": "The shop is probably closed.",
         "flippedLogic": "The shop is never closed."
       }
     ],
@@ -21069,27 +21069,27 @@
       "The jury needed two days to decide."
     ],
     "plainMeaning": "a group of people who decide if someone is guilty in a court",
-    "everyday": "group of people who decide in a court case",
+    "everyday": "panel",
     "everydays": [
-      "group who decide in a court case",
-      "group who decide in a court case",
-      "group who decide in a court case"
+      "panel",
+      "panel",
+      "panel"
     ],
     "trueMeaningPair": {
-      "correct": "The group who decide in a court case found him guilty.",
+      "correct": "The panel found him guilty.",
       "flippedLogic": "The audience found him guilty."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The group who decide in a court case found him guilty.",
+        "correct": "The panel found him guilty.",
         "flippedLogic": "The audience found him guilty."
       },
       {
-        "correct": "The group who decide in a court case listened to the witness.",
+        "correct": "The panel listened to the witness.",
         "flippedLogic": "The audience listened to the witness."
       },
       {
-        "correct": "The group who decide in a court case needed two days to decide.",
+        "correct": "The panel needed two days to decide.",
         "flippedLogic": "The audience needed two days to decide."
       }
     ],
@@ -21385,27 +21385,27 @@
       "The ice cream is made with chocolate."
     ],
     "plainMeaning": "a sweet brown food made from cocoa",
-    "everyday": "sweet brown food",
+    "everyday": "cocoa",
     "everydays": [
-      "sweet brown",
-      "sweet brown food",
-      "sweet brown food"
+      "cocoa",
+      "cocoa",
+      "cocoa"
     ],
     "trueMeaningPair": {
-      "correct": "I love sweet brown cake.",
+      "correct": "I love cocoa cake.",
       "flippedLogic": "I love cheese cake."
     },
     "trueMeaningPairs": [
       {
-        "correct": "I love sweet brown cake.",
+        "correct": "I love cocoa cake.",
         "flippedLogic": "I love cheese cake."
       },
       {
-        "correct": "He gave her a box of sweet brown food.",
+        "correct": "He gave her a box of cocoa.",
         "flippedLogic": "He gave her a box of cheese."
       },
       {
-        "correct": "The ice cream is made with sweet brown food.",
+        "correct": "The ice cream is made with cocoa.",
         "flippedLogic": "The ice cream is made with cheese."
       }
     ],
@@ -22097,27 +22097,27 @@
       "The soup tasted surprisingly good."
     ],
     "plainMeaning": "in a way that you did not expect",
-    "everyday": "unexpectedly",
+    "everyday": "oddly",
     "everydays": [
-      "unexpectedly",
-      "unexpectedly",
-      "unexpectedly"
+      "oddly",
+      "oddly",
+      "oddly"
     ],
     "trueMeaningPair": {
-      "correct": "The test was unexpectedly easy.",
+      "correct": "The test was oddly easy.",
       "flippedLogic": "The test was predictably easy."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The test was unexpectedly easy.",
+        "correct": "The test was oddly easy.",
         "flippedLogic": "The test was predictably easy."
       },
       {
-        "correct": "She was unexpectedly calm.",
+        "correct": "She was oddly calm.",
         "flippedLogic": "She was predictably calm."
       },
       {
-        "correct": "The soup tasted unexpectedly good.",
+        "correct": "The soup tasted oddly good.",
         "flippedLogic": "The soup tasted predictably good."
       }
     ],
@@ -22328,27 +22328,27 @@
       "I need to buy a stamp."
     ],
     "plainMeaning": "a small piece of paper you stick on a letter to pay for the post",
-    "everyday": "small paper label you stick on a letter",
+    "everyday": "postage label",
     "everydays": [
-      "small paper label for the post",
-      "small paper label for the post",
-      "small paper label for the post"
+      "postage label",
+      "postage label",
+      "postage label"
     ],
     "trueMeaningPair": {
-      "correct": "Put a small paper label for the post on the letter.",
+      "correct": "Put a postage label on the letter.",
       "flippedLogic": "Put a ticket on the letter."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Put a small paper label for the post on the letter.",
+        "correct": "Put a postage label on the letter.",
         "flippedLogic": "Put a ticket on the letter."
       },
       {
-        "correct": "She showed me a rare small paper label for the post.",
+        "correct": "She showed me a rare postage label.",
         "flippedLogic": "She showed me a rare ticket."
       },
       {
-        "correct": "I need to buy a small paper label for the post.",
+        "correct": "I need to buy a postage label.",
         "flippedLogic": "I need to buy a ticket."
       }
     ],
@@ -24258,27 +24258,27 @@
       "The dog slept in the shade."
     ],
     "plainMeaning": "a cool area where the sun does not reach",
-    "everyday": "cool area out of the sun",
+    "everyday": "cool spot",
     "everydays": [
-      "cool area out of the sun",
-      "cool area out of the sun",
-      "cool area out of the sun"
+      "cool spot",
+      "cool spot",
+      "cool spot"
     ],
     "trueMeaningPair": {
-      "correct": "We sat in the cool area out of the sun under a tree.",
+      "correct": "We sat in the cool spot under a tree.",
       "flippedLogic": "We sat in the sunshine under a tree."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We sat in the cool area out of the sun under a tree.",
+        "correct": "We sat in the cool spot under a tree.",
         "flippedLogic": "We sat in the sunshine under a tree."
       },
       {
-        "correct": "It is hot, so let's find some cool area out of the sun.",
+        "correct": "It is hot, so let's find some cool spot.",
         "flippedLogic": "It is hot, so let's find some sunshine."
       },
       {
-        "correct": "The dog slept in the cool area out of the sun.",
+        "correct": "The dog slept in the cool spot.",
         "flippedLogic": "The dog slept in the sunshine."
       }
     ],
@@ -25650,27 +25650,27 @@
       "She played well in the tournament."
     ],
     "plainMeaning": "a contest in which many players or teams play to find a winner",
-    "everyday": "contest with many games to find a winner",
+    "everyday": "competition",
     "everydays": [
-      "contest with many games",
-      "contest with many games",
-      "contest with many games"
+      "competition",
+      "competition",
+      "competition"
     ],
     "trueMeaningPair": {
-      "correct": "Our team won the contest with many games.",
+      "correct": "Our team won the competition.",
       "flippedLogic": "Our team won the lesson."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Our team won the contest with many games.",
+        "correct": "Our team won the competition.",
         "flippedLogic": "Our team won the lesson."
       },
       {
-        "correct": "The chess contest with many games starts tomorrow.",
+        "correct": "The chess competition starts tomorrow.",
         "flippedLogic": "The chess lesson starts tomorrow."
       },
       {
-        "correct": "She played well in the contest with many games.",
+        "correct": "She played well in the competition.",
         "flippedLogic": "She played well in the journey."
       }
     ],
