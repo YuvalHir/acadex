@@ -570,16 +570,43 @@
     "l1Hebrew": "משקעים"
   },
   {
-    "lemma": "predator",
-    "level": 9,
-    "chillSentence": "The hungry lion is a dangerous predator on the savanna.",
-    "sharpSentence": "Apex predator populations maintain ecological balance within marine food webs.",
-    "l2Rephrase": "animal that hunts other animals",
-    "synonymDistractors": [
-      "herbivorous creature",
-      "scavenging insect"
+    "word": "predator",
+    "difficulty": 9,
+    "sentences": [
+      "The lion is a fierce predator.",
+      "The predator waited in the grass.",
+      "Small fish hide from the predator."
     ],
-    "l1Hebrew": "טורף"
+    "plainMeaning": "an animal that hunts and eats other animals",
+    "everyday": "animal that hunts other animals",
+    "everydays": [
+      "animal that hunts other animals",
+      "animal that hunts other animals",
+      "animal that hunts other animals"
+    ],
+    "trueMeaningPair": {
+      "correct": "The lion is a fierce animal that hunts other animals.",
+      "flippedLogic": "The lion is a fierce pet."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The lion is a fierce animal that hunts other animals.",
+        "flippedLogic": "The lion is a fierce pet."
+      },
+      {
+        "correct": "The animal that hunts other animals waited in the grass.",
+        "flippedLogic": "The pet waited in the grass."
+      },
+      {
+        "correct": "Small fish hide from the animal that hunts other animals.",
+        "flippedLogic": "Small fish hide from the victim."
+      }
+    ],
+    "decoys": [
+      "pet",
+      "victim"
+    ],
+    "hebrew": "טורף"
   },
   {
     "lemma": "prediction",
@@ -720,16 +747,43 @@
     "l1Hebrew": "שכיחות"
   },
   {
-    "lemma": "prey",
-    "level": 9,
-    "chillSentence": "The hungry lion stalked its nervous prey across the plain.",
-    "sharpSentence": "Biologists observed how the apex predator hunted its primary prey during the winter months.",
-    "l2Rephrase": "an animal hunted for food",
-    "synonymDistractors": [
-      "hidden trap",
-      "fast runner"
+    "word": "prey",
+    "difficulty": 9,
+    "sentences": [
+      "The lion chased the prey.",
+      "The prey ran into the forest.",
+      "The wolf watched the prey."
     ],
-    "l1Hebrew": "טרף"
+    "plainMeaning": "an animal that is hunted and eaten by another animal",
+    "everyday": "animal that others hunt",
+    "everydays": [
+      "animal that others hunt",
+      "animal that others hunt",
+      "animal that others hunt"
+    ],
+    "trueMeaningPair": {
+      "correct": "The lion chased the animal that others hunt.",
+      "flippedLogic": "The lion chased the hunter."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The lion chased the animal that others hunt.",
+        "flippedLogic": "The lion chased the hunter."
+      },
+      {
+        "correct": "The animal that others hunt ran into the forest.",
+        "flippedLogic": "The owner ran into the forest."
+      },
+      {
+        "correct": "The wolf watched the animal that others hunt.",
+        "flippedLogic": "The wolf watched the owner."
+      }
+    ],
+    "decoys": [
+      "hunter",
+      "owner"
+    ],
+    "hebrew": "טרף"
   },
   {
     "lemma": "primer",
@@ -1122,16 +1176,43 @@
     "hebrew": "לפרסם"
   },
   {
-    "lemma": "pulse",
-    "level": 9,
-    "chillSentence": "I could feel a strong pulse in my racing wrist.",
-    "sharpSentence": "The medical device detects an electrical pulse to monitor the patient's heart rhythm continuously.",
-    "l2Rephrase": "a regular beating or wave",
-    "synonymDistractors": [
-      "a quiet pause",
-      "a rigid structure"
+    "word": "pulse",
+    "difficulty": 9,
+    "sentences": [
+      "The nurse checked his pulse.",
+      "Her pulse was fast.",
+      "He felt a weak pulse."
     ],
-    "l1Hebrew": "דופק / פולס"
+    "plainMeaning": "the regular beat of the heart that you can feel in your wrist",
+    "everyday": "beat of the heart felt in the wrist",
+    "everydays": [
+      "beat of the heart felt in the wrist",
+      "beat of the heart felt in the wrist",
+      "beat of the heart felt in the wrist"
+    ],
+    "trueMeaningPair": {
+      "correct": "The nurse checked his beat of the heart felt in the wrist.",
+      "flippedLogic": "The nurse checked his breath."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The nurse checked his beat of the heart felt in the wrist.",
+        "flippedLogic": "The nurse checked his breath."
+      },
+      {
+        "correct": "Her beat of the heart felt in the wrist was fast.",
+        "flippedLogic": "Her sneeze was fast."
+      },
+      {
+        "correct": "He felt a weak beat of the heart felt in the wrist.",
+        "flippedLogic": "He felt a weak sneeze."
+      }
+    ],
+    "decoys": [
+      "breath",
+      "sneeze"
+    ],
+    "hebrew": "דופק"
   },
   {
     "lemma": "punch",
@@ -1476,16 +1557,43 @@
     "l1Hebrew": "רדיוס"
   },
   {
-    "lemma": "rainfall",
-    "level": 9,
-    "chillSentence": "We desperately need more rainfall to help our garden flowers grow.",
-    "sharpSentence": "Climate change significantly alters seasonal rainfall patterns across tropical and temperate agricultural zones.",
-    "l2Rephrase": "Amount of water falling as rain.",
-    "synonymDistractors": [
-      "atmospheric humidity level",
-      "ocean tidal wave"
+    "word": "rainfall",
+    "difficulty": 9,
+    "sentences": [
+      "The rainfall was high this winter.",
+      "Farmers depend on the rainfall.",
+      "The rainfall in the north is greater than in the south."
     ],
-    "l1Hebrew": "משקעים / כמות גשמים"
+    "plainMeaning": "the amount of rain that falls in a place",
+    "everyday": "amount of rain that falls",
+    "everydays": [
+      "amount of rain that falls",
+      "amount of rain that falls",
+      "amount of rain that falls"
+    ],
+    "trueMeaningPair": {
+      "correct": "The amount of rain that falls was high this winter.",
+      "flippedLogic": "The wind was high this winter."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The amount of rain that falls was high this winter.",
+        "flippedLogic": "The wind was high this winter."
+      },
+      {
+        "correct": "Farmers depend on the amount of rain that falls.",
+        "flippedLogic": "Farmers depend on the temperature."
+      },
+      {
+        "correct": "The amount of rain that falls in the north is greater than in the south.",
+        "flippedLogic": "The wind in the north is greater than in the south."
+      }
+    ],
+    "decoys": [
+      "wind",
+      "temperature"
+    ],
+    "hebrew": "כמות גשם"
   },
   {
     "lemma": "randomize",
@@ -3249,16 +3357,43 @@
     "hebrew": "לדלג"
   },
   {
-    "lemma": "slab",
-    "level": 9,
-    "chillSentence": "He cut a thick slab of cheese for his sandwich.",
-    "sharpSentence": "Workers poured a thick concrete slab to serve as the foundation for the laboratory.",
-    "l2Rephrase": "a thick, flat piece of material",
-    "synonymDistractors": [
-      "tiny crumb",
-      "long wire"
+    "word": "slab",
+    "difficulty": 9,
+    "sentences": [
+      "The workers lifted the slab.",
+      "He sat on a slab by the river.",
+      "The slab was too heavy to move."
     ],
-    "l1Hebrew": "לוח עבה"
+    "plainMeaning": "a thick flat piece of stone or concrete",
+    "everyday": "thick flat piece of stone",
+    "everydays": [
+      "thick flat piece of stone",
+      "thick flat piece of stone",
+      "thick flat piece of stone"
+    ],
+    "trueMeaningPair": {
+      "correct": "The workers lifted the thick flat piece of stone.",
+      "flippedLogic": "The workers lifted the grain."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The workers lifted the thick flat piece of stone.",
+        "flippedLogic": "The workers lifted the grain."
+      },
+      {
+        "correct": "He sat on a thick flat piece of stone by the river.",
+        "flippedLogic": "He sat on a drop by the river."
+      },
+      {
+        "correct": "The thick flat piece of stone was too heavy to move.",
+        "flippedLogic": "The drop was too heavy to move."
+      }
+    ],
+    "decoys": [
+      "grain",
+      "drop"
+    ],
+    "hebrew": "לוח אבן"
   },
   {
     "lemma": "slash",
@@ -3285,16 +3420,43 @@
     "l1Hebrew": "עבדות"
   },
   {
-    "lemma": "slot",
-    "level": 9,
-    "chillSentence": "Please drop your parking ticket into the narrow slot by the gate.",
-    "sharpSentence": "Each memory module must be inserted securely into the designated motherboard slot.",
-    "l2Rephrase": "a narrow opening or time space",
-    "synonymDistractors": [
-      "solid wall",
-      "heavy door"
+    "word": "slot",
+    "difficulty": 9,
+    "sentences": [
+      "Put the coin in the slot.",
+      "The card went into the slot.",
+      "The slot is too small."
     ],
-    "l1Hebrew": "חריץ / משבצת זמן"
+    "plainMeaning": "a narrow opening that you put something into, such as a coin",
+    "everyday": "narrow opening in a machine",
+    "everydays": [
+      "narrow opening in a machine",
+      "narrow opening in a machine",
+      "narrow opening in a machine"
+    ],
+    "trueMeaningPair": {
+      "correct": "Put the coin in the narrow opening in a machine.",
+      "flippedLogic": "Put the coin in the button."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Put the coin in the narrow opening in a machine.",
+        "flippedLogic": "Put the coin in the button."
+      },
+      {
+        "correct": "The card went into the narrow opening in a machine.",
+        "flippedLogic": "The card went into the screen."
+      },
+      {
+        "correct": "The narrow opening in a machine is too small.",
+        "flippedLogic": "The button is too small."
+      }
+    ],
+    "decoys": [
+      "button",
+      "screen"
+    ],
+    "hebrew": "חריץ"
   },
   {
     "word": "snake",

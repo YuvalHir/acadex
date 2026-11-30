@@ -1071,16 +1071,43 @@
     "l1Hebrew": "חונך"
   },
   {
-    "lemma": "mercury",
-    "level": 8,
-    "chillSentence": "Old thermometers contain silver mercury inside their narrow glass tubes.",
-    "sharpSentence": "Mercury is the smallest and innermost planet orbiting our solar system's star.",
-    "l2Rephrase": "heavy toxic metal",
-    "synonymDistractors": [
-      "solid stone",
-      "liquid oxygen"
+    "word": "mercury",
+    "difficulty": 8,
+    "sentences": [
+      "The old thermometer contains mercury.",
+      "Be careful with the mercury.",
+      "The lab spilled some mercury."
     ],
-    "l1Hebrew": "כספית"
+    "plainMeaning": "a heavy silver metal that is liquid at room temperature",
+    "everyday": "silver metal that is a liquid",
+    "everydays": [
+      "silver metal that is a liquid",
+      "silver metal that is a liquid",
+      "silver metal that is a liquid"
+    ],
+    "trueMeaningPair": {
+      "correct": "The old thermometer contains silver metal that is a liquid.",
+      "flippedLogic": "The old thermometer contains milk."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The old thermometer contains silver metal that is a liquid.",
+        "flippedLogic": "The old thermometer contains milk."
+      },
+      {
+        "correct": "Be careful with the silver metal that is a liquid.",
+        "flippedLogic": "Be careful with the oil."
+      },
+      {
+        "correct": "The lab spilled some silver metal that is a liquid.",
+        "flippedLogic": "The lab spilled some milk."
+      }
+    ],
+    "decoys": [
+      "milk",
+      "oil"
+    ],
+    "hebrew": "כספית"
   },
   {
     "word": "merge",
@@ -1366,16 +1393,43 @@
     "l1Hebrew": "מינוס"
   },
   {
-    "lemma": "missile",
-    "level": 8,
-    "chillSentence": "The stray golf ball flew like a missile across the lawn.",
-    "sharpSentence": "Modern defense systems can intercept an incoming missile traveling at supersonic speeds.",
-    "l2Rephrase": "a guided self-propelled weapon",
-    "synonymDistractors": [
-      "a flying insect",
-      "an automated drone"
+    "word": "missile",
+    "difficulty": 8,
+    "sentences": [
+      "The army fired a missile.",
+      "The missile hit the target.",
+      "The country built a new missile."
     ],
-    "l1Hebrew": "טיל"
+    "plainMeaning": "a weapon that flies through the air and explodes when it hits something",
+    "everyday": "flying weapon that explodes",
+    "everydays": [
+      "flying weapon that explodes",
+      "flying weapon that explodes",
+      "flying weapon that explodes"
+    ],
+    "trueMeaningPair": {
+      "correct": "The army fired a flying weapon that explodes.",
+      "flippedLogic": "The army fired a kite."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The army fired a flying weapon that explodes.",
+        "flippedLogic": "The army fired a kite."
+      },
+      {
+        "correct": "The flying weapon that explodes hit the target.",
+        "flippedLogic": "The balloon hit the target."
+      },
+      {
+        "correct": "The country built a new flying weapon that explodes.",
+        "flippedLogic": "The country built a new kite."
+      }
+    ],
+    "decoys": [
+      "kite",
+      "balloon"
+    ],
+    "hebrew": "טיל"
   },
   {
     "lemma": "mobility",
@@ -2756,17 +2810,43 @@
     "l1Hebrew": "לְחַמְצֵן"
   },
   {
-    "lemma": "oxygen",
-    "level": 8,
-    "levelInteger": 8,
-    "chillSentence": "Scuba divers carry tanks filled with oxygen to breathe underwater.",
-    "sharpSentence": "Aerobic cellular respiration requires a continuous supply of oxygen to generate metabolic energy.",
-    "l2Rephrase": "Life-giving gas needed for breathing.",
-    "synonymDistractors": [
-      "Carbon dioxide",
-      "Nitrogen vapor"
+    "word": "oxygen",
+    "difficulty": 8,
+    "sentences": [
+      "We need oxygen to live.",
+      "Plants give off oxygen.",
+      "There is little oxygen on the mountain top."
     ],
-    "l1Hebrew": "חמצן"
+    "plainMeaning": "the gas in the air that people and animals need to breathe",
+    "everyday": "gas that people breathe to stay alive",
+    "everydays": [
+      "gas that people breathe to stay alive",
+      "gas that people breathe to stay alive",
+      "gas that people breathe to stay alive"
+    ],
+    "trueMeaningPair": {
+      "correct": "We need gas that people breathe to stay alive to live.",
+      "flippedLogic": "We need smoke to live."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We need gas that people breathe to stay alive to live.",
+        "flippedLogic": "We need smoke to live."
+      },
+      {
+        "correct": "Plants give off gas that people breathe to stay alive.",
+        "flippedLogic": "Plants give off dust."
+      },
+      {
+        "correct": "There is little gas that people breathe to stay alive on the mountain top.",
+        "flippedLogic": "There is little smoke on the mountain top."
+      }
+    ],
+    "decoys": [
+      "smoke",
+      "dust"
+    ],
+    "hebrew": "חמצן"
   },
   {
     "word": "painful",
@@ -2860,17 +2940,43 @@
     "l1Hebrew": "פרמטר"
   },
   {
-    "lemma": "parcel",
-    "level": 8,
-    "levelInteger": 8,
-    "chillSentence": "The delivery driver left a heavy parcel on my porch.",
-    "sharpSentence": "Developers divided the large agricultural parcel into multiple residential zoning lots.",
-    "l2Rephrase": "A wrapped package or plot of land.",
-    "synonymDistractors": [
-      "Particle",
-      "Pardner"
+    "word": "parcel",
+    "difficulty": 8,
+    "sentences": [
+      "I got a parcel from my aunt.",
+      "The parcel arrived on Monday.",
+      "He carried the parcel to the post office."
     ],
-    "l1Hebrew": "חבילה"
+    "plainMeaning": "a package that is sent by post",
+    "everyday": "package sent by post",
+    "everydays": [
+      "package sent by post",
+      "package sent by post",
+      "package sent by post"
+    ],
+    "trueMeaningPair": {
+      "correct": "I got a package sent by post from my aunt.",
+      "flippedLogic": "I got a letter from my aunt."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I got a package sent by post from my aunt.",
+        "flippedLogic": "I got a letter from my aunt."
+      },
+      {
+        "correct": "The package sent by post arrived on Monday.",
+        "flippedLogic": "The suitcase arrived on Monday."
+      },
+      {
+        "correct": "He carried the package sent by post to the post office.",
+        "flippedLogic": "He carried the suitcase to the post office."
+      }
+    ],
+    "decoys": [
+      "letter",
+      "suitcase"
+    ],
+    "hebrew": "חבילה"
   },
   {
     "lemma": "pardon",
@@ -3024,17 +3130,43 @@
     "l1Hebrew": "מסלול"
   },
   {
-    "lemma": "peasant",
-    "level": 8,
-    "partOfSpeech": "noun",
-    "chillSentence": "The old story described a poor peasant working the land.",
-    "sharpSentence": "Medieval economic systems heavily relied on peasant labor to sustain agricultural production.",
-    "l2Rephrase": "a poor small-scale farmer historically",
-    "synonymDistractors": [
-      "wealthy merchant",
-      "royal king"
+    "word": "peasant",
+    "difficulty": 8,
+    "sentences": [
+      "The peasant worked in the field all day.",
+      "A peasant sold eggs at the market.",
+      "The king taxed every peasant."
     ],
-    "l1Hebrew": "איכר"
+    "plainMeaning": "a poor person who worked on the land in the past",
+    "everyday": "poor farmer who lived long ago",
+    "everydays": [
+      "poor farmer who lived long ago",
+      "poor farmer who lived long ago",
+      "poor farmer who lived long ago"
+    ],
+    "trueMeaningPair": {
+      "correct": "The poor farmer who lived long ago worked in the field all day.",
+      "flippedLogic": "The king worked in the field all day."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The poor farmer who lived long ago worked in the field all day.",
+        "flippedLogic": "The king worked in the field all day."
+      },
+      {
+        "correct": "A poor farmer who lived long ago sold eggs at the market.",
+        "flippedLogic": "A knight sold eggs at the market."
+      },
+      {
+        "correct": "The king taxed every poor farmer who lived long ago.",
+        "flippedLogic": "The king taxed every knight."
+      }
+    ],
+    "decoys": [
+      "king",
+      "knight"
+    ],
+    "hebrew": "איכר"
   },
   {
     "word": "periodic",

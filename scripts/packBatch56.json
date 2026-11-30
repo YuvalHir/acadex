@@ -1,0 +1,376 @@
+[
+ {
+  "word": "missile",
+  "sentences": [
+   "The army fired a missile.",
+   "The missile hit the target.",
+   "The country built a new missile."
+  ],
+  "plainMeaning": "a weapon that flies through the air and explodes when it hits something",
+  "everyday": "flying weapon that explodes",
+  "everydays": [
+   "flying weapon that explodes",
+   "flying weapon that explodes",
+   "flying weapon that explodes"
+  ],
+  "hebrew": "טיל",
+  "decoys": [
+   "kite",
+   "balloon"
+  ],
+  "pairs": [
+   [
+    "The army fired a flying weapon that explodes.",
+    "The army fired a kite."
+   ],
+   [
+    "The flying weapon that explodes hit the target.",
+    "The balloon hit the target."
+   ],
+   [
+    "The country built a new flying weapon that explodes.",
+    "The country built a new kite."
+   ]
+  ]
+ },
+ {
+  "word": "parcel",
+  "sentences": [
+   "I got a parcel from my aunt.",
+   "The parcel arrived on Monday.",
+   "He carried the parcel to the post office."
+  ],
+  "plainMeaning": "a package that is sent by post",
+  "everyday": "package sent by post",
+  "everydays": [
+   "package sent by post",
+   "package sent by post",
+   "package sent by post"
+  ],
+  "hebrew": "חבילה",
+  "decoys": [
+   "letter",
+   "suitcase"
+  ],
+  "pairs": [
+   [
+    "I got a package sent by post from my aunt.",
+    "I got a letter from my aunt."
+   ],
+   [
+    "The package sent by post arrived on Monday.",
+    "The suitcase arrived on Monday."
+   ],
+   [
+    "He carried the package sent by post to the post office.",
+    "He carried the suitcase to the post office."
+   ]
+  ]
+ },
+ {
+  "word": "peasant",
+  "sentences": [
+   "The peasant worked in the field all day.",
+   "A peasant sold eggs at the market.",
+   "The king taxed every peasant."
+  ],
+  "plainMeaning": "a poor person who worked on the land in the past",
+  "everyday": "poor farmer who lived long ago",
+  "everydays": [
+   "poor farmer who lived long ago",
+   "poor farmer who lived long ago",
+   "poor farmer who lived long ago"
+  ],
+  "hebrew": "איכר",
+  "decoys": [
+   "king",
+   "knight"
+  ],
+  "pairs": [
+   [
+    "The poor farmer who lived long ago worked in the field all day.",
+    "The king worked in the field all day."
+   ],
+   [
+    "A poor farmer who lived long ago sold eggs at the market.",
+    "A knight sold eggs at the market."
+   ],
+   [
+    "The king taxed every poor farmer who lived long ago.",
+    "The king taxed every knight."
+   ]
+  ]
+ },
+ {
+  "word": "predator",
+  "sentences": [
+   "The lion is a fierce predator.",
+   "The predator waited in the grass.",
+   "Small fish hide from the predator."
+  ],
+  "plainMeaning": "an animal that hunts and eats other animals",
+  "everyday": "animal that hunts other animals",
+  "everydays": [
+   "animal that hunts other animals",
+   "animal that hunts other animals",
+   "animal that hunts other animals"
+  ],
+  "hebrew": "טורף",
+  "decoys": [
+   "pet",
+   "victim"
+  ],
+  "pairs": [
+   [
+    "The lion is a fierce animal that hunts other animals.",
+    "The lion is a fierce pet."
+   ],
+   [
+    "The animal that hunts other animals waited in the grass.",
+    "The pet waited in the grass."
+   ],
+   [
+    "Small fish hide from the animal that hunts other animals.",
+    "Small fish hide from the victim."
+   ]
+  ]
+ },
+ {
+  "word": "prey",
+  "sentences": [
+   "The lion chased the prey.",
+   "The prey ran into the forest.",
+   "The wolf watched the prey."
+  ],
+  "plainMeaning": "an animal that is hunted and eaten by another animal",
+  "everyday": "animal that others hunt",
+  "everydays": [
+   "animal that others hunt",
+   "animal that others hunt",
+   "animal that others hunt"
+  ],
+  "hebrew": "טרף",
+  "decoys": [
+   "hunter",
+   "owner"
+  ],
+  "pairs": [
+   [
+    "The lion chased the animal that others hunt.",
+    "The lion chased the hunter."
+   ],
+   [
+    "The animal that others hunt ran into the forest.",
+    "The owner ran into the forest."
+   ],
+   [
+    "The wolf watched the animal that others hunt.",
+    "The wolf watched the owner."
+   ]
+  ]
+ },
+ {
+  "word": "pulse",
+  "sentences": [
+   "The nurse checked his pulse.",
+   "Her pulse was fast.",
+   "He felt a weak pulse."
+  ],
+  "plainMeaning": "the regular beat of the heart that you can feel in your wrist",
+  "everyday": "beat of the heart felt in the wrist",
+  "everydays": [
+   "beat of the heart felt in the wrist",
+   "beat of the heart felt in the wrist",
+   "beat of the heart felt in the wrist"
+  ],
+  "hebrew": "דופק",
+  "decoys": [
+   "breath",
+   "sneeze"
+  ],
+  "pairs": [
+   [
+    "The nurse checked his beat of the heart felt in the wrist.",
+    "The nurse checked his breath."
+   ],
+   [
+    "Her beat of the heart felt in the wrist was fast.",
+    "Her sneeze was fast."
+   ],
+   [
+    "He felt a weak beat of the heart felt in the wrist.",
+    "He felt a weak sneeze."
+   ]
+  ]
+ },
+ {
+  "word": "slot",
+  "sentences": [
+   "Put the coin in the slot.",
+   "The card went into the slot.",
+   "The slot is too small."
+  ],
+  "plainMeaning": "a narrow opening that you put something into, such as a coin",
+  "everyday": "narrow opening in a machine",
+  "everydays": [
+   "narrow opening in a machine",
+   "narrow opening in a machine",
+   "narrow opening in a machine"
+  ],
+  "hebrew": "חריץ",
+  "decoys": [
+   "button",
+   "screen"
+  ],
+  "pairs": [
+   [
+    "Put the coin in the narrow opening in a machine.",
+    "Put the coin in the button."
+   ],
+   [
+    "The card went into the narrow opening in a machine.",
+    "The card went into the screen."
+   ],
+   [
+    "The narrow opening in a machine is too small.",
+    "The button is too small."
+   ]
+  ]
+ },
+ {
+  "word": "slab",
+  "sentences": [
+   "The workers lifted the slab.",
+   "He sat on a slab by the river.",
+   "The slab was too heavy to move."
+  ],
+  "plainMeaning": "a thick flat piece of stone or concrete",
+  "everyday": "thick flat piece of stone",
+  "everydays": [
+   "thick flat piece of stone",
+   "thick flat piece of stone",
+   "thick flat piece of stone"
+  ],
+  "hebrew": "לוח אבן",
+  "decoys": [
+   "grain",
+   "drop"
+  ],
+  "pairs": [
+   [
+    "The workers lifted the thick flat piece of stone.",
+    "The workers lifted the grain."
+   ],
+   [
+    "He sat on a thick flat piece of stone by the river.",
+    "He sat on a drop by the river."
+   ],
+   [
+    "The thick flat piece of stone was too heavy to move.",
+    "The drop was too heavy to move."
+   ]
+  ]
+ },
+ {
+  "word": "rainfall",
+  "sentences": [
+   "The rainfall was high this winter.",
+   "Farmers depend on the rainfall.",
+   "The rainfall in the north is greater than in the south."
+  ],
+  "plainMeaning": "the amount of rain that falls in a place",
+  "everyday": "amount of rain that falls",
+  "everydays": [
+   "amount of rain that falls",
+   "amount of rain that falls",
+   "amount of rain that falls"
+  ],
+  "hebrew": "כמות גשם",
+  "decoys": [
+   "wind",
+   "temperature"
+  ],
+  "pairs": [
+   [
+    "The amount of rain that falls was high this winter.",
+    "The wind was high this winter."
+   ],
+   [
+    "Farmers depend on the amount of rain that falls.",
+    "Farmers depend on the temperature."
+   ],
+   [
+    "The amount of rain that falls in the north is greater than in the south.",
+    "The wind in the north is greater than in the south."
+   ]
+  ]
+ },
+ {
+  "word": "oxygen",
+  "sentences": [
+   "We need oxygen to live.",
+   "Plants give off oxygen.",
+   "There is little oxygen on the mountain top."
+  ],
+  "plainMeaning": "the gas in the air that people and animals need to breathe",
+  "everyday": "gas that people breathe to stay alive",
+  "everydays": [
+   "gas that people breathe to stay alive",
+   "gas that people breathe to stay alive",
+   "gas that people breathe to stay alive"
+  ],
+  "hebrew": "חמצן",
+  "decoys": [
+   "smoke",
+   "dust"
+  ],
+  "pairs": [
+   [
+    "We need gas that people breathe to stay alive to live.",
+    "We need smoke to live."
+   ],
+   [
+    "Plants give off gas that people breathe to stay alive.",
+    "Plants give off dust."
+   ],
+   [
+    "There is little gas that people breathe to stay alive on the mountain top.",
+    "There is little smoke on the mountain top."
+   ]
+  ]
+ },
+ {
+  "word": "mercury",
+  "sentences": [
+   "The old thermometer contains mercury.",
+   "Be careful with the mercury.",
+   "The lab spilled some mercury."
+  ],
+  "plainMeaning": "a heavy silver metal that is liquid at room temperature",
+  "everyday": "silver metal that is a liquid",
+  "everydays": [
+   "silver metal that is a liquid",
+   "silver metal that is a liquid",
+   "silver metal that is a liquid"
+  ],
+  "hebrew": "כספית",
+  "decoys": [
+   "milk",
+   "oil"
+  ],
+  "pairs": [
+   [
+    "The old thermometer contains silver metal that is a liquid.",
+    "The old thermometer contains milk."
+   ],
+   [
+    "Be careful with the silver metal that is a liquid.",
+    "Be careful with the oil."
+   ],
+   [
+    "The lab spilled some silver metal that is a liquid.",
+    "The lab spilled some milk."
+   ]
+  ]
+ }
+]
