@@ -6031,27 +6031,27 @@
       "I heard someone scream outside."
     ],
     "plainMeaning": "to shout in a loud, high voice",
-    "everyday": "shout in a very loud high voice",
+    "everyday": "shriek",
     "everydays": [
-      "shout in a loud high voice",
-      "shout in a loud high voice",
-      "shout in a loud high voice"
+      "shriek",
+      "shriek",
+      "shriek"
     ],
     "trueMeaningPair": {
-      "correct": "She began to shout in a loud high voice when she saw the mouse.",
+      "correct": "She began to shriek when she saw the mouse.",
       "flippedLogic": "She began to whisper when she saw the mouse."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She began to shout in a loud high voice when she saw the mouse.",
+        "correct": "She began to shriek when she saw the mouse.",
         "flippedLogic": "She began to whisper when she saw the mouse."
       },
       {
-        "correct": "Do not shout in a loud high voice at the baby.",
+        "correct": "Do not shriek at the baby.",
         "flippedLogic": "Do not whisper at the baby."
       },
       {
-        "correct": "I heard someone shout in a loud high voice outside.",
+        "correct": "I heard someone shriek outside.",
         "flippedLogic": "I heard someone whisper outside."
       }
     ],
@@ -12134,27 +12134,27 @@
       "Watch the top spin."
     ],
     "plainMeaning": "to turn around and around quickly",
-    "everyday": "turn around quickly",
+    "everyday": "whirl",
     "everydays": [
-      "turn around quickly",
-      "turn around quickly",
-      "turn around quickly"
+      "whirl",
+      "whirl",
+      "whirl"
     ],
     "trueMeaningPair": {
-      "correct": "The wheel began to turn around quickly.",
+      "correct": "The wheel began to whirl.",
       "flippedLogic": "The wheel began to stop."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The wheel began to turn around quickly.",
+        "correct": "The wheel began to whirl.",
         "flippedLogic": "The wheel began to stop."
       },
       {
-        "correct": "The dancer started to turn around quickly.",
+        "correct": "The dancer started to whirl.",
         "flippedLogic": "The dancer started to freeze."
       },
       {
-        "correct": "Watch the top turn around quickly.",
+        "correct": "Watch the top whirl.",
         "flippedLogic": "Watch the top stop."
       }
     ],
@@ -14268,27 +14268,27 @@
       "The cake is covered with cream."
     ],
     "plainMeaning": "the thick, soft, white part of milk",
-    "everyday": "thick white liquid from milk",
+    "everyday": "milk fat",
     "everydays": [
-      "thick white liquid from milk",
-      "thick white liquid from milk",
-      "thick white liquid from milk"
+      "milk fat",
+      "custard",
+      "icing"
     ],
     "trueMeaningPair": {
-      "correct": "She put thick white liquid from milk in her coffee.",
+      "correct": "She put milk fat in her coffee.",
       "flippedLogic": "She put juice in her coffee."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She put thick white liquid from milk in her coffee.",
+        "correct": "She put milk fat in her coffee.",
         "flippedLogic": "She put juice in her coffee."
       },
       {
-        "correct": "We had strawberries and thick white liquid from milk.",
+        "correct": "We had strawberries and custard.",
         "flippedLogic": "We had strawberries and juice."
       },
       {
-        "correct": "The cake is covered with thick white liquid from milk.",
+        "correct": "The cake is covered with icing.",
         "flippedLogic": "The cake is covered with juice."
       }
     ],
@@ -16350,27 +16350,27 @@
       "He wiped the dust off the table."
     ],
     "plainMeaning": "very small pieces of dry dirt that lie on things",
-    "everyday": "dry dirt in tiny pieces",
+    "everyday": "grime",
     "everydays": [
-      "tiny pieces of dry dirt",
-      "tiny pieces of dry dirt",
-      "tiny pieces of dry dirt"
+      "grime",
+      "grime",
+      "grime"
     ],
     "trueMeaningPair": {
-      "correct": "The shelf was covered in tiny pieces of dry dirt.",
+      "correct": "The shelf was covered in grime.",
       "flippedLogic": "The shelf was covered in mud."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The shelf was covered in tiny pieces of dry dirt.",
+        "correct": "The shelf was covered in grime.",
         "flippedLogic": "The shelf was covered in mud."
       },
       {
-        "correct": "The wind blew tiny pieces of dry dirt into my eyes.",
+        "correct": "The wind blew grime into my eyes.",
         "flippedLogic": "The wind blew mud into my eyes."
       },
       {
-        "correct": "He wiped the tiny pieces of dry dirt off the table.",
+        "correct": "He wiped the grime off the table.",
         "flippedLogic": "He wiped the mud off the table."
       }
     ],
@@ -16671,27 +16671,27 @@
       "The sea is full of salt."
     ],
     "plainMeaning": "a white powder that you add to food to give it taste",
-    "everyday": "white powder that makes food taste better",
+    "everyday": "seasoning",
     "everydays": [
-      "white powder that makes food taste better",
-      "white powder that makes food taste better",
-      "white powder that makes food taste better"
+      "seasoning",
+      "seasoning",
+      "minerals"
     ],
     "trueMeaningPair": {
-      "correct": "Please pass the white powder that makes food taste better.",
+      "correct": "Please pass the seasoning.",
       "flippedLogic": "Please pass the sugar."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Please pass the white powder that makes food taste better.",
+        "correct": "Please pass the seasoning.",
         "flippedLogic": "Please pass the sugar."
       },
       {
-        "correct": "This soup needs more white powder that makes food taste better.",
+        "correct": "This soup needs more seasoning.",
         "flippedLogic": "This soup needs more sugar."
       },
       {
-        "correct": "The sea is full of white powder that makes food taste better.",
+        "correct": "The sea is full of minerals.",
         "flippedLogic": "The sea is full of sugar."
       }
     ],
@@ -18635,7 +18635,7 @@
       "The file saves automatically."
     ],
     "plainMeaning": "by itself, without a person doing it",
-    "everyday": "by itself, without anyone pushing a button",
+    "everyday": "by itself",
     "everydays": [
       "by itself",
       "by itself",
@@ -19037,27 +19037,27 @@
       "He lives in a fancy hotel."
     ],
     "plainMeaning": "very fine and costly-looking",
-    "everyday": "very fine and expensive-looking",
+    "everyday": "posh",
     "everydays": [
-      "very fine and expensive-looking",
-      "very fine and expensive-looking",
-      "very fine and expensive-looking"
+      "posh",
+      "posh",
+      "posh"
     ],
     "trueMeaningPair": {
-      "correct": "They ate at a very fine and expensive-looking restaurant.",
+      "correct": "They ate at a posh restaurant.",
       "flippedLogic": "They ate at a plain restaurant."
     },
     "trueMeaningPairs": [
       {
-        "correct": "They ate at a very fine and expensive-looking restaurant.",
+        "correct": "They ate at a posh restaurant.",
         "flippedLogic": "They ate at a plain restaurant."
       },
       {
-        "correct": "She wore a very fine and expensive-looking dress to the wedding.",
+        "correct": "She wore a posh dress to the wedding.",
         "flippedLogic": "She wore a plain dress to the wedding."
       },
       {
-        "correct": "He lives in a very fine and expensive-looking hotel.",
+        "correct": "He lives in a posh hotel.",
         "flippedLogic": "He lives in a cheap hotel."
       }
     ],
@@ -19115,27 +19115,27 @@
       "Can we chat for a minute?"
     ],
     "plainMeaning": "to talk in a friendly and relaxed way",
-    "everyday": "talk in a friendly way",
+    "everyday": "talk",
     "everydays": [
-      "talk in a friendly way",
-      "talk in a friendly way",
-      "talk in a friendly way"
+      "talk",
+      "talk",
+      "talk"
     ],
     "trueMeaningPair": {
-      "correct": "We like to talk in a friendly way over coffee.",
+      "correct": "We like to talk over coffee.",
       "flippedLogic": "We like to argue over coffee."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We like to talk in a friendly way over coffee.",
+        "correct": "We like to talk over coffee.",
         "flippedLogic": "We like to argue over coffee."
       },
       {
-        "correct": "They stopped to talk in a friendly way in the street.",
+        "correct": "They stopped to talk in the street.",
         "flippedLogic": "They stopped to argue in the street."
       },
       {
-        "correct": "Can we talk in a friendly way for a minute?",
+        "correct": "Can we talk for a minute?",
         "flippedLogic": "Can we argue for a minute?"
       }
     ],
@@ -19322,27 +19322,27 @@
       "The monkey hung by its tail."
     ],
     "plainMeaning": "the part that sticks out at the back of an animal's body",
-    "everyday": "part at the back of an animal's body",
+    "everyday": "rear appendage",
     "everydays": [
-      "part at the back of its body",
-      "part at the back of its body",
-      "part at the back of its body"
+      "rear appendage",
+      "rear appendage",
+      "rear appendage"
     ],
     "trueMeaningPair": {
-      "correct": "The dog wagged its part at the back of its body.",
+      "correct": "The dog wagged its rear appendage.",
       "flippedLogic": "The dog wagged its ear."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The dog wagged its part at the back of its body.",
+        "correct": "The dog wagged its rear appendage.",
         "flippedLogic": "The dog wagged its ear."
       },
       {
-        "correct": "The cat has a long part at the back of its body.",
+        "correct": "The cat has a long rear appendage.",
         "flippedLogic": "The cat has a long ear."
       },
       {
-        "correct": "The monkey hung by its part at the back of its body.",
+        "correct": "The monkey hung by its rear appendage.",
         "flippedLogic": "The monkey hung by its paw."
       }
     ],
@@ -19446,27 +19446,27 @@
       "She bought a wooden spoon."
     ],
     "plainMeaning": "made of wood",
-    "everyday": "made of wood",
+    "everyday": "timber",
     "everydays": [
-      "wood",
-      "wood",
-      "wood"
+      "timber",
+      "timber",
+      "timber"
     ],
     "trueMeaningPair": {
-      "correct": "He sat on a wood chair.",
+      "correct": "He sat on a timber chair.",
       "flippedLogic": "He sat on a metal chair."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He sat on a wood chair.",
+        "correct": "He sat on a timber chair.",
         "flippedLogic": "He sat on a metal chair."
       },
       {
-        "correct": "The wood bridge was old.",
+        "correct": "The timber bridge was old.",
         "flippedLogic": "The metal bridge was old."
       },
       {
-        "correct": "She bought a wood spoon.",
+        "correct": "She bought a timber spoon.",
         "flippedLogic": "She bought a plastic spoon."
       }
     ],
@@ -19497,7 +19497,7 @@
       "The children loved the tale."
     ],
     "plainMeaning": "a story, often an old or made-up one",
-    "everyday": "story, often an old one",
+    "everyday": "story",
     "everydays": [
       "story",
       "story",
@@ -19626,27 +19626,27 @@
       "He washed the pot after dinner."
     ],
     "plainMeaning": "a deep round container used for cooking",
-    "everyday": "round container for cooking",
+    "everyday": "pan",
     "everydays": [
-      "round container for cooking",
-      "round container for cooking",
-      "round container for cooking"
+      "pan",
+      "pan",
+      "pan"
     ],
     "trueMeaningPair": {
-      "correct": "She cooked soup in a big round container for cooking.",
+      "correct": "She cooked soup in a big pan.",
       "flippedLogic": "She cooked soup in a big bag."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She cooked soup in a big round container for cooking.",
+        "correct": "She cooked soup in a big pan.",
         "flippedLogic": "She cooked soup in a big bag."
       },
       {
-        "correct": "The round container for cooking is on the stove.",
+        "correct": "The pan is on the stove.",
         "flippedLogic": "The hat is on the stove."
       },
       {
-        "correct": "He washed the round container for cooking after dinner.",
+        "correct": "He washed the pan after dinner.",
         "flippedLogic": "He washed the bag after dinner."
       }
     ],
@@ -19752,27 +19752,27 @@
       "There is a bin next to the bench."
     ],
     "plainMeaning": "a container for throwing away rubbish",
-    "everyday": "container for throwing away rubbish",
+    "everyday": "trash can",
     "everydays": [
-      "container for throwing away rubbish",
-      "container for throwing away rubbish",
-      "container for throwing away rubbish"
+      "trash can",
+      "trash can",
+      "trash can"
     ],
     "trueMeaningPair": {
-      "correct": "Throw the paper in the container for throwing away rubbish.",
+      "correct": "Throw the paper in the trash can.",
       "flippedLogic": "Throw the paper in the fridge."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Throw the paper in the container for throwing away rubbish.",
+        "correct": "Throw the paper in the trash can.",
         "flippedLogic": "Throw the paper in the fridge."
       },
       {
-        "correct": "The container for throwing away rubbish is full.",
+        "correct": "The trash can is full.",
         "flippedLogic": "The fridge is full."
       },
       {
-        "correct": "There is a container for throwing away rubbish next to the bench.",
+        "correct": "There is a trash can next to the bench.",
         "flippedLogic": "There is a fridge next to the bench."
       }
     ],
@@ -19791,7 +19791,7 @@
       "Patients undergo many tests."
     ],
     "plainMeaning": "to go through something, often hard or painful",
-    "everyday": "go through something difficult",
+    "everyday": "go through",
     "everydays": [
       "go through",
       "go through",
@@ -19929,27 +19929,27 @@
       "Her stare was intense."
     ],
     "plainMeaning": "very strong and deep",
-    "everyday": "very strong",
+    "everyday": "extreme",
     "everydays": [
-      "very strong",
-      "very strong",
-      "very strong"
+      "extreme",
+      "extreme",
+      "extreme"
     ],
     "trueMeaningPair": {
-      "correct": "The heat was very strong.",
+      "correct": "The heat was extreme.",
       "flippedLogic": "The heat was mild."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The heat was very strong.",
+        "correct": "The heat was extreme.",
         "flippedLogic": "The heat was mild."
       },
       {
-        "correct": "The pain became very strong.",
+        "correct": "The pain became extreme.",
         "flippedLogic": "The pain became mild."
       },
       {
-        "correct": "Her stare was very strong.",
+        "correct": "Her stare was extreme.",
         "flippedLogic": "Her stare was weak."
       }
     ],
@@ -20004,27 +20004,27 @@
       "The school has strict rules."
     ],
     "plainMeaning": "very firm about rules and behavior",
-    "everyday": "very firm about rules",
+    "everyday": "firm",
     "everydays": [
-      "firm about rules",
-      "very firm",
-      "very firm"
+      "firm",
+      "firm",
+      "firm"
     ],
     "trueMeaningPair": {
-      "correct": "Our teacher is very firm about rules.",
+      "correct": "Our teacher is very firm.",
       "flippedLogic": "Our teacher is very relaxed."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Our teacher is very firm about rules.",
+        "correct": "Our teacher is very firm.",
         "flippedLogic": "Our teacher is very relaxed."
       },
       {
-        "correct": "His parents are very firm about homework.",
+        "correct": "His parents are firm about homework.",
         "flippedLogic": "His parents are relaxed about homework."
       },
       {
-        "correct": "The school has very firm rules.",
+        "correct": "The school has firm rules.",
         "flippedLogic": "The school has relaxed rules."
       }
     ],
@@ -20220,10 +20220,10 @@
       "She gave me wise advice."
     ],
     "plainMeaning": "having good judgment because of experience",
-    "everyday": "able to make good choices because of experience",
+    "everyday": "sensible",
     "everydays": [
       "sensible",
-      "good and sensible",
+      "sensible",
       "sensible"
     ],
     "trueMeaningPair": {
@@ -20236,7 +20236,7 @@
         "flippedLogic": "My grandfather is very foolish."
       },
       {
-        "correct": "That was a good and sensible choice.",
+        "correct": "That was a sensible choice.",
         "flippedLogic": "That was a foolish choice."
       },
       {
@@ -20838,27 +20838,27 @@
       "There are many fish dishes on the menu."
     ],
     "plainMeaning": "a list of the food you can order in a restaurant",
-    "everyday": "list of food you can order",
+    "everyday": "bill of fare",
     "everydays": [
-      "list of food you can order",
-      "list of food you can order",
-      "list of food you can order"
+      "bill of fare",
+      "bill of fare",
+      "bill of fare"
     ],
     "trueMeaningPair": {
-      "correct": "The waiter brought us the list of food you can order.",
+      "correct": "The waiter brought us the bill of fare.",
       "flippedLogic": "The waiter brought us the receipt."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The waiter brought us the list of food you can order.",
+        "correct": "The waiter brought us the bill of fare.",
         "flippedLogic": "The waiter brought us the receipt."
       },
       {
-        "correct": "I read the list of food you can order twice.",
+        "correct": "I read the bill of fare twice.",
         "flippedLogic": "I read the receipt twice."
       },
       {
-        "correct": "There are many fish dishes on the list of food you can order.",
+        "correct": "There are many fish dishes on the bill of fare.",
         "flippedLogic": "There are many fish dishes on the receipt."
       }
     ],
@@ -21548,27 +21548,27 @@
       "There is a box of tissue on the desk."
     ],
     "plainMeaning": "a piece of soft thin paper for wiping your nose",
-    "everyday": "soft thin paper for wiping your nose",
+    "everyday": "napkin",
     "everydays": [
-      "piece of soft thin paper for wiping your nose",
-      "piece of soft thin paper for wiping your nose",
-      "soft thin paper for wiping your nose"
+      "napkin",
+      "napkin",
+      "napkins"
     ],
     "trueMeaningPair": {
-      "correct": "Can I have a piece of soft thin paper for wiping your nose?",
+      "correct": "Can I have a napkin?",
       "flippedLogic": "Can I have a towel?"
     },
     "trueMeaningPairs": [
       {
-        "correct": "Can I have a piece of soft thin paper for wiping your nose?",
+        "correct": "Can I have a napkin?",
         "flippedLogic": "Can I have a towel?"
       },
       {
-        "correct": "She dried her tears with a piece of soft thin paper for wiping your nose.",
+        "correct": "She dried her tears with a napkin.",
         "flippedLogic": "She dried her tears with a towel."
       },
       {
-        "correct": "There is a box of soft thin paper for wiping your nose on the desk.",
+        "correct": "There is a box of napkins on the desk.",
         "flippedLogic": "There is a box of towel on the desk."
       }
     ],
@@ -22289,10 +22289,10 @@
       "He won a golden medal."
     ],
     "plainMeaning": "made of gold or having the shiny yellow color of gold",
-    "everyday": "made of gold or the color of gold",
+    "everyday": "gold",
     "everydays": [
       "gold",
-      "shiny yellow",
+      "gold",
       "gold"
     ],
     "trueMeaningPair": {
@@ -22305,7 +22305,7 @@
         "flippedLogic": "She wore a silver ring."
       },
       {
-        "correct": "The field was shiny yellow in the sun.",
+        "correct": "The field was gold in the sun.",
         "flippedLogic": "The field was silver in the sun."
       },
       {
@@ -22493,27 +22493,27 @@
       "The team has a weekly practice."
     ],
     "plainMeaning": "happening once every week",
-    "everyday": "once every week",
+    "everyday": "once-a-week",
     "everydays": [
       "once-a-week",
       "once-a-week",
       "once-a-week"
     ],
     "trueMeaningPair": {
-      "correct": "We have a once-a-week meeting on Monday.",
+      "correct": "We have an once-a-week meeting on Monday.",
       "flippedLogic": "We have a daily meeting on Monday."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We have a once-a-week meeting on Monday.",
+        "correct": "We have an once-a-week meeting on Monday.",
         "flippedLogic": "We have a daily meeting on Monday."
       },
       {
-        "correct": "She reads a once-a-week magazine.",
+        "correct": "She reads an once-a-week magazine.",
         "flippedLogic": "She reads a yearly magazine."
       },
       {
-        "correct": "The team has a once-a-week practice.",
+        "correct": "The team has an once-a-week practice.",
         "flippedLogic": "The team has a yearly practice."
       }
     ],
@@ -22583,27 +22583,27 @@
       "We need a new printer for the office."
     ],
     "plainMeaning": "a machine that prints words and pictures on paper",
-    "everyday": "machine that puts words on paper",
+    "everyday": "copier",
     "everydays": [
-      "machine that puts words on paper",
-      "machine that puts words on paper",
-      "machine that puts words on paper"
+      "copier",
+      "copier",
+      "copier"
     ],
     "trueMeaningPair": {
-      "correct": "The machine that puts words on paper is out of paper.",
+      "correct": "The copier is out of paper.",
       "flippedLogic": "The scanner is out of paper."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The machine that puts words on paper is out of paper.",
+        "correct": "The copier is out of paper.",
         "flippedLogic": "The scanner is out of paper."
       },
       {
-        "correct": "I sent the file to the machine that puts words on paper.",
+        "correct": "I sent the file to the copier.",
         "flippedLogic": "I sent the file to the scanner."
       },
       {
-        "correct": "We need a new machine that puts words on paper for the office.",
+        "correct": "We need a new copier for the office.",
         "flippedLogic": "We need a new scanner for the office."
       }
     ],
@@ -23192,27 +23192,27 @@
       "There is a hook behind the door."
     ],
     "plainMeaning": "a bent piece of metal that you hang things on",
-    "everyday": "bent piece of metal for hanging things",
+    "everyday": "peg",
     "everydays": [
-      "bent piece of metal for hanging things",
-      "bent piece of metal for catching fish",
-      "bent piece of metal for hanging things"
+      "peg",
+      "barb",
+      "peg"
     ],
     "trueMeaningPair": {
-      "correct": "Hang your coat on the bent piece of metal for hanging things.",
+      "correct": "Hang your coat on the peg.",
       "flippedLogic": "Hang your coat on the needle."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Hang your coat on the bent piece of metal for hanging things.",
+        "correct": "Hang your coat on the peg.",
         "flippedLogic": "Hang your coat on the needle."
       },
       {
-        "correct": "The fish caught on the bent piece of metal for catching fish.",
+        "correct": "The fish caught on the barb.",
         "flippedLogic": "The fish caught on the needle."
       },
       {
-        "correct": "There is a bent piece of metal for hanging things behind the door.",
+        "correct": "There is a peg behind the door.",
         "flippedLogic": "There is a needle behind the door."
       }
     ],
@@ -23309,27 +23309,27 @@
       "Loud noises caused panic."
     ],
     "plainMeaning": "a sudden feeling of very strong fear",
-    "everyday": "sudden feeling of great fear",
+    "everyday": "alarm",
     "everydays": [
-      "sudden strong fear",
-      "sudden strong fear",
-      "sudden strong fear"
+      "alarm",
+      "alarm",
+      "alarm"
     ],
     "trueMeaningPair": {
-      "correct": "There was sudden strong fear in the crowd.",
+      "correct": "There was alarm in the crowd.",
       "flippedLogic": "There was calm in the crowd."
     },
     "trueMeaningPairs": [
       {
-        "correct": "There was sudden strong fear in the crowd.",
+        "correct": "There was alarm in the crowd.",
         "flippedLogic": "There was calm in the crowd."
       },
       {
-        "correct": "She felt sudden strong fear when she lost her bag.",
+        "correct": "She felt alarm when she lost her bag.",
         "flippedLogic": "She felt calm when she lost her bag."
       },
       {
-        "correct": "Loud noises caused sudden strong fear.",
+        "correct": "Loud noises caused alarm.",
         "flippedLogic": "Loud noises caused calm."
       }
     ],
@@ -23399,27 +23399,27 @@
       "Snow covered the whole slope."
     ],
     "plainMeaning": "the side of a hill that goes up or down",
-    "everyday": "side of a hill that goes up or down",
+    "everyday": "hillside",
     "everydays": [
-      "side of a hill",
-      "side of a hill",
-      "side of a hill"
+      "hillside",
+      "hillside",
+      "hillside"
     ],
     "trueMeaningPair": {
-      "correct": "We walked up the steep side of a hill.",
+      "correct": "We walked up the steep hillside.",
       "flippedLogic": "We walked up the steep valley."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We walked up the steep side of a hill.",
+        "correct": "We walked up the steep hillside.",
         "flippedLogic": "We walked up the steep valley."
       },
       {
-        "correct": "The children ran down the side of a hill.",
+        "correct": "The children ran down the hillside.",
         "flippedLogic": "The children ran down the valley."
       },
       {
-        "correct": "Snow covered the whole side of a hill.",
+        "correct": "Snow covered the whole hillside.",
         "flippedLogic": "Snow covered the whole valley."
       }
     ],
@@ -24146,27 +24146,27 @@
       "He is always precise with numbers."
     ],
     "plainMeaning": "exactly right, with no mistakes",
-    "everyday": "exactly right",
+    "everyday": "exact",
     "everydays": [
-      "exactly right",
-      "exactly right",
-      "exactly right"
+      "exact",
+      "exact",
+      "exact"
     ],
     "trueMeaningPair": {
-      "correct": "The measurement was exactly right.",
+      "correct": "The measurement was exact.",
       "flippedLogic": "The measurement was rough."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The measurement was exactly right.",
+        "correct": "The measurement was exact.",
         "flippedLogic": "The measurement was rough."
       },
       {
-        "correct": "Her answer was exactly right.",
+        "correct": "Her answer was exact.",
         "flippedLogic": "Her answer was vague."
       },
       {
-        "correct": "He is always exactly right with numbers.",
+        "correct": "He is always exact with numbers.",
         "flippedLogic": "He is always rough with numbers."
       }
     ],
@@ -24564,27 +24564,27 @@
       "We get a monthly newsletter."
     ],
     "plainMeaning": "happening once every month",
-    "everyday": "once every month",
+    "everyday": "once-a-month",
     "everydays": [
       "once-a-month",
       "once-a-month",
       "once-a-month"
     ],
     "trueMeaningPair": {
-      "correct": "I pay a once-a-month fee for the gym.",
+      "correct": "I pay an once-a-month fee for the gym.",
       "flippedLogic": "I pay a yearly fee for the gym."
     },
     "trueMeaningPairs": [
       {
-        "correct": "I pay a once-a-month fee for the gym.",
+        "correct": "I pay an once-a-month fee for the gym.",
         "flippedLogic": "I pay a yearly fee for the gym."
       },
       {
-        "correct": "The club holds a once-a-month meeting.",
+        "correct": "The club holds an once-a-month meeting.",
         "flippedLogic": "The club holds a weekly meeting."
       },
       {
-        "correct": "We get a once-a-month newsletter.",
+        "correct": "We get an once-a-month newsletter.",
         "flippedLogic": "We get a yearly newsletter."
       }
     ],
@@ -25305,27 +25305,27 @@
       "Pet the dog gently."
     ],
     "plainMeaning": "in a soft and careful way",
-    "everyday": "in a soft and careful way",
+    "everyday": "softly",
     "everydays": [
-      "in a soft and careful way",
-      "in a soft and careful way",
-      "in a soft and careful way"
+      "softly",
+      "softly",
+      "softly"
     ],
     "trueMeaningPair": {
-      "correct": "She touched the baby in a soft and careful way.",
+      "correct": "She touched the baby softly.",
       "flippedLogic": "She touched the baby roughly."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She touched the baby in a soft and careful way.",
+        "correct": "She touched the baby softly.",
         "flippedLogic": "She touched the baby roughly."
       },
       {
-        "correct": "He closed the door in a soft and careful way.",
+        "correct": "He closed the door softly.",
         "flippedLogic": "He closed the door roughly."
       },
       {
-        "correct": "Pet the dog in a soft and careful way.",
+        "correct": "Pet the dog softly.",
         "flippedLogic": "Pet the dog roughly."
       }
     ],
@@ -26019,7 +26019,7 @@
       "She is fortunate to be alive."
     ],
     "plainMeaning": "having good luck",
-    "everyday": "having good luck",
+    "everyday": "lucky",
     "everydays": [
       "lucky",
       "lucky",
@@ -26172,27 +26172,27 @@
       "She looked ashamed."
     ],
     "plainMeaning": "feeling bad because you did something wrong",
-    "everyday": "feeling bad about something you did",
+    "everyday": "embarrassed",
     "everydays": [
-      "full of shame",
-      "full of shame",
-      "full of shame"
+      "embarrassed",
+      "embarrassed",
+      "embarrassed"
     ],
     "trueMeaningPair": {
-      "correct": "He felt full of shame about his behavior.",
+      "correct": "He felt embarrassed about his behavior.",
       "flippedLogic": "He felt proud about his behavior."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He felt full of shame about his behavior.",
+        "correct": "He felt embarrassed about his behavior.",
         "flippedLogic": "He felt proud about his behavior."
       },
       {
-        "correct": "She was full of shame after she lied.",
+        "correct": "She was embarrassed after she lied.",
         "flippedLogic": "She was proud after she lied."
       },
       {
-        "correct": "She looked full of shame.",
+        "correct": "She looked embarrassed.",
         "flippedLogic": "She looked proud."
       }
     ],

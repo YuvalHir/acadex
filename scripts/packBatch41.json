@@ -7,11 +7,11 @@
    "Pet the dog gently."
   ],
   "plainMeaning": "in a soft and careful way",
-  "everyday": "in a soft and careful way",
+  "everyday": "softly",
   "everydays": [
-   "in a soft and careful way",
-   "in a soft and careful way",
-   "in a soft and careful way"
+   "softly",
+   "softly",
+   "softly"
   ],
   "hebrew": "בעדינות",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "She touched the baby in a soft and careful way.",
+    "She touched the baby softly.",
     "She touched the baby roughly."
    ],
    [
-    "He closed the door in a soft and careful way.",
+    "He closed the door softly.",
     "He closed the door roughly."
    ],
    [
-    "Pet the dog in a soft and careful way.",
+    "Pet the dog softly.",
     "Pet the dog roughly."
    ]
   ]
@@ -41,7 +41,7 @@
    "The file saves automatically."
   ],
   "plainMeaning": "by itself, without a person doing it",
-  "everyday": "by itself, without anyone pushing a button",
+  "everyday": "by itself",
   "everydays": [
    "by itself",
    "by itself",
@@ -109,7 +109,7 @@
    "Patients undergo many tests."
   ],
   "plainMeaning": "to go through something, often hard or painful",
-  "everyday": "go through something difficult",
+  "everyday": "go through",
   "everydays": [
    "go through",
    "go through",
@@ -143,11 +143,11 @@
    "Her stare was intense."
   ],
   "plainMeaning": "very strong and deep",
-  "everyday": "very strong",
+  "everyday": "extreme",
   "everydays": [
-   "very strong",
-   "very strong",
-   "very strong"
+   "extreme",
+   "extreme",
+   "extreme"
   ],
   "hebrew": "עז",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "The heat was very strong.",
+    "The heat was extreme.",
     "The heat was mild."
    ],
    [
-    "The pain became very strong.",
+    "The pain became extreme.",
     "The pain became mild."
    ],
    [
-    "Her stare was very strong.",
+    "Her stare was extreme.",
     "Her stare was weak."
    ]
   ]
@@ -211,11 +211,11 @@
    "He is always precise with numbers."
   ],
   "plainMeaning": "exactly right, with no mistakes",
-  "everyday": "exactly right",
+  "everyday": "exact",
   "everydays": [
-   "exactly right",
-   "exactly right",
-   "exactly right"
+   "exact",
+   "exact",
+   "exact"
   ],
   "hebrew": "מדויק",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "The measurement was exactly right.",
+    "The measurement was exact.",
     "The measurement was rough."
    ],
    [
-    "Her answer was exactly right.",
+    "Her answer was exact.",
     "Her answer was vague."
    ],
    [
-    "He is always exactly right with numbers.",
+    "He is always exact with numbers.",
     "He is always rough with numbers."
    ]
   ]
@@ -245,11 +245,11 @@
    "He washed the pot after dinner."
   ],
   "plainMeaning": "a deep round container used for cooking",
-  "everyday": "round container for cooking",
+  "everyday": "pan",
   "everydays": [
-   "round container for cooking",
-   "round container for cooking",
-   "round container for cooking"
+   "pan",
+   "pan",
+   "pan"
   ],
   "hebrew": "סיר",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "She cooked soup in a big round container for cooking.",
+    "She cooked soup in a big pan.",
     "She cooked soup in a big bag."
    ],
    [
-    "The round container for cooking is on the stove.",
+    "The pan is on the stove.",
     "The hat is on the stove."
    ],
    [
-    "He washed the round container for cooking after dinner.",
+    "He washed the pan after dinner.",
     "He washed the bag after dinner."
    ]
   ]
@@ -279,11 +279,11 @@
    "There is a bin next to the bench."
   ],
   "plainMeaning": "a container for throwing away rubbish",
-  "everyday": "container for throwing away rubbish",
+  "everyday": "trash can",
   "everydays": [
-   "container for throwing away rubbish",
-   "container for throwing away rubbish",
-   "container for throwing away rubbish"
+   "trash can",
+   "trash can",
+   "trash can"
   ],
   "hebrew": "פח",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "Throw the paper in the container for throwing away rubbish.",
+    "Throw the paper in the trash can.",
     "Throw the paper in the fridge."
    ],
    [
-    "The container for throwing away rubbish is full.",
+    "The trash can is full.",
     "The fridge is full."
    ],
    [
-    "There is a container for throwing away rubbish next to the bench.",
+    "There is a trash can next to the bench.",
     "There is a fridge next to the bench."
    ]
   ]

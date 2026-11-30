@@ -7,10 +7,10 @@
    "She gave me wise advice."
   ],
   "plainMeaning": "having good judgment because of experience",
-  "everyday": "able to make good choices because of experience",
+  "everyday": "sensible",
   "everydays": [
    "sensible",
-   "good and sensible",
+   "sensible",
    "sensible"
   ],
   "hebrew": "חכם",
@@ -24,7 +24,7 @@
     "My grandfather is very foolish."
    ],
    [
-    "That was a good and sensible choice.",
+    "That was a sensible choice.",
     "That was a foolish choice."
    ],
    [
@@ -41,11 +41,11 @@
    "The school has strict rules."
   ],
   "plainMeaning": "very firm about rules and behavior",
-  "everyday": "very firm about rules",
+  "everyday": "firm",
   "everydays": [
-   "firm about rules",
-   "very firm",
-   "very firm"
+   "firm",
+   "firm",
+   "firm"
   ],
   "hebrew": "קפדן",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "Our teacher is very firm about rules.",
+    "Our teacher is very firm.",
     "Our teacher is very relaxed."
    ],
    [
-    "His parents are very firm about homework.",
+    "His parents are firm about homework.",
     "His parents are relaxed about homework."
    ],
    [
-    "The school has very firm rules.",
+    "The school has firm rules.",
     "The school has relaxed rules."
    ]
   ]
@@ -75,11 +75,11 @@
    "She looked ashamed."
   ],
   "plainMeaning": "feeling bad because you did something wrong",
-  "everyday": "feeling bad about something you did",
+  "everyday": "embarrassed",
   "everydays": [
-   "full of shame",
-   "full of shame",
-   "full of shame"
+   "embarrassed",
+   "embarrassed",
+   "embarrassed"
   ],
   "hebrew": "מתבייש",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "He felt full of shame about his behavior.",
+    "He felt embarrassed about his behavior.",
     "He felt proud about his behavior."
    ],
    [
-    "She was full of shame after she lied.",
+    "She was embarrassed after she lied.",
     "She was proud after she lied."
    ],
    [
-    "She looked full of shame.",
+    "She looked embarrassed.",
     "She looked proud."
    ]
   ]
@@ -109,7 +109,7 @@
    "She is fortunate to be alive."
   ],
   "plainMeaning": "having good luck",
-  "everyday": "having good luck",
+  "everyday": "lucky",
   "everydays": [
    "lucky",
    "lucky",
@@ -143,11 +143,11 @@
    "Watch the top spin."
   ],
   "plainMeaning": "to turn around and around quickly",
-  "everyday": "turn around quickly",
+  "everyday": "whirl",
   "everydays": [
-   "turn around quickly",
-   "turn around quickly",
-   "turn around quickly"
+   "whirl",
+   "whirl",
+   "whirl"
   ],
   "hebrew": "להסתובב",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "The wheel began to turn around quickly.",
+    "The wheel began to whirl.",
     "The wheel began to stop."
    ],
    [
-    "The dancer started to turn around quickly.",
+    "The dancer started to whirl.",
     "The dancer started to freeze."
    ],
    [
-    "Watch the top turn around quickly.",
+    "Watch the top whirl.",
     "Watch the top stop."
    ]
   ]
@@ -177,11 +177,11 @@
    "I heard someone scream outside."
   ],
   "plainMeaning": "to shout in a loud, high voice",
-  "everyday": "shout in a very loud high voice",
+  "everyday": "shriek",
   "everydays": [
-   "shout in a loud high voice",
-   "shout in a loud high voice",
-   "shout in a loud high voice"
+   "shriek",
+   "shriek",
+   "shriek"
   ],
   "hebrew": "לצרוח",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "She began to shout in a loud high voice when she saw the mouse.",
+    "She began to shriek when she saw the mouse.",
     "She began to whisper when she saw the mouse."
    ],
    [
-    "Do not shout in a loud high voice at the baby.",
+    "Do not shriek at the baby.",
     "Do not whisper at the baby."
    ],
    [
-    "I heard someone shout in a loud high voice outside.",
+    "I heard someone shriek outside.",
     "I heard someone whisper outside."
    ]
   ]
@@ -211,11 +211,11 @@
    "Can we chat for a minute?"
   ],
   "plainMeaning": "to talk in a friendly and relaxed way",
-  "everyday": "talk in a friendly way",
+  "everyday": "talk",
   "everydays": [
-   "talk in a friendly way",
-   "talk in a friendly way",
-   "talk in a friendly way"
+   "talk",
+   "talk",
+   "talk"
   ],
   "hebrew": "לשוחח",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "We like to talk in a friendly way over coffee.",
+    "We like to talk over coffee.",
     "We like to argue over coffee."
    ],
    [
-    "They stopped to talk in a friendly way in the street.",
+    "They stopped to talk in the street.",
     "They stopped to argue in the street."
    ],
    [
-    "Can we talk in a friendly way for a minute?",
+    "Can we talk for a minute?",
     "Can we argue for a minute?"
    ]
   ]
@@ -279,11 +279,11 @@
    "He wiped the dust off the table."
   ],
   "plainMeaning": "very small pieces of dry dirt that lie on things",
-  "everyday": "dry dirt in tiny pieces",
+  "everyday": "grime",
   "everydays": [
-   "tiny pieces of dry dirt",
-   "tiny pieces of dry dirt",
-   "tiny pieces of dry dirt"
+   "grime",
+   "grime",
+   "grime"
   ],
   "hebrew": "אבק",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "The shelf was covered in tiny pieces of dry dirt.",
+    "The shelf was covered in grime.",
     "The shelf was covered in mud."
    ],
    [
-    "The wind blew tiny pieces of dry dirt into my eyes.",
+    "The wind blew grime into my eyes.",
     "The wind blew mud into my eyes."
    ],
    [
-    "He wiped the tiny pieces of dry dirt off the table.",
+    "He wiped the grime off the table.",
     "He wiped the mud off the table."
    ]
   ]
@@ -313,11 +313,11 @@
    "The sea is full of salt."
   ],
   "plainMeaning": "a white powder that you add to food to give it taste",
-  "everyday": "white powder that makes food taste better",
+  "everyday": "seasoning",
   "everydays": [
-   "white powder that makes food taste better",
-   "white powder that makes food taste better",
-   "white powder that makes food taste better"
+   "seasoning",
+   "seasoning",
+   "minerals"
   ],
   "hebrew": "מלח",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "Please pass the white powder that makes food taste better.",
+    "Please pass the seasoning.",
     "Please pass the sugar."
    ],
    [
-    "This soup needs more white powder that makes food taste better.",
+    "This soup needs more seasoning.",
     "This soup needs more sugar."
    ],
    [
-    "The sea is full of white powder that makes food taste better.",
+    "The sea is full of minerals.",
     "The sea is full of sugar."
    ]
   ]
@@ -347,11 +347,11 @@
    "The cake is covered with cream."
   ],
   "plainMeaning": "the thick, soft, white part of milk",
-  "everyday": "thick white liquid from milk",
+  "everyday": "milk fat",
   "everydays": [
-   "thick white liquid from milk",
-   "thick white liquid from milk",
-   "thick white liquid from milk"
+   "milk fat",
+   "custard",
+   "icing"
   ],
   "hebrew": "שמנת",
   "decoys": [
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "She put thick white liquid from milk in her coffee.",
+    "She put milk fat in her coffee.",
     "She put juice in her coffee."
    ],
    [
-    "We had strawberries and thick white liquid from milk.",
+    "We had strawberries and custard.",
     "We had strawberries and juice."
    ],
    [
-    "The cake is covered with thick white liquid from milk.",
+    "The cake is covered with icing.",
     "The cake is covered with juice."
    ]
   ]
