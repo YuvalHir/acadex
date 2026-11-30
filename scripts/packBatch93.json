@@ -1,0 +1,410 @@
+[
+ {
+  "word": "computation",
+  "sentences": [
+   "The computation took the computer an hour.",
+   "Her computation showed a small error.",
+   "Fast computation needs a strong processor."
+  ],
+  "plainMeaning": "the process of working something out using numbers or a computer",
+  "everyday": "process of calculating",
+  "everydays": [
+   "calculating",
+   "calculating",
+   "calculating"
+  ],
+  "hebrew": "חישוב",
+  "decoys": [
+   "guess",
+   "description"
+  ],
+  "pairs": [
+   [
+    "The calculating took the computer an hour.",
+    "The guess took the computer an hour."
+   ],
+   [
+    "Her calculating showed a small error.",
+    "Her description showed a small error."
+   ],
+   [
+    "Fast calculating needs a strong processor.",
+    "Fast description needs a strong processor."
+   ]
+  ]
+ },
+ {
+  "word": "configuration",
+  "sentences": [
+   "The configuration of the network is simple.",
+   "He changed the configuration of the room.",
+   "Check the configuration before you start."
+  ],
+  "plainMeaning": "the way the parts of something are arranged or set up",
+  "everyday": "way parts are arranged",
+  "everydays": [
+   "arrangement",
+   "arrangement",
+   "setup"
+  ],
+  "hebrew": "תצורה",
+  "decoys": [
+   "damage",
+   "price"
+  ],
+  "pairs": [
+   [
+    "The arrangement of the network is simple.",
+    "The damage of the network is simple."
+   ],
+   [
+    "He changed the arrangement of the room.",
+    "He changed the price of the room."
+   ],
+   [
+    "Check the setup before you start.",
+    "Check the damage before you start."
+   ]
+  ]
+ },
+ {
+  "word": "contour",
+  "sentences": [
+   "She traced the contour of the hill.",
+   "The map shows each contour of the coast.",
+   "The contour of his face was sharp."
+  ],
+  "plainMeaning": "the outline of a shape or the line showing its edge",
+  "everyday": "outline of a shape",
+  "everydays": [
+   "outline",
+   "outline",
+   "outline"
+  ],
+  "hebrew": "קו מתאר",
+  "decoys": [
+   "center",
+   "texture"
+  ],
+  "pairs": [
+   [
+    "She traced the outline of the hill.",
+    "She traced the center of the hill."
+   ],
+   [
+    "The map shows each outline of the coast.",
+    "The map shows each texture of the coast."
+   ],
+   [
+    "The outline of his face was sharp.",
+    "The center of his face was sharp."
+   ]
+  ]
+ },
+ {
+  "word": "contrary",
+  "sentences": [
+   "The results were contrary to our hopes.",
+   "His view is contrary to mine.",
+   "The facts are contrary to the claim."
+  ],
+  "plainMeaning": "completely different from what was said or expected",
+  "everyday": "opposite",
+  "everydays": [
+   "opposite",
+   "opposite",
+   "opposite"
+  ],
+  "hebrew": "הפוך",
+  "decoys": [
+   "similar",
+   "identical"
+  ],
+  "pairs": [
+   [
+    "The results were opposite to our hopes.",
+    "The results were similar to our hopes."
+   ],
+   [
+    "His view is opposite to mine.",
+    "His view is identical to mine."
+   ],
+   [
+    "The facts are opposite to the claim.",
+    "The facts are similar to the claim."
+   ]
+  ]
+ },
+ {
+  "word": "coordination",
+  "sentences": [
+   "Good coordination is vital for the team.",
+   "The dancer has excellent coordination.",
+   "Poor coordination caused delays."
+  ],
+  "plainMeaning": "the skill of making parts or people work well together",
+  "everyday": "working well together",
+  "everydays": [
+   "working together",
+   "smooth movement",
+   "teamwork"
+  ],
+  "hebrew": "תיאום",
+  "decoys": [
+   "conflict",
+   "confusion"
+  ],
+  "pairs": [
+   [
+    "Good working together is vital for the team.",
+    "Good conflict is vital for the team."
+   ],
+   [
+    "The dancer has excellent smooth movement.",
+    "The dancer has excellent confusion."
+   ],
+   [
+    "Poor teamwork caused delays.",
+    "Poor conflict caused delays."
+   ]
+  ]
+ },
+ {
+  "word": "correspondence",
+  "sentences": [
+   "She read all the correspondence from the school.",
+   "Their correspondence lasted for years.",
+   "He kept the correspondence in a box."
+  ],
+  "plainMeaning": "the exchange of letters or messages",
+  "everyday": "letters or messages between people",
+  "everydays": [
+   "letters",
+   "exchange of letters",
+   "letters"
+  ],
+  "hebrew": "התכתבות",
+  "decoys": [
+   "silence",
+   "argument"
+  ],
+  "pairs": [
+   [
+    "She read all the letters from the school.",
+    "She read all the silence from the school."
+   ],
+   [
+    "Their exchange of letters lasted for years.",
+    "Their argument lasted for years."
+   ],
+   [
+    "He kept the letters in a box.",
+    "He kept the argument in a box."
+   ]
+  ]
+ },
+ {
+  "word": "cue",
+  "sentences": [
+   "The actor waited for his cue.",
+   "The bell was our cue to leave.",
+   "She took the cue and began to sing."
+  ],
+  "plainMeaning": "a signal that tells someone when to do something",
+  "everyday": "signal to act",
+  "everydays": [
+   "signal",
+   "signal",
+   "signal"
+  ],
+  "hebrew": "רמז",
+  "decoys": [
+   "mistake",
+   "delay"
+  ],
+  "pairs": [
+   [
+    "The actor waited for his signal.",
+    "The actor waited for his mistake."
+   ],
+   [
+    "The bell was our signal to leave.",
+    "The bell was our delay to leave."
+   ],
+   [
+    "She took the signal and began to sing.",
+    "She took the delay and began to sing."
+   ]
+  ]
+ },
+ {
+  "word": "dependence",
+  "sentences": [
+   "The country's dependence on oil is high.",
+   "Their dependence on each other grew.",
+   "The report warns of growing dependence."
+  ],
+  "plainMeaning": "the state of needing someone or something for support",
+  "everyday": "needing something to survive",
+  "everydays": [
+   "reliance",
+   "reliance",
+   "reliance"
+  ],
+  "hebrew": "תלות",
+  "decoys": [
+   "freedom",
+   "strength"
+  ],
+  "pairs": [
+   [
+    "The country's reliance on oil is high.",
+    "The country's strength on oil is high."
+   ],
+   [
+    "Their reliance on each other grew.",
+    "Their freedom on each other grew."
+   ],
+   [
+    "The report warns of growing reliance.",
+    "The report warns of growing strength."
+   ]
+  ]
+ },
+ {
+  "word": "deviation",
+  "sentences": [
+   "There was a small deviation from the plan.",
+   "Any deviation from the rules is punished.",
+   "The test found one deviation in the results."
+  ],
+  "plainMeaning": "a difference from what is normal or expected",
+  "everyday": "difference from the usual path",
+  "everydays": [
+   "difference",
+   "difference",
+   "difference"
+  ],
+  "hebrew": "סטייה",
+  "decoys": [
+   "match",
+   "average"
+  ],
+  "pairs": [
+   [
+    "There was a small difference from the plan.",
+    "There was a small match from the plan."
+   ],
+   [
+    "Any difference from the rules is punished.",
+    "Any match from the rules is punished."
+   ],
+   [
+    "The test found one difference in the results.",
+    "The test found one match in the results."
+   ]
+  ]
+ },
+ {
+  "word": "discrimination",
+  "sentences": [
+   "The law bans discrimination at work.",
+   "She faced discrimination because of her age.",
+   "Open discrimination hurts whole communities."
+  ],
+  "plainMeaning": "unfair treatment of people because of who they are",
+  "everyday": "unfair treatment of a group",
+  "everydays": [
+   "unfair treatment",
+   "unfair treatment",
+   "unfair treatment"
+  ],
+  "hebrew": "אפליה",
+  "decoys": [
+   "fairness",
+   "praise"
+  ],
+  "pairs": [
+   [
+    "The law bans unfair treatment at work.",
+    "The law bans fairness at work."
+   ],
+   [
+    "She faced unfair treatment because of her age.",
+    "She faced praise because of her age."
+   ],
+   [
+    "Open unfair treatment hurts whole communities.",
+    "Open fairness hurts whole communities."
+   ]
+  ]
+ },
+ {
+  "word": "dissertation",
+  "sentences": [
+   "She is writing her dissertation on bees.",
+   "He defended his dissertation in June.",
+   "The dissertation took three years."
+  ],
+  "plainMeaning": "a long piece of writing done for a university degree",
+  "everyday": "long academic paper",
+  "everydays": [
+   "long research paper",
+   "long research paper",
+   "long research paper"
+  ],
+  "hebrew": "עבודת גמר",
+  "decoys": [
+   "letter",
+   "poem"
+  ],
+  "pairs": [
+   [
+    "She is writing her long research paper on bees.",
+    "She is writing her letter on bees."
+   ],
+   [
+    "He defended his long research paper in June.",
+    "He defended his poem in June."
+   ],
+   [
+    "The long research paper took three years.",
+    "The poem took three years."
+   ]
+  ]
+ },
+ {
+  "word": "distribution",
+  "sentences": [
+   "The distribution of food began at dawn.",
+   "The distribution of wealth is uneven.",
+   "The company handles the distribution of books."
+  ],
+  "plainMeaning": "the act of giving out or spreading something among many",
+  "everyday": "spreading out among people or places",
+  "everydays": [
+   "handing out",
+   "sharing out",
+   "delivery"
+  ],
+  "hebrew": "חלוקה",
+  "decoys": [
+   "collection",
+   "shortage"
+  ],
+  "pairs": [
+   [
+    "The handing out of food began at dawn.",
+    "The collection of food began at dawn."
+   ],
+   [
+    "The sharing out of wealth is uneven.",
+    "The shortage of wealth is uneven."
+   ],
+   [
+    "The company handles the delivery of books.",
+    "The company handles the collection of books."
+   ]
+  ]
+ }
+]

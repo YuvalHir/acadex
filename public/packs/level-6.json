@@ -253,16 +253,43 @@
     "hebrew": "הבנה"
   },
   {
-    "lemma": "computation",
-    "level": 6,
-    "chillSentence": "Doing that difficult math computation in my head took several minutes.",
-    "sharpSentence": "Quantum computers execute complex quantum computation tasks exponentially faster than traditional binary processors.",
-    "l2Rephrase": "mathematical calculation process",
-    "synonymDistractors": [
-      "computer hardware",
-      "communication network"
+    "word": "computation",
+    "difficulty": 6,
+    "sentences": [
+      "The computation took the computer an hour.",
+      "Her computation showed a small error.",
+      "Fast computation needs a strong processor."
     ],
-    "l1Hebrew": "חישוב"
+    "plainMeaning": "the process of working something out using numbers or a computer",
+    "everyday": "process of calculating",
+    "everydays": [
+      "calculating",
+      "calculating",
+      "calculating"
+    ],
+    "trueMeaningPair": {
+      "correct": "The calculating took the computer an hour.",
+      "flippedLogic": "The guess took the computer an hour."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The calculating took the computer an hour.",
+        "flippedLogic": "The guess took the computer an hour."
+      },
+      {
+        "correct": "Her calculating showed a small error.",
+        "flippedLogic": "Her description showed a small error."
+      },
+      {
+        "correct": "Fast calculating needs a strong processor.",
+        "flippedLogic": "Fast description needs a strong processor."
+      }
+    ],
+    "decoys": [
+      "guess",
+      "description"
+    ],
+    "hebrew": "חישוב"
   },
   {
     "lemma": "conceive",
@@ -403,16 +430,43 @@
     "hebrew": "כנס"
   },
   {
-    "lemma": "configuration",
-    "level": 6,
-    "chillSentence": "The new furniture configuration makes the living room feel bigger.",
-    "sharpSentence": "System administrators adjusted the server configuration to optimize database query performance.",
-    "l2Rephrase": "the arrangement of elements",
-    "synonymDistractors": [
-      "sudden destruction",
-      "total weight"
+    "word": "configuration",
+    "difficulty": 6,
+    "sentences": [
+      "The configuration of the network is simple.",
+      "He changed the configuration of the room.",
+      "Check the configuration before you start."
     ],
-    "l1Hebrew": "תצורה, הגדרה"
+    "plainMeaning": "the way the parts of something are arranged or set up",
+    "everyday": "way parts are arranged",
+    "everydays": [
+      "arrangement",
+      "arrangement",
+      "setup"
+    ],
+    "trueMeaningPair": {
+      "correct": "The arrangement of the network is simple.",
+      "flippedLogic": "The damage of the network is simple."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The arrangement of the network is simple.",
+        "flippedLogic": "The damage of the network is simple."
+      },
+      {
+        "correct": "He changed the arrangement of the room.",
+        "flippedLogic": "He changed the price of the room."
+      },
+      {
+        "correct": "Check the setup before you start.",
+        "flippedLogic": "Check the damage before you start."
+      }
+    ],
+    "decoys": [
+      "damage",
+      "price"
+    ],
+    "hebrew": "תצורה"
   },
   {
     "word": "confine",
@@ -977,16 +1031,43 @@
     "hebrew": "המשכיות"
   },
   {
-    "lemma": "contour",
-    "level": 6,
-    "chillSentence": "The map shows every hill and contour of the hiking trail.",
-    "sharpSentence": "Geospatial contour lines represent points of equal elevation on topographical terrain maps.",
-    "l2Rephrase": "Outline or outer edge shape.",
-    "synonymDistractors": [
-      "flat surface",
-      "solid block"
+    "word": "contour",
+    "difficulty": 6,
+    "sentences": [
+      "She traced the contour of the hill.",
+      "The map shows each contour of the coast.",
+      "The contour of his face was sharp."
     ],
-    "l1Hebrew": "קו מתאר"
+    "plainMeaning": "the outline of a shape or the line showing its edge",
+    "everyday": "outline of a shape",
+    "everydays": [
+      "outline",
+      "outline",
+      "outline"
+    ],
+    "trueMeaningPair": {
+      "correct": "She traced the outline of the hill.",
+      "flippedLogic": "She traced the center of the hill."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She traced the outline of the hill.",
+        "flippedLogic": "She traced the center of the hill."
+      },
+      {
+        "correct": "The map shows each outline of the coast.",
+        "flippedLogic": "The map shows each texture of the coast."
+      },
+      {
+        "correct": "The outline of his face was sharp.",
+        "flippedLogic": "The center of his face was sharp."
+      }
+    ],
+    "decoys": [
+      "center",
+      "texture"
+    ],
+    "hebrew": "קו מתאר"
   },
   {
     "word": "contradict",
@@ -1101,16 +1182,43 @@
     "hebrew": "סותר"
   },
   {
-    "lemma": "contrary",
-    "level": 6,
-    "chillSentence": "My sister thought it would rain, but I believed the contrary.",
-    "sharpSentence": "The empirical data proved the contrary, completely invalidating the initial research hypothesis.",
-    "l2Rephrase": "Opposite or against the expected idea.",
-    "synonymDistractors": [
-      "Similar",
-      "Confused"
+    "word": "contrary",
+    "difficulty": 6,
+    "sentences": [
+      "The results were contrary to our hopes.",
+      "His view is contrary to mine.",
+      "The facts are contrary to the claim."
     ],
-    "l1Hebrew": "מנוגד"
+    "plainMeaning": "completely different from what was said or expected",
+    "everyday": "opposite",
+    "everydays": [
+      "opposite",
+      "opposite",
+      "opposite"
+    ],
+    "trueMeaningPair": {
+      "correct": "The results were opposite to our hopes.",
+      "flippedLogic": "The results were similar to our hopes."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The results were opposite to our hopes.",
+        "flippedLogic": "The results were similar to our hopes."
+      },
+      {
+        "correct": "His view is opposite to mine.",
+        "flippedLogic": "His view is identical to mine."
+      },
+      {
+        "correct": "The facts are opposite to the claim.",
+        "flippedLogic": "The facts are similar to the claim."
+      }
+    ],
+    "decoys": [
+      "similar",
+      "identical"
+    ],
+    "hebrew": "הפוך"
   },
   {
     "word": "controversy",
@@ -1176,16 +1284,43 @@
     "l1Hebrew": "תאם"
   },
   {
-    "lemma": "coordination",
-    "level": 6,
-    "chillSentence": "Playing tennis requires good hand and eye coordination.",
-    "sharpSentence": "Neurological coordination relies on complex pathways connecting the cerebellum and motor cortex.",
-    "l2Rephrase": "Working together smoothly and in order.",
-    "synonymDistractors": [
-      "Confusion",
-      "Disconnection"
+    "word": "coordination",
+    "difficulty": 6,
+    "sentences": [
+      "Good coordination is vital for the team.",
+      "The dancer has excellent coordination.",
+      "Poor coordination caused delays."
     ],
-    "l1Hebrew": "תיאום"
+    "plainMeaning": "the skill of making parts or people work well together",
+    "everyday": "working well together",
+    "everydays": [
+      "working together",
+      "smooth movement",
+      "teamwork"
+    ],
+    "trueMeaningPair": {
+      "correct": "Good working together is vital for the team.",
+      "flippedLogic": "Good conflict is vital for the team."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Good working together is vital for the team.",
+        "flippedLogic": "Good conflict is vital for the team."
+      },
+      {
+        "correct": "The dancer has excellent smooth movement.",
+        "flippedLogic": "The dancer has excellent confusion."
+      },
+      {
+        "correct": "Poor teamwork caused delays.",
+        "flippedLogic": "Poor conflict caused delays."
+      }
+    ],
+    "decoys": [
+      "conflict",
+      "confusion"
+    ],
+    "hebrew": "תיאום"
   },
   {
     "word": "cord",
@@ -1402,16 +1537,43 @@
     "hebrew": "מתאם"
   },
   {
-    "lemma": "correspondence",
-    "level": 6,
-    "chillSentence": "They maintained a friendly correspondence by email for several years.",
-    "sharpSentence": "The exact correspondence between physical symptoms and brain activity remains complex.",
-    "l2Rephrase": "a close similarity or written exchange",
-    "synonymDistractors": [
-      "random noise",
-      "physical distance"
+    "word": "correspondence",
+    "difficulty": 6,
+    "sentences": [
+      "She read all the correspondence from the school.",
+      "Their correspondence lasted for years.",
+      "He kept the correspondence in a box."
     ],
-    "l1Hebrew": "התכתבות / התאמה"
+    "plainMeaning": "the exchange of letters or messages",
+    "everyday": "letters or messages between people",
+    "everydays": [
+      "letters",
+      "exchange of letters",
+      "letters"
+    ],
+    "trueMeaningPair": {
+      "correct": "She read all the letters from the school.",
+      "flippedLogic": "She read all the silence from the school."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She read all the letters from the school.",
+        "flippedLogic": "She read all the silence from the school."
+      },
+      {
+        "correct": "Their exchange of letters lasted for years.",
+        "flippedLogic": "Their argument lasted for years."
+      },
+      {
+        "correct": "He kept the letters in a box.",
+        "flippedLogic": "He kept the argument in a box."
+      }
+    ],
+    "decoys": [
+      "silence",
+      "argument"
+    ],
+    "hebrew": "התכתבות"
   },
   {
     "word": "corruption",
@@ -1694,16 +1856,43 @@
     "hebrew": "גביש"
   },
   {
-    "lemma": "cue",
-    "level": 6,
-    "chillSentence": "She gave me a subtle cue before starting her speech.",
-    "sharpSentence": "The software uses visual spatial cues to help users navigate the virtual environment.",
-    "l2Rephrase": "A signal to start an action.",
-    "synonymDistractors": [
-      "Loud musical chord",
-      "Hidden financial cost"
+    "word": "cue",
+    "difficulty": 6,
+    "sentences": [
+      "The actor waited for his cue.",
+      "The bell was our cue to leave.",
+      "She took the cue and began to sing."
     ],
-    "l1Hebrew": "רמז"
+    "plainMeaning": "a signal that tells someone when to do something",
+    "everyday": "signal to act",
+    "everydays": [
+      "signal",
+      "signal",
+      "signal"
+    ],
+    "trueMeaningPair": {
+      "correct": "The actor waited for his signal.",
+      "flippedLogic": "The actor waited for his mistake."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The actor waited for his signal.",
+        "flippedLogic": "The actor waited for his mistake."
+      },
+      {
+        "correct": "The bell was our signal to leave.",
+        "flippedLogic": "The bell was our delay to leave."
+      },
+      {
+        "correct": "She took the signal and began to sing.",
+        "flippedLogic": "She took the delay and began to sing."
+      }
+    ],
+    "decoys": [
+      "mistake",
+      "delay"
+    ],
+    "hebrew": "רמז"
   },
   {
     "word": "cure",
@@ -2309,16 +2498,43 @@
     "hebrew": "צפוף / סמיך"
   },
   {
-    "lemma": "dependence",
-    "level": 6,
-    "chillSentence": "His heavy reliance on coffee every morning is getting worse.",
-    "sharpSentence": "Economic dependence on a single export can destabilize a developing nation.",
-    "l2Rephrase": "relying heavily on someone or something",
-    "synonymDistractors": [
-      "complete independence",
-      "sudden separation"
+    "word": "dependence",
+    "difficulty": 6,
+    "sentences": [
+      "The country's dependence on oil is high.",
+      "Their dependence on each other grew.",
+      "The report warns of growing dependence."
     ],
-    "l1Hebrew": "תְּלוּת"
+    "plainMeaning": "the state of needing someone or something for support",
+    "everyday": "needing something to survive",
+    "everydays": [
+      "reliance",
+      "reliance",
+      "reliance"
+    ],
+    "trueMeaningPair": {
+      "correct": "The country's reliance on oil is high.",
+      "flippedLogic": "The country's strength on oil is high."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The country's reliance on oil is high.",
+        "flippedLogic": "The country's strength on oil is high."
+      },
+      {
+        "correct": "Their reliance on each other grew.",
+        "flippedLogic": "Their freedom on each other grew."
+      },
+      {
+        "correct": "The report warns of growing reliance.",
+        "flippedLogic": "The report warns of growing strength."
+      }
+    ],
+    "decoys": [
+      "freedom",
+      "strength"
+    ],
+    "hebrew": "תלות"
   },
   {
     "word": "depict",
@@ -2481,16 +2697,43 @@
     "l1Hebrew": "הִתְפַּתְּחוּתִי"
   },
   {
-    "lemma": "deviation",
-    "level": 6,
-    "chillSentence": "Taking a different route home added ten minutes to my drive.",
-    "sharpSentence": "Statistical analysis measures the standard deviation to determine data variability.",
-    "l2Rephrase": "a departure from the usual standard",
-    "synonymDistractors": [
-      "exact conformity",
-      "perfect alignment"
+    "word": "deviation",
+    "difficulty": 6,
+    "sentences": [
+      "There was a small deviation from the plan.",
+      "Any deviation from the rules is punished.",
+      "The test found one deviation in the results."
     ],
-    "l1Hebrew": "סְטִיָּה"
+    "plainMeaning": "a difference from what is normal or expected",
+    "everyday": "difference from the usual path",
+    "everydays": [
+      "difference",
+      "difference",
+      "difference"
+    ],
+    "trueMeaningPair": {
+      "correct": "There was a small difference from the plan.",
+      "flippedLogic": "There was a small match from the plan."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There was a small difference from the plan.",
+        "flippedLogic": "There was a small match from the plan."
+      },
+      {
+        "correct": "Any difference from the rules is punished.",
+        "flippedLogic": "Any match from the rules is punished."
+      },
+      {
+        "correct": "The test found one difference in the results.",
+        "flippedLogic": "The test found one match in the results."
+      }
+    ],
+    "decoys": [
+      "match",
+      "average"
+    ],
+    "hebrew": "סטייה"
   },
   {
     "word": "diagnose",
@@ -3054,17 +3297,43 @@
     "l1Hebrew": "נפרד, מבודד"
   },
   {
-    "lemma": "discrimination",
-    "level": 6,
-    "levelInteger": 6,
-    "chillSentence": "Our school has strict rules against any form of unfair discrimination.",
-    "sharpSentence": "Visual discrimination tests measure an infant's ability to tell different shapes apart.",
-    "l2Rephrase": "unfair treatment or distinguishing differences",
-    "synonymDistractors": [
-      "random selection",
-      "equal sharing"
+    "word": "discrimination",
+    "difficulty": 6,
+    "sentences": [
+      "The law bans discrimination at work.",
+      "She faced discrimination because of her age.",
+      "Open discrimination hurts whole communities."
     ],
-    "l1Hebrew": "אפליה, הבחנה"
+    "plainMeaning": "unfair treatment of people because of who they are",
+    "everyday": "unfair treatment of a group",
+    "everydays": [
+      "unfair treatment",
+      "unfair treatment",
+      "unfair treatment"
+    ],
+    "trueMeaningPair": {
+      "correct": "The law bans unfair treatment at work.",
+      "flippedLogic": "The law bans fairness at work."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The law bans unfair treatment at work.",
+        "flippedLogic": "The law bans fairness at work."
+      },
+      {
+        "correct": "She faced unfair treatment because of her age.",
+        "flippedLogic": "She faced praise because of her age."
+      },
+      {
+        "correct": "Open unfair treatment hurts whole communities.",
+        "flippedLogic": "Open fairness hurts whole communities."
+      }
+    ],
+    "decoys": [
+      "fairness",
+      "praise"
+    ],
+    "hebrew": "אפליה"
   },
   {
     "lemma": "displacement",
@@ -3093,17 +3362,43 @@
     "l1Hebrew": "ניתוח (לשם בדיקה)"
   },
   {
-    "lemma": "dissertation",
-    "level": 6,
-    "levelInteger": 6,
-    "chillSentence": "My older sister spent all night editing her long college dissertation.",
-    "sharpSentence": "Doctoral candidates must defend their doctoral dissertation before a panel of experts.",
-    "l2Rephrase": "a long academic research paper",
-    "synonymDistractors": [
-      "a brief poem",
-      "a casual email"
+    "word": "dissertation",
+    "difficulty": 6,
+    "sentences": [
+      "She is writing her dissertation on bees.",
+      "He defended his dissertation in June.",
+      "The dissertation took three years."
     ],
-    "l1Hebrew": "עבודת דוקטורט, דיסרטציה"
+    "plainMeaning": "a long piece of writing done for a university degree",
+    "everyday": "long academic paper",
+    "everydays": [
+      "long research paper",
+      "long research paper",
+      "long research paper"
+    ],
+    "trueMeaningPair": {
+      "correct": "She is writing her long research paper on bees.",
+      "flippedLogic": "She is writing her letter on bees."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is writing her long research paper on bees.",
+        "flippedLogic": "She is writing her letter on bees."
+      },
+      {
+        "correct": "He defended his long research paper in June.",
+        "flippedLogic": "He defended his poem in June."
+      },
+      {
+        "correct": "The long research paper took three years.",
+        "flippedLogic": "The poem took three years."
+      }
+    ],
+    "decoys": [
+      "letter",
+      "poem"
+    ],
+    "hebrew": "עבודת גמר"
   },
   {
     "word": "dissolve",
@@ -3145,17 +3440,43 @@
     "hebrew": "להמיס"
   },
   {
-    "lemma": "distribution",
-    "level": 6,
-    "levelInteger": 6,
-    "chillSentence": "We helped with the food distribution at the local community center.",
-    "sharpSentence": "Statistical analysis showed a normal distribution of test scores among students.",
-    "l2Rephrase": "how things are shared out",
-    "synonymDistractors": [
-      "gathering together",
-      "hidden storage"
+    "word": "distribution",
+    "difficulty": 6,
+    "sentences": [
+      "The distribution of food began at dawn.",
+      "The distribution of wealth is uneven.",
+      "The company handles the distribution of books."
     ],
-    "l1Hebrew": "הפצה, התפלגות"
+    "plainMeaning": "the act of giving out or spreading something among many",
+    "everyday": "spreading out among people or places",
+    "everydays": [
+      "handing out",
+      "sharing out",
+      "delivery"
+    ],
+    "trueMeaningPair": {
+      "correct": "The handing out of food began at dawn.",
+      "flippedLogic": "The collection of food began at dawn."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The handing out of food began at dawn.",
+        "flippedLogic": "The collection of food began at dawn."
+      },
+      {
+        "correct": "The sharing out of wealth is uneven.",
+        "flippedLogic": "The shortage of wealth is uneven."
+      },
+      {
+        "correct": "The company handles the delivery of books.",
+        "flippedLogic": "The company handles the collection of books."
+      }
+    ],
+    "decoys": [
+      "collection",
+      "shortage"
+    ],
+    "hebrew": "חלוקה"
   },
   {
     "lemma": "disturbance",
