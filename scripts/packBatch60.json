@@ -1,0 +1,308 @@
+[
+ {
+  "word": "bat",
+  "sentences": [
+   "A bat flew out of the cave.",
+   "The bat sleeps upside down.",
+   "We saw a bat at dusk."
+  ],
+  "plainMeaning": "a small animal like a mouse with wings that flies at night",
+  "everyday": "small animal that flies at night",
+  "everydays": [
+   "small animal that flies at night",
+   "small animal that flies at night",
+   "small animal that flies at night"
+  ],
+  "hebrew": "עטלף",
+  "decoys": [
+   "mouse",
+   "frog"
+  ],
+  "pairs": [
+   [
+    "A small animal that flies at night flew out of the cave.",
+    "A mouse flew out of the cave."
+   ],
+   [
+    "The small animal that flies at night sleeps upside down.",
+    "The frog sleeps upside down."
+   ],
+   [
+    "We saw a small animal that flies at night at dusk.",
+    "We saw a mouse at dusk."
+   ]
+  ]
+ },
+ {
+  "word": "beam",
+  "sentences": [
+   "The roof is held up by a beam.",
+   "The beam cracked.",
+   "The workers lifted the beam."
+  ],
+  "plainMeaning": "a long thick piece of wood or metal that holds up part of a building",
+  "everyday": "long thick piece of wood in a building",
+  "everydays": [
+   "long thick piece of wood in a building",
+   "long thick piece of wood in a building",
+   "long thick piece of wood in a building"
+  ],
+  "hebrew": "קורה",
+  "decoys": [
+   "window",
+   "carpet"
+  ],
+  "pairs": [
+   [
+    "The roof is held up by a long thick piece of wood in a building.",
+    "The roof is held up by a window."
+   ],
+   [
+    "The long thick piece of wood in a building cracked.",
+    "The carpet cracked."
+   ],
+   [
+    "The workers lifted the long thick piece of wood in a building.",
+    "The workers lifted the carpet."
+   ]
+  ]
+ },
+ {
+  "word": "basin",
+  "sentences": [
+   "She filled the basin with water.",
+   "He washed his hands in the basin.",
+   "The basin was empty."
+  ],
+  "plainMeaning": "a wide round bowl that you fill with water for washing",
+  "everyday": "wide bowl for washing",
+  "everydays": [
+   "wide bowl for washing",
+   "wide bowl for washing",
+   "wide bowl for washing"
+  ],
+  "hebrew": "אגן",
+  "decoys": [
+   "ladder",
+   "pillow"
+  ],
+  "pairs": [
+   [
+    "She filled the wide bowl for washing with water.",
+    "She filled the ladder with water."
+   ],
+   [
+    "He washed his hands in the wide bowl for washing.",
+    "He washed his hands in the pillow."
+   ],
+   [
+    "The wide bowl for washing was empty.",
+    "The ladder was empty."
+   ]
+  ]
+ },
+ {
+  "word": "atom",
+  "sentences": [
+   "Scientists studied the atom.",
+   "Every atom is very small.",
+   "The atom has a center called a nucleus."
+  ],
+  "plainMeaning": "a tiny particle that everything is made of",
+  "everyday": "tiny particle that matter is made of",
+  "everydays": [
+   "tiny particle that matter is made of",
+   "tiny particle that matter is made of",
+   "tiny particle that matter is made of"
+  ],
+  "hebrew": "אטום",
+  "decoys": [
+   "star",
+   "rock"
+  ],
+  "pairs": [
+   [
+    "Scientists studied the tiny particle that matter is made of.",
+    "Scientists studied the star."
+   ],
+   [
+    "Every tiny particle that matter is made of is very small.",
+    "Every rock is very small."
+   ],
+   [
+    "The tiny particle that matter is made of has a center called a nucleus.",
+    "The star has a center called a nucleus."
+   ]
+  ]
+ },
+ {
+  "word": "calculator",
+  "sentences": [
+   "Use a calculator for the sum.",
+   "He pressed the button on the calculator.",
+   "My calculator needs a new battery."
+  ],
+  "plainMeaning": "a small machine that you use to do math",
+  "everyday": "small machine that does math",
+  "everydays": [
+   "small machine that does math",
+   "small machine that does math",
+   "small machine that does math"
+  ],
+  "hebrew": "מחשבון",
+  "decoys": [
+   "clock",
+   "radio"
+  ],
+  "pairs": [
+   [
+    "Use a small machine that does math for the sum.",
+    "Use a clock for the sum."
+   ],
+   [
+    "He pressed the button on the small machine that does math.",
+    "He pressed the button on the radio."
+   ],
+   [
+    "My small machine that does math needs a new battery.",
+    "My radio needs a new battery."
+   ]
+  ]
+ },
+ {
+  "word": "clip",
+  "sentences": [
+   "She put a clip on the papers.",
+   "The clip fell off the page.",
+   "I need a clip for these papers."
+  ],
+  "plainMeaning": "a small piece of metal or plastic that holds things together",
+  "everyday": "small metal piece that holds papers together",
+  "everydays": [
+   "small metal piece that holds papers together",
+   "small metal piece that holds papers together",
+   "small metal piece that holds papers together"
+  ],
+  "hebrew": "מהדק",
+  "decoys": [
+   "coin",
+   "key"
+  ],
+  "pairs": [
+   [
+    "She put a small metal piece that holds papers together on the papers.",
+    "She put a coin on the papers."
+   ],
+   [
+    "The small metal piece that holds papers together fell off the page.",
+    "The key fell off the page."
+   ],
+   [
+    "I need a small metal piece that holds papers together for these papers.",
+    "I need a coin for these papers."
+   ]
+  ]
+ },
+ {
+  "word": "colony",
+  "sentences": [
+   "The ants built a colony under the tree.",
+   "The colony has thousands of bees.",
+   "The queen protects the colony."
+  ],
+  "plainMeaning": "a large group of animals or insects that live together",
+  "everyday": "group of animals that live together",
+  "everydays": [
+   "group of animals that live together",
+   "group of animals that live together",
+   "group of animals that live together"
+  ],
+  "hebrew": "מושבה",
+  "decoys": [
+   "pond",
+   "tower"
+  ],
+  "pairs": [
+   [
+    "The ants built a group of animals that live together under the tree.",
+    "The ants built a pond under the tree."
+   ],
+   [
+    "The group of animals that live together has thousands of bees.",
+    "The tower has thousands of bees."
+   ],
+   [
+    "The queen protects the group of animals that live together.",
+    "The queen protects the pond."
+   ]
+  ]
+ },
+ {
+  "word": "aluminum",
+  "sentences": [
+   "The can is made of aluminum.",
+   "He wrapped the food in aluminum foil.",
+   "Planes use aluminum to stay light."
+  ],
+  "plainMeaning": "a light silver metal used for cans and planes",
+  "everyday": "light silver metal",
+  "everydays": [
+   "light silver metal",
+   "light silver metal",
+   "light silver metal"
+  ],
+  "hebrew": "אלומיניום",
+  "decoys": [
+   "wood",
+   "glass"
+  ],
+  "pairs": [
+   [
+    "The can is made of light silver metal.",
+    "The can is made of wood."
+   ],
+   [
+    "He wrapped the food in light silver metal foil.",
+    "He wrapped the food in glass foil."
+   ],
+   [
+    "Planes use light silver metal to stay light.",
+    "Planes use wood to stay light."
+   ]
+  ]
+ },
+ {
+  "word": "axis",
+  "sentences": [
+   "The Earth spins on an axis.",
+   "The wheel turns around the axis.",
+   "Draw a line along the axis."
+  ],
+  "plainMeaning": "an imaginary line that something turns around",
+  "everyday": "imaginary line a thing turns around",
+  "everydays": [
+   "imaginary line a thing turns around",
+   "imaginary line a thing turns around",
+   "imaginary line a thing turns around"
+  ],
+  "hebrew": "ציר",
+  "decoys": [
+   "corner",
+   "surface"
+  ],
+  "pairs": [
+   [
+    "The Earth spins on an imaginary line a thing turns around.",
+    "The Earth spins on a corner."
+   ],
+   [
+    "The wheel turns around the imaginary line a thing turns around.",
+    "The wheel turns around the surface."
+   ],
+   [
+    "Draw a line along the imaginary line a thing turns around.",
+    "Draw a line along the corner."
+   ]
+  ]
+ }
+]

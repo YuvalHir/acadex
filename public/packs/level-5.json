@@ -1026,16 +1026,43 @@
     "l1Hebrew": "גובה"
   },
   {
-    "lemma": "aluminum",
-    "level": 5,
-    "chillSentence": "We wrapped the leftover food in shiny aluminum foil.",
-    "sharpSentence": "Lightweight aluminum alloys are widely utilized in modern aerospace manufacturing to reduce structural weight.",
-    "l2Rephrase": "A silvery lightweight metal",
-    "synonymDistractors": [
-      "heavy iron ore",
-      "pure glass material"
+    "word": "aluminum",
+    "difficulty": 5,
+    "sentences": [
+      "The can is made of aluminum.",
+      "He wrapped the food in aluminum foil.",
+      "Planes use aluminum to stay light."
     ],
-    "l1Hebrew": "אלומיניום"
+    "plainMeaning": "a light silver metal used for cans and planes",
+    "everyday": "light silver metal",
+    "everydays": [
+      "light silver metal",
+      "light silver metal",
+      "light silver metal"
+    ],
+    "trueMeaningPair": {
+      "correct": "The can is made of light silver metal.",
+      "flippedLogic": "The can is made of wood."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The can is made of light silver metal.",
+        "flippedLogic": "The can is made of wood."
+      },
+      {
+        "correct": "He wrapped the food in light silver metal foil.",
+        "flippedLogic": "He wrapped the food in glass foil."
+      },
+      {
+        "correct": "Planes use light silver metal to stay light.",
+        "flippedLogic": "Planes use wood to stay light."
+      }
+    ],
+    "decoys": [
+      "wood",
+      "glass"
+    ],
+    "hebrew": "אלומיניום"
   },
   {
     "lemma": "amino",
@@ -1639,16 +1666,43 @@
     "hebrew": "אתלטי"
   },
   {
-    "lemma": "atom",
-    "level": 5,
-    "chillSentence": "Every single solid object in the universe is made of tiny atoms.",
-    "sharpSentence": "A single carbon atom consists of protons, neutrons, and electrons interacting in a microscopic space.",
-    "l2Rephrase": "The basic unit of a chemical element",
-    "synonymDistractors": [
-      "Massive planet",
-      "Invisible energy wave"
+    "word": "atom",
+    "difficulty": 5,
+    "sentences": [
+      "Scientists studied the atom.",
+      "Every atom is very small.",
+      "The atom has a center called a nucleus."
     ],
-    "l1Hebrew": "אטום"
+    "plainMeaning": "a tiny particle that everything is made of",
+    "everyday": "tiny particle that matter is made of",
+    "everydays": [
+      "tiny particle that matter is made of",
+      "tiny particle that matter is made of",
+      "tiny particle that matter is made of"
+    ],
+    "trueMeaningPair": {
+      "correct": "Scientists studied the tiny particle that matter is made of.",
+      "flippedLogic": "Scientists studied the star."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Scientists studied the tiny particle that matter is made of.",
+        "flippedLogic": "Scientists studied the star."
+      },
+      {
+        "correct": "Every tiny particle that matter is made of is very small.",
+        "flippedLogic": "Every rock is very small."
+      },
+      {
+        "correct": "The tiny particle that matter is made of has a center called a nucleus.",
+        "flippedLogic": "The star has a center called a nucleus."
+      }
+    ],
+    "decoys": [
+      "star",
+      "rock"
+    ],
+    "hebrew": "אטום"
   },
   {
     "lemma": "atomic",
@@ -1774,16 +1828,43 @@
     "l1Hebrew": "אקסיומה"
   },
   {
-    "lemma": "axis",
-    "level": 5,
-    "chillSentence": "The globe spins slowly on its tilted physical axis.",
-    "sharpSentence": "Cartesian coordinates use a horizontal x-axis and vertical y-axis to plot data points.",
-    "l2Rephrase": "An imaginary line about which something rotates.",
-    "synonymDistractors": [
-      "Random point",
-      "Outer edge"
+    "word": "axis",
+    "difficulty": 5,
+    "sentences": [
+      "The Earth spins on an axis.",
+      "The wheel turns around the axis.",
+      "Draw a line along the axis."
     ],
-    "l1Hebrew": "ציר"
+    "plainMeaning": "an imaginary line that something turns around",
+    "everyday": "imaginary line a thing turns around",
+    "everydays": [
+      "imaginary line a thing turns around",
+      "imaginary line a thing turns around",
+      "imaginary line a thing turns around"
+    ],
+    "trueMeaningPair": {
+      "correct": "The Earth spins on an imaginary line a thing turns around.",
+      "flippedLogic": "The Earth spins on a corner."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The Earth spins on an imaginary line a thing turns around.",
+        "flippedLogic": "The Earth spins on a corner."
+      },
+      {
+        "correct": "The wheel turns around the imaginary line a thing turns around.",
+        "flippedLogic": "The wheel turns around the surface."
+      },
+      {
+        "correct": "Draw a line along the imaginary line a thing turns around.",
+        "flippedLogic": "Draw a line along the corner."
+      }
+    ],
+    "decoys": [
+      "corner",
+      "surface"
+    ],
+    "hebrew": "ציר"
   },
   {
     "word": "backward",
@@ -1939,40 +2020,121 @@
     "hebrew": "חבית"
   },
   {
-    "lemma": "basin",
-    "level": 5,
-    "chillSentence": "He washed his hands in the small bathroom basin.",
-    "sharpSentence": "Geologists studied the sedimentary deposits found within the massive mountain basin.",
-    "l2Rephrase": "A bowl for washing or natural depression.",
-    "synonymDistractors": [
-      "elevated peak",
-      "flat desert"
+    "word": "basin",
+    "difficulty": 5,
+    "sentences": [
+      "She filled the basin with water.",
+      "He washed his hands in the basin.",
+      "The basin was empty."
     ],
-    "l1Hebrew": "אגן, כיור"
+    "plainMeaning": "a wide round bowl that you fill with water for washing",
+    "everyday": "wide bowl for washing",
+    "everydays": [
+      "wide bowl for washing",
+      "wide bowl for washing",
+      "wide bowl for washing"
+    ],
+    "trueMeaningPair": {
+      "correct": "She filled the wide bowl for washing with water.",
+      "flippedLogic": "She filled the ladder with water."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She filled the wide bowl for washing with water.",
+        "flippedLogic": "She filled the ladder with water."
+      },
+      {
+        "correct": "He washed his hands in the wide bowl for washing.",
+        "flippedLogic": "He washed his hands in the pillow."
+      },
+      {
+        "correct": "The wide bowl for washing was empty.",
+        "flippedLogic": "The ladder was empty."
+      }
+    ],
+    "decoys": [
+      "ladder",
+      "pillow"
+    ],
+    "hebrew": "אגן"
   },
   {
-    "lemma": "bat",
-    "level": 5,
-    "chillSentence": "The young boy swung his baseball bat with all his might.",
-    "sharpSentence": "Researchers tracked the nocturnal flight patterns of the insectivorous bat.",
-    "l2Rephrase": "A flying mammal or sports club.",
-    "synonymDistractors": [
-      "swimming fish",
-      "climbing cat"
+    "word": "bat",
+    "difficulty": 5,
+    "sentences": [
+      "A bat flew out of the cave.",
+      "The bat sleeps upside down.",
+      "We saw a bat at dusk."
     ],
-    "l1Hebrew": "עטלף, מחבט"
+    "plainMeaning": "a small animal like a mouse with wings that flies at night",
+    "everyday": "small animal that flies at night",
+    "everydays": [
+      "small animal that flies at night",
+      "small animal that flies at night",
+      "small animal that flies at night"
+    ],
+    "trueMeaningPair": {
+      "correct": "A small animal that flies at night flew out of the cave.",
+      "flippedLogic": "A mouse flew out of the cave."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A small animal that flies at night flew out of the cave.",
+        "flippedLogic": "A mouse flew out of the cave."
+      },
+      {
+        "correct": "The small animal that flies at night sleeps upside down.",
+        "flippedLogic": "The frog sleeps upside down."
+      },
+      {
+        "correct": "We saw a small animal that flies at night at dusk.",
+        "flippedLogic": "We saw a mouse at dusk."
+      }
+    ],
+    "decoys": [
+      "mouse",
+      "frog"
+    ],
+    "hebrew": "עטלף"
   },
   {
-    "lemma": "beam",
-    "level": 5,
-    "chillSentence": "A bright beam of sunlight shone through the window.",
-    "sharpSentence": "The laser beam was focused precisely to measure the distance.",
-    "l2Rephrase": "A ray of light or support timber.",
-    "synonymDistractors": [
-      "dark shadow",
-      "thick cloud"
+    "word": "beam",
+    "difficulty": 5,
+    "sentences": [
+      "The roof is held up by a beam.",
+      "The beam cracked.",
+      "The workers lifted the beam."
     ],
-    "l1Hebrew": "קרן אור, קורה"
+    "plainMeaning": "a long thick piece of wood or metal that holds up part of a building",
+    "everyday": "long thick piece of wood in a building",
+    "everydays": [
+      "long thick piece of wood in a building",
+      "long thick piece of wood in a building",
+      "long thick piece of wood in a building"
+    ],
+    "trueMeaningPair": {
+      "correct": "The roof is held up by a long thick piece of wood in a building.",
+      "flippedLogic": "The roof is held up by a window."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The roof is held up by a long thick piece of wood in a building.",
+        "flippedLogic": "The roof is held up by a window."
+      },
+      {
+        "correct": "The long thick piece of wood in a building cracked.",
+        "flippedLogic": "The carpet cracked."
+      },
+      {
+        "correct": "The workers lifted the long thick piece of wood in a building.",
+        "flippedLogic": "The workers lifted the carpet."
+      }
+    ],
+    "decoys": [
+      "window",
+      "carpet"
+    ],
+    "hebrew": "קורה"
   },
   {
     "lemma": "behavioral",
@@ -2531,16 +2693,43 @@
     "l1Hebrew": "חישוב"
   },
   {
-    "lemma": "calculator",
-    "level": 5,
-    "chillSentence": "She used a pocket calculator to check her math homework.",
-    "sharpSentence": "Engineers rely on a scientific calculator for precise structural equations.",
-    "l2Rephrase": "device that performs math operations",
-    "synonymDistractors": [
-      "digital watch",
-      "computer screen"
+    "word": "calculator",
+    "difficulty": 5,
+    "sentences": [
+      "Use a calculator for the sum.",
+      "He pressed the button on the calculator.",
+      "My calculator needs a new battery."
     ],
-    "l1Hebrew": "מחשבון"
+    "plainMeaning": "a small machine that you use to do math",
+    "everyday": "small machine that does math",
+    "everydays": [
+      "small machine that does math",
+      "small machine that does math",
+      "small machine that does math"
+    ],
+    "trueMeaningPair": {
+      "correct": "Use a small machine that does math for the sum.",
+      "flippedLogic": "Use a clock for the sum."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Use a small machine that does math for the sum.",
+        "flippedLogic": "Use a clock for the sum."
+      },
+      {
+        "correct": "He pressed the button on the small machine that does math.",
+        "flippedLogic": "He pressed the button on the radio."
+      },
+      {
+        "correct": "My small machine that does math needs a new battery.",
+        "flippedLogic": "My radio needs a new battery."
+      }
+    ],
+    "decoys": [
+      "clock",
+      "radio"
+    ],
+    "hebrew": "מחשבון"
   },
   {
     "lemma": "calculus",
@@ -3383,16 +3572,43 @@
     "hebrew": "מרפאה"
   },
   {
-    "lemma": "clip",
-    "level": 5,
-    "chillSentence": "Please use a paper clip to hold these documents together.",
-    "sharpSentence": "Researchers analyzed a short video clip showing cellular mitosis under high magnification.",
-    "l2Rephrase": "a small fastener or video segment",
-    "synonymDistractors": [
-      "sharp blade",
-      "loose thread"
+    "word": "clip",
+    "difficulty": 5,
+    "sentences": [
+      "She put a clip on the papers.",
+      "The clip fell off the page.",
+      "I need a clip for these papers."
     ],
-    "l1Hebrew": "אטב / קטע"
+    "plainMeaning": "a small piece of metal or plastic that holds things together",
+    "everyday": "small metal piece that holds papers together",
+    "everydays": [
+      "small metal piece that holds papers together",
+      "small metal piece that holds papers together",
+      "small metal piece that holds papers together"
+    ],
+    "trueMeaningPair": {
+      "correct": "She put a small metal piece that holds papers together on the papers.",
+      "flippedLogic": "She put a coin on the papers."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She put a small metal piece that holds papers together on the papers.",
+        "flippedLogic": "She put a coin on the papers."
+      },
+      {
+        "correct": "The small metal piece that holds papers together fell off the page.",
+        "flippedLogic": "The key fell off the page."
+      },
+      {
+        "correct": "I need a small metal piece that holds papers together for these papers.",
+        "flippedLogic": "I need a coin for these papers."
+      }
+    ],
+    "decoys": [
+      "coin",
+      "key"
+    ],
+    "hebrew": "מהדק"
   },
   {
     "lemma": "clone",
@@ -3533,16 +3749,43 @@
     "l1Hebrew": "קולוניאלי / שלטוני-מושבתי"
   },
   {
-    "lemma": "colony",
-    "level": 5,
-    "chillSentence": "The busy ants built a massive colony under the patio.",
-    "sharpSentence": "Researchers observed how the bacterial colony grew rapidly inside the petri dish.",
-    "l2Rephrase": "Group of animals or people living together",
-    "synonymDistractors": [
-      "Musical instrument",
-      "Metallic object"
+    "word": "colony",
+    "difficulty": 5,
+    "sentences": [
+      "The ants built a colony under the tree.",
+      "The colony has thousands of bees.",
+      "The queen protects the colony."
     ],
-    "l1Hebrew": "מושבה"
+    "plainMeaning": "a large group of animals or insects that live together",
+    "everyday": "group of animals that live together",
+    "everydays": [
+      "group of animals that live together",
+      "group of animals that live together",
+      "group of animals that live together"
+    ],
+    "trueMeaningPair": {
+      "correct": "The ants built a group of animals that live together under the tree.",
+      "flippedLogic": "The ants built a pond under the tree."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The ants built a group of animals that live together under the tree.",
+        "flippedLogic": "The ants built a pond under the tree."
+      },
+      {
+        "correct": "The group of animals that live together has thousands of bees.",
+        "flippedLogic": "The tower has thousands of bees."
+      },
+      {
+        "correct": "The queen protects the group of animals that live together.",
+        "flippedLogic": "The queen protects the pond."
+      }
+    ],
+    "decoys": [
+      "pond",
+      "tower"
+    ],
+    "hebrew": "מושבה"
   },
   {
     "word": "comma",
