@@ -1584,17 +1584,43 @@
     "l1Hebrew": "בחצי הדרך"
   },
   {
-    "lemma": "handout",
-    "level": 7,
-    "levelInt": 7,
-    "chillSentence": "The professor gave everyone a helpful grammar handout before the quiz.",
-    "sharpSentence": "Students gathered around the podium to retrieve the weekly laboratory protocol handout.",
-    "l2Rephrase": "printed information sheet distributed",
-    "synonymDistractors": [
-      "charity donation",
-      "manual labor"
+    "word": "handout",
+    "difficulty": 7,
+    "sentences": [
+      "The teacher gave us a handout.",
+      "I lost the handout.",
+      "Read the handout before class."
     ],
-    "l1Hebrew": "דף עזר / חלוקת נדבה"
+    "plainMeaning": "a page of information that a teacher gives to students",
+    "everyday": "page given out to students",
+    "everydays": [
+      "page given out to students",
+      "page given out to students",
+      "page given out to students"
+    ],
+    "trueMeaningPair": {
+      "correct": "The teacher gave us a page given out to students.",
+      "flippedLogic": "The teacher gave us an exam."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The teacher gave us a page given out to students.",
+        "flippedLogic": "The teacher gave us an exam."
+      },
+      {
+        "correct": "I lost the page given out to students.",
+        "flippedLogic": "I lost the invoice."
+      },
+      {
+        "correct": "Read the page given out to students before class.",
+        "flippedLogic": "Read the exam before class."
+      }
+    ],
+    "decoys": [
+      "exam",
+      "invoice"
+    ],
+    "hebrew": "דף עזר"
   },
   {
     "word": "harvest",
@@ -1972,28 +1998,82 @@
     "hebrew": "אופקי"
   },
   {
-    "lemma": "hormone",
-    "level": 7,
-    "chillSentence": "Exercise helps release a hormone that improves your overall mood instantly.",
-    "sharpSentence": "Endocrinologists investigate how peptide hormone receptors regulate cellular metabolism and signal transduction pathways.",
-    "l2Rephrase": "Chemical messenger in the body",
-    "synonymDistractors": [
-      "Blood platelet",
-      "Digestive enzyme"
+    "word": "hormone",
+    "difficulty": 7,
+    "sentences": [
+      "The body makes a hormone that controls growth.",
+      "A hormone tells the body to grow.",
+      "The gland releases the hormone into the blood."
     ],
-    "l1Hebrew": "הורמון"
+    "plainMeaning": "a chemical made in the body that controls how it grows and works",
+    "everyday": "chemical made in the body",
+    "everydays": [
+      "chemical made in the body",
+      "chemical made in the body",
+      "chemical made in the body"
+    ],
+    "trueMeaningPair": {
+      "correct": "The body makes a chemical made in the body that controls growth.",
+      "flippedLogic": "The body makes a vitamin that controls growth."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The body makes a chemical made in the body that controls growth.",
+        "flippedLogic": "The body makes a vitamin that controls growth."
+      },
+      {
+        "correct": "A chemical made in the body tells the body to grow.",
+        "flippedLogic": "A germ tells the body to grow."
+      },
+      {
+        "correct": "The gland releases the chemical made in the body into the blood.",
+        "flippedLogic": "The gland releases the vitamin into the blood."
+      }
+    ],
+    "decoys": [
+      "vitamin",
+      "germ"
+    ],
+    "hebrew": "הורמון"
   },
   {
-    "lemma": "hydrogen",
-    "level": 7,
-    "chillSentence": "Water is made from two atoms of hydrogen and one of oxygen.",
-    "sharpSentence": "Clean energy researchers develop fuel cells that generate electricity using pure hydrogen and oxygen gas.",
-    "l2Rephrase": "Lightweight chemical element gas",
-    "synonymDistractors": [
-      "Carbon dioxide",
-      "Nitrogen atom"
+    "word": "hydrogen",
+    "difficulty": 7,
+    "sentences": [
+      "Water contains hydrogen and oxygen.",
+      "The balloon was filled with hydrogen.",
+      "Scientists use hydrogen as fuel."
     ],
-    "l1Hebrew": "מימן"
+    "plainMeaning": "the lightest gas, which is found in water",
+    "everyday": "very light gas",
+    "everydays": [
+      "very light gas",
+      "very light gas",
+      "very light gas"
+    ],
+    "trueMeaningPair": {
+      "correct": "Water contains very light gas and oxygen.",
+      "flippedLogic": "Water contains iron and oxygen."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Water contains very light gas and oxygen.",
+        "flippedLogic": "Water contains iron and oxygen."
+      },
+      {
+        "correct": "The balloon was filled with very light gas.",
+        "flippedLogic": "The balloon was filled with sand."
+      },
+      {
+        "correct": "Scientists use very light gas as fuel.",
+        "flippedLogic": "Scientists use sand as fuel."
+      }
+    ],
+    "decoys": [
+      "iron",
+      "sand"
+    ],
+    "hebrew": "מימן"
   },
   {
     "word": "identical",

@@ -1,0 +1,342 @@
+[
+ {
+  "word": "cylinder",
+  "sentences": [
+   "A can is shaped like a cylinder.",
+   "The cylinder has two flat circles.",
+   "He drew a cylinder on the board."
+  ],
+  "plainMeaning": "a solid shape like a tube with two flat round ends",
+  "everyday": "tube-shaped solid with round ends",
+  "everydays": [
+   "tube-shaped solid with round ends",
+   "tube-shaped solid with round ends",
+   "tube-shaped solid with round ends"
+  ],
+  "hebrew": "גליל",
+  "decoys": [
+   "cube",
+   "cone"
+  ],
+  "pairs": [
+   [
+    "A can is shaped like a tube-shaped solid with round ends.",
+    "A can is shaped like a cube."
+   ],
+   [
+    "The tube-shaped solid with round ends has two flat circles.",
+    "The cone has two flat circles."
+   ],
+   [
+    "He drew a tube-shaped solid with round ends on the board.",
+    "He drew a cube on the board."
+   ]
+  ]
+ },
+ {
+  "word": "diameter",
+  "sentences": [
+   "Measure the diameter with a ruler.",
+   "The diameter is twice the radius.",
+   "The pipe has a diameter of ten centimeters."
+  ],
+  "plainMeaning": "the distance across a circle, measured through its center",
+  "everyday": "distance across a circle",
+  "everydays": [
+   "distance across a circle",
+   "distance across a circle",
+   "distance across a circle"
+  ],
+  "hebrew": "קוטר",
+  "decoys": [
+   "speed",
+   "length"
+  ],
+  "pairs": [
+   [
+    "Measure the distance across a circle with a ruler.",
+    "Measure the speed with a ruler."
+   ],
+   [
+    "The distance across a circle is twice the radius.",
+    "The speed is twice the radius."
+   ],
+   [
+    "The pipe has a distance across a circle of ten centimeters.",
+    "The pipe has a speed of ten centimeters."
+   ]
+  ]
+ },
+ {
+  "word": "donor",
+  "sentences": [
+   "The donor gave blood.",
+   "We thanked the donor.",
+   "A kind donor gave money for the school."
+  ],
+  "plainMeaning": "a person who gives something, such as blood or money, to help others",
+  "everyday": "person who gives blood or money to help",
+  "everydays": [
+   "person who gives blood or money to help",
+   "person who gives blood or money to help",
+   "person who gives blood or money to help"
+  ],
+  "hebrew": "תורם",
+  "decoys": [
+   "patient",
+   "thief"
+  ],
+  "pairs": [
+   [
+    "The person who gives blood or money to help gave blood.",
+    "The patient gave blood."
+   ],
+   [
+    "We thanked the person who gives blood or money to help.",
+    "We thanked the thief."
+   ],
+   [
+    "A kind person who gives blood or money to help gave money for the school.",
+    "A kind thief gave money for the school."
+   ]
+  ]
+ },
+ {
+  "word": "dialect",
+  "sentences": [
+   "People in the north speak a different dialect.",
+   "I could not understand the local dialect.",
+   "The dialect has words that others do not know."
+  ],
+  "plainMeaning": "a form of a language that is spoken in one area",
+  "everyday": "form of a language used in one area",
+  "everydays": [
+   "form of a language used in one area",
+   "form of a language used in one area",
+   "form of a language used in one area"
+  ],
+  "hebrew": "ניב",
+  "decoys": [
+   "alphabet",
+   "dictionary"
+  ],
+  "pairs": [
+   [
+    "People in the north speak a different form of a language used in one area.",
+    "People in the north speak a different alphabet."
+   ],
+   [
+    "I could not understand the local form of a language used in one area.",
+    "I could not understand the local alphabet."
+   ],
+   [
+    "The form of a language used in one area has words that others do not know.",
+    "The dictionary has words that others do not know."
+   ]
+  ]
+ },
+ {
+  "word": "appendix",
+  "sentences": [
+   "Look at the appendix for the tables.",
+   "The map is in the appendix.",
+   "The author added an appendix."
+  ],
+  "plainMeaning": "an extra section at the end of a book with more information",
+  "everyday": "extra section at the end of a book",
+  "everydays": [
+   "extra section at the end of a book",
+   "extra section at the end of a book",
+   "extra section at the end of a book"
+  ],
+  "hebrew": "נספח",
+  "decoys": [
+   "cover",
+   "title"
+  ],
+  "pairs": [
+   [
+    "Look at the extra section at the end of a book for the tables.",
+    "Look at the cover for the tables."
+   ],
+   [
+    "The map is in the extra section at the end of a book.",
+    "The map is in the title."
+   ],
+   [
+    "The author added an extra section at the end of a book.",
+    "The author added a title."
+   ]
+  ]
+ },
+ {
+  "word": "bracket",
+  "sentences": [
+   "The shelf hangs on a bracket.",
+   "He screwed the bracket to the wall.",
+   "The bracket is rusty."
+  ],
+  "plainMeaning": "a metal support fixed to a wall that holds up a shelf",
+  "everyday": "metal support that holds a shelf",
+  "everydays": [
+   "metal support that holds a shelf",
+   "metal support that holds a shelf",
+   "metal support that holds a shelf"
+  ],
+  "hebrew": "תושבת",
+  "decoys": [
+   "carpet",
+   "lamp"
+  ],
+  "pairs": [
+   [
+    "The shelf hangs on a metal support that holds a shelf.",
+    "The shelf hangs on a carpet."
+   ],
+   [
+    "He screwed the metal support that holds a shelf to the wall.",
+    "He screwed the lamp to the wall."
+   ],
+   [
+    "The metal support that holds a shelf is rusty.",
+    "The carpet is rusty."
+   ]
+  ]
+ },
+ {
+  "word": "artwork",
+  "sentences": [
+   "The museum bought the artwork.",
+   "She hung the artwork in the hall.",
+   "The artwork sold for a lot of money."
+  ],
+  "plainMeaning": "a painting, drawing or sculpture made as art",
+  "everyday": "painting or sculpture",
+  "everydays": [
+   "painting or sculpture",
+   "painting or sculpture",
+   "painting or sculpture"
+  ],
+  "hebrew": "יצירת אמנות",
+  "decoys": [
+   "tool",
+   "toy"
+  ],
+  "pairs": [
+   [
+    "The museum bought the painting or sculpture.",
+    "The museum bought the tool."
+   ],
+   [
+    "She hung the painting or sculpture in the hall.",
+    "She hung the toy in the hall."
+   ],
+   [
+    "The painting or sculpture sold for a lot of money.",
+    "The toy sold for a lot of money."
+   ]
+  ]
+ },
+ {
+  "word": "handout",
+  "sentences": [
+   "The teacher gave us a handout.",
+   "I lost the handout.",
+   "Read the handout before class."
+  ],
+  "plainMeaning": "a page of information that a teacher gives to students",
+  "everyday": "page given out to students",
+  "everydays": [
+   "page given out to students",
+   "page given out to students",
+   "page given out to students"
+  ],
+  "hebrew": "דף עזר",
+  "decoys": [
+   "exam",
+   "invoice"
+  ],
+  "pairs": [
+   [
+    "The teacher gave us a page given out to students.",
+    "The teacher gave us an exam."
+   ],
+   [
+    "I lost the page given out to students.",
+    "I lost the invoice."
+   ],
+   [
+    "Read the page given out to students before class.",
+    "Read the exam before class."
+   ]
+  ]
+ },
+ {
+  "word": "hydrogen",
+  "sentences": [
+   "Water contains hydrogen and oxygen.",
+   "The balloon was filled with hydrogen.",
+   "Scientists use hydrogen as fuel."
+  ],
+  "plainMeaning": "the lightest gas, which is found in water",
+  "everyday": "very light gas",
+  "everydays": [
+   "very light gas",
+   "very light gas",
+   "very light gas"
+  ],
+  "hebrew": "מימן",
+  "decoys": [
+   "iron",
+   "sand"
+  ],
+  "pairs": [
+   [
+    "Water contains very light gas and oxygen.",
+    "Water contains iron and oxygen."
+   ],
+   [
+    "The balloon was filled with very light gas.",
+    "The balloon was filled with sand."
+   ],
+   [
+    "Scientists use very light gas as fuel.",
+    "Scientists use sand as fuel."
+   ]
+  ]
+ },
+ {
+  "word": "hormone",
+  "sentences": [
+   "The body makes a hormone that controls growth.",
+   "A hormone tells the body to grow.",
+   "The gland releases the hormone into the blood."
+  ],
+  "plainMeaning": "a chemical made in the body that controls how it grows and works",
+  "everyday": "chemical made in the body",
+  "everydays": [
+   "chemical made in the body",
+   "chemical made in the body",
+   "chemical made in the body"
+  ],
+  "hebrew": "הורמון",
+  "decoys": [
+   "vitamin",
+   "germ"
+  ],
+  "pairs": [
+   [
+    "The body makes a chemical made in the body that controls growth.",
+    "The body makes a vitamin that controls growth."
+   ],
+   [
+    "A chemical made in the body tells the body to grow.",
+    "A germ tells the body to grow."
+   ],
+   [
+    "The gland releases the chemical made in the body into the blood.",
+    "The gland releases the vitamin into the blood."
+   ]
+  ]
+ }
+]

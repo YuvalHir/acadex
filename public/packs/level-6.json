@@ -1202,16 +1202,43 @@
     "l1Hebrew": "מחזורי"
   },
   {
-    "lemma": "cylinder",
-    "level": 6,
-    "chillSentence": "The metal cylinder rolled off the workbench onto the floor.",
-    "sharpSentence": "Engineers measured the internal pressure of the combustion cylinder during high-speed operation.",
-    "l2Rephrase": "A tube-shaped geometric solid figure.",
-    "synonymDistractors": [
-      "Flat rectangular prism",
-      "Spherical metal orb"
+    "word": "cylinder",
+    "difficulty": 6,
+    "sentences": [
+      "A can is shaped like a cylinder.",
+      "The cylinder has two flat circles.",
+      "He drew a cylinder on the board."
     ],
-    "l1Hebrew": "גליל"
+    "plainMeaning": "a solid shape like a tube with two flat round ends",
+    "everyday": "tube-shaped solid with round ends",
+    "everydays": [
+      "tube-shaped solid with round ends",
+      "tube-shaped solid with round ends",
+      "tube-shaped solid with round ends"
+    ],
+    "trueMeaningPair": {
+      "correct": "A can is shaped like a tube-shaped solid with round ends.",
+      "flippedLogic": "A can is shaped like a cube."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A can is shaped like a tube-shaped solid with round ends.",
+        "flippedLogic": "A can is shaped like a cube."
+      },
+      {
+        "correct": "The tube-shaped solid with round ends has two flat circles.",
+        "flippedLogic": "The cone has two flat circles."
+      },
+      {
+        "correct": "He drew a tube-shaped solid with round ends on the board.",
+        "flippedLogic": "He drew a cube on the board."
+      }
+    ],
+    "decoys": [
+      "cube",
+      "cone"
+    ],
+    "hebrew": "גליל"
   },
   {
     "word": "damp",
@@ -1834,28 +1861,82 @@
     "hebrew": "תרשים"
   },
   {
-    "lemma": "dialect",
-    "level": 6,
-    "chillSentence": "He speaks a unique regional dialect that sounds very old.",
-    "sharpSentence": "Linguists study how each distinct dialect evolves within isolated geographic communities.",
-    "l2Rephrase": "a regional variety of language",
-    "synonymDistractors": [
-      "a foreign alphabet",
-      "a formal grammar rule"
+    "word": "dialect",
+    "difficulty": 6,
+    "sentences": [
+      "People in the north speak a different dialect.",
+      "I could not understand the local dialect.",
+      "The dialect has words that others do not know."
     ],
-    "l1Hebrew": "ניב"
+    "plainMeaning": "a form of a language that is spoken in one area",
+    "everyday": "form of a language used in one area",
+    "everydays": [
+      "form of a language used in one area",
+      "form of a language used in one area",
+      "form of a language used in one area"
+    ],
+    "trueMeaningPair": {
+      "correct": "People in the north speak a different form of a language used in one area.",
+      "flippedLogic": "People in the north speak a different alphabet."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "People in the north speak a different form of a language used in one area.",
+        "flippedLogic": "People in the north speak a different alphabet."
+      },
+      {
+        "correct": "I could not understand the local form of a language used in one area.",
+        "flippedLogic": "I could not understand the local alphabet."
+      },
+      {
+        "correct": "The form of a language used in one area has words that others do not know.",
+        "flippedLogic": "The dictionary has words that others do not know."
+      }
+    ],
+    "decoys": [
+      "alphabet",
+      "dictionary"
+    ],
+    "hebrew": "ניב"
   },
   {
-    "lemma": "diameter",
-    "level": 6,
-    "chillSentence": "Measure the diameter of the circular pizza to be sure.",
-    "sharpSentence": "Astronomers calculated the precise diameter of the newly discovered rocky exoplanet.",
-    "l2Rephrase": "width across the center of a circle",
-    "synonymDistractors": [
-      "the outer boundary",
-      "the total area"
+    "word": "diameter",
+    "difficulty": 6,
+    "sentences": [
+      "Measure the diameter with a ruler.",
+      "The diameter is twice the radius.",
+      "The pipe has a diameter of ten centimeters."
     ],
-    "l1Hebrew": "קוטר"
+    "plainMeaning": "the distance across a circle, measured through its center",
+    "everyday": "distance across a circle",
+    "everydays": [
+      "distance across a circle",
+      "distance across a circle",
+      "distance across a circle"
+    ],
+    "trueMeaningPair": {
+      "correct": "Measure the distance across a circle with a ruler.",
+      "flippedLogic": "Measure the speed with a ruler."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Measure the distance across a circle with a ruler.",
+        "flippedLogic": "Measure the speed with a ruler."
+      },
+      {
+        "correct": "The distance across a circle is twice the radius.",
+        "flippedLogic": "The speed is twice the radius."
+      },
+      {
+        "correct": "The pipe has a distance across a circle of ten centimeters.",
+        "flippedLogic": "The pipe has a speed of ten centimeters."
+      }
+    ],
+    "decoys": [
+      "speed",
+      "length"
+    ],
+    "hebrew": "קוטר"
   },
   {
     "word": "diary",
@@ -2384,16 +2465,43 @@
     "l1Hebrew": "שליטה"
   },
   {
-    "lemma": "donor",
-    "level": 6,
-    "chillSentence": "An anonymous donor gave a large amount of money to charity.",
-    "sharpSentence": "The patient successfully received a kidney transplant from a matching live donor.",
-    "l2Rephrase": "someone who gives money or organs",
-    "synonymDistractors": [
-      "person who receives a gift",
-      "auditor checking financial accounts"
+    "word": "donor",
+    "difficulty": 6,
+    "sentences": [
+      "The donor gave blood.",
+      "We thanked the donor.",
+      "A kind donor gave money for the school."
     ],
-    "l1Hebrew": "תורם"
+    "plainMeaning": "a person who gives something, such as blood or money, to help others",
+    "everyday": "person who gives blood or money to help",
+    "everydays": [
+      "person who gives blood or money to help",
+      "person who gives blood or money to help",
+      "person who gives blood or money to help"
+    ],
+    "trueMeaningPair": {
+      "correct": "The person who gives blood or money to help gave blood.",
+      "flippedLogic": "The patient gave blood."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The person who gives blood or money to help gave blood.",
+        "flippedLogic": "The patient gave blood."
+      },
+      {
+        "correct": "We thanked the person who gives blood or money to help.",
+        "flippedLogic": "We thanked the thief."
+      },
+      {
+        "correct": "A kind person who gives blood or money to help gave money for the school.",
+        "flippedLogic": "A kind thief gave money for the school."
+      }
+    ],
+    "decoys": [
+      "patient",
+      "thief"
+    ],
+    "hebrew": "תורם"
   },
   {
     "word": "dose",

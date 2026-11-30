@@ -1200,16 +1200,43 @@
     "l1Hebrew": "עת עתיקה"
   },
   {
-    "lemma": "appendix",
-    "level": 5,
-    "chillSentence": "You can find extra maps in the appendix of the book.",
-    "sharpSentence": "The clinical trial data and methodology are detailed in the appendix of the journal.",
-    "l2Rephrase": "extra section at the end of a book",
-    "synonymDistractors": [
-      "table of contents",
-      "front cover design"
+    "word": "appendix",
+    "difficulty": 5,
+    "sentences": [
+      "Look at the appendix for the tables.",
+      "The map is in the appendix.",
+      "The author added an appendix."
     ],
-    "l1Hebrew": "נספח"
+    "plainMeaning": "an extra section at the end of a book with more information",
+    "everyday": "extra section at the end of a book",
+    "everydays": [
+      "extra section at the end of a book",
+      "extra section at the end of a book",
+      "extra section at the end of a book"
+    ],
+    "trueMeaningPair": {
+      "correct": "Look at the extra section at the end of a book for the tables.",
+      "flippedLogic": "Look at the cover for the tables."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Look at the extra section at the end of a book for the tables.",
+        "flippedLogic": "Look at the cover for the tables."
+      },
+      {
+        "correct": "The map is in the extra section at the end of a book.",
+        "flippedLogic": "The map is in the title."
+      },
+      {
+        "correct": "The author added an extra section at the end of a book.",
+        "flippedLogic": "The author added a title."
+      }
+    ],
+    "decoys": [
+      "cover",
+      "title"
+    ],
+    "hebrew": "נספח"
   },
   {
     "word": "applause",
@@ -1579,16 +1606,43 @@
     "hebrew": "אמנותי"
   },
   {
-    "lemma": "artwork",
-    "level": 5,
-    "chillSentence": "Every piece of artwork in the gallery was created by local teenagers.",
-    "sharpSentence": "Conservationists use advanced digital imaging to analyze the underlying layers of historical artwork.",
-    "l2Rephrase": "A painting, sculpture, or creative piece",
-    "synonymDistractors": [
-      "Office furniture",
-      "Metal tool"
+    "word": "artwork",
+    "difficulty": 5,
+    "sentences": [
+      "The museum bought the artwork.",
+      "She hung the artwork in the hall.",
+      "The artwork sold for a lot of money."
     ],
-    "l1Hebrew": "יצירת אמנות"
+    "plainMeaning": "a painting, drawing or sculpture made as art",
+    "everyday": "painting or sculpture",
+    "everydays": [
+      "painting or sculpture",
+      "painting or sculpture",
+      "painting or sculpture"
+    ],
+    "trueMeaningPair": {
+      "correct": "The museum bought the painting or sculpture.",
+      "flippedLogic": "The museum bought the tool."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The museum bought the painting or sculpture.",
+        "flippedLogic": "The museum bought the tool."
+      },
+      {
+        "correct": "She hung the painting or sculpture in the hall.",
+        "flippedLogic": "She hung the toy in the hall."
+      },
+      {
+        "correct": "The painting or sculpture sold for a lot of money.",
+        "flippedLogic": "The toy sold for a lot of money."
+      }
+    ],
+    "decoys": [
+      "tool",
+      "toy"
+    ],
+    "hebrew": "יצירת אמנות"
   },
   {
     "lemma": "aspect",
@@ -2438,16 +2492,43 @@
     "l1Hebrew": "קשור / בדרך ל"
   },
   {
-    "lemma": "bracket",
-    "level": 5,
-    "chillSentence": "Please put your important notes inside this metal bracket.",
-    "sharpSentence": "Income taxes are calculated using a specific progressive tax bracket system.",
-    "l2Rephrase": "grouping category or support piece",
-    "synonymDistractors": [
-      "random guess",
-      "solid floor"
+    "word": "bracket",
+    "difficulty": 5,
+    "sentences": [
+      "The shelf hangs on a bracket.",
+      "He screwed the bracket to the wall.",
+      "The bracket is rusty."
     ],
-    "l1Hebrew": "סוגריים / קטגוריה"
+    "plainMeaning": "a metal support fixed to a wall that holds up a shelf",
+    "everyday": "metal support that holds a shelf",
+    "everydays": [
+      "metal support that holds a shelf",
+      "metal support that holds a shelf",
+      "metal support that holds a shelf"
+    ],
+    "trueMeaningPair": {
+      "correct": "The shelf hangs on a metal support that holds a shelf.",
+      "flippedLogic": "The shelf hangs on a carpet."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The shelf hangs on a metal support that holds a shelf.",
+        "flippedLogic": "The shelf hangs on a carpet."
+      },
+      {
+        "correct": "He screwed the metal support that holds a shelf to the wall.",
+        "flippedLogic": "He screwed the lamp to the wall."
+      },
+      {
+        "correct": "The metal support that holds a shelf is rusty.",
+        "flippedLogic": "The carpet is rusty."
+      }
+    ],
+    "decoys": [
+      "carpet",
+      "lamp"
+    ],
+    "hebrew": "תושבת"
   },
   {
     "lemma": "breakdown",
