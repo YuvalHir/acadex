@@ -7,11 +7,11 @@
    "The wing flapped in the wind."
   ],
   "plainMeaning": "the part of a bird or plane that it uses to fly",
-  "everyday": "flying limb",
+  "everyday": "limb",
   "everydays": [
-   "flying limb",
-   "flying limb",
-   "flying limb"
+   "limb",
+   "side part",
+   "limb"
   ],
   "hebrew": "כנף",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The bird hurt its flying limb.",
+    "The bird hurt its limb.",
     "The bird hurt its leg."
    ],
    [
-    "A flying limb of the plane was damaged.",
+    "A side part of the plane was damaged.",
     "A tail of the plane was damaged."
    ],
    [
-    "The flying limb flapped in the wind.",
+    "The limb flapped in the wind.",
     "The tail flapped in the wind."
    ]
   ]
@@ -41,11 +41,11 @@
    "A gate stands at the end of the lane."
   ],
   "plainMeaning": "a door in a fence or wall outside",
-  "everyday": "entrance barrier",
+  "everyday": "entrance",
   "everydays": [
-   "entrance barrier",
-   "entrance barrier",
-   "entrance barrier"
+   "entrance",
+   "entrance",
+   "entrance"
   ],
   "hebrew": "שער",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "He opened the entrance barrier and walked in.",
+    "He opened the entrance and walked in.",
     "He opened the window and walked in."
    ],
    [
-    "The entrance barrier was locked.",
+    "The entrance was locked.",
     "The window was locked."
    ],
    [
-    "An entrance barrier stands at the end of the lane.",
+    "An entrance stands at the end of the lane.",
     "A roof stands at the end of the lane."
    ]
   ]
@@ -211,11 +211,11 @@
    "The film crew arrived early."
   ],
   "plainMeaning": "a group of people who work together on a ship or plane",
-  "everyday": "team of workers",
+  "everyday": "team",
   "everydays": [
-   "team of workers",
-   "team of workers",
-   "team of workers"
+   "team",
+   "team",
+   "team"
   ],
   "hebrew": "צוות",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "The team of workers prepared for take-off.",
+    "The team prepared for take-off.",
     "The audience prepared for take-off."
    ],
    [
-    "The team of workers was tired after the storm.",
+    "The team was tired after the storm.",
     "The audience was tired after the storm."
    ],
    [
-    "The film team of workers arrived early.",
+    "The film team arrived early.",
     "The film audience arrived early."
    ]
   ]
@@ -279,11 +279,11 @@
    "The vegetable was fresh."
   ],
   "plainMeaning": "a plant or part of a plant eaten as food",
-  "everyday": "plant food",
+  "everyday": "garden crop",
   "everydays": [
-   "plant food",
-   "plant food",
-   "plant food"
+   "garden crop",
+   "garden crop",
+   "garden crop"
   ],
   "hebrew": "ירק",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "She cooked a plant food for dinner.",
+    "She cooked a garden crop for dinner.",
     "She cooked a meat for dinner."
    ],
    [
-    "Each plant food was washed twice.",
+    "Each garden crop was washed twice.",
     "Each meat was washed twice."
    ],
    [
-    "The plant food was fresh.",
+    "The garden crop was fresh.",
     "The meat was fresh."
    ]
   ]

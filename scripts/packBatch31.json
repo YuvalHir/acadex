@@ -7,11 +7,11 @@
    "The sword was sharp."
   ],
   "plainMeaning": "a weapon with a long sharp blade",
-  "everyday": "long blade",
+  "everyday": "blade",
   "everydays": [
-   "long blade",
-   "long blade",
-   "long blade"
+   "blade",
+   "blade",
+   "blade"
   ],
   "hebrew": "חרב",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The knight drew his long blade.",
+    "The knight drew his blade.",
     "The knight drew his shield."
    ],
    [
-    "A long blade hung on the wall.",
+    "A blade hung on the wall.",
     "A shield hung on the wall."
    ],
    [
-    "The long blade was sharp.",
+    "The blade was sharp.",
     "The shield was sharp."
    ]
   ]
@@ -41,11 +41,11 @@
    "A new stadium opened last year."
   ],
   "plainMeaning": "a large place with seats where sports are played",
-  "everyday": "sports arena",
+  "everyday": "sports ground",
   "everydays": [
-   "sports arena",
-   "sports arena",
-   "sports arena"
+   "sports ground",
+   "sports ground",
+   "sports ground"
   ],
   "hebrew": "אצטדיון",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "The team walked into the sports arena.",
+    "The team walked into the sports ground.",
     "The team walked into the kitchen."
    ],
    [
-    "The sports arena holds fifty thousand fans.",
+    "The sports ground holds fifty thousand fans.",
     "The market holds fifty thousand fans."
    ],
    [
-    "A new sports arena opened last year.",
+    "A new sports ground opened last year.",
     "A new market opened last year."
    ]
   ]
@@ -75,11 +75,11 @@
    "They built a robot for the factory."
   ],
   "plainMeaning": "a machine that can do tasks by itself",
-  "everyday": "machine worker",
+  "everyday": "automaton",
   "everydays": [
-   "machine worker",
-   "machine worker",
-   "machine worker"
+   "automaton",
+   "automaton",
+   "automaton"
   ],
   "hebrew": "רובוט",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "A machine worker cleaned the floor.",
+    "An automaton cleaned the floor.",
     "A statue cleaned the floor."
    ],
    [
-    "The machine worker moved its arm.",
+    "The automaton moved its arm.",
     "The statue moved its arm."
    ],
    [
-    "They built a machine worker for the factory.",
+    "They built an automaton for the factory.",
     "They built a statue for the factory."
    ]
   ]
@@ -109,11 +109,11 @@
    "She saw a snake in the grass."
   ],
   "plainMeaning": "a long reptile with no legs",
-  "everyday": "long legless reptile",
+  "everyday": "serpent",
   "everydays": [
-   "long legless reptile",
-   "long legless reptile",
-   "long legless reptile"
+   "serpent",
+   "serpent",
+   "serpent"
   ],
   "hebrew": "נחש",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "A long legless reptile slid under the rock.",
+    "A serpent slid under the rock.",
     "A lizard slid under the rock."
    ],
    [
-    "The long legless reptile shed its skin.",
+    "The serpent shed its skin.",
     "The worm shed its skin."
    ],
    [
-    "She saw a long legless reptile in the grass.",
+    "She saw a serpent in the grass.",
     "She saw a worm in the grass."
    ]
   ]
@@ -143,11 +143,11 @@
    "They climbed up a rope."
   ],
   "plainMeaning": "a thick strong cord made of twisted fibres",
-  "everyday": "thick cord",
+  "everyday": "cord",
   "everydays": [
-   "thick cord",
-   "thick cord",
-   "thick cord"
+   "cord",
+   "cord",
+   "cord"
   ],
   "hebrew": "חבל",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "He tied the boat with a thick cord.",
+    "He tied the boat with a cord.",
     "He tied the boat with a ribbon."
    ],
    [
-    "The thick cord snapped.",
+    "The cord snapped.",
     "The chain snapped."
    ],
    [
-    "They climbed up a thick cord.",
+    "They climbed up a cord.",
     "They climbed up a ribbon."
    ]
   ]
@@ -177,11 +177,11 @@
    "He pressed it with his thumb."
   ],
   "plainMeaning": "the short thick finger beside the other four",
-  "everyday": "short thick finger",
+  "everyday": "big finger",
   "everydays": [
-   "short thick finger",
-   "short thick finger",
-   "short thick finger"
+   "big finger",
+   "big finger",
+   "big finger"
   ],
   "hebrew": "אגודל",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "She hurt her short thick finger in the door.",
+    "She hurt her big finger in the door.",
     "She hurt her toe in the door."
    ],
    [
-    "The short thick finger was swollen.",
+    "The big finger was swollen.",
     "The toe was swollen."
    ],
    [
-    "He pressed it with his short thick finger.",
+    "He pressed it with his big finger.",
     "He pressed it with his wrist."
    ]
   ]
@@ -211,11 +211,11 @@
    "They ground the wheat into flour."
   ],
   "plainMeaning": "a grain plant used to make flour",
-  "everyday": "bread grain",
+  "everyday": "grain",
   "everydays": [
-   "bread grain",
-   "bread grain",
-   "bread grain"
+   "grain",
+   "grain",
+   "grain"
   ],
   "hebrew": "חיטה",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "Farmers sow bread grain in autumn.",
+    "Farmers sow grain in autumn.",
     "Farmers sow rice in autumn."
    ],
    [
-    "The bread grain was ready to cut.",
+    "The grain was ready to cut.",
     "The rice was ready to cut."
    ],
    [
-    "They ground the bread grain into flour.",
+    "They ground the grain into flour.",
     "They ground the rice into flour."
    ]
   ]
@@ -245,11 +245,11 @@
    "The recipe needs three eggs."
   ],
   "plainMeaning": "a set of instructions for making a dish",
-  "everyday": "cooking instructions",
+  "everyday": "cooking guide",
   "everydays": [
-   "cooking instructions",
-   "cooking instructions",
-   "cooking instructions"
+   "cooking guide",
+   "cooking guide",
+   "cooking guide"
   ],
   "hebrew": "מתכון",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "She followed the cooking instructions carefully.",
+    "She followed the cooking guide carefully.",
     "She followed the map carefully."
    ],
    [
-    "My grandmother gave me the cooking instructions.",
+    "My grandmother gave me the cooking guide.",
     "My grandmother gave me the bill."
    ],
    [
-    "The cooking instructions needs three eggs.",
+    "The cooking guide needs three eggs.",
     "The bill needs three eggs."
    ]
   ]

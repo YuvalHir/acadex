@@ -3113,27 +3113,27 @@
       "The recipe needs three eggs."
     ],
     "plainMeaning": "a set of instructions for making a dish",
-    "everyday": "cooking instructions",
+    "everyday": "cooking guide",
     "everydays": [
-      "cooking instructions",
-      "cooking instructions",
-      "cooking instructions"
+      "cooking guide",
+      "cooking guide",
+      "cooking guide"
     ],
     "trueMeaningPair": {
-      "correct": "She followed the cooking instructions carefully.",
+      "correct": "She followed the cooking guide carefully.",
       "flippedLogic": "She followed the map carefully."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She followed the cooking instructions carefully.",
+        "correct": "She followed the cooking guide carefully.",
         "flippedLogic": "She followed the map carefully."
       },
       {
-        "correct": "My grandmother gave me the cooking instructions.",
+        "correct": "My grandmother gave me the cooking guide.",
         "flippedLogic": "My grandmother gave me the bill."
       },
       {
-        "correct": "The cooking instructions needs three eggs.",
+        "correct": "The cooking guide needs three eggs.",
         "flippedLogic": "The bill needs three eggs."
       }
     ],
@@ -4111,27 +4111,27 @@
       "They built a robot for the factory."
     ],
     "plainMeaning": "a machine that can do tasks by itself",
-    "everyday": "machine worker",
+    "everyday": "automaton",
     "everydays": [
-      "machine worker",
-      "machine worker",
-      "machine worker"
+      "automaton",
+      "automaton",
+      "automaton"
     ],
     "trueMeaningPair": {
-      "correct": "A machine worker cleaned the floor.",
+      "correct": "An automaton cleaned the floor.",
       "flippedLogic": "A statue cleaned the floor."
     },
     "trueMeaningPairs": [
       {
-        "correct": "A machine worker cleaned the floor.",
+        "correct": "An automaton cleaned the floor.",
         "flippedLogic": "A statue cleaned the floor."
       },
       {
-        "correct": "The machine worker moved its arm.",
+        "correct": "The automaton moved its arm.",
         "flippedLogic": "The statue moved its arm."
       },
       {
-        "correct": "They built a machine worker for the factory.",
+        "correct": "They built an automaton for the factory.",
         "flippedLogic": "They built a statue for the factory."
       }
     ],
@@ -4150,27 +4150,27 @@
       "They climbed up a rope."
     ],
     "plainMeaning": "a thick strong cord made of twisted fibres",
-    "everyday": "thick cord",
+    "everyday": "cord",
     "everydays": [
-      "thick cord",
-      "thick cord",
-      "thick cord"
+      "cord",
+      "cord",
+      "cord"
     ],
     "trueMeaningPair": {
-      "correct": "He tied the boat with a thick cord.",
+      "correct": "He tied the boat with a cord.",
       "flippedLogic": "He tied the boat with a ribbon."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He tied the boat with a thick cord.",
+        "correct": "He tied the boat with a cord.",
         "flippedLogic": "He tied the boat with a ribbon."
       },
       {
-        "correct": "The thick cord snapped.",
+        "correct": "The cord snapped.",
         "flippedLogic": "The chain snapped."
       },
       {
-        "correct": "They climbed up a thick cord.",
+        "correct": "They climbed up a cord.",
         "flippedLogic": "They climbed up a ribbon."
       }
     ],
@@ -5637,27 +5637,27 @@
       "She saw a snake in the grass."
     ],
     "plainMeaning": "a long reptile with no legs",
-    "everyday": "long legless reptile",
+    "everyday": "serpent",
     "everydays": [
-      "long legless reptile",
-      "long legless reptile",
-      "long legless reptile"
+      "serpent",
+      "serpent",
+      "serpent"
     ],
     "trueMeaningPair": {
-      "correct": "A long legless reptile slid under the rock.",
+      "correct": "A serpent slid under the rock.",
       "flippedLogic": "A lizard slid under the rock."
     },
     "trueMeaningPairs": [
       {
-        "correct": "A long legless reptile slid under the rock.",
+        "correct": "A serpent slid under the rock.",
         "flippedLogic": "A lizard slid under the rock."
       },
       {
-        "correct": "The long legless reptile shed its skin.",
+        "correct": "The serpent shed its skin.",
         "flippedLogic": "The worm shed its skin."
       },
       {
-        "correct": "She saw a long legless reptile in the grass.",
+        "correct": "She saw a serpent in the grass.",
         "flippedLogic": "She saw a worm in the grass."
       }
     ],

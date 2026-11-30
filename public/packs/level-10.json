@@ -546,27 +546,27 @@
       "A new stadium opened last year."
     ],
     "plainMeaning": "a large place with seats where sports are played",
-    "everyday": "sports arena",
+    "everyday": "sports ground",
     "everydays": [
-      "sports arena",
-      "sports arena",
-      "sports arena"
+      "sports ground",
+      "sports ground",
+      "sports ground"
     ],
     "trueMeaningPair": {
-      "correct": "The team walked into the sports arena.",
+      "correct": "The team walked into the sports ground.",
       "flippedLogic": "The team walked into the kitchen."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The team walked into the sports arena.",
+        "correct": "The team walked into the sports ground.",
         "flippedLogic": "The team walked into the kitchen."
       },
       {
-        "correct": "The sports arena holds fifty thousand fans.",
+        "correct": "The sports ground holds fifty thousand fans.",
         "flippedLogic": "The market holds fifty thousand fans."
       },
       {
-        "correct": "A new sports arena opened last year.",
+        "correct": "A new sports ground opened last year.",
         "flippedLogic": "A new market opened last year."
       }
     ],
@@ -1574,27 +1574,27 @@
       "The sword was sharp."
     ],
     "plainMeaning": "a weapon with a long sharp blade",
-    "everyday": "long blade",
+    "everyday": "blade",
     "everydays": [
-      "long blade",
-      "long blade",
-      "long blade"
+      "blade",
+      "blade",
+      "blade"
     ],
     "trueMeaningPair": {
-      "correct": "The knight drew his long blade.",
+      "correct": "The knight drew his blade.",
       "flippedLogic": "The knight drew his shield."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The knight drew his long blade.",
+        "correct": "The knight drew his blade.",
         "flippedLogic": "The knight drew his shield."
       },
       {
-        "correct": "A long blade hung on the wall.",
+        "correct": "A blade hung on the wall.",
         "flippedLogic": "A shield hung on the wall."
       },
       {
-        "correct": "The long blade was sharp.",
+        "correct": "The blade was sharp.",
         "flippedLogic": "The shield was sharp."
       }
     ],
@@ -2448,27 +2448,27 @@
       "He pressed it with his thumb."
     ],
     "plainMeaning": "the short thick finger beside the other four",
-    "everyday": "short thick finger",
+    "everyday": "big finger",
     "everydays": [
-      "short thick finger",
-      "short thick finger",
-      "short thick finger"
+      "big finger",
+      "big finger",
+      "big finger"
     ],
     "trueMeaningPair": {
-      "correct": "She hurt her short thick finger in the door.",
+      "correct": "She hurt her big finger in the door.",
       "flippedLogic": "She hurt her toe in the door."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She hurt her short thick finger in the door.",
+        "correct": "She hurt her big finger in the door.",
         "flippedLogic": "She hurt her toe in the door."
       },
       {
-        "correct": "The short thick finger was swollen.",
+        "correct": "The big finger was swollen.",
         "flippedLogic": "The toe was swollen."
       },
       {
-        "correct": "He pressed it with his short thick finger.",
+        "correct": "He pressed it with his big finger.",
         "flippedLogic": "He pressed it with his wrist."
       }
     ],
@@ -4923,27 +4923,27 @@
       "They ground the wheat into flour."
     ],
     "plainMeaning": "a grain plant used to make flour",
-    "everyday": "bread grain",
+    "everyday": "grain",
     "everydays": [
-      "bread grain",
-      "bread grain",
-      "bread grain"
+      "grain",
+      "grain",
+      "grain"
     ],
     "trueMeaningPair": {
-      "correct": "Farmers sow bread grain in autumn.",
+      "correct": "Farmers sow grain in autumn.",
       "flippedLogic": "Farmers sow rice in autumn."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Farmers sow bread grain in autumn.",
+        "correct": "Farmers sow grain in autumn.",
         "flippedLogic": "Farmers sow rice in autumn."
       },
       {
-        "correct": "The bread grain was ready to cut.",
+        "correct": "The grain was ready to cut.",
         "flippedLogic": "The rice was ready to cut."
       },
       {
-        "correct": "They ground the bread grain into flour.",
+        "correct": "They ground the grain into flour.",
         "flippedLogic": "They ground the rice into flour."
       }
     ],

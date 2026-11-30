@@ -589,27 +589,27 @@
       "The wing flapped in the wind."
     ],
     "plainMeaning": "the part of a bird or plane that it uses to fly",
-    "everyday": "flying limb",
+    "everyday": "limb",
     "everydays": [
-      "flying limb",
-      "flying limb",
-      "flying limb"
+      "limb",
+      "side part",
+      "limb"
     ],
     "trueMeaningPair": {
-      "correct": "The bird hurt its flying limb.",
+      "correct": "The bird hurt its limb.",
       "flippedLogic": "The bird hurt its leg."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The bird hurt its flying limb.",
+        "correct": "The bird hurt its limb.",
         "flippedLogic": "The bird hurt its leg."
       },
       {
-        "correct": "A flying limb of the plane was damaged.",
+        "correct": "A side part of the plane was damaged.",
         "flippedLogic": "A tail of the plane was damaged."
       },
       {
-        "correct": "The flying limb flapped in the wind.",
+        "correct": "The limb flapped in the wind.",
         "flippedLogic": "The tail flapped in the wind."
       }
     ],
@@ -2429,27 +2429,27 @@
       "A gate stands at the end of the lane."
     ],
     "plainMeaning": "a door in a fence or wall outside",
-    "everyday": "entrance barrier",
+    "everyday": "entrance",
     "everydays": [
-      "entrance barrier",
-      "entrance barrier",
-      "entrance barrier"
+      "entrance",
+      "entrance",
+      "entrance"
     ],
     "trueMeaningPair": {
-      "correct": "He opened the entrance barrier and walked in.",
+      "correct": "He opened the entrance and walked in.",
       "flippedLogic": "He opened the window and walked in."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He opened the entrance barrier and walked in.",
+        "correct": "He opened the entrance and walked in.",
         "flippedLogic": "He opened the window and walked in."
       },
       {
-        "correct": "The entrance barrier was locked.",
+        "correct": "The entrance was locked.",
         "flippedLogic": "The window was locked."
       },
       {
-        "correct": "An entrance barrier stands at the end of the lane.",
+        "correct": "An entrance stands at the end of the lane.",
         "flippedLogic": "A roof stands at the end of the lane."
       }
     ],
@@ -3706,27 +3706,27 @@
       "The film crew arrived early."
     ],
     "plainMeaning": "a group of people who work together on a ship or plane",
-    "everyday": "team of workers",
+    "everyday": "team",
     "everydays": [
-      "team of workers",
-      "team of workers",
-      "team of workers"
+      "team",
+      "team",
+      "team"
     ],
     "trueMeaningPair": {
-      "correct": "The team of workers prepared for take-off.",
+      "correct": "The team prepared for take-off.",
       "flippedLogic": "The audience prepared for take-off."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The team of workers prepared for take-off.",
+        "correct": "The team prepared for take-off.",
         "flippedLogic": "The audience prepared for take-off."
       },
       {
-        "correct": "The team of workers was tired after the storm.",
+        "correct": "The team was tired after the storm.",
         "flippedLogic": "The audience was tired after the storm."
       },
       {
-        "correct": "The film team of workers arrived early.",
+        "correct": "The film team arrived early.",
         "flippedLogic": "The film audience arrived early."
       }
     ],
@@ -8053,27 +8053,27 @@
       "The vegetable was fresh."
     ],
     "plainMeaning": "a plant or part of a plant eaten as food",
-    "everyday": "plant food",
+    "everyday": "garden crop",
     "everydays": [
-      "plant food",
-      "plant food",
-      "plant food"
+      "garden crop",
+      "garden crop",
+      "garden crop"
     ],
     "trueMeaningPair": {
-      "correct": "She cooked a plant food for dinner.",
+      "correct": "She cooked a garden crop for dinner.",
       "flippedLogic": "She cooked a meat for dinner."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She cooked a plant food for dinner.",
+        "correct": "She cooked a garden crop for dinner.",
         "flippedLogic": "She cooked a meat for dinner."
       },
       {
-        "correct": "Each plant food was washed twice.",
+        "correct": "Each garden crop was washed twice.",
         "flippedLogic": "Each meat was washed twice."
       },
       {
-        "correct": "The plant food was fresh.",
+        "correct": "The garden crop was fresh.",
         "flippedLogic": "The meat was fresh."
       }
     ],

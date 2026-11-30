@@ -7,11 +7,11 @@
    "A new cinema opened downtown."
   ],
   "plainMeaning": "a place where films are shown",
-  "everyday": "film theatre",
+  "everyday": "movie house",
   "everydays": [
-   "film theatre",
-   "film theatre",
-   "film theatre"
+   "movie house",
+   "movie house",
+   "movie house"
   ],
   "hebrew": "קולנוע",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "We went to the film theatre on Friday.",
+    "We went to the movie house on Friday.",
     "We went to the library on Friday."
    ],
    [
-    "The film theatre was full.",
+    "The movie house was full.",
     "The museum was full."
    ],
    [
-    "A new film theatre opened downtown.",
+    "A new movie house opened downtown.",
     "A new museum opened downtown."
    ]
   ]
@@ -41,11 +41,11 @@
    "He visited the clinic for a check-up."
   ],
   "plainMeaning": "a place where patients get medical care",
-  "everyday": "small medical centre",
+  "everyday": "health centre",
   "everydays": [
-   "small medical centre",
-   "small medical centre",
-   "small medical centre"
+   "health centre",
+   "health centre",
+   "health centre"
   ],
   "hebrew": "מרפאה",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "She works at a small medical centre near the station.",
+    "She works at a health centre near the station.",
     "She works at a bank near the station."
    ],
    [
-    "The small medical centre opens at eight.",
+    "The health centre opens at eight.",
     "The bank opens at eight."
    ],
    [
-    "He visited the small medical centre for a check-up.",
+    "He visited the health centre for a check-up.",
     "He visited the school for a check-up."
    ]
   ]
@@ -75,11 +75,11 @@
    "She lives on campus."
   ],
   "plainMeaning": "the land and buildings of a university",
-  "everyday": "university grounds",
+  "everyday": "college grounds",
   "everydays": [
-   "university grounds",
-   "university grounds",
-   "university grounds"
+   "college grounds",
+   "college site",
+   "college grounds"
   ],
   "hebrew": "קמפוס",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "Students walk across the university grounds.",
+    "Students walk across the college grounds.",
     "Students walk across the airport."
    ],
    [
-    "The university grounds has a large library.",
+    "The college site has a large library.",
     "The factory has a large library."
    ],
    [
-    "She lives on university grounds.",
+    "She lives on college grounds.",
     "She lives on the airport."
    ]
   ]
@@ -109,11 +109,11 @@
    "He carried a bucket to the well."
   ],
   "plainMeaning": "a round open container with a handle",
-  "everyday": "open pail",
+  "everyday": "pail",
   "everydays": [
-   "open pail",
-   "open pail",
-   "open pail"
+   "pail",
+   "pail",
+   "pail"
   ],
   "hebrew": "דלי",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "She filled the open pail with water.",
+    "She filled the pail with water.",
     "She filled the bottle with water."
    ],
    [
-    "The open pail was full of sand.",
+    "The pail was full of sand.",
     "The lid was full of sand."
    ],
    [
-    "He carried an open pail to the well.",
+    "He carried a pail to the well.",
     "He carried a lid to the well."
    ]
   ]
@@ -143,11 +143,11 @@
    "They filled the barrel with oil."
   ],
   "plainMeaning": "a round container with a flat top and bottom, used to store liquid",
-  "everyday": "round wooden cask",
+  "everyday": "cask",
   "everydays": [
-   "round wooden cask",
-   "round wooden cask",
-   "round wooden cask"
+   "cask",
+   "cask",
+   "cask"
   ],
   "hebrew": "חבית",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "The wine is stored in a round wooden cask.",
+    "The wine is stored in a cask.",
     "The wine is stored in a bag."
    ],
    [
-    "The round wooden cask rolled down the hill.",
+    "The cask rolled down the hill.",
     "The box rolled down the hill."
    ],
    [
-    "They filled the round wooden cask with oil.",
+    "They filled the cask with oil.",
     "They filled the bag with oil."
    ]
   ]
@@ -177,11 +177,11 @@
    "The police found a bullet."
   ],
   "plainMeaning": "a small piece of metal fired from a gun",
-  "everyday": "gun projectile",
+  "everyday": "round",
   "everydays": [
-   "gun projectile",
-   "gun projectile",
-   "gun projectile"
+   "round",
+   "round",
+   "round"
   ],
   "hebrew": "כדור",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "The gun projectile missed him.",
+    "The round missed him.",
     "The arrow missed him."
    ],
    [
-    "A gun projectile hit the wall.",
+    "A round hit the wall.",
     "A stone hit the wall."
    ],
    [
-    "The police found a gun projectile.",
+    "The police found a round.",
     "The police found a stone."
    ]
   ]
@@ -245,11 +245,11 @@
    "He pulled the arrow from his bag."
   ],
   "plainMeaning": "a thin stick with a point that is shot from a bow",
-  "everyday": "pointed shot stick",
+  "everyday": "dart",
   "everydays": [
-   "pointed shot stick",
-   "pointed shot stick",
-   "pointed shot stick"
+   "dart",
+   "dart",
+   "dart"
   ],
   "hebrew": "חץ",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "The archer shot a pointed shot stick.",
+    "The archer shot a dart.",
     "The archer shot a stone."
    ],
    [
-    "A pointed shot stick hit the target.",
+    "A dart hit the target.",
     "A stone hit the target."
    ],
    [
-    "He pulled the pointed shot stick from his bag.",
+    "He pulled the dart from his bag.",
     "He pulled the spear from his bag."
    ]
   ]
@@ -279,11 +279,11 @@
    "She learned chess at six."
   ],
   "plainMeaning": "a game for two played on a board with sixty-four squares",
-  "everyday": "board game of kings",
+  "everyday": "the game of kings",
   "everydays": [
-   "board game of kings",
-   "The board game of kings",
-   "the board game of kings"
+   "the game of kings",
+   "the game of kings",
+   "the game of kings"
   ],
   "hebrew": "שחמט",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "We played board game of kings all afternoon.",
+    "We played the game of kings all afternoon.",
     "We played football all afternoon."
    ],
    [
-    "The board game of kings takes years to master.",
+    "The game of kings takes years to master.",
     "Football takes years to master."
    ],
    [
-    "She learned the board game of kings at six.",
+    "She learned the game of kings at six.",
     "She learned football at six."
    ]
   ]

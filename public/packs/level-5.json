@@ -2175,27 +2175,27 @@
       "He pulled the arrow from his bag."
     ],
     "plainMeaning": "a thin stick with a point that is shot from a bow",
-    "everyday": "pointed shot stick",
+    "everyday": "dart",
     "everydays": [
-      "pointed shot stick",
-      "pointed shot stick",
-      "pointed shot stick"
+      "dart",
+      "dart",
+      "dart"
     ],
     "trueMeaningPair": {
-      "correct": "The archer shot a pointed shot stick.",
+      "correct": "The archer shot a dart.",
       "flippedLogic": "The archer shot a stone."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The archer shot a pointed shot stick.",
+        "correct": "The archer shot a dart.",
         "flippedLogic": "The archer shot a stone."
       },
       {
-        "correct": "A pointed shot stick hit the target.",
+        "correct": "A dart hit the target.",
         "flippedLogic": "A stone hit the target."
       },
       {
-        "correct": "He pulled the pointed shot stick from his bag.",
+        "correct": "He pulled the dart from his bag.",
         "flippedLogic": "He pulled the spear from his bag."
       }
     ],
@@ -3123,27 +3123,27 @@
       "They filled the barrel with oil."
     ],
     "plainMeaning": "a round container with a flat top and bottom, used to store liquid",
-    "everyday": "round wooden cask",
+    "everyday": "cask",
     "everydays": [
-      "round wooden cask",
-      "round wooden cask",
-      "round wooden cask"
+      "cask",
+      "cask",
+      "cask"
     ],
     "trueMeaningPair": {
-      "correct": "The wine is stored in a round wooden cask.",
+      "correct": "The wine is stored in a cask.",
       "flippedLogic": "The wine is stored in a bag."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The wine is stored in a round wooden cask.",
+        "correct": "The wine is stored in a cask.",
         "flippedLogic": "The wine is stored in a bag."
       },
       {
-        "correct": "The round wooden cask rolled down the hill.",
+        "correct": "The cask rolled down the hill.",
         "flippedLogic": "The box rolled down the hill."
       },
       {
-        "correct": "They filled the round wooden cask with oil.",
+        "correct": "They filled the cask with oil.",
         "flippedLogic": "They filled the bag with oil."
       }
     ],
@@ -3844,27 +3844,27 @@
       "He carried a bucket to the well."
     ],
     "plainMeaning": "a round open container with a handle",
-    "everyday": "open pail",
+    "everyday": "pail",
     "everydays": [
-      "open pail",
-      "open pail",
-      "open pail"
+      "pail",
+      "pail",
+      "pail"
     ],
     "trueMeaningPair": {
-      "correct": "She filled the open pail with water.",
+      "correct": "She filled the pail with water.",
       "flippedLogic": "She filled the bottle with water."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She filled the open pail with water.",
+        "correct": "She filled the pail with water.",
         "flippedLogic": "She filled the bottle with water."
       },
       {
-        "correct": "The open pail was full of sand.",
+        "correct": "The pail was full of sand.",
         "flippedLogic": "The lid was full of sand."
       },
       {
-        "correct": "He carried an open pail to the well.",
+        "correct": "He carried a pail to the well.",
         "flippedLogic": "He carried a lid to the well."
       }
     ],
@@ -3922,27 +3922,27 @@
       "The police found a bullet."
     ],
     "plainMeaning": "a small piece of metal fired from a gun",
-    "everyday": "gun projectile",
+    "everyday": "round",
     "everydays": [
-      "gun projectile",
-      "gun projectile",
-      "gun projectile"
+      "round",
+      "round",
+      "round"
     ],
     "trueMeaningPair": {
-      "correct": "The gun projectile missed him.",
+      "correct": "The round missed him.",
       "flippedLogic": "The arrow missed him."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The gun projectile missed him.",
+        "correct": "The round missed him.",
         "flippedLogic": "The arrow missed him."
       },
       {
-        "correct": "A gun projectile hit the wall.",
+        "correct": "A round hit the wall.",
         "flippedLogic": "A stone hit the wall."
       },
       {
-        "correct": "The police found a gun projectile.",
+        "correct": "The police found a round.",
         "flippedLogic": "The police found a stone."
       }
     ],
@@ -4129,27 +4129,27 @@
       "She lives on campus."
     ],
     "plainMeaning": "the land and buildings of a university",
-    "everyday": "university grounds",
+    "everyday": "college grounds",
     "everydays": [
-      "university grounds",
-      "university grounds",
-      "university grounds"
+      "college grounds",
+      "college site",
+      "college grounds"
     ],
     "trueMeaningPair": {
-      "correct": "Students walk across the university grounds.",
+      "correct": "Students walk across the college grounds.",
       "flippedLogic": "Students walk across the airport."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Students walk across the university grounds.",
+        "correct": "Students walk across the college grounds.",
         "flippedLogic": "Students walk across the airport."
       },
       {
-        "correct": "The university grounds has a large library.",
+        "correct": "The college site has a large library.",
         "flippedLogic": "The factory has a large library."
       },
       {
-        "correct": "She lives on university grounds.",
+        "correct": "She lives on college grounds.",
         "flippedLogic": "She lives on the airport."
       }
     ],
@@ -4501,27 +4501,27 @@
       "She learned chess at six."
     ],
     "plainMeaning": "a game for two played on a board with sixty-four squares",
-    "everyday": "board game of kings",
+    "everyday": "the game of kings",
     "everydays": [
-      "board game of kings",
-      "The board game of kings",
-      "the board game of kings"
+      "the game of kings",
+      "the game of kings",
+      "the game of kings"
     ],
     "trueMeaningPair": {
-      "correct": "We played board game of kings all afternoon.",
+      "correct": "We played the game of kings all afternoon.",
       "flippedLogic": "We played football all afternoon."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We played board game of kings all afternoon.",
+        "correct": "We played the game of kings all afternoon.",
         "flippedLogic": "We played football all afternoon."
       },
       {
-        "correct": "The board game of kings takes years to master.",
+        "correct": "The game of kings takes years to master.",
         "flippedLogic": "Football takes years to master."
       },
       {
-        "correct": "She learned the board game of kings at six.",
+        "correct": "She learned the game of kings at six.",
         "flippedLogic": "She learned football at six."
       }
     ],
@@ -4664,27 +4664,27 @@
       "A new cinema opened downtown."
     ],
     "plainMeaning": "a place where films are shown",
-    "everyday": "film theatre",
+    "everyday": "movie house",
     "everydays": [
-      "film theatre",
-      "film theatre",
-      "film theatre"
+      "movie house",
+      "movie house",
+      "movie house"
     ],
     "trueMeaningPair": {
-      "correct": "We went to the film theatre on Friday.",
+      "correct": "We went to the movie house on Friday.",
       "flippedLogic": "We went to the library on Friday."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We went to the film theatre on Friday.",
+        "correct": "We went to the movie house on Friday.",
         "flippedLogic": "We went to the library on Friday."
       },
       {
-        "correct": "The film theatre was full.",
+        "correct": "The movie house was full.",
         "flippedLogic": "The museum was full."
       },
       {
-        "correct": "A new film theatre opened downtown.",
+        "correct": "A new movie house opened downtown.",
         "flippedLogic": "A new museum opened downtown."
       }
     ],
@@ -5107,27 +5107,27 @@
       "He visited the clinic for a check-up."
     ],
     "plainMeaning": "a place where patients get medical care",
-    "everyday": "small medical centre",
+    "everyday": "health centre",
     "everydays": [
-      "small medical centre",
-      "small medical centre",
-      "small medical centre"
+      "health centre",
+      "health centre",
+      "health centre"
     ],
     "trueMeaningPair": {
-      "correct": "She works at a small medical centre near the station.",
+      "correct": "She works at a health centre near the station.",
       "flippedLogic": "She works at a bank near the station."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She works at a small medical centre near the station.",
+        "correct": "She works at a health centre near the station.",
         "flippedLogic": "She works at a bank near the station."
       },
       {
-        "correct": "The small medical centre opens at eight.",
+        "correct": "The health centre opens at eight.",
         "flippedLogic": "The bank opens at eight."
       },
       {
-        "correct": "He visited the small medical centre for a check-up.",
+        "correct": "He visited the health centre for a check-up.",
         "flippedLogic": "He visited the school for a check-up."
       }
     ],
