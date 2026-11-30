@@ -9443,16 +9443,43 @@
     "l1Hebrew": "מפעיל"
   },
   {
-    "lemma": "infant",
-    "level": 4,
-    "chillSentence": "The happy infant slept peacefully inside her cozy pink stroller.",
-    "sharpSentence": "Nutritional requirements during the infant stage significantly influence lifelong health outcomes.",
-    "l2Rephrase": "very young baby or child",
-    "synonymDistractors": [
-      "teenage student",
-      "elderly citizen"
+    "word": "infant",
+    "difficulty": 4,
+    "sentences": [
+      "The infant slept all night.",
+      "The mother held the infant.",
+      "She is caring for the infant."
     ],
-    "l1Hebrew": "תינוק"
+    "plainMeaning": "a very young baby",
+    "everyday": "very young baby",
+    "everydays": [
+      "very young baby",
+      "very young baby",
+      "very young baby"
+    ],
+    "trueMeaningPair": {
+      "correct": "The very young baby slept all night.",
+      "flippedLogic": "The teenager slept all night."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The very young baby slept all night.",
+        "flippedLogic": "The teenager slept all night."
+      },
+      {
+        "correct": "The mother held the very young baby.",
+        "flippedLogic": "The mother held the grandfather."
+      },
+      {
+        "correct": "She is caring for the very young baby.",
+        "flippedLogic": "She is caring for the teenager."
+      }
+    ],
+    "decoys": [
+      "teenager",
+      "grandfather"
+    ],
+    "hebrew": "תינוק"
   },
   {
     "word": "dig",
@@ -9669,16 +9696,43 @@
     "hebrew": "להתמחות"
   },
   {
-    "lemma": "angle",
-    "level": 4,
-    "chillSentence": "Adjust the camera angle to capture the sunset better.",
-    "sharpSentence": "The diffraction angle determines the interference pattern of the laser beam.",
-    "l2Rephrase": "direction or geometric slope",
-    "synonymDistractors": [
-      "a straight line",
-      "fixed distance"
+    "word": "angle",
+    "difficulty": 4,
+    "sentences": [
+      "Measure the angle with a protractor.",
+      "The angle is ninety degrees.",
+      "The teacher drew the angle on the board."
     ],
-    "l1Hebrew": "זווית"
+    "plainMeaning": "the space between two lines that meet, measured in degrees",
+    "everyday": "space between two lines that meet",
+    "everydays": [
+      "space between two lines that meet",
+      "space between two lines that meet",
+      "space between two lines that meet"
+    ],
+    "trueMeaningPair": {
+      "correct": "Measure the space between two lines that meet with a protractor.",
+      "flippedLogic": "Measure the color with a protractor."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Measure the space between two lines that meet with a protractor.",
+        "flippedLogic": "Measure the color with a protractor."
+      },
+      {
+        "correct": "The space between two lines that meet is ninety degrees.",
+        "flippedLogic": "The length is ninety degrees."
+      },
+      {
+        "correct": "The teacher drew the space between two lines that meet on the board.",
+        "flippedLogic": "The teacher drew the color on the board."
+      }
+    ],
+    "decoys": [
+      "color",
+      "length"
+    ],
+    "hebrew": "זווית"
   },
   {
     "word": "chicken",
@@ -9732,16 +9786,43 @@
     "l1Hebrew": "חרדה"
   },
   {
-    "lemma": "virus",
-    "level": 4,
-    "chillSentence": "My laptop crashed because it caught a nasty computer virus.",
-    "sharpSentence": "The bacteriophage is a specialized virus that infects bacterial cells.",
-    "l2Rephrase": "microscopic infectious agent",
-    "synonymDistractors": [
-      "beneficial bacteria",
-      "multicellular parasite"
+    "word": "virus",
+    "difficulty": 4,
+    "sentences": [
+      "The virus spread quickly.",
+      "A virus caused the fever.",
+      "The doctor said it was a virus."
     ],
-    "l1Hebrew": "וירוס"
+    "plainMeaning": "a tiny germ that can make people or animals sick",
+    "everyday": "tiny germ that makes people sick",
+    "everydays": [
+      "tiny germ that makes people sick",
+      "tiny germ that makes people sick",
+      "tiny germ that makes people sick"
+    ],
+    "trueMeaningPair": {
+      "correct": "The tiny germ that makes people sick spread quickly.",
+      "flippedLogic": "The medicine spread quickly."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The tiny germ that makes people sick spread quickly.",
+        "flippedLogic": "The medicine spread quickly."
+      },
+      {
+        "correct": "A tiny germ that makes people sick caused the fever.",
+        "flippedLogic": "A bandage caused the fever."
+      },
+      {
+        "correct": "The doctor said it was a tiny germ that makes people sick.",
+        "flippedLogic": "The doctor said it was a bandage."
+      }
+    ],
+    "decoys": [
+      "medicine",
+      "bandage"
+    ],
+    "hebrew": "וירוס"
   },
   {
     "word": "precisely",
@@ -9951,16 +10032,43 @@
     "hebrew": "מתון"
   },
   {
-    "lemma": "surgery",
-    "level": 4,
-    "chillSentence": "My uncle had to undergo minor surgery on his knee.",
-    "sharpSentence": "Advanced robotic technology has significantly improved precision during complex cardiovascular surgery procedures.",
-    "l2Rephrase": "Medical treatment involving cutting open tissue.",
-    "synonymDistractors": [
-      "preventative diet",
-      "routine checkup"
+    "word": "surgery",
+    "difficulty": 4,
+    "sentences": [
+      "He needs surgery on his knee.",
+      "She recovered after surgery.",
+      "The surgery took three hours."
     ],
-    "l1Hebrew": "ניתוח"
+    "plainMeaning": "medical treatment in which a doctor cuts the body to fix a problem",
+    "everyday": "operation by a doctor",
+    "everydays": [
+      "operation by a doctor",
+      "operation by a doctor",
+      "operation by a doctor"
+    ],
+    "trueMeaningPair": {
+      "correct": "He needs operation by a doctor on his knee.",
+      "flippedLogic": "He needs vacation on his knee."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He needs operation by a doctor on his knee.",
+        "flippedLogic": "He needs vacation on his knee."
+      },
+      {
+        "correct": "She recovered after operation by a doctor.",
+        "flippedLogic": "She recovered after vacation."
+      },
+      {
+        "correct": "The operation by a doctor took three hours.",
+        "flippedLogic": "The exam took three hours."
+      }
+    ],
+    "decoys": [
+      "vacation",
+      "exam"
+    ],
+    "hebrew": "ניתוח"
   },
   {
     "word": "musician",
@@ -10515,16 +10623,43 @@
     "l1Hebrew": "מִזְרָחִי"
   },
   {
-    "lemma": "forecast",
-    "level": 4,
-    "chillSentence": "The morning weather forecast predicted heavy rain by tomorrow afternoon.",
-    "sharpSentence": "Economic analysts use historical data to forecast future market trends and mitigate potential financial risks.",
-    "l2Rephrase": "a prediction about future events",
-    "synonymDistractors": [
-      "a past memory",
-      "a direct command"
+    "word": "forecast",
+    "difficulty": 4,
+    "sentences": [
+      "The forecast says it will rain.",
+      "Check the forecast before the hike.",
+      "The forecast was wrong."
     ],
-    "l1Hebrew": "תַּחְזִית"
+    "plainMeaning": "a statement about what the weather will be like",
+    "everyday": "prediction of future weather",
+    "everydays": [
+      "prediction of future weather",
+      "prediction of future weather",
+      "prediction of future weather"
+    ],
+    "trueMeaningPair": {
+      "correct": "The prediction of future weather says it will rain.",
+      "flippedLogic": "The diary says it will rain."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The prediction of future weather says it will rain.",
+        "flippedLogic": "The diary says it will rain."
+      },
+      {
+        "correct": "Check the prediction of future weather before the hike.",
+        "flippedLogic": "Check the postcard before the hike."
+      },
+      {
+        "correct": "The prediction of future weather was wrong.",
+        "flippedLogic": "The diary was wrong."
+      }
+    ],
+    "decoys": [
+      "diary",
+      "postcard"
+    ],
+    "hebrew": "תחזית"
   },
   {
     "lemma": "segment",
@@ -11596,16 +11731,43 @@
     "hebrew": "תכוף"
   },
   {
-    "lemma": "motor",
-    "level": 4,
-    "chillSentence": "The toy car needs a new motor to run.",
-    "sharpSentence": "The brushless DC motor drives the robotic arm with exceptional precision and torque control.",
-    "l2Rephrase": "a machine that produces movement",
-    "synonymDistractors": [
-      "a computer screen",
-      "a plastic wheel"
+    "word": "motor",
+    "difficulty": 4,
+    "sentences": [
+      "The boat has a small motor.",
+      "He fixed the motor.",
+      "The motor started with a loud noise."
     ],
-    "l1Hebrew": "מנוע"
+    "plainMeaning": "a machine that uses power to make things move",
+    "everyday": "machine that makes things move",
+    "everydays": [
+      "machine that makes things move",
+      "machine that makes things move",
+      "machine that makes things move"
+    ],
+    "trueMeaningPair": {
+      "correct": "The boat has a small machine that makes things move.",
+      "flippedLogic": "The boat has a small seat."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The boat has a small machine that makes things move.",
+        "flippedLogic": "The boat has a small seat."
+      },
+      {
+        "correct": "He fixed the machine that makes things move.",
+        "flippedLogic": "He fixed the window."
+      },
+      {
+        "correct": "The machine that makes things move started with a loud noise.",
+        "flippedLogic": "The seat started with a loud noise."
+      }
+    ],
+    "decoys": [
+      "seat",
+      "window"
+    ],
+    "hebrew": "מנוע"
   },
   {
     "word": "survival",

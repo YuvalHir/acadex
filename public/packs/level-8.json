@@ -2476,17 +2476,43 @@
     "l1Hebrew": "מתחיל / טירון"
   },
   {
-    "lemma": "nucleus",
-    "level": 8,
-    "levelInt": 8,
-    "chillSentence": "Every plant cell contains a tiny nucleus at its center.",
-    "sharpSentence": "Protons and neutrons are tightly bound together within the atomic nucleus.",
-    "l2Rephrase": "The central core of something.",
-    "synonymDistractors": [
-      "An outer boundary",
-      "A loose cluster"
+    "word": "nucleus",
+    "difficulty": 8,
+    "sentences": [
+      "The nucleus controls the cell.",
+      "Electrons move around the nucleus.",
+      "The scientist looked at the nucleus under the microscope."
     ],
-    "l1Hebrew": "גרעין"
+    "plainMeaning": "the central part of a cell or an atom",
+    "everyday": "center of a cell or an atom",
+    "everydays": [
+      "center of a cell or an atom",
+      "center of a cell or an atom",
+      "center of a cell or an atom"
+    ],
+    "trueMeaningPair": {
+      "correct": "The center of a cell or an atom controls the cell.",
+      "flippedLogic": "The skin controls the cell."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The center of a cell or an atom controls the cell.",
+        "flippedLogic": "The skin controls the cell."
+      },
+      {
+        "correct": "Electrons move around the center of a cell or an atom.",
+        "flippedLogic": "Electrons move around the tail."
+      },
+      {
+        "correct": "The scientist looked at the center of a cell or an atom under the microscope.",
+        "flippedLogic": "The scientist looked at the skin under the microscope."
+      }
+    ],
+    "decoys": [
+      "skin",
+      "tail"
+    ],
+    "hebrew": "גרעין"
   },
   {
     "lemma": "null",

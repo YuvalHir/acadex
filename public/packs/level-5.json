@@ -1164,16 +1164,43 @@
     "l1Hebrew": "נגד"
   },
   {
-    "lemma": "antibiotic",
-    "level": 5,
-    "chillSentence": "The doctor gave me an antibiotic for my throat infection.",
-    "sharpSentence": "Overuse of a potent antibiotic can lead to resistant bacterial strains emerging globally.",
-    "l2Rephrase": "medicine that kills harmful bacteria",
-    "synonymDistractors": [
-      "pain relief pill",
-      "viral vaccine"
+    "word": "antibiotic",
+    "difficulty": 5,
+    "sentences": [
+      "The doctor prescribed the antibiotic.",
+      "Take the antibiotic twice a day.",
+      "The antibiotic cured the infection."
     ],
-    "l1Hebrew": "אנטיביוטיקה"
+    "plainMeaning": "a medicine that kills the germs that cause infections",
+    "everyday": "medicine that kills germs",
+    "everydays": [
+      "medicine that kills germs",
+      "medicine that kills germs",
+      "medicine that kills germs"
+    ],
+    "trueMeaningPair": {
+      "correct": "The doctor prescribed the medicine that kills germs.",
+      "flippedLogic": "The doctor prescribed the bandage."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The doctor prescribed the medicine that kills germs.",
+        "flippedLogic": "The doctor prescribed the bandage."
+      },
+      {
+        "correct": "Take the medicine that kills germs twice a day.",
+        "flippedLogic": "Take the cream twice a day."
+      },
+      {
+        "correct": "The medicine that kills germs cured the infection.",
+        "flippedLogic": "The bandage cured the infection."
+      }
+    ],
+    "decoys": [
+      "bandage",
+      "cream"
+    ],
+    "hebrew": "אנטיביוטיקה"
   },
   {
     "lemma": "antibody",

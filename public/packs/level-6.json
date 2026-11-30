@@ -109,16 +109,43 @@
     "hebrew": "לציית / לעמוד ב"
   },
   {
-    "lemma": "composer",
-    "level": 6,
-    "chillSentence": "The famous classical composer wrote a beautiful symphony for the orchestra.",
-    "sharpSentence": "The contemporary musical composer utilized algorithmic randomization techniques to generate unique ambient soundscapes.",
-    "l2Rephrase": "person who writes music",
-    "synonymDistractors": [
-      "computer programmer",
-      "building contractor"
+    "word": "composer",
+    "difficulty": 6,
+    "sentences": [
+      "Mozart was a famous composer.",
+      "The composer wrote the song in one day.",
+      "The composer sat at the piano."
     ],
-    "l1Hebrew": "מלחין"
+    "plainMeaning": "a person who writes music",
+    "everyday": "person who writes music",
+    "everydays": [
+      "person who writes music",
+      "person who writes music",
+      "person who writes music"
+    ],
+    "trueMeaningPair": {
+      "correct": "Mozart was a famous person who writes music.",
+      "flippedLogic": "Mozart was a famous painter."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Mozart was a famous person who writes music.",
+        "flippedLogic": "Mozart was a famous painter."
+      },
+      {
+        "correct": "The person who writes music wrote the song in one day.",
+        "flippedLogic": "The poet wrote the song in one day."
+      },
+      {
+        "correct": "The person who writes music sat at the piano.",
+        "flippedLogic": "The painter sat at the piano."
+      }
+    ],
+    "decoys": [
+      "painter",
+      "poet"
+    ],
+    "hebrew": "מלחין"
   },
   {
     "lemma": "composite",

@@ -84,16 +84,43 @@
     "l1Hebrew": "פיזית"
   },
   {
-    "lemma": "physician",
-    "level": 9,
-    "chillSentence": "The family physician advised him to eat healthier and exercise.",
-    "sharpSentence": "The attending physician diagnosed the rare autoimmune disorder after running tests.",
-    "l2Rephrase": "A qualified medical doctor.",
-    "synonymDistractors": [
-      "Hospital administrator",
-      "Pharmacy clerk"
+    "word": "physician",
+    "difficulty": 9,
+    "sentences": [
+      "The physician examined the patient.",
+      "She works as a physician.",
+      "My physician gave me medicine."
     ],
-    "l1Hebrew": "רופא"
+    "plainMeaning": "a doctor who treats sick people",
+    "everyday": "doctor",
+    "everydays": [
+      "doctor",
+      "doctor",
+      "doctor"
+    ],
+    "trueMeaningPair": {
+      "correct": "The doctor examined the patient.",
+      "flippedLogic": "The lawyer examined the patient."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The doctor examined the patient.",
+        "flippedLogic": "The lawyer examined the patient."
+      },
+      {
+        "correct": "She works as a doctor.",
+        "flippedLogic": "She works as a pilot."
+      },
+      {
+        "correct": "My doctor gave me medicine.",
+        "flippedLogic": "My lawyer gave me medicine."
+      }
+    ],
+    "decoys": [
+      "lawyer",
+      "pilot"
+    ],
+    "hebrew": "רופא"
   },
   {
     "lemma": "physics",
