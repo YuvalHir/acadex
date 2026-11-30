@@ -1322,16 +1322,43 @@
     "hebrew": "דופק"
   },
   {
-    "lemma": "punch",
-    "level": 9,
-    "chillSentence": "He forgot to punch his time card before leaving work.",
-    "sharpSentence": "The industrial machine can easily punch precise holes through thick sheets of steel.",
-    "l2Rephrase": "to hit hard with a fist",
-    "synonymDistractors": [
-      "to stroke gently",
-      "to pull softly"
+    "word": "punch",
+    "difficulty": 9,
+    "sentences": [
+      "He threw a punch.",
+      "The boxer took a punch to the face.",
+      "One punch knocked him down."
     ],
-    "l1Hebrew": "לתת אגרוף / לחורר"
+    "plainMeaning": "a hard hit with a closed hand",
+    "everyday": "hard hit with the fist",
+    "everydays": [
+      "hard hit with the fist",
+      "hard hit with the fist",
+      "hard hit with the fist"
+    ],
+    "trueMeaningPair": {
+      "correct": "He threw a hard hit with the fist.",
+      "flippedLogic": "He threw a kiss."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He threw a hard hit with the fist.",
+        "flippedLogic": "He threw a kiss."
+      },
+      {
+        "correct": "The boxer took a hard hit with the fist to the face.",
+        "flippedLogic": "The boxer took a hug to the face."
+      },
+      {
+        "correct": "One hard hit with the fist knocked him down.",
+        "flippedLogic": "One kiss knocked him down."
+      }
+    ],
+    "decoys": [
+      "kiss",
+      "hug"
+    ],
+    "hebrew": "אגרוף"
   },
   {
     "word": "punish",
@@ -1880,17 +1907,43 @@
     "l1Hebrew": "תגובתי"
   },
   {
-    "lemma": "reactor",
-    "level": 9,
-    "passCode": null,
-    "chillSentence": "The old power plant shut down its main nuclear reactor safely.",
-    "sharpSentence": "Engineers designed a specialized chemical reactor to maximize the yield of the polymer.",
-    "l2Rephrase": "device for controlled atomic reactions",
-    "synonymDistractors": [
-      "cooling tower",
-      "solar panel"
+    "word": "reactor",
+    "difficulty": 9,
+    "sentences": [
+      "The reactor produces electricity.",
+      "Workers shut down the reactor.",
+      "The reactor was built near the sea."
     ],
-    "l1Hebrew": "כור"
+    "plainMeaning": "a large machine that makes nuclear energy",
+    "everyday": "machine that makes nuclear energy",
+    "everydays": [
+      "machine that makes nuclear energy",
+      "machine that makes nuclear energy",
+      "machine that makes nuclear energy"
+    ],
+    "trueMeaningPair": {
+      "correct": "The machine that makes nuclear energy produces electricity.",
+      "flippedLogic": "The bicycle produces electricity."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The machine that makes nuclear energy produces electricity.",
+        "flippedLogic": "The bicycle produces electricity."
+      },
+      {
+        "correct": "Workers shut down the machine that makes nuclear energy.",
+        "flippedLogic": "Workers shut down the oven."
+      },
+      {
+        "correct": "The machine that makes nuclear energy was built near the sea.",
+        "flippedLogic": "The bicycle was built near the sea."
+      }
+    ],
+    "decoys": [
+      "bicycle",
+      "oven"
+    ],
+    "hebrew": "כור"
   },
   {
     "word": "readily",

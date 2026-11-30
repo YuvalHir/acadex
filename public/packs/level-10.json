@@ -1736,17 +1736,43 @@
     "l1Hebrew": "שְׂקִיפוּת"
   },
   {
-    "lemma": "transplant",
-    "level": 10,
-    "c1hll": "transplant",
-    "chillSentence": "The successful heart transplant saved the patient's failing life.",
-    "sharpSentence": "Surgeons performed a complex organ transplant to replace the damaged tissue.",
-    "l2Rephrase": "Moving an organ or plant.",
-    "synonymDistractors": [
-      "rapid decay",
-      "complete removal"
+    "word": "transplant",
+    "difficulty": 10,
+    "sentences": [
+      "The patient is waiting for the transplant.",
+      "She recovered after the transplant.",
+      "The surgeon performed the transplant."
     ],
-    "l1Hebrew": "הַשְׁתָּלָה"
+    "plainMeaning": "an operation in which a body part is replaced with a healthy one",
+    "everyday": "operation to replace a body part",
+    "everydays": [
+      "operation to replace a body part",
+      "operation to replace a body part",
+      "operation to replace a body part"
+    ],
+    "trueMeaningPair": {
+      "correct": "The patient is waiting for the operation to replace a body part.",
+      "flippedLogic": "The patient is waiting for the haircut."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The patient is waiting for the operation to replace a body part.",
+        "flippedLogic": "The patient is waiting for the haircut."
+      },
+      {
+        "correct": "She recovered after the operation to replace a body part.",
+        "flippedLogic": "She recovered after the checkup."
+      },
+      {
+        "correct": "The surgeon performed the operation to replace a body part.",
+        "flippedLogic": "The surgeon performed the haircut."
+      }
+    ],
+    "decoys": [
+      "haircut",
+      "checkup"
+    ],
+    "hebrew": "השתלה"
   },
   {
     "lemma": "trauma",

@@ -14585,16 +14585,43 @@
     "hebrew": "מפואר"
   },
   {
-    "lemma": "poetry",
-    "level": 4,
-    "chillSentence": "She loves reading romantic poetry by the fire on rainy nights.",
-    "sharpSentence": "Renaissance poetry often explored themes of human mortality through intricate metaphorical structures.",
-    "l2Rephrase": "Literary work written in verse.",
-    "synonymDistractors": [
-      "math equation",
-      "news report"
+    "word": "poetry",
+    "difficulty": 4,
+    "sentences": [
+      "She reads poetry every night.",
+      "He writes poetry.",
+      "The class studied poetry."
     ],
-    "l1Hebrew": "שִׁירָה"
+    "plainMeaning": "writing in short lines that often have rhythm and rhyme",
+    "everyday": "writing in lines with rhythm",
+    "everydays": [
+      "writing in lines with rhythm",
+      "writing in lines with rhythm",
+      "writing in lines with rhythm"
+    ],
+    "trueMeaningPair": {
+      "correct": "She reads writing in lines with rhythm every night.",
+      "flippedLogic": "She reads news every night."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She reads writing in lines with rhythm every night.",
+        "flippedLogic": "She reads news every night."
+      },
+      {
+        "correct": "He writes writing in lines with rhythm.",
+        "flippedLogic": "He writes math."
+      },
+      {
+        "correct": "The class studied writing in lines with rhythm.",
+        "flippedLogic": "The class studied math."
+      }
+    ],
+    "decoys": [
+      "news",
+      "math"
+    ],
+    "hebrew": "שירה"
   },
   {
     "word": "chat",
@@ -16149,16 +16176,43 @@
     "hebrew": "תעלומה"
   },
   {
-    "lemma": "ski",
-    "level": 4,
-    "chillSentence": "We rented a new pair of ski boots for the snowy trip.",
-    "sharpSentence": "Aerodynamic body positioning during a downhill ski run significantly reduces wind resistance.",
-    "l2Rephrase": "A long board worn on snow for sliding.",
-    "synonymDistractors": [
-      "ice skate",
-      "surf board"
+    "word": "ski",
+    "difficulty": 4,
+    "sentences": [
+      "He broke his ski on a rock.",
+      "The ski slid down the hill.",
+      "She waxed her ski."
     ],
-    "l1Hebrew": "מגלש סקי"
+    "plainMeaning": "one of two long narrow boards that you wear to slide on snow",
+    "everyday": "long narrow board for sliding on snow",
+    "everydays": [
+      "long narrow board for sliding on snow",
+      "long narrow board for sliding on snow",
+      "long narrow board for sliding on snow"
+    ],
+    "trueMeaningPair": {
+      "correct": "He broke his long narrow board for sliding on snow on a rock.",
+      "flippedLogic": "He broke his hat on a rock."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He broke his long narrow board for sliding on snow on a rock.",
+        "flippedLogic": "He broke his hat on a rock."
+      },
+      {
+        "correct": "The long narrow board for sliding on snow slid down the hill.",
+        "flippedLogic": "The glove slid down the hill."
+      },
+      {
+        "correct": "She waxed her long narrow board for sliding on snow.",
+        "flippedLogic": "She waxed her hat."
+      }
+    ],
+    "decoys": [
+      "hat",
+      "glove"
+    ],
+    "hebrew": "סקי"
   },
   {
     "word": "whisper",

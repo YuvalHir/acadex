@@ -535,16 +535,43 @@
     "l1Hebrew": "סְגֻלָּה / סגל הוראה"
   },
   {
-    "lemma": "fatigue",
-    "level": 7,
-    "chillSentence": "Extreme fatigue made it hard for her to stay awake.",
-    "sharpSentence": "Prolonged physical exertion without adequate rest inevitably leads to severe muscle fatigue.",
-    "l2Rephrase": "extreme tiredness or weariness",
-    "synonymDistractors": [
-      "fast energy",
-      "strong focus"
+    "word": "fatigue",
+    "difficulty": 7,
+    "sentences": [
+      "The driver was weak from fatigue.",
+      "The doctor said the fatigue would pass.",
+      "Long flights cause fatigue."
     ],
-    "l1Hebrew": "עֲיֵפוּת"
+    "plainMeaning": "a feeling of being extremely tired",
+    "everyday": "extreme tiredness",
+    "everydays": [
+      "extreme tiredness",
+      "extreme tiredness",
+      "extreme tiredness"
+    ],
+    "trueMeaningPair": {
+      "correct": "The driver was weak from extreme tiredness.",
+      "flippedLogic": "The driver was weak from anger."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The driver was weak from extreme tiredness.",
+        "flippedLogic": "The driver was weak from anger."
+      },
+      {
+        "correct": "The doctor said the extreme tiredness would pass.",
+        "flippedLogic": "The doctor said the fever would pass."
+      },
+      {
+        "correct": "Long flights cause extreme tiredness.",
+        "flippedLogic": "Long flights cause anger."
+      }
+    ],
+    "decoys": [
+      "anger",
+      "fever"
+    ],
+    "hebrew": "עייפות"
   },
   {
     "lemma": "feedback",
@@ -622,16 +649,43 @@
     "hebrew": "חום"
   },
   {
-    "lemma": "fiber",
-    "level": 7,
-    "chillSentence": "Eating enough dietary fiber every morning helps your digestion stay healthy.",
-    "sharpSentence": "Optical fiber cables transmit massive amounts of data across global telecommunication networks every second.",
-    "l2Rephrase": "thin thread-like material or structure",
-    "synonymDistractors": [
-      "synthetic plastic coating",
-      "liquid cooling agent"
+    "word": "fiber",
+    "difficulty": 7,
+    "sentences": [
+      "Cotton is a natural fiber.",
+      "Vegetables are full of fiber.",
+      "The rope is made of strong fiber."
     ],
-    "l1Hebrew": "סיב"
+    "plainMeaning": "a thin thread-like material in cloth, plants and food",
+    "everyday": "thin thread-like material",
+    "everydays": [
+      "thin thread-like material",
+      "thin thread-like material",
+      "thin thread-like material"
+    ],
+    "trueMeaningPair": {
+      "correct": "Cotton is a natural thin thread-like material.",
+      "flippedLogic": "Cotton is a natural stone."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Cotton is a natural thin thread-like material.",
+        "flippedLogic": "Cotton is a natural stone."
+      },
+      {
+        "correct": "Vegetables are full of thin thread-like material.",
+        "flippedLogic": "Vegetables are full of glass."
+      },
+      {
+        "correct": "The rope is made of strong thin thread-like material.",
+        "flippedLogic": "The rope is made of strong stone."
+      }
+    ],
+    "decoys": [
+      "stone",
+      "glass"
+    ],
+    "hebrew": "סיב"
   },
   {
     "word": "fin",
@@ -974,28 +1028,82 @@
     "l1Hebrew": "מקים / מייסד"
   },
   {
-    "lemma": "fraction",
-    "level": 7,
-    "chillSentence": "Only a fraction of the students finished the test.",
-    "sharpSentence": "The purified protein represents only a small fraction of the total cellular extract.",
-    "l2Rephrase": "A small part of something.",
-    "synonymDistractors": [
-      "The total amount",
-      "A heavy weight"
+    "word": "fraction",
+    "difficulty": 7,
+    "sentences": [
+      "One half is a fraction.",
+      "The teacher wrote a fraction on the board.",
+      "Write the answer as a fraction."
     ],
-    "l1Hebrew": "שבר / חלק קטן"
+    "plainMeaning": "a number that shows a part of a whole, such as one half",
+    "everyday": "number that is a part of a whole",
+    "everydays": [
+      "number that is a part of a whole",
+      "number that is a part of a whole",
+      "number that is a part of a whole"
+    ],
+    "trueMeaningPair": {
+      "correct": "One half is a number that is a part of a whole.",
+      "flippedLogic": "One half is a circle."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "One half is a number that is a part of a whole.",
+        "flippedLogic": "One half is a circle."
+      },
+      {
+        "correct": "The teacher wrote a number that is a part of a whole on the board.",
+        "flippedLogic": "The teacher wrote a symbol on the board."
+      },
+      {
+        "correct": "Write the answer as a number that is a part of a whole.",
+        "flippedLogic": "Write the answer as a circle."
+      }
+    ],
+    "decoys": [
+      "circle",
+      "symbol"
+    ],
+    "hebrew": "שבר"
   },
   {
-    "lemma": "fracture",
-    "level": 7,
-    "chillSentence": "He wore a cast because of a wrist fracture.",
-    "sharpSentence": "High mechanical stress can cause a microscopic fracture in the aircraft wing.",
-    "l2Rephrase": "A crack or broken bone.",
-    "synonymDistractors": [
-      "Smooth surface",
-      "Flexible bend"
+    "word": "fracture",
+    "difficulty": 7,
+    "sentences": [
+      "The X-ray showed a fracture in his arm.",
+      "She has a fracture in her leg.",
+      "The fracture will heal in six weeks."
     ],
-    "l1Hebrew": "שבר / סדק"
+    "plainMeaning": "a break or crack in a bone",
+    "everyday": "break in a bone",
+    "everydays": [
+      "break in a bone",
+      "break in a bone",
+      "break in a bone"
+    ],
+    "trueMeaningPair": {
+      "correct": "The X-ray showed a break in a bone in his arm.",
+      "flippedLogic": "The X-ray showed a cut in his arm."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The X-ray showed a break in a bone in his arm.",
+        "flippedLogic": "The X-ray showed a cut in his arm."
+      },
+      {
+        "correct": "She has a break in a bone in her leg.",
+        "flippedLogic": "She has a rash in her leg."
+      },
+      {
+        "correct": "The break in a bone will heal in six weeks.",
+        "flippedLogic": "The rash will heal in six weeks."
+      }
+    ],
+    "decoys": [
+      "cut",
+      "rash"
+    ],
+    "hebrew": "שבר"
   },
   {
     "word": "freely",
@@ -3169,16 +3277,43 @@
     "l1Hebrew": "חוסר יציבות"
   },
   {
-    "lemma": "instinct",
-    "level": 7,
-    "chillSentence": "My survival instinct told me to run away very fast.",
-    "sharpSentence": "Migrating birds rely on internal navigational instinct rather than visual landmarks to cross continents.",
-    "l2Rephrase": "natural urge without conscious thought",
-    "synonymDistractors": [
-      "logical choice",
-      "taught lesson"
+    "word": "instinct",
+    "difficulty": 7,
+    "sentences": [
+      "Trust your instinct.",
+      "She followed her instinct.",
+      "My instinct told me to leave."
     ],
-    "l1Hebrew": "אינסטינקט"
+    "plainMeaning": "a natural feeling that tells you what to do without thinking",
+    "everyday": "natural feeling about what to do",
+    "everydays": [
+      "natural feeling about what to do",
+      "natural feeling about what to do",
+      "natural feeling about what to do"
+    ],
+    "trueMeaningPair": {
+      "correct": "Trust your natural feeling about what to do.",
+      "flippedLogic": "Trust your rule."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Trust your natural feeling about what to do.",
+        "flippedLogic": "Trust your rule."
+      },
+      {
+        "correct": "She followed her natural feeling about what to do.",
+        "flippedLogic": "She followed her lesson."
+      },
+      {
+        "correct": "My natural feeling about what to do told me to leave.",
+        "flippedLogic": "My rule told me to leave."
+      }
+    ],
+    "decoys": [
+      "lesson",
+      "rule"
+    ],
+    "hebrew": "אינסטינקט"
   },
   {
     "lemma": "integral",
