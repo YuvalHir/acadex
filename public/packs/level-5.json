@@ -182,16 +182,43 @@
     "hebrew": "להגביר"
   },
   {
-    "lemma": "analogy",
-    "level": 5,
-    "chillSentence": "Comparing traffic jams to plumbing is a helpful everyday analogy.",
-    "sharpSentence": "Scientists use fluid analogy to explain electrical resistance to beginners.",
-    "l2Rephrase": "comparison showing how two things are similar",
-    "synonymDistractors": [
-      "strict contradiction",
-      "exact duplicate"
+    "word": "analogy",
+    "difficulty": 5,
+    "sentences": [
+      "The teacher used a clear analogy to explain electricity.",
+      "His analogy made the idea easy to understand.",
+      "She drew a clear analogy between the heart and a pump."
     ],
-    "l1Hebrew": "אנלוגיה / הקבלה"
+    "plainMeaning": "a comparison between two things that helps explain an idea",
+    "everyday": "comparison that explains an idea",
+    "everydays": [
+      "helpful comparison",
+      "helpful comparison",
+      "comparison"
+    ],
+    "trueMeaningPair": {
+      "correct": "The teacher used a clear helpful comparison to explain electricity.",
+      "flippedLogic": "The teacher used a clear definition to explain electricity."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The teacher used a clear helpful comparison to explain electricity.",
+        "flippedLogic": "The teacher used a clear definition to explain electricity."
+      },
+      {
+        "correct": "His helpful comparison made the idea easy to understand.",
+        "flippedLogic": "His summary made the idea easy to understand."
+      },
+      {
+        "correct": "She drew a clear comparison between the heart and a pump.",
+        "flippedLogic": "She drew a clear summary between the heart and a pump."
+      }
+    ],
+    "decoys": [
+      "definition",
+      "summary"
+    ],
+    "hebrew": "אנלוגיה"
   },
   {
     "word": "assess",
@@ -425,16 +452,43 @@
     "l1Hebrew": "ספיגה"
   },
   {
-    "lemma": "acceleration",
-    "level": 5,
-    "chillSentence": "The sudden acceleration of the sports car thrilled the passengers.",
-    "sharpSentence": "Physicists measure the rate of velocity change as acceleration during free fall experiments.",
-    "l2Rephrase": "the rate of increasing speed",
-    "synonymDistractors": [
-      "sudden braking force",
-      "constant steady speed"
+    "word": "acceleration",
+    "difficulty": 5,
+    "sentences": [
+      "The car has fast acceleration.",
+      "The acceleration pushed me back in my seat.",
+      "The acceleration of growth surprised everyone."
     ],
-    "l1Hebrew": "תַּאֲצָץ"
+    "plainMeaning": "the rate at which something gets faster",
+    "everyday": "increase in speed",
+    "everydays": [
+      "speeding up",
+      "speeding up",
+      "speeding up"
+    ],
+    "trueMeaningPair": {
+      "correct": "The car has fast speeding up.",
+      "flippedLogic": "The car has fast delay."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The car has fast speeding up.",
+        "flippedLogic": "The car has fast delay."
+      },
+      {
+        "correct": "The speeding up pushed me back in my seat.",
+        "flippedLogic": "The stop pushed me back in my seat."
+      },
+      {
+        "correct": "The speeding up of growth surprised everyone.",
+        "flippedLogic": "The delay of growth surprised everyone."
+      }
+    ],
+    "decoys": [
+      "delay",
+      "stop"
+    ],
+    "hebrew": "האצה"
   },
   {
     "word": "accent",
@@ -515,28 +569,82 @@
     "hebrew": "לצבור"
   },
   {
-    "lemma": "accumulation",
-    "level": 5,
-    "chillSentence": "The heavy accumulation of snow blocked our front driveway completely.",
-    "sharpSentence": "Geologists study the gradual accumulation of sediment layers at the river delta.",
-    "l2Rephrase": "a mass gathered over time",
-    "synonymDistractors": [
-      "rapid evaporation",
-      "complete dissolution"
+    "word": "accumulation",
+    "difficulty": 5,
+    "sentences": [
+      "The accumulation of snow blocked the road.",
+      "The accumulation of wealth took years.",
+      "Scientists measured the accumulation of dust."
     ],
-    "l1Hebrew": "הִצְטַבְּרוּת"
+    "plainMeaning": "a slow increase in the amount of something over time",
+    "everyday": "gradual build-up",
+    "everydays": [
+      "build-up",
+      "gradual gathering",
+      "build-up"
+    ],
+    "trueMeaningPair": {
+      "correct": "The build-up of snow blocked the road.",
+      "flippedLogic": "The loss of snow blocked the road."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The build-up of snow blocked the road.",
+        "flippedLogic": "The loss of snow blocked the road."
+      },
+      {
+        "correct": "The gradual gathering of wealth took years.",
+        "flippedLogic": "The loss of wealth took years."
+      },
+      {
+        "correct": "Scientists measured the build-up of dust.",
+        "flippedLogic": "Scientists measured the removal of dust."
+      }
+    ],
+    "decoys": [
+      "loss",
+      "removal"
+    ],
+    "hebrew": "הצטברות"
   },
   {
-    "lemma": "accuracy",
-    "level": 5,
-    "chillSentence": "The archer aimed carefully to ensure maximum accuracy on the target.",
-    "sharpSentence": "Laboratory instruments require frequent calibration to maintain high measurement accuracy during experiments.",
-    "l2Rephrase": "the quality of being correct",
-    "synonymDistractors": [
-      "creative expression",
-      "speedy completion"
+    "word": "accuracy",
+    "difficulty": 5,
+    "sentences": [
+      "The accuracy of the data is very high.",
+      "She checked the report for accuracy.",
+      "Scientists value accuracy above all."
     ],
-    "l1Hebrew": "דִּיּוּק"
+    "plainMeaning": "the quality of being exactly correct",
+    "everyday": "being exactly correct",
+    "everydays": [
+      "exact correctness",
+      "exact correctness",
+      "being exactly right"
+    ],
+    "trueMeaningPair": {
+      "correct": "The exact correctness of the data is very high.",
+      "flippedLogic": "The error of the data is very high."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The exact correctness of the data is very high.",
+        "flippedLogic": "The error of the data is very high."
+      },
+      {
+        "correct": "She checked the report for exact correctness.",
+        "flippedLogic": "She checked the report for error."
+      },
+      {
+        "correct": "Scientists value being exactly right above all.",
+        "flippedLogic": "Scientists value speed above all."
+      }
+    ],
+    "decoys": [
+      "error",
+      "speed"
+    ],
+    "hebrew": "דיוק"
   },
   {
     "word": "accurately",
@@ -617,16 +725,43 @@
     "hebrew": "חומצה"
   },
   {
-    "lemma": "acidic",
-    "level": 5,
-    "chillSentence": "Coffee can sometimes feel a bit too acidic for my stomach.",
-    "sharpSentence": "Aquatic life struggles to survive when runoff makes the lake water increasingly acidic.",
-    "l2Rephrase": "having a sour chemical property",
-    "synonymDistractors": [
-      "salty and savory",
-      "alkaline and basic"
+    "word": "acidic",
+    "difficulty": 5,
+    "sentences": [
+      "The soil is acidic.",
+      "Lemon juice is acidic.",
+      "The lake water became acidic."
     ],
-    "l1Hebrew": "חוּמְצִי"
+    "plainMeaning": "having the sharp, sour qualities of an acid",
+    "everyday": "containing acid",
+    "everydays": [
+      "full of acid",
+      "sour like an acid",
+      "full of acid"
+    ],
+    "trueMeaningPair": {
+      "correct": "The soil is full of acid.",
+      "flippedLogic": "The soil is sweet."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The soil is full of acid.",
+        "flippedLogic": "The soil is sweet."
+      },
+      {
+        "correct": "Lemon juice is sour like an acid.",
+        "flippedLogic": "Lemon juice is sweet."
+      },
+      {
+        "correct": "The lake water became full of acid.",
+        "flippedLogic": "The lake water became salty."
+      }
+    ],
+    "decoys": [
+      "sweet",
+      "salty"
+    ],
+    "hebrew": "חומצי"
   },
   {
     "word": "activate",
@@ -741,16 +876,43 @@
     "hebrew": "חריף / חמור"
   },
   {
-    "lemma": "adaptation",
-    "level": 5,
-    "chillSentence": "The movie is a clever adaptation of a classic novel.",
-    "sharpSentence": "Evolutionary adaptation allows certain desert species to survive extreme temperatures with minimal water.",
-    "l2Rephrase": "adjusting to new conditions",
-    "synonymDistractors": [
-      "total destruction",
-      "initial creation"
+    "word": "adaptation",
+    "difficulty": 5,
+    "sentences": [
+      "Their quick adaptation saved the company.",
+      "The animal showed a clever adaptation to the cold.",
+      "Every adaptation takes time."
     ],
-    "l1Hebrew": "הסתגלות"
+    "plainMeaning": "a change that helps something fit new conditions",
+    "everyday": "change to fit new conditions",
+    "everydays": [
+      "change to fit new conditions",
+      "useful change",
+      "change to new conditions"
+    ],
+    "trueMeaningPair": {
+      "correct": "Their quick change to fit new conditions saved the company.",
+      "flippedLogic": "Their quick collapse saved the company."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Their quick change to fit new conditions saved the company.",
+        "flippedLogic": "Their quick collapse saved the company."
+      },
+      {
+        "correct": "The animal showed a clever useful change to the cold.",
+        "flippedLogic": "The animal showed a clever refusal to the cold."
+      },
+      {
+        "correct": "Every change to new conditions takes time.",
+        "flippedLogic": "Every refusal takes time."
+      }
+    ],
+    "decoys": [
+      "collapse",
+      "refusal"
+    ],
+    "hebrew": "הסתגלות"
   },
   {
     "lemma": "adaptive",
@@ -765,28 +927,82 @@
     "l1Hebrew": "אדפטיבי"
   },
   {
-    "lemma": "admission",
-    "level": 5,
-    "chillSentence": "The admission fee for the science museum is twelve dollars.",
-    "sharpSentence": "Early admission of septic patients into the ICU significantly improves overall survival rates.",
-    "l2Rephrase": "permission to enter",
-    "synonymDistractors": [
-      "complete denial",
-      "public exit"
+    "word": "admission",
+    "difficulty": 5,
+    "sentences": [
+      "She applied for admission to the university.",
+      "Free admission to the museum starts today.",
+      "His admission to the school pleased his parents."
     ],
-    "l1Hebrew": "קבלה"
+    "plainMeaning": "the act of letting someone enter a place or join a school",
+    "everyday": "act of letting someone in",
+    "everydays": [
+      "permission to enter",
+      "entry",
+      "acceptance"
+    ],
+    "trueMeaningPair": {
+      "correct": "She applied for permission to enter to the university.",
+      "flippedLogic": "She applied for rejection to the university."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She applied for permission to enter to the university.",
+        "flippedLogic": "She applied for rejection to the university."
+      },
+      {
+        "correct": "Free entry to the museum starts today.",
+        "flippedLogic": "Free exit to the museum starts today."
+      },
+      {
+        "correct": "His acceptance to the school pleased his parents.",
+        "flippedLogic": "His rejection from the school pleased his parents."
+      }
+    ],
+    "decoys": [
+      "rejection",
+      "exit"
+    ],
+    "hebrew": "קבלה"
   },
   {
-    "lemma": "adolescent",
-    "level": 5,
-    "chillSentence": "The local community center offers fun programs for every adolescent.",
-    "sharpSentence": "Adolescent brain development involves major synaptic pruning in the prefrontal cortex regions.",
-    "l2Rephrase": "young person growing up",
-    "synonymDistractors": [
-      "infant child",
-      "elderly adult"
+    "word": "adolescent",
+    "difficulty": 5,
+    "sentences": [
+      "Every adolescent faces big changes.",
+      "The adolescent struggled at school.",
+      "The doctor treats each adolescent with care."
     ],
-    "l1Hebrew": "מתבגר"
+    "plainMeaning": "a young person who is no longer a child but not yet an adult",
+    "everyday": "young person between child and adult",
+    "everydays": [
+      "teenager",
+      "teenager",
+      "young teenager"
+    ],
+    "trueMeaningPair": {
+      "correct": "Every teenager faces big changes.",
+      "flippedLogic": "Every infant faces big changes."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Every teenager faces big changes.",
+        "flippedLogic": "Every infant faces big changes."
+      },
+      {
+        "correct": "The teenager struggled at school.",
+        "flippedLogic": "The infant struggled at school."
+      },
+      {
+        "correct": "The doctor treats each young teenager with care.",
+        "flippedLogic": "The doctor treats each senior with care."
+      }
+    ],
+    "decoys": [
+      "infant",
+      "senior"
+    ],
+    "hebrew": "מתבגר"
   },
   {
     "lemma": "aerosol",
@@ -891,16 +1107,43 @@
     "hebrew": "לאחר מכן"
   },
   {
-    "lemma": "agriculture",
-    "level": 5,
-    "chillSentence": "My grandfather spent his whole life working in local agriculture.",
-    "sharpSentence": "Modern precision agriculture utilizes satellite imaging and drones to optimize crop yields.",
-    "l2Rephrase": "farming and growing crops",
-    "synonymDistractors": [
-      "industrial manufacturing",
-      "urban planning"
+    "word": "agriculture",
+    "difficulty": 5,
+    "sentences": [
+      "Modern agriculture feeds the world.",
+      "The country depends on agriculture.",
+      "Local agriculture uses machines."
     ],
-    "l1Hebrew": "חקלאות"
+    "plainMeaning": "the science and practice of farming",
+    "everyday": "farming",
+    "everydays": [
+      "farming",
+      "farming",
+      "farming"
+    ],
+    "trueMeaningPair": {
+      "correct": "Modern farming feeds the world.",
+      "flippedLogic": "Modern mining feeds the world."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Modern farming feeds the world.",
+        "flippedLogic": "Modern mining feeds the world."
+      },
+      {
+        "correct": "The country depends on farming.",
+        "flippedLogic": "The country depends on mining."
+      },
+      {
+        "correct": "Local farming uses machines.",
+        "flippedLogic": "Local fishing uses machines."
+      }
+    ],
+    "decoys": [
+      "mining",
+      "fishing"
+    ],
+    "hebrew": "חקלאות"
   },
   {
     "word": "airplane",
@@ -942,16 +1185,43 @@
     "hebrew": "מטוס"
   },
   {
-    "lemma": "algebra",
-    "level": 5,
-    "chillSentence": "My little brother studies algebra for his math homework tonight.",
-    "sharpSentence": "High school algebra provides foundational skills required for advanced calculus and linear programming.",
-    "l2Rephrase": "Math using letters for unknown numbers",
-    "synonymDistractors": [
-      "the study of shapes",
-      "basic counting rules"
+    "word": "algebra",
+    "difficulty": 5,
+    "sentences": [
+      "She is studying algebra this year.",
+      "He finds algebra difficult.",
+      "The teacher explained algebra slowly."
     ],
-    "l1Hebrew": "אלגברה"
+    "plainMeaning": "a kind of math that uses letters to stand for numbers",
+    "everyday": "math using letters for numbers",
+    "everydays": [
+      "math with letters",
+      "math with letters",
+      "math with letters"
+    ],
+    "trueMeaningPair": {
+      "correct": "She is studying math with letters this year.",
+      "flippedLogic": "She is studying poetry this year."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is studying math with letters this year.",
+        "flippedLogic": "She is studying poetry this year."
+      },
+      {
+        "correct": "He finds math with letters difficult.",
+        "flippedLogic": "He finds geography difficult."
+      },
+      {
+        "correct": "The teacher explained math with letters slowly.",
+        "flippedLogic": "The teacher explained geography slowly."
+      }
+    ],
+    "decoys": [
+      "poetry",
+      "geography"
+    ],
+    "hebrew": "אלגברה"
   },
   {
     "word": "algorithm",
@@ -1032,16 +1302,43 @@
     "hebrew": "חייזר"
   },
   {
-    "lemma": "alliance",
-    "level": 5,
-    "chillSentence": "The two local stores formed a strong alliance to survive.",
-    "sharpSentence": "International diplomatic alliance treaties require mutual defense commitments among all participating sovereign nations.",
-    "l2Rephrase": "A cooperative union of groups",
-    "synonymDistractors": [
-      "a fierce rivalry",
-      "a business dispute"
+    "word": "alliance",
+    "difficulty": 5,
+    "sentences": [
+      "The two countries formed a strong alliance.",
+      "Their alliance lasted decades.",
+      "The alliance protected both nations."
     ],
-    "l1Hebrew": "ברית"
+    "plainMeaning": "a formal agreement between groups to work together",
+    "everyday": "agreement to work together",
+    "everydays": [
+      "partnership",
+      "partnership",
+      "partnership"
+    ],
+    "trueMeaningPair": {
+      "correct": "The two countries formed a strong partnership.",
+      "flippedLogic": "The two countries formed a strong conflict."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The two countries formed a strong partnership.",
+        "flippedLogic": "The two countries formed a strong conflict."
+      },
+      {
+        "correct": "Their partnership lasted decades.",
+        "flippedLogic": "Their rivalry lasted decades."
+      },
+      {
+        "correct": "The partnership protected both nations.",
+        "flippedLogic": "The rivalry protected both nations."
+      }
+    ],
+    "decoys": [
+      "conflict",
+      "rivalry"
+    ],
+    "hebrew": "ברית"
   },
   {
     "word": "allocate",
@@ -1083,16 +1380,43 @@
     "hebrew": "להקצות"
   },
   {
-    "lemma": "allocation",
-    "level": 5,
-    "chillSentence": "The fair allocation of snacks made everyone happy at the party.",
-    "sharpSentence": "Optimal budget allocation remains a critical responsibility for corporate leadership during fiscal planning cycles.",
-    "l2Rephrase": "The distribution of resources",
-    "synonymDistractors": [
-      "a total loss",
-      "a sudden cancellation"
+    "word": "allocation",
+    "difficulty": 5,
+    "sentences": [
+      "The allocation of funds was fair.",
+      "The allocation of rooms took an hour.",
+      "She approved the allocation of money to schools."
     ],
-    "l1Hebrew": "הקצאה"
+    "plainMeaning": "the act of giving out money or resources for a purpose",
+    "everyday": "sharing out of resources",
+    "everydays": [
+      "sharing out",
+      "sharing out",
+      "sharing out"
+    ],
+    "trueMeaningPair": {
+      "correct": "The sharing out of funds was fair.",
+      "flippedLogic": "The theft of funds was fair."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The sharing out of funds was fair.",
+        "flippedLogic": "The theft of funds was fair."
+      },
+      {
+        "correct": "The sharing out of rooms took an hour.",
+        "flippedLogic": "The waste of rooms took an hour."
+      },
+      {
+        "correct": "She approved the sharing out of money to schools.",
+        "flippedLogic": "She approved the waste of money to schools."
+      }
+    ],
+    "decoys": [
+      "theft",
+      "waste"
+    ],
+    "hebrew": "הקצאה"
   },
   {
     "word": "altitude",

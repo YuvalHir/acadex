@@ -1,0 +1,410 @@
+[
+ {
+  "word": "analogy",
+  "sentences": [
+   "The teacher used a clear analogy to explain electricity.",
+   "His analogy made the idea easy to understand.",
+   "She drew a clear analogy between the heart and a pump."
+  ],
+  "plainMeaning": "a comparison between two things that helps explain an idea",
+  "everyday": "comparison that explains an idea",
+  "everydays": [
+   "helpful comparison",
+   "helpful comparison",
+   "comparison"
+  ],
+  "hebrew": "אנלוגיה",
+  "decoys": [
+   "definition",
+   "summary"
+  ],
+  "pairs": [
+   [
+    "The teacher used a clear helpful comparison to explain electricity.",
+    "The teacher used a clear definition to explain electricity."
+   ],
+   [
+    "His helpful comparison made the idea easy to understand.",
+    "His summary made the idea easy to understand."
+   ],
+   [
+    "She drew a clear comparison between the heart and a pump.",
+    "She drew a clear summary between the heart and a pump."
+   ]
+  ]
+ },
+ {
+  "word": "acceleration",
+  "sentences": [
+   "The car has fast acceleration.",
+   "The acceleration pushed me back in my seat.",
+   "The acceleration of growth surprised everyone."
+  ],
+  "plainMeaning": "the rate at which something gets faster",
+  "everyday": "increase in speed",
+  "everydays": [
+   "speeding up",
+   "speeding up",
+   "speeding up"
+  ],
+  "hebrew": "האצה",
+  "decoys": [
+   "delay",
+   "stop"
+  ],
+  "pairs": [
+   [
+    "The car has fast speeding up.",
+    "The car has fast delay."
+   ],
+   [
+    "The speeding up pushed me back in my seat.",
+    "The stop pushed me back in my seat."
+   ],
+   [
+    "The speeding up of growth surprised everyone.",
+    "The delay of growth surprised everyone."
+   ]
+  ]
+ },
+ {
+  "word": "accuracy",
+  "sentences": [
+   "The accuracy of the data is very high.",
+   "She checked the report for accuracy.",
+   "Scientists value accuracy above all."
+  ],
+  "plainMeaning": "the quality of being exactly correct",
+  "everyday": "being exactly correct",
+  "everydays": [
+   "exact correctness",
+   "exact correctness",
+   "being exactly right"
+  ],
+  "hebrew": "דיוק",
+  "decoys": [
+   "error",
+   "speed"
+  ],
+  "pairs": [
+   [
+    "The exact correctness of the data is very high.",
+    "The error of the data is very high."
+   ],
+   [
+    "She checked the report for exact correctness.",
+    "She checked the report for error."
+   ],
+   [
+    "Scientists value being exactly right above all.",
+    "Scientists value speed above all."
+   ]
+  ]
+ },
+ {
+  "word": "adaptation",
+  "sentences": [
+   "Their quick adaptation saved the company.",
+   "The animal showed a clever adaptation to the cold.",
+   "Every adaptation takes time."
+  ],
+  "plainMeaning": "a change that helps something fit new conditions",
+  "everyday": "change to fit new conditions",
+  "everydays": [
+   "change to fit new conditions",
+   "useful change",
+   "change to new conditions"
+  ],
+  "hebrew": "הסתגלות",
+  "decoys": [
+   "collapse",
+   "refusal"
+  ],
+  "pairs": [
+   [
+    "Their quick change to fit new conditions saved the company.",
+    "Their quick collapse saved the company."
+   ],
+   [
+    "The animal showed a clever useful change to the cold.",
+    "The animal showed a clever refusal to the cold."
+   ],
+   [
+    "Every change to new conditions takes time.",
+    "Every refusal takes time."
+   ]
+  ]
+ },
+ {
+  "word": "admission",
+  "sentences": [
+   "She applied for admission to the university.",
+   "Free admission to the museum starts today.",
+   "His admission to the school pleased his parents."
+  ],
+  "plainMeaning": "the act of letting someone enter a place or join a school",
+  "everyday": "act of letting someone in",
+  "everydays": [
+   "permission to enter",
+   "entry",
+   "acceptance"
+  ],
+  "hebrew": "קבלה",
+  "decoys": [
+   "rejection",
+   "exit"
+  ],
+  "pairs": [
+   [
+    "She applied for permission to enter to the university.",
+    "She applied for rejection to the university."
+   ],
+   [
+    "Free entry to the museum starts today.",
+    "Free exit to the museum starts today."
+   ],
+   [
+    "His acceptance to the school pleased his parents.",
+    "His rejection from the school pleased his parents."
+   ]
+  ]
+ },
+ {
+  "word": "adolescent",
+  "sentences": [
+   "Every adolescent faces big changes.",
+   "The adolescent struggled at school.",
+   "The doctor treats each adolescent with care."
+  ],
+  "plainMeaning": "a young person who is no longer a child but not yet an adult",
+  "everyday": "young person between child and adult",
+  "everydays": [
+   "teenager",
+   "teenager",
+   "young teenager"
+  ],
+  "hebrew": "מתבגר",
+  "decoys": [
+   "infant",
+   "senior"
+  ],
+  "pairs": [
+   [
+    "Every teenager faces big changes.",
+    "Every infant faces big changes."
+   ],
+   [
+    "The teenager struggled at school.",
+    "The infant struggled at school."
+   ],
+   [
+    "The doctor treats each young teenager with care.",
+    "The doctor treats each senior with care."
+   ]
+  ]
+ },
+ {
+  "word": "algebra",
+  "sentences": [
+   "She is studying algebra this year.",
+   "He finds algebra difficult.",
+   "The teacher explained algebra slowly."
+  ],
+  "plainMeaning": "a kind of math that uses letters to stand for numbers",
+  "everyday": "math using letters for numbers",
+  "everydays": [
+   "math with letters",
+   "math with letters",
+   "math with letters"
+  ],
+  "hebrew": "אלגברה",
+  "decoys": [
+   "poetry",
+   "geography"
+  ],
+  "pairs": [
+   [
+    "She is studying math with letters this year.",
+    "She is studying poetry this year."
+   ],
+   [
+    "He finds math with letters difficult.",
+    "He finds geography difficult."
+   ],
+   [
+    "The teacher explained math with letters slowly.",
+    "The teacher explained geography slowly."
+   ]
+  ]
+ },
+ {
+  "word": "alliance",
+  "sentences": [
+   "The two countries formed a strong alliance.",
+   "Their alliance lasted decades.",
+   "The alliance protected both nations."
+  ],
+  "plainMeaning": "a formal agreement between groups to work together",
+  "everyday": "agreement to work together",
+  "everydays": [
+   "partnership",
+   "partnership",
+   "partnership"
+  ],
+  "hebrew": "ברית",
+  "decoys": [
+   "conflict",
+   "rivalry"
+  ],
+  "pairs": [
+   [
+    "The two countries formed a strong partnership.",
+    "The two countries formed a strong conflict."
+   ],
+   [
+    "Their partnership lasted decades.",
+    "Their rivalry lasted decades."
+   ],
+   [
+    "The partnership protected both nations.",
+    "The rivalry protected both nations."
+   ]
+  ]
+ },
+ {
+  "word": "allocation",
+  "sentences": [
+   "The allocation of funds was fair.",
+   "The allocation of rooms took an hour.",
+   "She approved the allocation of money to schools."
+  ],
+  "plainMeaning": "the act of giving out money or resources for a purpose",
+  "everyday": "sharing out of resources",
+  "everydays": [
+   "sharing out",
+   "sharing out",
+   "sharing out"
+  ],
+  "hebrew": "הקצאה",
+  "decoys": [
+   "theft",
+   "waste"
+  ],
+  "pairs": [
+   [
+    "The sharing out of funds was fair.",
+    "The theft of funds was fair."
+   ],
+   [
+    "The sharing out of rooms took an hour.",
+    "The waste of rooms took an hour."
+   ],
+   [
+    "She approved the sharing out of money to schools.",
+    "She approved the waste of money to schools."
+   ]
+  ]
+ },
+ {
+  "word": "agriculture",
+  "sentences": [
+   "Modern agriculture feeds the world.",
+   "The country depends on agriculture.",
+   "Local agriculture uses machines."
+  ],
+  "plainMeaning": "the science and practice of farming",
+  "everyday": "farming",
+  "everydays": [
+   "farming",
+   "farming",
+   "farming"
+  ],
+  "hebrew": "חקלאות",
+  "decoys": [
+   "mining",
+   "fishing"
+  ],
+  "pairs": [
+   [
+    "Modern farming feeds the world.",
+    "Modern mining feeds the world."
+   ],
+   [
+    "The country depends on farming.",
+    "The country depends on mining."
+   ],
+   [
+    "Local farming uses machines.",
+    "Local fishing uses machines."
+   ]
+  ]
+ },
+ {
+  "word": "acidic",
+  "sentences": [
+   "The soil is acidic.",
+   "Lemon juice is acidic.",
+   "The lake water became acidic."
+  ],
+  "plainMeaning": "having the sharp, sour qualities of an acid",
+  "everyday": "containing acid",
+  "everydays": [
+   "full of acid",
+   "sour like an acid",
+   "full of acid"
+  ],
+  "hebrew": "חומצי",
+  "decoys": [
+   "sweet",
+   "salty"
+  ],
+  "pairs": [
+   [
+    "The soil is full of acid.",
+    "The soil is sweet."
+   ],
+   [
+    "Lemon juice is sour like an acid.",
+    "Lemon juice is sweet."
+   ],
+   [
+    "The lake water became full of acid.",
+    "The lake water became salty."
+   ]
+  ]
+ },
+ {
+  "word": "accumulation",
+  "sentences": [
+   "The accumulation of snow blocked the road.",
+   "The accumulation of wealth took years.",
+   "Scientists measured the accumulation of dust."
+  ],
+  "plainMeaning": "a slow increase in the amount of something over time",
+  "everyday": "gradual build-up",
+  "everydays": [
+   "build-up",
+   "gradual gathering",
+   "build-up"
+  ],
+  "hebrew": "הצטברות",
+  "decoys": [
+   "loss",
+   "removal"
+  ],
+  "pairs": [
+   [
+    "The build-up of snow blocked the road.",
+    "The loss of snow blocked the road."
+   ],
+   [
+    "The gradual gathering of wealth took years.",
+    "The loss of wealth took years."
+   ],
+   [
+    "Scientists measured the build-up of dust.",
+    "Scientists measured the removal of dust."
+   ]
+  ]
+ }
+]
