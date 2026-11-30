@@ -4963,16 +4963,43 @@
     "l1Hebrew": "אנליסט / מנתח"
   },
   {
-    "lemma": "platform",
-    "level": 4,
-    "chillSentence": "We waited on the crowded train platform for ten minutes.",
-    "sharpSentence": "This cloud computing platform provides scalable infrastructure for modern enterprise software applications.",
-    "l2Rephrase": "raised surface or digital base",
-    "synonymDistractors": [
-      "heavy hammer",
-      "public park"
+    "word": "platform",
+    "difficulty": 4,
+    "sentences": [
+      "The train stopped at the platform.",
+      "We waited on the platform.",
+      "The platform was crowded."
     ],
-    "l1Hebrew": "רציף / פלטפורמה"
+    "plainMeaning": "a raised place beside the tracks where people wait for a train",
+    "everyday": "raised place where people wait for a train",
+    "everydays": [
+      "raised place where people wait for a train",
+      "raised place where people wait for a train",
+      "raised place where people wait for a train"
+    ],
+    "trueMeaningPair": {
+      "correct": "The train stopped at the raised place where people wait for a train.",
+      "flippedLogic": "The train stopped at the ticket."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The train stopped at the raised place where people wait for a train.",
+        "flippedLogic": "The train stopped at the ticket."
+      },
+      {
+        "correct": "We waited on the raised place where people wait for a train.",
+        "flippedLogic": "We waited on the ticket."
+      },
+      {
+        "correct": "The raised place where people wait for a train was crowded.",
+        "flippedLogic": "The bridge was crowded."
+      }
+    ],
+    "decoys": [
+      "ticket",
+      "bridge"
+    ],
+    "hebrew": "רציף"
   },
   {
     "word": "steel",
@@ -7411,16 +7438,43 @@
     "hebrew": "באופן קבוע"
   },
   {
-    "lemma": "resort",
-    "level": 4,
-    "chillSentence": "We booked a nice tropical resort for our summer vacation.",
-    "sharpSentence": "Litigation should remain an absolute last resort when commercial contract negotiations fail entirely.",
-    "l2Rephrase": "a place to relax or final option",
-    "synonymDistractors": [
-      "busy factory",
-      "starting point"
+    "word": "resort",
+    "difficulty": 4,
+    "sentences": [
+      "We stayed at a resort by the sea.",
+      "The resort has three pools.",
+      "They went swimming at the resort."
     ],
-    "l1Hebrew": "אֲתַר נוֹפֶשׁ"
+    "plainMeaning": "a place where people go on holiday, with hotels and things to do",
+    "everyday": "holiday place with hotels and pools",
+    "everydays": [
+      "holiday place with hotels and pools",
+      "holiday place with hotels and pools",
+      "holiday place with hotels and pools"
+    ],
+    "trueMeaningPair": {
+      "correct": "We stayed at a holiday place with hotels and pools by the sea.",
+      "flippedLogic": "We stayed at a prison by the sea."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We stayed at a holiday place with hotels and pools by the sea.",
+        "flippedLogic": "We stayed at a prison by the sea."
+      },
+      {
+        "correct": "The holiday place with hotels and pools has three pools.",
+        "flippedLogic": "The factory has three pools."
+      },
+      {
+        "correct": "They went swimming at the holiday place with hotels and pools.",
+        "flippedLogic": "They went swimming at the prison."
+      }
+    ],
+    "decoys": [
+      "prison",
+      "factory"
+    ],
+    "hebrew": "אתר נופש"
   },
   {
     "word": "iron",
@@ -12035,16 +12089,43 @@
     "hebrew": "מקובל / ראוי"
   },
   {
-    "lemma": "journal",
-    "level": 4,
-    "chillSentence": "She writes her daily thoughts and goals in a journal.",
-    "sharpSentence": "Researchers submitted their peer-reviewed findings to a prestigious medical journal yesterday.",
-    "l2Rephrase": "a personal diary or academic magazine",
-    "synonymDistractors": [
-      "weekly newspaper",
-      "textbook chapter"
+    "word": "journal",
+    "difficulty": 4,
+    "sentences": [
+      "She writes in her journal every night.",
+      "He kept a journal during the trip.",
+      "I lost my journal."
     ],
-    "l1Hebrew": "יומן"
+    "plainMeaning": "a notebook where you write about what happens each day",
+    "everyday": "notebook where you write about your days",
+    "everydays": [
+      "notebook where you write about your days",
+      "notebook where you write about your days",
+      "notebook where you write about your days"
+    ],
+    "trueMeaningPair": {
+      "correct": "She writes in her notebook where you write about your days every night.",
+      "flippedLogic": "She writes in her menu every night."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She writes in her notebook where you write about your days every night.",
+        "flippedLogic": "She writes in her menu every night."
+      },
+      {
+        "correct": "He kept a notebook where you write about your days during the trip.",
+        "flippedLogic": "He kept a map during the trip."
+      },
+      {
+        "correct": "I lost my notebook where you write about your days.",
+        "flippedLogic": "I lost my menu."
+      }
+    ],
+    "decoys": [
+      "menu",
+      "map"
+    ],
+    "hebrew": "יומן"
   },
   {
     "word": "coal",
@@ -14005,16 +14086,43 @@
     "hebrew": "אמין"
   },
   {
-    "lemma": "gear",
-    "level": 4,
-    "chillSentence": "Pack your camping gear before we leave for the mountains.",
-    "sharpSentence": "The mechanical gearbox uses a specialized gear system to transfer rotational force efficiently.",
-    "l2Rephrase": "equipment or a rotating wheel part",
-    "synonymDistractors": [
-      "soft blanket",
-      "liquid fuel"
+    "word": "gear",
+    "difficulty": 4,
+    "sentences": [
+      "He packed all his gear in the car.",
+      "The gear is heavy.",
+      "She bought new gear for the trip."
     ],
-    "l1Hebrew": "ציוד, גלגל שיניים"
+    "plainMeaning": "the equipment that you need for an activity",
+    "everyday": "equipment for an activity",
+    "everydays": [
+      "equipment for an activity",
+      "equipment for an activity",
+      "equipment for an activity"
+    ],
+    "trueMeaningPair": {
+      "correct": "He packed all his equipment for an activity in the car.",
+      "flippedLogic": "He packed all his food in the car."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He packed all his equipment for an activity in the car.",
+        "flippedLogic": "He packed all his food in the car."
+      },
+      {
+        "correct": "The equipment for an activity is heavy.",
+        "flippedLogic": "The music is heavy."
+      },
+      {
+        "correct": "She bought new equipment for an activity for the trip.",
+        "flippedLogic": "She bought new food for the trip."
+      }
+    ],
+    "decoys": [
+      "food",
+      "music"
+    ],
+    "hebrew": "ציוד"
   },
   {
     "word": "poet",
@@ -14068,16 +14176,43 @@
     "l1Hebrew": "מזל, הון רב"
   },
   {
-    "lemma": "ceremony",
-    "level": 4,
-    "chillSentence": "They planned a simple outdoor ceremony for their wedding day.",
-    "sharpSentence": "The opening ceremony of the international symposium highlighted groundbreaking scientific achievements.",
-    "l2Rephrase": "a formal religious or public event",
-    "synonymDistractors": [
-      "casual meeting",
-      "legal contract"
+    "word": "ceremony",
+    "difficulty": 4,
+    "sentences": [
+      "The ceremony began at noon.",
+      "We watched the ceremony on TV.",
+      "She cried during the ceremony."
     ],
-    "l1Hebrew": "טקס"
+    "plainMeaning": "a formal public event for a special occasion",
+    "everyday": "formal event for a special occasion",
+    "everydays": [
+      "formal event for a special occasion",
+      "formal event for a special occasion",
+      "formal event for a special occasion"
+    ],
+    "trueMeaningPair": {
+      "correct": "The formal event for a special occasion began at noon.",
+      "flippedLogic": "The lesson began at noon."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The formal event for a special occasion began at noon.",
+        "flippedLogic": "The lesson began at noon."
+      },
+      {
+        "correct": "We watched the formal event for a special occasion on TV.",
+        "flippedLogic": "We watched the meal on TV."
+      },
+      {
+        "correct": "She cried during the formal event for a special occasion.",
+        "flippedLogic": "She cried during the lesson."
+      }
+    ],
+    "decoys": [
+      "lesson",
+      "meal"
+    ],
+    "hebrew": "טקס"
   },
   {
     "word": "pile",
@@ -16008,16 +16143,43 @@
     "hebrew": "תפריט"
   },
   {
-    "lemma": "species",
-    "level": 4,
-    "chillSentence": "This rare species of butterfly only lives in the rainforest.",
-    "sharpSentence": "Biologists discovered a new bacterial species capable of metabolizing plastic waste efficiently.",
-    "l1Hebrew": "מִין",
-    "l2Rephrase": "A distinct group of living organisms.",
-    "synonymDistractors": [
-      "single cell",
-      "plant family"
-    ]
+    "word": "species",
+    "difficulty": 4,
+    "sentences": [
+      "This species lives only in Australia.",
+      "Scientists found a new species.",
+      "The panda is an endangered species."
+    ],
+    "plainMeaning": "a kind of animal or plant that can have babies together",
+    "everyday": "kind of animal or plant",
+    "everydays": [
+      "kind of animal or plant",
+      "kind of animal or plant",
+      "kind of animal or plant"
+    ],
+    "trueMeaningPair": {
+      "correct": "This kind of animal or plant lives only in Australia.",
+      "flippedLogic": "This farm lives only in Australia."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "This kind of animal or plant lives only in Australia.",
+        "flippedLogic": "This farm lives only in Australia."
+      },
+      {
+        "correct": "Scientists found a new kind of animal or plant.",
+        "flippedLogic": "Scientists found a new farm."
+      },
+      {
+        "correct": "The panda is an endangered kind of animal or plant.",
+        "flippedLogic": "The panda is an endangered forest."
+      }
+    ],
+    "decoys": [
+      "farm",
+      "forest"
+    ],
+    "hebrew": "מין"
   },
   {
     "word": "moon",
@@ -17288,16 +17450,43 @@
     "hebrew": "אחרת"
   },
   {
-    "lemma": "catalog",
-    "level": 4,
-    "chillSentence": "She loves to look through the toy catalog before winter.",
-    "sharpSentence": "Astronomers use advanced telescopes to catalog thousands of newly discovered distant stars.",
-    "l2Rephrase": "a complete list of items",
-    "synonymDistractors": [
-      "a single sample",
-      "random collection"
+    "word": "catalog",
+    "difficulty": 4,
+    "sentences": [
+      "I ordered the shirt from the catalog.",
+      "She looked through the catalog.",
+      "The catalog arrived in the mail."
     ],
-    "l1Hebrew": "קטלוג"
+    "plainMeaning": "a book or list that shows the things you can buy",
+    "everyday": "book listing things for sale",
+    "everydays": [
+      "book listing things for sale",
+      "book listing things for sale",
+      "book listing things for sale"
+    ],
+    "trueMeaningPair": {
+      "correct": "I ordered the shirt from the book listing things for sale.",
+      "flippedLogic": "I ordered the shirt from the receipt."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I ordered the shirt from the book listing things for sale.",
+        "flippedLogic": "I ordered the shirt from the receipt."
+      },
+      {
+        "correct": "She looked through the book listing things for sale.",
+        "flippedLogic": "She looked through the diary."
+      },
+      {
+        "correct": "The book listing things for sale arrived in the mail.",
+        "flippedLogic": "The receipt arrived in the mail."
+      }
+    ],
+    "decoys": [
+      "receipt",
+      "diary"
+    ],
+    "hebrew": "קטלוג"
   },
   {
     "word": "continuous",
@@ -18002,16 +18191,43 @@
     "l1Hebrew": "לחלוטין"
   },
   {
-    "lemma": "fiction",
-    "level": 4,
-    "chillSentence": "He loves reading science fiction books before going to sleep.",
-    "sharpSentence": "Historical fiction blends real events with creative narratives to explore human experiences.",
-    "l2Rephrase": "made-up stories and imaginative writing",
-    "synonymDistractors": [
-      "factual report",
-      "scientific data"
+    "word": "fiction",
+    "difficulty": 4,
+    "sentences": [
+      "She likes to read fiction.",
+      "The library has a section for fiction.",
+      "Children enjoy reading fiction."
     ],
-    "l1Hebrew": "בדיוני"
+    "plainMeaning": "stories about people and events that are not real",
+    "everyday": "stories that are made up",
+    "everydays": [
+      "stories that are made up",
+      "stories that are made up",
+      "stories that are made up"
+    ],
+    "trueMeaningPair": {
+      "correct": "She likes to read stories that are made up.",
+      "flippedLogic": "She likes to read news."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She likes to read stories that are made up.",
+        "flippedLogic": "She likes to read news."
+      },
+      {
+        "correct": "The library has a section for stories that are made up.",
+        "flippedLogic": "The library has a section for history."
+      },
+      {
+        "correct": "Children enjoy reading stories that are made up.",
+        "flippedLogic": "Children enjoy reading news."
+      }
+    ],
+    "decoys": [
+      "news",
+      "history"
+    ],
+    "hebrew": "בדיון"
   },
   {
     "word": "carpet",
@@ -18692,16 +18908,43 @@
     "hebrew": "נמל"
   },
   {
-    "lemma": "comedy",
-    "level": 4,
-    "chillSentence": "We watched a funny romantic comedy on movie night together.",
-    "sharpSentence": "Classical Greek comedy often utilized satire to critique contemporary political figures.",
-    "l2Rephrase": "A humorous play or film.",
-    "synonymDistractors": [
-      "tragedy drama",
-      "action thriller"
+    "word": "comedy",
+    "difficulty": 4,
+    "sentences": [
+      "We watched a comedy last night.",
+      "The comedy made everyone laugh.",
+      "He wrote a comedy for the theater."
     ],
-    "l1Hebrew": "קומדיה"
+    "plainMeaning": "a funny movie, play or show that makes people laugh",
+    "everyday": "funny movie or play",
+    "everydays": [
+      "funny movie or play",
+      "funny movie or play",
+      "funny movie or play"
+    ],
+    "trueMeaningPair": {
+      "correct": "We watched a funny movie or play last night.",
+      "flippedLogic": "We watched a tragedy last night."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We watched a funny movie or play last night.",
+        "flippedLogic": "We watched a tragedy last night."
+      },
+      {
+        "correct": "The funny movie or play made everyone laugh.",
+        "flippedLogic": "The tragedy made everyone laugh."
+      },
+      {
+        "correct": "He wrote a funny movie or play for the theater.",
+        "flippedLogic": "He wrote a documentary for the theater."
+      }
+    ],
+    "decoys": [
+      "tragedy",
+      "documentary"
+    ],
+    "hebrew": "קומדיה"
   },
   {
     "word": "chase",

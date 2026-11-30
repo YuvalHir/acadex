@@ -1,0 +1,308 @@
+[
+ {
+  "word": "ceremony",
+  "sentences": [
+   "The ceremony began at noon.",
+   "We watched the ceremony on TV.",
+   "She cried during the ceremony."
+  ],
+  "plainMeaning": "a formal public event for a special occasion",
+  "everyday": "formal event for a special occasion",
+  "everydays": [
+   "formal event for a special occasion",
+   "formal event for a special occasion",
+   "formal event for a special occasion"
+  ],
+  "hebrew": "טקס",
+  "decoys": [
+   "lesson",
+   "meal"
+  ],
+  "pairs": [
+   [
+    "The formal event for a special occasion began at noon.",
+    "The lesson began at noon."
+   ],
+   [
+    "We watched the formal event for a special occasion on TV.",
+    "We watched the meal on TV."
+   ],
+   [
+    "She cried during the formal event for a special occasion.",
+    "She cried during the lesson."
+   ]
+  ]
+ },
+ {
+  "word": "platform",
+  "sentences": [
+   "The train stopped at the platform.",
+   "We waited on the platform.",
+   "The platform was crowded."
+  ],
+  "plainMeaning": "a raised place beside the tracks where people wait for a train",
+  "everyday": "raised place where people wait for a train",
+  "everydays": [
+   "raised place where people wait for a train",
+   "raised place where people wait for a train",
+   "raised place where people wait for a train"
+  ],
+  "hebrew": "רציף",
+  "decoys": [
+   "ticket",
+   "bridge"
+  ],
+  "pairs": [
+   [
+    "The train stopped at the raised place where people wait for a train.",
+    "The train stopped at the ticket."
+   ],
+   [
+    "We waited on the raised place where people wait for a train.",
+    "We waited on the ticket."
+   ],
+   [
+    "The raised place where people wait for a train was crowded.",
+    "The bridge was crowded."
+   ]
+  ]
+ },
+ {
+  "word": "journal",
+  "sentences": [
+   "She writes in her journal every night.",
+   "He kept a journal during the trip.",
+   "I lost my journal."
+  ],
+  "plainMeaning": "a notebook where you write about what happens each day",
+  "everyday": "notebook where you write about your days",
+  "everydays": [
+   "notebook where you write about your days",
+   "notebook where you write about your days",
+   "notebook where you write about your days"
+  ],
+  "hebrew": "יומן",
+  "decoys": [
+   "menu",
+   "map"
+  ],
+  "pairs": [
+   [
+    "She writes in her notebook where you write about your days every night.",
+    "She writes in her menu every night."
+   ],
+   [
+    "He kept a notebook where you write about your days during the trip.",
+    "He kept a map during the trip."
+   ],
+   [
+    "I lost my notebook where you write about your days.",
+    "I lost my menu."
+   ]
+  ]
+ },
+ {
+  "word": "resort",
+  "sentences": [
+   "We stayed at a resort by the sea.",
+   "The resort has three pools.",
+   "They went swimming at the resort."
+  ],
+  "plainMeaning": "a place where people go on holiday, with hotels and things to do",
+  "everyday": "holiday place with hotels and pools",
+  "everydays": [
+   "holiday place with hotels and pools",
+   "holiday place with hotels and pools",
+   "holiday place with hotels and pools"
+  ],
+  "hebrew": "אתר נופש",
+  "decoys": [
+   "prison",
+   "factory"
+  ],
+  "pairs": [
+   [
+    "We stayed at a holiday place with hotels and pools by the sea.",
+    "We stayed at a prison by the sea."
+   ],
+   [
+    "The holiday place with hotels and pools has three pools.",
+    "The factory has three pools."
+   ],
+   [
+    "They went swimming at the holiday place with hotels and pools.",
+    "They went swimming at the prison."
+   ]
+  ]
+ },
+ {
+  "word": "catalog",
+  "sentences": [
+   "I ordered the shirt from the catalog.",
+   "She looked through the catalog.",
+   "The catalog arrived in the mail."
+  ],
+  "plainMeaning": "a book or list that shows the things you can buy",
+  "everyday": "book listing things for sale",
+  "everydays": [
+   "book listing things for sale",
+   "book listing things for sale",
+   "book listing things for sale"
+  ],
+  "hebrew": "קטלוג",
+  "decoys": [
+   "receipt",
+   "diary"
+  ],
+  "pairs": [
+   [
+    "I ordered the shirt from the book listing things for sale.",
+    "I ordered the shirt from the receipt."
+   ],
+   [
+    "She looked through the book listing things for sale.",
+    "She looked through the diary."
+   ],
+   [
+    "The book listing things for sale arrived in the mail.",
+    "The receipt arrived in the mail."
+   ]
+  ]
+ },
+ {
+  "word": "species",
+  "sentences": [
+   "This species lives only in Australia.",
+   "Scientists found a new species.",
+   "The panda is an endangered species."
+  ],
+  "plainMeaning": "a kind of animal or plant that can have babies together",
+  "everyday": "kind of animal or plant",
+  "everydays": [
+   "kind of animal or plant",
+   "kind of animal or plant",
+   "kind of animal or plant"
+  ],
+  "hebrew": "מין",
+  "decoys": [
+   "farm",
+   "forest"
+  ],
+  "pairs": [
+   [
+    "This kind of animal or plant lives only in Australia.",
+    "This farm lives only in Australia."
+   ],
+   [
+    "Scientists found a new kind of animal or plant.",
+    "Scientists found a new farm."
+   ],
+   [
+    "The panda is an endangered kind of animal or plant.",
+    "The panda is an endangered forest."
+   ]
+  ]
+ },
+ {
+  "word": "comedy",
+  "sentences": [
+   "We watched a comedy last night.",
+   "The comedy made everyone laugh.",
+   "He wrote a comedy for the theater."
+  ],
+  "plainMeaning": "a funny movie, play or show that makes people laugh",
+  "everyday": "funny movie or play",
+  "everydays": [
+   "funny movie or play",
+   "funny movie or play",
+   "funny movie or play"
+  ],
+  "hebrew": "קומדיה",
+  "decoys": [
+   "tragedy",
+   "documentary"
+  ],
+  "pairs": [
+   [
+    "We watched a funny movie or play last night.",
+    "We watched a tragedy last night."
+   ],
+   [
+    "The funny movie or play made everyone laugh.",
+    "The tragedy made everyone laugh."
+   ],
+   [
+    "He wrote a funny movie or play for the theater.",
+    "He wrote a documentary for the theater."
+   ]
+  ]
+ },
+ {
+  "word": "fiction",
+  "sentences": [
+   "She likes to read fiction.",
+   "The library has a section for fiction.",
+   "Children enjoy reading fiction."
+  ],
+  "plainMeaning": "stories about people and events that are not real",
+  "everyday": "stories that are made up",
+  "everydays": [
+   "stories that are made up",
+   "stories that are made up",
+   "stories that are made up"
+  ],
+  "hebrew": "בדיון",
+  "decoys": [
+   "news",
+   "history"
+  ],
+  "pairs": [
+   [
+    "She likes to read stories that are made up.",
+    "She likes to read news."
+   ],
+   [
+    "The library has a section for stories that are made up.",
+    "The library has a section for history."
+   ],
+   [
+    "Children enjoy reading stories that are made up.",
+    "Children enjoy reading news."
+   ]
+  ]
+ },
+ {
+  "word": "gear",
+  "sentences": [
+   "He packed all his gear in the car.",
+   "The gear is heavy.",
+   "She bought new gear for the trip."
+  ],
+  "plainMeaning": "the equipment that you need for an activity",
+  "everyday": "equipment for an activity",
+  "everydays": [
+   "equipment for an activity",
+   "equipment for an activity",
+   "equipment for an activity"
+  ],
+  "hebrew": "ציוד",
+  "decoys": [
+   "food",
+   "music"
+  ],
+  "pairs": [
+   [
+    "He packed all his equipment for an activity in the car.",
+    "He packed all his food in the car."
+   ],
+   [
+    "The equipment for an activity is heavy.",
+    "The music is heavy."
+   ],
+   [
+    "She bought new equipment for an activity for the trip.",
+    "She bought new food for the trip."
+   ]
+  ]
+ }
+]
