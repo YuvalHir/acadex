@@ -1864,16 +1864,43 @@
     "l1Hebrew": "גנטית"
   },
   {
-    "lemma": "genetics",
-    "level": 7,
-    "chillSentence": "She decided to study genetics because she loves biology and DNA.",
-    "sharpSentence": "Recent advancements in genetics allow doctors to understand hereditary diseases much better.",
-    "l2Rephrase": "The study of heredity and genes",
-    "synonymDistractors": [
-      "ancient history",
-      "computer coding"
+    "word": "genetics",
+    "difficulty": 7,
+    "sentences": [
+      "She studies genetics at university.",
+      "Modern genetics can predict some diseases.",
+      "His interest in genetics began in school."
     ],
-    "l1Hebrew": "גנטיקה"
+    "plainMeaning": "the science of how traits pass from parents to children",
+    "everyday": "study of inherited traits",
+    "everydays": [
+      "study of inherited traits",
+      "study of inherited traits",
+      "study of inherited traits"
+    ],
+    "trueMeaningPair": {
+      "correct": "She studies study of inherited traits at university.",
+      "flippedLogic": "She studies geography at university."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She studies study of inherited traits at university.",
+        "flippedLogic": "She studies geography at university."
+      },
+      {
+        "correct": "Modern study of inherited traits can predict some diseases.",
+        "flippedLogic": "Modern chemistry can predict some diseases."
+      },
+      {
+        "correct": "His interest in study of inherited traits began in school.",
+        "flippedLogic": "His interest in chemistry began in school."
+      }
+    ],
+    "decoys": [
+      "geography",
+      "chemistry"
+    ],
+    "hebrew": "גנטיקה"
   },
   {
     "word": "ghost",
@@ -1915,16 +1942,43 @@
     "hebrew": "רוח רפאים"
   },
   {
-    "lemma": "globalization",
-    "level": 7,
-    "chillSentence": "Globalization has made it easy to buy products from around the world.",
-    "sharpSentence": "Economic globalization increases international trade and cultural exchange among developing nations.",
-    "l2Rephrase": "Worldwide integration of economies and cultures",
-    "synonymDistractors": [
-      "national isolation",
-      "local manufacturing"
+    "word": "globalization",
+    "difficulty": 7,
+    "sentences": [
+      "Rapid globalization has changed trade.",
+      "Fast travel helped globalization spread.",
+      "Critics blame globalization for lost jobs."
     ],
-    "l1Hebrew": "גלוֹבָּלִיזַצְיָה"
+    "plainMeaning": "the process by which the world becomes more closely connected",
+    "everyday": "growth of worldwide connections",
+    "everydays": [
+      "growth of worldwide connections",
+      "worldwide connection",
+      "worldwide connection"
+    ],
+    "trueMeaningPair": {
+      "correct": "Rapid growth of worldwide connections has changed trade.",
+      "flippedLogic": "Rapid isolation has changed trade."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Rapid growth of worldwide connections has changed trade.",
+        "flippedLogic": "Rapid isolation has changed trade."
+      },
+      {
+        "correct": "Fast travel helped worldwide connection spread.",
+        "flippedLogic": "Fast travel helped isolation spread."
+      },
+      {
+        "correct": "Critics blame worldwide connection for lost jobs.",
+        "flippedLogic": "Critics blame isolation for lost jobs."
+      }
+    ],
+    "decoys": [
+      "isolation",
+      "tradition"
+    ],
+    "hebrew": "גלובליזציה"
   },
   {
     "word": "goat",
@@ -3036,30 +3090,82 @@
     "hebrew": "אשליה"
   },
   {
-    "lemma": "immune",
-    "level": 7,
-    "span": "immune",
-    "chillSentence": "Most children are immune to this common seasonal cold virus.",
-    "sharpSentence": "The modified T-cells render the patient immune to specific antigens.",
-    "l2Rephrase": "protected against a specific disease",
-    "synonymDistractors": [
-      "vulnerable",
-      "conscious"
+    "word": "immune",
+    "difficulty": 7,
+    "sentences": [
+      "She is immune to the virus.",
+      "Children are immune after the vaccine.",
+      "No one is immune from mistakes."
     ],
-    "l1Hebrew": "חיסוני"
+    "plainMeaning": "protected from a disease or not affected by something",
+    "everyday": "protected against a disease",
+    "everydays": [
+      "protected",
+      "protected",
+      "safe"
+    ],
+    "trueMeaningPair": {
+      "correct": "She is protected to the virus.",
+      "flippedLogic": "She is sick to the virus."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is protected to the virus.",
+        "flippedLogic": "She is sick to the virus."
+      },
+      {
+        "correct": "Children are protected after the vaccine.",
+        "flippedLogic": "Children are weak after the vaccine."
+      },
+      {
+        "correct": "No one is safe from mistakes.",
+        "flippedLogic": "No one is weak from mistakes."
+      }
+    ],
+    "decoys": [
+      "sick",
+      "weak"
+    ],
+    "hebrew": "חסין"
   },
   {
-    "lemma": "impact",
-    "level": 7,
-    "span": "impact",
-    "chillSentence": "The new tax policy will impact small business owners significantly.",
-    "sharpSentence": "Climate change exerts a measurable impact on marine biodiversity globally.",
-    "l2Rephrase": "a strong effect or influence",
-    "synonymDistractors": [
-      "remedy",
-      "outline"
+    "word": "impact",
+    "difficulty": 7,
+    "sentences": [
+      "The new law had a big impact.",
+      "Climate change has a strong impact on farming.",
+      "The film made a lasting impact."
     ],
-    "l1Hebrew": "השפעה"
+    "plainMeaning": "a strong effect that something has on a person or thing",
+    "everyday": "strong effect",
+    "everydays": [
+      "strong effect",
+      "strong effect",
+      "strong effect"
+    ],
+    "trueMeaningPair": {
+      "correct": "The new law had a big strong effect.",
+      "flippedLogic": "The new law had a big delay."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The new law had a big strong effect.",
+        "flippedLogic": "The new law had a big delay."
+      },
+      {
+        "correct": "Climate change has a strong strong effect on farming.",
+        "flippedLogic": "Climate change has a strong cause on farming."
+      },
+      {
+        "correct": "The film made a lasting strong effect.",
+        "flippedLogic": "The film made a lasting delay."
+      }
+    ],
+    "decoys": [
+      "delay",
+      "cause"
+    ],
+    "hebrew": "השפעה"
   },
   {
     "word": "implicit",
@@ -3543,16 +3649,43 @@
     "l1Hebrew": "לתעש"
   },
   {
-    "lemma": "inequality",
-    "level": 7,
-    "chillSentence": "Income inequality remains a major issue in many modern cities.",
-    "sharpSentence": "Economic inequality often correlates with reduced access to quality healthcare and education.",
-    "l2Rephrase": "lack of equality or fairness",
-    "synonymDistractors": [
-      "perfect balance",
-      "identical results"
+    "word": "inequality",
+    "difficulty": 7,
+    "sentences": [
+      "Income inequality is growing.",
+      "The report studied social inequality.",
+      "Education can reduce inequality."
     ],
-    "l1Hebrew": "אי-שוויון"
+    "plainMeaning": "an unfair difference in wealth, rights or chances between groups",
+    "everyday": "unfair difference between groups",
+    "everydays": [
+      "unfair difference",
+      "unfair difference",
+      "unfair difference"
+    ],
+    "trueMeaningPair": {
+      "correct": "Income unfair difference is growing.",
+      "flippedLogic": "Income equality is growing."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Income unfair difference is growing.",
+        "flippedLogic": "Income equality is growing."
+      },
+      {
+        "correct": "The report studied social unfair difference.",
+        "flippedLogic": "The report studied social fairness."
+      },
+      {
+        "correct": "Education can reduce unfair difference.",
+        "flippedLogic": "Education can reduce fairness."
+      }
+    ],
+    "decoys": [
+      "equality",
+      "fairness"
+    ],
+    "hebrew": "אי שוויון"
   },
   {
     "word": "inevitably",
@@ -3645,16 +3778,43 @@
     "l1Hebrew": "מדבק"
   },
   {
-    "lemma": "inference",
-    "level": 7,
-    "chillSentence": "We made a safe inference based on the muddy shoes.",
-    "sharpSentence": "The scientific conclusion relied on a logical inference drawn from experimental data.",
-    "l2Rephrase": "a conclusion based on evidence",
-    "synonymDistractors": [
-      "direct observation",
-      "random guess"
+    "word": "inference",
+    "difficulty": 7,
+    "sentences": [
+      "She made a fair inference from the data.",
+      "That inference is not supported by the facts.",
+      "The detective drew a clever inference."
     ],
-    "l1Hebrew": "היסק, מסקנה"
+    "plainMeaning": "a conclusion reached from evidence rather than direct proof",
+    "everyday": "conclusion from evidence",
+    "everydays": [
+      "conclusion",
+      "conclusion",
+      "conclusion"
+    ],
+    "trueMeaningPair": {
+      "correct": "She made a fair conclusion from the data.",
+      "flippedLogic": "She made a fair fact from the data."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She made a fair conclusion from the data.",
+        "flippedLogic": "She made a fair fact from the data."
+      },
+      {
+        "correct": "That conclusion is not supported by the facts.",
+        "flippedLogic": "That doubt is not supported by the facts."
+      },
+      {
+        "correct": "The detective drew a clever conclusion.",
+        "flippedLogic": "The detective drew a clever doubt."
+      }
+    ],
+    "decoys": [
+      "fact",
+      "doubt"
+    ],
+    "hebrew": "הסקה"
   },
   {
     "word": "inferior",
@@ -3703,16 +3863,43 @@
     "l1Hebrew": "אינסופי"
   },
   {
-    "lemma": "infinity",
-    "level": 7,
-    "chillSentence": "Looking into the deep mirrors created a sense of endless infinity.",
-    "sharpSentence": "Cosmologists debate whether the physical universe stretches out toward true infinity.",
-    "l2Rephrase": "endless or limitless space or time",
-    "synonymDistractors": [
-      "complete darkness",
-      "maximum density"
+    "word": "infinity",
+    "difficulty": 7,
+    "sentences": [
+      "The universe seems to stretch to infinity.",
+      "Mathematicians study infinity.",
+      "The line runs on to infinity."
     ],
-    "l1Hebrew": "אינסוף"
+    "plainMeaning": "a limitless amount, space or time with no end",
+    "everyday": "endless space or number",
+    "everydays": [
+      "endless distance",
+      "endless amount",
+      "endless distance"
+    ],
+    "trueMeaningPair": {
+      "correct": "The universe seems to stretch to endless distance.",
+      "flippedLogic": "The universe seems to stretch to zero."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The universe seems to stretch to endless distance.",
+        "flippedLogic": "The universe seems to stretch to zero."
+      },
+      {
+        "correct": "Mathematicians study endless amount.",
+        "flippedLogic": "Mathematicians study zero."
+      },
+      {
+        "correct": "The line runs on to endless distance.",
+        "flippedLogic": "The line runs on to zero."
+      }
+    ],
+    "decoys": [
+      "zero",
+      "boundary"
+    ],
+    "hebrew": "אינסוף"
   },
   {
     "lemma": "influential",
@@ -4043,16 +4230,43 @@
     "hebrew": "להכניס"
   },
   {
-    "lemma": "instability",
-    "level": 7,
-    "chillSentence": "The old wooden chair showed some instability when he sat.",
-    "sharpSentence": "Atmospheric instability often triggers severe thunderstorms during the late afternoon hours.",
-    "l2Rephrase": "lack of firmness or balance",
-    "synonymDistractors": [
-      "total safety",
-      "fixed structure"
+    "word": "instability",
+    "difficulty": 7,
+    "sentences": [
+      "Political instability scared investors.",
+      "The instability of the bridge worried engineers.",
+      "Economic instability caused panic."
     ],
-    "l1Hebrew": "חוסר יציבות"
+    "plainMeaning": "the state of being likely to change suddenly or fall",
+    "everyday": "lack of steadiness",
+    "everydays": [
+      "lack of steadiness",
+      "lack of steadiness",
+      "lack of steadiness"
+    ],
+    "trueMeaningPair": {
+      "correct": "Political lack of steadiness scared investors.",
+      "flippedLogic": "Political stability scared investors."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Political lack of steadiness scared investors.",
+        "flippedLogic": "Political stability scared investors."
+      },
+      {
+        "correct": "The lack of steadiness of the bridge worried engineers.",
+        "flippedLogic": "The stability of the bridge worried engineers."
+      },
+      {
+        "correct": "Economic lack of steadiness caused panic.",
+        "flippedLogic": "Economic peace caused panic."
+      }
+    ],
+    "decoys": [
+      "stability",
+      "peace"
+    ],
+    "hebrew": "חוסר יציבות"
   },
   {
     "word": "instinct",
@@ -4106,28 +4320,82 @@
     "l1Hebrew": "אינטגרלי"
   },
   {
-    "lemma": "integration",
-    "level": 7,
-    "chillSentence": "The smooth integration of both schedules made our week easier.",
-    "sharpSentence": "The seamless integration of renewable energy sources stabilizes the national power grid infrastructure.",
-    "l2Rephrase": "combining things to work together",
-    "synonymDistractors": [
-      "complete separation",
-      "random division"
+    "word": "integration",
+    "difficulty": 7,
+    "sentences": [
+      "The integration of new workers went well.",
+      "The software supports easy integration.",
+      "Social integration takes patience."
     ],
-    "l1Hebrew": "אינטגרציה"
+    "plainMeaning": "the act of combining parts so they work as one",
+    "everyday": "joining parts into a whole",
+    "everydays": [
+      "joining in",
+      "joining together",
+      "joining in"
+    ],
+    "trueMeaningPair": {
+      "correct": "The joining in of new workers went well.",
+      "flippedLogic": "The separation of new workers went well."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The joining in of new workers went well.",
+        "flippedLogic": "The separation of new workers went well."
+      },
+      {
+        "correct": "The software supports easy joining together.",
+        "flippedLogic": "The software supports easy separation."
+      },
+      {
+        "correct": "Social joining in takes patience.",
+        "flippedLogic": "Social division takes patience."
+      }
+    ],
+    "decoys": [
+      "separation",
+      "division"
+    ],
+    "hebrew": "שילוב"
   },
   {
-    "lemma": "intensity",
-    "level": 7,
-    "chillSentence": "The summer sun had an intense heat that burned us.",
-    "sharpSentence": "Seismologists measure the ground motion intensity to assess potential structural damage after earthquakes.",
-    "l2Rephrase": "strength or extreme degree",
-    "synonymDistractors": [
-      "mild softness",
-      "slow speed"
+    "word": "intensity",
+    "difficulty": 7,
+    "sentences": [
+      "The intensity of the storm grew.",
+      "She trains with great intensity.",
+      "The intensity of the light hurt his eyes."
     ],
-    "l1Hebrew": "עוצמה"
+    "plainMeaning": "the quality of being very strong, deep or extreme",
+    "everyday": "strength or force",
+    "everydays": [
+      "strength",
+      "strength and focus",
+      "strength"
+    ],
+    "trueMeaningPair": {
+      "correct": "The strength of the storm grew.",
+      "flippedLogic": "The weakness of the storm grew."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The strength of the storm grew.",
+        "flippedLogic": "The weakness of the storm grew."
+      },
+      {
+        "correct": "She trains with great strength and focus.",
+        "flippedLogic": "She trains with great calm."
+      },
+      {
+        "correct": "The strength of the light hurt his eyes.",
+        "flippedLogic": "The weakness of the light hurt his eyes."
+      }
+    ],
+    "decoys": [
+      "weakness",
+      "calm"
+    ],
+    "hebrew": "עוצמה"
   },
   {
     "lemma": "intensive",
@@ -4215,16 +4483,43 @@
     "hebrew": "באופן מעניין"
   },
   {
-    "lemma": "interface",
-    "level": 7,
-    "chillSentence": "The new software has a very clean and simple interface.",
-    "sharpSentence": "The user interface connects human input directly to complex computational neural networks.",
-    "l2Rephrase": "A point where systems meet.",
-    "synonymDistractors": [
-      "Keyboard",
-      "Monitor"
+    "word": "interface",
+    "difficulty": 7,
+    "sentences": [
+      "The app has a simple interface.",
+      "The interface between the two programs failed.",
+      "Users like the clean interface."
     ],
-    "l1Hebrew": "ממשק"
+    "plainMeaning": "the point where two systems, people or machines connect",
+    "everyday": "point where two systems meet",
+    "everydays": [
+      "point of contact",
+      "point of contact",
+      "point of contact"
+    ],
+    "trueMeaningPair": {
+      "correct": "The app has a simple point of contact.",
+      "flippedLogic": "The app has a simple wall."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The app has a simple point of contact.",
+        "flippedLogic": "The app has a simple wall."
+      },
+      {
+        "correct": "The point of contact between the two programs failed.",
+        "flippedLogic": "The gap between the two programs failed."
+      },
+      {
+        "correct": "Users like the clean point of contact.",
+        "flippedLogic": "Users like the clean wall."
+      }
+    ],
+    "decoys": [
+      "wall",
+      "gap"
+    ],
+    "hebrew": "ממשק"
   },
   {
     "word": "interfere",
@@ -4662,16 +4957,43 @@
     "l1Hebrew": "זُעיר / זוטר"
   },
   {
-    "lemma": "justification",
-    "level": 7,
-    "chillSentence": "She provided a clear justification for missing the morning class.",
-    "sharpSentence": "The researchers lacked sufficient empirical justification for their bold scientific claims.",
-    "l2Rephrase": "A good reason for an action.",
-    "synonymDistractors": [
-      "Vague assumption",
-      "Severe penalty"
+    "word": "justification",
+    "difficulty": 7,
+    "sentences": [
+      "There is no justification for violence.",
+      "She gave a clear justification for the cost.",
+      "The justification was accepted by the court."
     ],
-    "l1Hebrew": "הצדקה"
+    "plainMeaning": "a good reason that shows something is right or fair",
+    "everyday": "reason that shows something is right",
+    "everydays": [
+      "good reason",
+      "good reason",
+      "good reason"
+    ],
+    "trueMeaningPair": {
+      "correct": "There is no good reason for violence.",
+      "flippedLogic": "There is no blame for violence."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There is no good reason for violence.",
+        "flippedLogic": "There is no blame for violence."
+      },
+      {
+        "correct": "She gave a clear good reason for the cost.",
+        "flippedLogic": "She gave a clear blame for the cost."
+      },
+      {
+        "correct": "The good reason was accepted by the court.",
+        "flippedLogic": "The blame was accepted by the court."
+      }
+    ],
+    "decoys": [
+      "excuse",
+      "blame"
+    ],
+    "hebrew": "הצדקה"
   },
   {
     "word": "kidney",
