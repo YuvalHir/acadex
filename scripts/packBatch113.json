@@ -1,0 +1,410 @@
+[
+ {
+  "word": "mediate",
+  "sentences": [
+   "A judge will mediate the dispute.",
+   "The UN tried to mediate between the two countries.",
+   "She was asked to mediate the quarrel."
+  ],
+  "plainMeaning": "to try to settle an argument between two sides",
+  "everyday": "help settle a dispute",
+  "everydays": [
+   "settle",
+   "settle things",
+   "settle"
+  ],
+  "hebrew": "לתווך",
+  "decoys": [
+   "start",
+   "ignore"
+  ],
+  "pairs": [
+   [
+    "A judge will settle the dispute.",
+    "A judge will start the dispute."
+   ],
+   [
+    "The UN tried to settle things between the two countries.",
+    "The UN tried to ignore between the two countries."
+   ],
+   [
+    "She was asked to settle the quarrel.",
+    "She was asked to ignore the quarrel."
+   ]
+  ]
+ },
+ {
+  "word": "longitudinal",
+  "sentences": [
+   "They ran a longitudinal study of children.",
+   "The longitudinal data cover thirty years.",
+   "This is a longitudinal survey of health."
+  ],
+  "plainMeaning": "happening or measured over a long period of time",
+  "everyday": "over a long time",
+  "everydays": [
+   "long-term",
+   "long-term",
+   "long-term"
+  ],
+  "hebrew": "אורך טווח",
+  "decoys": [
+   "brief",
+   "sudden"
+  ],
+  "pairs": [
+   [
+    "They ran a long-term study of children.",
+    "They ran a brief study of children."
+   ],
+   [
+    "The long-term data cover thirty years.",
+    "The sudden data cover thirty years."
+   ],
+   [
+    "This is a long-term survey of health.",
+    "This is a brief survey of health."
+   ]
+  ]
+ },
+ {
+  "word": "notation",
+  "sentences": [
+   "She learned to read musical notation.",
+   "The notation in the book is hard to follow.",
+   "Chemists use a special notation for molecules."
+  ],
+  "plainMeaning": "a system of written signs used for music, math, or science",
+  "everyday": "system of written symbols",
+  "everydays": [
+   "writing",
+   "writing",
+   "writing"
+  ],
+  "hebrew": "סימון",
+  "decoys": [
+   "speech",
+   "noise"
+  ],
+  "pairs": [
+   [
+    "She learned to read musical writing.",
+    "She learned to read musical speech."
+   ],
+   [
+    "The writing in the book is hard to follow.",
+    "The noise in the book is hard to follow."
+   ],
+   [
+    "Chemists use a special writing for molecules.",
+    "Chemists use a special noise for molecules."
+   ]
+  ]
+ },
+ {
+  "word": "phosphate",
+  "sentences": [
+   "Farmers add phosphate to the soil.",
+   "Too much phosphate pollutes the lake.",
+   "The factory makes phosphate for fertilizer."
+  ],
+  "plainMeaning": "a salt of phosphorus, used in fertilizers",
+  "everyday": "plant food made from phosphorus",
+  "everydays": [
+   "plant food",
+   "plant food",
+   "plant food"
+  ],
+  "hebrew": "פוספט",
+  "decoys": [
+   "sugar",
+   "plastic"
+  ],
+  "pairs": [
+   [
+    "Farmers add plant food to the soil.",
+    "Farmers add plastic to the soil."
+   ],
+   [
+    "Too much plant food pollutes the lake.",
+    "Too much sugar pollutes the lake."
+   ],
+   [
+    "The factory makes plant food for fertilizer.",
+    "The factory makes plastic for fertilizer."
+   ]
+  ]
+ },
+ {
+  "word": "potassium",
+  "sentences": [
+   "Bananas are rich in potassium.",
+   "The body needs potassium for the muscles.",
+   "The doctor checked her potassium level."
+  ],
+  "plainMeaning": "a soft silver metal that the body needs as a mineral",
+  "everyday": "a soft metal and mineral",
+  "everydays": [
+   "minerals",
+   "minerals",
+   "mineral"
+  ],
+  "hebrew": "אשלגן",
+  "decoys": [
+   "iron",
+   "sugar"
+  ],
+  "pairs": [
+   [
+    "Bananas are rich in minerals.",
+    "Bananas are rich in sugar."
+   ],
+   [
+    "The body needs minerals for the muscles.",
+    "The body needs iron for the muscles."
+   ],
+   [
+    "The doctor checked her mineral level.",
+    "The doctor checked her iron level."
+   ]
+  ]
+ },
+ {
+  "word": "transcribe",
+  "sentences": [
+   "She will transcribe the interview.",
+   "Please transcribe the lecture for me.",
+   "He had to transcribe the old letters."
+  ],
+  "plainMeaning": "to write down in full what someone said or played",
+  "everyday": "write out what was said",
+  "everydays": [
+   "write out",
+   "write out",
+   "copy out"
+  ],
+  "hebrew": "לתמלל",
+  "decoys": [
+   "read",
+   "erase"
+  ],
+  "pairs": [
+   [
+    "She will write out the interview.",
+    "She will erase the interview."
+   ],
+   [
+    "Please write out the lecture for me.",
+    "Please erase the lecture for me."
+   ],
+   [
+    "He had to copy out the old letters.",
+    "He had to erase the old letters."
+   ]
+  ]
+ },
+ {
+  "word": "transcription",
+  "sentences": [
+   "The transcription of the speech is online.",
+   "I checked the transcription for mistakes.",
+   "The court kept a transcription of the trial."
+  ],
+  "plainMeaning": "a written copy of something that was said or recorded",
+  "everyday": "written copy of speech",
+  "everydays": [
+   "written version",
+   "written copy",
+   "written record"
+  ],
+  "hebrew": "תמלול",
+  "decoys": [
+   "recording",
+   "reply"
+  ],
+  "pairs": [
+   [
+    "The written version of the speech is online.",
+    "The recording of the speech is online."
+   ],
+   [
+    "I checked the written copy for mistakes.",
+    "I checked the reply for mistakes."
+   ],
+   [
+    "The court kept a written record of the trial.",
+    "The court kept a reply of the trial."
+   ]
+  ]
+ },
+ {
+  "word": "theorist",
+  "sentences": [
+   "She is a leading theorist in physics.",
+   "The theorist proposed a new model.",
+   "He was a political theorist before he became a mayor."
+  ],
+  "plainMeaning": "someone who develops ideas to explain how something works",
+  "everyday": "person who builds ideas to explain things",
+  "everydays": [
+   "thinker",
+   "thinker",
+   "thinker"
+  ],
+  "hebrew": "תיאורטיקן",
+  "decoys": [
+   "builder",
+   "farmer"
+  ],
+  "pairs": [
+   [
+    "She is a leading thinker in physics.",
+    "She is a leading builder in physics."
+   ],
+   [
+    "The thinker proposed a new model.",
+    "The farmer proposed a new model."
+   ],
+   [
+    "He was a political thinker before he became a mayor.",
+    "He was a political farmer before he became a mayor."
+   ]
+  ]
+ },
+ {
+  "word": "undergraduate",
+  "sentences": [
+   "The undergraduate at the front asked a question.",
+   "Every undergraduate must take a writing class.",
+   "The library is open to each undergraduate."
+  ],
+  "plainMeaning": "a university student who has not yet earned a degree",
+  "everyday": "student in a first degree",
+  "everydays": [
+   "student",
+   "student",
+   "student"
+  ],
+  "hebrew": "סטודנט לתואר ראשון",
+  "decoys": [
+   "professor",
+   "teacher"
+  ],
+  "pairs": [
+   [
+    "The student at the front asked a question.",
+    "The professor at the front asked a question."
+   ],
+   [
+    "Every student must take a writing class.",
+    "Every teacher must take a writing class."
+   ],
+   [
+    "The library is open to each student.",
+    "The library is open to each professor."
+   ]
+  ]
+ },
+ {
+  "word": "variant",
+  "sentences": [
+   "Scientists found a new variant of the virus.",
+   "This spelling is a variant of the word.",
+   "The game has a variant for young children."
+  ],
+  "plainMeaning": "a slightly different form or version of something",
+  "everyday": "different form",
+  "everydays": [
+   "version",
+   "version",
+   "version"
+  ],
+  "hebrew": "גרסה",
+  "decoys": [
+   "copy",
+   "source"
+  ],
+  "pairs": [
+   [
+    "Scientists found a new version of the virus.",
+    "Scientists found a new copy of the virus."
+   ],
+   [
+    "This spelling is a version of the word.",
+    "This spelling is a source of the word."
+   ],
+   [
+    "The game has a version for young children.",
+    "The game has a source for young children."
+   ]
+  ]
+ },
+ {
+  "word": "shuttle",
+  "sentences": [
+   "The hotel runs a free shuttle to the airport.",
+   "We took the shuttle between the two campuses.",
+   "The shuttle leaves every ten minutes."
+  ],
+  "plainMeaning": "a bus or plane that travels back and forth between two places",
+  "everyday": "vehicle that goes back and forth",
+  "everydays": [
+   "bus",
+   "bus",
+   "bus"
+  ],
+  "hebrew": "מעבורת",
+  "decoys": [
+   "taxi",
+   "train"
+  ],
+  "pairs": [
+   [
+    "The hotel runs a free bus to the airport.",
+    "The hotel runs a free taxi to the airport."
+   ],
+   [
+    "We took the bus between the two campuses.",
+    "We took the taxi between the two campuses."
+   ],
+   [
+    "The bus leaves every ten minutes.",
+    "The taxi leaves every ten minutes."
+   ]
+  ]
+ },
+ {
+  "word": "minus",
+  "sentences": [
+   "Ten minus four is six.",
+   "Seven minus two leaves five.",
+   "Twenty minus five is fifteen."
+  ],
+  "plainMeaning": "with a number taken away from it",
+  "everyday": "take away",
+  "everydays": [
+   "take away",
+   "take away",
+   "take away"
+  ],
+  "hebrew": "פחות",
+  "decoys": [
+   "plus",
+   "times"
+  ],
+  "pairs": [
+   [
+    "Ten take away four is six.",
+    "Ten plus four is six."
+   ],
+   [
+    "Seven take away two leaves five.",
+    "Seven times two leaves five."
+   ],
+   [
+    "Twenty take away five is fifteen.",
+    "Twenty plus five is fifteen."
+   ]
+  ]
+ }
+]

@@ -788,16 +788,43 @@
     "hebrew": "הגיוני"
   },
   {
-    "lemma": "longitudinal",
-    "level": 8,
-    "chillSentence": "The long wooden table has a distinct longitudinal grain pattern.",
-    "sharpSentence": "A longitudinal study tracked patient health outcomes over a period of twenty years.",
-    "l2Rephrase": "Over time or lengthwise",
-    "synonymDistractors": [
-      "Cross sectional",
-      "Short duration"
+    "word": "longitudinal",
+    "difficulty": 8,
+    "sentences": [
+      "They ran a longitudinal study of children.",
+      "The longitudinal data cover thirty years.",
+      "This is a longitudinal survey of health."
     ],
-    "l1Hebrew": "אורכי"
+    "plainMeaning": "happening or measured over a long period of time",
+    "everyday": "over a long time",
+    "everydays": [
+      "long-term",
+      "long-term",
+      "long-term"
+    ],
+    "trueMeaningPair": {
+      "correct": "They ran a long-term study of children.",
+      "flippedLogic": "They ran a brief study of children."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They ran a long-term study of children.",
+        "flippedLogic": "They ran a brief study of children."
+      },
+      {
+        "correct": "The long-term data cover thirty years.",
+        "flippedLogic": "The sudden data cover thirty years."
+      },
+      {
+        "correct": "This is a long-term survey of health.",
+        "flippedLogic": "This is a brief survey of health."
+      }
+    ],
+    "decoys": [
+      "brief",
+      "sudden"
+    ],
+    "hebrew": "אורך טווח"
   },
   {
     "word": "loop",
@@ -1660,16 +1687,43 @@
     "l1Hebrew": "מדיה"
   },
   {
-    "lemma": "mediate",
-    "level": 8,
-    "chillSentence": "She tried to mediate the argument between her two friends.",
-    "sharpSentence": "Certain proteins mediate signal transduction pathways across the cellular phospholipid bilayer.",
-    "l2Rephrase": "bring about a settlement",
-    "synonymDistractors": [
-      "meditate",
-      "moderate"
+    "word": "mediate",
+    "difficulty": 8,
+    "sentences": [
+      "A judge will mediate the dispute.",
+      "The UN tried to mediate between the two countries.",
+      "She was asked to mediate the quarrel."
     ],
-    "l1Hebrew": "תווך"
+    "plainMeaning": "to try to settle an argument between two sides",
+    "everyday": "help settle a dispute",
+    "everydays": [
+      "settle",
+      "settle things",
+      "settle"
+    ],
+    "trueMeaningPair": {
+      "correct": "A judge will settle the dispute.",
+      "flippedLogic": "A judge will start the dispute."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A judge will settle the dispute.",
+        "flippedLogic": "A judge will start the dispute."
+      },
+      {
+        "correct": "The UN tried to settle things between the two countries.",
+        "flippedLogic": "The UN tried to ignore between the two countries."
+      },
+      {
+        "correct": "She was asked to settle the quarrel.",
+        "flippedLogic": "She was asked to ignore the quarrel."
+      }
+    ],
+    "decoys": [
+      "start",
+      "ignore"
+    ],
+    "hebrew": "לתווך"
   },
   {
     "word": "membrane",
@@ -2234,16 +2288,43 @@
     "hebrew": "למזער"
   },
   {
-    "lemma": "minus",
-    "level": 8,
-    "chillSentence": "Ten minus four leaves you with six.",
-    "sharpSentence": "The daytime temperature dropped to minus five degrees during the storm.",
-    "l2Rephrase": "reduced by subtraction",
-    "synonymDistractors": [
-      "multiplied by",
-      "divided among"
+    "word": "minus",
+    "difficulty": 8,
+    "sentences": [
+      "Ten minus four is six.",
+      "Seven minus two leaves five.",
+      "Twenty minus five is fifteen."
     ],
-    "l1Hebrew": "מינוס"
+    "plainMeaning": "with a number taken away from it",
+    "everyday": "take away",
+    "everydays": [
+      "take away",
+      "take away",
+      "take away"
+    ],
+    "trueMeaningPair": {
+      "correct": "Ten take away four is six.",
+      "flippedLogic": "Ten plus four is six."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Ten take away four is six.",
+        "flippedLogic": "Ten plus four is six."
+      },
+      {
+        "correct": "Seven take away two leaves five.",
+        "flippedLogic": "Seven times two leaves five."
+      },
+      {
+        "correct": "Twenty take away five is fifteen.",
+        "flippedLogic": "Twenty plus five is fifteen."
+      }
+    ],
+    "decoys": [
+      "plus",
+      "times"
+    ],
+    "hebrew": "פחות"
   },
   {
     "word": "missile",
@@ -3649,17 +3730,43 @@
     "hebrew": "נורמה"
   },
   {
-    "lemma": "notation",
-    "level": 8,
-    "levelInt": 8,
-    "chillSentence": "She wrote the musical notation on the blank white page.",
-    "sharpSentence": "Mathematical notation allows scientists to express complex quantitative relationships with absolute precision.",
-    "l2Rephrase": "A system of written symbols.",
-    "synonymDistractors": [
-      "A hidden message",
-      "A vocal performance"
+    "word": "notation",
+    "difficulty": 8,
+    "sentences": [
+      "She learned to read musical notation.",
+      "The notation in the book is hard to follow.",
+      "Chemists use a special notation for molecules."
     ],
-    "l1Hebrew": "סימון / תיווי"
+    "plainMeaning": "a system of written signs used for music, math, or science",
+    "everyday": "system of written symbols",
+    "everydays": [
+      "writing",
+      "writing",
+      "writing"
+    ],
+    "trueMeaningPair": {
+      "correct": "She learned to read musical writing.",
+      "flippedLogic": "She learned to read musical speech."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She learned to read musical writing.",
+        "flippedLogic": "She learned to read musical speech."
+      },
+      {
+        "correct": "The writing in the book is hard to follow.",
+        "flippedLogic": "The noise in the book is hard to follow."
+      },
+      {
+        "correct": "Chemists use a special writing for molecules.",
+        "flippedLogic": "Chemists use a special noise for molecules."
+      }
+    ],
+    "decoys": [
+      "speech",
+      "noise"
+    ],
+    "hebrew": "סימון"
   },
   {
     "word": "novice",

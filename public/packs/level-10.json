@@ -2194,16 +2194,43 @@
     "hebrew": "משפט"
   },
   {
-    "lemma": "theorist",
-    "level": 10,
-    "chillSentence": "That political theorist wrote an interesting essay about democracy.",
-    "sharpSentence": "String theorists propose that fundamental particles are vibrating energy strings.",
-    "l2Rephrase": "An expert in abstract theories.",
-    "synonymDistractors": [
-      "therapist",
-      "tourist"
+    "word": "theorist",
+    "difficulty": 10,
+    "sentences": [
+      "She is a leading theorist in physics.",
+      "The theorist proposed a new model.",
+      "He was a political theorist before he became a mayor."
     ],
-    "l1Hebrew": "תיאורטיקן"
+    "plainMeaning": "someone who develops ideas to explain how something works",
+    "everyday": "person who builds ideas to explain things",
+    "everydays": [
+      "thinker",
+      "thinker",
+      "thinker"
+    ],
+    "trueMeaningPair": {
+      "correct": "She is a leading thinker in physics.",
+      "flippedLogic": "She is a leading builder in physics."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is a leading thinker in physics.",
+        "flippedLogic": "She is a leading builder in physics."
+      },
+      {
+        "correct": "The thinker proposed a new model.",
+        "flippedLogic": "The farmer proposed a new model."
+      },
+      {
+        "correct": "He was a political thinker before he became a mayor.",
+        "flippedLogic": "He was a political farmer before he became a mayor."
+      }
+    ],
+    "decoys": [
+      "builder",
+      "farmer"
+    ],
+    "hebrew": "תיאורטיקן"
   },
   {
     "lemma": "thereby",
@@ -2722,28 +2749,82 @@
     "hebrew": "עסקה"
   },
   {
-    "lemma": "transcribe",
-    "level": 10,
-    "chillSentence": "I need to transcribe this audio recording into a document.",
-    "sharpSentence": "Ribosomes transcribe genetic codes from messenger RNA molecules during protein synthesis.",
-    "l2Rephrase": "to write down spoken words",
-    "synonymDistractors": [
-      "to translate languages",
-      "to transport goods"
+    "word": "transcribe",
+    "difficulty": 10,
+    "sentences": [
+      "She will transcribe the interview.",
+      "Please transcribe the lecture for me.",
+      "He had to transcribe the old letters."
     ],
-    "l1Hebrew": "לתעתק / להעות לכתב"
+    "plainMeaning": "to write down in full what someone said or played",
+    "everyday": "write out what was said",
+    "everydays": [
+      "write out",
+      "write out",
+      "copy out"
+    ],
+    "trueMeaningPair": {
+      "correct": "She will write out the interview.",
+      "flippedLogic": "She will erase the interview."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She will write out the interview.",
+        "flippedLogic": "She will erase the interview."
+      },
+      {
+        "correct": "Please write out the lecture for me.",
+        "flippedLogic": "Please erase the lecture for me."
+      },
+      {
+        "correct": "He had to copy out the old letters.",
+        "flippedLogic": "He had to erase the old letters."
+      }
+    ],
+    "decoys": [
+      "read",
+      "erase"
+    ],
+    "hebrew": "לתמלל"
   },
   {
-    "lemma": "transcription",
-    "level": 10,
-    "chillSentence": "The interview transcription took me three hours to finish completely.",
-    "sharpSentence": "Nuclear transcription factors regulate gene expression by binding specific DNA sequences.",
-    "l2Rephrase": "the written version of audio",
-    "synonymDistractors": [
-      "a sudden transformation",
-      "a data transmission"
+    "word": "transcription",
+    "difficulty": 10,
+    "sentences": [
+      "The transcription of the speech is online.",
+      "I checked the transcription for mistakes.",
+      "The court kept a transcription of the trial."
     ],
-    "l1Hebrew": "תעתוק / תמלול"
+    "plainMeaning": "a written copy of something that was said or recorded",
+    "everyday": "written copy of speech",
+    "everydays": [
+      "written version",
+      "written copy",
+      "written record"
+    ],
+    "trueMeaningPair": {
+      "correct": "The written version of the speech is online.",
+      "flippedLogic": "The recording of the speech is online."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The written version of the speech is online.",
+        "flippedLogic": "The recording of the speech is online."
+      },
+      {
+        "correct": "I checked the written copy for mistakes.",
+        "flippedLogic": "I checked the reply for mistakes."
+      },
+      {
+        "correct": "The court kept a written record of the trial.",
+        "flippedLogic": "The court kept a reply of the trial."
+      }
+    ],
+    "decoys": [
+      "recording",
+      "reply"
+    ],
+    "hebrew": "תמלול"
   },
   {
     "word": "transformation",
@@ -3438,16 +3519,43 @@
     "hebrew": "אולטימטיבי"
   },
   {
-    "lemma": "undergraduate",
-    "level": 10,
-    "chillSentence": "She works hard as an undergraduate studying computer science.",
-    "sharpSentence": "The university department offered advanced research fellowships exclusively to senior undergraduate students.",
-    "l2Rephrase": "university student pursuing bachelor degree",
-    "synonymDistractors": [
-      "graduated doctor",
-      "high schooler"
+    "word": "undergraduate",
+    "difficulty": 10,
+    "sentences": [
+      "The undergraduate at the front asked a question.",
+      "Every undergraduate must take a writing class.",
+      "The library is open to each undergraduate."
     ],
-    "l1Hebrew": "סטודנט לתואר ראשון"
+    "plainMeaning": "a university student who has not yet earned a degree",
+    "everyday": "student in a first degree",
+    "everydays": [
+      "student",
+      "student",
+      "student"
+    ],
+    "trueMeaningPair": {
+      "correct": "The student at the front asked a question.",
+      "flippedLogic": "The professor at the front asked a question."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The student at the front asked a question.",
+        "flippedLogic": "The professor at the front asked a question."
+      },
+      {
+        "correct": "Every student must take a writing class.",
+        "flippedLogic": "Every teacher must take a writing class."
+      },
+      {
+        "correct": "The library is open to each student.",
+        "flippedLogic": "The library is open to each professor."
+      }
+    ],
+    "decoys": [
+      "professor",
+      "teacher"
+    ],
+    "hebrew": "סטודנט לתואר ראשון"
   },
   {
     "word": "undermine",
@@ -4183,16 +4291,43 @@
     "hebrew": "שונות"
   },
   {
-    "lemma": "variant",
-    "level": 10,
-    "chillSentence": "We bought a tasty variant of the classic chocolate chip cookie.",
-    "sharpSentence": "Virologists tracked a new viral variant that spread rapidly through the local population.",
-    "l2Rephrase": "A form or version differing slightly.",
-    "synonymDistractors": [
-      "original template",
-      "identical copy"
+    "word": "variant",
+    "difficulty": 10,
+    "sentences": [
+      "Scientists found a new variant of the virus.",
+      "This spelling is a variant of the word.",
+      "The game has a variant for young children."
     ],
-    "l1Hebrew": "וַרְיַאנְט, גִּרְסָה"
+    "plainMeaning": "a slightly different form or version of something",
+    "everyday": "different form",
+    "everydays": [
+      "version",
+      "version",
+      "version"
+    ],
+    "trueMeaningPair": {
+      "correct": "Scientists found a new version of the virus.",
+      "flippedLogic": "Scientists found a new copy of the virus."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Scientists found a new version of the virus.",
+        "flippedLogic": "Scientists found a new copy of the virus."
+      },
+      {
+        "correct": "This spelling is a version of the word.",
+        "flippedLogic": "This spelling is a source of the word."
+      },
+      {
+        "correct": "The game has a version for young children.",
+        "flippedLogic": "The game has a source for young children."
+      }
+    ],
+    "decoys": [
+      "copy",
+      "source"
+    ],
+    "hebrew": "גרסה"
   },
   {
     "word": "vector",

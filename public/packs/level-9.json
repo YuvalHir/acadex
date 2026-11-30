@@ -75,16 +75,43 @@
     "l1Hebrew": "פונולוגי"
   },
   {
-    "lemma": "phosphate",
-    "level": 9,
-    "chillSentence": "Farmers add phosphate to the soil to improve crop yields.",
-    "sharpSentence": "DNA molecules consist of a sugar-phosphate backbone supporting nitrogenous bases.",
-    "l2Rephrase": "A chemical salt containing phosphorus.",
-    "synonymDistractors": [
-      "Carbon molecule",
-      "Pure metal"
+    "word": "phosphate",
+    "difficulty": 9,
+    "sentences": [
+      "Farmers add phosphate to the soil.",
+      "Too much phosphate pollutes the lake.",
+      "The factory makes phosphate for fertilizer."
     ],
-    "l1Hebrew": "פוספט"
+    "plainMeaning": "a salt of phosphorus, used in fertilizers",
+    "everyday": "plant food made from phosphorus",
+    "everydays": [
+      "plant food",
+      "plant food",
+      "plant food"
+    ],
+    "trueMeaningPair": {
+      "correct": "Farmers add plant food to the soil.",
+      "flippedLogic": "Farmers add plastic to the soil."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Farmers add plant food to the soil.",
+        "flippedLogic": "Farmers add plastic to the soil."
+      },
+      {
+        "correct": "Too much plant food pollutes the lake.",
+        "flippedLogic": "Too much sugar pollutes the lake."
+      },
+      {
+        "correct": "The factory makes plant food for fertilizer.",
+        "flippedLogic": "The factory makes plastic for fertilizer."
+      }
+    ],
+    "decoys": [
+      "sugar",
+      "plastic"
+    ],
+    "hebrew": "פוספט"
   },
   {
     "lemma": "photographic",
@@ -700,16 +727,43 @@
     "hebrew": "לימודי המשך"
   },
   {
-    "lemma": "potassium",
-    "level": 9,
-    "chillSentence": "Bananas contain a high amount of healthy potassium.",
-    "sharpSentence": "Potassium ions play a critical role in maintaining cellular membrane potentials.",
-    "l2Rephrase": "an important chemical element",
-    "synonymDistractors": [
-      "liquid water",
-      "heavy metal"
+    "word": "potassium",
+    "difficulty": 9,
+    "sentences": [
+      "Bananas are rich in potassium.",
+      "The body needs potassium for the muscles.",
+      "The doctor checked her potassium level."
     ],
-    "l1Hebrew": "אשלגן"
+    "plainMeaning": "a soft silver metal that the body needs as a mineral",
+    "everyday": "a soft metal and mineral",
+    "everydays": [
+      "minerals",
+      "minerals",
+      "mineral"
+    ],
+    "trueMeaningPair": {
+      "correct": "Bananas are rich in minerals.",
+      "flippedLogic": "Bananas are rich in sugar."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Bananas are rich in minerals.",
+        "flippedLogic": "Bananas are rich in sugar."
+      },
+      {
+        "correct": "The body needs minerals for the muscles.",
+        "flippedLogic": "The body needs iron for the muscles."
+      },
+      {
+        "correct": "The doctor checked her mineral level.",
+        "flippedLogic": "The doctor checked her iron level."
+      }
+    ],
+    "decoys": [
+      "iron",
+      "sugar"
+    ],
+    "hebrew": "אשלגן"
   },
   {
     "word": "powder",
@@ -5034,17 +5088,43 @@
     "hebrew": "בקרוב"
   },
   {
-    "lemma": "shuttle",
-    "level": 9,
-    "yomSentence": "We took the free airport shuttle to our rental car.",
-    "chillSentence": "We took the free airport shuttle to our rental car.",
-    "sharpSentence": "A space shuttle is designed to transport astronauts and cargo into low Earth orbit.",
-    "l2Rephrase": "vehicle traveling back and forth",
-    "synonymDistractors": [
-      "cargo ship",
-      "fast train"
+    "word": "shuttle",
+    "difficulty": 9,
+    "sentences": [
+      "The hotel runs a free shuttle to the airport.",
+      "We took the shuttle between the two campuses.",
+      "The shuttle leaves every ten minutes."
     ],
-    "l1Hebrew": "שאטל"
+    "plainMeaning": "a bus or plane that travels back and forth between two places",
+    "everyday": "vehicle that goes back and forth",
+    "everydays": [
+      "bus",
+      "bus",
+      "bus"
+    ],
+    "trueMeaningPair": {
+      "correct": "The hotel runs a free bus to the airport.",
+      "flippedLogic": "The hotel runs a free taxi to the airport."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The hotel runs a free bus to the airport.",
+        "flippedLogic": "The hotel runs a free taxi to the airport."
+      },
+      {
+        "correct": "We took the bus between the two campuses.",
+        "flippedLogic": "We took the taxi between the two campuses."
+      },
+      {
+        "correct": "The bus leaves every ten minutes.",
+        "flippedLogic": "The taxi leaves every ten minutes."
+      }
+    ],
+    "decoys": [
+      "taxi",
+      "train"
+    ],
+    "hebrew": "מעבורת"
   },
   {
     "word": "similarity",
