@@ -386,28 +386,82 @@
     "hebrew": "לתמוך / לאשר"
   },
   {
-    "lemma": "supplier",
-    "level": 4,
-    "chillSentence": "Our local grocery supplier brings fresh fruit every single morning.",
-    "sharpSentence": "The manufacturing plant audited every major supplier to ensure strict compliance with quality standards.",
-    "l2Rephrase": "A person or company that provides goods.",
-    "synonymDistractors": [
-      "retail customer",
-      "financial investor"
+    "word": "supplier",
+    "difficulty": 4,
+    "sentences": [
+      "The supplier delivers fruit every week.",
+      "We changed our supplier.",
+      "The supplier raised its prices."
     ],
-    "l1Hebrew": "ספק"
+    "plainMeaning": "a business that sells goods to shops or factories",
+    "everyday": "business that sells goods to shops",
+    "everydays": [
+      "business that sells goods to shops",
+      "business that sells goods to shops",
+      "business that sells goods to shops"
+    ],
+    "trueMeaningPair": {
+      "correct": "The business that sells goods to shops delivers fruit every week.",
+      "flippedLogic": "The customer delivers fruit every week."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The business that sells goods to shops delivers fruit every week.",
+        "flippedLogic": "The customer delivers fruit every week."
+      },
+      {
+        "correct": "We changed our business that sells goods to shops.",
+        "flippedLogic": "We changed our doctor."
+      },
+      {
+        "correct": "The business that sells goods to shops raised its prices.",
+        "flippedLogic": "The customer raised its prices."
+      }
+    ],
+    "decoys": [
+      "customer",
+      "doctor"
+    ],
+    "hebrew": "ספק"
   },
   {
-    "lemma": "prize",
-    "level": 4,
-    "chillSentence": "She won the grand prize at the local science fair.",
-    "sharpSentence": "The prestigious research fellowship serves as the ultimate prize for emerging theoretical physicists.",
-    "l2Rephrase": "An award given for winning something.",
-    "synonymDistractors": [
-      "hidden penalty",
-      "standard tax"
+    "word": "prize",
+    "difficulty": 4,
+    "sentences": [
+      "She won first prize.",
+      "The prize was a new bike.",
+      "He received a prize for his story."
     ],
-    "l1Hebrew": "פרס"
+    "plainMeaning": "a reward that is given to the winner of a contest",
+    "everyday": "reward for winning",
+    "everydays": [
+      "reward for winning",
+      "reward for winning",
+      "reward for winning"
+    ],
+    "trueMeaningPair": {
+      "correct": "She won first reward for winning.",
+      "flippedLogic": "She won first penalty."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She won first reward for winning.",
+        "flippedLogic": "She won first penalty."
+      },
+      {
+        "correct": "The reward for winning was a new bike.",
+        "flippedLogic": "The penalty was a new bike."
+      },
+      {
+        "correct": "He received a reward for winning for his story.",
+        "flippedLogic": "He received a ticket for his story."
+      }
+    ],
+    "decoys": [
+      "penalty",
+      "ticket"
+    ],
+    "hebrew": "פרס"
   },
   {
     "word": "typically",
@@ -449,16 +503,43 @@
     "hebrew": "בדרך כלל"
   },
   {
-    "lemma": "peer",
-    "level": 4,
-    "chillSentence": "He always asks a trusted peer to check his homework.",
-    "sharpSentence": "Every submitted manuscript undergoes rigorous double-blind peer review before publication in the journal.",
-    "l2Rephrase": "Someone who is equal in age or status.",
-    "synonymDistractors": [
-      "superior boss",
-      "junior student"
+    "word": "peer",
+    "difficulty": 4,
+    "sentences": [
+      "He asked a peer for help.",
+      "Her peer got the same grade.",
+      "Do not compare yourself with every peer."
     ],
-    "l1Hebrew": "עמית"
+    "plainMeaning": "a person who is the same age or has the same position as you",
+    "everyday": "person of the same age",
+    "everydays": [
+      "person of the same age",
+      "person of the same age",
+      "person of the same age"
+    ],
+    "trueMeaningPair": {
+      "correct": "He asked a person of the same age for help.",
+      "flippedLogic": "He asked a teacher for help."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He asked a person of the same age for help.",
+        "flippedLogic": "He asked a teacher for help."
+      },
+      {
+        "correct": "Her person of the same age got the same grade.",
+        "flippedLogic": "Her teacher got the same grade."
+      },
+      {
+        "correct": "Do not compare yourself with every person of the same age.",
+        "flippedLogic": "Do not compare yourself with every parent."
+      }
+    ],
+    "decoys": [
+      "teacher",
+      "parent"
+    ],
+    "hebrew": "עמית"
   },
   {
     "word": "pension",
@@ -731,16 +812,43 @@
     "hebrew": "גג"
   },
   {
-    "lemma": "retirement",
-    "level": 4,
-    "chillSentence": "My grandfather spends his retirement traveling around the world.",
-    "sharpSentence": "Economic analysts project a significant rise in the average age of retirement globally.",
-    "l2Rephrase": "period after stopping work permanently",
-    "synonymDistractors": [
-      "career change",
-      "job interview"
+    "word": "retirement",
+    "difficulty": 4,
+    "sentences": [
+      "He enjoys his retirement.",
+      "She plans her retirement.",
+      "They look forward to retirement."
     ],
-    "l1Hebrew": "פרישה לגמלאות"
+    "plainMeaning": "the time of life after a person stops working",
+    "everyday": "life after finishing a career",
+    "everydays": [
+      "life after finishing a career",
+      "life after finishing a career",
+      "life after finishing a career"
+    ],
+    "trueMeaningPair": {
+      "correct": "He enjoys his life after finishing a career.",
+      "flippedLogic": "He enjoys his birthday."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He enjoys his life after finishing a career.",
+        "flippedLogic": "He enjoys his birthday."
+      },
+      {
+        "correct": "She plans her life after finishing a career.",
+        "flippedLogic": "She plans her wedding."
+      },
+      {
+        "correct": "They look forward to life after finishing a career.",
+        "flippedLogic": "They look forward to wedding."
+      }
+    ],
+    "decoys": [
+      "birthday",
+      "wedding"
+    ],
+    "hebrew": "פרישה"
   },
   {
     "lemma": "respectively",
@@ -869,16 +977,43 @@
     "l1Hebrew": "חכם"
   },
   {
-    "lemma": "layer",
-    "level": 4,
-    "chillSentence": "Please add another warm layer before going outside today.",
-    "sharpSentence": "Each geological layer provides critical historical data regarding Earth's ancient climate.",
-    "l2Rephrase": "a single sheet or thickness of material",
-    "synonymDistractors": [
-      "sudden movement",
-      "bright color"
+    "word": "layer",
+    "difficulty": 4,
+    "sentences": [
+      "A thin layer of snow covered the road.",
+      "Peel off the top layer.",
+      "Wear an extra layer today."
     ],
-    "l1Hebrew": "שִׁכְבָה"
+    "plainMeaning": "a flat covering or level that lies over or under another",
+    "everyday": "flat covering over a surface",
+    "everydays": [
+      "flat covering over a surface",
+      "flat covering over a surface",
+      "flat covering over a surface"
+    ],
+    "trueMeaningPair": {
+      "correct": "A thin flat covering over a surface of snow covered the road.",
+      "flippedLogic": "A thin corner of snow covered the road."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A thin flat covering over a surface of snow covered the road.",
+        "flippedLogic": "A thin corner of snow covered the road."
+      },
+      {
+        "correct": "Peel off the top flat covering over a surface.",
+        "flippedLogic": "Peel off the top corner."
+      },
+      {
+        "correct": "Wear an extra flat covering over a surface today.",
+        "flippedLogic": "Wear an extra edge today."
+      }
+    ],
+    "decoys": [
+      "corner",
+      "edge"
+    ],
+    "hebrew": "שכבה"
   },
   {
     "lemma": "upset",
@@ -969,16 +1104,43 @@
     "l1Hebrew": "סִכְסוּךְ"
   },
   {
-    "lemma": "agenda",
-    "level": 4,
-    "chillSentence": "What is the main agenda for our meeting this morning?",
-    "sharpSentence": "The research committee placed climate policy at the top of its agenda.",
-    "l2Rephrase": "a list of items to discuss",
-    "synonymDistractors": [
-      "travel guide",
-      "budget report"
+    "word": "agenda",
+    "difficulty": 4,
+    "sentences": [
+      "The agenda has five items.",
+      "Please send the agenda before the meeting.",
+      "Add this topic to the agenda."
     ],
-    "l1Hebrew": "סֵדֶר יוֹם"
+    "plainMeaning": "a list of the things to be discussed at a meeting",
+    "everyday": "list of things to discuss",
+    "everydays": [
+      "list of things to discuss",
+      "list of things to discuss",
+      "list of things to discuss"
+    ],
+    "trueMeaningPair": {
+      "correct": "The list of things to discuss has five items.",
+      "flippedLogic": "The invoice has five items."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The list of things to discuss has five items.",
+        "flippedLogic": "The invoice has five items."
+      },
+      {
+        "correct": "Please send the list of things to discuss before the meeting.",
+        "flippedLogic": "Please send the souvenir before the meeting."
+      },
+      {
+        "correct": "Add this topic to the list of things to discuss.",
+        "flippedLogic": "Add this topic to the invoice."
+      }
+    ],
+    "decoys": [
+      "invoice",
+      "souvenir"
+    ],
+    "hebrew": "סדר יום"
   },
   {
     "lemma": "emphasis",
@@ -993,16 +1155,43 @@
     "l1Hebrew": "דָּגֶשׁ"
   },
   {
-    "lemma": "edition",
-    "level": 4,
-    "chillSentence": "I bought the special illustrated edition of my favorite novel.",
-    "sharpSentence": "The newly published academic edition includes extensive footnotes and revised bibliographic data.",
-    "l2Rephrase": "a particular version of a published book",
-    "synonymDistractors": [
-      "printing error",
-      "book store"
+    "word": "edition",
+    "difficulty": 4,
+    "sentences": [
+      "I bought the first edition.",
+      "The new edition has color pictures.",
+      "This edition is sold out."
     ],
-    "l1Hebrew": "מַדְפֵּסָה"
+    "plainMeaning": "a version of a book or newspaper that is printed at one time",
+    "everyday": "version of a book printed at one time",
+    "everydays": [
+      "version of a book printed at one time",
+      "version of a book printed at one time",
+      "version of a book printed at one time"
+    ],
+    "trueMeaningPair": {
+      "correct": "I bought the first version of a book printed at one time.",
+      "flippedLogic": "I bought the first page."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I bought the first version of a book printed at one time.",
+        "flippedLogic": "I bought the first page."
+      },
+      {
+        "correct": "The new version of a book printed at one time has color pictures.",
+        "flippedLogic": "The new author has color pictures."
+      },
+      {
+        "correct": "This version of a book printed at one time is sold out.",
+        "flippedLogic": "This author is sold out."
+      }
+    ],
+    "decoys": [
+      "page",
+      "author"
+    ],
+    "hebrew": "מהדורה"
   },
   {
     "word": "silver",
@@ -1231,16 +1420,43 @@
     "l1Hebrew": "הוֹמוֹסֶקְסוּאֵלִי"
   },
   {
-    "lemma": "publication",
-    "level": 4,
-    "chillSentence": "The local library keeps every monthly issue of this publication.",
-    "sharpSentence": "Academic publication requires rigorous peer review before research findings enter scientific journals.",
-    "l2Rephrase": "a printed book or journal",
-    "synonymDistractors": [
-      "private thought",
-      "verbal conversation"
+    "word": "publication",
+    "difficulty": 4,
+    "sentences": [
+      "This publication comes out every month.",
+      "The library keeps every publication.",
+      "Her publication was reviewed by critics."
     ],
-    "l1Hebrew": "פִּרְסוּם"
+    "plainMeaning": "a book, magazine or paper that is printed and sold",
+    "everyday": "book or magazine that is printed",
+    "everydays": [
+      "book or magazine that is printed",
+      "book or magazine that is printed",
+      "book or magazine that is printed"
+    ],
+    "trueMeaningPair": {
+      "correct": "This book or magazine that is printed comes out every month.",
+      "flippedLogic": "This invention comes out every month."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "This book or magazine that is printed comes out every month.",
+        "flippedLogic": "This invention comes out every month."
+      },
+      {
+        "correct": "The library keeps every book or magazine that is printed.",
+        "flippedLogic": "The library keeps every sculpture."
+      },
+      {
+        "correct": "Her book or magazine that is printed was reviewed by critics.",
+        "flippedLogic": "Her sculpture was reviewed by critics."
+      }
+    ],
+    "decoys": [
+      "invention",
+      "sculpture"
+    ],
+    "hebrew": "פרסום"
   },
   {
     "word": "slight",
@@ -1328,16 +1544,43 @@
     "l1Hebrew": "מסגרת"
   },
   {
-    "lemma": "zone",
-    "level": 4,
-    "chillSentence": "Please park your car outside the school loading zone.",
-    "sharpSentence": "The seismic monitoring station is located directly within the active fault zone.",
-    "l2Rephrase": "a specific designated area",
-    "synonymDistractors": [
-      "random point",
-      "empty space"
+    "word": "zone",
+    "difficulty": 4,
+    "sentences": [
+      "Cars are not allowed in this zone.",
+      "The zone near the border is dangerous.",
+      "The police closed the zone."
     ],
-    "l1Hebrew": "אזור"
+    "plainMeaning": "an area that is used for a special purpose",
+    "everyday": "area used for a special purpose",
+    "everydays": [
+      "area used for a special purpose",
+      "area used for a special purpose",
+      "area used for a special purpose"
+    ],
+    "trueMeaningPair": {
+      "correct": "Cars are not allowed in this area used for a special purpose.",
+      "flippedLogic": "Cars are not allowed in this sandwich."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Cars are not allowed in this area used for a special purpose.",
+        "flippedLogic": "Cars are not allowed in this sandwich."
+      },
+      {
+        "correct": "The area used for a special purpose near the border is dangerous.",
+        "flippedLogic": "The hat near the border is dangerous."
+      },
+      {
+        "correct": "The police closed the area used for a special purpose.",
+        "flippedLogic": "The police closed the hat."
+      }
+    ],
+    "decoys": [
+      "sandwich",
+      "hat"
+    ],
+    "hebrew": "אזור"
   },
   {
     "word": "restrict",
@@ -1566,17 +1809,43 @@
     "hebrew": "חייב"
   },
   {
-    "lemma": "governor",
-    "level": 4,
-    "current_level": 4,
-    "chillSentence": "The state governor announced a new holiday for public schools today.",
-    "sharpSentence": "Engineers installed a mechanical governor to regulate the steam engine's maximum speed safely.",
-    "l2Rephrase": "A political leader or speed controller.",
-    "synonymDistractors": [
-      "government official",
-      "heavy metal"
+    "word": "governor",
+    "difficulty": 4,
+    "sentences": [
+      "The governor signed the law.",
+      "The people voted for the governor.",
+      "The governor visited the town."
     ],
-    "l1Hebrew": "מושל"
+    "plainMeaning": "the person who is the leader of a state or region",
+    "everyday": "leader of a state",
+    "everydays": [
+      "leader of a state",
+      "leader of a state",
+      "leader of a state"
+    ],
+    "trueMeaningPair": {
+      "correct": "The leader of a state signed the law.",
+      "flippedLogic": "The farmer signed the law."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The leader of a state signed the law.",
+        "flippedLogic": "The farmer signed the law."
+      },
+      {
+        "correct": "The people voted for the leader of a state.",
+        "flippedLogic": "The people voted for the tourist."
+      },
+      {
+        "correct": "The leader of a state visited the town.",
+        "flippedLogic": "The tourist visited the town."
+      }
+    ],
+    "decoys": [
+      "farmer",
+      "tourist"
+    ],
+    "hebrew": "מושל"
   },
   {
     "word": "uniform",
@@ -3087,16 +3356,43 @@
     "hebrew": "להחזיר / לשחזר"
   },
   {
-    "lemma": "formula",
-    "level": 4,
-    "chillSentence": "My grandmother keeps her secret cookie formula written in a notebook.",
-    "sharpSentence": "Scientists applied a mathematical formula to calculate the trajectory of the satellite.",
-    "l2Rephrase": "a set method or equation",
-    "synonymDistractors": [
-      "diagram",
-      "random guess"
+    "word": "formula",
+    "difficulty": 4,
+    "sentences": [
+      "Use the formula to find the area.",
+      "The formula is easy to remember.",
+      "She wrote the formula on the board."
     ],
-    "l1Hebrew": "נוסחה"
+    "plainMeaning": "a rule in math or science that is written with letters and numbers",
+    "everyday": "rule written with letters and numbers",
+    "everydays": [
+      "rule written with letters and numbers",
+      "rule written with letters and numbers",
+      "rule written with letters and numbers"
+    ],
+    "trueMeaningPair": {
+      "correct": "Use the rule written with letters and numbers to find the area.",
+      "flippedLogic": "Use the song to find the area."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Use the rule written with letters and numbers to find the area.",
+        "flippedLogic": "Use the song to find the area."
+      },
+      {
+        "correct": "The rule written with letters and numbers is easy to remember.",
+        "flippedLogic": "The map is easy to remember."
+      },
+      {
+        "correct": "She wrote the rule written with letters and numbers on the board.",
+        "flippedLogic": "She wrote the song on the board."
+      }
+    ],
+    "decoys": [
+      "song",
+      "map"
+    ],
+    "hebrew": "נוסחה"
   },
   {
     "word": "alter",
@@ -3561,16 +3857,43 @@
     "hebrew": "להפליג"
   },
   {
-    "lemma": "disaster",
-    "level": 4,
-    "chillSentence": "The sudden heavy rain turned their outdoor party into a disaster.",
-    "sharpSentence": "Geologists study seismic fault lines to mitigate potential natural disaster risks.",
-    "l2Rephrase": "sudden event causing great damage",
-    "synonymDistractors": [
-      "minor error",
-      "happy surprise"
+    "word": "disaster",
+    "difficulty": 4,
+    "sentences": [
+      "The flood was a disaster.",
+      "The disaster destroyed the town.",
+      "Rescue teams arrived after the disaster."
     ],
-    "l1Hebrew": "אָסוֹן"
+    "plainMeaning": "a very bad event, such as a flood, that causes great damage",
+    "everyday": "very bad event that causes great damage",
+    "everydays": [
+      "very bad event that causes great damage",
+      "very bad event that causes great damage",
+      "very bad event that causes great damage"
+    ],
+    "trueMeaningPair": {
+      "correct": "The flood was a very bad event that causes great damage.",
+      "flippedLogic": "The flood was a festival."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The flood was a very bad event that causes great damage.",
+        "flippedLogic": "The flood was a festival."
+      },
+      {
+        "correct": "The very bad event that causes great damage destroyed the town.",
+        "flippedLogic": "The festival destroyed the town."
+      },
+      {
+        "correct": "Rescue teams arrived after the very bad event that causes great damage.",
+        "flippedLogic": "Rescue teams arrived after the picnic."
+      }
+    ],
+    "decoys": [
+      "festival",
+      "picnic"
+    ],
+    "hebrew": "אסון"
   },
   {
     "lemma": "pace",
