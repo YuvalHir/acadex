@@ -2184,41 +2184,121 @@
     "l1Hebrew": "תעתוק / תמלול"
   },
   {
-    "lemma": "transformation",
-    "level": 10,
-    "chillSentence": "The old abandoned factory underwent a amazing modern art transformation.",
-    "sharpSentence": "Bacterial transformation allows competent cells to absorb foreign DNA from their surroundings.",
-    "l2Rephrase": "a complete and thorough change",
-    "synonymDistractors": [
-      "a normal transmission",
-      "a slow translation"
+    "word": "transformation",
+    "difficulty": 10,
+    "sentences": [
+      "The city went through a total transformation.",
+      "Her transformation from shy girl to leader amazed us.",
+      "The transformation of the old factory into a museum took years."
     ],
-    "l1Hebrew": "טרנספורמציה / מהפך"
+    "plainMeaning": "a complete change in form or appearance",
+    "everyday": "complete change",
+    "everydays": [
+      "complete change",
+      "complete change",
+      "complete change"
+    ],
+    "trueMeaningPair": {
+      "correct": "The city went through a total complete change.",
+      "flippedLogic": "The city went through a total repetition."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The city went through a total complete change.",
+        "flippedLogic": "The city went through a total repetition."
+      },
+      {
+        "correct": "Her complete change from shy girl to leader amazed us.",
+        "flippedLogic": "Her repetition from shy girl to leader amazed us."
+      },
+      {
+        "correct": "The complete change of the old factory into a museum took years.",
+        "flippedLogic": "The decline of the old factory into a museum took years."
+      }
+    ],
+    "decoys": [
+      "repetition",
+      "decline"
+    ],
+    "hebrew": "שינוי מוחלט"
   },
   {
-    "lemma": "translation",
-    "level": 10,
-    "chillSentence": "This poetry translation captures the emotional beauty of the original text.",
-    "sharpSentence": "Protein translation occurs when ribosomes decode messenger RNA sequences into amino acid chains.",
-    "l2Rephrase": "converting text between languages",
-    "synonymDistractors": [
-      "a data transfer",
-      "a physical transition"
+    "word": "translation",
+    "difficulty": 10,
+    "sentences": [
+      "I read the English translation of the novel.",
+      "Her translation of the poem was beautiful.",
+      "Machine translation is improving fast."
     ],
-    "l1Hebrew": "תרגום"
+    "plainMeaning": "a text or speech changed from one language into another",
+    "everyday": "text changed into another language",
+    "everydays": [
+      "version in another language",
+      "version in another language",
+      "changing into another language"
+    ],
+    "trueMeaningPair": {
+      "correct": "I read the English version in another language of the novel.",
+      "flippedLogic": "I read the English original of the novel."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I read the English version in another language of the novel.",
+        "flippedLogic": "I read the English original of the novel."
+      },
+      {
+        "correct": "Her version in another language of the poem was beautiful.",
+        "flippedLogic": "Her summary of the poem was beautiful."
+      },
+      {
+        "correct": "Machine changing into another language is improving fast.",
+        "flippedLogic": "Machine summary is improving fast."
+      }
+    ],
+    "decoys": [
+      "original",
+      "summary"
+    ],
+    "hebrew": "תרגום"
   },
   {
-    "lemma": "transmission",
-    "level": 10,
-    "c1hll": "transmission",
-    "chillSentence": "The car required a costly repair on its automatic transmission.",
-    "sharpSentence": "High-speed data transmission relies on advanced fiber optic communication networks.",
-    "l2Rephrase": "The sending of signals or power.",
-    "synonymDistractors": [
-      "silent observation",
-      "sudden blockage"
+    "word": "transmission",
+    "difficulty": 10,
+    "sentences": [
+      "Doctors worry about the transmission of the virus.",
+      "The radio transmission was clear.",
+      "The car needs a new transmission."
     ],
-    "l1Hebrew": "הַעֲבָרָה, תִּקּוֹרֶת"
+    "plainMeaning": "the act of sending something from one person or place to another",
+    "everyday": "sending from one place to another",
+    "everydays": [
+      "spread",
+      "signal",
+      "gear system"
+    ],
+    "trueMeaningPair": {
+      "correct": "Doctors worry about the spread of the virus.",
+      "flippedLogic": "Doctors worry about the blockage of the virus."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Doctors worry about the spread of the virus.",
+        "flippedLogic": "Doctors worry about the blockage of the virus."
+      },
+      {
+        "correct": "The radio signal was clear.",
+        "flippedLogic": "The radio blockage was clear."
+      },
+      {
+        "correct": "The car needs a new gear system.",
+        "flippedLogic": "The car needs a new storage."
+      }
+    ],
+    "decoys": [
+      "blockage",
+      "storage"
+    ],
+    "hebrew": "שידור"
   },
   {
     "word": "transmit",
@@ -2338,17 +2418,43 @@
     "hebrew": "השתלה"
   },
   {
-    "lemma": "trauma",
-    "level": 10,
-    "c1hll": "trauma",
-    "chillSentence": "Counseling helps many people heal from childhood emotional trauma.",
-    "sharpSentence": "Severe physical trauma requires immediate intervention in an emergency medical ward.",
-    "l2Rephrase": "Deep emotional or physical injury.",
-    "synonymDistractors": [
-      "minor annoyance",
-      "fleeting joy"
+    "word": "trauma",
+    "difficulty": 10,
+    "sentences": [
+      "The war left her with deep trauma.",
+      "The child suffered trauma after the accident.",
+      "Therapy helps people recover from trauma."
     ],
-    "l1Hebrew": "טְרָאוּמָה, חַוָּיָה מְמַסֶּרֶת"
+    "plainMeaning": "a deep emotional shock caused by a very bad experience",
+    "everyday": "deep emotional shock",
+    "everydays": [
+      "emotional shock",
+      "emotional shock",
+      "emotional shock"
+    ],
+    "trueMeaningPair": {
+      "correct": "The war left her with deep emotional shock.",
+      "flippedLogic": "The war left her with deep comfort."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The war left her with deep emotional shock.",
+        "flippedLogic": "The war left her with deep comfort."
+      },
+      {
+        "correct": "The child suffered emotional shock after the accident.",
+        "flippedLogic": "The child suffered joy after the accident."
+      },
+      {
+        "correct": "Therapy helps people recover from emotional shock.",
+        "flippedLogic": "Therapy helps people recover from joy."
+      }
+    ],
+    "decoys": [
+      "comfort",
+      "joy"
+    ],
+    "hebrew": "טראומה"
   },
   {
     "word": "treaty",
@@ -2837,16 +2943,43 @@
     "l1Hebrew": "בלתי מובן"
   },
   {
-    "lemma": "unity",
-    "level": 10,
-    "chillSentence": "The team showed great unity during the difficult championship match.",
-    "sharpSentence": "Political stability within the coalition depends heavily on maintaining ideological unity.",
-    "l2Rephrase": "The state of being united together.",
-    "synonymDistractors": [
-      "Total division",
-      "Random variety"
+    "word": "unity",
+    "difficulty": 10,
+    "sentences": [
+      "The coach asked for team unity.",
+      "The speech called for national unity.",
+      "Their unity made them strong."
     ],
-    "l1Hebrew": "אחדות"
+    "plainMeaning": "the state of being joined together as one",
+    "everyday": "state of being joined as one",
+    "everydays": [
+      "togetherness",
+      "togetherness",
+      "togetherness"
+    ],
+    "trueMeaningPair": {
+      "correct": "The coach asked for team togetherness.",
+      "flippedLogic": "The coach asked for team division."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The coach asked for team togetherness.",
+        "flippedLogic": "The coach asked for team division."
+      },
+      {
+        "correct": "The speech called for national togetherness.",
+        "flippedLogic": "The speech called for national conflict."
+      },
+      {
+        "correct": "Their togetherness made them strong.",
+        "flippedLogic": "Their division made them strong."
+      }
+    ],
+    "decoys": [
+      "division",
+      "conflict"
+    ],
+    "hebrew": "אחדות"
   },
   {
     "word": "unstable",
@@ -2978,28 +3111,82 @@
     "hebrew": "שתן"
   },
   {
-    "lemma": "usage",
-    "level": 10,
-    "chillSentence": "Check the dictionary for the correct usage of this word.",
-    "sharpSentence": "Modern algorithms monitor mobile data usage to optimize network bandwidth allocation dynamically.",
-    "l2Rephrase": "The action of using something.",
-    "synonymDistractors": [
-      "Wasteful destruction",
-      "Creative design"
+    "word": "usage",
+    "difficulty": 10,
+    "sentences": [
+      "The dictionary explains word usage.",
+      "Water usage rose in summer.",
+      "The app tracks your daily usage."
     ],
-    "l1Hebrew": "שימוש"
+    "plainMeaning": "the way or amount in which something is used",
+    "everyday": "way something is used",
+    "everydays": [
+      "use",
+      "amount used",
+      "amount used"
+    ],
+    "trueMeaningPair": {
+      "correct": "The dictionary explains word use.",
+      "flippedLogic": "The dictionary explains word absence."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The dictionary explains word use.",
+        "flippedLogic": "The dictionary explains word absence."
+      },
+      {
+        "correct": "Water amount used rose in summer.",
+        "flippedLogic": "Water price rose in summer."
+      },
+      {
+        "correct": "The app tracks your daily amount used.",
+        "flippedLogic": "The app tracks your daily price."
+      }
+    ],
+    "decoys": [
+      "absence",
+      "price"
+    ],
+    "hebrew": "שימוש"
   },
   {
-    "lemma": "utility",
-    "level": 10,
-    "chillSentence": "Water and electricity are essential household utility bills every month.",
-    "sharpSentence": "Economists measure consumer satisfaction by analyzing the marginal utility gained from additional purchases.",
-    "l2Rephrase": "The state of being useful.",
-    "synonymDistractors": [
-      "Total uselessness",
-      "Decorative value"
+    "word": "utility",
+    "difficulty": 10,
+    "sentences": [
+      "The tool has great utility in the kitchen.",
+      "The utility of the plan is clear.",
+      "Engineers judge a design by its utility."
     ],
-    "l1Hebrew": "תועלת / שירות ציבורי"
+    "plainMeaning": "the quality of being useful",
+    "everyday": "usefulness",
+    "everydays": [
+      "usefulness",
+      "usefulness",
+      "usefulness"
+    ],
+    "trueMeaningPair": {
+      "correct": "The tool has great usefulness in the kitchen.",
+      "flippedLogic": "The tool has great uselessness in the kitchen."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The tool has great usefulness in the kitchen.",
+        "flippedLogic": "The tool has great uselessness in the kitchen."
+      },
+      {
+        "correct": "The usefulness of the plan is clear.",
+        "flippedLogic": "The beauty of the plan is clear."
+      },
+      {
+        "correct": "Engineers judge a design by its usefulness.",
+        "flippedLogic": "Engineers judge a design by its beauty."
+      }
+    ],
+    "decoys": [
+      "uselessness",
+      "beauty"
+    ],
+    "hebrew": "תועלת"
   },
   {
     "word": "utilize",
@@ -3116,16 +3303,43 @@
     "hebrew": "תקף / מוצדק"
   },
   {
-    "lemma": "validity",
-    "level": 10,
-    "chillSentence": "We need to check the validity of this parking ticket.",
-    "sharpSentence": "Scientists questioned the statistical validity of the survey results published last month.",
-    "l2Rephrase": "The state of being legally or logically valid.",
-    "synonymDistractors": [
-      "hidden error",
-      "total failure"
+    "word": "validity",
+    "difficulty": 10,
+    "sentences": [
+      "The court questioned the validity of the contract.",
+      "Tests confirmed the validity of the results.",
+      "Nobody doubts the validity of her claim."
     ],
-    "l1Hebrew": "תֹּקֶף, מְהִימָנוּת"
+    "plainMeaning": "the quality of being true, correct or legally acceptable",
+    "everyday": "being logically or legally acceptable",
+    "everydays": [
+      "legal soundness",
+      "correctness",
+      "soundness"
+    ],
+    "trueMeaningPair": {
+      "correct": "The court questioned the legal soundness of the contract.",
+      "flippedLogic": "The court questioned the doubt of the contract."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The court questioned the legal soundness of the contract.",
+        "flippedLogic": "The court questioned the doubt of the contract."
+      },
+      {
+        "correct": "Tests confirmed the correctness of the results.",
+        "flippedLogic": "Tests confirmed the mistake of the results."
+      },
+      {
+        "correct": "Nobody doubts the soundness of her claim.",
+        "flippedLogic": "Nobody doubts the mistake of her claim."
+      }
+    ],
+    "decoys": [
+      "doubt",
+      "mistake"
+    ],
+    "hebrew": "תקפות"
   },
   {
     "word": "valve",
@@ -3167,16 +3381,43 @@
     "hebrew": "שסתום"
   },
   {
-    "lemma": "variability",
-    "level": 10,
-    "chillSentence": "There is too much variability in the weather this week.",
-    "sharpSentence": "Climate researchers analyze temperature variability to predict long-term global weather shifts accurately.",
-    "l2Rephrase": "Tendency to change or vary.",
-    "synonymDistractors": [
-      "strict consistency",
-      "fixed structure"
+    "word": "variability",
+    "difficulty": 10,
+    "sentences": [
+      "Weather variability makes farming hard.",
+      "The data show high variability.",
+      "Scientists measured the variability of the signal."
     ],
-    "l1Hebrew": "שְׁנוּת, מְשַׁנְּנוּת"
+    "plainMeaning": "the quality of changing often or having many differences",
+    "everyday": "tendency to change often",
+    "everydays": [
+      "changeability",
+      "changeability",
+      "changeability"
+    ],
+    "trueMeaningPair": {
+      "correct": "Weather changeability makes farming hard.",
+      "flippedLogic": "Weather stability makes farming hard."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Weather changeability makes farming hard.",
+        "flippedLogic": "Weather stability makes farming hard."
+      },
+      {
+        "correct": "The data show high changeability.",
+        "flippedLogic": "The data show high sameness."
+      },
+      {
+        "correct": "Scientists measured the changeability of the signal.",
+        "flippedLogic": "Scientists measured the stability of the signal."
+      }
+    ],
+    "decoys": [
+      "stability",
+      "sameness"
+    ],
+    "hebrew": "שונות"
   },
   {
     "lemma": "variance",
@@ -3203,16 +3444,43 @@
     "l1Hebrew": "וַרְיַאנְט, גִּרְסָה"
   },
   {
-    "lemma": "vector",
-    "level": 10,
-    "chillSentence": "The pilot adjusted the flight vector to avoid the heavy storm.",
-    "sharpSentence": "Mosquitos serve as a primary biological vector for transmitting tropical diseases like malaria.",
-    "l2Rephrase": "A quantity with magnitude and direction.",
-    "synonymDistractors": [
-      "static point",
-      "random motion"
+    "word": "vector",
+    "difficulty": 10,
+    "sentences": [
+      "Force is a vector.",
+      "The student drew each vector as an arrow.",
+      "Add the second vector to find the total."
     ],
-    "l1Hebrew": "וֶקְטוֹר, נוֹשֵׂא"
+    "plainMeaning": "a quantity in math that has both size and direction",
+    "everyday": "quantity with size and direction",
+    "everydays": [
+      "quantity with direction",
+      "quantity with direction",
+      "quantity with direction"
+    ],
+    "trueMeaningPair": {
+      "correct": "Force is a quantity with direction.",
+      "flippedLogic": "Force is a color."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Force is a quantity with direction.",
+        "flippedLogic": "Force is a color."
+      },
+      {
+        "correct": "The student drew each quantity with direction as an arrow.",
+        "flippedLogic": "The student drew each sound as an arrow."
+      },
+      {
+        "correct": "Add the second quantity with direction to find the total.",
+        "flippedLogic": "Add the second color to find the total."
+      }
+    ],
+    "decoys": [
+      "color",
+      "sound"
+    ],
+    "hebrew": "וקטור"
   },
   {
     "word": "vegetation",
@@ -3293,16 +3561,43 @@
     "hebrew": "וריד"
   },
   {
-    "lemma": "velocity",
-    "level": 10,
-    "chillSentence": "The roller coaster reached a terrifying velocity on the drop.",
-    "sharpSentence": "Momentum is calculated as the product of an object's mass and its velocity.",
-    "l2Rephrase": "Speed in a given direction.",
-    "synonymDistractors": [
-      "total distance",
-      "rotational force"
+    "word": "velocity",
+    "difficulty": 10,
+    "sentences": [
+      "The ball hit the wall at high velocity.",
+      "The velocity of the wind increased.",
+      "Scientists measured the velocity of the planet."
     ],
-    "l1Hebrew": "מהירות"
+    "plainMeaning": "the speed of something in a particular direction",
+    "everyday": "speed in a direction",
+    "everydays": [
+      "speed",
+      "speed",
+      "speed"
+    ],
+    "trueMeaningPair": {
+      "correct": "The ball hit the wall at high speed.",
+      "flippedLogic": "The ball hit the wall at high weight."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The ball hit the wall at high speed.",
+        "flippedLogic": "The ball hit the wall at high weight."
+      },
+      {
+        "correct": "The speed of the wind increased.",
+        "flippedLogic": "The weight of the wind increased."
+      },
+      {
+        "correct": "Scientists measured the speed of the planet.",
+        "flippedLogic": "Scientists measured the color of the planet."
+      }
+    ],
+    "decoys": [
+      "weight",
+      "color"
+    ],
+    "hebrew": "מהירות"
   },
   {
     "lemma": "verbal",
@@ -3368,16 +3663,43 @@
     "hebrew": "בר קיימא"
   },
   {
-    "lemma": "virtue",
-    "level": 10,
-    "chillSentence": "Patience is a virtue that takes time to develop fully.",
-    "sharpSentence": "Philosophers often debate whether moral virtue stems from innate empathy or rational calculation.",
-    "l2Rephrase": "A good and moral quality.",
-    "synonymDistractors": [
-      "hidden flaw",
-      "physical strength"
+    "word": "virtue",
+    "difficulty": 10,
+    "sentences": [
+      "Patience is a great virtue.",
+      "She values honesty as a virtue.",
+      "Kindness is the greatest virtue."
     ],
-    "l1Hebrew": "מעלה"
+    "plainMeaning": "a good quality in a person, such as honesty",
+    "everyday": "good quality of character",
+    "everydays": [
+      "good quality",
+      "good quality",
+      "good quality"
+    ],
+    "trueMeaningPair": {
+      "correct": "Patience is a great good quality.",
+      "flippedLogic": "Patience is a great vice."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Patience is a great good quality.",
+        "flippedLogic": "Patience is a great vice."
+      },
+      {
+        "correct": "She values honesty as a good quality.",
+        "flippedLogic": "She values honesty as a vice."
+      },
+      {
+        "correct": "Kindness is the greatest good quality.",
+        "flippedLogic": "Kindness is the greatest vice."
+      }
+    ],
+    "decoys": [
+      "vice",
+      "weakness"
+    ],
+    "hebrew": "סגולה"
   },
   {
     "word": "vitamin",

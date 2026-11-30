@@ -1,0 +1,410 @@
+[
+ {
+  "word": "transformation",
+  "sentences": [
+   "The city went through a total transformation.",
+   "Her transformation from shy girl to leader amazed us.",
+   "The transformation of the old factory into a museum took years."
+  ],
+  "plainMeaning": "a complete change in form or appearance",
+  "everyday": "complete change",
+  "everydays": [
+   "complete change",
+   "complete change",
+   "complete change"
+  ],
+  "hebrew": "שינוי מוחלט",
+  "decoys": [
+   "repetition",
+   "decline"
+  ],
+  "pairs": [
+   [
+    "The city went through a total complete change.",
+    "The city went through a total repetition."
+   ],
+   [
+    "Her complete change from shy girl to leader amazed us.",
+    "Her repetition from shy girl to leader amazed us."
+   ],
+   [
+    "The complete change of the old factory into a museum took years.",
+    "The decline of the old factory into a museum took years."
+   ]
+  ]
+ },
+ {
+  "word": "translation",
+  "sentences": [
+   "I read the English translation of the novel.",
+   "Her translation of the poem was beautiful.",
+   "Machine translation is improving fast."
+  ],
+  "plainMeaning": "a text or speech changed from one language into another",
+  "everyday": "text changed into another language",
+  "everydays": [
+   "version in another language",
+   "version in another language",
+   "changing into another language"
+  ],
+  "hebrew": "תרגום",
+  "decoys": [
+   "original",
+   "summary"
+  ],
+  "pairs": [
+   [
+    "I read the English version in another language of the novel.",
+    "I read the English original of the novel."
+   ],
+   [
+    "Her version in another language of the poem was beautiful.",
+    "Her summary of the poem was beautiful."
+   ],
+   [
+    "Machine changing into another language is improving fast.",
+    "Machine summary is improving fast."
+   ]
+  ]
+ },
+ {
+  "word": "transmission",
+  "sentences": [
+   "Doctors worry about the transmission of the virus.",
+   "The radio transmission was clear.",
+   "The car needs a new transmission."
+  ],
+  "plainMeaning": "the act of sending something from one person or place to another",
+  "everyday": "sending from one place to another",
+  "everydays": [
+   "spread",
+   "signal",
+   "gear system"
+  ],
+  "hebrew": "שידור",
+  "decoys": [
+   "blockage",
+   "storage"
+  ],
+  "pairs": [
+   [
+    "Doctors worry about the spread of the virus.",
+    "Doctors worry about the blockage of the virus."
+   ],
+   [
+    "The radio signal was clear.",
+    "The radio blockage was clear."
+   ],
+   [
+    "The car needs a new gear system.",
+    "The car needs a new storage."
+   ]
+  ]
+ },
+ {
+  "word": "trauma",
+  "sentences": [
+   "The war left her with deep trauma.",
+   "The child suffered trauma after the accident.",
+   "Therapy helps people recover from trauma."
+  ],
+  "plainMeaning": "a deep emotional shock caused by a very bad experience",
+  "everyday": "deep emotional shock",
+  "everydays": [
+   "emotional shock",
+   "emotional shock",
+   "emotional shock"
+  ],
+  "hebrew": "טראומה",
+  "decoys": [
+   "comfort",
+   "joy"
+  ],
+  "pairs": [
+   [
+    "The war left her with deep emotional shock.",
+    "The war left her with deep comfort."
+   ],
+   [
+    "The child suffered emotional shock after the accident.",
+    "The child suffered joy after the accident."
+   ],
+   [
+    "Therapy helps people recover from emotional shock.",
+    "Therapy helps people recover from joy."
+   ]
+  ]
+ },
+ {
+  "word": "unity",
+  "sentences": [
+   "The coach asked for team unity.",
+   "The speech called for national unity.",
+   "Their unity made them strong."
+  ],
+  "plainMeaning": "the state of being joined together as one",
+  "everyday": "state of being joined as one",
+  "everydays": [
+   "togetherness",
+   "togetherness",
+   "togetherness"
+  ],
+  "hebrew": "אחדות",
+  "decoys": [
+   "division",
+   "conflict"
+  ],
+  "pairs": [
+   [
+    "The coach asked for team togetherness.",
+    "The coach asked for team division."
+   ],
+   [
+    "The speech called for national togetherness.",
+    "The speech called for national conflict."
+   ],
+   [
+    "Their togetherness made them strong.",
+    "Their division made them strong."
+   ]
+  ]
+ },
+ {
+  "word": "usage",
+  "sentences": [
+   "The dictionary explains word usage.",
+   "Water usage rose in summer.",
+   "The app tracks your daily usage."
+  ],
+  "plainMeaning": "the way or amount in which something is used",
+  "everyday": "way something is used",
+  "everydays": [
+   "use",
+   "amount used",
+   "amount used"
+  ],
+  "hebrew": "שימוש",
+  "decoys": [
+   "absence",
+   "price"
+  ],
+  "pairs": [
+   [
+    "The dictionary explains word use.",
+    "The dictionary explains word absence."
+   ],
+   [
+    "Water amount used rose in summer.",
+    "Water price rose in summer."
+   ],
+   [
+    "The app tracks your daily amount used.",
+    "The app tracks your daily price."
+   ]
+  ]
+ },
+ {
+  "word": "utility",
+  "sentences": [
+   "The tool has great utility in the kitchen.",
+   "The utility of the plan is clear.",
+   "Engineers judge a design by its utility."
+  ],
+  "plainMeaning": "the quality of being useful",
+  "everyday": "usefulness",
+  "everydays": [
+   "usefulness",
+   "usefulness",
+   "usefulness"
+  ],
+  "hebrew": "תועלת",
+  "decoys": [
+   "uselessness",
+   "beauty"
+  ],
+  "pairs": [
+   [
+    "The tool has great usefulness in the kitchen.",
+    "The tool has great uselessness in the kitchen."
+   ],
+   [
+    "The usefulness of the plan is clear.",
+    "The beauty of the plan is clear."
+   ],
+   [
+    "Engineers judge a design by its usefulness.",
+    "Engineers judge a design by its beauty."
+   ]
+  ]
+ },
+ {
+  "word": "validity",
+  "sentences": [
+   "The court questioned the validity of the contract.",
+   "Tests confirmed the validity of the results.",
+   "Nobody doubts the validity of her claim."
+  ],
+  "plainMeaning": "the quality of being true, correct or legally acceptable",
+  "everyday": "being logically or legally acceptable",
+  "everydays": [
+   "legal soundness",
+   "correctness",
+   "soundness"
+  ],
+  "hebrew": "תקפות",
+  "decoys": [
+   "doubt",
+   "mistake"
+  ],
+  "pairs": [
+   [
+    "The court questioned the legal soundness of the contract.",
+    "The court questioned the doubt of the contract."
+   ],
+   [
+    "Tests confirmed the correctness of the results.",
+    "Tests confirmed the mistake of the results."
+   ],
+   [
+    "Nobody doubts the soundness of her claim.",
+    "Nobody doubts the mistake of her claim."
+   ]
+  ]
+ },
+ {
+  "word": "variability",
+  "sentences": [
+   "Weather variability makes farming hard.",
+   "The data show high variability.",
+   "Scientists measured the variability of the signal."
+  ],
+  "plainMeaning": "the quality of changing often or having many differences",
+  "everyday": "tendency to change often",
+  "everydays": [
+   "changeability",
+   "changeability",
+   "changeability"
+  ],
+  "hebrew": "שונות",
+  "decoys": [
+   "stability",
+   "sameness"
+  ],
+  "pairs": [
+   [
+    "Weather changeability makes farming hard.",
+    "Weather stability makes farming hard."
+   ],
+   [
+    "The data show high changeability.",
+    "The data show high sameness."
+   ],
+   [
+    "Scientists measured the changeability of the signal.",
+    "Scientists measured the stability of the signal."
+   ]
+  ]
+ },
+ {
+  "word": "vector",
+  "sentences": [
+   "Force is a vector.",
+   "The student drew each vector as an arrow.",
+   "Add the second vector to find the total."
+  ],
+  "plainMeaning": "a quantity in math that has both size and direction",
+  "everyday": "quantity with size and direction",
+  "everydays": [
+   "quantity with direction",
+   "quantity with direction",
+   "quantity with direction"
+  ],
+  "hebrew": "וקטור",
+  "decoys": [
+   "color",
+   "sound"
+  ],
+  "pairs": [
+   [
+    "Force is a quantity with direction.",
+    "Force is a color."
+   ],
+   [
+    "The student drew each quantity with direction as an arrow.",
+    "The student drew each sound as an arrow."
+   ],
+   [
+    "Add the second quantity with direction to find the total.",
+    "Add the second color to find the total."
+   ]
+  ]
+ },
+ {
+  "word": "velocity",
+  "sentences": [
+   "The ball hit the wall at high velocity.",
+   "The velocity of the wind increased.",
+   "Scientists measured the velocity of the planet."
+  ],
+  "plainMeaning": "the speed of something in a particular direction",
+  "everyday": "speed in a direction",
+  "everydays": [
+   "speed",
+   "speed",
+   "speed"
+  ],
+  "hebrew": "מהירות",
+  "decoys": [
+   "weight",
+   "color"
+  ],
+  "pairs": [
+   [
+    "The ball hit the wall at high speed.",
+    "The ball hit the wall at high weight."
+   ],
+   [
+    "The speed of the wind increased.",
+    "The weight of the wind increased."
+   ],
+   [
+    "Scientists measured the speed of the planet.",
+    "Scientists measured the color of the planet."
+   ]
+  ]
+ },
+ {
+  "word": "virtue",
+  "sentences": [
+   "Patience is a great virtue.",
+   "She values honesty as a virtue.",
+   "Kindness is the greatest virtue."
+  ],
+  "plainMeaning": "a good quality in a person, such as honesty",
+  "everyday": "good quality of character",
+  "everydays": [
+   "good quality",
+   "good quality",
+   "good quality"
+  ],
+  "hebrew": "סגולה",
+  "decoys": [
+   "vice",
+   "weakness"
+  ],
+  "pairs": [
+   [
+    "Patience is a great good quality.",
+    "Patience is a great vice."
+   ],
+   [
+    "She values honesty as a good quality.",
+    "She values honesty as a vice."
+   ],
+   [
+    "Kindness is the greatest good quality.",
+    "Kindness is the greatest vice."
+   ]
+  ]
+ }
+]

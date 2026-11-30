@@ -4656,17 +4656,17 @@
     "plainMeaning": "to fix something firmly inside something else",
     "everyday": "build in",
     "everydays": [
-      "build in",
+      "fit",
       "build in",
       "build in"
     ],
     "trueMeaningPair": {
-      "correct": "Engineers build in sensors in the bridge.",
+      "correct": "Engineers fit sensors in the bridge.",
       "flippedLogic": "Engineers take sensors out of the bridge."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Engineers build in sensors in the bridge.",
+        "correct": "Engineers fit sensors in the bridge.",
         "flippedLogic": "Engineers take sensors out of the bridge."
       },
       {

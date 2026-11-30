@@ -48,13 +48,18 @@
     "Critics describe the film as fast and dishonest."
    ],
    [
-    "Long dry summers describe the region.",
+    "Long dry summers mark the region.",
     "Long wet winters mark the region."
    ],
    [
     "How would you describe her leadership?",
     "How would you hide her leadership?"
    ]
+  ],
+  "everydays": [
+   "describe",
+   "mark",
+   "describe"
   ]
  },
  {
@@ -218,7 +223,7 @@
   ],
   "pairs": [
    [
-    "Engineers build in sensors in the bridge.",
+    "Engineers fit sensors in the bridge.",
     "Engineers take sensors out of the bridge."
    ],
    [
@@ -231,7 +236,7 @@
    ]
   ],
   "everydays": [
-   "build in",
+   "fit",
    "build in",
    "build in"
   ]

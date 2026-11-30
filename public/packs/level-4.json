@@ -12013,6 +12013,11 @@
     ],
     "plainMeaning": "to describe the special qualities of someone or something",
     "everyday": "describe",
+    "everydays": [
+      "describe",
+      "mark",
+      "describe"
+    ],
     "trueMeaningPair": {
       "correct": "Critics describe the film as slow but honest.",
       "flippedLogic": "Critics describe the film as fast and dishonest."
@@ -12023,7 +12028,7 @@
         "flippedLogic": "Critics describe the film as fast and dishonest."
       },
       {
-        "correct": "Long dry summers describe the region.",
+        "correct": "Long dry summers mark the region.",
         "flippedLogic": "Long wet winters mark the region."
       },
       {
