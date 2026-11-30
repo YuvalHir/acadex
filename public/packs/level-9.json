@@ -828,16 +828,43 @@
     "l1Hebrew": "להאיץ; המשקע"
   },
   {
-    "lemma": "precipitation",
-    "level": 9,
-    "chillSentence": "We need to check the weather forecast for rain precipitation.",
-    "sharpSentence": "Meteorologists measure annual precipitation to analyze regional climate change patterns.",
-    "l2Rephrase": "rain, snow, or sleet falling down",
-    "synonymDistractors": [
-      "evaporation rate",
-      "atmospheric pressure"
+    "word": "precipitation",
+    "difficulty": 9,
+    "sentences": [
+      "Annual precipitation is low in the desert.",
+      "Heavy precipitation caused floods.",
+      "The map shows average precipitation."
     ],
-    "l1Hebrew": "משקעים"
+    "plainMeaning": "water that falls from the sky as rain, snow or hail",
+    "everyday": "rain or snow falling",
+    "everydays": [
+      "rain and snow",
+      "rain and snow",
+      "rain and snow"
+    ],
+    "trueMeaningPair": {
+      "correct": "Annual rain and snow is low in the desert.",
+      "flippedLogic": "Annual drought is low in the desert."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Annual rain and snow is low in the desert.",
+        "flippedLogic": "Annual drought is low in the desert."
+      },
+      {
+        "correct": "Heavy rain and snow caused floods.",
+        "flippedLogic": "Heavy sunshine caused floods."
+      },
+      {
+        "correct": "The map shows average rain and snow.",
+        "flippedLogic": "The map shows average sunshine."
+      }
+    ],
+    "decoys": [
+      "drought",
+      "sunshine"
+    ],
+    "hebrew": "משקעים"
   },
   {
     "word": "predator",
@@ -1256,16 +1283,43 @@
     "hebrew": "בעייתי"
   },
   {
-    "lemma": "processor",
-    "level": 9,
-    "chillSentence": "My new laptop has a super fast processor for gaming.",
-    "sharpSentence": "Modern artificial intelligence applications require a specialized graphics processor to handle massive parallel computations.",
-    "l2Rephrase": "a chip that performs computer calculations",
-    "synonymDistractors": [
-      "power supply",
-      "memory storage"
+    "word": "processor",
+    "difficulty": 9,
+    "sentences": [
+      "The new processor is very fast.",
+      "The processor overheated during the game.",
+      "This laptop has a powerful processor."
     ],
-    "l1Hebrew": "מַעְבֵּד"
+    "plainMeaning": "the part of a computer that carries out instructions",
+    "everyday": "machine part that handles data",
+    "everydays": [
+      "computer chip",
+      "computer chip",
+      "computer chip"
+    ],
+    "trueMeaningPair": {
+      "correct": "The new computer chip is very fast.",
+      "flippedLogic": "The new screen is very fast."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The new computer chip is very fast.",
+        "flippedLogic": "The new screen is very fast."
+      },
+      {
+        "correct": "The computer chip overheated during the game.",
+        "flippedLogic": "The keyboard overheated during the game."
+      },
+      {
+        "correct": "This laptop has a powerful computer chip.",
+        "flippedLogic": "This laptop has a powerful screen."
+      }
+    ],
+    "decoys": [
+      "screen",
+      "keyboard"
+    ],
+    "hebrew": "מעבד"
   },
   {
     "word": "productive",
@@ -1353,16 +1407,43 @@
     "l1Hebrew": "עָמוֹק / מַשְׁמָעוּתִי"
   },
   {
-    "lemma": "progression",
-    "level": 9,
-    "chillSentence": "The natural progression of the disease worried the doctor.",
-    "sharpSentence": "Scientists closely monitored the chronological progression of the viral outbreak across continents.",
-    "l2Rephrase": "a movement toward a goal",
-    "synonymDistractors": [
-      "sudden halt",
-      "random chaos"
+    "word": "progression",
+    "difficulty": 9,
+    "sentences": [
+      "The progression of the illness was slow.",
+      "The story follows a natural progression.",
+      "Her progression through the levels was fast."
     ],
-    "l1Hebrew": "הִתְקַדְּמוּת / הִשְׁתַּלְשְׁלוּת"
+    "plainMeaning": "a gradual movement from one stage to the next",
+    "everyday": "gradual forward movement",
+    "everydays": [
+      "gradual advance",
+      "step-by-step advance",
+      "advance"
+    ],
+    "trueMeaningPair": {
+      "correct": "The gradual advance of the illness was slow.",
+      "flippedLogic": "The collapse of the illness was slow."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The gradual advance of the illness was slow.",
+        "flippedLogic": "The collapse of the illness was slow."
+      },
+      {
+        "correct": "The story follows a natural step-by-step advance.",
+        "flippedLogic": "The story follows a natural repetition."
+      },
+      {
+        "correct": "Her advance through the levels was fast.",
+        "flippedLogic": "Her repetition through the levels was fast."
+      }
+    ],
+    "decoys": [
+      "collapse",
+      "repetition"
+    ],
+    "hebrew": "התקדמות"
   },
   {
     "lemma": "progressive",
@@ -1490,17 +1571,43 @@
     "hebrew": "להגות"
   },
   {
-    "lemma": "proposition",
-    "level": 9,
-    "style": "neutral",
-    "chillSentence": "Buying a house together is a very big financial proposition.",
-    "sharpSentence": "The mathematician proved the complex proposition using strict logical deduction.",
-    "l2Rephrase": "a suggested plan or statement",
-    "synonymDistractors": [
-      "a physical object",
-      "a random guess"
+    "word": "proposition",
+    "difficulty": 9,
+    "sentences": [
+      "She made a clear proposition to the board.",
+      "The proposition was voted down.",
+      "This is a tempting proposition."
     ],
-    "l1Hebrew": "הצעה"
+    "plainMeaning": "a plan or idea suggested for others to consider",
+    "everyday": "idea put forward for consideration",
+    "everydays": [
+      "suggested plan",
+      "suggested plan",
+      "suggested plan"
+    ],
+    "trueMeaningPair": {
+      "correct": "She made a clear suggested plan to the board.",
+      "flippedLogic": "She made a clear refusal to the board."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She made a clear suggested plan to the board.",
+        "flippedLogic": "She made a clear refusal to the board."
+      },
+      {
+        "correct": "The suggested plan was voted down.",
+        "flippedLogic": "The refusal was voted down."
+      },
+      {
+        "correct": "This is a tempting suggested plan.",
+        "flippedLogic": "This is a tempting command."
+      }
+    ],
+    "decoys": [
+      "refusal",
+      "command"
+    ],
+    "hebrew": "הצעה"
   },
   {
     "word": "protocol",
@@ -1633,17 +1740,43 @@
     "hebrew": "פסיכולוג"
   },
   {
-    "lemma": "psychology",
-    "level": 9,
-    "style": "neutral",
-    "chillSentence": "Learning psychology helps you understand why people act differently.",
-    "sharpSentence": "Modern cognitive psychology investigates the neural basis of human decision-making.",
-    "l2Rephrase": "the study of the mind",
-    "synonymDistractors": [
-      "the study of fossils",
-      "the study of weather"
+    "word": "psychology",
+    "difficulty": 9,
+    "sentences": [
+      "She studies psychology at university.",
+      "Child psychology interests him.",
+      "His book explains the psychology of fear."
     ],
-    "l1Hebrew": "פסיכולוגיה"
+    "plainMeaning": "the science that studies the mind and how people behave",
+    "everyday": "study of the mind and behavior",
+    "everydays": [
+      "mind science",
+      "mind science",
+      "mind science"
+    ],
+    "trueMeaningPair": {
+      "correct": "She studies mind science at university.",
+      "flippedLogic": "She studies geology at university."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She studies mind science at university.",
+        "flippedLogic": "She studies geology at university."
+      },
+      {
+        "correct": "Child mind science interests him.",
+        "flippedLogic": "Child geology interests him."
+      },
+      {
+        "correct": "His book explains the mind science of fear.",
+        "flippedLogic": "His book explains the economics of fear."
+      }
+    ],
+    "decoys": [
+      "geology",
+      "economics"
+    ],
+    "hebrew": "פסיכולוגיה"
   },
   {
     "word": "publish",
@@ -2352,17 +2485,43 @@
     "hebrew": "רציונלי / הגיוני"
   },
   {
-    "lemma": "rationality",
-    "level": 9,
-    "passCode": null,
-    "chillSentence": "His sudden anger made people question the rationality of his actions.",
-    "sharpSentence": "Economic models often assume absolute rationality among consumers when predicting market trends.",
-    "l2Rephrase": "the quality of being logical",
-    "synonymDistractors": [
-      "emotional impulse",
-      "creative flair"
+    "word": "rationality",
+    "difficulty": 9,
+    "sentences": [
+      "The debate lacked rationality.",
+      "She values rationality in decisions.",
+      "Economists assume human rationality."
     ],
-    "l1Hebrew": "רציונליות"
+    "plainMeaning": "the quality of being based on clear reason",
+    "everyday": "ability to think with reason",
+    "everydays": [
+      "clear reasoning",
+      "clear reasoning",
+      "clear reasoning"
+    ],
+    "trueMeaningPair": {
+      "correct": "The debate lacked clear reasoning.",
+      "flippedLogic": "The debate lacked emotion."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The debate lacked clear reasoning.",
+        "flippedLogic": "The debate lacked emotion."
+      },
+      {
+        "correct": "She values clear reasoning in decisions.",
+        "flippedLogic": "She values madness in decisions."
+      },
+      {
+        "correct": "Economists assume human clear reasoning.",
+        "flippedLogic": "Economists assume human madness."
+      }
+    ],
+    "decoys": [
+      "emotion",
+      "madness"
+    ],
+    "hebrew": "רציונליות"
   },
   {
     "word": "ray",
@@ -2495,17 +2654,43 @@
     "hebrew": "בקלות"
   },
   {
-    "lemma": "realism",
-    "level": 9,
-    "passCode": null,
-    "chillSentence": "Her natural realism kept the team grounded during difficult project phases.",
-    "sharpSentence": "Nineteenth-century literature shifted away from romanticism toward stark realism and social critique.",
-    "l2Rephrase": "accepting things as they truly are",
-    "synonymDistractors": [
-      "blind optimism",
-      "abstract fantasy"
+    "word": "realism",
+    "difficulty": 9,
+    "sentences": [
+      "The novel is praised for its realism.",
+      "The painter is known for her realism.",
+      "His realism saved the project."
     ],
-    "l1Hebrew": "ריאליזם"
+    "plainMeaning": "the practice of showing or accepting things as they really are",
+    "everyday": "showing things as they are",
+    "everydays": [
+      "true-to-life style",
+      "true-to-life style",
+      "facing the facts"
+    ],
+    "trueMeaningPair": {
+      "correct": "The novel is praised for its true-to-life style.",
+      "flippedLogic": "The novel is praised for its fantasy."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The novel is praised for its true-to-life style.",
+        "flippedLogic": "The novel is praised for its fantasy."
+      },
+      {
+        "correct": "The painter is known for her true-to-life style.",
+        "flippedLogic": "The painter is known for her fantasy."
+      },
+      {
+        "correct": "His facing the facts saved the project.",
+        "flippedLogic": "His hope saved the project."
+      }
+    ],
+    "decoys": [
+      "fantasy",
+      "hope"
+    ],
+    "hebrew": "ריאליזם"
   },
   {
     "word": "realistic",
@@ -2650,16 +2835,43 @@
     "l1Hebrew": "לשחזר"
   },
   {
-    "lemma": "regime",
-    "level": 9,
-    "chillSentence": "The strict diet regime helped him achieve his fitness goals.",
-    "sharpSentence": "Changes in the global climate regime directly impact agricultural productivity worldwide.",
-    "l2Rephrase": "A system of government or management",
-    "synonymDistractors": [
-      "regional area",
-      "regular exercise"
+    "word": "regime",
+    "difficulty": 9,
+    "sentences": [
+      "The old regime fell in a day.",
+      "People feared the military regime.",
+      "The regime banned free speech."
     ],
-    "l1Hebrew": "משטר"
+    "plainMeaning": "a government, especially one that is not elected fairly",
+    "everyday": "system of government",
+    "everydays": [
+      "ruling government",
+      "ruling government",
+      "ruling government"
+    ],
+    "trueMeaningPair": {
+      "correct": "The old ruling government fell in a day.",
+      "flippedLogic": "The old election fell in a day."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The old ruling government fell in a day.",
+        "flippedLogic": "The old election fell in a day."
+      },
+      {
+        "correct": "People feared the military ruling government.",
+        "flippedLogic": "People feared the military protest."
+      },
+      {
+        "correct": "The ruling government banned free speech.",
+        "flippedLogic": "The protest banned free speech."
+      }
+    ],
+    "decoys": [
+      "election",
+      "protest"
+    ],
+    "hebrew": "משטר"
   },
   {
     "lemma": "regression",
@@ -2674,16 +2886,43 @@
     "l1Hebrew": "רגרסיה"
   },
   {
-    "lemma": "rehabilitation",
-    "level": 9,
-    "chillSentence": "Physical rehabilitation took months after he injured his knee skiing.",
-    "sharpSentence": "Urban rehabilitation projects often revitalize economically depressed neighborhoods through infrastructural investments.",
-    "l2Rephrase": "Restoring someone to normal life",
-    "synonymDistractors": [
-      "habitual routine",
-      "financial penalty"
+    "word": "rehabilitation",
+    "difficulty": 9,
+    "sentences": [
+      "His rehabilitation took six months.",
+      "The prison offers rehabilitation for inmates.",
+      "Physical rehabilitation helped her walk."
     ],
-    "l1Hebrew": "שיקום"
+    "plainMeaning": "the process of helping someone return to normal life after illness or prison",
+    "everyday": "recovery after illness or crime",
+    "everydays": [
+      "recovery",
+      "recovery help",
+      "recovery"
+    ],
+    "trueMeaningPair": {
+      "correct": "His recovery took six months.",
+      "flippedLogic": "His injury took six months."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "His recovery took six months.",
+        "flippedLogic": "His injury took six months."
+      },
+      {
+        "correct": "The prison offers recovery help for inmates.",
+        "flippedLogic": "The prison offers arrest for inmates."
+      },
+      {
+        "correct": "Physical recovery helped her walk.",
+        "flippedLogic": "Physical injury helped her walk."
+      }
+    ],
+    "decoys": [
+      "injury",
+      "arrest"
+    ],
+    "hebrew": "שיקום"
   },
   {
     "word": "reinforce",
@@ -2725,28 +2964,82 @@
     "hebrew": "לחזק"
   },
   {
-    "lemma": "rejection",
-    "level": 9,
-    "chillSentence": "Dealing with job rejection is a tough part of career growth.",
-    "sharpSentence": "The patient experienced organ rejection despite taking powerful immunosuppressant medications.",
-    "l2Rephrase": "The dismissing or refusing of something",
-    "synonymDistractors": [
-      "warm acceptance",
-      "careful projection"
+    "word": "rejection",
+    "difficulty": 9,
+    "sentences": [
+      "She feared rejection from her friends.",
+      "The rejection of the offer surprised us.",
+      "His rejection of the plan was firm."
     ],
-    "l1Hebrew": "דחייה"
+    "plainMeaning": "the act of refusing to accept or agree",
+    "everyday": "refusal to accept",
+    "everydays": [
+      "refusal",
+      "refusal",
+      "refusal"
+    ],
+    "trueMeaningPair": {
+      "correct": "She feared refusal from her friends.",
+      "flippedLogic": "She feared approval from her friends."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She feared refusal from her friends.",
+        "flippedLogic": "She feared approval from her friends."
+      },
+      {
+        "correct": "The refusal of the offer surprised us.",
+        "flippedLogic": "The approval of the offer surprised us."
+      },
+      {
+        "correct": "His refusal of the plan was firm.",
+        "flippedLogic": "His welcome of the plan was firm."
+      }
+    ],
+    "decoys": [
+      "approval",
+      "welcome"
+    ],
+    "hebrew": "דחייה"
   },
   {
-    "lemma": "reliability",
-    "level": 9,
-    "chillSentence": "The old car's reliability made it perfect for long road trips.",
-    "sharpSentence": "Researchers must rigorously test the reliability of their measurement instruments before publishing.",
-    "l2Rephrase": "The quality of being trustworthy",
-    "synonymDistractors": [
-      "flexible availability",
-      "variable speed"
+    "word": "reliability",
+    "difficulty": 9,
+    "sentences": [
+      "The reliability of the car is excellent.",
+      "Tests measure the reliability of the data.",
+      "She is known for her reliability."
     ],
-    "l1Hebrew": "מהימנות"
+    "plainMeaning": "the quality of being trusted to work well",
+    "everyday": "being dependable",
+    "everydays": [
+      "dependability",
+      "dependability",
+      "dependability"
+    ],
+    "trueMeaningPair": {
+      "correct": "The dependability of the car is excellent.",
+      "flippedLogic": "The doubt of the car is excellent."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The dependability of the car is excellent.",
+        "flippedLogic": "The doubt of the car is excellent."
+      },
+      {
+        "correct": "Tests measure the dependability of the data.",
+        "flippedLogic": "Tests measure the speed of the data."
+      },
+      {
+        "correct": "She is known for her dependability.",
+        "flippedLogic": "She is known for her doubt."
+      }
+    ],
+    "decoys": [
+      "doubt",
+      "speed"
+    ],
+    "hebrew": "אמינות"
   },
   {
     "word": "render",
@@ -2783,16 +3076,43 @@
     "hebrew": "להפוך ל"
   },
   {
-    "lemma": "repertoire",
-    "level": 9,
-    "chillSentence": "Pancakes are the only dish in his cooking repertoire.",
-    "sharpSentence": "An experienced jazz musician must master a vast repertoire of classic chord progressions.",
-    "l2Rephrase": "A stock of skills or types",
-    "synonymDistractors": [
-      "repeated pattern",
-      "reported speech"
+    "word": "repertoire",
+    "difficulty": 9,
+    "sentences": [
+      "The singer has a large repertoire.",
+      "Her repertoire includes jazz and folk.",
+      "The pianist added a new piece to his repertoire."
     ],
-    "l1Hebrew": "רפרטואר"
+    "plainMeaning": "all the songs or pieces that a performer can play",
+    "everyday": "set of pieces a performer knows",
+    "everydays": [
+      "set of songs",
+      "set of songs",
+      "set of pieces"
+    ],
+    "trueMeaningPair": {
+      "correct": "The singer has a large set of songs.",
+      "flippedLogic": "The singer has a large audience."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The singer has a large set of songs.",
+        "flippedLogic": "The singer has a large audience."
+      },
+      {
+        "correct": "Her set of songs includes jazz and folk.",
+        "flippedLogic": "Her instrument includes jazz and folk."
+      },
+      {
+        "correct": "The pianist added a new piece to his set of pieces.",
+        "flippedLogic": "The pianist added a new piece to his audience."
+      }
+    ],
+    "decoys": [
+      "audience",
+      "instrument"
+    ],
+    "hebrew": "רפרטואר"
   },
   {
     "lemma": "replacement",

@@ -1,0 +1,410 @@
+[
+ {
+  "word": "precipitation",
+  "sentences": [
+   "Annual precipitation is low in the desert.",
+   "Heavy precipitation caused floods.",
+   "The map shows average precipitation."
+  ],
+  "plainMeaning": "water that falls from the sky as rain, snow or hail",
+  "everyday": "rain or snow falling",
+  "everydays": [
+   "rain and snow",
+   "rain and snow",
+   "rain and snow"
+  ],
+  "hebrew": "משקעים",
+  "decoys": [
+   "drought",
+   "sunshine"
+  ],
+  "pairs": [
+   [
+    "Annual rain and snow is low in the desert.",
+    "Annual drought is low in the desert."
+   ],
+   [
+    "Heavy rain and snow caused floods.",
+    "Heavy sunshine caused floods."
+   ],
+   [
+    "The map shows average rain and snow.",
+    "The map shows average sunshine."
+   ]
+  ]
+ },
+ {
+  "word": "processor",
+  "sentences": [
+   "The new processor is very fast.",
+   "The processor overheated during the game.",
+   "This laptop has a powerful processor."
+  ],
+  "plainMeaning": "the part of a computer that carries out instructions",
+  "everyday": "machine part that handles data",
+  "everydays": [
+   "computer chip",
+   "computer chip",
+   "computer chip"
+  ],
+  "hebrew": "מעבד",
+  "decoys": [
+   "screen",
+   "keyboard"
+  ],
+  "pairs": [
+   [
+    "The new computer chip is very fast.",
+    "The new screen is very fast."
+   ],
+   [
+    "The computer chip overheated during the game.",
+    "The keyboard overheated during the game."
+   ],
+   [
+    "This laptop has a powerful computer chip.",
+    "This laptop has a powerful screen."
+   ]
+  ]
+ },
+ {
+  "word": "progression",
+  "sentences": [
+   "The progression of the illness was slow.",
+   "The story follows a natural progression.",
+   "Her progression through the levels was fast."
+  ],
+  "plainMeaning": "a gradual movement from one stage to the next",
+  "everyday": "gradual forward movement",
+  "everydays": [
+   "gradual advance",
+   "step-by-step advance",
+   "advance"
+  ],
+  "hebrew": "התקדמות",
+  "decoys": [
+   "collapse",
+   "repetition"
+  ],
+  "pairs": [
+   [
+    "The gradual advance of the illness was slow.",
+    "The collapse of the illness was slow."
+   ],
+   [
+    "The story follows a natural step-by-step advance.",
+    "The story follows a natural repetition."
+   ],
+   [
+    "Her advance through the levels was fast.",
+    "Her repetition through the levels was fast."
+   ]
+  ]
+ },
+ {
+  "word": "proposition",
+  "sentences": [
+   "She made a clear proposition to the board.",
+   "The proposition was voted down.",
+   "This is a tempting proposition."
+  ],
+  "plainMeaning": "a plan or idea suggested for others to consider",
+  "everyday": "idea put forward for consideration",
+  "everydays": [
+   "suggested plan",
+   "suggested plan",
+   "suggested plan"
+  ],
+  "hebrew": "הצעה",
+  "decoys": [
+   "refusal",
+   "command"
+  ],
+  "pairs": [
+   [
+    "She made a clear suggested plan to the board.",
+    "She made a clear refusal to the board."
+   ],
+   [
+    "The suggested plan was voted down.",
+    "The refusal was voted down."
+   ],
+   [
+    "This is a tempting suggested plan.",
+    "This is a tempting command."
+   ]
+  ]
+ },
+ {
+  "word": "psychology",
+  "sentences": [
+   "She studies psychology at university.",
+   "Child psychology interests him.",
+   "His book explains the psychology of fear."
+  ],
+  "plainMeaning": "the science that studies the mind and how people behave",
+  "everyday": "study of the mind and behavior",
+  "everydays": [
+   "mind science",
+   "mind science",
+   "mind science"
+  ],
+  "hebrew": "פסיכולוגיה",
+  "decoys": [
+   "geology",
+   "economics"
+  ],
+  "pairs": [
+   [
+    "She studies mind science at university.",
+    "She studies geology at university."
+   ],
+   [
+    "Child mind science interests him.",
+    "Child geology interests him."
+   ],
+   [
+    "His book explains the mind science of fear.",
+    "His book explains the economics of fear."
+   ]
+  ]
+ },
+ {
+  "word": "rationality",
+  "sentences": [
+   "The debate lacked rationality.",
+   "She values rationality in decisions.",
+   "Economists assume human rationality."
+  ],
+  "plainMeaning": "the quality of being based on clear reason",
+  "everyday": "ability to think with reason",
+  "everydays": [
+   "clear reasoning",
+   "clear reasoning",
+   "clear reasoning"
+  ],
+  "hebrew": "רציונליות",
+  "decoys": [
+   "emotion",
+   "madness"
+  ],
+  "pairs": [
+   [
+    "The debate lacked clear reasoning.",
+    "The debate lacked emotion."
+   ],
+   [
+    "She values clear reasoning in decisions.",
+    "She values madness in decisions."
+   ],
+   [
+    "Economists assume human clear reasoning.",
+    "Economists assume human madness."
+   ]
+  ]
+ },
+ {
+  "word": "realism",
+  "sentences": [
+   "The novel is praised for its realism.",
+   "The painter is known for her realism.",
+   "His realism saved the project."
+  ],
+  "plainMeaning": "the practice of showing or accepting things as they really are",
+  "everyday": "showing things as they are",
+  "everydays": [
+   "true-to-life style",
+   "true-to-life style",
+   "facing the facts"
+  ],
+  "hebrew": "ריאליזם",
+  "decoys": [
+   "fantasy",
+   "hope"
+  ],
+  "pairs": [
+   [
+    "The novel is praised for its true-to-life style.",
+    "The novel is praised for its fantasy."
+   ],
+   [
+    "The painter is known for her true-to-life style.",
+    "The painter is known for her fantasy."
+   ],
+   [
+    "His facing the facts saved the project.",
+    "His hope saved the project."
+   ]
+  ]
+ },
+ {
+  "word": "regime",
+  "sentences": [
+   "The old regime fell in a day.",
+   "People feared the military regime.",
+   "The regime banned free speech."
+  ],
+  "plainMeaning": "a government, especially one that is not elected fairly",
+  "everyday": "system of government",
+  "everydays": [
+   "ruling government",
+   "ruling government",
+   "ruling government"
+  ],
+  "hebrew": "משטר",
+  "decoys": [
+   "election",
+   "protest"
+  ],
+  "pairs": [
+   [
+    "The old ruling government fell in a day.",
+    "The old election fell in a day."
+   ],
+   [
+    "People feared the military ruling government.",
+    "People feared the military protest."
+   ],
+   [
+    "The ruling government banned free speech.",
+    "The protest banned free speech."
+   ]
+  ]
+ },
+ {
+  "word": "rehabilitation",
+  "sentences": [
+   "His rehabilitation took six months.",
+   "The prison offers rehabilitation for inmates.",
+   "Physical rehabilitation helped her walk."
+  ],
+  "plainMeaning": "the process of helping someone return to normal life after illness or prison",
+  "everyday": "recovery after illness or crime",
+  "everydays": [
+   "recovery",
+   "recovery help",
+   "recovery"
+  ],
+  "hebrew": "שיקום",
+  "decoys": [
+   "injury",
+   "arrest"
+  ],
+  "pairs": [
+   [
+    "His recovery took six months.",
+    "His injury took six months."
+   ],
+   [
+    "The prison offers recovery help for inmates.",
+    "The prison offers arrest for inmates."
+   ],
+   [
+    "Physical recovery helped her walk.",
+    "Physical injury helped her walk."
+   ]
+  ]
+ },
+ {
+  "word": "rejection",
+  "sentences": [
+   "She feared rejection from her friends.",
+   "The rejection of the offer surprised us.",
+   "His rejection of the plan was firm."
+  ],
+  "plainMeaning": "the act of refusing to accept or agree",
+  "everyday": "refusal to accept",
+  "everydays": [
+   "refusal",
+   "refusal",
+   "refusal"
+  ],
+  "hebrew": "דחייה",
+  "decoys": [
+   "approval",
+   "welcome"
+  ],
+  "pairs": [
+   [
+    "She feared refusal from her friends.",
+    "She feared approval from her friends."
+   ],
+   [
+    "The refusal of the offer surprised us.",
+    "The approval of the offer surprised us."
+   ],
+   [
+    "His refusal of the plan was firm.",
+    "His welcome of the plan was firm."
+   ]
+  ]
+ },
+ {
+  "word": "reliability",
+  "sentences": [
+   "The reliability of the car is excellent.",
+   "Tests measure the reliability of the data.",
+   "She is known for her reliability."
+  ],
+  "plainMeaning": "the quality of being trusted to work well",
+  "everyday": "being dependable",
+  "everydays": [
+   "dependability",
+   "dependability",
+   "dependability"
+  ],
+  "hebrew": "אמינות",
+  "decoys": [
+   "doubt",
+   "speed"
+  ],
+  "pairs": [
+   [
+    "The dependability of the car is excellent.",
+    "The doubt of the car is excellent."
+   ],
+   [
+    "Tests measure the dependability of the data.",
+    "Tests measure the speed of the data."
+   ],
+   [
+    "She is known for her dependability.",
+    "She is known for her doubt."
+   ]
+  ]
+ },
+ {
+  "word": "repertoire",
+  "sentences": [
+   "The singer has a large repertoire.",
+   "Her repertoire includes jazz and folk.",
+   "The pianist added a new piece to his repertoire."
+  ],
+  "plainMeaning": "all the songs or pieces that a performer can play",
+  "everyday": "set of pieces a performer knows",
+  "everydays": [
+   "set of songs",
+   "set of songs",
+   "set of pieces"
+  ],
+  "hebrew": "רפרטואר",
+  "decoys": [
+   "audience",
+   "instrument"
+  ],
+  "pairs": [
+   [
+    "The singer has a large set of songs.",
+    "The singer has a large audience."
+   ],
+   [
+    "Her set of songs includes jazz and folk.",
+    "Her instrument includes jazz and folk."
+   ],
+   [
+    "The pianist added a new piece to his set of pieces.",
+    "The pianist added a new piece to his audience."
+   ]
+  ]
+ }
+]
