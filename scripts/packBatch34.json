@@ -146,7 +146,7 @@
   "everyday": "speak very softly",
   "everydays": [
    "speak very softly",
-   "speak very softly",
+   "murmur",
    "speak very softly"
   ],
   "hebrew": "ללחוש",
@@ -160,7 +160,7 @@
     "Please shout in the library."
    ],
    [
-    "He began to speak very softly a secret.",
+    "He began to murmur a secret.",
     "He began to shout a secret."
    ],
    [
@@ -758,7 +758,7 @@
   "everyday": "not guilty",
   "everydays": [
    "not guilty",
-   "not guilty",
+   "blameless",
    "not guilty"
   ],
   "hebrew": "חף מפשע",
@@ -772,7 +772,7 @@
     "The jury found her guilty."
    ],
    [
-    "A not guilty man went to prison.",
+    "A blameless man went to prison.",
     "A guilty man went to prison."
    ],
    [

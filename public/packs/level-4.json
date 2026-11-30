@@ -667,27 +667,27 @@
       "His joke was met with laughter."
     ],
     "plainMeaning": "the sound people make when they find something funny",
-    "everyday": "sound of amusement",
+    "everyday": "giggles",
     "everydays": [
-      "The sound of amusement",
-      "the sound of amusement",
-      "the sound of amusement"
+      "giggles",
+      "giggles",
+      "giggles"
     ],
     "trueMeaningPair": {
-      "correct": "The sound of amusement filled the room.",
+      "correct": "Giggles filled the room.",
       "flippedLogic": "Silence filled the room."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The sound of amusement filled the room.",
+        "correct": "Giggles filled the room.",
         "flippedLogic": "Silence filled the room."
       },
       {
-        "correct": "We heard the sound of amusement from the garden.",
+        "correct": "We heard giggles from the garden.",
         "flippedLogic": "We heard silence from the garden."
       },
       {
-        "correct": "His joke was met with the sound of amusement.",
+        "correct": "His joke was met with giggles.",
         "flippedLogic": "His joke was met with silence."
       }
     ],
@@ -1951,17 +1951,17 @@
     "plainMeaning": "a very small sign that something was there",
     "everyday": "tiny sign",
     "everydays": [
-      "tiny sign",
+      "sign",
       "tiny sign",
       "tiny sign"
     ],
     "trueMeaningPair": {
-      "correct": "There was no tiny sign of the thief.",
+      "correct": "There was no sign of the thief.",
       "flippedLogic": "There was no pile of the thief."
     },
     "trueMeaningPairs": [
       {
-        "correct": "There was no tiny sign of the thief.",
+        "correct": "There was no sign of the thief.",
         "flippedLogic": "There was no pile of the thief."
       },
       {
@@ -20790,7 +20790,7 @@
     "everyday": "speak very softly",
     "everydays": [
       "speak very softly",
-      "speak very softly",
+      "murmur",
       "speak very softly"
     ],
     "trueMeaningPair": {
@@ -20803,7 +20803,7 @@
         "flippedLogic": "Please shout in the library."
       },
       {
-        "correct": "He began to speak very softly a secret.",
+        "correct": "He began to murmur a secret.",
         "flippedLogic": "He began to shout a secret."
       },
       {
@@ -23969,7 +23969,7 @@
     "everyday": "not guilty",
     "everydays": [
       "not guilty",
-      "not guilty",
+      "blameless",
       "not guilty"
     ],
     "trueMeaningPair": {
@@ -23982,7 +23982,7 @@
         "flippedLogic": "The jury found her guilty."
       },
       {
-        "correct": "A not guilty man went to prison.",
+        "correct": "A blameless man went to prison.",
         "flippedLogic": "A guilty man went to prison."
       },
       {
