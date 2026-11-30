@@ -10062,16 +10062,43 @@
     "hebrew": "אוניברסלי"
   },
   {
-    "lemma": "cigarette",
-    "level": 4,
-    "chillSentence": "He stepped outside the busy restaurant to smoke a cigarette.",
-    "sharpSentence": "Public health campaigns significantly reduced the overall consumption of cigarette products globally.",
-    "l2Rephrase": "A small paper roll of tobacco.",
-    "synonymDistractors": [
-      "digital lighter",
-      "glass pipe"
+    "word": "cigarette",
+    "difficulty": 4,
+    "sentences": [
+      "He lit a cigarette.",
+      "She put out the cigarette.",
+      "There was a cigarette on the ground."
     ],
-    "l1Hebrew": "סיגריה"
+    "plainMeaning": "a thin roll of tobacco that people smoke",
+    "everyday": "thin roll of tobacco for smoking",
+    "everydays": [
+      "thin roll of tobacco for smoking",
+      "thin roll of tobacco for smoking",
+      "thin roll of tobacco for smoking"
+    ],
+    "trueMeaningPair": {
+      "correct": "He lit a thin roll of tobacco for smoking.",
+      "flippedLogic": "He lit a candle."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He lit a thin roll of tobacco for smoking.",
+        "flippedLogic": "He lit a candle."
+      },
+      {
+        "correct": "She put out the thin roll of tobacco for smoking.",
+        "flippedLogic": "She put out the pencil."
+      },
+      {
+        "correct": "There was a thin roll of tobacco for smoking on the ground.",
+        "flippedLogic": "There was a pencil on the ground."
+      }
+    ],
+    "decoys": [
+      "candle",
+      "pencil"
+    ],
+    "hebrew": "סיגריה"
   },
   {
     "lemma": "constitute",
@@ -15561,16 +15588,43 @@
     "hebrew": "כלא"
   },
   {
-    "lemma": "shelter",
-    "level": 4,
-    "chillSentence": "They built a small wooden shelter to block the wind.",
-    "sharpSentence": "Animals seek natural shelter to survive extreme seasonal temperature fluctuations.",
-    "l2Rephrase": "a place providing protection",
-    "synonymDistractors": [
-      "open highway",
-      "loud concert"
+    "word": "shelter",
+    "difficulty": 4,
+    "sentences": [
+      "We found a shelter under the tree.",
+      "They ran to the shelter when the siren sounded.",
+      "The shelter kept us dry."
     ],
-    "l1Hebrew": "מִחְסֶה, מִפְלָט"
+    "plainMeaning": "a place that protects people from bad weather or danger",
+    "everyday": "place that protects people from rain or danger",
+    "everydays": [
+      "place that protects people from rain or danger",
+      "place that protects people from rain or danger",
+      "place that protects people from rain or danger"
+    ],
+    "trueMeaningPair": {
+      "correct": "We found a place that protects people from rain or danger under the tree.",
+      "flippedLogic": "We found a palace under the tree."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We found a place that protects people from rain or danger under the tree.",
+        "flippedLogic": "We found a palace under the tree."
+      },
+      {
+        "correct": "They ran to the place that protects people from rain or danger when the siren sounded.",
+        "flippedLogic": "They ran to the field when the siren sounded."
+      },
+      {
+        "correct": "The place that protects people from rain or danger kept us dry.",
+        "flippedLogic": "The palace kept us dry."
+      }
+    ],
+    "decoys": [
+      "palace",
+      "field"
+    ],
+    "hebrew": "מקלט"
   },
   {
     "lemma": "mere",
@@ -16056,16 +16110,43 @@
     ]
   },
   {
-    "lemma": "airline",
-    "level": 4,
-    "chillSentence": "Which airline are you flying with on your trip?",
-    "sharpSentence": "The regional airline expanded its fleet to improve connectivity across remote northern airports.",
-    "l1Hebrew": "חֶבְרַת תְּעוּפָה",
-    "l2Rephrase": "Company providing commercial air transport.",
-    "synonymDistractors": [
-      "airport runway",
-      "travel agency"
-    ]
+    "word": "airline",
+    "difficulty": 4,
+    "sentences": [
+      "The airline lost my bag.",
+      "Which airline are you flying with?",
+      "The airline canceled the flight."
+    ],
+    "plainMeaning": "a company that carries passengers in planes",
+    "everyday": "company that flies passengers in planes",
+    "everydays": [
+      "company that flies passengers in planes",
+      "company that flies passengers in planes",
+      "company that flies passengers in planes"
+    ],
+    "trueMeaningPair": {
+      "correct": "The company that flies passengers in planes lost my bag.",
+      "flippedLogic": "The bank lost my bag."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The company that flies passengers in planes lost my bag.",
+        "flippedLogic": "The bank lost my bag."
+      },
+      {
+        "correct": "Which company that flies passengers in planes are you flying with?",
+        "flippedLogic": "Which hotel are you flying with?"
+      },
+      {
+        "correct": "The company that flies passengers in planes canceled the flight.",
+        "flippedLogic": "The bank canceled the flight."
+      }
+    ],
+    "decoys": [
+      "bank",
+      "hotel"
+    ],
+    "hebrew": "חברת תעופה"
   },
   {
     "lemma": "amendment",
@@ -16329,16 +16410,43 @@
     "l1Hebrew": "תַּעֲלוּל"
   },
   {
-    "lemma": "paragraph",
-    "level": 4,
-    "chillSentence": "Please read the first paragraph of the story aloud.",
-    "sharpSentence": "Each body paragraph must contain a clear topic sentence and supporting evidence.",
-    "l2Rephrase": "A distinct section of written text",
-    "synonymDistractors": [
-      "single word",
-      "book cover"
+    "word": "paragraph",
+    "difficulty": 4,
+    "sentences": [
+      "Read the first paragraph.",
+      "Each paragraph starts on a new line.",
+      "He wrote a short paragraph."
     ],
-    "l1Hebrew": "פִּסְקָה"
+    "plainMeaning": "a group of sentences about one idea that starts on a new line",
+    "everyday": "group of sentences about one idea",
+    "everydays": [
+      "group of sentences about one idea",
+      "group of sentences about one idea",
+      "group of sentences about one idea"
+    ],
+    "trueMeaningPair": {
+      "correct": "Read the first group of sentences about one idea.",
+      "flippedLogic": "Read the first title."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Read the first group of sentences about one idea.",
+        "flippedLogic": "Read the first title."
+      },
+      {
+        "correct": "Each group of sentences about one idea starts on a new line.",
+        "flippedLogic": "Each title starts on a new line."
+      },
+      {
+        "correct": "He wrote a short group of sentences about one idea.",
+        "flippedLogic": "He wrote a short letter."
+      }
+    ],
+    "decoys": [
+      "title",
+      "letter"
+    ],
+    "hebrew": "פסקה"
   },
   {
     "lemma": "maker",
@@ -17831,16 +17939,43 @@
     "l1Hebrew": "השתקפות / הרהור"
   },
   {
-    "lemma": "nerve",
-    "level": 4,
-    "chillSentence": "It takes a lot of nerve to speak in front of crowds.",
-    "sharpSentence": "Sensory nerve fibers transmit electrical impulses rapidly toward the central nervous system.",
-    "l2Rephrase": "a fiber transmitting impulses or courage",
-    "synonymDistractors": [
-      "a relaxed muscle",
-      "a weak bone"
+    "word": "nerve",
+    "difficulty": 4,
+    "sentences": [
+      "The dentist touched a nerve.",
+      "The nerve in his leg was damaged.",
+      "Pressure on the nerve caused pain."
     ],
-    "l1Hebrew": "עצב / אומץ"
+    "plainMeaning": "a thin fiber in the body that sends signals between the brain and the body",
+    "everyday": "thin fiber that sends signals to the brain",
+    "everydays": [
+      "thin fiber that sends signals to the brain",
+      "thin fiber that sends signals to the brain",
+      "thin fiber that sends signals to the brain"
+    ],
+    "trueMeaningPair": {
+      "correct": "The dentist touched a thin fiber that sends signals to the brain.",
+      "flippedLogic": "The dentist touched a bone."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The dentist touched a thin fiber that sends signals to the brain.",
+        "flippedLogic": "The dentist touched a bone."
+      },
+      {
+        "correct": "The thin fiber that sends signals to the brain in his leg was damaged.",
+        "flippedLogic": "The skin in his leg was damaged."
+      },
+      {
+        "correct": "Pressure on the thin fiber that sends signals to the brain caused pain.",
+        "flippedLogic": "Pressure on the bone caused pain."
+      }
+    ],
+    "decoys": [
+      "bone",
+      "skin"
+    ],
+    "hebrew": "עצב"
   },
   {
     "lemma": "determination",
@@ -18158,16 +18293,43 @@
     "hebrew": "פעמון"
   },
   {
-    "lemma": "liquid",
-    "level": 4,
-    "chillSentence": "Make sure you drink plenty of liquid during hot summer days.",
-    "sharpSentence": "Phase transitions from solid to liquid require latent heat absorption at constant temperature.",
-    "l2Rephrase": "A fluid substance that flows freely",
-    "synonymDistractors": [
-      "solid rock",
-      "dense gas"
+    "word": "liquid",
+    "difficulty": 4,
+    "sentences": [
+      "Water is a liquid.",
+      "Pour the liquid into the glass.",
+      "The liquid is hot."
     ],
-    "l1Hebrew": "נוזל"
+    "plainMeaning": "a substance that flows and is not solid, like water",
+    "everyday": "substance that flows like water",
+    "everydays": [
+      "substance that flows like water",
+      "substance that flows like water",
+      "substance that flows like water"
+    ],
+    "trueMeaningPair": {
+      "correct": "Water is a substance that flows like water.",
+      "flippedLogic": "Water is a stone."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Water is a substance that flows like water.",
+        "flippedLogic": "Water is a stone."
+      },
+      {
+        "correct": "Pour the substance that flows like water into the glass.",
+        "flippedLogic": "Pour the powder into the glass."
+      },
+      {
+        "correct": "The substance that flows like water is hot.",
+        "flippedLogic": "The stone is hot."
+      }
+    ],
+    "decoys": [
+      "stone",
+      "powder"
+    ],
+    "hebrew": "נוזל"
   },
   {
     "word": "panic",
@@ -18389,16 +18551,43 @@
     "hebrew": "ספינה"
   },
   {
-    "lemma": "verb",
-    "level": 4,
-    "chillSentence": "Every complete sentence in English requires at least one verb.",
-    "sharpSentence": "Linguists analyze how each verb functions within complex syntactic clause structures.",
-    "l2Rephrase": "A word showing an action or state.",
-    "synonymDistractors": [
-      "naming noun",
-      "describing adjective"
+    "word": "verb",
+    "difficulty": 4,
+    "sentences": [
+      "Run is a verb.",
+      "Underline the verb in the sentence.",
+      "Every sentence needs a verb."
     ],
-    "l1Hebrew": "פועל"
+    "plainMeaning": "a word that shows an action or a state, such as run or be",
+    "everyday": "word that shows an action",
+    "everydays": [
+      "word that shows an action",
+      "word that shows an action",
+      "word that shows an action"
+    ],
+    "trueMeaningPair": {
+      "correct": "Run is a word that shows an action.",
+      "flippedLogic": "Run is a noun."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Run is a word that shows an action.",
+        "flippedLogic": "Run is a noun."
+      },
+      {
+        "correct": "Underline the word that shows an action in the sentence.",
+        "flippedLogic": "Underline the noun in the sentence."
+      },
+      {
+        "correct": "Every sentence needs a word that shows an action.",
+        "flippedLogic": "Every sentence needs a noun."
+      }
+    ],
+    "decoys": [
+      "noun",
+      "adjective"
+    ],
+    "hebrew": "פועל"
   },
   {
     "lemma": "reckon",
@@ -18566,16 +18755,43 @@
     "l1Hebrew": "אחסון"
   },
   {
-    "lemma": "universe",
-    "level": 4,
-    "chillSentence": "Scientists are still trying to understand how the universe began.",
-    "sharpSentence": "Cosmological models suggest that the universe is continually expanding at an accelerating rate.",
-    "l2Rephrase": "all existing matter and space",
-    "synonymDistractors": [
-      "tiny molecule",
-      "hidden garden"
+    "word": "universe",
+    "difficulty": 4,
+    "sentences": [
+      "Scientists study the universe.",
+      "The universe is very old.",
+      "There are billions of stars in the universe."
     ],
-    "l1Hebrew": "יקום"
+    "plainMeaning": "everything that exists, including all the stars and planets",
+    "everyday": "everything that exists, with all the stars",
+    "everydays": [
+      "everything that exists, with all the stars",
+      "everything that exists, with all the stars",
+      "everything that exists, with all the stars"
+    ],
+    "trueMeaningPair": {
+      "correct": "Scientists study the everything that exists, with all the stars.",
+      "flippedLogic": "Scientists study the village."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Scientists study the everything that exists, with all the stars.",
+        "flippedLogic": "Scientists study the village."
+      },
+      {
+        "correct": "The everything that exists, with all the stars is very old.",
+        "flippedLogic": "The island is very old."
+      },
+      {
+        "correct": "There are billions of stars in the everything that exists, with all the stars.",
+        "flippedLogic": "There are billions of stars in the island."
+      }
+    ],
+    "decoys": [
+      "village",
+      "island"
+    ],
+    "hebrew": "יקום"
   },
   {
     "word": "horrible",
@@ -18707,16 +18923,43 @@
     "hebrew": "חולדה"
   },
   {
-    "lemma": "portrait",
-    "level": 4,
-    "chillSentence": "She painted a beautiful portrait of her grandmother last summer.",
-    "sharpSentence": "The historical portrait revealed intricate details about 18th-century aristocratic fashion norms.",
-    "l2Rephrase": "a painting or photo of someone",
-    "synonymDistractors": [
-      "empty frame",
-      "blank page"
+    "word": "portrait",
+    "difficulty": 4,
+    "sentences": [
+      "The artist painted a portrait.",
+      "The portrait hangs in the hall.",
+      "She smiled in the portrait."
     ],
-    "l1Hebrew": "דיוקן"
+    "plainMeaning": "a painting or photograph of a person",
+    "everyday": "picture of a person's face",
+    "everydays": [
+      "picture of a person's face",
+      "picture of a person's face",
+      "picture of a person's face"
+    ],
+    "trueMeaningPair": {
+      "correct": "The artist painted a picture of a person's face.",
+      "flippedLogic": "The artist painted a map."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The artist painted a picture of a person's face.",
+        "flippedLogic": "The artist painted a map."
+      },
+      {
+        "correct": "The picture of a person's face hangs in the hall.",
+        "flippedLogic": "The landscape hangs in the hall."
+      },
+      {
+        "correct": "She smiled in the picture of a person's face.",
+        "flippedLogic": "She smiled in the map."
+      }
+    ],
+    "decoys": [
+      "landscape",
+      "map"
+    ],
+    "hebrew": "דיוקן"
   },
   {
     "word": "innocent",
@@ -20625,16 +20868,43 @@
     "hebrew": "לחייך חיוך רחב"
   },
   {
-    "lemma": "noun",
-    "level": 4,
-    "chillSentence": "Every basic sentence requires at least one subject noun and verb.",
-    "sharpSentence": "Syntactic parsing identifies each noun within a corpus to determine grammatical subject-object relationships.",
-    "l2Rephrase": "a word representing a person or thing",
-    "synonymDistractors": [
+    "word": "noun",
+    "difficulty": 4,
+    "sentences": [
+      "Table is a noun.",
+      "Underline the noun in the sentence.",
+      "Every sentence has a noun."
+    ],
+    "plainMeaning": "a word that names a person, a place or a thing",
+    "everyday": "word that names a thing",
+    "everydays": [
+      "word that names a thing",
+      "word that names a thing",
+      "word that names a thing"
+    ],
+    "trueMeaningPair": {
+      "correct": "Table is a word that names a thing.",
+      "flippedLogic": "Table is a verb."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Table is a word that names a thing.",
+        "flippedLogic": "Table is a verb."
+      },
+      {
+        "correct": "Underline the word that names a thing in the sentence.",
+        "flippedLogic": "Underline the verb in the sentence."
+      },
+      {
+        "correct": "Every sentence has a word that names a thing.",
+        "flippedLogic": "Every sentence has an adjective."
+      }
+    ],
+    "decoys": [
       "verb",
       "adjective"
     ],
-    "l1Hebrew": "שם עצם"
+    "hebrew": "שם עצם"
   },
   {
     "word": "fortunate",

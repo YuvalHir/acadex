@@ -1,0 +1,342 @@
+[
+ {
+  "word": "airline",
+  "sentences": [
+   "The airline lost my bag.",
+   "Which airline are you flying with?",
+   "The airline canceled the flight."
+  ],
+  "plainMeaning": "a company that carries passengers in planes",
+  "everyday": "company that flies passengers in planes",
+  "everydays": [
+   "company that flies passengers in planes",
+   "company that flies passengers in planes",
+   "company that flies passengers in planes"
+  ],
+  "hebrew": "חברת תעופה",
+  "decoys": [
+   "bank",
+   "hotel"
+  ],
+  "pairs": [
+   [
+    "The company that flies passengers in planes lost my bag.",
+    "The bank lost my bag."
+   ],
+   [
+    "Which company that flies passengers in planes are you flying with?",
+    "Which hotel are you flying with?"
+   ],
+   [
+    "The company that flies passengers in planes canceled the flight.",
+    "The bank canceled the flight."
+   ]
+  ]
+ },
+ {
+  "word": "cigarette",
+  "sentences": [
+   "He lit a cigarette.",
+   "She put out the cigarette.",
+   "There was a cigarette on the ground."
+  ],
+  "plainMeaning": "a thin roll of tobacco that people smoke",
+  "everyday": "thin roll of tobacco for smoking",
+  "everydays": [
+   "thin roll of tobacco for smoking",
+   "thin roll of tobacco for smoking",
+   "thin roll of tobacco for smoking"
+  ],
+  "hebrew": "סיגריה",
+  "decoys": [
+   "candle",
+   "pencil"
+  ],
+  "pairs": [
+   [
+    "He lit a thin roll of tobacco for smoking.",
+    "He lit a candle."
+   ],
+   [
+    "She put out the thin roll of tobacco for smoking.",
+    "She put out the pencil."
+   ],
+   [
+    "There was a thin roll of tobacco for smoking on the ground.",
+    "There was a pencil on the ground."
+   ]
+  ]
+ },
+ {
+  "word": "portrait",
+  "sentences": [
+   "The artist painted a portrait.",
+   "The portrait hangs in the hall.",
+   "She smiled in the portrait."
+  ],
+  "plainMeaning": "a painting or photograph of a person",
+  "everyday": "picture of a person's face",
+  "everydays": [
+   "picture of a person's face",
+   "picture of a person's face",
+   "picture of a person's face"
+  ],
+  "hebrew": "דיוקן",
+  "decoys": [
+   "landscape",
+   "map"
+  ],
+  "pairs": [
+   [
+    "The artist painted a picture of a person's face.",
+    "The artist painted a map."
+   ],
+   [
+    "The picture of a person's face hangs in the hall.",
+    "The landscape hangs in the hall."
+   ],
+   [
+    "She smiled in the picture of a person's face.",
+    "She smiled in the map."
+   ]
+  ]
+ },
+ {
+  "word": "noun",
+  "sentences": [
+   "Table is a noun.",
+   "Underline the noun in the sentence.",
+   "Every sentence has a noun."
+  ],
+  "plainMeaning": "a word that names a person, a place or a thing",
+  "everyday": "word that names a thing",
+  "everydays": [
+   "word that names a thing",
+   "word that names a thing",
+   "word that names a thing"
+  ],
+  "hebrew": "שם עצם",
+  "decoys": [
+   "verb",
+   "adjective"
+  ],
+  "pairs": [
+   [
+    "Table is a word that names a thing.",
+    "Table is a verb."
+   ],
+   [
+    "Underline the word that names a thing in the sentence.",
+    "Underline the verb in the sentence."
+   ],
+   [
+    "Every sentence has a word that names a thing.",
+    "Every sentence has an adjective."
+   ]
+  ]
+ },
+ {
+  "word": "verb",
+  "sentences": [
+   "Run is a verb.",
+   "Underline the verb in the sentence.",
+   "Every sentence needs a verb."
+  ],
+  "plainMeaning": "a word that shows an action or a state, such as run or be",
+  "everyday": "word that shows an action",
+  "everydays": [
+   "word that shows an action",
+   "word that shows an action",
+   "word that shows an action"
+  ],
+  "hebrew": "פועל",
+  "decoys": [
+   "noun",
+   "adjective"
+  ],
+  "pairs": [
+   [
+    "Run is a word that shows an action.",
+    "Run is a noun."
+   ],
+   [
+    "Underline the word that shows an action in the sentence.",
+    "Underline the noun in the sentence."
+   ],
+   [
+    "Every sentence needs a word that shows an action.",
+    "Every sentence needs a noun."
+   ]
+  ]
+ },
+ {
+  "word": "liquid",
+  "sentences": [
+   "Water is a liquid.",
+   "Pour the liquid into the glass.",
+   "The liquid is hot."
+  ],
+  "plainMeaning": "a substance that flows and is not solid, like water",
+  "everyday": "substance that flows like water",
+  "everydays": [
+   "substance that flows like water",
+   "substance that flows like water",
+   "substance that flows like water"
+  ],
+  "hebrew": "נוזל",
+  "decoys": [
+   "stone",
+   "powder"
+  ],
+  "pairs": [
+   [
+    "Water is a substance that flows like water.",
+    "Water is a stone."
+   ],
+   [
+    "Pour the substance that flows like water into the glass.",
+    "Pour the powder into the glass."
+   ],
+   [
+    "The substance that flows like water is hot.",
+    "The stone is hot."
+   ]
+  ]
+ },
+ {
+  "word": "nerve",
+  "sentences": [
+   "The dentist touched a nerve.",
+   "The nerve in his leg was damaged.",
+   "Pressure on the nerve caused pain."
+  ],
+  "plainMeaning": "a thin fiber in the body that sends signals between the brain and the body",
+  "everyday": "thin fiber that sends signals to the brain",
+  "everydays": [
+   "thin fiber that sends signals to the brain",
+   "thin fiber that sends signals to the brain",
+   "thin fiber that sends signals to the brain"
+  ],
+  "hebrew": "עצב",
+  "decoys": [
+   "bone",
+   "skin"
+  ],
+  "pairs": [
+   [
+    "The dentist touched a thin fiber that sends signals to the brain.",
+    "The dentist touched a bone."
+   ],
+   [
+    "The thin fiber that sends signals to the brain in his leg was damaged.",
+    "The skin in his leg was damaged."
+   ],
+   [
+    "Pressure on the thin fiber that sends signals to the brain caused pain.",
+    "Pressure on the bone caused pain."
+   ]
+  ]
+ },
+ {
+  "word": "universe",
+  "sentences": [
+   "Scientists study the universe.",
+   "The universe is very old.",
+   "There are billions of stars in the universe."
+  ],
+  "plainMeaning": "everything that exists, including all the stars and planets",
+  "everyday": "everything that exists, with all the stars",
+  "everydays": [
+   "everything that exists, with all the stars",
+   "everything that exists, with all the stars",
+   "everything that exists, with all the stars"
+  ],
+  "hebrew": "יקום",
+  "decoys": [
+   "village",
+   "island"
+  ],
+  "pairs": [
+   [
+    "Scientists study the everything that exists, with all the stars.",
+    "Scientists study the village."
+   ],
+   [
+    "The everything that exists, with all the stars is very old.",
+    "The island is very old."
+   ],
+   [
+    "There are billions of stars in the everything that exists, with all the stars.",
+    "There are billions of stars in the island."
+   ]
+  ]
+ },
+ {
+  "word": "paragraph",
+  "sentences": [
+   "Read the first paragraph.",
+   "Each paragraph starts on a new line.",
+   "He wrote a short paragraph."
+  ],
+  "plainMeaning": "a group of sentences about one idea that starts on a new line",
+  "everyday": "group of sentences about one idea",
+  "everydays": [
+   "group of sentences about one idea",
+   "group of sentences about one idea",
+   "group of sentences about one idea"
+  ],
+  "hebrew": "פסקה",
+  "decoys": [
+   "title",
+   "letter"
+  ],
+  "pairs": [
+   [
+    "Read the first group of sentences about one idea.",
+    "Read the first title."
+   ],
+   [
+    "Each group of sentences about one idea starts on a new line.",
+    "Each title starts on a new line."
+   ],
+   [
+    "He wrote a short group of sentences about one idea.",
+    "He wrote a short letter."
+   ]
+  ]
+ },
+ {
+  "word": "shelter",
+  "sentences": [
+   "We found a shelter under the tree.",
+   "They ran to the shelter when the siren sounded.",
+   "The shelter kept us dry."
+  ],
+  "plainMeaning": "a place that protects people from bad weather or danger",
+  "everyday": "place that protects people from rain or danger",
+  "everydays": [
+   "place that protects people from rain or danger",
+   "place that protects people from rain or danger",
+   "place that protects people from rain or danger"
+  ],
+  "hebrew": "מקלט",
+  "decoys": [
+   "palace",
+   "field"
+  ],
+  "pairs": [
+   [
+    "We found a place that protects people from rain or danger under the tree.",
+    "We found a palace under the tree."
+   ],
+   [
+    "They ran to the place that protects people from rain or danger when the siren sounded.",
+    "They ran to the field when the siren sounded."
+   ],
+   [
+    "The place that protects people from rain or danger kept us dry.",
+    "The palace kept us dry."
+   ]
+  ]
+ }
+]
