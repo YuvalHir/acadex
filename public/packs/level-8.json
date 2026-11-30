@@ -1266,16 +1266,43 @@
     "l1Hebrew": "מתמטי"
   },
   {
-    "lemma": "matrix",
-    "level": 8,
-    "chillSentence": "Numbers were arranged in a neat matrix on the screen.",
-    "sharpSentence": "Proteins are embedded within the extracellular matrix to provide structural support for tissues.",
-    "l2Rephrase": "a rectangular grid of data",
-    "synonymDistractors": [
-      "maximum",
-      "monarch"
+    "word": "matrix",
+    "difficulty": 8,
+    "sentences": [
+      "The student multiplied the matrix.",
+      "Each row of the matrix has three numbers.",
+      "The program stores data in a matrix."
     ],
-    "l1Hebrew": "מטריצה"
+    "plainMeaning": "a grid of numbers in rows and columns used in math",
+    "everyday": "grid of numbers or a surrounding structure",
+    "everydays": [
+      "grid of numbers",
+      "grid of numbers",
+      "grid of numbers"
+    ],
+    "trueMeaningPair": {
+      "correct": "The student multiplied the grid of numbers.",
+      "flippedLogic": "The student multiplied the circle."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The student multiplied the grid of numbers.",
+        "flippedLogic": "The student multiplied the circle."
+      },
+      {
+        "correct": "Each row of the grid of numbers has three numbers.",
+        "flippedLogic": "Each row of the list has three numbers."
+      },
+      {
+        "correct": "The program stores data in a grid of numbers.",
+        "flippedLogic": "The program stores data in a circle."
+      }
+    ],
+    "decoys": [
+      "circle",
+      "list"
+    ],
+    "hebrew": "מטריצה"
   },
   {
     "word": "maximize",
@@ -1594,52 +1621,160 @@
     "hebrew": "להתמזג"
   },
   {
-    "lemma": "messenger",
-    "level": 8,
-    "chillSentence": "A quick messenger dropped off the urgent package at noon.",
-    "sharpSentence": "Cellular signaling pathways act as a biochemical messenger network controlling cell growth.",
-    "l2Rephrase": "person delivering a message",
-    "synonymDistractors": [
-      "secret receiver",
-      "authoritative writer"
+    "word": "messenger",
+    "difficulty": 8,
+    "sentences": [
+      "The messenger delivered the letter.",
+      "A young messenger ran to the castle.",
+      "The king sent a messenger to the border."
     ],
-    "l1Hebrew": "שליח"
+    "plainMeaning": "a person who carries messages or packages",
+    "everyday": "person who carries a message",
+    "everydays": [
+      "carrier of messages",
+      "carrier of messages",
+      "carrier of messages"
+    ],
+    "trueMeaningPair": {
+      "correct": "The carrier of messages delivered the letter.",
+      "flippedLogic": "The receiver delivered the letter."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The carrier of messages delivered the letter.",
+        "flippedLogic": "The receiver delivered the letter."
+      },
+      {
+        "correct": "A young carrier of messages ran to the castle.",
+        "flippedLogic": "A young writer ran to the castle."
+      },
+      {
+        "correct": "The king sent a carrier of messages to the border.",
+        "flippedLogic": "The king sent a writer to the border."
+      }
+    ],
+    "decoys": [
+      "receiver",
+      "writer"
+    ],
+    "hebrew": "שליח"
   },
   {
-    "lemma": "metabolism",
-    "level": 8,
-    "chillSentence": "Eating healthy food and exercising can boost your daily metabolism.",
-    "sharpSentence": "Cellular respiration and chemical digestion comprise the complex metabolic processes known as metabolism.",
-    "l2Rephrase": "body energy processing rate",
-    "synonymDistractors": [
-      "muscle mass",
-      "oxygen intake"
+    "word": "metabolism",
+    "difficulty": 8,
+    "sentences": [
+      "Exercise speeds up your metabolism.",
+      "Her metabolism is slow.",
+      "Age affects metabolism."
     ],
-    "l1Hebrew": "חילוף חומרים"
+    "plainMeaning": "the chemical processes that turn food into energy in the body",
+    "everyday": "body processes that turn food into energy",
+    "everydays": [
+      "body energy process",
+      "body energy process",
+      "body energy process"
+    ],
+    "trueMeaningPair": {
+      "correct": "Exercise speeds up your body energy process.",
+      "flippedLogic": "Exercise speeds up your appetite."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Exercise speeds up your body energy process.",
+        "flippedLogic": "Exercise speeds up your appetite."
+      },
+      {
+        "correct": "Her body energy process is slow.",
+        "flippedLogic": "Her posture is slow."
+      },
+      {
+        "correct": "Age affects body energy process.",
+        "flippedLogic": "Age affects posture."
+      }
+    ],
+    "decoys": [
+      "appetite",
+      "posture"
+    ],
+    "hebrew": "חילוף חומרים"
   },
   {
-    "lemma": "metaphor",
-    "level": 8,
-    "chillSentence": "Calling the classroom a zoo was a funny metaphor.",
-    "sharpSentence": "Poets use an extended metaphor to draw deep parallels throughout the entire literary work.",
-    "l2Rephrase": "figurative comparison",
-    "synonymDistractors": [
-      "literal definition",
-      "exact measurement"
+    "word": "metaphor",
+    "difficulty": 8,
+    "sentences": [
+      "The poet used a clever metaphor.",
+      "\"Life is a journey\" is a common metaphor.",
+      "The metaphor made the idea vivid."
     ],
-    "l1Hebrew": "מטאפורה"
+    "plainMeaning": "a way of describing something by saying it is something else",
+    "everyday": "figure of speech comparing things",
+    "everydays": [
+      "figure of speech",
+      "figure of speech",
+      "figure of speech"
+    ],
+    "trueMeaningPair": {
+      "correct": "The poet used a clever figure of speech.",
+      "flippedLogic": "The poet used a clever fact."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The poet used a clever figure of speech.",
+        "flippedLogic": "The poet used a clever fact."
+      },
+      {
+        "correct": "\"Life is a journey\" is a common figure of speech.",
+        "flippedLogic": "\"Life is a journey\" is a common definition."
+      },
+      {
+        "correct": "The figure of speech made the idea vivid.",
+        "flippedLogic": "The definition made the idea vivid."
+      }
+    ],
+    "decoys": [
+      "fact",
+      "definition"
+    ],
+    "hebrew": "מטפורה"
   },
   {
-    "lemma": "methodology",
-    "level": 8,
-    "chillSentence": "Our teacher explained the new methodology for solving complex equations.",
-    "sharpSentence": "The academic paper details the research methodology used to gather quantitative experimental data.",
-    "l2Rephrase": "system of methods",
-    "synonymDistractors": [
-      "random guessing",
-      "simple conclusion"
+    "word": "methodology",
+    "difficulty": 8,
+    "sentences": [
+      "The paper explains its methodology.",
+      "Critics questioned the methodology of the study.",
+      "Each team chose its own methodology."
     ],
-    "l1Hebrew": "מתודולוגיה"
+    "plainMeaning": "the system of methods used in a study or activity",
+    "everyday": "system of methods",
+    "everydays": [
+      "system of methods",
+      "system of methods",
+      "system of methods"
+    ],
+    "trueMeaningPair": {
+      "correct": "The paper explains its system of methods.",
+      "flippedLogic": "The paper explains its conclusion."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The paper explains its system of methods.",
+        "flippedLogic": "The paper explains its conclusion."
+      },
+      {
+        "correct": "Critics questioned the system of methods of the study.",
+        "flippedLogic": "Critics questioned the result of the study."
+      },
+      {
+        "correct": "Each team chose its own system of methods.",
+        "flippedLogic": "Each team chose its own conclusion."
+      }
+    ],
+    "decoys": [
+      "conclusion",
+      "result"
+    ],
+    "hebrew": "מתודולוגיה"
   },
   {
     "lemma": "micro",
@@ -1700,16 +1835,43 @@
     "hebrew": "לנדוד / להגר"
   },
   {
-    "lemma": "migration",
-    "level": 8,
-    "chillSentence": "The annual migration of butterflies brings many tourists to town.",
-    "sharpSentence": "Cellular migration plays a critical role in embryonic development and tissue repair.",
-    "l2Rephrase": "moving from one region to another",
-    "synonymDistractors": [
-      "sudden population crash",
-      "random genetic mutation"
+    "word": "migration",
+    "difficulty": 8,
+    "sentences": [
+      "Bird migration begins in autumn.",
+      "The migration of workers changed the city.",
+      "Mass migration followed the war."
     ],
-    "l1Hebrew": "הגירה"
+    "plainMeaning": "the movement of people or animals from one place to another",
+    "everyday": "movement from one place to another",
+    "everydays": [
+      "seasonal movement",
+      "movement",
+      "movement of people"
+    ],
+    "trueMeaningPair": {
+      "correct": "Bird seasonal movement begins in autumn.",
+      "flippedLogic": "Bird settlement begins in autumn."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Bird seasonal movement begins in autumn.",
+        "flippedLogic": "Bird settlement begins in autumn."
+      },
+      {
+        "correct": "The movement of workers changed the city.",
+        "flippedLogic": "The settlement of workers changed the city."
+      },
+      {
+        "correct": "Mass movement of people followed the war.",
+        "flippedLogic": "Mass rest followed the war."
+      }
+    ],
+    "decoys": [
+      "settlement",
+      "rest"
+    ],
+    "hebrew": "הגירה"
   },
   {
     "lemma": "millimeter",
@@ -1882,28 +2044,82 @@
     "hebrew": "טיל"
   },
   {
-    "lemma": "mobility",
-    "level": 8,
-    "chillSentence": "Regular stretching improves your overall flexibility and daily mobility.",
-    "sharpSentence": "Public transportation networks enhance urban mobility for residents across the metropolitan area.",
-    "l2Rephrase": "ability to move freely",
-    "synonymDistractors": [
-      "financial stability",
-      "mental alertness"
+    "word": "mobility",
+    "difficulty": 8,
+    "sentences": [
+      "Age reduces mobility.",
+      "The patient has limited mobility.",
+      "Cities must improve urban mobility."
     ],
-    "l1Hebrew": "ניידות"
+    "plainMeaning": "the ability to move or travel easily",
+    "everyday": "ability to move",
+    "everydays": [
+      "ability to move",
+      "ability to move",
+      "ease of travel"
+    ],
+    "trueMeaningPair": {
+      "correct": "Age reduces ability to move.",
+      "flippedLogic": "Age reduces stillness."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Age reduces ability to move.",
+        "flippedLogic": "Age reduces stillness."
+      },
+      {
+        "correct": "The patient has limited ability to move.",
+        "flippedLogic": "The patient has limited weakness."
+      },
+      {
+        "correct": "Cities must improve urban ease of travel.",
+        "flippedLogic": "Cities must improve urban stillness."
+      }
+    ],
+    "decoys": [
+      "stillness",
+      "weakness"
+    ],
+    "hebrew": "ניידות"
   },
   {
-    "lemma": "modification",
-    "level": 8,
-    "chillSentence": "The recipe needs a small modification to taste much better.",
-    "sharpSentence": "Genetic modification of crops can increase resistance to severe droughts and pests.",
-    "l2Rephrase": "a small change or alteration",
-    "synonymDistractors": [
-      "complete destruction",
-      "original creation"
+    "word": "modification",
+    "difficulty": 8,
+    "sentences": [
+      "The design needed one modification.",
+      "This modification makes the engine quieter.",
+      "Each modification was tested carefully."
     ],
-    "l1Hebrew": "שינוי"
+    "plainMeaning": "a small change made to improve something",
+    "everyday": "small change",
+    "everydays": [
+      "small change",
+      "small change",
+      "small change"
+    ],
+    "trueMeaningPair": {
+      "correct": "The design needed one small change.",
+      "flippedLogic": "The design needed one repetition."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The design needed one small change.",
+        "flippedLogic": "The design needed one repetition."
+      },
+      {
+        "correct": "This small change makes the engine quieter.",
+        "flippedLogic": "This repetition makes the engine quieter."
+      },
+      {
+        "correct": "Each small change was tested carefully.",
+        "flippedLogic": "Each repetition was tested carefully."
+      }
+    ],
+    "decoys": [
+      "original",
+      "repetition"
+    ],
+    "hebrew": "שינוי"
   },
   {
     "lemma": "mole",
@@ -1970,17 +2186,43 @@
     "hebrew": "מולקולה"
   },
   {
-    "lemma": "momentum",
-    "level": 8,
-    "chill": null,
-    "chillSentence": "Our basketball team gained momentum during the final quarter of the game.",
-    "sharpSentence": "The rolling cart accumulated significant momentum as it traveled down the inclined plane.",
-    "l2Rephrase": "strength or force gained by motion",
-    "synonymDistractors": [
-      "potential energy",
-      "friction force"
+    "word": "momentum",
+    "difficulty": 8,
+    "sentences": [
+      "The team gained momentum after the win.",
+      "The ball lost its momentum.",
+      "The campaign has strong momentum."
     ],
-    "l1Hebrew": "מוֹמֶנְטוּם / תנופה"
+    "plainMeaning": "the force that keeps something moving or growing",
+    "everyday": "force of movement or progress",
+    "everydays": [
+      "forward force",
+      "forward force",
+      "forward force"
+    ],
+    "trueMeaningPair": {
+      "correct": "The team gained forward force after the win.",
+      "flippedLogic": "The team gained delay after the win."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The team gained forward force after the win.",
+        "flippedLogic": "The team gained delay after the win."
+      },
+      {
+        "correct": "The ball lost its forward force.",
+        "flippedLogic": "The ball lost its stillness."
+      },
+      {
+        "correct": "The campaign has strong forward force.",
+        "flippedLogic": "The campaign has strong delay."
+      }
+    ],
+    "decoys": [
+      "delay",
+      "stillness"
+    ],
+    "hebrew": "תנופה"
   },
   {
     "lemma": "monetary",
@@ -2035,30 +2277,82 @@
     "hebrew": "קוף"
   },
   {
-    "lemma": "monopoly",
-    "level": 8,
-    "chill": null,
-    "chillSentence": "She bought all the railroads on the board during our monopoly game.",
-    "sharpSentence": "Anti-trust laws are designed to prevent any single corporation from establishing a harmful market monopoly.",
-    "l2Rephrase": "exclusive control of a trade or market",
-    "synonymDistractors": [
-      "corporate merger",
-      "market competition"
+    "word": "monopoly",
+    "difficulty": 8,
+    "sentences": [
+      "The firm holds a monopoly on the market.",
+      "The law ended the monopoly.",
+      "A monopoly lets one company set high prices."
     ],
-    "l1Hebrew": "מונופול"
+    "plainMeaning": "complete control of a product or service by one company",
+    "everyday": "sole control of a market",
+    "everydays": [
+      "sole control",
+      "sole control",
+      "sole control"
+    ],
+    "trueMeaningPair": {
+      "correct": "The firm holds a sole control on the market.",
+      "flippedLogic": "The firm holds a competition on the market."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The firm holds a sole control on the market.",
+        "flippedLogic": "The firm holds a competition on the market."
+      },
+      {
+        "correct": "The law ended the sole control.",
+        "flippedLogic": "The law ended the competition."
+      },
+      {
+        "correct": "A sole control lets one company set high prices.",
+        "flippedLogic": "A competition lets one company set high prices."
+      }
+    ],
+    "decoys": [
+      "competition",
+      "partnership"
+    ],
+    "hebrew": "מונופול"
   },
   {
-    "lemma": "morality",
-    "level": 8,
-    "chill": null,
-    "chillSentence": "The story makes us question the morality of stealing for survival.",
-    "sharpSentence": "Philosophers often debate whether human morality stems from evolutionary biology or cultural conditioning.",
-    "l2Rephrase": "principles concerning right and wrong",
-    "synonymDistractors": [
-      "legal system",
-      "social status"
+    "word": "morality",
+    "difficulty": 8,
+    "sentences": [
+      "The film raises questions about morality.",
+      "Public morality changes over time.",
+      "She teaches morality to children."
     ],
-    "l1Hebrew": "מוסר"
+    "plainMeaning": "principles about what is right and wrong",
+    "everyday": "sense of right and wrong",
+    "everydays": [
+      "sense of right and wrong",
+      "sense of right and wrong",
+      "sense of right and wrong"
+    ],
+    "trueMeaningPair": {
+      "correct": "The film raises questions about sense of right and wrong.",
+      "flippedLogic": "The film raises questions about crime."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The film raises questions about sense of right and wrong.",
+        "flippedLogic": "The film raises questions about crime."
+      },
+      {
+        "correct": "Public sense of right and wrong changes over time.",
+        "flippedLogic": "Public fashion changes over time."
+      },
+      {
+        "correct": "She teaches sense of right and wrong to children.",
+        "flippedLogic": "She teaches fashion to children."
+      }
+    ],
+    "decoys": [
+      "crime",
+      "fashion"
+    ],
+    "hebrew": "מוסריות"
   },
   {
     "lemma": "morphological",
@@ -2087,17 +2381,43 @@
     "l1Hebrew": "מורפולוגיה / תצורת המילים"
   },
   {
-    "lemma": "mortality",
-    "level": 8,
-    "qecStatus": "ready",
-    "chillSentence": "Advancements in modern medicine have greatly reduced infant mortality rates globally.",
-    "sharpSentence": "Demographic studies analyze mortality trends to predict future healthcare demands and economic shifts.",
-    "l2Rephrase": "The rate of death in populations",
-    "synonymDistractors": [
-      "Immortal status",
-      "Moral decay"
+    "word": "mortality",
+    "difficulty": 8,
+    "sentences": [
+      "Child mortality has fallen.",
+      "The old man thought about his mortality.",
+      "Hospitals track mortality each year."
     ],
-    "l1Hebrew": "תמותה"
+    "plainMeaning": "the fact that all living things must die, or the death rate",
+    "everyday": "condition of being certain to die",
+    "everydays": [
+      "death rate",
+      "certainty of death",
+      "death rate"
+    ],
+    "trueMeaningPair": {
+      "correct": "Child death rate has fallen.",
+      "flippedLogic": "Child health has fallen."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Child death rate has fallen.",
+        "flippedLogic": "Child health has fallen."
+      },
+      {
+        "correct": "The old man thought about his certainty of death.",
+        "flippedLogic": "The old man thought about his birth."
+      },
+      {
+        "correct": "Hospitals track death rate each year.",
+        "flippedLogic": "Hospitals track birth each year."
+      }
+    ],
+    "decoys": [
+      "health",
+      "birth"
+    ],
+    "hebrew": "תמותה"
   },
   {
     "word": "motif",

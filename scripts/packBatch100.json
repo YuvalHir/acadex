@@ -1,0 +1,410 @@
+[
+ {
+  "word": "matrix",
+  "sentences": [
+   "The student multiplied the matrix.",
+   "Each row of the matrix has three numbers.",
+   "The program stores data in a matrix."
+  ],
+  "plainMeaning": "a grid of numbers in rows and columns used in math",
+  "everyday": "grid of numbers or a surrounding structure",
+  "everydays": [
+   "grid of numbers",
+   "grid of numbers",
+   "grid of numbers"
+  ],
+  "hebrew": "מטריצה",
+  "decoys": [
+   "circle",
+   "list"
+  ],
+  "pairs": [
+   [
+    "The student multiplied the grid of numbers.",
+    "The student multiplied the circle."
+   ],
+   [
+    "Each row of the grid of numbers has three numbers.",
+    "Each row of the list has three numbers."
+   ],
+   [
+    "The program stores data in a grid of numbers.",
+    "The program stores data in a circle."
+   ]
+  ]
+ },
+ {
+  "word": "messenger",
+  "sentences": [
+   "The messenger delivered the letter.",
+   "A young messenger ran to the castle.",
+   "The king sent a messenger to the border."
+  ],
+  "plainMeaning": "a person who carries messages or packages",
+  "everyday": "person who carries a message",
+  "everydays": [
+   "carrier of messages",
+   "carrier of messages",
+   "carrier of messages"
+  ],
+  "hebrew": "שליח",
+  "decoys": [
+   "receiver",
+   "writer"
+  ],
+  "pairs": [
+   [
+    "The carrier of messages delivered the letter.",
+    "The receiver delivered the letter."
+   ],
+   [
+    "A young carrier of messages ran to the castle.",
+    "A young writer ran to the castle."
+   ],
+   [
+    "The king sent a carrier of messages to the border.",
+    "The king sent a writer to the border."
+   ]
+  ]
+ },
+ {
+  "word": "metabolism",
+  "sentences": [
+   "Exercise speeds up your metabolism.",
+   "Her metabolism is slow.",
+   "Age affects metabolism."
+  ],
+  "plainMeaning": "the chemical processes that turn food into energy in the body",
+  "everyday": "body processes that turn food into energy",
+  "everydays": [
+   "body energy process",
+   "body energy process",
+   "body energy process"
+  ],
+  "hebrew": "חילוף חומרים",
+  "decoys": [
+   "appetite",
+   "posture"
+  ],
+  "pairs": [
+   [
+    "Exercise speeds up your body energy process.",
+    "Exercise speeds up your appetite."
+   ],
+   [
+    "Her body energy process is slow.",
+    "Her posture is slow."
+   ],
+   [
+    "Age affects body energy process.",
+    "Age affects posture."
+   ]
+  ]
+ },
+ {
+  "word": "metaphor",
+  "sentences": [
+   "The poet used a clever metaphor.",
+   "\"Life is a journey\" is a common metaphor.",
+   "The metaphor made the idea vivid."
+  ],
+  "plainMeaning": "a way of describing something by saying it is something else",
+  "everyday": "figure of speech comparing things",
+  "everydays": [
+   "figure of speech",
+   "figure of speech",
+   "figure of speech"
+  ],
+  "hebrew": "מטפורה",
+  "decoys": [
+   "fact",
+   "definition"
+  ],
+  "pairs": [
+   [
+    "The poet used a clever figure of speech.",
+    "The poet used a clever fact."
+   ],
+   [
+    "\"Life is a journey\" is a common figure of speech.",
+    "\"Life is a journey\" is a common definition."
+   ],
+   [
+    "The figure of speech made the idea vivid.",
+    "The definition made the idea vivid."
+   ]
+  ]
+ },
+ {
+  "word": "methodology",
+  "sentences": [
+   "The paper explains its methodology.",
+   "Critics questioned the methodology of the study.",
+   "Each team chose its own methodology."
+  ],
+  "plainMeaning": "the system of methods used in a study or activity",
+  "everyday": "system of methods",
+  "everydays": [
+   "system of methods",
+   "system of methods",
+   "system of methods"
+  ],
+  "hebrew": "מתודולוגיה",
+  "decoys": [
+   "conclusion",
+   "result"
+  ],
+  "pairs": [
+   [
+    "The paper explains its system of methods.",
+    "The paper explains its conclusion."
+   ],
+   [
+    "Critics questioned the system of methods of the study.",
+    "Critics questioned the result of the study."
+   ],
+   [
+    "Each team chose its own system of methods.",
+    "Each team chose its own conclusion."
+   ]
+  ]
+ },
+ {
+  "word": "migration",
+  "sentences": [
+   "Bird migration begins in autumn.",
+   "The migration of workers changed the city.",
+   "Mass migration followed the war."
+  ],
+  "plainMeaning": "the movement of people or animals from one place to another",
+  "everyday": "movement from one place to another",
+  "everydays": [
+   "seasonal movement",
+   "movement",
+   "movement of people"
+  ],
+  "hebrew": "הגירה",
+  "decoys": [
+   "settlement",
+   "rest"
+  ],
+  "pairs": [
+   [
+    "Bird seasonal movement begins in autumn.",
+    "Bird settlement begins in autumn."
+   ],
+   [
+    "The movement of workers changed the city.",
+    "The settlement of workers changed the city."
+   ],
+   [
+    "Mass movement of people followed the war.",
+    "Mass rest followed the war."
+   ]
+  ]
+ },
+ {
+  "word": "mobility",
+  "sentences": [
+   "Age reduces mobility.",
+   "The patient has limited mobility.",
+   "Cities must improve urban mobility."
+  ],
+  "plainMeaning": "the ability to move or travel easily",
+  "everyday": "ability to move",
+  "everydays": [
+   "ability to move",
+   "ability to move",
+   "ease of travel"
+  ],
+  "hebrew": "ניידות",
+  "decoys": [
+   "stillness",
+   "weakness"
+  ],
+  "pairs": [
+   [
+    "Age reduces ability to move.",
+    "Age reduces stillness."
+   ],
+   [
+    "The patient has limited ability to move.",
+    "The patient has limited weakness."
+   ],
+   [
+    "Cities must improve urban ease of travel.",
+    "Cities must improve urban stillness."
+   ]
+  ]
+ },
+ {
+  "word": "modification",
+  "sentences": [
+   "The design needed one modification.",
+   "This modification makes the engine quieter.",
+   "Each modification was tested carefully."
+  ],
+  "plainMeaning": "a small change made to improve something",
+  "everyday": "small change",
+  "everydays": [
+   "small change",
+   "small change",
+   "small change"
+  ],
+  "hebrew": "שינוי",
+  "decoys": [
+   "original",
+   "repetition"
+  ],
+  "pairs": [
+   [
+    "The design needed one small change.",
+    "The design needed one repetition."
+   ],
+   [
+    "This small change makes the engine quieter.",
+    "This repetition makes the engine quieter."
+   ],
+   [
+    "Each small change was tested carefully.",
+    "Each repetition was tested carefully."
+   ]
+  ]
+ },
+ {
+  "word": "momentum",
+  "sentences": [
+   "The team gained momentum after the win.",
+   "The ball lost its momentum.",
+   "The campaign has strong momentum."
+  ],
+  "plainMeaning": "the force that keeps something moving or growing",
+  "everyday": "force of movement or progress",
+  "everydays": [
+   "forward force",
+   "forward force",
+   "forward force"
+  ],
+  "hebrew": "תנופה",
+  "decoys": [
+   "delay",
+   "stillness"
+  ],
+  "pairs": [
+   [
+    "The team gained forward force after the win.",
+    "The team gained delay after the win."
+   ],
+   [
+    "The ball lost its forward force.",
+    "The ball lost its stillness."
+   ],
+   [
+    "The campaign has strong forward force.",
+    "The campaign has strong delay."
+   ]
+  ]
+ },
+ {
+  "word": "monopoly",
+  "sentences": [
+   "The firm holds a monopoly on the market.",
+   "The law ended the monopoly.",
+   "A monopoly lets one company set high prices."
+  ],
+  "plainMeaning": "complete control of a product or service by one company",
+  "everyday": "sole control of a market",
+  "everydays": [
+   "sole control",
+   "sole control",
+   "sole control"
+  ],
+  "hebrew": "מונופול",
+  "decoys": [
+   "competition",
+   "partnership"
+  ],
+  "pairs": [
+   [
+    "The firm holds a sole control on the market.",
+    "The firm holds a competition on the market."
+   ],
+   [
+    "The law ended the sole control.",
+    "The law ended the competition."
+   ],
+   [
+    "A sole control lets one company set high prices.",
+    "A competition lets one company set high prices."
+   ]
+  ]
+ },
+ {
+  "word": "morality",
+  "sentences": [
+   "The film raises questions about morality.",
+   "Public morality changes over time.",
+   "She teaches morality to children."
+  ],
+  "plainMeaning": "principles about what is right and wrong",
+  "everyday": "sense of right and wrong",
+  "everydays": [
+   "sense of right and wrong",
+   "sense of right and wrong",
+   "sense of right and wrong"
+  ],
+  "hebrew": "מוסריות",
+  "decoys": [
+   "crime",
+   "fashion"
+  ],
+  "pairs": [
+   [
+    "The film raises questions about sense of right and wrong.",
+    "The film raises questions about crime."
+   ],
+   [
+    "Public sense of right and wrong changes over time.",
+    "Public fashion changes over time."
+   ],
+   [
+    "She teaches sense of right and wrong to children.",
+    "She teaches fashion to children."
+   ]
+  ]
+ },
+ {
+  "word": "mortality",
+  "sentences": [
+   "Child mortality has fallen.",
+   "The old man thought about his mortality.",
+   "Hospitals track mortality each year."
+  ],
+  "plainMeaning": "the fact that all living things must die, or the death rate",
+  "everyday": "condition of being certain to die",
+  "everydays": [
+   "death rate",
+   "certainty of death",
+   "death rate"
+  ],
+  "hebrew": "תמותה",
+  "decoys": [
+   "health",
+   "birth"
+  ],
+  "pairs": [
+   [
+    "Child death rate has fallen.",
+    "Child health has fallen."
+   ],
+   [
+    "The old man thought about his certainty of death.",
+    "The old man thought about his birth."
+   ],
+   [
+    "Hospitals track death rate each year.",
+    "Hospitals track birth each year."
+   ]
+  ]
+ }
+]
