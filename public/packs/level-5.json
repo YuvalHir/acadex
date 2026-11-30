@@ -954,16 +954,43 @@
     "l1Hebrew": "אלגברה"
   },
   {
-    "lemma": "algorithm",
-    "level": 5,
-    "chillSentence": "The new algorithm helps find the best songs very fast.",
-    "sharpSentence": "A machine learning algorithm processes massive datasets to identify hidden behavioral patterns accurately.",
-    "l2Rephrase": "Step-by-step instructions for solving problems",
-    "synonymDistractors": [
-      "a computer screen",
-      "digital storage space"
+    "word": "algorithm",
+    "difficulty": 5,
+    "sentences": [
+      "The computer follows the algorithm.",
+      "She wrote the algorithm for sorting numbers.",
+      "The algorithm finds the shortest road."
     ],
-    "l1Hebrew": "אלגוריתם"
+    "plainMeaning": "a set of steps that a computer follows to solve a problem",
+    "everyday": "step-by-step method for solving a problem",
+    "everydays": [
+      "step-by-step method for solving a problem",
+      "step-by-step method for solving a problem",
+      "step-by-step method for solving a problem"
+    ],
+    "trueMeaningPair": {
+      "correct": "The computer follows the step-by-step method for solving a problem.",
+      "flippedLogic": "The computer follows the alphabet."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The computer follows the step-by-step method for solving a problem.",
+        "flippedLogic": "The computer follows the alphabet."
+      },
+      {
+        "correct": "She wrote the step-by-step method for solving a problem for sorting numbers.",
+        "flippedLogic": "She wrote the calendar for sorting numbers."
+      },
+      {
+        "correct": "The step-by-step method for solving a problem finds the shortest road.",
+        "flippedLogic": "The alphabet finds the shortest road."
+      }
+    ],
+    "decoys": [
+      "alphabet",
+      "calendar"
+    ],
+    "hebrew": "אלגוריתם"
   },
   {
     "word": "alien",
@@ -3065,16 +3092,43 @@
     "hebrew": "מועמד"
   },
   {
-    "lemma": "capillary",
-    "level": 5,
-    "chillSentence": "A tiny capillary carries blood deep inside your finger.",
-    "sharpSentence": "Oxygen diffuses across the thin walls of each microscopic capillary into surrounding tissues.",
-    "l2Rephrase": "extremely small blood vessel",
-    "synonymDistractors": [
-      "main artery",
-      "heart valve"
+    "word": "capillary",
+    "difficulty": 5,
+    "sentences": [
+      "Blood flows through each capillary.",
+      "A capillary is thinner than a hair.",
+      "The capillary burst under his skin."
     ],
-    "l1Hebrew": "נימים"
+    "plainMeaning": "a very small tube in the body that carries blood",
+    "everyday": "tiny blood tube",
+    "everydays": [
+      "tiny blood tube",
+      "tiny blood tube",
+      "tiny blood tube"
+    ],
+    "trueMeaningPair": {
+      "correct": "Blood flows through each tiny blood tube.",
+      "flippedLogic": "Blood flows through each bone."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Blood flows through each tiny blood tube.",
+        "flippedLogic": "Blood flows through each bone."
+      },
+      {
+        "correct": "A tiny blood tube is thinner than a hair.",
+        "flippedLogic": "A muscle is thinner than a hair."
+      },
+      {
+        "correct": "The tiny blood tube burst under his skin.",
+        "flippedLogic": "The bone burst under his skin."
+      }
+    ],
+    "decoys": [
+      "bone",
+      "muscle"
+    ],
+    "hebrew": "נימית"
   },
   {
     "lemma": "capitalism",
@@ -3881,16 +3935,43 @@
     "hebrew": "מהדק"
   },
   {
-    "lemma": "clone",
-    "level": 5,
-    "chillSentence": "Scientists successfully grew a genetic clone of the laboratory mouse.",
-    "sharpSentence": "Bacterial reproduction typically generates an exact genetic clone through binary fission.",
-    "l2Rephrase": "an identical genetic copy",
-    "synonymDistractors": [
-      "random mutation",
-      "hybrid species"
+    "word": "clone",
+    "difficulty": 5,
+    "sentences": [
+      "The scientists made the clone in a lab.",
+      "The clone has the same genes as the original.",
+      "Dolly was the first clone."
     ],
-    "l1Hebrew": "שכפול גנטי / קלון"
+    "plainMeaning": "a living thing made in a lab that is an exact copy of another",
+    "everyday": "perfect copy of a living thing",
+    "everydays": [
+      "perfect copy of a living thing",
+      "perfect copy of a living thing",
+      "perfect copy of a living thing"
+    ],
+    "trueMeaningPair": {
+      "correct": "The scientists made the perfect copy of a living thing in a lab.",
+      "flippedLogic": "The scientists made the parent in a lab."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The scientists made the perfect copy of a living thing in a lab.",
+        "flippedLogic": "The scientists made the parent in a lab."
+      },
+      {
+        "correct": "The perfect copy of a living thing has the same genes as the original.",
+        "flippedLogic": "The neighbor has the same genes as the original."
+      },
+      {
+        "correct": "Dolly was the first perfect copy of a living thing.",
+        "flippedLogic": "Dolly was the first neighbor."
+      }
+    ],
+    "decoys": [
+      "parent",
+      "neighbor"
+    ],
+    "hebrew": "שיבוט"
   },
   {
     "lemma": "closure",

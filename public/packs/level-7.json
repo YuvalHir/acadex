@@ -3660,16 +3660,43 @@
     "hebrew": "להתערב"
   },
   {
-    "lemma": "interviewer",
-    "level": 7,
-    "chillSentence": "The interviewer asked me some difficult questions about my past.",
-    "sharpSentence": "The lead researcher acted as the primary interviewer for the psychological study.",
-    "l2Rephrase": "Person asking questions.",
-    "synonymDistractors": [
-      "Candidate",
-      "Speaker"
+    "word": "interviewer",
+    "difficulty": 7,
+    "sentences": [
+      "The interviewer asked about his experience.",
+      "She smiled at the interviewer.",
+      "The interviewer wrote notes."
     ],
-    "l1Hebrew": "מראיין"
+    "plainMeaning": "a person who asks someone questions, for example for a job",
+    "everyday": "person who asks questions",
+    "everydays": [
+      "person who asks questions",
+      "person who asks questions",
+      "person who asks questions"
+    ],
+    "trueMeaningPair": {
+      "correct": "The person who asks questions asked about his experience.",
+      "flippedLogic": "The patient asked about his experience."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The person who asks questions asked about his experience.",
+        "flippedLogic": "The patient asked about his experience."
+      },
+      {
+        "correct": "She smiled at the person who asks questions.",
+        "flippedLogic": "She smiled at the customer."
+      },
+      {
+        "correct": "The person who asks questions wrote notes.",
+        "flippedLogic": "The customer wrote notes."
+      }
+    ],
+    "decoys": [
+      "patient",
+      "customer"
+    ],
+    "hebrew": "מראיין"
   },
   {
     "word": "invade",

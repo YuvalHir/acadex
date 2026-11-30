@@ -6685,16 +6685,43 @@
     "l1Hebrew": "אל"
   },
   {
-    "lemma": "portion",
-    "level": 4,
-    "chillSentence": "She saved a large portion of pizza for later.",
-    "sharpSentence": "Researchers analyzed a specific portion of the genetic code for mutations.",
-    "l2Rephrase": "Part of a whole.",
-    "synonymDistractors": [
-      "entire amount",
-      "empty space"
+    "word": "portion",
+    "difficulty": 4,
+    "sentences": [
+      "He ate a small portion.",
+      "The portion was too big.",
+      "She shared her portion with me."
     ],
-    "l1Hebrew": "מנה / חלק"
+    "plainMeaning": "an amount of food that is served to one person",
+    "everyday": "amount of food served to one person",
+    "everydays": [
+      "amount of food served to one person",
+      "amount of food served to one person",
+      "amount of food served to one person"
+    ],
+    "trueMeaningPair": {
+      "correct": "He ate a small amount of food served to one person.",
+      "flippedLogic": "He ate a small plate."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He ate a small amount of food served to one person.",
+        "flippedLogic": "He ate a small plate."
+      },
+      {
+        "correct": "The amount of food served to one person was too big.",
+        "flippedLogic": "The fork was too big."
+      },
+      {
+        "correct": "She shared her amount of food served to one person with me.",
+        "flippedLogic": "She shared her plate with me."
+      }
+    ],
+    "decoys": [
+      "plate",
+      "fork"
+    ],
+    "hebrew": "מנה"
   },
   {
     "lemma": "substance",
@@ -12286,16 +12313,43 @@
     "hebrew": "עשיר"
   },
   {
-    "lemma": "architecture",
-    "level": 4,
-    "chillSentence": "We admired the old architecture during our trip to Rome.",
-    "sharpSentence": "Modern cloud architecture relies on distributed microservices to ensure high system scalability.",
-    "l2Rephrase": "the design of buildings",
-    "synonymDistractors": [
-      "interior decorating",
-      "urban gardening"
+    "word": "architecture",
+    "difficulty": 4,
+    "sentences": [
+      "She studies architecture at university.",
+      "He loves old architecture.",
+      "The city is known for its architecture."
     ],
-    "l1Hebrew": "ארכיטקטורה"
+    "plainMeaning": "the art and study of designing buildings",
+    "everyday": "art of designing buildings",
+    "everydays": [
+      "art of designing buildings",
+      "art of designing buildings",
+      "art of designing buildings"
+    ],
+    "trueMeaningPair": {
+      "correct": "She studies art of designing buildings at university.",
+      "flippedLogic": "She studies farming at university."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She studies art of designing buildings at university.",
+        "flippedLogic": "She studies farming at university."
+      },
+      {
+        "correct": "He loves old art of designing buildings.",
+        "flippedLogic": "He loves old cooking."
+      },
+      {
+        "correct": "The city is known for its art of designing buildings.",
+        "flippedLogic": "The city is known for its cooking."
+      }
+    ],
+    "decoys": [
+      "farming",
+      "cooking"
+    ],
+    "hebrew": "ארכיטקטורה"
   },
   {
     "word": "acceptable",
@@ -12485,16 +12539,43 @@
     "l1Hebrew": "לדכא"
   },
   {
-    "lemma": "illustration",
-    "level": 4,
-    "chillSentence": "The children's book had a cute color illustration on every page.",
-    "sharpSentence": "Figure two provides a clear illustration of the cellular division process.",
-    "l2Rephrase": "a drawing explaining something",
-    "synonymDistractors": [
-      "written definition",
-      "spoken summary"
+    "word": "illustration",
+    "difficulty": 4,
+    "sentences": [
+      "Look at the illustration on page five.",
+      "The artist drew the illustration.",
+      "The book has a colorful illustration."
     ],
-    "l1Hebrew": "איור"
+    "plainMeaning": "a picture in a book or magazine that explains or decorates the text",
+    "everyday": "picture in a book",
+    "everydays": [
+      "picture in a book",
+      "picture in a book",
+      "picture in a book"
+    ],
+    "trueMeaningPair": {
+      "correct": "Look at the picture in a book on page five.",
+      "flippedLogic": "Look at the sentence on page five."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Look at the picture in a book on page five.",
+        "flippedLogic": "Look at the sentence on page five."
+      },
+      {
+        "correct": "The artist drew the picture in a book.",
+        "flippedLogic": "The artist drew the index."
+      },
+      {
+        "correct": "The book has a colorful picture in a book.",
+        "flippedLogic": "The book has a colorful index."
+      }
+    ],
+    "decoys": [
+      "sentence",
+      "index"
+    ],
+    "hebrew": "איור"
   },
   {
     "word": "burst",
@@ -20787,16 +20868,43 @@
     "hebrew": "חיוור"
   },
   {
-    "lemma": "stain",
-    "level": 4,
-    "chillSentence": "He accidentally spilled coffee and left a dark stain on my shirt.",
-    "sharpSentence": "Microbiologists use a crystal violet chemical stain to differentiate bacterial cell wall structures.",
-    "l2Rephrase": "a discolored mark left on a surface",
-    "synonymDistractors": [
-      "clean polish",
-      "invisible scratch"
+    "word": "stain",
+    "difficulty": 4,
+    "sentences": [
+      "There is a stain on my shirt.",
+      "She could not remove the stain.",
+      "The coffee left a stain."
     ],
-    "l1Hebrew": "כתם"
+    "plainMeaning": "a dirty mark that is hard to remove",
+    "everyday": "dirty mark that is hard to remove",
+    "everydays": [
+      "dirty mark that is hard to remove",
+      "dirty mark that is hard to remove",
+      "dirty mark that is hard to remove"
+    ],
+    "trueMeaningPair": {
+      "correct": "There is a dirty mark that is hard to remove on my shirt.",
+      "flippedLogic": "There is a hole on my shirt."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There is a dirty mark that is hard to remove on my shirt.",
+        "flippedLogic": "There is a hole on my shirt."
+      },
+      {
+        "correct": "She could not remove the dirty mark that is hard to remove.",
+        "flippedLogic": "She could not remove the scratch."
+      },
+      {
+        "correct": "The coffee left a dirty mark that is hard to remove.",
+        "flippedLogic": "The coffee left a hole."
+      }
+    ],
+    "decoys": [
+      "hole",
+      "scratch"
+    ],
+    "hebrew": "כתם"
   },
   {
     "word": "athlete",

@@ -1,0 +1,308 @@
+[
+ {
+  "word": "clone",
+  "sentences": [
+   "The scientists made the clone in a lab.",
+   "The clone has the same genes as the original.",
+   "Dolly was the first clone."
+  ],
+  "plainMeaning": "a living thing made in a lab that is an exact copy of another",
+  "everyday": "perfect copy of a living thing",
+  "everydays": [
+   "perfect copy of a living thing",
+   "perfect copy of a living thing",
+   "perfect copy of a living thing"
+  ],
+  "hebrew": "שיבוט",
+  "decoys": [
+   "parent",
+   "neighbor"
+  ],
+  "pairs": [
+   [
+    "The scientists made the perfect copy of a living thing in a lab.",
+    "The scientists made the parent in a lab."
+   ],
+   [
+    "The perfect copy of a living thing has the same genes as the original.",
+    "The neighbor has the same genes as the original."
+   ],
+   [
+    "Dolly was the first perfect copy of a living thing.",
+    "Dolly was the first neighbor."
+   ]
+  ]
+ },
+ {
+  "word": "algorithm",
+  "sentences": [
+   "The computer follows the algorithm.",
+   "She wrote the algorithm for sorting numbers.",
+   "The algorithm finds the shortest road."
+  ],
+  "plainMeaning": "a set of steps that a computer follows to solve a problem",
+  "everyday": "step-by-step method for solving a problem",
+  "everydays": [
+   "step-by-step method for solving a problem",
+   "step-by-step method for solving a problem",
+   "step-by-step method for solving a problem"
+  ],
+  "hebrew": "אלגוריתם",
+  "decoys": [
+   "alphabet",
+   "calendar"
+  ],
+  "pairs": [
+   [
+    "The computer follows the step-by-step method for solving a problem.",
+    "The computer follows the alphabet."
+   ],
+   [
+    "She wrote the step-by-step method for solving a problem for sorting numbers.",
+    "She wrote the calendar for sorting numbers."
+   ],
+   [
+    "The step-by-step method for solving a problem finds the shortest road.",
+    "The alphabet finds the shortest road."
+   ]
+  ]
+ },
+ {
+  "word": "interviewer",
+  "sentences": [
+   "The interviewer asked about his experience.",
+   "She smiled at the interviewer.",
+   "The interviewer wrote notes."
+  ],
+  "plainMeaning": "a person who asks someone questions, for example for a job",
+  "everyday": "person who asks questions",
+  "everydays": [
+   "person who asks questions",
+   "person who asks questions",
+   "person who asks questions"
+  ],
+  "hebrew": "מראיין",
+  "decoys": [
+   "patient",
+   "customer"
+  ],
+  "pairs": [
+   [
+    "The person who asks questions asked about his experience.",
+    "The patient asked about his experience."
+   ],
+   [
+    "She smiled at the person who asks questions.",
+    "She smiled at the customer."
+   ],
+   [
+    "The person who asks questions wrote notes.",
+    "The customer wrote notes."
+   ]
+  ]
+ },
+ {
+  "word": "urine",
+  "sentences": [
+   "The doctor tested his urine.",
+   "She gave a sample of urine.",
+   "The nurse collected the urine."
+  ],
+  "plainMeaning": "the yellow liquid that the body gets rid of",
+  "everyday": "yellow liquid the body gets rid of",
+  "everydays": [
+   "yellow liquid the body gets rid of",
+   "yellow liquid the body gets rid of",
+   "yellow liquid the body gets rid of"
+  ],
+  "hebrew": "שתן",
+  "decoys": [
+   "milk",
+   "juice"
+  ],
+  "pairs": [
+   [
+    "The doctor tested his yellow liquid the body gets rid of.",
+    "The doctor tested his milk."
+   ],
+   [
+    "She gave a sample of yellow liquid the body gets rid of.",
+    "She gave a sample of juice."
+   ],
+   [
+    "The nurse collected the yellow liquid the body gets rid of.",
+    "The nurse collected the milk."
+   ]
+  ]
+ },
+ {
+  "word": "architecture",
+  "sentences": [
+   "She studies architecture at university.",
+   "He loves old architecture.",
+   "The city is known for its architecture."
+  ],
+  "plainMeaning": "the art and study of designing buildings",
+  "everyday": "art of designing buildings",
+  "everydays": [
+   "art of designing buildings",
+   "art of designing buildings",
+   "art of designing buildings"
+  ],
+  "hebrew": "ארכיטקטורה",
+  "decoys": [
+   "farming",
+   "cooking"
+  ],
+  "pairs": [
+   [
+    "She studies art of designing buildings at university.",
+    "She studies farming at university."
+   ],
+   [
+    "He loves old art of designing buildings.",
+    "He loves old cooking."
+   ],
+   [
+    "The city is known for its art of designing buildings.",
+    "The city is known for its cooking."
+   ]
+  ]
+ },
+ {
+  "word": "illustration",
+  "sentences": [
+   "Look at the illustration on page five.",
+   "The artist drew the illustration.",
+   "The book has a colorful illustration."
+  ],
+  "plainMeaning": "a picture in a book or magazine that explains or decorates the text",
+  "everyday": "picture in a book",
+  "everydays": [
+   "picture in a book",
+   "picture in a book",
+   "picture in a book"
+  ],
+  "hebrew": "איור",
+  "decoys": [
+   "sentence",
+   "index"
+  ],
+  "pairs": [
+   [
+    "Look at the picture in a book on page five.",
+    "Look at the sentence on page five."
+   ],
+   [
+    "The artist drew the picture in a book.",
+    "The artist drew the index."
+   ],
+   [
+    "The book has a colorful picture in a book.",
+    "The book has a colorful index."
+   ]
+  ]
+ },
+ {
+  "word": "portion",
+  "sentences": [
+   "He ate a small portion.",
+   "The portion was too big.",
+   "She shared her portion with me."
+  ],
+  "plainMeaning": "an amount of food that is served to one person",
+  "everyday": "amount of food served to one person",
+  "everydays": [
+   "amount of food served to one person",
+   "amount of food served to one person",
+   "amount of food served to one person"
+  ],
+  "hebrew": "מנה",
+  "decoys": [
+   "plate",
+   "fork"
+  ],
+  "pairs": [
+   [
+    "He ate a small amount of food served to one person.",
+    "He ate a small plate."
+   ],
+   [
+    "The amount of food served to one person was too big.",
+    "The fork was too big."
+   ],
+   [
+    "She shared her amount of food served to one person with me.",
+    "She shared her plate with me."
+   ]
+  ]
+ },
+ {
+  "word": "stain",
+  "sentences": [
+   "There is a stain on my shirt.",
+   "She could not remove the stain.",
+   "The coffee left a stain."
+  ],
+  "plainMeaning": "a dirty mark that is hard to remove",
+  "everyday": "dirty mark that is hard to remove",
+  "everydays": [
+   "dirty mark that is hard to remove",
+   "dirty mark that is hard to remove",
+   "dirty mark that is hard to remove"
+  ],
+  "hebrew": "כתם",
+  "decoys": [
+   "hole",
+   "scratch"
+  ],
+  "pairs": [
+   [
+    "There is a dirty mark that is hard to remove on my shirt.",
+    "There is a hole on my shirt."
+   ],
+   [
+    "She could not remove the dirty mark that is hard to remove.",
+    "She could not remove the scratch."
+   ],
+   [
+    "The coffee left a dirty mark that is hard to remove.",
+    "The coffee left a hole."
+   ]
+  ]
+ },
+ {
+  "word": "capillary",
+  "sentences": [
+   "Blood flows through each capillary.",
+   "A capillary is thinner than a hair.",
+   "The capillary burst under his skin."
+  ],
+  "plainMeaning": "a very small tube in the body that carries blood",
+  "everyday": "tiny blood tube",
+  "everydays": [
+   "tiny blood tube",
+   "tiny blood tube",
+   "tiny blood tube"
+  ],
+  "hebrew": "נימית",
+  "decoys": [
+   "bone",
+   "muscle"
+  ],
+  "pairs": [
+   [
+    "Blood flows through each tiny blood tube.",
+    "Blood flows through each bone."
+   ],
+   [
+    "A tiny blood tube is thinner than a hair.",
+    "A muscle is thinner than a hair."
+   ],
+   [
+    "The tiny blood tube burst under his skin.",
+    "The bone burst under his skin."
+   ]
+  ]
+ }
+]

@@ -2403,16 +2403,43 @@
     "hebrew": "כלפי מעלה"
   },
   {
-    "lemma": "urine",
-    "level": 10,
-    "chillSentence": "The doctor asked the patient to provide a fresh urine sample.",
-    "sharpSentence": "Renal filtration efficiency is routinely assessed by analyzing specific chemical markers in human urine.",
-    "l2Rephrase": "Liquid waste produced by the kidneys.",
-    "synonymDistractors": [
-      "Blood plasma",
-      "Digestive fluid"
+    "word": "urine",
+    "difficulty": 10,
+    "sentences": [
+      "The doctor tested his urine.",
+      "She gave a sample of urine.",
+      "The nurse collected the urine."
     ],
-    "l1Hebrew": "שתן"
+    "plainMeaning": "the yellow liquid that the body gets rid of",
+    "everyday": "yellow liquid the body gets rid of",
+    "everydays": [
+      "yellow liquid the body gets rid of",
+      "yellow liquid the body gets rid of",
+      "yellow liquid the body gets rid of"
+    ],
+    "trueMeaningPair": {
+      "correct": "The doctor tested his yellow liquid the body gets rid of.",
+      "flippedLogic": "The doctor tested his milk."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The doctor tested his yellow liquid the body gets rid of.",
+        "flippedLogic": "The doctor tested his milk."
+      },
+      {
+        "correct": "She gave a sample of yellow liquid the body gets rid of.",
+        "flippedLogic": "She gave a sample of juice."
+      },
+      {
+        "correct": "The nurse collected the yellow liquid the body gets rid of.",
+        "flippedLogic": "The nurse collected the milk."
+      }
+    ],
+    "decoys": [
+      "milk",
+      "juice"
+    ],
+    "hebrew": "שתן"
   },
   {
     "lemma": "usage",
