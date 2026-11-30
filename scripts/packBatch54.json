@@ -1,0 +1,444 @@
+[
+ {
+  "word": "fin",
+  "sentences": [
+   "We saw a fin above the water.",
+   "The fish hurt a fin on a rock.",
+   "The diver touched the fin of the whale."
+  ],
+  "plainMeaning": "the flat part on the body of a fish that helps it swim",
+  "everyday": "flat part of a fish for swimming",
+  "everydays": [
+   "flat part of a fish for swimming",
+   "flat part of a fish for swimming",
+   "flat part of a fish for swimming"
+  ],
+  "hebrew": "סנפיר",
+  "decoys": [
+   "wing",
+   "leg"
+  ],
+  "pairs": [
+   [
+    "We saw a flat part of a fish for swimming above the water.",
+    "We saw a wing above the water."
+   ],
+   [
+    "The fish hurt a flat part of a fish for swimming on a rock.",
+    "The fish hurt a leg on a rock."
+   ],
+   [
+    "The diver touched the flat part of a fish for swimming of the whale.",
+    "The diver touched the wing of the whale."
+   ]
+  ]
+ },
+ {
+  "word": "hip",
+  "sentences": [
+   "She fell and hurt her hip.",
+   "The doctor said his hip was broken.",
+   "His hip hurts when he walks."
+  ],
+  "plainMeaning": "the part of the body where the leg joins the main body",
+  "everyday": "body part where the leg meets the body",
+  "everydays": [
+   "body part where the leg meets the body",
+   "body part where the leg meets the body",
+   "body part where the leg meets the body"
+  ],
+  "hebrew": "ירך",
+  "decoys": [
+   "elbow",
+   "ankle"
+  ],
+  "pairs": [
+   [
+    "She fell and hurt her body part where the leg meets the body.",
+    "She fell and hurt her elbow."
+   ],
+   [
+    "The doctor said his body part where the leg meets the body was broken.",
+    "The doctor said his ankle was broken."
+   ],
+   [
+    "His body part where the leg meets the body hurts when he walks.",
+    "His elbow hurts when he walks."
+   ]
+  ]
+ },
+ {
+  "word": "lever",
+  "sentences": [
+   "He pulled the lever to start the machine.",
+   "She used a lever to lift the rock.",
+   "The lever was stuck."
+  ],
+  "plainMeaning": "a bar that you push or pull to lift or move something",
+  "everyday": "bar used to lift heavy things",
+  "everydays": [
+   "bar used to lift heavy things",
+   "bar used to lift heavy things",
+   "bar used to lift heavy things"
+  ],
+  "hebrew": "מנוף",
+  "decoys": [
+   "spoon",
+   "rope"
+  ],
+  "pairs": [
+   [
+    "He pulled the bar used to lift heavy things to start the machine.",
+    "He pulled the spoon to start the machine."
+   ],
+   [
+    "She used a bar used to lift heavy things to lift the rock.",
+    "She used a rope to lift the rock."
+   ],
+   [
+    "The bar used to lift heavy things was stuck.",
+    "The spoon was stuck."
+   ]
+  ]
+ },
+ {
+  "word": "limb",
+  "sentences": [
+   "He broke his limb in the accident.",
+   "The doctor fixed the limb.",
+   "The injured limb was in a cast."
+  ],
+  "plainMeaning": "an arm or a leg of a person or animal",
+  "everyday": "arm or leg",
+  "everydays": [
+   "arm or leg",
+   "arm or leg",
+   "arm or leg"
+  ],
+  "hebrew": "גף",
+  "decoys": [
+   "head",
+   "finger"
+  ],
+  "pairs": [
+   [
+    "He broke his arm or leg in the accident.",
+    "He broke his head in the accident."
+   ],
+   [
+    "The doctor fixed the arm or leg.",
+    "The doctor fixed the finger."
+   ],
+   [
+    "The injured arm or leg was in a cast.",
+    "The injured finger was in a cast."
+   ]
+  ]
+ },
+ {
+  "word": "loop",
+  "sentences": [
+   "Make a loop with the string.",
+   "The road made a loop around the lake.",
+   "The loop came undone."
+  ],
+  "plainMeaning": "a shape made when a line or string curves around and crosses itself",
+  "everyday": "ring-shaped bend",
+  "everydays": [
+   "ring-shaped bend",
+   "ring-shaped bend",
+   "ring-shaped bend"
+  ],
+  "hebrew": "לולאה",
+  "decoys": [
+   "square",
+   "box"
+  ],
+  "pairs": [
+   [
+    "Make a ring-shaped bend with the string.",
+    "Make a square with the string."
+   ],
+   [
+    "The road made a ring-shaped bend around the lake.",
+    "The road made a square around the lake."
+   ],
+   [
+    "The ring-shaped bend came undone.",
+    "The box came undone."
+   ]
+  ]
+ },
+ {
+  "word": "plug",
+  "sentences": [
+   "Pull the plug out of the wall.",
+   "She put the plug in the socket.",
+   "The plug fell out."
+  ],
+  "plainMeaning": "a thing with metal pins that connects a machine to electricity",
+  "everyday": "thing that connects a machine to electricity",
+  "everydays": [
+   "thing that connects a machine to electricity",
+   "thing that connects a machine to electricity",
+   "thing that connects a machine to electricity"
+  ],
+  "hebrew": "תקע",
+  "decoys": [
+   "bulb",
+   "switch"
+  ],
+  "pairs": [
+   [
+    "Pull the thing that connects a machine to electricity out of the wall.",
+    "Pull the bulb out of the wall."
+   ],
+   [
+    "She put the thing that connects a machine to electricity in the socket.",
+    "She put the switch in the socket."
+   ],
+   [
+    "The thing that connects a machine to electricity fell out.",
+    "The bulb fell out."
+   ]
+  ]
+ },
+ {
+  "word": "stripe",
+  "sentences": [
+   "He painted a stripe on the wall.",
+   "The stripe on the shirt is blue.",
+   "The stripe runs down the middle of the road."
+  ],
+  "plainMeaning": "a long narrow line of color on a surface",
+  "everyday": "long narrow band of color",
+  "everydays": [
+   "long narrow band of color",
+   "long narrow band of color",
+   "long narrow band of color"
+  ],
+  "hebrew": "פס",
+  "decoys": [
+   "dot",
+   "circle"
+  ],
+  "pairs": [
+   [
+    "He painted a long narrow band of color on the wall.",
+    "He painted a dot on the wall."
+   ],
+   [
+    "The long narrow band of color on the shirt is blue.",
+    "The dot on the shirt is blue."
+   ],
+   [
+    "The long narrow band of color runs down the middle of the road.",
+    "The circle runs down the middle of the road."
+   ]
+  ]
+ },
+ {
+  "word": "thread",
+  "sentences": [
+   "She needed a needle and thread.",
+   "The thread broke.",
+   "He pulled the thread out of the sleeve."
+  ],
+  "plainMeaning": "a thin string that you use to sew clothes",
+  "everyday": "thin string used for sewing",
+  "everydays": [
+   "thin string used for sewing",
+   "thin string used for sewing",
+   "thin string used for sewing"
+  ],
+  "hebrew": "חוט",
+  "decoys": [
+   "nail",
+   "button"
+  ],
+  "pairs": [
+   [
+    "She needed a needle and thin string used for sewing.",
+    "She needed a needle and button."
+   ],
+   [
+    "The thin string used for sewing broke.",
+    "The button broke."
+   ],
+   [
+    "He pulled the thin string used for sewing out of the sleeve.",
+    "He pulled the nail out of the sleeve."
+   ]
+  ]
+ },
+ {
+  "word": "tribe",
+  "sentences": [
+   "The tribe lives in the forest.",
+   "We learned about the tribe.",
+   "The tribe has its own language."
+  ],
+  "plainMeaning": "a group of people who live together and share the same customs",
+  "everyday": "group of people who live together in a traditional way",
+  "everydays": [
+   "group of people who live together in a traditional way",
+   "group of people who live together in a traditional way",
+   "group of people who live together in a traditional way"
+  ],
+  "hebrew": "שבט",
+  "decoys": [
+   "army",
+   "school"
+  ],
+  "pairs": [
+   [
+    "The group of people who live together in a traditional way lives in the forest.",
+    "The army lives in the forest."
+   ],
+   [
+    "We learned about the group of people who live together in a traditional way.",
+    "We learned about the school."
+   ],
+   [
+    "The group of people who live together in a traditional way has its own language.",
+    "The school has its own language."
+   ]
+  ]
+ },
+ {
+  "word": "vein",
+  "sentences": [
+   "The nurse found a vein in his arm.",
+   "Blood flows through the vein.",
+   "A vein was visible on her hand."
+  ],
+  "plainMeaning": "a thin tube in the body that carries blood to the heart",
+  "everyday": "tube that carries blood to the heart",
+  "everydays": [
+   "tube that carries blood to the heart",
+   "tube that carries blood to the heart",
+   "tube that carries blood to the heart"
+  ],
+  "hebrew": "וריד",
+  "decoys": [
+   "bone",
+   "muscle"
+  ],
+  "pairs": [
+   [
+    "The nurse found a tube that carries blood to the heart in his arm.",
+    "The nurse found a bone in his arm."
+   ],
+   [
+    "Blood flows through the tube that carries blood to the heart.",
+    "Blood flows through the muscle."
+   ],
+   [
+    "A tube that carries blood to the heart was visible on her hand.",
+    "A bone was visible on her hand."
+   ]
+  ]
+ },
+ {
+  "word": "vowel",
+  "sentences": [
+   "The word cat has one vowel.",
+   "Every syllable needs a vowel.",
+   "He circled each vowel in the word."
+  ],
+  "plainMeaning": "a letter such as a, e, i, o or u",
+  "everyday": "letter like a or e",
+  "everydays": [
+   "letter like a or e",
+   "letter like a or e",
+   "letter like a or e"
+  ],
+  "hebrew": "תנועה",
+  "decoys": [
+   "digit",
+   "comma"
+  ],
+  "pairs": [
+   [
+    "The word cat has one letter like a or e.",
+    "The word cat has one digit."
+   ],
+   [
+    "Every syllable needs a letter like a or e.",
+    "Every syllable needs a digit."
+   ],
+   [
+    "He circled each letter like a or e in the word.",
+    "He circled each comma in the word."
+   ]
+  ]
+ },
+ {
+  "word": "pump",
+  "sentences": [
+   "The pump brought water from the well.",
+   "He used a pump to fill the tire.",
+   "The pump broke down."
+  ],
+  "plainMeaning": "a machine that moves water, air or another liquid or gas",
+  "everyday": "machine that moves water or air",
+  "everydays": [
+   "machine that moves water or air",
+   "machine that moves water or air",
+   "machine that moves water or air"
+  ],
+  "hebrew": "משאבה",
+  "decoys": [
+   "lamp",
+   "door"
+  ],
+  "pairs": [
+   [
+    "The machine that moves water or air brought water from the well.",
+    "The lamp brought water from the well."
+   ],
+   [
+    "He used a machine that moves water or air to fill the tire.",
+    "He used a lamp to fill the tire."
+   ],
+   [
+    "The machine that moves water or air broke down.",
+    "The door broke down."
+   ]
+  ]
+ },
+ {
+  "word": "sink",
+  "sentences": [
+   "She washed the cups in the sink.",
+   "The sink is full of dishes.",
+   "The water ran into the sink."
+  ],
+  "plainMeaning": "a large basin in a kitchen where you wash things",
+  "everyday": "basin for washing dishes",
+  "everydays": [
+   "basin for washing dishes",
+   "basin for washing dishes",
+   "basin for washing dishes"
+  ],
+  "hebrew": "כיור",
+  "decoys": [
+   "oven",
+   "fridge"
+  ],
+  "pairs": [
+   [
+    "She washed the cups in the basin for washing dishes.",
+    "She washed the cups in the oven."
+   ],
+   [
+    "The basin for washing dishes is full of dishes.",
+    "The oven is full of dishes."
+   ],
+   [
+    "The water ran into the basin for washing dishes.",
+    "The water ran into the fridge."
+   ]
+  ]
+ }
+]

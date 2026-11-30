@@ -195,16 +195,43 @@
     "hebrew": "סביר"
   },
   {
-    "lemma": "plug",
-    "level": 9,
-    "chillSentence": "Please unplug the toaster when you finish making your breakfast.",
-    "sharpSentence": "Engineers designed a secure network plug to prevent accidental disconnection during data transmission.",
-    "l2Rephrase": "connector inserted into a socket",
-    "synonymDistractors": [
-      "metal screw",
-      "power switch"
+    "word": "plug",
+    "difficulty": 9,
+    "sentences": [
+      "Pull the plug out of the wall.",
+      "She put the plug in the socket.",
+      "The plug fell out."
     ],
-    "l1Hebrew": "תקע"
+    "plainMeaning": "a thing with metal pins that connects a machine to electricity",
+    "everyday": "thing that connects a machine to electricity",
+    "everydays": [
+      "thing that connects a machine to electricity",
+      "thing that connects a machine to electricity",
+      "thing that connects a machine to electricity"
+    ],
+    "trueMeaningPair": {
+      "correct": "Pull the thing that connects a machine to electricity out of the wall.",
+      "flippedLogic": "Pull the bulb out of the wall."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Pull the thing that connects a machine to electricity out of the wall.",
+        "flippedLogic": "Pull the bulb out of the wall."
+      },
+      {
+        "correct": "She put the thing that connects a machine to electricity in the socket.",
+        "flippedLogic": "She put the switch in the socket."
+      },
+      {
+        "correct": "The thing that connects a machine to electricity fell out.",
+        "flippedLogic": "The bulb fell out."
+      }
+    ],
+    "decoys": [
+      "bulb",
+      "switch"
+    ],
+    "hebrew": "תקע"
   },
   {
     "lemma": "plural",

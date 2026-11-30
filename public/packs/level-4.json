@@ -3126,16 +3126,43 @@
     "l1Hebrew": "שגרה"
   },
   {
-    "lemma": "sink",
-    "level": 4,
-    "chillSentence": "Please wash your dirty dishes in the kitchen sink now.",
-    "sharpSentence": "Dense cold water tends to sink beneath the warmer surface layers.",
-    "l2Rephrase": "To go down below water",
-    "synonymDistractors": [
-      "Float upward",
-      "Stay afloat"
+    "word": "sink",
+    "difficulty": 4,
+    "sentences": [
+      "She washed the cups in the sink.",
+      "The sink is full of dishes.",
+      "The water ran into the sink."
     ],
-    "l1Hebrew": "לשקוע"
+    "plainMeaning": "a large basin in a kitchen where you wash things",
+    "everyday": "basin for washing dishes",
+    "everydays": [
+      "basin for washing dishes",
+      "basin for washing dishes",
+      "basin for washing dishes"
+    ],
+    "trueMeaningPair": {
+      "correct": "She washed the cups in the basin for washing dishes.",
+      "flippedLogic": "She washed the cups in the oven."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She washed the cups in the basin for washing dishes.",
+        "flippedLogic": "She washed the cups in the oven."
+      },
+      {
+        "correct": "The basin for washing dishes is full of dishes.",
+        "flippedLogic": "The oven is full of dishes."
+      },
+      {
+        "correct": "The water ran into the basin for washing dishes.",
+        "flippedLogic": "The water ran into the fridge."
+      }
+    ],
+    "decoys": [
+      "oven",
+      "fridge"
+    ],
+    "hebrew": "כיור"
   },
   {
     "word": "stare",
@@ -13100,16 +13127,43 @@
     "hebrew": "שקט"
   },
   {
-    "lemma": "pump",
-    "level": 4,
-    "chillSentence": "We need to pump more air into these bicycle tires.",
-    "sharpSentence": "The mechanical pump circulates coolant through the reactor core at a steady rate.",
-    "l2Rephrase": "device used to move fluids",
-    "synonymDistractors": [
-      "filter for solids",
-      "container for storage"
+    "word": "pump",
+    "difficulty": 4,
+    "sentences": [
+      "The pump brought water from the well.",
+      "He used a pump to fill the tire.",
+      "The pump broke down."
     ],
-    "l1Hebrew": "משאבה"
+    "plainMeaning": "a machine that moves water, air or another liquid or gas",
+    "everyday": "machine that moves water or air",
+    "everydays": [
+      "machine that moves water or air",
+      "machine that moves water or air",
+      "machine that moves water or air"
+    ],
+    "trueMeaningPair": {
+      "correct": "The machine that moves water or air brought water from the well.",
+      "flippedLogic": "The lamp brought water from the well."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The machine that moves water or air brought water from the well.",
+        "flippedLogic": "The lamp brought water from the well."
+      },
+      {
+        "correct": "He used a machine that moves water or air to fill the tire.",
+        "flippedLogic": "He used a lamp to fill the tire."
+      },
+      {
+        "correct": "The machine that moves water or air broke down.",
+        "flippedLogic": "The door broke down."
+      }
+    ],
+    "decoys": [
+      "lamp",
+      "door"
+    ],
+    "hebrew": "משאבה"
   },
   {
     "lemma": "publisher",

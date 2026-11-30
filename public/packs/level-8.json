@@ -172,16 +172,43 @@
     ]
   },
   {
-    "lemma": "lever",
-    "level": 8,
-    "chillSentence": "He pulled the heavy metal lever to open the old garage door.",
-    "sharpSentence": "Simple machines like the lever allow individuals to multiply mechanical force efficiently.",
-    "l1Hebrew": "מנוף",
-    "l2Rephrase": "A bar used to lift things",
-    "synonymDistractors": [
-      "spring coil",
-      "rotating wheel"
-    ]
+    "word": "lever",
+    "difficulty": 8,
+    "sentences": [
+      "He pulled the lever to start the machine.",
+      "She used a lever to lift the rock.",
+      "The lever was stuck."
+    ],
+    "plainMeaning": "a bar that you push or pull to lift or move something",
+    "everyday": "bar used to lift heavy things",
+    "everydays": [
+      "bar used to lift heavy things",
+      "bar used to lift heavy things",
+      "bar used to lift heavy things"
+    ],
+    "trueMeaningPair": {
+      "correct": "He pulled the bar used to lift heavy things to start the machine.",
+      "flippedLogic": "He pulled the spoon to start the machine."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He pulled the bar used to lift heavy things to start the machine.",
+        "flippedLogic": "He pulled the spoon to start the machine."
+      },
+      {
+        "correct": "She used a bar used to lift heavy things to lift the rock.",
+        "flippedLogic": "She used a rope to lift the rock."
+      },
+      {
+        "correct": "The bar used to lift heavy things was stuck.",
+        "flippedLogic": "The spoon was stuck."
+      }
+    ],
+    "decoys": [
+      "spoon",
+      "rope"
+    ],
+    "hebrew": "מנוף"
   },
   {
     "lemma": "lexical",
@@ -303,17 +330,43 @@
     "hebrew": "כמו כן"
   },
   {
-    "lemma": "limb",
-    "level": 8,
-    "currentLevel": 8,
-    "chillSentence": "The heavy snow broke a large tree limb in the yard.",
-    "sharpSentence": "Prosthetic technology has advanced significantly to restore full mobility to a missing human limb.",
-    "l2Rephrase": "an arm or leg",
-    "synonymDistractors": [
-      "leaf stem",
-      "main trunk"
+    "word": "limb",
+    "difficulty": 8,
+    "sentences": [
+      "He broke his limb in the accident.",
+      "The doctor fixed the limb.",
+      "The injured limb was in a cast."
     ],
-    "l1Hebrew": "גפה"
+    "plainMeaning": "an arm or a leg of a person or animal",
+    "everyday": "arm or leg",
+    "everydays": [
+      "arm or leg",
+      "arm or leg",
+      "arm or leg"
+    ],
+    "trueMeaningPair": {
+      "correct": "He broke his arm or leg in the accident.",
+      "flippedLogic": "He broke his head in the accident."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He broke his arm or leg in the accident.",
+        "flippedLogic": "He broke his head in the accident."
+      },
+      {
+        "correct": "The doctor fixed the arm or leg.",
+        "flippedLogic": "The doctor fixed the finger."
+      },
+      {
+        "correct": "The injured arm or leg was in a cast.",
+        "flippedLogic": "The injured finger was in a cast."
+      }
+    ],
+    "decoys": [
+      "head",
+      "finger"
+    ],
+    "hebrew": "גף"
   },
   {
     "lemma": "linear",
@@ -455,16 +508,43 @@
     "l1Hebrew": "אורכי"
   },
   {
-    "lemma": "loop",
-    "level": 8,
-    "chillSentence": "She tied her shoelaces by making a small loop first.",
-    "sharpSentence": "The programming script uses a conditional while loop to repeat the automated validation process.",
-    "l2Rephrase": "A circular shape or repeated cycle",
-    "synonymDistractors": [
-      "Straight line",
-      "Broken fragment"
+    "word": "loop",
+    "difficulty": 8,
+    "sentences": [
+      "Make a loop with the string.",
+      "The road made a loop around the lake.",
+      "The loop came undone."
     ],
-    "l1Hebrew": "לולאה"
+    "plainMeaning": "a shape made when a line or string curves around and crosses itself",
+    "everyday": "ring-shaped bend",
+    "everydays": [
+      "ring-shaped bend",
+      "ring-shaped bend",
+      "ring-shaped bend"
+    ],
+    "trueMeaningPair": {
+      "correct": "Make a ring-shaped bend with the string.",
+      "flippedLogic": "Make a square with the string."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Make a ring-shaped bend with the string.",
+        "flippedLogic": "Make a square with the string."
+      },
+      {
+        "correct": "The road made a ring-shaped bend around the lake.",
+        "flippedLogic": "The road made a square around the lake."
+      },
+      {
+        "correct": "The ring-shaped bend came undone.",
+        "flippedLogic": "The box came undone."
+      }
+    ],
+    "decoys": [
+      "square",
+      "box"
+    ],
+    "hebrew": "לולאה"
   },
   {
     "lemma": "lump",

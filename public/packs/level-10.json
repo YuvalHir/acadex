@@ -481,17 +481,43 @@
     "l1Hebrew": "באופן קפדני / בהחלט"
   },
   {
-    "lemma": "stripe",
-    "level": 10,
-    "elliptical": false,
-    "chillSentence": "The zebra had a distinctive black and white stripe pattern.",
-    "sharpSentence": "Astronomers detected a faint emission stripe across the spectrum of the distant star.",
-    "l2Rephrase": "a long narrow band of color",
-    "synonymDistractors": [
-      "solid circle",
-      "smooth gradient"
+    "word": "stripe",
+    "difficulty": 10,
+    "sentences": [
+      "He painted a stripe on the wall.",
+      "The stripe on the shirt is blue.",
+      "The stripe runs down the middle of the road."
     ],
-    "l1Hebrew": "פס"
+    "plainMeaning": "a long narrow line of color on a surface",
+    "everyday": "long narrow band of color",
+    "everydays": [
+      "long narrow band of color",
+      "long narrow band of color",
+      "long narrow band of color"
+    ],
+    "trueMeaningPair": {
+      "correct": "He painted a long narrow band of color on the wall.",
+      "flippedLogic": "He painted a dot on the wall."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He painted a long narrow band of color on the wall.",
+        "flippedLogic": "He painted a dot on the wall."
+      },
+      {
+        "correct": "The long narrow band of color on the shirt is blue.",
+        "flippedLogic": "The dot on the shirt is blue."
+      },
+      {
+        "correct": "The long narrow band of color runs down the middle of the road.",
+        "flippedLogic": "The circle runs down the middle of the road."
+      }
+    ],
+    "decoys": [
+      "dot",
+      "circle"
+    ],
+    "hebrew": "פס"
   },
   {
     "lemma": "sub",
@@ -1238,16 +1264,43 @@
     "l1Hebrew": "עוֹבִי"
   },
   {
-    "lemma": "thread",
-    "level": 10,
-    "chillSentence": "I need a needle and black thread to fix this button.",
-    "sharpSentence": "Each independent thread executes a separate subroutine within the multi-core processing architecture.",
-    "l2Rephrase": "A thin string or process",
-    "synonymDistractors": [
-      "fiber",
-      "cable"
+    "word": "thread",
+    "difficulty": 10,
+    "sentences": [
+      "She needed a needle and thread.",
+      "The thread broke.",
+      "He pulled the thread out of the sleeve."
     ],
-    "l1Hebrew": "חוּט"
+    "plainMeaning": "a thin string that you use to sew clothes",
+    "everyday": "thin string used for sewing",
+    "everydays": [
+      "thin string used for sewing",
+      "thin string used for sewing",
+      "thin string used for sewing"
+    ],
+    "trueMeaningPair": {
+      "correct": "She needed a needle and thin string used for sewing.",
+      "flippedLogic": "She needed a needle and button."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She needed a needle and thin string used for sewing.",
+        "flippedLogic": "She needed a needle and button."
+      },
+      {
+        "correct": "The thin string used for sewing broke.",
+        "flippedLogic": "The button broke."
+      },
+      {
+        "correct": "He pulled the thin string used for sewing out of the sleeve.",
+        "flippedLogic": "He pulled the nail out of the sleeve."
+      }
+    ],
+    "decoys": [
+      "nail",
+      "button"
+    ],
+    "hebrew": "חוט"
   },
   {
     "lemma": "threshold",
@@ -1640,17 +1693,43 @@
     "l1Hebrew": "מְשֻׁלָּשׁ"
   },
   {
-    "lemma": "tribe",
-    "level": 10,
-    "c1hll": "tribe",
-    "chillSentence": "The indigenous tribe gathered around the fire to share stories.",
-    "sharpSentence": "Anthropologists studied the social hierarchy of the ancient nomadic tribe.",
-    "l2Rephrase": "A traditional social group or community.",
-    "synonymDistractors": [
-      "isolated individual",
-      "corporate board"
+    "word": "tribe",
+    "difficulty": 10,
+    "sentences": [
+      "The tribe lives in the forest.",
+      "We learned about the tribe.",
+      "The tribe has its own language."
     ],
-    "l1Hebrew": "שֵׁבֶט"
+    "plainMeaning": "a group of people who live together and share the same customs",
+    "everyday": "group of people who live together in a traditional way",
+    "everydays": [
+      "group of people who live together in a traditional way",
+      "group of people who live together in a traditional way",
+      "group of people who live together in a traditional way"
+    ],
+    "trueMeaningPair": {
+      "correct": "The group of people who live together in a traditional way lives in the forest.",
+      "flippedLogic": "The army lives in the forest."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The group of people who live together in a traditional way lives in the forest.",
+        "flippedLogic": "The army lives in the forest."
+      },
+      {
+        "correct": "We learned about the group of people who live together in a traditional way.",
+        "flippedLogic": "We learned about the school."
+      },
+      {
+        "correct": "The group of people who live together in a traditional way has its own language.",
+        "flippedLogic": "The school has its own language."
+      }
+    ],
+    "decoys": [
+      "army",
+      "school"
+    ],
+    "hebrew": "שבט"
   },
   {
     "word": "tricky",
@@ -2265,16 +2344,43 @@
     "l1Hebrew": "צְמִיחָה, צִמְחִיָּה"
   },
   {
-    "lemma": "vein",
-    "level": 10,
-    "chillSentence": "The nurse found a good vein in my left arm.",
-    "sharpSentence": "Blood returns to the right atrium of the heart through the superior vena cava vein.",
-    "l2Rephrase": "A blood vessel carrying blood home.",
-    "synonymDistractors": [
-      "artery branch",
-      "nerve fiber"
+    "word": "vein",
+    "difficulty": 10,
+    "sentences": [
+      "The nurse found a vein in his arm.",
+      "Blood flows through the vein.",
+      "A vein was visible on her hand."
     ],
-    "l1Hebrew": "וריד"
+    "plainMeaning": "a thin tube in the body that carries blood to the heart",
+    "everyday": "tube that carries blood to the heart",
+    "everydays": [
+      "tube that carries blood to the heart",
+      "tube that carries blood to the heart",
+      "tube that carries blood to the heart"
+    ],
+    "trueMeaningPair": {
+      "correct": "The nurse found a tube that carries blood to the heart in his arm.",
+      "flippedLogic": "The nurse found a bone in his arm."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The nurse found a tube that carries blood to the heart in his arm.",
+        "flippedLogic": "The nurse found a bone in his arm."
+      },
+      {
+        "correct": "Blood flows through the tube that carries blood to the heart.",
+        "flippedLogic": "Blood flows through the muscle."
+      },
+      {
+        "correct": "A tube that carries blood to the heart was visible on her hand.",
+        "flippedLogic": "A bone was visible on her hand."
+      }
+    ],
+    "decoys": [
+      "bone",
+      "muscle"
+    ],
+    "hebrew": "וריד"
   },
   {
     "lemma": "velocity",
@@ -2427,16 +2533,43 @@
     "l1Hebrew": "רצון חופשי"
   },
   {
-    "lemma": "vowel",
-    "level": 10,
-    "chillSentence": "Every single English word must contain at least one vowel.",
-    "sharpSentence": "Phonetic analysis reveals distinct formant frequencies for each rounded vowel in the dialect.",
-    "l2Rephrase": "Speech sound made with open mouth.",
-    "synonymDistractors": [
-      "consonant letter",
-      "silent pause"
+    "word": "vowel",
+    "difficulty": 10,
+    "sentences": [
+      "The word cat has one vowel.",
+      "Every syllable needs a vowel.",
+      "He circled each vowel in the word."
     ],
-    "l1Hebrew": "תנועה (אות ניקוד)"
+    "plainMeaning": "a letter such as a, e, i, o or u",
+    "everyday": "letter like a or e",
+    "everydays": [
+      "letter like a or e",
+      "letter like a or e",
+      "letter like a or e"
+    ],
+    "trueMeaningPair": {
+      "correct": "The word cat has one letter like a or e.",
+      "flippedLogic": "The word cat has one digit."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The word cat has one letter like a or e.",
+        "flippedLogic": "The word cat has one digit."
+      },
+      {
+        "correct": "Every syllable needs a letter like a or e.",
+        "flippedLogic": "Every syllable needs a digit."
+      },
+      {
+        "correct": "He circled each letter like a or e in the word.",
+        "flippedLogic": "He circled each comma in the word."
+      }
+    ],
+    "decoys": [
+      "digit",
+      "comma"
+    ],
+    "hebrew": "תנועה"
   },
   {
     "lemma": "watershed",

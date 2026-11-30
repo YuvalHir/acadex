@@ -634,16 +634,43 @@
     "l1Hebrew": "סיב"
   },
   {
-    "lemma": "fin",
-    "level": 7,
-    "chillSentence": "The young shark moved its dorsal fin quickly through the shallow water.",
-    "sharpSentence": "Aerodynamic fins attached to the rocket stabilize its trajectory during atmospheric ascent.",
-    "l2Rephrase": "thin appendage used for steering",
-    "synonymDistractors": [
-      "internal skeletal joint",
-      "protective outer shell"
+    "word": "fin",
+    "difficulty": 7,
+    "sentences": [
+      "We saw a fin above the water.",
+      "The fish hurt a fin on a rock.",
+      "The diver touched the fin of the whale."
     ],
-    "l1Hebrew": "סנפיר"
+    "plainMeaning": "the flat part on the body of a fish that helps it swim",
+    "everyday": "flat part of a fish for swimming",
+    "everydays": [
+      "flat part of a fish for swimming",
+      "flat part of a fish for swimming",
+      "flat part of a fish for swimming"
+    ],
+    "trueMeaningPair": {
+      "correct": "We saw a flat part of a fish for swimming above the water.",
+      "flippedLogic": "We saw a wing above the water."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We saw a flat part of a fish for swimming above the water.",
+        "flippedLogic": "We saw a wing above the water."
+      },
+      {
+        "correct": "The fish hurt a flat part of a fish for swimming on a rock.",
+        "flippedLogic": "The fish hurt a leg on a rock."
+      },
+      {
+        "correct": "The diver touched the flat part of a fish for swimming of the whale.",
+        "flippedLogic": "The diver touched the wing of the whale."
+      }
+    ],
+    "decoys": [
+      "wing",
+      "leg"
+    ],
+    "hebrew": "סנפיר"
   },
   {
     "word": "finite",
@@ -1696,16 +1723,43 @@
     "l1Hebrew": "היררכיה"
   },
   {
-    "lemma": "hip",
-    "level": 7,
-    "chillSentence": "She hurt her hip while trying out a new dance move.",
-    "sharpSentence": "Biomechanic sensors measured the joint torque acting on the hip during high-impact running.",
-    "l2Rephrase": "Joint connecting leg to torso",
-    "synonymDistractors": [
-      "Shoulder blade",
-      "Knee cap"
+    "word": "hip",
+    "difficulty": 7,
+    "sentences": [
+      "She fell and hurt her hip.",
+      "The doctor said his hip was broken.",
+      "His hip hurts when he walks."
     ],
-    "l1Hebrew": "מפרק הירך"
+    "plainMeaning": "the part of the body where the leg joins the main body",
+    "everyday": "body part where the leg meets the body",
+    "everydays": [
+      "body part where the leg meets the body",
+      "body part where the leg meets the body",
+      "body part where the leg meets the body"
+    ],
+    "trueMeaningPair": {
+      "correct": "She fell and hurt her body part where the leg meets the body.",
+      "flippedLogic": "She fell and hurt her elbow."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She fell and hurt her body part where the leg meets the body.",
+        "flippedLogic": "She fell and hurt her elbow."
+      },
+      {
+        "correct": "The doctor said his body part where the leg meets the body was broken.",
+        "flippedLogic": "The doctor said his ankle was broken."
+      },
+      {
+        "correct": "His body part where the leg meets the body hurts when he walks.",
+        "flippedLogic": "His elbow hurts when he walks."
+      }
+    ],
+    "decoys": [
+      "elbow",
+      "ankle"
+    ],
+    "hebrew": "ירך"
   },
   {
     "word": "historically",
