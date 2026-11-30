@@ -2158,16 +2158,43 @@
     "hebrew": "יצירת אמנות"
   },
   {
-    "lemma": "aspect",
-    "level": 5,
-    "chillSentence": "Timing is a crucial aspect of baking a truly delicious cake.",
-    "sharpSentence": "Researchers must examine every methodological aspect of the study before publishing their final findings.",
-    "l2Rephrase": "A particular part or feature",
-    "synonymDistractors": [
-      "Hidden danger",
-      "Final result"
+    "word": "aspect",
+    "difficulty": 5,
+    "sentences": [
+      "Cost is one important aspect of the plan.",
+      "Each aspect of the problem needs study.",
+      "The social aspect of the job is key."
     ],
-    "l1Hebrew": "היבט"
+    "plainMeaning": "one part or feature of a situation or idea",
+    "everyday": "part or feature of something",
+    "everydays": [
+      "part",
+      "part",
+      "side"
+    ],
+    "trueMeaningPair": {
+      "correct": "Cost is one important part of the plan.",
+      "flippedLogic": "Cost is one important whole of the plan."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Cost is one important part of the plan.",
+        "flippedLogic": "Cost is one important whole of the plan."
+      },
+      {
+        "correct": "Each part of the problem needs study.",
+        "flippedLogic": "Each cause of the problem needs study."
+      },
+      {
+        "correct": "The social side of the job is key.",
+        "flippedLogic": "The social cause of the job is key."
+      }
+    ],
+    "decoys": [
+      "whole",
+      "cause"
+    ],
+    "hebrew": "היבט"
   },
   {
     "word": "assembly",
@@ -2389,52 +2416,160 @@
     "l1Hebrew": "אודיו"
   },
   {
-    "lemma": "audit",
-    "level": 5,
-    "chillSentence": "Our company will undergo a financial audit next week.",
-    "sharpSentence": "External regulatory agencies conducted a rigorous compliance audit to verify corporate governance standards.",
-    "l2Rephrase": "An official inspection of accounts.",
-    "synonymDistractors": [
-      "Public speech",
-      "Creative writing"
+    "word": "audit",
+    "difficulty": 5,
+    "sentences": [
+      "The company passed the yearly audit.",
+      "The tax office ordered a full audit.",
+      "The audit found no mistakes."
     ],
-    "l1Hebrew": "ביקורת חשבונות"
+    "plainMeaning": "an official check of a company's accounts",
+    "everyday": "official check of accounts",
+    "everydays": [
+      "official check of its accounts",
+      "official check of the accounts",
+      "official check of the accounts"
+    ],
+    "trueMeaningPair": {
+      "correct": "The company passed the yearly official check of its accounts.",
+      "flippedLogic": "The company passed the yearly party."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The company passed the yearly official check of its accounts.",
+        "flippedLogic": "The company passed the yearly party."
+      },
+      {
+        "correct": "The tax office ordered a full official check of the accounts.",
+        "flippedLogic": "The tax office ordered a full speech."
+      },
+      {
+        "correct": "The official check of the accounts found no mistakes.",
+        "flippedLogic": "The speech found no mistakes."
+      }
+    ],
+    "decoys": [
+      "party",
+      "speech"
+    ],
+    "hebrew": "ביקורת"
   },
   {
-    "lemma": "authority",
-    "level": 5,
-    "chillSentence": "She spoke with the authority of someone who knew everything.",
-    "sharpSentence": "Local municipal authority granted permits for the new sustainable urban development project.",
-    "l2Rephrase": "Power or right to give orders.",
-    "synonymDistractors": [
-      "Random guess",
-      "Weak suggestion"
+    "word": "authority",
+    "difficulty": 5,
+    "sentences": [
+      "The police have the authority to arrest people.",
+      "She spoke with great authority.",
+      "The teacher has authority in the classroom."
     ],
-    "l1Hebrew": "סמכות"
+    "plainMeaning": "the power to give orders or make decisions",
+    "everyday": "power to give orders",
+    "everydays": [
+      "legal power",
+      "confidence and power",
+      "power"
+    ],
+    "trueMeaningPair": {
+      "correct": "The police have the legal power to arrest people.",
+      "flippedLogic": "The police have the weakness to arrest people."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The police have the legal power to arrest people.",
+        "flippedLogic": "The police have the weakness to arrest people."
+      },
+      {
+        "correct": "She spoke with great confidence and power.",
+        "flippedLogic": "She spoke with great weakness."
+      },
+      {
+        "correct": "The teacher has power in the classroom.",
+        "flippedLogic": "The teacher has weakness in the classroom."
+      }
+    ],
+    "decoys": [
+      "weakness",
+      "servant"
+    ],
+    "hebrew": "סמכות"
   },
   {
-    "lemma": "autonomy",
-    "level": 5,
-    "chillSentence": "Working from home gives employees more daily schedule autonomy.",
-    "sharpSentence": "Advanced robotics research aims to achieve complete vehicular autonomy in dense urban traffic.",
-    "l2Rephrase": "Freedom to govern oneself.",
-    "synonymDistractors": [
-      "Strict control",
-      "Heavy dependence"
+    "word": "autonomy",
+    "difficulty": 5,
+    "sentences": [
+      "The region wants more autonomy.",
+      "Workers value autonomy in their jobs.",
+      "Teenagers seek autonomy from their parents."
     ],
-    "l1Hebrew": "אוטונומיה"
+    "plainMeaning": "the freedom to govern or manage yourself",
+    "everyday": "freedom to make your own decisions",
+    "everydays": [
+      "freedom to rule itself",
+      "freedom to decide",
+      "independence"
+    ],
+    "trueMeaningPair": {
+      "correct": "The region wants more freedom to rule itself.",
+      "flippedLogic": "The region wants more control."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The region wants more freedom to rule itself.",
+        "flippedLogic": "The region wants more control."
+      },
+      {
+        "correct": "Workers value freedom to decide in their jobs.",
+        "flippedLogic": "Workers value dependence in their jobs."
+      },
+      {
+        "correct": "Teenagers seek independence from their parents.",
+        "flippedLogic": "Teenagers seek control from their parents."
+      }
+    ],
+    "decoys": [
+      "control",
+      "dependence"
+    ],
+    "hebrew": "אוטונומיה"
   },
   {
-    "lemma": "availability",
-    "level": 5,
-    "chillSentence": "Check the ticket availability online before driving to the theater.",
-    "sharpSentence": "High server availability ensures uninterrupted access to cloud-based enterprise applications globally.",
-    "l2Rephrase": "Being able to be used.",
-    "synonymDistractors": [
-      "Total absence",
-      "Hidden status"
+    "word": "availability",
+    "difficulty": 5,
+    "sentences": [
+      "The availability of water is limited.",
+      "Check the availability of rooms first.",
+      "Her availability is limited this week."
     ],
-    "l1Hebrew": "זמינות"
+    "plainMeaning": "the state of being ready to be used or obtained",
+    "everyday": "being ready to use or get",
+    "everydays": [
+      "supply",
+      "supply",
+      "free time"
+    ],
+    "trueMeaningPair": {
+      "correct": "The supply of water is limited.",
+      "flippedLogic": "The shortage of water is limited."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The supply of water is limited.",
+        "flippedLogic": "The shortage of water is limited."
+      },
+      {
+        "correct": "Check the supply of rooms first.",
+        "flippedLogic": "Check the price of rooms first."
+      },
+      {
+        "correct": "Her free time is limited this week.",
+        "flippedLogic": "Her shortage is limited this week."
+      }
+    ],
+    "decoys": [
+      "shortage",
+      "price"
+    ],
+    "hebrew": "זמינות"
   },
   {
     "lemma": "axiom",
@@ -2527,16 +2662,43 @@
     "hebrew": "אחורה"
   },
   {
-    "lemma": "bacteria",
-    "level": 5,
-    "chillSentence": "Wash your hands thoroughly to remove harmful dirt and bacteria.",
-    "sharpSentence": "Beneficial gut bacteria play a critical role in human digestion and immune function.",
-    "l2Rephrase": "Microscopic single-celled living organisms.",
-    "synonymDistractors": [
-      "Large mammals",
-      "Radioactive waves"
+    "word": "bacteria",
+    "difficulty": 5,
+    "sentences": [
+      "Some bacteria are harmful.",
+      "The bacteria multiply quickly in warm food.",
+      "Soap removes bacteria from your hands."
     ],
-    "l1Hebrew": "בקטריה"
+    "plainMeaning": "very small living things, some of which cause disease",
+    "everyday": "tiny living things that can cause disease",
+    "everydays": [
+      "tiny germs",
+      "tiny germs",
+      "tiny germs"
+    ],
+    "trueMeaningPair": {
+      "correct": "Some tiny germs are harmful.",
+      "flippedLogic": "Some vitamins are harmful."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Some tiny germs are harmful.",
+        "flippedLogic": "Some vitamins are harmful."
+      },
+      {
+        "correct": "The tiny germs multiply quickly in warm food.",
+        "flippedLogic": "The minerals multiply quickly in warm food."
+      },
+      {
+        "correct": "Soap removes tiny germs from your hands.",
+        "flippedLogic": "Soap removes minerals from your hands."
+      }
+    ],
+    "decoys": [
+      "vitamins",
+      "minerals"
+    ],
+    "hebrew": "חיידקים"
   },
   {
     "lemma": "bacterial",
@@ -2845,16 +3007,43 @@
     "l1Hebrew": "ביולוג"
   },
   {
-    "lemma": "biology",
-    "level": 5,
-    "chillSentence": "She studied hard for her difficult biology exam this morning.",
-    "sharpSentence": "Modern marine biology incorporates advanced technology to monitor ocean ecosystems and climate change.",
-    "l2Rephrase": "study of living organisms",
-    "synonymDistractors": [
-      "earth science",
-      "physical matter"
+    "word": "biology",
+    "difficulty": 5,
+    "sentences": [
+      "She teaches biology at school.",
+      "He chose to study biology.",
+      "Modern biology uses advanced tools."
     ],
-    "l1Hebrew": "ביולוגיה"
+    "plainMeaning": "the science that studies living things",
+    "everyday": "study of living things",
+    "everydays": [
+      "science of life",
+      "science of life",
+      "science of life"
+    ],
+    "trueMeaningPair": {
+      "correct": "She teaches science of life at school.",
+      "flippedLogic": "She teaches physics at school."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She teaches science of life at school.",
+        "flippedLogic": "She teaches physics at school."
+      },
+      {
+        "correct": "He chose to study science of life.",
+        "flippedLogic": "He chose to study history."
+      },
+      {
+        "correct": "Modern science of life uses advanced tools.",
+        "flippedLogic": "Modern history uses advanced tools."
+      }
+    ],
+    "decoys": [
+      "physics",
+      "history"
+    ],
+    "hebrew": "ביולוגיה"
   },
   {
     "word": "bizarre",
@@ -3356,16 +3545,43 @@
     "hebrew": "סידן"
   },
   {
-    "lemma": "calculation",
-    "level": 5,
-    "chillSentence": "His quick calculation showed they had enough money left.",
-    "sharpSentence": "The complex calculation required advanced supercomputing power to resolve.",
-    "l2Rephrase": "process of mathematical figuring",
-    "synonymDistractors": [
-      "random guess",
-      "simple memory"
+    "word": "calculation",
+    "difficulty": 5,
+    "sentences": [
+      "Her calculation was correct.",
+      "A quick calculation showed the cost.",
+      "The calculation took five minutes."
     ],
-    "l1Hebrew": "חישוב"
+    "plainMeaning": "the process of working out an amount using math",
+    "everyday": "working out a number",
+    "everydays": [
+      "math working",
+      "math working",
+      "math working"
+    ],
+    "trueMeaningPair": {
+      "correct": "Her math working was correct.",
+      "flippedLogic": "Her guess was correct."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Her math working was correct.",
+        "flippedLogic": "Her guess was correct."
+      },
+      {
+        "correct": "A quick math working showed the cost.",
+        "flippedLogic": "A quick guess showed the cost."
+      },
+      {
+        "correct": "The math working took five minutes.",
+        "flippedLogic": "The mistake took five minutes."
+      }
+    ],
+    "decoys": [
+      "guess",
+      "mistake"
+    ],
+    "hebrew": "חישוב"
   },
   {
     "word": "calculator",
@@ -3713,16 +3929,43 @@
     "hebrew": "לעודד"
   },
   {
-    "lemma": "chemistry",
-    "level": 5,
-    "chillSentence": "They had great chemistry from the moment they first met.",
-    "sharpSentence": "Advanced chemistry experiments require precise measurements of every single reactive liquid component.",
-    "l2Rephrase": "science of matter or mutual attraction",
-    "synonymDistractors": [
-      "astronomical study",
-      "mechanical engineering"
+    "word": "chemistry",
+    "difficulty": 5,
+    "sentences": [
+      "He failed the chemistry exam.",
+      "She loves chemistry class.",
+      "chemistry explains why iron rusts."
     ],
-    "l1Hebrew": "כימיה"
+    "plainMeaning": "the science that studies substances and how they change",
+    "everyday": "study of substances and reactions",
+    "everydays": [
+      "science of substances",
+      "science of substances",
+      "science of substances"
+    ],
+    "trueMeaningPair": {
+      "correct": "He failed the science of substances exam.",
+      "flippedLogic": "He failed the geography exam."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He failed the science of substances exam.",
+        "flippedLogic": "He failed the geography exam."
+      },
+      {
+        "correct": "She loves science of substances class.",
+        "flippedLogic": "She loves literature class."
+      },
+      {
+        "correct": "science of substances explains why iron rusts.",
+        "flippedLogic": "Literature explains why iron rusts."
+      }
+    ],
+    "decoys": [
+      "geography",
+      "literature"
+    ],
+    "hebrew": "כימיה"
   },
   {
     "lemma": "chemotherapy",
@@ -3997,16 +4240,43 @@
     "l1Hebrew": "מחזור הדם, תפוצה"
   },
   {
-    "lemma": "civilization",
-    "level": 5,
-    "chillSentence": "They traveled far away from modern civilization into the forest.",
-    "sharpSentence": "Ancient Mesopotamian civilization developed some of the earliest known writing systems.",
-    "l2Rephrase": "an advanced human society",
-    "synonymDistractors": [
-      "a wild jungle",
-      "an empty desert"
+    "word": "civilization",
+    "difficulty": 5,
+    "sentences": [
+      "The ancient civilization built great cities.",
+      "Writing was key to early civilization.",
+      "The civilization lasted a thousand years."
     ],
-    "l1Hebrew": "ציוויליזציה"
+    "plainMeaning": "a human society with a high level of development",
+    "everyday": "advanced human society",
+    "everydays": [
+      "advanced society",
+      "advanced society",
+      "advanced society"
+    ],
+    "trueMeaningPair": {
+      "correct": "The ancient advanced society built great cities.",
+      "flippedLogic": "The ancient wilderness built great cities."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The ancient advanced society built great cities.",
+        "flippedLogic": "The ancient wilderness built great cities."
+      },
+      {
+        "correct": "Writing was key to early advanced society.",
+        "flippedLogic": "Writing was key to early wilderness."
+      },
+      {
+        "correct": "The advanced society lasted a thousand years.",
+        "flippedLogic": "The tribe lasted a thousand years."
+      }
+    ],
+    "decoys": [
+      "wilderness",
+      "tribe"
+    ],
+    "hebrew": "תרבות"
   },
   {
     "word": "clarify",
@@ -4048,16 +4318,43 @@
     "hebrew": "להבהיר"
   },
   {
-    "lemma": "classification",
-    "level": 5,
-    "chillSentence": "The classification of the music genre was quite difficult.",
-    "sharpSentence": "Biological classification organizes living organisms into hierarchical taxonomic ranks.",
-    "l2Rephrase": "sorting items into specific groups",
-    "synonymDistractors": [
-      "a random mix",
-      "total erasure"
+    "word": "classification",
+    "difficulty": 5,
+    "sentences": [
+      "The classification of plants is complex.",
+      "Each classification has clear rules.",
+      "The library changed its classification of books."
     ],
-    "l1Hebrew": "סיווג"
+    "plainMeaning": "the process of sorting things into groups by their features",
+    "everyday": "sorting into groups",
+    "everydays": [
+      "sorting into groups",
+      "sorting method",
+      "sorting system"
+    ],
+    "trueMeaningPair": {
+      "correct": "The sorting into groups of plants is complex.",
+      "flippedLogic": "The mixing of plants is complex."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The sorting into groups of plants is complex.",
+        "flippedLogic": "The mixing of plants is complex."
+      },
+      {
+        "correct": "Each sorting method has clear rules.",
+        "flippedLogic": "Each mixing has clear rules."
+      },
+      {
+        "correct": "The library changed its sorting system of books.",
+        "flippedLogic": "The library changed its mixing of books."
+      }
+    ],
+    "decoys": [
+      "mixing",
+      "removal"
+    ],
+    "hebrew": "סיווג"
   },
   {
     "word": "classify",
@@ -4595,16 +4892,43 @@
     "l1Hebrew": "פרשנות"
   },
   {
-    "lemma": "commodity",
-    "level": 5,
-    "chillSentence": "Clean drinking water became a rare commodity during the severe drought.",
-    "sharpSentence": "Global markets trade every basic commodity based on current supply and demand metrics.",
-    "l2Rephrase": "Raw material or valuable product for trade",
-    "synonymDistractors": [
-      "Digital camera",
-      "Hidden treasure"
+    "word": "commodity",
+    "difficulty": 5,
+    "sentences": [
+      "Oil is a valuable commodity.",
+      "The price of this commodity rose.",
+      "Wheat is a basic commodity."
     ],
-    "l1Hebrew": "סחורה"
+    "plainMeaning": "a product, such as oil or wheat, that is bought and sold",
+    "everyday": "product that is bought and sold",
+    "everydays": [
+      "traded product",
+      "traded product",
+      "traded product"
+    ],
+    "trueMeaningPair": {
+      "correct": "Oil is a valuable traded product.",
+      "flippedLogic": "Oil is a valuable service."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Oil is a valuable traded product.",
+        "flippedLogic": "Oil is a valuable service."
+      },
+      {
+        "correct": "The price of this traded product rose.",
+        "flippedLogic": "The price of this gift rose."
+      },
+      {
+        "correct": "Wheat is a basic traded product.",
+        "flippedLogic": "Wheat is a basic service."
+      }
+    ],
+    "decoys": [
+      "service",
+      "gift"
+    ],
+    "hebrew": "סחורה"
   },
   {
     "word": "commonly",

@@ -1,0 +1,410 @@
+[
+ {
+  "word": "aspect",
+  "sentences": [
+   "Cost is one important aspect of the plan.",
+   "Each aspect of the problem needs study.",
+   "The social aspect of the job is key."
+  ],
+  "plainMeaning": "one part or feature of a situation or idea",
+  "everyday": "part or feature of something",
+  "everydays": [
+   "part",
+   "part",
+   "side"
+  ],
+  "hebrew": "היבט",
+  "decoys": [
+   "whole",
+   "cause"
+  ],
+  "pairs": [
+   [
+    "Cost is one important part of the plan.",
+    "Cost is one important whole of the plan."
+   ],
+   [
+    "Each part of the problem needs study.",
+    "Each cause of the problem needs study."
+   ],
+   [
+    "The social side of the job is key.",
+    "The social cause of the job is key."
+   ]
+  ]
+ },
+ {
+  "word": "audit",
+  "sentences": [
+   "The company passed the yearly audit.",
+   "The tax office ordered a full audit.",
+   "The audit found no mistakes."
+  ],
+  "plainMeaning": "an official check of a company's accounts",
+  "everyday": "official check of accounts",
+  "everydays": [
+   "official check of its accounts",
+   "official check of the accounts",
+   "official check of the accounts"
+  ],
+  "hebrew": "ביקורת",
+  "decoys": [
+   "party",
+   "speech"
+  ],
+  "pairs": [
+   [
+    "The company passed the yearly official check of its accounts.",
+    "The company passed the yearly party."
+   ],
+   [
+    "The tax office ordered a full official check of the accounts.",
+    "The tax office ordered a full speech."
+   ],
+   [
+    "The official check of the accounts found no mistakes.",
+    "The speech found no mistakes."
+   ]
+  ]
+ },
+ {
+  "word": "authority",
+  "sentences": [
+   "The police have the authority to arrest people.",
+   "She spoke with great authority.",
+   "The teacher has authority in the classroom."
+  ],
+  "plainMeaning": "the power to give orders or make decisions",
+  "everyday": "power to give orders",
+  "everydays": [
+   "legal power",
+   "confidence and power",
+   "power"
+  ],
+  "hebrew": "סמכות",
+  "decoys": [
+   "weakness",
+   "servant"
+  ],
+  "pairs": [
+   [
+    "The police have the legal power to arrest people.",
+    "The police have the weakness to arrest people."
+   ],
+   [
+    "She spoke with great confidence and power.",
+    "She spoke with great weakness."
+   ],
+   [
+    "The teacher has power in the classroom.",
+    "The teacher has weakness in the classroom."
+   ]
+  ]
+ },
+ {
+  "word": "autonomy",
+  "sentences": [
+   "The region wants more autonomy.",
+   "Workers value autonomy in their jobs.",
+   "Teenagers seek autonomy from their parents."
+  ],
+  "plainMeaning": "the freedom to govern or manage yourself",
+  "everyday": "freedom to make your own decisions",
+  "everydays": [
+   "freedom to rule itself",
+   "freedom to decide",
+   "independence"
+  ],
+  "hebrew": "אוטונומיה",
+  "decoys": [
+   "control",
+   "dependence"
+  ],
+  "pairs": [
+   [
+    "The region wants more freedom to rule itself.",
+    "The region wants more control."
+   ],
+   [
+    "Workers value freedom to decide in their jobs.",
+    "Workers value dependence in their jobs."
+   ],
+   [
+    "Teenagers seek independence from their parents.",
+    "Teenagers seek control from their parents."
+   ]
+  ]
+ },
+ {
+  "word": "availability",
+  "sentences": [
+   "The availability of water is limited.",
+   "Check the availability of rooms first.",
+   "Her availability is limited this week."
+  ],
+  "plainMeaning": "the state of being ready to be used or obtained",
+  "everyday": "being ready to use or get",
+  "everydays": [
+   "supply",
+   "supply",
+   "free time"
+  ],
+  "hebrew": "זמינות",
+  "decoys": [
+   "shortage",
+   "price"
+  ],
+  "pairs": [
+   [
+    "The supply of water is limited.",
+    "The shortage of water is limited."
+   ],
+   [
+    "Check the supply of rooms first.",
+    "Check the price of rooms first."
+   ],
+   [
+    "Her free time is limited this week.",
+    "Her shortage is limited this week."
+   ]
+  ]
+ },
+ {
+  "word": "bacteria",
+  "sentences": [
+   "Some bacteria are harmful.",
+   "The bacteria multiply quickly in warm food.",
+   "Soap removes bacteria from your hands."
+  ],
+  "plainMeaning": "very small living things, some of which cause disease",
+  "everyday": "tiny living things that can cause disease",
+  "everydays": [
+   "tiny germs",
+   "tiny germs",
+   "tiny germs"
+  ],
+  "hebrew": "חיידקים",
+  "decoys": [
+   "vitamins",
+   "minerals"
+  ],
+  "pairs": [
+   [
+    "Some tiny germs are harmful.",
+    "Some vitamins are harmful."
+   ],
+   [
+    "The tiny germs multiply quickly in warm food.",
+    "The minerals multiply quickly in warm food."
+   ],
+   [
+    "Soap removes tiny germs from your hands.",
+    "Soap removes minerals from your hands."
+   ]
+  ]
+ },
+ {
+  "word": "biology",
+  "sentences": [
+   "She teaches biology at school.",
+   "He chose to study biology.",
+   "Modern biology uses advanced tools."
+  ],
+  "plainMeaning": "the science that studies living things",
+  "everyday": "study of living things",
+  "everydays": [
+   "science of life",
+   "science of life",
+   "science of life"
+  ],
+  "hebrew": "ביולוגיה",
+  "decoys": [
+   "physics",
+   "history"
+  ],
+  "pairs": [
+   [
+    "She teaches science of life at school.",
+    "She teaches physics at school."
+   ],
+   [
+    "He chose to study science of life.",
+    "He chose to study history."
+   ],
+   [
+    "Modern science of life uses advanced tools.",
+    "Modern history uses advanced tools."
+   ]
+  ]
+ },
+ {
+  "word": "calculation",
+  "sentences": [
+   "Her calculation was correct.",
+   "A quick calculation showed the cost.",
+   "The calculation took five minutes."
+  ],
+  "plainMeaning": "the process of working out an amount using math",
+  "everyday": "working out a number",
+  "everydays": [
+   "math working",
+   "math working",
+   "math working"
+  ],
+  "hebrew": "חישוב",
+  "decoys": [
+   "guess",
+   "mistake"
+  ],
+  "pairs": [
+   [
+    "Her math working was correct.",
+    "Her guess was correct."
+   ],
+   [
+    "A quick math working showed the cost.",
+    "A quick guess showed the cost."
+   ],
+   [
+    "The math working took five minutes.",
+    "The mistake took five minutes."
+   ]
+  ]
+ },
+ {
+  "word": "chemistry",
+  "sentences": [
+   "He failed the chemistry exam.",
+   "She loves chemistry class.",
+   "chemistry explains why iron rusts."
+  ],
+  "plainMeaning": "the science that studies substances and how they change",
+  "everyday": "study of substances and reactions",
+  "everydays": [
+   "science of substances",
+   "science of substances",
+   "science of substances"
+  ],
+  "hebrew": "כימיה",
+  "decoys": [
+   "geography",
+   "literature"
+  ],
+  "pairs": [
+   [
+    "He failed the science of substances exam.",
+    "He failed the geography exam."
+   ],
+   [
+    "She loves science of substances class.",
+    "She loves literature class."
+   ],
+   [
+    "science of substances explains why iron rusts.",
+    "Literature explains why iron rusts."
+   ]
+  ]
+ },
+ {
+  "word": "civilization",
+  "sentences": [
+   "The ancient civilization built great cities.",
+   "Writing was key to early civilization.",
+   "The civilization lasted a thousand years."
+  ],
+  "plainMeaning": "a human society with a high level of development",
+  "everyday": "advanced human society",
+  "everydays": [
+   "advanced society",
+   "advanced society",
+   "advanced society"
+  ],
+  "hebrew": "תרבות",
+  "decoys": [
+   "wilderness",
+   "tribe"
+  ],
+  "pairs": [
+   [
+    "The ancient advanced society built great cities.",
+    "The ancient wilderness built great cities."
+   ],
+   [
+    "Writing was key to early advanced society.",
+    "Writing was key to early wilderness."
+   ],
+   [
+    "The advanced society lasted a thousand years.",
+    "The tribe lasted a thousand years."
+   ]
+  ]
+ },
+ {
+  "word": "classification",
+  "sentences": [
+   "The classification of plants is complex.",
+   "Each classification has clear rules.",
+   "The library changed its classification of books."
+  ],
+  "plainMeaning": "the process of sorting things into groups by their features",
+  "everyday": "sorting into groups",
+  "everydays": [
+   "sorting into groups",
+   "sorting method",
+   "sorting system"
+  ],
+  "hebrew": "סיווג",
+  "decoys": [
+   "mixing",
+   "removal"
+  ],
+  "pairs": [
+   [
+    "The sorting into groups of plants is complex.",
+    "The mixing of plants is complex."
+   ],
+   [
+    "Each sorting method has clear rules.",
+    "Each mixing has clear rules."
+   ],
+   [
+    "The library changed its sorting system of books.",
+    "The library changed its mixing of books."
+   ]
+  ]
+ },
+ {
+  "word": "commodity",
+  "sentences": [
+   "Oil is a valuable commodity.",
+   "The price of this commodity rose.",
+   "Wheat is a basic commodity."
+  ],
+  "plainMeaning": "a product, such as oil or wheat, that is bought and sold",
+  "everyday": "product that is bought and sold",
+  "everydays": [
+   "traded product",
+   "traded product",
+   "traded product"
+  ],
+  "hebrew": "סחורה",
+  "decoys": [
+   "service",
+   "gift"
+  ],
+  "pairs": [
+   [
+    "Oil is a valuable traded product.",
+    "Oil is a valuable service."
+   ],
+   [
+    "The price of this traded product rose.",
+    "The price of this gift rose."
+   ],
+   [
+    "Wheat is a basic traded product.",
+    "Wheat is a basic service."
+   ]
+  ]
+ }
+]
