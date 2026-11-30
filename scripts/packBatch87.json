@@ -1,0 +1,410 @@
+[
+ {
+  "word": "equation",
+  "sentences": [
+   "The student solved the equation.",
+   "This equation has two unknown numbers.",
+   "She wrote the equation on the board."
+  ],
+  "plainMeaning": "a statement in math that two amounts are equal",
+  "everyday": "math statement that two things are equal",
+  "everydays": [
+   "math statement",
+   "math statement",
+   "math statement"
+  ],
+  "hebrew": "משוואה",
+  "decoys": [
+   "sentence",
+   "graph"
+  ],
+  "pairs": [
+   [
+    "The student solved the math statement.",
+    "The student solved the sentence."
+   ],
+   [
+    "This math statement has two unknown numbers.",
+    "This graph has two unknown numbers."
+   ],
+   [
+    "She wrote the math statement on the board.",
+    "She wrote the graph on the board."
+   ]
+  ]
+ },
+ {
+  "word": "gesture",
+  "sentences": [
+   "He made a friendly gesture.",
+   "The gesture told us to stop.",
+   "A simple gesture can show respect."
+  ],
+  "plainMeaning": "a movement of the hand or body that shows a feeling or idea",
+  "everyday": "movement that shows a meaning",
+  "everydays": [
+   "hand movement",
+   "hand movement",
+   "body movement"
+  ],
+  "hebrew": "מחווה",
+  "decoys": [
+   "word",
+   "sound"
+  ],
+  "pairs": [
+   [
+    "He made a friendly hand movement.",
+    "He made a friendly word."
+   ],
+   [
+    "The hand movement told us to stop.",
+    "The sound told us to stop."
+   ],
+   [
+    "A simple body movement can show respect.",
+    "A simple word can show respect."
+   ]
+  ]
+ },
+ {
+  "word": "inflation",
+  "sentences": [
+   "Rising inflation makes food more expensive.",
+   "The bank is trying to control inflation.",
+   "High inflation hurts people on low incomes."
+  ],
+  "plainMeaning": "a general rise in the prices of goods and services",
+  "everyday": "general rise in prices",
+  "everydays": [
+   "general price growth",
+   "rising prices",
+   "rising prices"
+  ],
+  "hebrew": "אינפלציה",
+  "decoys": [
+   "growth",
+   "tax"
+  ],
+  "pairs": [
+   [
+    "Rising general price growth makes food more expensive.",
+    "Rising tax makes food more expensive."
+   ],
+   [
+    "The bank is trying to control rising prices.",
+    "The bank is trying to control tax."
+   ],
+   [
+    "High rising prices hurts people on low incomes.",
+    "High tax hurts people on low incomes."
+   ]
+  ]
+ },
+ {
+  "word": "therapy",
+  "sentences": [
+   "She started therapy after the accident.",
+   "The therapy helped him walk again.",
+   "Speech therapy improved her voice."
+  ],
+  "plainMeaning": "a treatment that helps a person recover from an illness or problem",
+  "everyday": "treatment for an illness",
+  "everydays": [
+   "treatment",
+   "treatment",
+   "treatment"
+  ],
+  "hebrew": "טיפול",
+  "decoys": [
+   "disease",
+   "injury"
+  ],
+  "pairs": [
+   [
+    "She started treatment after the accident.",
+    "She started injury after the accident."
+   ],
+   [
+    "The treatment helped him walk again.",
+    "The disease helped him walk again."
+   ],
+   [
+    "Speech treatment improved her voice.",
+    "Speech disease improved her voice."
+   ]
+  ]
+ },
+ {
+  "word": "fortune",
+  "sentences": [
+   "He made a fortune in business.",
+   "The house cost a fortune.",
+   "She spent a fortune on clothes."
+  ],
+  "plainMeaning": "a very large amount of money",
+  "everyday": "large amount of money",
+  "everydays": [
+   "huge amount of money",
+   "huge amount of money",
+   "huge amount of money"
+  ],
+  "hebrew": "הון",
+  "decoys": [
+   "debt",
+   "budget"
+  ],
+  "pairs": [
+   [
+    "He made a huge amount of money in business.",
+    "He made a debt in business."
+   ],
+   [
+    "The house cost a huge amount of money.",
+    "The house cost a debt."
+   ],
+   [
+    "She spent a huge amount of money on clothes.",
+    "She spent a budget on clothes."
+   ]
+  ]
+ },
+ {
+  "word": "participation",
+  "sentences": [
+   "Student participation is part of the grade.",
+   "Your participation in the study is voluntary.",
+   "The teacher encouraged class participation."
+  ],
+  "plainMeaning": "the act of taking part in an activity",
+  "everyday": "taking part in something",
+  "everydays": [
+   "active taking part",
+   "taking part",
+   "taking part"
+  ],
+  "hebrew": "השתתפות",
+  "decoys": [
+   "absence",
+   "observation"
+  ],
+  "pairs": [
+   [
+    "Student active taking part is part of the grade.",
+    "Student absence is part of the grade."
+   ],
+   [
+    "Your taking part in the study is voluntary.",
+    "Your absence in the study is voluntary."
+   ],
+   [
+    "The teacher encouraged class taking part.",
+    "The teacher encouraged class absence."
+   ]
+  ]
+ },
+ {
+  "word": "clause",
+  "sentences": [
+   "The contract has a clause about payment.",
+   "She read the clause carefully.",
+   "This clause protects the tenant."
+  ],
+  "plainMeaning": "a separate part of a contract, law or sentence",
+  "everyday": "part of a contract or sentence",
+  "everydays": [
+   "separate part",
+   "separate part",
+   "separate part"
+  ],
+  "hebrew": "סעיף",
+  "decoys": [
+   "title",
+   "signature"
+  ],
+  "pairs": [
+   [
+    "The contract has a separate part about payment.",
+    "The contract has a title about payment."
+   ],
+   [
+    "She read the separate part carefully.",
+    "She read the signature carefully."
+   ],
+   [
+    "This separate part protects the tenant.",
+    "This signature protects the tenant."
+   ]
+  ]
+ },
+ {
+  "word": "maintenance",
+  "sentences": [
+   "The road needs regular maintenance.",
+   "The maintenance of the building is costly.",
+   "The machine requires careful maintenance."
+  ],
+  "plainMeaning": "the work needed to keep something in good condition",
+  "everyday": "keeping something in good condition",
+  "everydays": [
+   "repair work",
+   "upkeep",
+   "repair work"
+  ],
+  "hebrew": "תחזוקה",
+  "decoys": [
+   "damage",
+   "purchase"
+  ],
+  "pairs": [
+   [
+    "The road needs regular repair work.",
+    "The road needs regular damage."
+   ],
+   [
+    "The upkeep of the building is costly.",
+    "The damage of the building is costly."
+   ],
+   [
+    "The machine requires careful repair work.",
+    "The machine requires careful purchase."
+   ]
+  ]
+ },
+ {
+  "word": "genetic",
+  "sentences": [
+   "The disease is genetic.",
+   "Her eye color is genetic.",
+   "The condition is partly genetic."
+  ],
+  "plainMeaning": "connected with genes, the parts of cells that pass traits from parents",
+  "everyday": "related to genes",
+  "everydays": [
+   "inherited",
+   "inherited",
+   "related to genes"
+  ],
+  "hebrew": "גנטי",
+  "decoys": [
+   "social",
+   "cultural"
+  ],
+  "pairs": [
+   [
+    "The disease is inherited.",
+    "The disease is social."
+   ],
+   [
+    "Her eye color is inherited.",
+    "Her eye color is cultural."
+   ],
+   [
+    "The condition is partly related to genes.",
+    "The condition is partly social."
+   ]
+  ]
+ },
+ {
+  "word": "literary",
+  "sentences": [
+   "The style of the book is literary.",
+   "Her interests are mostly literary.",
+   "The prize is literary."
+  ],
+  "plainMeaning": "connected with books, poems and other writing",
+  "everyday": "related to literature",
+  "everydays": [
+   "related to books",
+   "about books and writing",
+   "for books and writing"
+  ],
+  "hebrew": "ספרותי",
+  "decoys": [
+   "scientific",
+   "musical"
+  ],
+  "pairs": [
+   [
+    "The style of the book is related to books.",
+    "The style of the book is scientific."
+   ],
+   [
+    "Her interests are mostly about books and writing.",
+    "Her interests are mostly musical."
+   ],
+   [
+    "The prize is for books and writing.",
+    "The prize is scientific."
+   ]
+  ]
+ },
+ {
+  "word": "classical",
+  "sentences": [
+   "The building is classical in style.",
+   "His taste in music is classical.",
+   "The architecture is classical."
+  ],
+  "plainMeaning": "traditional in style, or connected with ancient Greece and Rome",
+  "everyday": "of ancient Greece or Rome or traditional",
+  "everydays": [
+   "ancient in style",
+   "traditional",
+   "ancient in style"
+  ],
+  "hebrew": "קלאסי",
+  "decoys": [
+   "modern",
+   "casual"
+  ],
+  "pairs": [
+   [
+    "The building is ancient in style in style.",
+    "The building is modern in style."
+   ],
+   [
+    "His taste in music is traditional.",
+    "His taste in music is casual."
+   ],
+   [
+    "The architecture is ancient in style.",
+    "The architecture is modern."
+   ]
+  ]
+ },
+ {
+  "word": "psychological",
+  "sentences": [
+   "The effects of stress are psychological.",
+   "Her pain was mostly psychological.",
+   "The damage was psychological."
+  ],
+  "plainMeaning": "connected with the mind and how people think and feel",
+  "everyday": "related to the mind",
+  "everydays": [
+   "related to the mind",
+   "in the mind",
+   "mental"
+  ],
+  "hebrew": "פסיכולוגי",
+  "decoys": [
+   "physical",
+   "legal"
+  ],
+  "pairs": [
+   [
+    "The effects of stress are related to the mind.",
+    "The effects of stress are physical."
+   ],
+   [
+    "Her pain was mostly in the mind.",
+    "Her pain was mostly physical."
+   ],
+   [
+    "The damage was mental.",
+    "The damage was legal."
+   ]
+  ]
+ }
+]

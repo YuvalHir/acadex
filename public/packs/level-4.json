@@ -16867,16 +16867,43 @@
     "hebrew": "גלריה"
   },
   {
-    "lemma": "genetic",
-    "level": 4,
-    "chillSentence": "Her natural athletic ability seems to be purely genetic.",
-    "sharpSentence": "Researchers analyzed the genetic sequence to identify potential mutations causing the rare disease.",
-    "l2Rephrase": "relating to genes and heredity",
-    "synonymDistractors": [
-      "socially learned behavior",
-      "environmentally induced trait"
+    "word": "genetic",
+    "difficulty": 4,
+    "sentences": [
+      "The disease is genetic.",
+      "Her eye color is genetic.",
+      "The condition is partly genetic."
     ],
-    "l1Hebrew": "גנטי"
+    "plainMeaning": "connected with genes, the parts of cells that pass traits from parents",
+    "everyday": "related to genes",
+    "everydays": [
+      "inherited",
+      "inherited",
+      "related to genes"
+    ],
+    "trueMeaningPair": {
+      "correct": "The disease is inherited.",
+      "flippedLogic": "The disease is social."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The disease is inherited.",
+        "flippedLogic": "The disease is social."
+      },
+      {
+        "correct": "Her eye color is inherited.",
+        "flippedLogic": "Her eye color is cultural."
+      },
+      {
+        "correct": "The condition is partly related to genes.",
+        "flippedLogic": "The condition is partly social."
+      }
+    ],
+    "decoys": [
+      "social",
+      "cultural"
+    ],
+    "hebrew": "גנטי"
   },
   {
     "word": "aggressive",
@@ -16969,16 +16996,43 @@
     "l1Hebrew": "פורמט"
   },
   {
-    "lemma": "literary",
-    "level": 4,
-    "chillSentence": "She loves reading classic literary works during the winter.",
-    "sharpSentence": "The professor focused his research on the literary devices used in Victorian poetry.",
-    "l2Rephrase": "connected with literature and books",
-    "synonymDistractors": [
-      "scientific data",
-      "mathematical theory"
+    "word": "literary",
+    "difficulty": 4,
+    "sentences": [
+      "The style of the book is literary.",
+      "Her interests are mostly literary.",
+      "The prize is literary."
     ],
-    "l1Hebrew": "ספרותי"
+    "plainMeaning": "connected with books, poems and other writing",
+    "everyday": "related to literature",
+    "everydays": [
+      "related to books",
+      "about books and writing",
+      "for books and writing"
+    ],
+    "trueMeaningPair": {
+      "correct": "The style of the book is related to books.",
+      "flippedLogic": "The style of the book is scientific."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The style of the book is related to books.",
+        "flippedLogic": "The style of the book is scientific."
+      },
+      {
+        "correct": "Her interests are mostly about books and writing.",
+        "flippedLogic": "Her interests are mostly musical."
+      },
+      {
+        "correct": "The prize is for books and writing.",
+        "flippedLogic": "The prize is scientific."
+      }
+    ],
+    "decoys": [
+      "scientific",
+      "musical"
+    ],
+    "hebrew": "ספרותי"
   },
   {
     "lemma": "govern",
@@ -17278,16 +17332,43 @@
     "hebrew": "פיצוי"
   },
   {
-    "lemma": "classical",
-    "level": 4,
-    "chillSentence": "She loves listening to relaxing classical music while studying.",
-    "sharpSentence": "Classical mechanics accurately predicts macroscopic physical phenomena under standard gravitational conditions.",
-    "l2Rephrase": "traditional art from the past",
-    "synonymDistractors": [
-      "modern futuristic style",
-      "temporary digital trend"
+    "word": "classical",
+    "difficulty": 4,
+    "sentences": [
+      "The building is classical in style.",
+      "His taste in music is classical.",
+      "The architecture is classical."
     ],
-    "l1Hebrew": "קלאסי"
+    "plainMeaning": "traditional in style, or connected with ancient Greece and Rome",
+    "everyday": "of ancient Greece or Rome or traditional",
+    "everydays": [
+      "ancient in style",
+      "traditional",
+      "ancient in style"
+    ],
+    "trueMeaningPair": {
+      "correct": "The building is ancient in style in style.",
+      "flippedLogic": "The building is modern in style."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The building is ancient in style in style.",
+        "flippedLogic": "The building is modern in style."
+      },
+      {
+        "correct": "His taste in music is traditional.",
+        "flippedLogic": "His taste in music is casual."
+      },
+      {
+        "correct": "The architecture is ancient in style.",
+        "flippedLogic": "The architecture is modern."
+      }
+    ],
+    "decoys": [
+      "modern",
+      "casual"
+    ],
+    "hebrew": "קלאסי"
   },
   {
     "lemma": "weigh",
@@ -17494,28 +17575,82 @@
     "l1Hebrew": "בְּאֹפֶן מְלֻלִי / לְמַעֲשֶׂה"
   },
   {
-    "lemma": "equation",
-    "level": 4,
-    "chillSentence": "Balancing my monthly budget feels like solving a hard math equation.",
-    "sharpSentence": "Einstein developed a famous physical equation linking mass directly to internal energy.",
-    "l2Rephrase": "A mathematical statement showing equal values.",
-    "synonymDistractors": [
-      "unsolved random question",
-      "descriptive paragraph text"
+    "word": "equation",
+    "difficulty": 4,
+    "sentences": [
+      "The student solved the equation.",
+      "This equation has two unknown numbers.",
+      "She wrote the equation on the board."
     ],
-    "l1Hebrew": "מְאַוָּוָה / מַשְׂוָאָה"
+    "plainMeaning": "a statement in math that two amounts are equal",
+    "everyday": "math statement that two things are equal",
+    "everydays": [
+      "math statement",
+      "math statement",
+      "math statement"
+    ],
+    "trueMeaningPair": {
+      "correct": "The student solved the math statement.",
+      "flippedLogic": "The student solved the sentence."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The student solved the math statement.",
+        "flippedLogic": "The student solved the sentence."
+      },
+      {
+        "correct": "This math statement has two unknown numbers.",
+        "flippedLogic": "This graph has two unknown numbers."
+      },
+      {
+        "correct": "She wrote the math statement on the board.",
+        "flippedLogic": "She wrote the graph on the board."
+      }
+    ],
+    "decoys": [
+      "sentence",
+      "graph"
+    ],
+    "hebrew": "משוואה"
   },
   {
-    "lemma": "gesture",
-    "level": 4,
-    "chillSentence": "Buying her coffee was a nice gesture after a long day.",
-    "sharpSentence": "Modern touchscreens detect every subtle swipe gesture using capacitive grid sensors.",
-    "l2Rephrase": "A movement expressing meaning or intent.",
-    "synonymDistractors": [
-      "static object placement",
-      "loud vocal command"
+    "word": "gesture",
+    "difficulty": 4,
+    "sentences": [
+      "He made a friendly gesture.",
+      "The gesture told us to stop.",
+      "A simple gesture can show respect."
     ],
-    "l1Hebrew": "תְּנוּעַה (מחווה)"
+    "plainMeaning": "a movement of the hand or body that shows a feeling or idea",
+    "everyday": "movement that shows a meaning",
+    "everydays": [
+      "hand movement",
+      "hand movement",
+      "body movement"
+    ],
+    "trueMeaningPair": {
+      "correct": "He made a friendly hand movement.",
+      "flippedLogic": "He made a friendly word."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He made a friendly hand movement.",
+        "flippedLogic": "He made a friendly word."
+      },
+      {
+        "correct": "The hand movement told us to stop.",
+        "flippedLogic": "The sound told us to stop."
+      },
+      {
+        "correct": "A simple body movement can show respect.",
+        "flippedLogic": "A simple word can show respect."
+      }
+    ],
+    "decoys": [
+      "word",
+      "sound"
+    ],
+    "hebrew": "מחווה"
   },
   {
     "lemma": "entertain",
@@ -17608,16 +17743,43 @@
     "hebrew": "להקצות"
   },
   {
-    "lemma": "inflation",
-    "level": 4,
-    "chillSentence": "Rising prices due to inflation make grocery shopping much harder now.",
-    "sharpSentence": "Economic analysts monitor consumer price indexes closely to track sudden currency inflation rates.",
-    "l2Rephrase": "General increase in prices over time.",
-    "synonymDistractors": [
-      "deflationary price drop",
-      "economic stability measure"
+    "word": "inflation",
+    "difficulty": 4,
+    "sentences": [
+      "Rising inflation makes food more expensive.",
+      "The bank is trying to control inflation.",
+      "High inflation hurts people on low incomes."
     ],
-    "l1Hebrew": "אִינְפְלַצְיָה (הַתְיָקְרוּת)"
+    "plainMeaning": "a general rise in the prices of goods and services",
+    "everyday": "general rise in prices",
+    "everydays": [
+      "general price growth",
+      "rising prices",
+      "rising prices"
+    ],
+    "trueMeaningPair": {
+      "correct": "Rising general price growth makes food more expensive.",
+      "flippedLogic": "Rising tax makes food more expensive."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Rising general price growth makes food more expensive.",
+        "flippedLogic": "Rising tax makes food more expensive."
+      },
+      {
+        "correct": "The bank is trying to control rising prices.",
+        "flippedLogic": "The bank is trying to control tax."
+      },
+      {
+        "correct": "High rising prices hurts people on low incomes.",
+        "flippedLogic": "High tax hurts people on low incomes."
+      }
+    ],
+    "decoys": [
+      "growth",
+      "tax"
+    ],
+    "hebrew": "אינפלציה"
   },
   {
     "word": "historic",
@@ -17737,16 +17899,43 @@
     "hebrew": "מרוחק"
   },
   {
-    "lemma": "therapy",
-    "level": 4,
-    "chillSentence": "Physical therapy helps my grandmother walk without any sharp pain.",
-    "sharpSentence": "Cognitive behavioral therapy remains an effective clinical intervention for managing chronic anxiety disorders.",
-    "l2Rephrase": "treatment intended to heal a condition",
-    "synonymDistractors": [
-      "rapid diagnosis",
-      "preventative surgery"
+    "word": "therapy",
+    "difficulty": 4,
+    "sentences": [
+      "She started therapy after the accident.",
+      "The therapy helped him walk again.",
+      "Speech therapy improved her voice."
     ],
-    "l1Hebrew": "טיפול"
+    "plainMeaning": "a treatment that helps a person recover from an illness or problem",
+    "everyday": "treatment for an illness",
+    "everydays": [
+      "treatment",
+      "treatment",
+      "treatment"
+    ],
+    "trueMeaningPair": {
+      "correct": "She started treatment after the accident.",
+      "flippedLogic": "She started injury after the accident."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She started treatment after the accident.",
+        "flippedLogic": "She started injury after the accident."
+      },
+      {
+        "correct": "The treatment helped him walk again.",
+        "flippedLogic": "The disease helped him walk again."
+      },
+      {
+        "correct": "Speech treatment improved her voice.",
+        "flippedLogic": "Speech disease improved her voice."
+      }
+    ],
+    "decoys": [
+      "disease",
+      "injury"
+    ],
+    "hebrew": "טיפול"
   },
   {
     "lemma": "orange",
@@ -18228,16 +18417,43 @@
     "hebrew": "משורר"
   },
   {
-    "lemma": "fortune",
-    "level": 4,
-    "chillSentence": "Finding a twenty dollar bill in my jacket felt like fortune.",
-    "sharpSentence": "Investments in emerging biotechnology markets generated a substantial fortune for early backers.",
-    "l2Rephrase": "large amount of money or luck",
-    "synonymDistractors": [
-      "small debt",
-      "bad weather"
+    "word": "fortune",
+    "difficulty": 4,
+    "sentences": [
+      "He made a fortune in business.",
+      "The house cost a fortune.",
+      "She spent a fortune on clothes."
     ],
-    "l1Hebrew": "מזל, הון רב"
+    "plainMeaning": "a very large amount of money",
+    "everyday": "large amount of money",
+    "everydays": [
+      "huge amount of money",
+      "huge amount of money",
+      "huge amount of money"
+    ],
+    "trueMeaningPair": {
+      "correct": "He made a huge amount of money in business.",
+      "flippedLogic": "He made a debt in business."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He made a huge amount of money in business.",
+        "flippedLogic": "He made a debt in business."
+      },
+      {
+        "correct": "The house cost a huge amount of money.",
+        "flippedLogic": "The house cost a debt."
+      },
+      {
+        "correct": "She spent a huge amount of money on clothes.",
+        "flippedLogic": "She spent a budget on clothes."
+      }
+    ],
+    "decoys": [
+      "debt",
+      "budget"
+    ],
+    "hebrew": "הון"
   },
   {
     "word": "ceremony",
@@ -18474,17 +18690,43 @@
     "hebrew": "חוקר"
   },
   {
-    "lemma": "psychological",
-    "level": 4,
-    "chillSentence": "Stress can have a major psychological impact on your daily life.",
-    "sharpSentence": "The clinical trial evaluated the psychological factors influencing chronic pain management.",
-    "l2Property": "relating to the human mind",
-    "l2Rephrase": "relating to the human mind",
-    "synonymDistractors": [
-      "purely physical",
-      "purely economic"
+    "word": "psychological",
+    "difficulty": 4,
+    "sentences": [
+      "The effects of stress are psychological.",
+      "Her pain was mostly psychological.",
+      "The damage was psychological."
     ],
-    "l1Hebrew": "פסיכולוגי"
+    "plainMeaning": "connected with the mind and how people think and feel",
+    "everyday": "related to the mind",
+    "everydays": [
+      "related to the mind",
+      "in the mind",
+      "mental"
+    ],
+    "trueMeaningPair": {
+      "correct": "The effects of stress are related to the mind.",
+      "flippedLogic": "The effects of stress are physical."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The effects of stress are related to the mind.",
+        "flippedLogic": "The effects of stress are physical."
+      },
+      {
+        "correct": "Her pain was mostly in the mind.",
+        "flippedLogic": "Her pain was mostly physical."
+      },
+      {
+        "correct": "The damage was mental.",
+        "flippedLogic": "The damage was legal."
+      }
+    ],
+    "decoys": [
+      "physical",
+      "legal"
+    ],
+    "hebrew": "פסיכולוגי"
   },
   {
     "word": "dramatically",
@@ -18616,28 +18858,82 @@
     "hebrew": "שותפות"
   },
   {
-    "lemma": "participation",
-    "level": 4,
-    "chillSentence": "Student participation in the after-school art club was very high.",
-    "sharpSentence": "Active community participation is essential for validating the environmental impact assessment data.",
-    "l2Rephrase": "The action of taking part in something.",
-    "synonymDistractors": [
-      "total avoidance",
-      "silent observation"
+    "word": "participation",
+    "difficulty": 4,
+    "sentences": [
+      "Student participation is part of the grade.",
+      "Your participation in the study is voluntary.",
+      "The teacher encouraged class participation."
     ],
-    "l1Hebrew": "הִשְׁתַּתְּפוּת"
+    "plainMeaning": "the act of taking part in an activity",
+    "everyday": "taking part in something",
+    "everydays": [
+      "active taking part",
+      "taking part",
+      "taking part"
+    ],
+    "trueMeaningPair": {
+      "correct": "Student active taking part is part of the grade.",
+      "flippedLogic": "Student absence is part of the grade."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Student active taking part is part of the grade.",
+        "flippedLogic": "Student absence is part of the grade."
+      },
+      {
+        "correct": "Your taking part in the study is voluntary.",
+        "flippedLogic": "Your absence in the study is voluntary."
+      },
+      {
+        "correct": "The teacher encouraged class taking part.",
+        "flippedLogic": "The teacher encouraged class absence."
+      }
+    ],
+    "decoys": [
+      "absence",
+      "observation"
+    ],
+    "hebrew": "השתתפות"
   },
   {
-    "lemma": "clause",
-    "level": 4,
-    "chillSentence": "She carefully read every single clause in the apartment lease.",
-    "sharpSentence": "The legal contract contained a strict confidentiality clause regarding proprietary source code.",
-    "l2Rephrase": "A particular section in a written document.",
-    "synonymDistractors": [
-      "entire document",
-      "missing page"
+    "word": "clause",
+    "difficulty": 4,
+    "sentences": [
+      "The contract has a clause about payment.",
+      "She read the clause carefully.",
+      "This clause protects the tenant."
     ],
-    "l1Hebrew": "סְעִיף"
+    "plainMeaning": "a separate part of a contract, law or sentence",
+    "everyday": "part of a contract or sentence",
+    "everydays": [
+      "separate part",
+      "separate part",
+      "separate part"
+    ],
+    "trueMeaningPair": {
+      "correct": "The contract has a separate part about payment.",
+      "flippedLogic": "The contract has a title about payment."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The contract has a separate part about payment.",
+        "flippedLogic": "The contract has a title about payment."
+      },
+      {
+        "correct": "She read the separate part carefully.",
+        "flippedLogic": "She read the signature carefully."
+      },
+      {
+        "correct": "This separate part protects the tenant.",
+        "flippedLogic": "This signature protects the tenant."
+      }
+    ],
+    "decoys": [
+      "title",
+      "signature"
+    ],
+    "hebrew": "סעיף"
   },
   {
     "word": "penalty",
@@ -19256,16 +19552,43 @@
     "hebrew": "דמוקרטי"
   },
   {
-    "lemma": "maintenance",
-    "level": 4,
-    "chillSentence": "Regular maintenance keeps our old family car running smoothly every day.",
-    "sharpSentence": "Routine maintenance of laboratory equipment is essential for obtaining accurate and reproducible experimental data.",
-    "l2Rephrase": "keeping something in good condition",
-    "synonymDistractors": [
-      "destruction",
-      "neglect"
+    "word": "maintenance",
+    "difficulty": 4,
+    "sentences": [
+      "The road needs regular maintenance.",
+      "The maintenance of the building is costly.",
+      "The machine requires careful maintenance."
     ],
-    "l1Hebrew": "תחזוקה"
+    "plainMeaning": "the work needed to keep something in good condition",
+    "everyday": "keeping something in good condition",
+    "everydays": [
+      "repair work",
+      "upkeep",
+      "repair work"
+    ],
+    "trueMeaningPair": {
+      "correct": "The road needs regular repair work.",
+      "flippedLogic": "The road needs regular damage."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The road needs regular repair work.",
+        "flippedLogic": "The road needs regular damage."
+      },
+      {
+        "correct": "The upkeep of the building is costly.",
+        "flippedLogic": "The damage of the building is costly."
+      },
+      {
+        "correct": "The machine requires careful repair work.",
+        "flippedLogic": "The machine requires careful purchase."
+      }
+    ],
+    "decoys": [
+      "damage",
+      "purchase"
+    ],
+    "hebrew": "תחזוקה"
   },
   {
     "lemma": "consequently",
