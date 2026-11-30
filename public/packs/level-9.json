@@ -2135,7 +2135,7 @@
         "flippedLogic": "She did it partly for fun."
       },
       {
-        "correct": "The story is only invented.",
+        "correct": "The story is entirely made up.",
         "flippedLogic": "The story is partly invented."
       }
     ],
@@ -2681,7 +2681,7 @@
         "flippedLogic": "The dots appear in rows."
       },
       {
-        "correct": "He by chance opened a book.",
+        "correct": "He opened a book by chance.",
         "flippedLogic": "He carefully opened a book."
       }
     ],
@@ -4984,7 +4984,7 @@
         "flippedLogic": "He dug a deep hole."
       },
       {
-        "correct": "Children play in the not deep end.",
+        "correct": "Children play in the end where it is not deep.",
         "flippedLogic": "Children play in the deep end."
       }
     ],

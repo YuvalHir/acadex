@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "It was a honourable act.",
+    "It was an honourable act.",
     "It was a selfish act."
    ],
    [
-    "She had a honourable aim.",
+    "She had an honourable aim.",
     "She had a selfish aim."
    ],
    [
-    "He is a honourable man.",
+    "He is an honourable man.",
     "He is a selfish man."
    ]
   ]
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "The road is in part closed.",
+    "The road is closed in part.",
     "The road is fully closed."
    ],
    [
-    "She was in part right.",
+    "She was right in part.",
     "She was fully right."
    ],
    [
-    "The bridge in part collapsed.",
+    "The bridge collapsed in part.",
     "The bridge fully collapsed."
    ]
   ]
@@ -462,15 +462,15 @@
   ],
   "pairs": [
    [
-    "Actors learn by heart their lines.",
+    "Actors learn their lines by heart.",
     "Actors forget their lines."
    ],
    [
-    "I tried to learn by heart the poem.",
+    "I tried to learn the poem by heart.",
     "I tried to forget the poem."
    ],
    [
-    "You must learn by heart the code.",
+    "You must learn the code by heart.",
     "You must forget the code."
    ]
   ]
@@ -538,7 +538,7 @@
     "She did it partly for fun."
    ],
    [
-    "The story is only invented.",
+    "The story is entirely made up.",
     "The story is partly invented."
    ]
   ]
@@ -572,7 +572,7 @@
     "The dots appear in rows."
    ],
    [
-    "He by chance opened a book.",
+    "He opened a book by chance.",
     "He carefully opened a book."
    ]
   ]
@@ -742,7 +742,7 @@
     "He dug a deep hole."
    ],
    [
-    "Children play in the not deep end.",
+    "Children play in the end where it is not deep.",
     "Children play in the deep end."
    ]
   ]

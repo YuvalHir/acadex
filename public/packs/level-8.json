@@ -1726,20 +1726,20 @@
       "learn by heart"
     ],
     "trueMeaningPair": {
-      "correct": "Actors learn by heart their lines.",
+      "correct": "Actors learn their lines by heart.",
       "flippedLogic": "Actors forget their lines."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Actors learn by heart their lines.",
+        "correct": "Actors learn their lines by heart.",
         "flippedLogic": "Actors forget their lines."
       },
       {
-        "correct": "I tried to learn by heart the poem.",
+        "correct": "I tried to learn the poem by heart.",
         "flippedLogic": "I tried to forget the poem."
       },
       {
-        "correct": "You must learn by heart the code.",
+        "correct": "You must learn the code by heart.",
         "flippedLogic": "You must forget the code."
       }
     ],
@@ -3406,20 +3406,20 @@
       "honourable"
     ],
     "trueMeaningPair": {
-      "correct": "It was a honourable act.",
+      "correct": "It was an honourable act.",
       "flippedLogic": "It was a selfish act."
     },
     "trueMeaningPairs": [
       {
-        "correct": "It was a honourable act.",
+        "correct": "It was an honourable act.",
         "flippedLogic": "It was a selfish act."
       },
       {
-        "correct": "She had a honourable aim.",
+        "correct": "She had an honourable aim.",
         "flippedLogic": "She had a selfish aim."
       },
       {
-        "correct": "He is a honourable man.",
+        "correct": "He is an honourable man.",
         "flippedLogic": "He is a selfish man."
       }
     ],
@@ -5054,20 +5054,20 @@
       "in part"
     ],
     "trueMeaningPair": {
-      "correct": "The road is in part closed.",
+      "correct": "The road is closed in part.",
       "flippedLogic": "The road is fully closed."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The road is in part closed.",
+        "correct": "The road is closed in part.",
         "flippedLogic": "The road is fully closed."
       },
       {
-        "correct": "She was in part right.",
+        "correct": "She was right in part.",
         "flippedLogic": "She was fully right."
       },
       {
-        "correct": "The bridge in part collapsed.",
+        "correct": "The bridge collapsed in part.",
         "flippedLogic": "The bridge fully collapsed."
       }
     ],

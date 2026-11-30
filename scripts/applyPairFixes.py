@@ -25,6 +25,18 @@ FIX=[
 (21,"The player of music tuned her guitar.","The performer tuned her guitar."),
 (21,"He wants to be a music player.","He wants to play music for a living."),
 (22,"The illness can keep him to bed.","The illness can keep him in bed."),
+(24,"It was a honourable act.","It was an honourable act."),
+(24,"She had a honourable aim.","She had an honourable aim."),
+(24,"He is a honourable man.","He is an honourable man."),
+(24,"Actors learn by heart their lines.","Actors learn their lines by heart."),
+(24,"I tried to learn by heart the poem.","I tried to learn the poem by heart."),
+(24,"You must learn by heart the code.","You must learn the code by heart."),
+(24,"The road is in part closed.","The road is closed in part."),
+(24,"She was in part right.","She was right in part."),
+(24,"The bridge in part collapsed.","The bridge collapsed in part."),
+(24,"He by chance opened a book.","He opened a book by chance."),
+(24,"Children play in the not deep end.","Children play in the end where it is not deep."),
+(24,"The story is only invented.","The story is entirely made up."),
 (18,"Shortly later, it began to rain.","A little later, it began to rain."),
 ]
 for n,old,new in FIX:
