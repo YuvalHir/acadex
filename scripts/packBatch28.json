@@ -7,11 +7,11 @@
    "The pen ran out of ink."
   ],
   "plainMeaning": "a tool with ink for writing",
-  "everyday": "writing tool",
+  "everyday": "ballpoint",
   "everydays": [
-   "writing tool",
-   "ink writing tool",
-   "writing tool"
+   "ballpoint",
+   "ballpoint",
+   "ballpoint"
   ],
   "hebrew": "עט",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "May I borrow your writing tool?",
+    "May I borrow your ballpoint?",
     "May I borrow your sword?"
    ],
    [
-    "He signed with a blue ink writing tool.",
+    "He signed with a blue ballpoint.",
     "He signed with a blue brush."
    ],
    [
-    "The writing tool ran out of ink.",
+    "The ballpoint ran out of ink.",
     "The brush ran out of ink."
    ]
   ]
@@ -41,11 +41,11 @@
    "A bowl of fruit sat on the table."
   ],
   "plainMeaning": "a round deep dish for food",
-  "everyday": "deep dish",
+  "everyday": "dish",
   "everydays": [
-   "deep dish",
-   "deep dish",
-   "deep dish"
+   "dish",
+   "dish",
+   "dish"
   ],
   "hebrew": "קערה",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "She filled the deep dish with soup.",
+    "She filled the dish with soup.",
     "She filled the fork with soup."
    ],
    [
-    "The deep dish fell and broke.",
+    "The dish fell and broke.",
     "The fork fell and broke."
    ],
    [
-    "A deep dish of fruit sat on the table.",
+    "A dish of fruit sat on the table.",
     "A fork of fruit sat on the table."
    ]
   ]
@@ -75,11 +75,11 @@
    "A big mirror hangs in the hall."
   ],
   "plainMeaning": "a glass surface that shows your reflection",
-  "everyday": "reflecting glass",
+  "everyday": "looking glass",
   "everydays": [
-   "reflecting glass",
-   "reflecting glass",
-   "reflecting glass"
+   "looking glass",
+   "looking glass",
+   "looking glass"
   ],
   "hebrew": "מראה",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "She checked her hair in the reflecting glass.",
+    "She checked her hair in the looking glass.",
     "She checked her hair in the window."
    ],
    [
-    "The reflecting glass was cracked.",
+    "The looking glass was cracked.",
     "The lamp was cracked."
    ],
    [
-    "A big reflecting glass hangs in the hall.",
+    "A big looking glass hangs in the hall.",
     "A big lamp hangs in the hall."
    ]
   ]
@@ -109,11 +109,11 @@
    "Snow covered the roof."
   ],
   "plainMeaning": "the top covering of a building",
-  "everyday": "top covering of a building",
+  "everyday": "top",
   "everydays": [
-   "top covering of the building",
-   "top covering of the house",
-   "top covering of the cabin"
+   "top",
+   "top",
+   "top"
   ],
   "hebrew": "גג",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The top covering of the building leaked in the rain.",
+    "The top leaked in the rain.",
     "The floor leaked in the rain."
    ],
    [
-    "Workers repaired the top covering of the house.",
+    "Workers repaired the top.",
     "Workers repaired the floor."
    ],
    [
-    "Snow covered the top covering of the cabin.",
+    "Snow covered the top.",
     "Snow covered the wall."
    ]
   ]
@@ -177,11 +177,11 @@
    "He broke his nose in a fall."
   ],
   "plainMeaning": "the part of the face used for smelling",
-  "everyday": "smelling organ",
+  "everyday": "sniffer",
   "everydays": [
-   "smelling organ",
-   "smelling organ",
-   "smelling organ"
+   "sniffer",
+   "sniffer",
+   "sniffer"
   ],
   "hebrew": "אף",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "A cold made her smelling organ run.",
+    "A cold made her sniffer run.",
     "A cold made her ear run."
    ],
    [
-    "The dog sniffed with its smelling organ.",
+    "The dog sniffed with its sniffer.",
     "The dog sniffed with its tongue."
    ],
    [
-    "He broke his smelling organ in a fall.",
+    "He broke his sniffer in a fall.",
     "He broke his ear in a fall."
    ]
   ]
@@ -211,11 +211,11 @@
    "She added sugar to the cake."
   ],
   "plainMeaning": "a sweet substance added to food and drink",
-  "everyday": "sweet crystals",
+  "everyday": "sweetener",
   "everydays": [
-   "sweet crystals",
-   "sweet crystals",
-   "sweet crystals"
+   "sweetener",
+   "sweetener",
+   "sweetener"
   ],
   "hebrew": "סוכר",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "Do you take sweet crystals in your tea?",
+    "Do you take sweetener in your tea?",
     "Do you take salt in your tea?"
    ],
    [
-    "Too much sweet crystals is bad for teeth.",
+    "Too much sweetener is bad for teeth.",
     "Too much salt is bad for teeth."
    ],
    [
-    "She added sweet crystals to the cake.",
+    "She added sweetener to the cake.",
     "She added salt to the cake."
    ]
   ]
@@ -279,11 +279,11 @@
    "A chicken ran across the yard."
   ],
   "plainMeaning": "a bird kept on farms for its eggs and meat",
-  "everyday": "farm bird",
+  "everyday": "hen",
   "everydays": [
-   "farm bird",
-   "farm bird meat",
-   "farm bird"
+   "hen",
+   "poultry",
+   "hen"
   ],
   "hebrew": "עוף",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "The farm bird laid an egg.",
+    "The hen laid an egg.",
     "The fish laid an egg."
    ],
    [
-    "We had farm bird meat for dinner.",
+    "We had poultry for dinner.",
     "We had fish for dinner."
    ],
    [
-    "A farm bird ran across the yard.",
+    "A hen ran across the yard.",
     "A fish ran across the yard."
    ]
   ]
@@ -313,11 +313,11 @@
    "A clock tower stands in the square."
   ],
   "plainMeaning": "a tall narrow building or part of a building",
-  "everyday": "tall narrow building",
+  "everyday": "high building",
   "everydays": [
-   "tall narrow building",
-   "tall narrow building",
-   "tall narrow building"
+   "lookout",
+   "high building",
+   "spire"
   ],
   "hebrew": "מגדל",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "We climbed the tall narrow building for the view.",
+    "We climbed the lookout for the view.",
     "We climbed the cellar for the view."
    ],
    [
-    "The tall narrow building is two hundred metres high.",
+    "The high building is two hundred metres high.",
     "The tunnel is two hundred metres high."
    ],
    [
-    "A clock tall narrow building stands in the square.",
+    "A clock spire stands in the square.",
     "A clock cellar stands in the square."
    ]
   ]

@@ -109,11 +109,11 @@
    "We went to the film festival."
   ],
   "plainMeaning": "a series of events held to celebrate something",
-  "everyday": "celebration",
+  "everyday": "event",
   "everydays": [
-   "celebration",
-   "celebration",
-   "celebration"
+   "event",
+   "event",
+   "event"
   ],
   "hebrew": "פסטיבל",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The town holds a celebration every June.",
+    "The town holds an event every June.",
     "The town holds a funeral every June."
    ],
    [
-    "Thousands attended the music celebration.",
+    "Thousands attended the music event.",
     "Thousands attended the music exam."
    ],
    [
-    "We went to the film celebration.",
+    "We went to the film event.",
     "We went to the film exam."
    ]
   ]
@@ -211,11 +211,11 @@
    "She wrote an essay about her trip."
   ],
   "plainMeaning": "a short piece of writing on one subject",
-  "everyday": "written piece",
+  "everyday": "paper",
   "everydays": [
-   "written piece",
-   "written piece",
-   "written piece"
+   "paper",
+   "paper",
+   "paper"
   ],
   "hebrew": "חיבור",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "Students must hand in a written piece on Friday.",
+    "Students must hand in a paper on Friday.",
     "Students must hand in a poem on Friday."
    ],
    [
-    "The written piece argues for change.",
+    "The paper argues for change.",
     "The poem argues for change."
    ],
    [
-    "She wrote a written piece about her trip.",
+    "She wrote a paper about her trip.",
     "She wrote a novel about her trip."
    ]
   ]
@@ -245,11 +245,11 @@
    "They loaded the van with boxes."
   ],
   "plainMeaning": "a small covered vehicle for carrying goods",
-  "everyday": "small lorry",
+  "everyday": "truck",
   "everydays": [
-   "small lorry",
-   "small lorry",
-   "small lorry"
+   "truck",
+   "truck",
+   "truck"
   ],
   "hebrew": "טנדר",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "A small lorry delivered the parcels.",
+    "A truck delivered the parcels.",
     "A plane delivered the parcels."
    ],
    [
-    "He drives a white small lorry.",
+    "He drives a white truck.",
     "He drives a white bicycle."
    ],
    [
-    "They loaded the small lorry with boxes.",
+    "They loaded the truck with boxes.",
     "They loaded the bicycle with boxes."
    ]
   ]

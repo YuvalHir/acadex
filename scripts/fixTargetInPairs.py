@@ -10,6 +10,7 @@ def art(s):
         return out+' '+w
     return re.sub(r'\b(a|an|A|An)\s+([A-Za-z\'-]+)',f,s)
 changed=0
+if __name__!="__main__": sys.argv=[0,1,0]
 for n in range(int(sys.argv[1]),int(sys.argv[2])+1):
     f=f'scripts/packBatch{n}.json'
     if not os.path.exists(f): continue

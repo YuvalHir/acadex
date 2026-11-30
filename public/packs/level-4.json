@@ -862,27 +862,27 @@
       "Snow covered the roof."
     ],
     "plainMeaning": "the top covering of a building",
-    "everyday": "top covering of a building",
+    "everyday": "top",
     "everydays": [
-      "top covering of the building",
-      "top covering of the house",
-      "top covering of the cabin"
+      "top",
+      "top",
+      "top"
     ],
     "trueMeaningPair": {
-      "correct": "The top covering of the building leaked in the rain.",
+      "correct": "The top leaked in the rain.",
       "flippedLogic": "The floor leaked in the rain."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The top covering of the building leaked in the rain.",
+        "correct": "The top leaked in the rain.",
         "flippedLogic": "The floor leaked in the rain."
       },
       {
-        "correct": "Workers repaired the top covering of the house.",
+        "correct": "Workers repaired the top.",
         "flippedLogic": "Workers repaired the floor."
       },
       {
-        "correct": "Snow covered the top covering of the cabin.",
+        "correct": "Snow covered the top.",
         "flippedLogic": "Snow covered the wall."
       }
     ],
@@ -2481,27 +2481,27 @@
       "They drank beer after the match."
     ],
     "plainMeaning": "an alcoholic drink made from malted grain",
-    "everyday": "malt drink",
+    "everyday": "ale",
     "everydays": [
-      "malt drink",
-      "malt drink",
-      "malt drink"
+      "ale",
+      "ale",
+      "ale"
     ],
     "trueMeaningPair": {
-      "correct": "He ordered a cold malt drink.",
+      "correct": "He ordered a cold ale.",
       "flippedLogic": "He ordered a cold juice."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He ordered a cold malt drink.",
+        "correct": "He ordered a cold ale.",
         "flippedLogic": "He ordered a cold juice."
       },
       {
-        "correct": "The malt drink was too bitter.",
+        "correct": "The ale was too bitter.",
         "flippedLogic": "The juice was too bitter."
       },
       {
-        "correct": "They drank malt drink after the match.",
+        "correct": "They drank ale after the match.",
         "flippedLogic": "They drank milk after the match."
       }
     ],
@@ -4400,27 +4400,27 @@
       "He broke his nose in a fall."
     ],
     "plainMeaning": "the part of the face used for smelling",
-    "everyday": "smelling organ",
+    "everyday": "sniffer",
     "everydays": [
-      "smelling organ",
-      "smelling organ",
-      "smelling organ"
+      "sniffer",
+      "sniffer",
+      "sniffer"
     ],
     "trueMeaningPair": {
-      "correct": "A cold made her smelling organ run.",
+      "correct": "A cold made her sniffer run.",
       "flippedLogic": "A cold made her ear run."
     },
     "trueMeaningPairs": [
       {
-        "correct": "A cold made her smelling organ run.",
+        "correct": "A cold made her sniffer run.",
         "flippedLogic": "A cold made her ear run."
       },
       {
-        "correct": "The dog sniffed with its smelling organ.",
+        "correct": "The dog sniffed with its sniffer.",
         "flippedLogic": "The dog sniffed with its tongue."
       },
       {
-        "correct": "He broke his smelling organ in a fall.",
+        "correct": "He broke his sniffer in a fall.",
         "flippedLogic": "He broke his ear in a fall."
       }
     ],
@@ -5992,27 +5992,27 @@
       "She wrote an essay about her trip."
     ],
     "plainMeaning": "a short piece of writing on one subject",
-    "everyday": "written piece",
+    "everyday": "paper",
     "everydays": [
-      "written piece",
-      "written piece",
-      "written piece"
+      "paper",
+      "paper",
+      "paper"
     ],
     "trueMeaningPair": {
-      "correct": "Students must hand in a written piece on Friday.",
+      "correct": "Students must hand in a paper on Friday.",
       "flippedLogic": "Students must hand in a poem on Friday."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Students must hand in a written piece on Friday.",
+        "correct": "Students must hand in a paper on Friday.",
         "flippedLogic": "Students must hand in a poem on Friday."
       },
       {
-        "correct": "The written piece argues for change.",
+        "correct": "The paper argues for change.",
         "flippedLogic": "The poem argues for change."
       },
       {
-        "correct": "She wrote a written piece about her trip.",
+        "correct": "She wrote a paper about her trip.",
         "flippedLogic": "She wrote a novel about her trip."
       }
     ],
@@ -6455,27 +6455,27 @@
       "He cut the cake into eight pieces."
     ],
     "plainMeaning": "a sweet food made by baking flour, sugar and eggs",
-    "everyday": "sweet baked treat",
+    "everyday": "dessert",
     "everydays": [
-      "sweet baked treat",
-      "sweet baked treat",
-      "sweet baked treat"
+      "dessert",
+      "dessert",
+      "dessert"
     ],
     "trueMeaningPair": {
-      "correct": "She baked a sweet baked treat for his birthday.",
+      "correct": "She baked a dessert for his birthday.",
       "flippedLogic": "She baked a salad for his birthday."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She baked a sweet baked treat for his birthday.",
+        "correct": "She baked a dessert for his birthday.",
         "flippedLogic": "She baked a salad for his birthday."
       },
       {
-        "correct": "The sweet baked treat was very sweet.",
+        "correct": "The dessert was very sweet.",
         "flippedLogic": "The soup was very sweet."
       },
       {
-        "correct": "He cut the sweet baked treat into eight pieces.",
+        "correct": "He cut the dessert into eight pieces.",
         "flippedLogic": "He cut the salad into eight pieces."
       }
     ],
@@ -7661,27 +7661,27 @@
       "A big mirror hangs in the hall."
     ],
     "plainMeaning": "a glass surface that shows your reflection",
-    "everyday": "reflecting glass",
+    "everyday": "looking glass",
     "everydays": [
-      "reflecting glass",
-      "reflecting glass",
-      "reflecting glass"
+      "looking glass",
+      "looking glass",
+      "looking glass"
     ],
     "trueMeaningPair": {
-      "correct": "She checked her hair in the reflecting glass.",
+      "correct": "She checked her hair in the looking glass.",
       "flippedLogic": "She checked her hair in the window."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She checked her hair in the reflecting glass.",
+        "correct": "She checked her hair in the looking glass.",
         "flippedLogic": "She checked her hair in the window."
       },
       {
-        "correct": "The reflecting glass was cracked.",
+        "correct": "The looking glass was cracked.",
         "flippedLogic": "The lamp was cracked."
       },
       {
-        "correct": "A big reflecting glass hangs in the hall.",
+        "correct": "A big looking glass hangs in the hall.",
         "flippedLogic": "A big lamp hangs in the hall."
       }
     ],
@@ -8014,27 +8014,27 @@
       "We went to the film festival."
     ],
     "plainMeaning": "a series of events held to celebrate something",
-    "everyday": "celebration",
+    "everyday": "event",
     "everydays": [
-      "celebration",
-      "celebration",
-      "celebration"
+      "event",
+      "event",
+      "event"
     ],
     "trueMeaningPair": {
-      "correct": "The town holds a celebration every June.",
+      "correct": "The town holds an event every June.",
       "flippedLogic": "The town holds a funeral every June."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The town holds a celebration every June.",
+        "correct": "The town holds an event every June.",
         "flippedLogic": "The town holds a funeral every June."
       },
       {
-        "correct": "Thousands attended the music celebration.",
+        "correct": "Thousands attended the music event.",
         "flippedLogic": "Thousands attended the music exam."
       },
       {
-        "correct": "We went to the film celebration.",
+        "correct": "We went to the film event.",
         "flippedLogic": "We went to the film exam."
       }
     ],
@@ -8092,27 +8092,27 @@
       "They loaded the van with boxes."
     ],
     "plainMeaning": "a small covered vehicle for carrying goods",
-    "everyday": "small lorry",
+    "everyday": "truck",
     "everydays": [
-      "small lorry",
-      "small lorry",
-      "small lorry"
+      "truck",
+      "truck",
+      "truck"
     ],
     "trueMeaningPair": {
-      "correct": "A small lorry delivered the parcels.",
+      "correct": "A truck delivered the parcels.",
       "flippedLogic": "A plane delivered the parcels."
     },
     "trueMeaningPairs": [
       {
-        "correct": "A small lorry delivered the parcels.",
+        "correct": "A truck delivered the parcels.",
         "flippedLogic": "A plane delivered the parcels."
       },
       {
-        "correct": "He drives a white small lorry.",
+        "correct": "He drives a white truck.",
         "flippedLogic": "He drives a white bicycle."
       },
       {
-        "correct": "They loaded the small lorry with boxes.",
+        "correct": "They loaded the truck with boxes.",
         "flippedLogic": "They loaded the bicycle with boxes."
       }
     ],
@@ -8713,27 +8713,27 @@
       "She added sugar to the cake."
     ],
     "plainMeaning": "a sweet substance added to food and drink",
-    "everyday": "sweet crystals",
+    "everyday": "sweetener",
     "everydays": [
-      "sweet crystals",
-      "sweet crystals",
-      "sweet crystals"
+      "sweetener",
+      "sweetener",
+      "sweetener"
     ],
     "trueMeaningPair": {
-      "correct": "Do you take sweet crystals in your tea?",
+      "correct": "Do you take sweetener in your tea?",
       "flippedLogic": "Do you take salt in your tea?"
     },
     "trueMeaningPairs": [
       {
-        "correct": "Do you take sweet crystals in your tea?",
+        "correct": "Do you take sweetener in your tea?",
         "flippedLogic": "Do you take salt in your tea?"
       },
       {
-        "correct": "Too much sweet crystals is bad for teeth.",
+        "correct": "Too much sweetener is bad for teeth.",
         "flippedLogic": "Too much salt is bad for teeth."
       },
       {
-        "correct": "She added sweet crystals to the cake.",
+        "correct": "She added sweetener to the cake.",
         "flippedLogic": "She added salt to the cake."
       }
     ],
@@ -10804,27 +10804,27 @@
       "A bowl of fruit sat on the table."
     ],
     "plainMeaning": "a round deep dish for food",
-    "everyday": "deep dish",
+    "everyday": "dish",
     "everydays": [
-      "deep dish",
-      "deep dish",
-      "deep dish"
+      "dish",
+      "dish",
+      "dish"
     ],
     "trueMeaningPair": {
-      "correct": "She filled the deep dish with soup.",
+      "correct": "She filled the dish with soup.",
       "flippedLogic": "She filled the fork with soup."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She filled the deep dish with soup.",
+        "correct": "She filled the dish with soup.",
         "flippedLogic": "She filled the fork with soup."
       },
       {
-        "correct": "The deep dish fell and broke.",
+        "correct": "The dish fell and broke.",
         "flippedLogic": "The fork fell and broke."
       },
       {
-        "correct": "A deep dish of fruit sat on the table.",
+        "correct": "A dish of fruit sat on the table.",
         "flippedLogic": "A fork of fruit sat on the table."
       }
     ],
@@ -11827,27 +11827,27 @@
       "The pen ran out of ink."
     ],
     "plainMeaning": "a tool with ink for writing",
-    "everyday": "writing tool",
+    "everyday": "ballpoint",
     "everydays": [
-      "writing tool",
-      "ink writing tool",
-      "writing tool"
+      "ballpoint",
+      "ballpoint",
+      "ballpoint"
     ],
     "trueMeaningPair": {
-      "correct": "May I borrow your writing tool?",
+      "correct": "May I borrow your ballpoint?",
       "flippedLogic": "May I borrow your sword?"
     },
     "trueMeaningPairs": [
       {
-        "correct": "May I borrow your writing tool?",
+        "correct": "May I borrow your ballpoint?",
         "flippedLogic": "May I borrow your sword?"
       },
       {
-        "correct": "He signed with a blue ink writing tool.",
+        "correct": "He signed with a blue ballpoint.",
         "flippedLogic": "He signed with a blue brush."
       },
       {
-        "correct": "The writing tool ran out of ink.",
+        "correct": "The ballpoint ran out of ink.",
         "flippedLogic": "The brush ran out of ink."
       }
     ],
@@ -11944,27 +11944,27 @@
       "A glass tube broke."
     ],
     "plainMeaning": "a long hollow pipe of metal, glass or plastic",
-    "everyday": "long hollow pipe",
+    "everyday": "pipe",
     "everydays": [
-      "long hollow pipe",
-      "long hollow pipe",
-      "long hollow pipe"
+      "pipe",
+      "pipe",
+      "pipe"
     ],
     "trueMeaningPair": {
-      "correct": "Air flows through the long hollow pipe.",
+      "correct": "Air flows through the pipe.",
       "flippedLogic": "Air flows through the rope."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Air flows through the long hollow pipe.",
+        "correct": "Air flows through the pipe.",
         "flippedLogic": "Air flows through the rope."
       },
       {
-        "correct": "The doctor used a thin long hollow pipe.",
+        "correct": "The doctor used a thin pipe.",
         "flippedLogic": "The doctor used a thin rope."
       },
       {
-        "correct": "A glass long hollow pipe broke.",
+        "correct": "A glass pipe broke.",
         "flippedLogic": "A glass sheet broke."
       }
     ],
@@ -11983,27 +11983,27 @@
       "A clock tower stands in the square."
     ],
     "plainMeaning": "a tall narrow building or part of a building",
-    "everyday": "tall narrow building",
+    "everyday": "high building",
     "everydays": [
-      "tall narrow building",
-      "tall narrow building",
-      "tall narrow building"
+      "lookout",
+      "high building",
+      "spire"
     ],
     "trueMeaningPair": {
-      "correct": "We climbed the tall narrow building for the view.",
+      "correct": "We climbed the lookout for the view.",
       "flippedLogic": "We climbed the cellar for the view."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We climbed the tall narrow building for the view.",
+        "correct": "We climbed the lookout for the view.",
         "flippedLogic": "We climbed the cellar for the view."
       },
       {
-        "correct": "The tall narrow building is two hundred metres high.",
+        "correct": "The high building is two hundred metres high.",
         "flippedLogic": "The tunnel is two hundred metres high."
       },
       {
-        "correct": "A clock tall narrow building stands in the square.",
+        "correct": "A clock spire stands in the square.",
         "flippedLogic": "A clock cellar stands in the square."
       }
     ],
@@ -12504,27 +12504,27 @@
       "A chicken ran across the yard."
     ],
     "plainMeaning": "a bird kept on farms for its eggs and meat",
-    "everyday": "farm bird",
+    "everyday": "hen",
     "everydays": [
-      "farm bird",
-      "farm bird meat",
-      "farm bird"
+      "hen",
+      "poultry",
+      "hen"
     ],
     "trueMeaningPair": {
-      "correct": "The farm bird laid an egg.",
+      "correct": "The hen laid an egg.",
       "flippedLogic": "The fish laid an egg."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The farm bird laid an egg.",
+        "correct": "The hen laid an egg.",
         "flippedLogic": "The fish laid an egg."
       },
       {
-        "correct": "We had farm bird meat for dinner.",
+        "correct": "We had poultry for dinner.",
         "flippedLogic": "We had fish for dinner."
       },
       {
-        "correct": "A farm bird ran across the yard.",
+        "correct": "A hen ran across the yard.",
         "flippedLogic": "A fish ran across the yard."
       }
     ],
@@ -13710,27 +13710,27 @@
       "The sand was hot underfoot."
     ],
     "plainMeaning": "tiny grains of rock found on beaches",
-    "everyday": "beach grains",
+    "everyday": "beach dust",
     "everydays": [
-      "beach grains",
-      "beach grains",
-      "beach grains"
+      "beach dust",
+      "dust",
+      "dust"
     ],
     "trueMeaningPair": {
-      "correct": "Children played in the beach grains.",
+      "correct": "Children played in the beach dust.",
       "flippedLogic": "Children played in the snow."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Children played in the beach grains.",
+        "correct": "Children played in the beach dust.",
         "flippedLogic": "Children played in the snow."
       },
       {
-        "correct": "There was beach grains in my shoes.",
+        "correct": "There was dust in my shoes.",
         "flippedLogic": "There was water in my shoes."
       },
       {
-        "correct": "The beach grains was hot underfoot.",
+        "correct": "The dust was hot underfoot.",
         "flippedLogic": "The water was hot underfoot."
       }
     ],
@@ -13749,27 +13749,27 @@
       "She took off her cap."
     ],
     "plainMeaning": "a soft flat hat with a peak",
-    "everyday": "soft hat",
+    "everyday": "hat",
     "everydays": [
-      "soft hat",
-      "soft hat",
-      "soft hat"
+      "hat",
+      "hat",
+      "hat"
     ],
     "trueMeaningPair": {
-      "correct": "He wore a baseball soft hat.",
+      "correct": "He wore a baseball hat.",
       "flippedLogic": "He wore a baseball glove."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He wore a baseball soft hat.",
+        "correct": "He wore a baseball hat.",
         "flippedLogic": "He wore a baseball glove."
       },
       {
-        "correct": "The soft hat hid his eyes.",
+        "correct": "The hat hid his eyes.",
         "flippedLogic": "The scarf hid his eyes."
       },
       {
-        "correct": "She took off her soft hat.",
+        "correct": "She took off her hat.",
         "flippedLogic": "She took off her glove."
       }
     ],
