@@ -965,16 +965,43 @@
     "l1Hebrew": "ניסוח / פורמולציה"
   },
   {
-    "lemma": "forum",
-    "level": 7,
-    "chillSentence": "We joined an online forum to discuss our favorite books.",
-    "sharpSentence": "The academic forum provided researchers a platform to debate recent technological breakthroughs.",
-    "l2Rephrase": "A meeting place for discussion.",
-    "synonymDistractors": [
-      "Private office",
-      "Silent library"
+    "word": "forum",
+    "difficulty": 7,
+    "sentences": [
+      "He posted a question on the forum.",
+      "She joined an online forum.",
+      "The forum was open to everyone."
     ],
-    "l1Hebrew": "פורום / במה לדיון"
+    "plainMeaning": "a place, often online, where people discuss a subject",
+    "everyday": "place for public discussion",
+    "everydays": [
+      "place for public discussion",
+      "place for public discussion",
+      "place for public discussion"
+    ],
+    "trueMeaningPair": {
+      "correct": "He posted a question on the place for public discussion.",
+      "flippedLogic": "He posted a question on the bakery."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He posted a question on the place for public discussion.",
+        "flippedLogic": "He posted a question on the bakery."
+      },
+      {
+        "correct": "She joined an online place for public discussion.",
+        "flippedLogic": "She joined an online garage."
+      },
+      {
+        "correct": "The place for public discussion was open to everyone.",
+        "flippedLogic": "The garage was open to everyone."
+      }
+    ],
+    "decoys": [
+      "bakery",
+      "garage"
+    ],
+    "hebrew": "פורום"
   },
   {
     "word": "fossil",
@@ -1281,16 +1308,43 @@
     "l1Hebrew": "היתוך"
   },
   {
-    "lemma": "gauge",
-    "level": 7,
-    "chillSentence": "Check the fuel gauge before we drive across the desert.",
-    "sharpSentence": "Engineers use sensitive instruments to gauge temperature changes in the laboratory experiment.",
-    "l2Rephrase": "An instrument to measure an amount",
-    "synonymDistractors": [
-      "speed limit",
-      "weight scale"
+    "word": "gauge",
+    "difficulty": 7,
+    "sentences": [
+      "Check the gauge before you drive.",
+      "The gauge shows how much gas is left.",
+      "The gauge was broken."
     ],
-    "l1Hebrew": "מד"
+    "plainMeaning": "a tool that measures an amount, such as fuel or pressure",
+    "everyday": "tool that measures an amount",
+    "everydays": [
+      "tool that measures an amount",
+      "tool that measures an amount",
+      "tool that measures an amount"
+    ],
+    "trueMeaningPair": {
+      "correct": "Check the tool that measures an amount before you drive.",
+      "flippedLogic": "Check the lock before you drive."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Check the tool that measures an amount before you drive.",
+        "flippedLogic": "Check the lock before you drive."
+      },
+      {
+        "correct": "The tool that measures an amount shows how much gas is left.",
+        "flippedLogic": "The spring shows how much gas is left."
+      },
+      {
+        "correct": "The tool that measures an amount was broken.",
+        "flippedLogic": "The lock was broken."
+      }
+    ],
+    "decoys": [
+      "lock",
+      "spring"
+    ],
+    "hebrew": "מד"
   },
   {
     "lemma": "generalization",
@@ -1942,17 +1996,43 @@
     "hebrew": "גדר חיה"
   },
   {
-    "lemma": "helix",
-    "level": 7,
-    "levelInt": 7,
-    "chillSentence": "The decorative metal staircase curled upward in a neat helix.",
-    "sharpSentence": "X-ray crystallography revealed that DNA molecules possess a distinctive double helix structure.",
-    "l2Rephrase": "a spiral shape",
-    "synonymDistractors": [
-      "straight line",
-      "closed circle"
+    "word": "helix",
+    "difficulty": 7,
+    "sentences": [
+      "DNA has the shape of a helix.",
+      "The stairs wound up like a helix.",
+      "The scientists drew a helix."
     ],
-    "l1Hebrew": "סליל"
+    "plainMeaning": "a shape that winds around like a spiral or a spring",
+    "everyday": "spiral shape",
+    "everydays": [
+      "spiral shape",
+      "spiral shape",
+      "spiral shape"
+    ],
+    "trueMeaningPair": {
+      "correct": "DNA has the shape of a spiral shape.",
+      "flippedLogic": "DNA has the shape of a line."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "DNA has the shape of a spiral shape.",
+        "flippedLogic": "DNA has the shape of a line."
+      },
+      {
+        "correct": "The stairs wound up like a spiral shape.",
+        "flippedLogic": "The stairs wound up like a circle."
+      },
+      {
+        "correct": "The scientists drew a spiral shape.",
+        "flippedLogic": "The scientists drew a line."
+      }
+    ],
+    "decoys": [
+      "line",
+      "circle"
+    ],
+    "hebrew": "סליל"
   },
   {
     "lemma": "hepatitis",

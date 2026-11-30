@@ -1530,16 +1530,43 @@
     "hebrew": "במכוון"
   },
   {
-    "lemma": "delta",
-    "level": 6,
-    "chillSentence": "The river formed a large delta before reaching the sea.",
-    "sharpSentence": "Scientists measure the delta between expected and actual economic outcomes.",
-    "l2Rephrase": "A river mouth or change amount.",
-    "synonymDistractors": [
-      "mountain peak",
-      "ocean depth"
+    "word": "delta",
+    "difficulty": 6,
+    "sentences": [
+      "The river formed a delta.",
+      "Sand and mud build up in the delta.",
+      "Many birds live in the delta."
     ],
-    "l1Hebrew": "דלתא"
+    "plainMeaning": "the flat land where a river splits and flows into the sea",
+    "everyday": "flat land where a river meets the sea",
+    "everydays": [
+      "flat land where a river meets the sea",
+      "flat land where a river meets the sea",
+      "flat land where a river meets the sea"
+    ],
+    "trueMeaningPair": {
+      "correct": "The river formed a flat land where a river meets the sea.",
+      "flippedLogic": "The river formed a mountain."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The river formed a flat land where a river meets the sea.",
+        "flippedLogic": "The river formed a mountain."
+      },
+      {
+        "correct": "Sand and mud build up in the flat land where a river meets the sea.",
+        "flippedLogic": "Sand and mud build up in the cave."
+      },
+      {
+        "correct": "Many birds live in the flat land where a river meets the sea.",
+        "flippedLogic": "Many birds live in the cave."
+      }
+    ],
+    "decoys": [
+      "mountain",
+      "cave"
+    ],
+    "hebrew": "דלתא"
   },
   {
     "lemma": "demonstrator",

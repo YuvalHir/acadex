@@ -2975,16 +2975,43 @@
     "hebrew": "מלגה"
   },
   {
-    "lemma": "scripture",
-    "level": 9,
-    "chillSentence": "The old grandfather often quoted wise passages from scripture.",
-    "sharpSentence": "Historians study ancient scripture to understand the cultural values of early civilizations.",
-    "l2Rephrase": "Sacred religious writings",
-    "synonymDistractors": [
-      "fiction novel",
-      "legal contract"
+    "word": "scripture",
+    "difficulty": 9,
+    "sentences": [
+      "The priest read from the scripture.",
+      "They studied the scripture each week.",
+      "The scripture is many years old."
     ],
-    "l1Hebrew": "כְּתָבֵי הַקּוֹדֶשׁ"
+    "plainMeaning": "the holy book or holy writings of a religion",
+    "everyday": "holy book of a religion",
+    "everydays": [
+      "holy book of a religion",
+      "holy book of a religion",
+      "holy book of a religion"
+    ],
+    "trueMeaningPair": {
+      "correct": "The priest read from the holy book of a religion.",
+      "flippedLogic": "The priest read from the newspaper."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The priest read from the holy book of a religion.",
+        "flippedLogic": "The priest read from the newspaper."
+      },
+      {
+        "correct": "They studied the holy book of a religion each week.",
+        "flippedLogic": "They studied the comic each week."
+      },
+      {
+        "correct": "The holy book of a religion is many years old.",
+        "flippedLogic": "The newspaper is many years old."
+      }
+    ],
+    "decoys": [
+      "newspaper",
+      "comic"
+    ],
+    "hebrew": "כתבי קודש"
   },
   {
     "word": "scroll",

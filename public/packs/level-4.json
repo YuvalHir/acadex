@@ -14534,16 +14534,43 @@
     "l1Hebrew": "עוֹנֶשׁ"
   },
   {
-    "lemma": "chamber",
-    "level": 4,
-    "chillSentence": "They stored the old winter coats in a dark wooden chamber.",
-    "sharpSentence": "The vacuum chamber maintained extreme pressure levels during the aerospace propulsion experiment.",
-    "l2Rephrase": "An enclosed space or private room.",
-    "synonymDistractors": [
-      "open field",
-      "public highway"
+    "word": "chamber",
+    "difficulty": 4,
+    "sentences": [
+      "The senators met in the chamber.",
+      "The chamber was silent.",
+      "A guard stood at the door of the chamber."
     ],
-    "l1Hebrew": "תָּא / חֶדֶר"
+    "plainMeaning": "a large room used for meetings or another special purpose",
+    "everyday": "large room used for a special purpose",
+    "everydays": [
+      "large room used for a special purpose",
+      "large room used for a special purpose",
+      "large room used for a special purpose"
+    ],
+    "trueMeaningPair": {
+      "correct": "The senators met in the large room used for a special purpose.",
+      "flippedLogic": "The senators met in the garden."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The senators met in the large room used for a special purpose.",
+        "flippedLogic": "The senators met in the garden."
+      },
+      {
+        "correct": "The large room used for a special purpose was silent.",
+        "flippedLogic": "The tent was silent."
+      },
+      {
+        "correct": "A guard stood at the door of the large room used for a special purpose.",
+        "flippedLogic": "A guard stood at the door of the garden."
+      }
+    ],
+    "decoys": [
+      "garden",
+      "tent"
+    ],
+    "hebrew": "לשכה"
   },
   {
     "word": "fancy",
@@ -14663,16 +14690,43 @@
     "hebrew": "לשוחח"
   },
   {
-    "lemma": "clothing",
-    "level": 4,
-    "chillSentence": "They donated warm winter clothing to the local charity center.",
-    "sharpSentence": "Smart clothing integrated with biometric sensors monitors athletes' vital signs during training.",
-    "l2Rephrase": "Items worn to cover the body.",
-    "synonymDistractors": [
-      "bare skin",
-      "raw fabric"
+    "word": "clothing",
+    "difficulty": 4,
+    "sentences": [
+      "He packed clothing for the trip.",
+      "The shop sells clothing.",
+      "She gave old clothing to charity."
     ],
-    "l1Hebrew": "בְּגָדִים"
+    "plainMeaning": "the things that people wear, such as shirts and pants",
+    "everyday": "things people wear",
+    "everydays": [
+      "things people wear",
+      "things people wear",
+      "things people wear"
+    ],
+    "trueMeaningPair": {
+      "correct": "He packed things people wear for the trip.",
+      "flippedLogic": "He packed furniture for the trip."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He packed things people wear for the trip.",
+        "flippedLogic": "He packed furniture for the trip."
+      },
+      {
+        "correct": "The shop sells things people wear.",
+        "flippedLogic": "The shop sells furniture."
+      },
+      {
+        "correct": "She gave old things people wear to charity.",
+        "flippedLogic": "She gave old luggage to charity."
+      }
+    ],
+    "decoys": [
+      "furniture",
+      "luggage"
+    ],
+    "hebrew": "ביגוד"
   },
   {
     "word": "evolve",
@@ -16722,16 +16776,43 @@
     "l1Hebrew": "סנקציה"
   },
   {
-    "lemma": "trick",
-    "level": 4,
-    "chillSentence": "The clever magician showed us a fun trick with cards.",
-    "sharpSentence": "Optical illusions trick the human brain into perceiving movement where none exists.",
-    "l2Rephrase": "A clever action to deceive someone",
-    "synonymDistractors": [
-      "honest gift",
-      "fast run"
+    "word": "trick",
+    "difficulty": 4,
+    "sentences": [
+      "The magician showed us a trick.",
+      "He played a trick on his brother.",
+      "I know how he did the trick."
     ],
-    "l1Hebrew": "תַּעֲלוּל"
+    "plainMeaning": "a clever act that fools or amuses people",
+    "everyday": "clever act that fools people",
+    "everydays": [
+      "clever act that fools people",
+      "clever act that fools people",
+      "clever act that fools people"
+    ],
+    "trueMeaningPair": {
+      "correct": "The magician showed us a clever act that fools people.",
+      "flippedLogic": "The magician showed us a gift."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The magician showed us a clever act that fools people.",
+        "flippedLogic": "The magician showed us a gift."
+      },
+      {
+        "correct": "He played a clever act that fools people on his brother.",
+        "flippedLogic": "He played a rule on his brother."
+      },
+      {
+        "correct": "I know how he did the clever act that fools people.",
+        "flippedLogic": "I know how he did the gift."
+      }
+    ],
+    "decoys": [
+      "gift",
+      "rule"
+    ],
+    "hebrew": "תעלול"
   },
   {
     "word": "paragraph",
@@ -20538,16 +20619,43 @@
     "hebrew": "לשון"
   },
   {
-    "lemma": "server",
-    "level": 4,
-    "chillSentence": "The friendly server brought our food with a big smile.",
-    "sharpSentence": "The enterprise server processes thousands of concurrent database requests securely over the encrypted network.",
-    "l2Rephrase": "A computer or restaurant waiter.",
-    "synonymDistractors": [
-      "A wireless mouse",
-      "A kitchen stove"
+    "word": "server",
+    "difficulty": 4,
+    "sentences": [
+      "The website is down because the server crashed.",
+      "The server stores all our files.",
+      "He restarted the server."
     ],
-    "l1Hebrew": "שרת / מלצר"
+    "plainMeaning": "a powerful computer that stores websites and data for other computers",
+    "everyday": "computer that stores websites and data",
+    "everydays": [
+      "computer that stores websites and data",
+      "computer that stores websites and data",
+      "computer that stores websites and data"
+    ],
+    "trueMeaningPair": {
+      "correct": "The website is down because the computer that stores websites and data crashed.",
+      "flippedLogic": "The website is down because the keyboard crashed."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The website is down because the computer that stores websites and data crashed.",
+        "flippedLogic": "The website is down because the keyboard crashed."
+      },
+      {
+        "correct": "The computer that stores websites and data stores all our files.",
+        "flippedLogic": "The printer stores all our files."
+      },
+      {
+        "correct": "He restarted the computer that stores websites and data.",
+        "flippedLogic": "He restarted the keyboard."
+      }
+    ],
+    "decoys": [
+      "keyboard",
+      "printer"
+    ],
+    "hebrew": "שרת"
   },
   {
     "lemma": "structural",
