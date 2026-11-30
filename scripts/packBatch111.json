@@ -1,0 +1,410 @@
+[
+ {
+  "word": "lateral",
+  "sentences": [
+   "The crab made a lateral move across the sand.",
+   "The car has lateral mirrors on both doors.",
+   "He got a lateral job move, not a promotion."
+  ],
+  "plainMeaning": "at, toward, or coming from the side",
+  "everyday": "at or toward the side",
+  "everydays": [
+   "sideways",
+   "side",
+   "sideways"
+  ],
+  "hebrew": "צדדי",
+  "decoys": [
+   "central",
+   "upward"
+  ],
+  "pairs": [
+   [
+    "The crab made a sideways move across the sand.",
+    "The crab made a central move across the sand."
+   ],
+   [
+    "The car has side mirrors on both doors.",
+    "The car has central mirrors on both doors."
+   ],
+   [
+    "He got a sideways job move, not a promotion.",
+    "He got a central job move, not a promotion."
+   ]
+  ]
+ },
+ {
+  "word": "linear",
+  "sentences": [
+   "The graph shows a linear trend.",
+   "Her story was linear, from start to end.",
+   "This is a linear equation."
+  ],
+  "plainMeaning": "following a straight line or going one step after another",
+  "everyday": "in a straight line",
+  "everydays": [
+   "straight-line",
+   "straight",
+   "straight-line"
+  ],
+  "hebrew": "ליניארי",
+  "decoys": [
+   "curved",
+   "random"
+  ],
+  "pairs": [
+   [
+    "The graph shows a straight-line trend.",
+    "The graph shows a curved trend."
+   ],
+   [
+    "Her story was straight, from start to end.",
+    "Her story was random, from start to end."
+   ],
+   [
+    "This is a straight-line equation.",
+    "This is a curved equation."
+   ]
+  ]
+ },
+ {
+  "word": "logical",
+  "sentences": [
+   "The next step is the logical one.",
+   "It was a logical choice for a careful person.",
+   "She gave a logical answer."
+  ],
+  "plainMeaning": "following clear and sensible reasoning",
+  "everyday": "following clear reasoning",
+  "everydays": [
+   "sensible",
+   "sensible",
+   "sensible"
+  ],
+  "hebrew": "הגיוני",
+  "decoys": [
+   "silly",
+   "random"
+  ],
+  "pairs": [
+   [
+    "The next step is the sensible one.",
+    "The next step is the silly one."
+   ],
+   [
+    "It was a sensible choice for a careful person.",
+    "It was a silly choice for a careful person."
+   ],
+   [
+    "She gave a sensible answer.",
+    "She gave a random answer."
+   ]
+  ]
+ },
+ {
+  "word": "magnetic",
+  "sentences": [
+   "The fridge door has a magnetic strip.",
+   "The Earth has a magnetic field.",
+   "Iron is a magnetic metal."
+  ],
+  "plainMeaning": "having the power to attract iron and some other metals",
+  "everyday": "able to pull metal",
+  "everydays": [
+   "magnet",
+   "magnet",
+   "magnet"
+  ],
+  "hebrew": "מגנטי",
+  "decoys": [
+   "plastic",
+   "heavy"
+  ],
+  "pairs": [
+   [
+    "The fridge door has a magnet strip.",
+    "The fridge door has a plastic strip."
+   ],
+   [
+    "The Earth has a magnet field.",
+    "The Earth has a heavy field."
+   ],
+   [
+    "Iron is a magnet metal.",
+    "Iron is a plastic metal."
+   ]
+  ]
+ },
+ {
+  "word": "manual",
+  "sentences": [
+   "He does manual work in the garden.",
+   "The car has a manual gearbox.",
+   "They did a manual count of the votes."
+  ],
+  "plainMeaning": "done by hand rather than by machine",
+  "everyday": "done by hand",
+  "everydays": [
+   "hand",
+   "hand-operated",
+   "hand"
+  ],
+  "hebrew": "ידני",
+  "decoys": [
+   "automatic",
+   "digital"
+  ],
+  "pairs": [
+   [
+    "He does hand work in the garden.",
+    "He does automatic work in the garden."
+   ],
+   [
+    "The car has a hand-operated gearbox.",
+    "The car has an automatic gearbox."
+   ],
+   [
+    "They did a hand count of the votes.",
+    "They did an automatic count of the votes."
+   ]
+  ]
+ },
+ {
+  "word": "maternal",
+  "sentences": [
+   "She showed maternal love for the puppy.",
+   "My maternal grandmother lives in Haifa.",
+   "Her maternal instincts were strong."
+  ],
+  "plainMeaning": "relating to or like a mother",
+  "everyday": "of a mother",
+  "everydays": [
+   "motherly",
+   "mother's side",
+   "motherly"
+  ],
+  "hebrew": "אמהי",
+  "decoys": [
+   "paternal",
+   "distant"
+  ],
+  "pairs": [
+   [
+    "She showed motherly love for the puppy.",
+    "She showed paternal love for the puppy."
+   ],
+   [
+    "My mother's side grandmother lives in Haifa.",
+    "My paternal grandmother lives in Haifa."
+   ],
+   [
+    "Her motherly instincts were strong.",
+    "Her paternal instincts were strong."
+   ]
+  ]
+ },
+ {
+  "word": "mathematical",
+  "sentences": [
+   "He solved the mathematical problem quickly.",
+   "She has a mathematical mind.",
+   "The model uses mathematical formulas."
+  ],
+  "plainMeaning": "relating to mathematics",
+  "everyday": "of numbers and shapes",
+  "everydays": [
+   "math",
+   "math",
+   "math"
+  ],
+  "hebrew": "מתמטי",
+  "decoys": [
+   "musical",
+   "literary"
+  ],
+  "pairs": [
+   [
+    "He solved the math problem quickly.",
+    "He solved the musical problem quickly."
+   ],
+   [
+    "She has a math mind.",
+    "She has a literary mind."
+   ],
+   [
+    "The model uses math formulas.",
+    "The model uses musical formulas."
+   ]
+  ]
+ },
+ {
+  "word": "mechanical",
+  "sentences": [
+   "The clock has a mechanical movement.",
+   "The plane had a mechanical problem.",
+   "He studies mechanical engineering."
+  ],
+  "plainMeaning": "relating to machines or how they work",
+  "everyday": "of machines",
+  "everydays": [
+   "machine",
+   "machine",
+   "machine"
+  ],
+  "hebrew": "מכני",
+  "decoys": [
+   "natural",
+   "verbal"
+  ],
+  "pairs": [
+   [
+    "The clock has a machine movement.",
+    "The clock has a natural movement."
+   ],
+   [
+    "The plane had a machine problem.",
+    "The plane had a verbal problem."
+   ],
+   [
+    "He studies machine engineering.",
+    "He studies natural engineering."
+   ]
+  ]
+ },
+ {
+  "word": "monetary",
+  "sentences": [
+   "The bank controls monetary policy.",
+   "The painting has great monetary value.",
+   "They offered no monetary reward."
+  ],
+  "plainMeaning": "relating to money",
+  "everyday": "of money",
+  "everydays": [
+   "money",
+   "money",
+   "money"
+  ],
+  "hebrew": "כספי",
+  "decoys": [
+   "musical",
+   "physical"
+  ],
+  "pairs": [
+   [
+    "The bank controls money policy.",
+    "The bank controls musical policy."
+   ],
+   [
+    "The painting has great money value.",
+    "The painting has great physical value."
+   ],
+   [
+    "They offered no money reward.",
+    "They offered no physical reward."
+   ]
+  ]
+ },
+ {
+  "word": "neural",
+  "sentences": [
+   "The neural pathways carry signals to the brain.",
+   "She studies neural activity in sleep.",
+   "The injury caused neural damage."
+  ],
+  "plainMeaning": "relating to nerves or the brain",
+  "everyday": "of nerves",
+  "everydays": [
+   "nerve",
+   "nerve",
+   "nerve"
+  ],
+  "hebrew": "עצבי",
+  "decoys": [
+   "muscle",
+   "bone"
+  ],
+  "pairs": [
+   [
+    "The nerve pathways carry signals to the brain.",
+    "The muscle pathways carry signals to the brain."
+   ],
+   [
+    "She studies nerve activity in sleep.",
+    "She studies bone activity in sleep."
+   ],
+   [
+    "The injury caused nerve damage.",
+    "The injury caused bone damage."
+   ]
+  ]
+ },
+ {
+  "word": "numerical",
+  "sentences": [
+   "The list is in numerical order.",
+   "They gave a numerical score for each answer.",
+   "The team has a numerical advantage."
+  ],
+  "plainMeaning": "expressed in or relating to numbers",
+  "everyday": "shown in numbers",
+  "everydays": [
+   "number",
+   "number",
+   "number"
+  ],
+  "hebrew": "מספרי",
+  "decoys": [
+   "verbal",
+   "visual"
+  ],
+  "pairs": [
+   [
+    "The list is in number order.",
+    "The list is in verbal order."
+   ],
+   [
+    "They gave a number score for each answer.",
+    "They gave a verbal score for each answer."
+   ],
+   [
+    "The team has a number advantage.",
+    "The team has a visual advantage."
+   ]
+  ]
+ },
+ {
+  "word": "optical",
+  "sentences": [
+   "The magician used an optical illusion.",
+   "The shop sells optical lenses.",
+   "The optical cables carry light."
+  ],
+  "plainMeaning": "relating to sight or light",
+  "everyday": "of sight and light",
+  "everydays": [
+   "eye",
+   "sight",
+   "fiber"
+  ],
+  "hebrew": "אופטי",
+  "decoys": [
+   "hearing",
+   "sound"
+  ],
+  "pairs": [
+   [
+    "The magician used an eye illusion.",
+    "The magician used a hearing illusion."
+   ],
+   [
+    "The shop sells sight lenses.",
+    "The shop sells hearing lenses."
+   ],
+   [
+    "The fiber cables carry light.",
+    "The hearing cables carry light."
+   ]
+  ]
+ }
+]

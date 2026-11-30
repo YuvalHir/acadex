@@ -39,16 +39,43 @@
     "hebrew": "מעבדה"
   },
   {
-    "lemma": "lateral",
-    "level": 8,
-    "chillSentence": "He made a quick lateral move to dodge the defender on the field.",
-    "sharpSentence": "The engineering team analyzed the lateral forces acting on the bridge during high winds.",
-    "l1Hebrew": "צידי",
-    "l2Rephrase": "Moving sideways or toward the side",
-    "synonymDistractors": [
-      "moving upward",
-      "direct ascent"
-    ]
+    "word": "lateral",
+    "difficulty": 8,
+    "sentences": [
+      "The crab made a lateral move across the sand.",
+      "The car has lateral mirrors on both doors.",
+      "He got a lateral job move, not a promotion."
+    ],
+    "plainMeaning": "at, toward, or coming from the side",
+    "everyday": "at or toward the side",
+    "everydays": [
+      "sideways",
+      "side",
+      "sideways"
+    ],
+    "trueMeaningPair": {
+      "correct": "The crab made a sideways move across the sand.",
+      "flippedLogic": "The crab made a central move across the sand."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The crab made a sideways move across the sand.",
+        "flippedLogic": "The crab made a central move across the sand."
+      },
+      {
+        "correct": "The car has side mirrors on both doors.",
+        "flippedLogic": "The car has central mirrors on both doors."
+      },
+      {
+        "correct": "He got a sideways job move, not a promotion.",
+        "flippedLogic": "He got a central job move, not a promotion."
+      }
+    ],
+    "decoys": [
+      "central",
+      "upward"
+    ],
+    "hebrew": "צדדי"
   },
   {
     "word": "layout",
@@ -555,17 +582,43 @@
     "hebrew": "גף"
   },
   {
-    "lemma": "linear",
-    "level": 8,
-    "currentLevel": 8,
-    "chillSentence": "The museum tour followed a simple linear path through history.",
-    "sharpSentence": "The experiment demonstrated a clear linear relationship between voltage and current in the circuit.",
-    "l2Rephrase": "arranged in a straight line",
-    "synonymDistractors": [
-      "curved shape",
-      "random order"
+    "word": "linear",
+    "difficulty": 8,
+    "sentences": [
+      "The graph shows a linear trend.",
+      "Her story was linear, from start to end.",
+      "This is a linear equation."
     ],
-    "l1Hebrew": "לינארי"
+    "plainMeaning": "following a straight line or going one step after another",
+    "everyday": "in a straight line",
+    "everydays": [
+      "straight-line",
+      "straight",
+      "straight-line"
+    ],
+    "trueMeaningPair": {
+      "correct": "The graph shows a straight-line trend.",
+      "flippedLogic": "The graph shows a curved trend."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The graph shows a straight-line trend.",
+        "flippedLogic": "The graph shows a curved trend."
+      },
+      {
+        "correct": "Her story was straight, from start to end.",
+        "flippedLogic": "Her story was random, from start to end."
+      },
+      {
+        "correct": "This is a straight-line equation.",
+        "flippedLogic": "This is a curved equation."
+      }
+    ],
+    "decoys": [
+      "curved",
+      "random"
+    ],
+    "hebrew": "ליניארי"
   },
   {
     "lemma": "linguistic",
@@ -696,16 +749,43 @@
     "l1Hebrew": "מוקד"
   },
   {
-    "lemma": "logical",
-    "level": 8,
-    "chillSentence": "Taking an umbrella when it looks cloudy is a logical choice.",
-    "sharpSentence": "The investigation followed a strict logical framework to deduce the root cause of failure.",
-    "l2Rephrase": "Making sense based on reason",
-    "synonymDistractors": [
-      "Emotionally driven",
-      "Randomly generated"
+    "word": "logical",
+    "difficulty": 8,
+    "sentences": [
+      "The next step is the logical one.",
+      "It was a logical choice for a careful person.",
+      "She gave a logical answer."
     ],
-    "l1Hebrew": "הגיוני"
+    "plainMeaning": "following clear and sensible reasoning",
+    "everyday": "following clear reasoning",
+    "everydays": [
+      "sensible",
+      "sensible",
+      "sensible"
+    ],
+    "trueMeaningPair": {
+      "correct": "The next step is the sensible one.",
+      "flippedLogic": "The next step is the silly one."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The next step is the sensible one.",
+        "flippedLogic": "The next step is the silly one."
+      },
+      {
+        "correct": "It was a sensible choice for a careful person.",
+        "flippedLogic": "It was a silly choice for a careful person."
+      },
+      {
+        "correct": "She gave a sensible answer.",
+        "flippedLogic": "She gave a random answer."
+      }
+    ],
+    "decoys": [
+      "silly",
+      "random"
+    ],
+    "hebrew": "הגיוני"
   },
   {
     "lemma": "longitudinal",
@@ -876,16 +956,43 @@
     "hebrew": "מכונות"
   },
   {
-    "lemma": "magnetic",
-    "level": 8,
-    "chillSentence": "We stuck colorful magnetic letters to the refrigerator door for practice.",
-    "sharpSentence": "Earth possesses a strong magnetic field that protects the atmosphere from solar winds.",
-    "l2Rephrase": "Attracting metal or having magnetism",
-    "synonymDistractors": [
-      "Electrical resistant",
-      "Thermal insulated"
+    "word": "magnetic",
+    "difficulty": 8,
+    "sentences": [
+      "The fridge door has a magnetic strip.",
+      "The Earth has a magnetic field.",
+      "Iron is a magnetic metal."
     ],
-    "l1Hebrew": "מגנטי"
+    "plainMeaning": "having the power to attract iron and some other metals",
+    "everyday": "able to pull metal",
+    "everydays": [
+      "magnet",
+      "magnet",
+      "magnet"
+    ],
+    "trueMeaningPair": {
+      "correct": "The fridge door has a magnet strip.",
+      "flippedLogic": "The fridge door has a plastic strip."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The fridge door has a magnet strip.",
+        "flippedLogic": "The fridge door has a plastic strip."
+      },
+      {
+        "correct": "The Earth has a magnet field.",
+        "flippedLogic": "The Earth has a heavy field."
+      },
+      {
+        "correct": "Iron is a magnet metal.",
+        "flippedLogic": "Iron is a plastic metal."
+      }
+    ],
+    "decoys": [
+      "plastic",
+      "heavy"
+    ],
+    "hebrew": "מגנטי"
   },
   {
     "word": "magnitude",
@@ -1039,17 +1146,43 @@
     "hebrew": "מניפולציה"
   },
   {
-    "lemma": "manual",
-    "level": 8,
-    "current_level": 8,
-    "chillSentence": "Building the wooden bookshelf required a lot of hard manual labor.",
-    "sharpSentence": "The device features a manual override switch for safety during system failures.",
-    "l2Rephrase": "done by hand or physical effort",
-    "synonymDistractors": [
-      "fully automated",
-      "digital screen"
+    "word": "manual",
+    "difficulty": 8,
+    "sentences": [
+      "He does manual work in the garden.",
+      "The car has a manual gearbox.",
+      "They did a manual count of the votes."
     ],
-    "l1Hebrew": "יָדָנִי, מִדְרִיךְ"
+    "plainMeaning": "done by hand rather than by machine",
+    "everyday": "done by hand",
+    "everydays": [
+      "hand",
+      "hand-operated",
+      "hand"
+    ],
+    "trueMeaningPair": {
+      "correct": "He does hand work in the garden.",
+      "flippedLogic": "He does automatic work in the garden."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He does hand work in the garden.",
+        "flippedLogic": "He does automatic work in the garden."
+      },
+      {
+        "correct": "The car has a hand-operated gearbox.",
+        "flippedLogic": "The car has an automatic gearbox."
+      },
+      {
+        "correct": "They did a hand count of the votes.",
+        "flippedLogic": "They did an automatic count of the votes."
+      }
+    ],
+    "decoys": [
+      "automatic",
+      "digital"
+    ],
+    "hebrew": "ידני"
   },
   {
     "word": "manuscript",
@@ -1242,28 +1375,82 @@
     "hebrew": "מח עצם"
   },
   {
-    "lemma": "maternal",
-    "level": 8,
-    "chillSentence": "The stray cat showed a very strong maternal instinct today.",
-    "sharpSentence": "Researchers study maternal behavior to understand early bonding patterns in infant mammals.",
-    "l2Rephrase": "relating to a mother",
-    "synonymDistractors": [
-      "paternal",
-      "fraternal"
+    "word": "maternal",
+    "difficulty": 8,
+    "sentences": [
+      "She showed maternal love for the puppy.",
+      "My maternal grandmother lives in Haifa.",
+      "Her maternal instincts were strong."
     ],
-    "l1Hebrew": "אמהי"
+    "plainMeaning": "relating to or like a mother",
+    "everyday": "of a mother",
+    "everydays": [
+      "motherly",
+      "mother's side",
+      "motherly"
+    ],
+    "trueMeaningPair": {
+      "correct": "She showed motherly love for the puppy.",
+      "flippedLogic": "She showed paternal love for the puppy."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She showed motherly love for the puppy.",
+        "flippedLogic": "She showed paternal love for the puppy."
+      },
+      {
+        "correct": "My mother's side grandmother lives in Haifa.",
+        "flippedLogic": "My paternal grandmother lives in Haifa."
+      },
+      {
+        "correct": "Her motherly instincts were strong.",
+        "flippedLogic": "Her paternal instincts were strong."
+      }
+    ],
+    "decoys": [
+      "paternal",
+      "distant"
+    ],
+    "hebrew": "אמהי"
   },
   {
-    "lemma": "mathematical",
-    "level": 8,
-    "chillSentence": "He used some clever mathematical tricks to solve the puzzle.",
-    "sharpSentence": "The physicist developed a complex mathematical model to predict quantum particle behavior.",
-    "l2Rephrase": "relating to math",
-    "synonymDistractors": [
-      "grammatical",
-      "metaphorical"
+    "word": "mathematical",
+    "difficulty": 8,
+    "sentences": [
+      "He solved the mathematical problem quickly.",
+      "She has a mathematical mind.",
+      "The model uses mathematical formulas."
     ],
-    "l1Hebrew": "מתמטי"
+    "plainMeaning": "relating to mathematics",
+    "everyday": "of numbers and shapes",
+    "everydays": [
+      "math",
+      "math",
+      "math"
+    ],
+    "trueMeaningPair": {
+      "correct": "He solved the math problem quickly.",
+      "flippedLogic": "He solved the musical problem quickly."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He solved the math problem quickly.",
+        "flippedLogic": "He solved the musical problem quickly."
+      },
+      {
+        "correct": "She has a math mind.",
+        "flippedLogic": "She has a literary mind."
+      },
+      {
+        "correct": "The model uses math formulas.",
+        "flippedLogic": "The model uses musical formulas."
+      }
+    ],
+    "decoys": [
+      "musical",
+      "literary"
+    ],
+    "hebrew": "מתמטי"
   },
   {
     "word": "matrix",
@@ -1395,16 +1582,43 @@
     "hebrew": "מכונאי"
   },
   {
-    "lemma": "mechanical",
-    "level": 8,
-    "chillSentence": "The old clock stopped working due to a mechanical failure.",
-    "sharpSentence": "Mechanical stress applied to the alloy causes micro-fractures over extended periods.",
-    "l2Rephrase": "operated by machine parts",
-    "synonymDistractors": [
-      "medicinal",
-      "magical"
+    "word": "mechanical",
+    "difficulty": 8,
+    "sentences": [
+      "The clock has a mechanical movement.",
+      "The plane had a mechanical problem.",
+      "He studies mechanical engineering."
     ],
-    "l1Hebrew": "מכני"
+    "plainMeaning": "relating to machines or how they work",
+    "everyday": "of machines",
+    "everydays": [
+      "machine",
+      "machine",
+      "machine"
+    ],
+    "trueMeaningPair": {
+      "correct": "The clock has a machine movement.",
+      "flippedLogic": "The clock has a natural movement."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The clock has a machine movement.",
+        "flippedLogic": "The clock has a natural movement."
+      },
+      {
+        "correct": "The plane had a machine problem.",
+        "flippedLogic": "The plane had a verbal problem."
+      },
+      {
+        "correct": "He studies machine engineering.",
+        "flippedLogic": "He studies natural engineering."
+      }
+    ],
+    "decoys": [
+      "natural",
+      "verbal"
+    ],
+    "hebrew": "מכני"
   },
   {
     "lemma": "media",
@@ -2225,17 +2439,43 @@
     "hebrew": "תנופה"
   },
   {
-    "lemma": "monetary",
-    "level": 8,
-    "chill": null,
-    "chillSentence": "The old coin collection has great monetary value to collectors today.",
-    "sharpSentence": "Central banks utilize various monetary policies to control inflation and stabilize currency markets.",
-    "l2Rephrase": "relating to money or currency",
-    "synonymDistractors": [
-      "fiscal policy",
-      "banking asset"
+    "word": "monetary",
+    "difficulty": 8,
+    "sentences": [
+      "The bank controls monetary policy.",
+      "The painting has great monetary value.",
+      "They offered no monetary reward."
     ],
-    "l1Hebrew": "מוניטרי / כספי"
+    "plainMeaning": "relating to money",
+    "everyday": "of money",
+    "everydays": [
+      "money",
+      "money",
+      "money"
+    ],
+    "trueMeaningPair": {
+      "correct": "The bank controls money policy.",
+      "flippedLogic": "The bank controls musical policy."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The bank controls money policy.",
+        "flippedLogic": "The bank controls musical policy."
+      },
+      {
+        "correct": "The painting has great money value.",
+        "flippedLogic": "The painting has great physical value."
+      },
+      {
+        "correct": "They offered no money reward.",
+        "flippedLogic": "They offered no physical reward."
+      }
+    ],
+    "decoys": [
+      "musical",
+      "physical"
+    ],
+    "hebrew": "כספי"
   },
   {
     "word": "monkey",
@@ -2895,16 +3135,43 @@
     "hebrew": "קן"
   },
   {
-    "lemma": "neural",
-    "level": 8,
-    "chillSentence": "Headaches can sometimes result from pinched neural pathways in the neck.",
-    "sharpSentence": "Advanced neural networks simulate human cognitive processes using layered computational nodes.",
-    "l2Rephrase": "Relating to nerves or the brain.",
-    "synonymDistractors": [
-      "muscular",
-      "digital"
+    "word": "neural",
+    "difficulty": 8,
+    "sentences": [
+      "The neural pathways carry signals to the brain.",
+      "She studies neural activity in sleep.",
+      "The injury caused neural damage."
     ],
-    "l1Hebrew": "עצבי"
+    "plainMeaning": "relating to nerves or the brain",
+    "everyday": "of nerves",
+    "everydays": [
+      "nerve",
+      "nerve",
+      "nerve"
+    ],
+    "trueMeaningPair": {
+      "correct": "The nerve pathways carry signals to the brain.",
+      "flippedLogic": "The muscle pathways carry signals to the brain."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The nerve pathways carry signals to the brain.",
+        "flippedLogic": "The muscle pathways carry signals to the brain."
+      },
+      {
+        "correct": "She studies nerve activity in sleep.",
+        "flippedLogic": "She studies bone activity in sleep."
+      },
+      {
+        "correct": "The injury caused nerve damage.",
+        "flippedLogic": "The injury caused bone damage."
+      }
+    ],
+    "decoys": [
+      "muscle",
+      "bone"
+    ],
+    "hebrew": "עצבי"
   },
   {
     "word": "neuron",
@@ -3432,17 +3699,43 @@
     "l1Hebrew": "בטל / אפסי"
   },
   {
-    "lemma": "numerical",
-    "level": 8,
-    "levelInt": 8,
-    "chillSentence": "Please arrange the files in numerical order by their ID.",
-    "sharpSentence": "Computer simulations require immense numerical processing power to model climate change accurately.",
-    "l2Rephrase": "Relating to or expressed as numbers.",
-    "synonymDistractors": [
-      "Alphabetical order",
-      "Abstract art"
+    "word": "numerical",
+    "difficulty": 8,
+    "sentences": [
+      "The list is in numerical order.",
+      "They gave a numerical score for each answer.",
+      "The team has a numerical advantage."
     ],
-    "l1Hebrew": "מספרי"
+    "plainMeaning": "expressed in or relating to numbers",
+    "everyday": "shown in numbers",
+    "everydays": [
+      "number",
+      "number",
+      "number"
+    ],
+    "trueMeaningPair": {
+      "correct": "The list is in number order.",
+      "flippedLogic": "The list is in verbal order."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The list is in number order.",
+        "flippedLogic": "The list is in verbal order."
+      },
+      {
+        "correct": "They gave a number score for each answer.",
+        "flippedLogic": "They gave a verbal score for each answer."
+      },
+      {
+        "correct": "The team has a number advantage.",
+        "flippedLogic": "The team has a visual advantage."
+      }
+    ],
+    "decoys": [
+      "verbal",
+      "visual"
+    ],
+    "hebrew": "מספרי"
   },
   {
     "word": "nutrient",
@@ -3799,17 +4092,43 @@
     "l1Hebrew": "וְהָלְאָה"
   },
   {
-    "lemma": "optical",
-    "level": 8,
-    "lemmaLanguage": "en",
-    "chillSentence": "That cool optical illusion made the straight lines look totally crooked.",
-    "sharpSentence": "Advanced optical sensors are utilized to detect microscopic surface fractures in aerospace materials.",
-    "l2Rephrase": "Relating to vision or light.",
-    "synonymDistractors": [
-      "auditory sound",
-      "digital storage"
+    "word": "optical",
+    "difficulty": 8,
+    "sentences": [
+      "The magician used an optical illusion.",
+      "The shop sells optical lenses.",
+      "The optical cables carry light."
     ],
-    "l1Hebrew": "אוֹפְּטִי"
+    "plainMeaning": "relating to sight or light",
+    "everyday": "of sight and light",
+    "everydays": [
+      "eye",
+      "sight",
+      "fiber"
+    ],
+    "trueMeaningPair": {
+      "correct": "The magician used an eye illusion.",
+      "flippedLogic": "The magician used a hearing illusion."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The magician used an eye illusion.",
+        "flippedLogic": "The magician used a hearing illusion."
+      },
+      {
+        "correct": "The shop sells sight lenses.",
+        "flippedLogic": "The shop sells hearing lenses."
+      },
+      {
+        "correct": "The fiber cables carry light.",
+        "flippedLogic": "The hearing cables carry light."
+      }
+    ],
+    "decoys": [
+      "hearing",
+      "sound"
+    ],
+    "hebrew": "אופטי"
   },
   {
     "word": "optimal",
