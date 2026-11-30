@@ -1,0 +1,410 @@
+[
+ {
+  "word": "capitalism",
+  "sentences": [
+   "Under capitalism, firms compete for customers.",
+   "Critics blame capitalism for the gap between rich and poor.",
+   "He studies the history of capitalism."
+  ],
+  "plainMeaning": "an economic system where private owners run businesses for profit",
+  "everyday": "system of private business",
+  "everydays": [
+   "free markets",
+   "free markets",
+   "free markets"
+  ],
+  "hebrew": "קפיטליזם",
+  "decoys": [
+   "communism",
+   "feudalism"
+  ],
+  "pairs": [
+   [
+    "Under free markets, firms compete for customers.",
+    "Under communism, firms compete for customers."
+   ],
+   [
+    "Critics blame free markets for the gap between rich and poor.",
+    "Critics blame feudalism for the gap between rich and poor."
+   ],
+   [
+    "He studies the history of free markets.",
+    "He studies the history of communism."
+   ]
+  ]
+ },
+ {
+  "word": "carrier",
+  "sentences": [
+   "The carrier delivered the parcel on time.",
+   "Mosquitoes are a carrier of malaria.",
+   "She chose a low-cost carrier for the flight."
+  ],
+  "plainMeaning": "a person, company, or thing that carries or delivers something",
+  "everyday": "one that carries something",
+  "everydays": [
+   "delivery firm",
+   "spreader",
+   "airline"
+  ],
+  "hebrew": "נושא",
+  "decoys": [
+   "receiver",
+   "buyer"
+  ],
+  "pairs": [
+   [
+    "The delivery firm delivered the parcel on time.",
+    "The receiver delivered the parcel on time."
+   ],
+   [
+    "Mosquitoes are a spreader of malaria.",
+    "Mosquitoes are a buyer of malaria."
+   ],
+   [
+    "She chose a low-cost airline for the flight.",
+    "She chose a low-cost buyer for the flight."
+   ]
+  ]
+ },
+ {
+  "word": "censor",
+  "sentences": [
+   "Some governments censor the news.",
+   "The editor chose to censor the scene.",
+   "Schools may censor certain books."
+  ],
+  "plainMeaning": "to remove or ban parts of a book, film, or news that are thought to be harmful",
+  "everyday": "block or cut out parts",
+  "everydays": [
+   "block",
+   "cut out",
+   "ban"
+  ],
+  "hebrew": "לצנזר",
+  "decoys": [
+   "publish",
+   "praise"
+  ],
+  "pairs": [
+   [
+    "Some governments block the news.",
+    "Some governments publish the news."
+   ],
+   [
+    "The editor chose to cut out the scene.",
+    "The editor chose to praise the scene."
+   ],
+   [
+    "Schools may ban certain books.",
+    "Schools may praise certain books."
+   ]
+  ]
+ },
+ {
+  "word": "characterization",
+  "sentences": [
+   "The novel is known for its rich characterization.",
+   "Her characterization of him was unfair.",
+   "The characterization of the villain is weak."
+  ],
+  "plainMeaning": "the way a writer or actor shows what a person is like",
+  "everyday": "way a person is shown",
+  "everydays": [
+   "portrayal of people",
+   "portrayal",
+   "portrayal"
+  ],
+  "hebrew": "אפיון",
+  "decoys": [
+   "plot",
+   "setting"
+  ],
+  "pairs": [
+   [
+    "The novel is known for its rich portrayal of people.",
+    "The novel is known for its rich plot."
+   ],
+   [
+    "Her portrayal of him was unfair.",
+    "Her setting of him was unfair."
+   ],
+   [
+    "The portrayal of the villain is weak.",
+    "The setting of the villain is weak."
+   ]
+  ]
+ },
+ {
+  "word": "chemotherapy",
+  "sentences": [
+   "She started chemotherapy in May.",
+   "The chemotherapy made him very tired.",
+   "The doctors recommended chemotherapy."
+  ],
+  "plainMeaning": "the use of strong drugs to treat cancer",
+  "everyday": "drug treatment for cancer",
+  "everydays": [
+   "cancer drugs",
+   "cancer drugs",
+   "cancer drugs"
+  ],
+  "hebrew": "כימותרפיה",
+  "decoys": [
+   "surgery",
+   "exercise"
+  ],
+  "pairs": [
+   [
+    "She started cancer drugs in May.",
+    "She started surgery in May."
+   ],
+   [
+    "The cancer drugs made him very tired.",
+    "The surgery made him very tired."
+   ],
+   [
+    "The doctors recommended cancer drugs.",
+    "The doctors recommended exercise."
+   ]
+  ]
+ },
+ {
+  "word": "chloride",
+  "sentences": [
+   "Table salt is sodium chloride.",
+   "The pool water has too much chloride.",
+   "Calcium chloride is used to melt ice."
+  ],
+  "plainMeaning": "a compound of chlorine and another element, such as table salt",
+  "everyday": "salt compound",
+  "everydays": [
+   "salt",
+   "salt",
+   "salt"
+  ],
+  "hebrew": "כלוריד",
+  "decoys": [
+   "sugar",
+   "carbon"
+  ],
+  "pairs": [
+   [
+    "Table salt is sodium salt.",
+    "Table salt is sodium sugar."
+   ],
+   [
+    "The pool water has too much salt.",
+    "The pool water has too much sugar."
+   ],
+   [
+    "Calcium salt is used to melt ice.",
+    "Calcium carbon is used to melt ice."
+   ]
+  ]
+ },
+ {
+  "word": "click",
+  "sentences": [
+   "Please click the green button.",
+   "Just click on the link below.",
+   "You can click here to start."
+  ],
+  "plainMeaning": "to press a button on a mouse or screen with a quick tap",
+  "everyday": "press with a quick tap",
+  "everydays": [
+   "press",
+   "press",
+   "tap"
+  ],
+  "hebrew": "ללחוץ",
+  "decoys": [
+   "ignore",
+   "break"
+  ],
+  "pairs": [
+   [
+    "Please press the green button.",
+    "Please ignore the green button."
+   ],
+   [
+    "Just press on the link below.",
+    "Just break on the link below."
+   ],
+   [
+    "You can tap here to start.",
+    "You can ignore here to start."
+   ]
+  ]
+ },
+ {
+  "word": "coefficient",
+  "sentences": [
+   "The coefficient of x in this equation is three.",
+   "Find the coefficient for each term.",
+   "The coefficient of friction is low on ice."
+  ],
+  "plainMeaning": "a number placed before a variable that multiplies it",
+  "everyday": "number that multiplies",
+  "everydays": [
+   "multiplier",
+   "multiplier",
+   "measure"
+  ],
+  "hebrew": "מקדם",
+  "decoys": [
+   "divider",
+   "answer"
+  ],
+  "pairs": [
+   [
+    "The multiplier of x in this equation is three.",
+    "The answer of x in this equation is three."
+   ],
+   [
+    "Find the multiplier for each term.",
+    "Find the answer for each term."
+   ],
+   [
+    "The measure of friction is low on ice.",
+    "The answer of friction is low on ice."
+   ]
+  ]
+ },
+ {
+  "word": "communicative",
+  "sentences": [
+   "She is a very communicative child.",
+   "The team is open and communicative.",
+   "He was not very communicative at dinner."
+  ],
+  "plainMeaning": "willing and able to share thoughts and feelings",
+  "everyday": "good at sharing thoughts",
+  "everydays": [
+   "talkative",
+   "talkative",
+   "talkative"
+  ],
+  "hebrew": "תקשורתי",
+  "decoys": [
+   "silent",
+   "rude"
+  ],
+  "pairs": [
+   [
+    "She is a very talkative child.",
+    "She is a very silent child."
+   ],
+   [
+    "The team is open and talkative.",
+    "The team is open and silent."
+   ],
+   [
+    "He was not very talkative at dinner.",
+    "He was not very silent at dinner."
+   ]
+  ]
+ },
+ {
+  "word": "communist",
+  "sentences": [
+   "He joined the communist party as a young man.",
+   "The communist government controlled industry.",
+   "She grew up in a communist country."
+  ],
+  "plainMeaning": "relating to a system where the state owns property and industry",
+  "everyday": "of shared ownership by the state",
+  "everydays": [
+   "state-run",
+   "state-run",
+   "state-run"
+  ],
+  "hebrew": "קומוניסטי",
+  "decoys": [
+   "democratic",
+   "royal"
+  ],
+  "pairs": [
+   [
+    "He joined the state-run party as a young man.",
+    "He joined the democratic party as a young man."
+   ],
+   [
+    "The state-run government controlled industry.",
+    "The royal government controlled industry."
+   ],
+   [
+    "She grew up in a state-run country.",
+    "She grew up in a royal country."
+   ]
+  ]
+ },
+ {
+  "word": "calculus",
+  "sentences": [
+   "He studies calculus at university.",
+   "Newton helped invent calculus.",
+   "Engineers use calculus every day."
+  ],
+  "plainMeaning": "a branch of math that studies how things change",
+  "everyday": "math of change",
+  "everydays": [
+   "advanced math",
+   "advanced math",
+   "advanced math"
+  ],
+  "hebrew": "חשבון אינפיניטסימלי",
+  "decoys": [
+   "poetry",
+   "biology"
+  ],
+  "pairs": [
+   [
+    "He studies advanced math at university.",
+    "He studies poetry at university."
+   ],
+   [
+    "Newton helped invent advanced math.",
+    "Newton helped invent poetry."
+   ],
+   [
+    "Engineers use advanced math every day.",
+    "Engineers use biology every day."
+   ]
+  ]
+ },
+ {
+  "word": "bang",
+  "sentences": [
+   "The door closed with a loud bang.",
+   "We heard a bang outside.",
+   "The balloon burst with a bang."
+  ],
+  "plainMeaning": "a sudden loud noise, like a gunshot or a slammed door",
+  "everyday": "loud sudden noise",
+  "everydays": [
+   "crash",
+   "crash",
+   "pop"
+  ],
+  "hebrew": "פיצוץ",
+  "decoys": [
+   "whisper",
+   "hum"
+  ],
+  "pairs": [
+   [
+    "The door closed with a loud crash.",
+    "The door closed with a loud whisper."
+   ],
+   [
+    "We heard a crash outside.",
+    "We heard a hum outside."
+   ],
+   [
+    "The balloon burst with a pop.",
+    "The balloon burst with a hum."
+   ]
+  ]
+ }
+]

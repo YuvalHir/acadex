@@ -3064,16 +3064,43 @@
     "hebrew": "חיידקי"
   },
   {
-    "lemma": "bang",
-    "level": 5,
-    "chillSentence": "We heard a loud bang outside the front door.",
-    "sharpSentence": "The sudden loud bang signaled the ignition of the experimental rocket engine.",
-    "l2Rephrase": "A sudden loud explosive noise.",
-    "synonymDistractors": [
-      "soft whisper",
-      "gentle touch"
+    "word": "bang",
+    "difficulty": 5,
+    "sentences": [
+      "The door closed with a loud bang.",
+      "We heard a bang outside.",
+      "The balloon burst with a bang."
     ],
-    "l1Hebrew": "מכה חזקה, פיצוץ"
+    "plainMeaning": "a sudden loud noise, like a gunshot or a slammed door",
+    "everyday": "loud sudden noise",
+    "everydays": [
+      "crash",
+      "crash",
+      "pop"
+    ],
+    "trueMeaningPair": {
+      "correct": "The door closed with a loud crash.",
+      "flippedLogic": "The door closed with a loud whisper."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The door closed with a loud crash.",
+        "flippedLogic": "The door closed with a loud whisper."
+      },
+      {
+        "correct": "We heard a crash outside.",
+        "flippedLogic": "We heard a hum outside."
+      },
+      {
+        "correct": "The balloon burst with a pop.",
+        "flippedLogic": "The balloon burst with a hum."
+      }
+    ],
+    "decoys": [
+      "whisper",
+      "hum"
+    ],
+    "hebrew": "פיצוץ"
   },
   {
     "word": "bargain",
@@ -4109,16 +4136,43 @@
     "hebrew": "מחשבון"
   },
   {
-    "lemma": "calculus",
-    "level": 5,
-    "chillSentence": "He studied hard all night to pass his calculus test.",
-    "sharpSentence": "Advanced calculus provides the mathematical foundation for modern physics.",
-    "l2Rephrase": "advanced branch of mathematics",
-    "synonymDistractors": [
-      "basic algebra",
-      "geometric shape"
+    "word": "calculus",
+    "difficulty": 5,
+    "sentences": [
+      "He studies calculus at university.",
+      "Newton helped invent calculus.",
+      "Engineers use calculus every day."
     ],
-    "l1Hebrew": "חשבון אינפיניטסימלי"
+    "plainMeaning": "a branch of math that studies how things change",
+    "everyday": "math of change",
+    "everydays": [
+      "advanced math",
+      "advanced math",
+      "advanced math"
+    ],
+    "trueMeaningPair": {
+      "correct": "He studies advanced math at university.",
+      "flippedLogic": "He studies poetry at university."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He studies advanced math at university.",
+        "flippedLogic": "He studies poetry at university."
+      },
+      {
+        "correct": "Newton helped invent advanced math.",
+        "flippedLogic": "Newton helped invent poetry."
+      },
+      {
+        "correct": "Engineers use advanced math every day.",
+        "flippedLogic": "Engineers use biology every day."
+      }
+    ],
+    "decoys": [
+      "poetry",
+      "biology"
+    ],
+    "hebrew": "חשבון אינפיניטסימלי"
   },
   {
     "word": "campus",
@@ -4238,16 +4292,43 @@
     "hebrew": "נימית"
   },
   {
-    "lemma": "capitalism",
-    "level": 5,
-    "chillSentence": "Modern capitalism encourages people to start their own small businesses.",
-    "sharpSentence": "Economic historians often debate how industrial capitalism transformed global labor markets permanently.",
-    "l2Rephrase": "system based on private ownership",
-    "synonymDistractors": [
-      "state socialism",
-      "barter system"
+    "word": "capitalism",
+    "difficulty": 5,
+    "sentences": [
+      "Under capitalism, firms compete for customers.",
+      "Critics blame capitalism for the gap between rich and poor.",
+      "He studies the history of capitalism."
     ],
-    "l1Hebrew": "קפיטליזם"
+    "plainMeaning": "an economic system where private owners run businesses for profit",
+    "everyday": "system of private business",
+    "everydays": [
+      "free markets",
+      "free markets",
+      "free markets"
+    ],
+    "trueMeaningPair": {
+      "correct": "Under free markets, firms compete for customers.",
+      "flippedLogic": "Under communism, firms compete for customers."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Under free markets, firms compete for customers.",
+        "flippedLogic": "Under communism, firms compete for customers."
+      },
+      {
+        "correct": "Critics blame free markets for the gap between rich and poor.",
+        "flippedLogic": "Critics blame feudalism for the gap between rich and poor."
+      },
+      {
+        "correct": "He studies the history of free markets.",
+        "flippedLogic": "He studies the history of communism."
+      }
+    ],
+    "decoys": [
+      "communism",
+      "feudalism"
+    ],
+    "hebrew": "קפיטליזם"
   },
   {
     "word": "capitalist",
@@ -4289,16 +4370,43 @@
     "hebrew": "קפיטליסט"
   },
   {
-    "lemma": "carrier",
-    "level": 5,
-    "chillSentence": "The mail carrier delivered three heavy packages to our front door.",
-    "sharpSentence": "Certain insects act as a biological carrier for infectious plant pathogens.",
-    "l2Rephrase": "person or thing that transports",
-    "synonymDistractors": [
-      "final destination",
-      "barrier wall"
+    "word": "carrier",
+    "difficulty": 5,
+    "sentences": [
+      "The carrier delivered the parcel on time.",
+      "Mosquitoes are a carrier of malaria.",
+      "She chose a low-cost carrier for the flight."
     ],
-    "l1Hebrew": "מוביל / נשא"
+    "plainMeaning": "a person, company, or thing that carries or delivers something",
+    "everyday": "one that carries something",
+    "everydays": [
+      "delivery firm",
+      "spreader",
+      "airline"
+    ],
+    "trueMeaningPair": {
+      "correct": "The delivery firm delivered the parcel on time.",
+      "flippedLogic": "The receiver delivered the parcel on time."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The delivery firm delivered the parcel on time.",
+        "flippedLogic": "The receiver delivered the parcel on time."
+      },
+      {
+        "correct": "Mosquitoes are a spreader of malaria.",
+        "flippedLogic": "Mosquitoes are a buyer of malaria."
+      },
+      {
+        "correct": "She chose a low-cost airline for the flight.",
+        "flippedLogic": "She chose a low-cost buyer for the flight."
+      }
+    ],
+    "decoys": [
+      "receiver",
+      "buyer"
+    ],
+    "hebrew": "נושא"
   },
   {
     "word": "cattle",
@@ -4340,28 +4448,82 @@
     "hebrew": "בקר"
   },
   {
-    "lemma": "censor",
-    "level": 5,
-    "chillSentence": "The strict movie censor decided to cut the scary final scene.",
-    "sharpSentence": "Authoritarian governments often employ a state censor to restrict access to independent journalism.",
-    "l2Rephrase": "official who suppresses unacceptable content",
-    "synonymDistractors": [
-      "news reporter",
-      "book publisher"
+    "word": "censor",
+    "difficulty": 5,
+    "sentences": [
+      "Some governments censor the news.",
+      "The editor chose to censor the scene.",
+      "Schools may censor certain books."
     ],
-    "l1Hebrew": "צנזור"
+    "plainMeaning": "to remove or ban parts of a book, film, or news that are thought to be harmful",
+    "everyday": "block or cut out parts",
+    "everydays": [
+      "block",
+      "cut out",
+      "ban"
+    ],
+    "trueMeaningPair": {
+      "correct": "Some governments block the news.",
+      "flippedLogic": "Some governments publish the news."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Some governments block the news.",
+        "flippedLogic": "Some governments publish the news."
+      },
+      {
+        "correct": "The editor chose to cut out the scene.",
+        "flippedLogic": "The editor chose to praise the scene."
+      },
+      {
+        "correct": "Schools may ban certain books.",
+        "flippedLogic": "Schools may praise certain books."
+      }
+    ],
+    "decoys": [
+      "publish",
+      "praise"
+    ],
+    "hebrew": "לצנזר"
   },
   {
-    "lemma": "characterization",
-    "level": 5,
-    "chillSentence": "Her brilliant characterization made the villain feel surprisingly real and human.",
-    "sharpSentence": "Detailed spectroscopic characterization of the newly synthesized compound revealed unusual molecular stability.",
-    "l2Rephrase": "description of unique qualities",
-    "synonymDistractors": [
-      "random guessing",
-      "surface cleaning"
+    "word": "characterization",
+    "difficulty": 5,
+    "sentences": [
+      "The novel is known for its rich characterization.",
+      "Her characterization of him was unfair.",
+      "The characterization of the villain is weak."
     ],
-    "l1Hebrew": "אפיון"
+    "plainMeaning": "the way a writer or actor shows what a person is like",
+    "everyday": "way a person is shown",
+    "everydays": [
+      "portrayal of people",
+      "portrayal",
+      "portrayal"
+    ],
+    "trueMeaningPair": {
+      "correct": "The novel is known for its rich portrayal of people.",
+      "flippedLogic": "The novel is known for its rich plot."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The novel is known for its rich portrayal of people.",
+        "flippedLogic": "The novel is known for its rich plot."
+      },
+      {
+        "correct": "Her portrayal of him was unfair.",
+        "flippedLogic": "Her setting of him was unfair."
+      },
+      {
+        "correct": "The portrayal of the villain is weak.",
+        "flippedLogic": "The setting of the villain is weak."
+      }
+    ],
+    "decoys": [
+      "plot",
+      "setting"
+    ],
+    "hebrew": "אפיון"
   },
   {
     "word": "cheat",
@@ -4481,16 +4643,43 @@
     "hebrew": "כימיה"
   },
   {
-    "lemma": "chemotherapy",
-    "level": 5,
-    "chillSentence": "Her aunt is currently undergoing chemotherapy to fight the disease.",
-    "sharpSentence": "Modern chemotherapy treatments often target rapidly dividing cancerous cells while minimizing damage.",
-    "l2Rephrase": "medical treatment using potent chemical drugs",
-    "synonymDistractors": [
-      "physical therapy",
-      "surgical operation"
+    "word": "chemotherapy",
+    "difficulty": 5,
+    "sentences": [
+      "She started chemotherapy in May.",
+      "The chemotherapy made him very tired.",
+      "The doctors recommended chemotherapy."
     ],
-    "l1Hebrew": "כימותרפיה"
+    "plainMeaning": "the use of strong drugs to treat cancer",
+    "everyday": "drug treatment for cancer",
+    "everydays": [
+      "cancer drugs",
+      "cancer drugs",
+      "cancer drugs"
+    ],
+    "trueMeaningPair": {
+      "correct": "She started cancer drugs in May.",
+      "flippedLogic": "She started surgery in May."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She started cancer drugs in May.",
+        "flippedLogic": "She started surgery in May."
+      },
+      {
+        "correct": "The cancer drugs made him very tired.",
+        "flippedLogic": "The surgery made him very tired."
+      },
+      {
+        "correct": "The doctors recommended cancer drugs.",
+        "flippedLogic": "The doctors recommended exercise."
+      }
+    ],
+    "decoys": [
+      "surgery",
+      "exercise"
+    ],
+    "hebrew": "כימותרפיה"
   },
   {
     "word": "chess",
@@ -4532,16 +4721,43 @@
     "hebrew": "שחמט"
   },
   {
-    "lemma": "chloride",
-    "level": 5,
-    "chillSentence": "Swimming pools often contain high levels of dissolved chloride compounds.",
-    "sharpSentence": "The researchers measured the sodium chloride concentration in the saline water sample accurately.",
-    "l2Rephrase": "chemical compound containing chlorine atoms",
-    "synonymDistractors": [
-      "carbon molecule",
-      "hydrogen gas"
+    "word": "chloride",
+    "difficulty": 5,
+    "sentences": [
+      "Table salt is sodium chloride.",
+      "The pool water has too much chloride.",
+      "Calcium chloride is used to melt ice."
     ],
-    "l1Hebrew": "כלוריד"
+    "plainMeaning": "a compound of chlorine and another element, such as table salt",
+    "everyday": "salt compound",
+    "everydays": [
+      "salt",
+      "salt",
+      "salt"
+    ],
+    "trueMeaningPair": {
+      "correct": "Table salt is sodium salt.",
+      "flippedLogic": "Table salt is sodium sugar."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Table salt is sodium salt.",
+        "flippedLogic": "Table salt is sodium sugar."
+      },
+      {
+        "correct": "The pool water has too much salt.",
+        "flippedLogic": "The pool water has too much sugar."
+      },
+      {
+        "correct": "Calcium salt is used to melt ice.",
+        "flippedLogic": "Calcium carbon is used to melt ice."
+      }
+    ],
+    "decoys": [
+      "sugar",
+      "carbon"
+    ],
+    "hebrew": "כלוריד"
   },
   {
     "word": "chromosome",
@@ -5048,16 +5264,43 @@
     "hebrew": "חכם"
   },
   {
-    "lemma": "click",
-    "level": 5,
-    "chillSentence": "Click the blue button to save your document file.",
-    "sharpSentence": "Users must double click the executable file to launch the program.",
-    "l2Rephrase": "to press a computer mouse button",
-    "synonymDistractors": [
-      "to type text",
-      "to drag items"
+    "word": "click",
+    "difficulty": 5,
+    "sentences": [
+      "Please click the green button.",
+      "Just click on the link below.",
+      "You can click here to start."
     ],
-    "l1Hebrew": "ללחוץ"
+    "plainMeaning": "to press a button on a mouse or screen with a quick tap",
+    "everyday": "press with a quick tap",
+    "everydays": [
+      "press",
+      "press",
+      "tap"
+    ],
+    "trueMeaningPair": {
+      "correct": "Please press the green button.",
+      "flippedLogic": "Please ignore the green button."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Please press the green button.",
+        "flippedLogic": "Please ignore the green button."
+      },
+      {
+        "correct": "Just press on the link below.",
+        "flippedLogic": "Just break on the link below."
+      },
+      {
+        "correct": "You can tap here to start.",
+        "flippedLogic": "You can ignore here to start."
+      }
+    ],
+    "decoys": [
+      "ignore",
+      "break"
+    ],
+    "hebrew": "ללחוץ"
   },
   {
     "word": "client",
@@ -5294,16 +5537,43 @@
     "hebrew": "רמז"
   },
   {
-    "lemma": "coefficient",
-    "level": 5,
-    "chillSentence": "We need to find the numerical coefficient in this equation.",
-    "sharpSentence": "The thermal expansion coefficient measures how materials change size with temperature fluctuations.",
-    "l2Rephrase": "a multiplier in math or science",
-    "synonymDistractors": [
-      "constant value",
-      "exponential base"
+    "word": "coefficient",
+    "difficulty": 5,
+    "sentences": [
+      "The coefficient of x in this equation is three.",
+      "Find the coefficient for each term.",
+      "The coefficient of friction is low on ice."
     ],
-    "l1Hebrew": "מקדם"
+    "plainMeaning": "a number placed before a variable that multiplies it",
+    "everyday": "number that multiplies",
+    "everydays": [
+      "multiplier",
+      "multiplier",
+      "measure"
+    ],
+    "trueMeaningPair": {
+      "correct": "The multiplier of x in this equation is three.",
+      "flippedLogic": "The answer of x in this equation is three."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The multiplier of x in this equation is three.",
+        "flippedLogic": "The answer of x in this equation is three."
+      },
+      {
+        "correct": "Find the multiplier for each term.",
+        "flippedLogic": "Find the answer for each term."
+      },
+      {
+        "correct": "The measure of friction is low on ice.",
+        "flippedLogic": "The answer of friction is low on ice."
+      }
+    ],
+    "decoys": [
+      "divider",
+      "answer"
+    ],
+    "hebrew": "מקדם"
   },
   {
     "word": "cognitive",
@@ -5618,28 +5888,82 @@
     "hebrew": "בדרך כלל"
   },
   {
-    "lemma": "communicative",
-    "level": 5,
-    "chillSentence": "My little brother was not very communicative after school today.",
-    "sharpSentence": "The language teaching method focuses heavily on developing communicative competence among students.",
-    "l2Rephrase": "Willing to talk and share information",
-    "synonymDistractors": [
-      "Hard working",
-      "Easily broken"
+    "word": "communicative",
+    "difficulty": 5,
+    "sentences": [
+      "She is a very communicative child.",
+      "The team is open and communicative.",
+      "He was not very communicative at dinner."
     ],
-    "l1Hebrew": "תקשורתי"
+    "plainMeaning": "willing and able to share thoughts and feelings",
+    "everyday": "good at sharing thoughts",
+    "everydays": [
+      "talkative",
+      "talkative",
+      "talkative"
+    ],
+    "trueMeaningPair": {
+      "correct": "She is a very talkative child.",
+      "flippedLogic": "She is a very silent child."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is a very talkative child.",
+        "flippedLogic": "She is a very silent child."
+      },
+      {
+        "correct": "The team is open and talkative.",
+        "flippedLogic": "The team is open and silent."
+      },
+      {
+        "correct": "He was not very talkative at dinner.",
+        "flippedLogic": "He was not very silent at dinner."
+      }
+    ],
+    "decoys": [
+      "silent",
+      "rude"
+    ],
+    "hebrew": "תקשורתי"
   },
   {
-    "lemma": "communist",
-    "level": 5,
-    "chillSentence": "My grandfather read a book about the old communist regime.",
-    "sharpSentence": "The political science seminar analyzed how the communist ideology shaped Eastern European history.",
-    "l2Rephrase": "Supporter of state-owned property and resources",
-    "synonymDistractors": [
-      "Capitalist banker",
-      "Royal monarch"
+    "word": "communist",
+    "difficulty": 5,
+    "sentences": [
+      "He joined the communist party as a young man.",
+      "The communist government controlled industry.",
+      "She grew up in a communist country."
     ],
-    "l1Hebrew": "קומוניסטי"
+    "plainMeaning": "relating to a system where the state owns property and industry",
+    "everyday": "of shared ownership by the state",
+    "everydays": [
+      "state-run",
+      "state-run",
+      "state-run"
+    ],
+    "trueMeaningPair": {
+      "correct": "He joined the state-run party as a young man.",
+      "flippedLogic": "He joined the democratic party as a young man."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He joined the state-run party as a young man.",
+        "flippedLogic": "He joined the democratic party as a young man."
+      },
+      {
+        "correct": "The state-run government controlled industry.",
+        "flippedLogic": "The royal government controlled industry."
+      },
+      {
+        "correct": "She grew up in a state-run country.",
+        "flippedLogic": "She grew up in a royal country."
+      }
+    ],
+    "decoys": [
+      "democratic",
+      "royal"
+    ],
+    "hebrew": "קומוניסטי"
   },
   {
     "word": "compact",
