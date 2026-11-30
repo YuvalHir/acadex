@@ -970,27 +970,27 @@
       "The stripe runs down the middle of the road."
     ],
     "plainMeaning": "a long narrow line of color on a surface",
-    "everyday": "long narrow band of color",
+    "everyday": "band",
     "everydays": [
-      "long narrow band of color",
-      "long narrow band of color",
-      "long narrow band of color"
+      "band",
+      "band",
+      "band"
     ],
     "trueMeaningPair": {
-      "correct": "He painted a long narrow band of color on the wall.",
+      "correct": "He painted a band on the wall.",
       "flippedLogic": "He painted a dot on the wall."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He painted a long narrow band of color on the wall.",
+        "correct": "He painted a band on the wall.",
         "flippedLogic": "He painted a dot on the wall."
       },
       {
-        "correct": "The long narrow band of color on the shirt is blue.",
+        "correct": "The band on the shirt is blue.",
         "flippedLogic": "The dot on the shirt is blue."
       },
       {
-        "correct": "The long narrow band of color runs down the middle of the road.",
+        "correct": "The band runs down the middle of the road.",
         "flippedLogic": "The circle runs down the middle of the road."
       }
     ],
@@ -2370,27 +2370,27 @@
       "He pulled the thread out of the sleeve."
     ],
     "plainMeaning": "a thin string that you use to sew clothes",
-    "everyday": "thin string used for sewing",
+    "everyday": "yarn",
     "everydays": [
-      "thin string used for sewing",
-      "thin string used for sewing",
-      "thin string used for sewing"
+      "yarn",
+      "yarn",
+      "yarn"
     ],
     "trueMeaningPair": {
-      "correct": "She needed a needle and thin string used for sewing.",
+      "correct": "She needed a needle and yarn.",
       "flippedLogic": "She needed a needle and button."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She needed a needle and thin string used for sewing.",
+        "correct": "She needed a needle and yarn.",
         "flippedLogic": "She needed a needle and button."
       },
       {
-        "correct": "The thin string used for sewing broke.",
+        "correct": "The yarn broke.",
         "flippedLogic": "The button broke."
       },
       {
-        "correct": "He pulled the thin string used for sewing out of the sleeve.",
+        "correct": "He pulled the yarn out of the sleeve.",
         "flippedLogic": "He pulled the nail out of the sleeve."
       }
     ],
@@ -3225,27 +3225,27 @@
       "The tribe has its own language."
     ],
     "plainMeaning": "a group of people who live together and share the same customs",
-    "everyday": "group of people who live together in a traditional way",
+    "everyday": "clan",
     "everydays": [
-      "group of people who live together in a traditional way",
-      "group of people who live together in a traditional way",
-      "group of people who live together in a traditional way"
+      "clan",
+      "clan",
+      "clan"
     ],
     "trueMeaningPair": {
-      "correct": "The group of people who live together in a traditional way lives in the forest.",
+      "correct": "The clan lives in the forest.",
       "flippedLogic": "The army lives in the forest."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The group of people who live together in a traditional way lives in the forest.",
+        "correct": "The clan lives in the forest.",
         "flippedLogic": "The army lives in the forest."
       },
       {
-        "correct": "We learned about the group of people who live together in a traditional way.",
+        "correct": "We learned about the clan.",
         "flippedLogic": "We learned about the school."
       },
       {
-        "correct": "The group of people who live together in a traditional way has its own language.",
+        "correct": "The clan has its own language.",
         "flippedLogic": "The school has its own language."
       }
     ],
@@ -4416,27 +4416,27 @@
       "A vein was visible on her hand."
     ],
     "plainMeaning": "a thin tube in the body that carries blood to the heart",
-    "everyday": "tube that carries blood to the heart",
+    "everyday": "blood vessel",
     "everydays": [
-      "tube that carries blood to the heart",
-      "tube that carries blood to the heart",
-      "tube that carries blood to the heart"
+      "blood vessel",
+      "blood vessel",
+      "blood vessel"
     ],
     "trueMeaningPair": {
-      "correct": "The nurse found a tube that carries blood to the heart in his arm.",
+      "correct": "The nurse found a blood vessel in his arm.",
       "flippedLogic": "The nurse found a bone in his arm."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The nurse found a tube that carries blood to the heart in his arm.",
+        "correct": "The nurse found a blood vessel in his arm.",
         "flippedLogic": "The nurse found a bone in his arm."
       },
       {
-        "correct": "Blood flows through the tube that carries blood to the heart.",
+        "correct": "Blood flows through the blood vessel.",
         "flippedLogic": "Blood flows through the muscle."
       },
       {
-        "correct": "A tube that carries blood to the heart was visible on her hand.",
+        "correct": "A blood vessel was visible on her hand.",
         "flippedLogic": "A bone was visible on her hand."
       }
     ],

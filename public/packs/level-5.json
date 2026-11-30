@@ -1352,27 +1352,27 @@
       "The children drew the alien."
     ],
     "plainMeaning": "a creature from another planet",
-    "everyday": "creature from another planet",
+    "everyday": "space visitor",
     "everydays": [
-      "creature from another planet",
-      "creature from another planet",
-      "creature from another planet"
+      "space visitor",
+      "space visitor",
+      "space visitor"
     ],
     "trueMeaningPair": {
-      "correct": "The movie is about the creature from another planet who visits Earth.",
+      "correct": "The movie is about the space visitor who visits Earth.",
       "flippedLogic": "The movie is about the human who visits Earth."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The movie is about the creature from another planet who visits Earth.",
+        "correct": "The movie is about the space visitor who visits Earth.",
         "flippedLogic": "The movie is about the human who visits Earth."
       },
       {
-        "correct": "The creature from another planet had green skin.",
+        "correct": "The space visitor had green skin.",
         "flippedLogic": "The human had green skin."
       },
       {
-        "correct": "The children drew the creature from another planet.",
+        "correct": "The children drew the space visitor.",
         "flippedLogic": "The children drew the human."
       }
     ],
@@ -1649,27 +1649,27 @@
       "His ancestor built this house."
     ],
     "plainMeaning": "a person in your family who lived a long time ago",
-    "everyday": "family member who lived long ago",
+    "everyday": "forebear",
     "everydays": [
-      "family member who lived long ago",
-      "family member who lived long ago",
-      "family member who lived long ago"
+      "forebear",
+      "forebear",
+      "forebear"
     ],
     "trueMeaningPair": {
-      "correct": "My family member who lived long ago came from Poland.",
+      "correct": "My forebear came from Poland.",
       "flippedLogic": "My neighbor came from Poland."
     },
     "trueMeaningPairs": [
       {
-        "correct": "My family member who lived long ago came from Poland.",
+        "correct": "My forebear came from Poland.",
         "flippedLogic": "My neighbor came from Poland."
       },
       {
-        "correct": "She found a picture of the family member who lived long ago.",
+        "correct": "She found a picture of the forebear.",
         "flippedLogic": "She found a picture of the neighbor."
       },
       {
-        "correct": "His family member who lived long ago built this house.",
+        "correct": "His forebear built this house.",
         "flippedLogic": "His neighbor built this house."
       }
     ],
@@ -2643,27 +2643,27 @@
       "The auction starts at noon."
     ],
     "plainMeaning": "a sale where things go to the person who offers the most money",
-    "everyday": "sale where people offer more and more money",
+    "everyday": "bidding sale",
     "everydays": [
-      "sale where people offer more and more money",
-      "sale where people offer more and more money",
-      "sale where people offer more and more money"
+      "bidding sale",
+      "bidding sale",
+      "bidding sale"
     ],
     "trueMeaningPair": {
-      "correct": "The painting was sold at the sale where people offer more and more money.",
+      "correct": "The painting was sold at the bidding sale.",
       "flippedLogic": "The painting was sold at the shop."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The painting was sold at the sale where people offer more and more money.",
+        "correct": "The painting was sold at the bidding sale.",
         "flippedLogic": "The painting was sold at the shop."
       },
       {
-        "correct": "We went to the sale where people offer more and more money on Sunday.",
+        "correct": "We went to the bidding sale on Sunday.",
         "flippedLogic": "We went to the shop on Sunday."
       },
       {
-        "correct": "The sale where people offer more and more money starts at noon.",
+        "correct": "The bidding sale starts at noon.",
         "flippedLogic": "The shop starts at noon."
       }
     ],
@@ -3111,27 +3111,27 @@
       "At that price, the car is a bargain."
     ],
     "plainMeaning": "something you buy for much less than its usual price",
-    "everyday": "thing you buy for less than the usual price",
+    "everyday": "good deal",
     "everydays": [
-      "thing bought for less than the usual price",
-      "thing bought for less than the usual price",
-      "thing bought for less than the usual price"
+      "good deal",
+      "good deal",
+      "good deal"
     ],
     "trueMeaningPair": {
-      "correct": "This jacket was a real thing bought for less than the usual price.",
+      "correct": "This jacket was a real good deal.",
       "flippedLogic": "This jacket was a real luxury."
     },
     "trueMeaningPairs": [
       {
-        "correct": "This jacket was a real thing bought for less than the usual price.",
+        "correct": "This jacket was a real good deal.",
         "flippedLogic": "This jacket was a real luxury."
       },
       {
-        "correct": "She loves to hunt for a thing bought for less than the usual price.",
+        "correct": "She loves to hunt for a good deal.",
         "flippedLogic": "She loves to hunt for a luxury."
       },
       {
-        "correct": "At that price, the car is a thing bought for less than the usual price.",
+        "correct": "At that price, the car is a good deal.",
         "flippedLogic": "At that price, the car is a luxury."
       }
     ],
@@ -3664,27 +3664,27 @@
       "The bonus was a nice surprise."
     ],
     "plainMeaning": "extra money that you get as a reward",
-    "everyday": "extra money given as a reward",
+    "everyday": "extra pay",
     "everydays": [
-      "extra money given as a reward",
-      "extra money given as a reward",
-      "extra money given as a reward"
+      "extra pay",
+      "extra pay",
+      "extra pay"
     ],
     "trueMeaningPair": {
-      "correct": "He got the extra money given as a reward at the end of the year.",
+      "correct": "He got the extra pay at the end of the year.",
       "flippedLogic": "He got the fine at the end of the year."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He got the extra money given as a reward at the end of the year.",
+        "correct": "He got the extra pay at the end of the year.",
         "flippedLogic": "He got the fine at the end of the year."
       },
       {
-        "correct": "The company paid everyone the extra money given as a reward.",
+        "correct": "The company paid everyone the extra pay.",
         "flippedLogic": "The company paid everyone the tax."
       },
       {
-        "correct": "The extra money given as a reward was a nice surprise.",
+        "correct": "The extra pay was a nice surprise.",
         "flippedLogic": "The fine was a nice surprise."
       }
     ],
@@ -3988,27 +3988,27 @@
       "The bundle was too heavy to lift."
     ],
     "plainMeaning": "a number of things tied or wrapped together",
-    "everyday": "group of things tied together",
+    "everyday": "parcel",
     "everydays": [
-      "group of things tied together",
-      "group of things tied together",
-      "group of things tied together"
+      "parcel",
+      "parcel",
+      "parcel"
     ],
     "trueMeaningPair": {
-      "correct": "He carried the group of things tied together on his back.",
+      "correct": "He carried the parcel on his back.",
       "flippedLogic": "He carried the crowd on his back."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He carried the group of things tied together on his back.",
+        "correct": "He carried the parcel on his back.",
         "flippedLogic": "He carried the crowd on his back."
       },
       {
-        "correct": "She tied the letters into a group of things tied together.",
+        "correct": "She tied the letters into a parcel.",
         "flippedLogic": "She tied the letters into a crowd."
       },
       {
-        "correct": "The group of things tied together was too heavy to lift.",
+        "correct": "The parcel was too heavy to lift.",
         "flippedLogic": "The crowd was too heavy to lift."
       }
     ],
@@ -4841,27 +4841,27 @@
       "She ate a big chunk of bread."
     ],
     "plainMeaning": "a thick piece cut or broken off something",
-    "everyday": "thick piece of something",
+    "everyday": "hunk",
     "everydays": [
-      "thick piece",
-      "thick piece",
-      "thick piece"
+      "hunk",
+      "hunk",
+      "hunk"
     ],
     "trueMeaningPair": {
-      "correct": "He cut a thick piece of cheese.",
+      "correct": "He cut a hunk of cheese.",
       "flippedLogic": "He cut a crumb of cheese."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He cut a thick piece of cheese.",
+        "correct": "He cut a hunk of cheese.",
         "flippedLogic": "He cut a crumb of cheese."
       },
       {
-        "correct": "A thick piece of ice fell from the roof.",
+        "correct": "A hunk of ice fell from the roof.",
         "flippedLogic": "A drop of ice fell from the roof."
       },
       {
-        "correct": "She ate a big thick piece of bread.",
+        "correct": "She ate a big hunk of bread.",
         "flippedLogic": "She ate a big crumb of bread."
       }
     ],

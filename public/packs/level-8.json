@@ -125,27 +125,27 @@
       "She picked up the leaf from the ground."
     ],
     "plainMeaning": "the flat green part of a plant that grows from a stem",
-    "everyday": "flat green part of a plant",
+    "everyday": "frond",
     "everydays": [
-      "flat green part of a plant",
-      "flat green part of a plant",
-      "flat green part of a plant"
+      "frond",
+      "frond",
+      "frond"
     ],
     "trueMeaningPair": {
-      "correct": "A flat green part of a plant fell on my head.",
+      "correct": "A frond fell on my head.",
       "flippedLogic": "A root fell on my head."
     },
     "trueMeaningPairs": [
       {
-        "correct": "A flat green part of a plant fell on my head.",
+        "correct": "A frond fell on my head.",
         "flippedLogic": "A root fell on my head."
       },
       {
-        "correct": "The flat green part of a plant turned yellow in autumn.",
+        "correct": "The frond turned yellow in autumn.",
         "flippedLogic": "The branch turned yellow in autumn."
       },
       {
-        "correct": "She picked up the flat green part of a plant from the ground.",
+        "correct": "She picked up the frond from the ground.",
         "flippedLogic": "She picked up the root from the ground."
       }
     ],
@@ -315,27 +315,27 @@
       "The lever was stuck."
     ],
     "plainMeaning": "a bar that you push or pull to lift or move something",
-    "everyday": "bar used to lift heavy things",
+    "everyday": "pry bar",
     "everydays": [
-      "bar used to lift heavy things",
-      "bar used to lift heavy things",
-      "bar used to lift heavy things"
+      "pry bar",
+      "pry bar",
+      "pry bar"
     ],
     "trueMeaningPair": {
-      "correct": "He pulled the bar used to lift heavy things to start the machine.",
+      "correct": "He pulled the pry bar to start the machine.",
       "flippedLogic": "He pulled the spoon to start the machine."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He pulled the bar used to lift heavy things to start the machine.",
+        "correct": "He pulled the pry bar to start the machine.",
         "flippedLogic": "He pulled the spoon to start the machine."
       },
       {
-        "correct": "She used a bar used to lift heavy things to lift the rock.",
+        "correct": "She used a pry bar to lift the rock.",
         "flippedLogic": "She used a rope to lift the rock."
       },
       {
-        "correct": "The bar used to lift heavy things was stuck.",
+        "correct": "The pry bar was stuck.",
         "flippedLogic": "The spoon was stuck."
       }
     ],
@@ -694,27 +694,27 @@
       "Too much alcohol can hurt the liver."
     ],
     "plainMeaning": "the big body part that cleans the blood and helps with digestion",
-    "everyday": "body part that cleans the blood",
+    "everyday": "internal organ",
     "everydays": [
-      "body part that cleans the blood",
-      "body part that cleans the blood",
-      "body part that cleans the blood"
+      "internal organ",
+      "internal organ",
+      "internal organ"
     ],
     "trueMeaningPair": {
-      "correct": "The doctor checked his body part that cleans the blood.",
+      "correct": "The doctor checked his internal organ.",
       "flippedLogic": "The doctor checked his heart."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The doctor checked his body part that cleans the blood.",
+        "correct": "The doctor checked his internal organ.",
         "flippedLogic": "The doctor checked his heart."
       },
       {
-        "correct": "Her body part that cleans the blood is healthy.",
+        "correct": "Her internal organ is healthy.",
         "flippedLogic": "Her bone is healthy."
       },
       {
-        "correct": "Too much alcohol can hurt the body part that cleans the blood.",
+        "correct": "Too much alcohol can hurt the internal organ.",
         "flippedLogic": "Too much alcohol can hurt the heart."
       }
     ],
@@ -835,27 +835,27 @@
       "The loop came undone."
     ],
     "plainMeaning": "a shape made when a line or string curves around and crosses itself",
-    "everyday": "ring-shaped bend",
+    "everyday": "ring",
     "everydays": [
-      "ring-shaped bend",
-      "ring-shaped bend",
-      "ring-shaped bend"
+      "ring",
+      "ring",
+      "ring"
     ],
     "trueMeaningPair": {
-      "correct": "Make a ring-shaped bend with the string.",
+      "correct": "Make a ring with the string.",
       "flippedLogic": "Make a square with the string."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Make a ring-shaped bend with the string.",
+        "correct": "Make a ring with the string.",
         "flippedLogic": "Make a square with the string."
       },
       {
-        "correct": "The road made a ring-shaped bend around the lake.",
+        "correct": "The road made a ring around the lake.",
         "flippedLogic": "The road made a square around the lake."
       },
       {
-        "correct": "The ring-shaped bend came undone.",
+        "correct": "The ring came undone.",
         "flippedLogic": "The box came undone."
       }
     ],
@@ -913,27 +913,27 @@
       "A healthy lung fills with air."
     ],
     "plainMeaning": "the body part inside the chest that you use to breathe",
-    "everyday": "body part used for breathing",
+    "everyday": "breathing organ",
     "everydays": [
-      "body part used for breathing",
-      "body part used for breathing",
-      "body part used for breathing"
+      "breathing organ",
+      "breathing organ",
+      "breathing organ"
     ],
     "trueMeaningPair": {
-      "correct": "The doctor listened to his body part used for breathing.",
+      "correct": "The doctor listened to his breathing organ.",
       "flippedLogic": "The doctor listened to his kidney."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The doctor listened to his body part used for breathing.",
+        "correct": "The doctor listened to his breathing organ.",
         "flippedLogic": "The doctor listened to his kidney."
       },
       {
-        "correct": "Smoke can hurt the body part used for breathing.",
+        "correct": "Smoke can hurt the breathing organ.",
         "flippedLogic": "Smoke can hurt the stomach."
       },
       {
-        "correct": "A healthy body part used for breathing fills with air.",
+        "correct": "A healthy breathing organ fills with air.",
         "flippedLogic": "A healthy kidney fills with air."
       }
     ],
@@ -1069,27 +1069,27 @@
       "She works at the mall."
     ],
     "plainMeaning": "a big building with many shops inside",
-    "everyday": "big building with many shops",
+    "everyday": "shopping center",
     "everydays": [
-      "big building with many shops",
-      "big building with many shops",
-      "big building with many shops"
+      "shopping center",
+      "shopping center",
+      "shopping center"
     ],
     "trueMeaningPair": {
-      "correct": "We went to the big building with many shops to buy shoes.",
+      "correct": "We went to the shopping center to buy shoes.",
       "flippedLogic": "We went to the museum to buy shoes."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We went to the big building with many shops to buy shoes.",
+        "correct": "We went to the shopping center to buy shoes.",
         "flippedLogic": "We went to the museum to buy shoes."
       },
       {
-        "correct": "The big building with many shops is crowded on Saturday.",
+        "correct": "The shopping center is crowded on Saturday.",
         "flippedLogic": "The hospital is crowded on Saturday."
       },
       {
-        "correct": "She works at the big building with many shops.",
+        "correct": "She works at the shopping center.",
         "flippedLogic": "She works at the museum."
       }
     ],
@@ -1259,27 +1259,27 @@
       "She found a marble in the garden."
     ],
     "plainMeaning": "a small glass ball that children play with",
-    "everyday": "small glass ball for games",
+    "everyday": "glass ball",
     "everydays": [
-      "small glass ball for games",
-      "small glass ball for games",
-      "small glass ball for games"
+      "glass ball",
+      "glass ball",
+      "glass ball"
     ],
     "trueMeaningPair": {
-      "correct": "He lost his small glass ball for games.",
+      "correct": "He lost his glass ball.",
       "flippedLogic": "He lost his coin."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He lost his small glass ball for games.",
+        "correct": "He lost his glass ball.",
         "flippedLogic": "He lost his coin."
       },
       {
-        "correct": "The small glass ball for games rolled under the bed.",
+        "correct": "The glass ball rolled under the bed.",
         "flippedLogic": "The button rolled under the bed."
       },
       {
-        "correct": "She found a small glass ball for games in the garden.",
+        "correct": "She found a glass ball in the garden.",
         "flippedLogic": "She found a coin in the garden."
       }
     ],
@@ -2189,27 +2189,27 @@
       "The miner found a valuable mineral."
     ],
     "plainMeaning": "a natural substance found in the ground, such as salt",
-    "everyday": "natural substance found in the ground",
+    "everyday": "rock-like substance",
     "everydays": [
-      "natural substance found in the ground",
-      "natural substance found in the ground",
-      "natural substance found in the ground"
+      "rock-like substance",
+      "rock-like substance",
+      "rock-like substance"
     ],
     "trueMeaningPair": {
-      "correct": "Salt is a natural substance found in the ground.",
+      "correct": "Salt is a rock-like substance.",
       "flippedLogic": "Salt is a fruit."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Salt is a natural substance found in the ground.",
+        "correct": "Salt is a rock-like substance.",
         "flippedLogic": "Salt is a fruit."
       },
       {
-        "correct": "The rock contains a rare natural substance found in the ground.",
+        "correct": "The rock contains a rare rock-like substance.",
         "flippedLogic": "The rock contains a rare insect."
       },
       {
-        "correct": "The miner found a valuable natural substance found in the ground.",
+        "correct": "The miner found a valuable rock-like substance.",
         "flippedLogic": "The miner found a valuable fruit."
       }
     ],
@@ -2594,27 +2594,27 @@
       "We fed the monkey at the zoo."
     ],
     "plainMeaning": "a furry animal with a long tail that climbs trees",
-    "everyday": "furry animal that climbs trees",
+    "everyday": "primate",
     "everydays": [
-      "furry animal that climbs trees",
-      "furry animal that climbs trees",
-      "furry animal that climbs trees"
+      "primate",
+      "primate",
+      "primate"
     ],
     "trueMeaningPair": {
-      "correct": "The furry animal that climbs trees climbed the tree.",
+      "correct": "The primate climbed the tree.",
       "flippedLogic": "The turtle climbed the tree."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The furry animal that climbs trees climbed the tree.",
+        "correct": "The primate climbed the tree.",
         "flippedLogic": "The turtle climbed the tree."
       },
       {
-        "correct": "A furry animal that climbs trees ate the banana.",
+        "correct": "A primate ate the banana.",
         "flippedLogic": "A rabbit ate the banana."
       },
       {
-        "correct": "We fed the furry animal that climbs trees at the zoo.",
+        "correct": "We fed the primate at the zoo.",
         "flippedLogic": "We fed the rabbit at the zoo."
       }
     ],
@@ -3212,27 +3212,27 @@
       "The wind knocked the nest down."
     ],
     "plainMeaning": "a home that a bird builds for its eggs",
-    "everyday": "home that a bird builds",
+    "everyday": "bird home",
     "everydays": [
-      "home that a bird builds",
-      "home that a bird builds",
-      "home that a bird builds"
+      "bird home",
+      "bird home",
+      "bird home"
     ],
     "trueMeaningPair": {
-      "correct": "The bird sat in the home that a bird builds.",
+      "correct": "The bird sat in the bird home.",
       "flippedLogic": "The bird sat in the cage."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The bird sat in the home that a bird builds.",
+        "correct": "The bird sat in the bird home.",
         "flippedLogic": "The bird sat in the cage."
       },
       {
-        "correct": "We saw a home that a bird builds in the tree.",
+        "correct": "We saw a bird home in the tree.",
         "flippedLogic": "We saw a tent in the tree."
       },
       {
-        "correct": "The wind knocked the home that a bird builds down.",
+        "correct": "The wind knocked the bird home down.",
         "flippedLogic": "The wind knocked the tent down."
       }
     ],

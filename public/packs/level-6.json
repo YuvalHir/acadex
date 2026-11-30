@@ -414,27 +414,27 @@
       "A traffic cone blocked the road."
     ],
     "plainMeaning": "a shape with a flat round bottom and a point at the top",
-    "everyday": "shape with a round bottom and a pointed top",
+    "everyday": "pointed shape",
     "everydays": [
-      "shape with a round bottom and a pointed top",
-      "shape with a round bottom and a pointed top",
-      "shape with a round bottom and a pointed top"
+      "pointed shape",
+      "pointed shape",
+      "pointed shape"
     ],
     "trueMeaningPair": {
-      "correct": "The clown wore the shape with a round bottom and a pointed top on his head.",
+      "correct": "The clown wore the pointed shape on his head.",
       "flippedLogic": "The clown wore the cube on his head."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The clown wore the shape with a round bottom and a pointed top on his head.",
+        "correct": "The clown wore the pointed shape on his head.",
         "flippedLogic": "The clown wore the cube on his head."
       },
       {
-        "correct": "She ate ice cream from a shape with a round bottom and a pointed top.",
+        "correct": "She ate ice cream from a pointed shape.",
         "flippedLogic": "She ate ice cream from a cube."
       },
       {
-        "correct": "A traffic shape with a round bottom and a pointed top blocked the road.",
+        "correct": "A traffic pointed shape blocked the road.",
         "flippedLogic": "A traffic cube blocked the road."
       }
     ],
@@ -1030,27 +1030,27 @@
       "He put the leftovers in a container."
     ],
     "plainMeaning": "a box, bottle or jar that holds things",
-    "everyday": "box or jar for holding things",
+    "everyday": "box",
     "everydays": [
-      "box or jar for holding things",
-      "box or jar for holding things",
-      "box or jar for holding things"
+      "box",
+      "box",
+      "box"
     ],
     "trueMeaningPair": {
-      "correct": "She kept the rice in the box or jar for holding things.",
+      "correct": "She kept the rice in the box.",
       "flippedLogic": "She kept the rice in the lid."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She kept the rice in the box or jar for holding things.",
+        "correct": "She kept the rice in the box.",
         "flippedLogic": "She kept the rice in the lid."
       },
       {
-        "correct": "The box or jar for holding things was empty.",
+        "correct": "The box was empty.",
         "flippedLogic": "The lid was empty."
       },
       {
-        "correct": "He put the leftovers in a box or jar for holding things.",
+        "correct": "He put the leftovers in a box.",
         "flippedLogic": "He put the leftovers in a key."
       }
     ],
@@ -2233,27 +2233,27 @@
       "The deadline is tomorrow."
     ],
     "plainMeaning": "the last time by which you must finish something",
-    "everyday": "last day or time to finish something",
+    "everyday": "due date",
     "everydays": [
-      "last day to finish something",
-      "last time to finish something",
-      "last time to finish something"
+      "due date",
+      "due date",
+      "due date"
     ],
     "trueMeaningPair": {
-      "correct": "The last day to finish something for the project is Friday.",
+      "correct": "The due date for the project is Friday.",
       "flippedLogic": "The start for the project is Friday."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The last day to finish something for the project is Friday.",
+        "correct": "The due date for the project is Friday.",
         "flippedLogic": "The start for the project is Friday."
       },
       {
-        "correct": "She missed the last time to finish something.",
+        "correct": "She missed the due date.",
         "flippedLogic": "She missed the start."
       },
       {
-        "correct": "The last time to finish something is tomorrow.",
+        "correct": "The due date is tomorrow.",
         "flippedLogic": "The start is tomorrow."
       }
     ],
@@ -3965,27 +3965,27 @@
       "The child needs a smaller dose."
     ],
     "plainMeaning": "the amount of medicine you take at one time",
-    "everyday": "amount of medicine you take at one time",
+    "everyday": "portion",
     "everydays": [
-      "amount of medicine taken at one time",
-      "amount of medicine taken at one time",
-      "amount of medicine taken at one time"
+      "portion",
+      "portion",
+      "portion"
     ],
     "trueMeaningPair": {
-      "correct": "Take one amount of medicine taken at one time every morning.",
+      "correct": "Take one portion every morning.",
       "flippedLogic": "Take one bottle every morning."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Take one amount of medicine taken at one time every morning.",
+        "correct": "Take one portion every morning.",
         "flippedLogic": "Take one bottle every morning."
       },
       {
-        "correct": "The doctor gave her a small amount of medicine taken at one time.",
+        "correct": "The doctor gave her a small portion.",
         "flippedLogic": "The doctor gave her a small bottle."
       },
       {
-        "correct": "The child needs a smaller amount of medicine taken at one time.",
+        "correct": "The child needs a smaller portion.",
         "flippedLogic": "The child needs a smaller bottle."
       }
     ],
@@ -4116,27 +4116,27 @@
       "He bought the dye at the store."
     ],
     "plainMeaning": "a substance used to change the color of cloth or hair",
-    "everyday": "color that you put on cloth or hair",
+    "everyday": "tint",
     "everydays": [
-      "color put on cloth",
-      "color put on cloth",
-      "color put on hair"
+      "tint",
+      "tint",
+      "tint"
     ],
     "trueMeaningPair": {
-      "correct": "She used the color put on cloth on the shirt.",
+      "correct": "She used the tint on the shirt.",
       "flippedLogic": "She used the glue on the shirt."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She used the color put on cloth on the shirt.",
+        "correct": "She used the tint on the shirt.",
         "flippedLogic": "She used the glue on the shirt."
       },
       {
-        "correct": "The color put on cloth stained her hands.",
+        "correct": "The tint stained her hands.",
         "flippedLogic": "The glue stained her hands."
       },
       {
-        "correct": "He bought the color put on hair at the store.",
+        "correct": "He bought the tint at the store.",
         "flippedLogic": "He bought the soap at the store."
       }
     ],
@@ -5058,27 +5058,27 @@
       "The epidemic closed the schools."
     ],
     "plainMeaning": "a sickness that spreads quickly to many people",
-    "everyday": "sickness that spreads quickly to many people",
+    "everyday": "outbreak",
     "everydays": [
-      "sickness that spreads quickly",
-      "sickness that spreads quickly",
-      "sickness that spreads quickly"
+      "outbreak",
+      "outbreak",
+      "outbreak"
     ],
     "trueMeaningPair": {
-      "correct": "The sickness that spreads quickly spread across the country.",
+      "correct": "The outbreak spread across the country.",
       "flippedLogic": "The cure spread across the country."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The sickness that spreads quickly spread across the country.",
+        "correct": "The outbreak spread across the country.",
         "flippedLogic": "The cure spread across the country."
       },
       {
-        "correct": "Doctors tried to stop the sickness that spreads quickly.",
+        "correct": "Doctors tried to stop the outbreak.",
         "flippedLogic": "Doctors tried to stop the cure."
       },
       {
-        "correct": "The sickness that spreads quickly closed the schools.",
+        "correct": "The outbreak closed the schools.",
         "flippedLogic": "The cure closed the schools."
       }
     ],

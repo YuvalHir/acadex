@@ -7,11 +7,11 @@
    "At that price, the car is a bargain."
   ],
   "plainMeaning": "something you buy for much less than its usual price",
-  "everyday": "thing you buy for less than the usual price",
+  "everyday": "good deal",
   "everydays": [
-   "thing bought for less than the usual price",
-   "thing bought for less than the usual price",
-   "thing bought for less than the usual price"
+   "good deal",
+   "good deal",
+   "good deal"
   ],
   "hebrew": "מציאה",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "This jacket was a real thing bought for less than the usual price.",
+    "This jacket was a real good deal.",
     "This jacket was a real luxury."
    ],
    [
-    "She loves to hunt for a thing bought for less than the usual price.",
+    "She loves to hunt for a good deal.",
     "She loves to hunt for a luxury."
    ],
    [
-    "At that price, the car is a thing bought for less than the usual price.",
+    "At that price, the car is a good deal.",
     "At that price, the car is a luxury."
    ]
   ]
@@ -41,11 +41,11 @@
    "The bonus was a nice surprise."
   ],
   "plainMeaning": "extra money that you get as a reward",
-  "everyday": "extra money given as a reward",
+  "everyday": "extra pay",
   "everydays": [
-   "extra money given as a reward",
-   "extra money given as a reward",
-   "extra money given as a reward"
+   "extra pay",
+   "extra pay",
+   "extra pay"
   ],
   "hebrew": "בונוס",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "He got the extra money given as a reward at the end of the year.",
+    "He got the extra pay at the end of the year.",
     "He got the fine at the end of the year."
    ],
    [
-    "The company paid everyone the extra money given as a reward.",
+    "The company paid everyone the extra pay.",
     "The company paid everyone the tax."
    ],
    [
-    "The extra money given as a reward was a nice surprise.",
+    "The extra pay was a nice surprise.",
     "The fine was a nice surprise."
    ]
   ]
@@ -75,11 +75,11 @@
    "The bundle was too heavy to lift."
   ],
   "plainMeaning": "a number of things tied or wrapped together",
-  "everyday": "group of things tied together",
+  "everyday": "parcel",
   "everydays": [
-   "group of things tied together",
-   "group of things tied together",
-   "group of things tied together"
+   "parcel",
+   "parcel",
+   "parcel"
   ],
   "hebrew": "חבילה",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "He carried the group of things tied together on his back.",
+    "He carried the parcel on his back.",
     "He carried the crowd on his back."
    ],
    [
-    "She tied the letters into a group of things tied together.",
+    "She tied the letters into a parcel.",
     "She tied the letters into a crowd."
    ],
    [
-    "The group of things tied together was too heavy to lift.",
+    "The parcel was too heavy to lift.",
     "The crowd was too heavy to lift."
    ]
   ]
@@ -109,11 +109,11 @@
    "She ate a big chunk of bread."
   ],
   "plainMeaning": "a thick piece cut or broken off something",
-  "everyday": "thick piece of something",
+  "everyday": "hunk",
   "everydays": [
-   "thick piece",
-   "thick piece",
-   "thick piece"
+   "hunk",
+   "hunk",
+   "hunk"
   ],
   "hebrew": "חתיכה",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "He cut a thick piece of cheese.",
+    "He cut a hunk of cheese.",
     "He cut a crumb of cheese."
    ],
    [
-    "A thick piece of ice fell from the roof.",
+    "A hunk of ice fell from the roof.",
     "A drop of ice fell from the roof."
    ],
    [
-    "She ate a big thick piece of bread.",
+    "She ate a big hunk of bread.",
     "She ate a big crumb of bread."
    ]
   ]
@@ -143,11 +143,11 @@
    "The children drew the alien."
   ],
   "plainMeaning": "a creature from another planet",
-  "everyday": "creature from another planet",
+  "everyday": "space visitor",
   "everydays": [
-   "creature from another planet",
-   "creature from another planet",
-   "creature from another planet"
+   "space visitor",
+   "space visitor",
+   "space visitor"
   ],
   "hebrew": "חייזר",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "The movie is about the creature from another planet who visits Earth.",
+    "The movie is about the space visitor who visits Earth.",
     "The movie is about the human who visits Earth."
    ],
    [
-    "The creature from another planet had green skin.",
+    "The space visitor had green skin.",
     "The human had green skin."
    ],
    [
-    "The children drew the creature from another planet.",
+    "The children drew the space visitor.",
     "The children drew the human."
    ]
   ]
@@ -177,11 +177,11 @@
    "His ancestor built this house."
   ],
   "plainMeaning": "a person in your family who lived a long time ago",
-  "everyday": "family member who lived long ago",
+  "everyday": "forebear",
   "everydays": [
-   "family member who lived long ago",
-   "family member who lived long ago",
-   "family member who lived long ago"
+   "forebear",
+   "forebear",
+   "forebear"
   ],
   "hebrew": "אב קדמון",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "My family member who lived long ago came from Poland.",
+    "My forebear came from Poland.",
     "My neighbor came from Poland."
    ],
    [
-    "She found a picture of the family member who lived long ago.",
+    "She found a picture of the forebear.",
     "She found a picture of the neighbor."
    ],
    [
-    "His family member who lived long ago built this house.",
+    "His forebear built this house.",
     "His neighbor built this house."
    ]
   ]
@@ -211,11 +211,11 @@
    "The auction starts at noon."
   ],
   "plainMeaning": "a sale where things go to the person who offers the most money",
-  "everyday": "sale where people offer more and more money",
+  "everyday": "bidding sale",
   "everydays": [
-   "sale where people offer more and more money",
-   "sale where people offer more and more money",
-   "sale where people offer more and more money"
+   "bidding sale",
+   "bidding sale",
+   "bidding sale"
   ],
   "hebrew": "מכירה פומבית",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "The painting was sold at the sale where people offer more and more money.",
+    "The painting was sold at the bidding sale.",
     "The painting was sold at the shop."
    ],
    [
-    "We went to the sale where people offer more and more money on Sunday.",
+    "We went to the bidding sale on Sunday.",
     "We went to the shop on Sunday."
    ],
    [
-    "The sale where people offer more and more money starts at noon.",
+    "The bidding sale starts at noon.",
     "The shop starts at noon."
    ]
   ]
@@ -245,11 +245,11 @@
    "A traffic cone blocked the road."
   ],
   "plainMeaning": "a shape with a flat round bottom and a point at the top",
-  "everyday": "shape with a round bottom and a pointed top",
+  "everyday": "pointed shape",
   "everydays": [
-   "shape with a round bottom and a pointed top",
-   "shape with a round bottom and a pointed top",
-   "shape with a round bottom and a pointed top"
+   "pointed shape",
+   "pointed shape",
+   "pointed shape"
   ],
   "hebrew": "חרוט",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "The clown wore the shape with a round bottom and a pointed top on his head.",
+    "The clown wore the pointed shape on his head.",
     "The clown wore the cube on his head."
    ],
    [
-    "She ate ice cream from a shape with a round bottom and a pointed top.",
+    "She ate ice cream from a pointed shape.",
     "She ate ice cream from a cube."
    ],
    [
-    "A traffic shape with a round bottom and a pointed top blocked the road.",
+    "A traffic pointed shape blocked the road.",
     "A traffic cube blocked the road."
    ]
   ]
@@ -279,11 +279,11 @@
    "He bought the dye at the store."
   ],
   "plainMeaning": "a substance used to change the color of cloth or hair",
-  "everyday": "color that you put on cloth or hair",
+  "everyday": "tint",
   "everydays": [
-   "color put on cloth",
-   "color put on cloth",
-   "color put on hair"
+   "tint",
+   "tint",
+   "tint"
   ],
   "hebrew": "צבע",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "She used the color put on cloth on the shirt.",
+    "She used the tint on the shirt.",
     "She used the glue on the shirt."
    ],
    [
-    "The color put on cloth stained her hands.",
+    "The tint stained her hands.",
     "The glue stained her hands."
    ],
    [
-    "He bought the color put on hair at the store.",
+    "He bought the tint at the store.",
     "He bought the soap at the store."
    ]
   ]
@@ -313,11 +313,11 @@
    "The deadline is tomorrow."
   ],
   "plainMeaning": "the last time by which you must finish something",
-  "everyday": "last day or time to finish something",
+  "everyday": "due date",
   "everydays": [
-   "last day to finish something",
-   "last time to finish something",
-   "last time to finish something"
+   "due date",
+   "due date",
+   "due date"
   ],
   "hebrew": "מועד אחרון",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "The last day to finish something for the project is Friday.",
+    "The due date for the project is Friday.",
     "The start for the project is Friday."
    ],
    [
-    "She missed the last time to finish something.",
+    "She missed the due date.",
     "She missed the start."
    ],
    [
-    "The last time to finish something is tomorrow.",
+    "The due date is tomorrow.",
     "The start is tomorrow."
    ]
   ]
@@ -347,11 +347,11 @@
    "He put the leftovers in a container."
   ],
   "plainMeaning": "a box, bottle or jar that holds things",
-  "everyday": "box or jar for holding things",
+  "everyday": "box",
   "everydays": [
-   "box or jar for holding things",
-   "box or jar for holding things",
-   "box or jar for holding things"
+   "box",
+   "box",
+   "box"
   ],
   "hebrew": "מכל",
   "decoys": [
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "She kept the rice in the box or jar for holding things.",
+    "She kept the rice in the box.",
     "She kept the rice in the lid."
    ],
    [
-    "The box or jar for holding things was empty.",
+    "The box was empty.",
     "The lid was empty."
    ],
    [
-    "He put the leftovers in a box or jar for holding things.",
+    "He put the leftovers in a box.",
     "He put the leftovers in a key."
    ]
   ]
@@ -381,11 +381,11 @@
    "The child needs a smaller dose."
   ],
   "plainMeaning": "the amount of medicine you take at one time",
-  "everyday": "amount of medicine you take at one time",
+  "everyday": "portion",
   "everydays": [
-   "amount of medicine taken at one time",
-   "amount of medicine taken at one time",
-   "amount of medicine taken at one time"
+   "portion",
+   "portion",
+   "portion"
   ],
   "hebrew": "מנה",
   "decoys": [
@@ -394,15 +394,15 @@
   ],
   "pairs": [
    [
-    "Take one amount of medicine taken at one time every morning.",
+    "Take one portion every morning.",
     "Take one bottle every morning."
    ],
    [
-    "The doctor gave her a small amount of medicine taken at one time.",
+    "The doctor gave her a small portion.",
     "The doctor gave her a small bottle."
    ],
    [
-    "The child needs a smaller amount of medicine taken at one time.",
+    "The child needs a smaller portion.",
     "The child needs a smaller bottle."
    ]
   ]
@@ -415,11 +415,11 @@
    "The epidemic closed the schools."
   ],
   "plainMeaning": "a sickness that spreads quickly to many people",
-  "everyday": "sickness that spreads quickly to many people",
+  "everyday": "outbreak",
   "everydays": [
-   "sickness that spreads quickly",
-   "sickness that spreads quickly",
-   "sickness that spreads quickly"
+   "outbreak",
+   "outbreak",
+   "outbreak"
   ],
   "hebrew": "מגפה",
   "decoys": [
@@ -428,15 +428,15 @@
   ],
   "pairs": [
    [
-    "The sickness that spreads quickly spread across the country.",
+    "The outbreak spread across the country.",
     "The cure spread across the country."
    ],
    [
-    "Doctors tried to stop the sickness that spreads quickly.",
+    "Doctors tried to stop the outbreak.",
     "Doctors tried to stop the cure."
    ],
    [
-    "The sickness that spreads quickly closed the schools.",
+    "The outbreak closed the schools.",
     "The cure closed the schools."
    ]
   ]

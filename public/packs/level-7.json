@@ -645,27 +645,27 @@
       "We bought the fabric at the market."
     ],
     "plainMeaning": "cloth made by weaving or knitting thread",
-    "everyday": "cloth used for making clothes",
+    "everyday": "textile",
     "everydays": [
-      "cloth used for making clothes",
-      "cloth used for making clothes",
-      "cloth used for making clothes"
+      "textile",
+      "textile",
+      "textile"
     ],
     "trueMeaningPair": {
-      "correct": "She chose a soft cloth used for making clothes for the dress.",
+      "correct": "She chose a soft textile for the dress.",
       "flippedLogic": "She chose a soft metal for the dress."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She chose a soft cloth used for making clothes for the dress.",
+        "correct": "She chose a soft textile for the dress.",
         "flippedLogic": "She chose a soft metal for the dress."
       },
       {
-        "correct": "The cloth used for making clothes feels smooth.",
+        "correct": "The textile feels smooth.",
         "flippedLogic": "The paper feels smooth."
       },
       {
-        "correct": "We bought the cloth used for making clothes at the market.",
+        "correct": "We bought the textile at the market.",
         "flippedLogic": "We bought the metal at the market."
       }
     ],
@@ -1020,27 +1020,27 @@
       "The diver touched the fin of the whale."
     ],
     "plainMeaning": "the flat part on the body of a fish that helps it swim",
-    "everyday": "flat part of a fish for swimming",
+    "everyday": "flipper",
     "everydays": [
-      "flat part of a fish for swimming",
-      "flat part of a fish for swimming",
-      "flat part of a fish for swimming"
+      "flipper",
+      "flipper",
+      "flipper"
     ],
     "trueMeaningPair": {
-      "correct": "We saw a flat part of a fish for swimming above the water.",
+      "correct": "We saw a flipper above the water.",
       "flippedLogic": "We saw a wing above the water."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We saw a flat part of a fish for swimming above the water.",
+        "correct": "We saw a flipper above the water.",
         "flippedLogic": "We saw a wing above the water."
       },
       {
-        "correct": "The fish hurt a flat part of a fish for swimming on a rock.",
+        "correct": "The fish hurt a flipper on a rock.",
         "flippedLogic": "The fish hurt a leg on a rock."
       },
       {
-        "correct": "The diver touched the flat part of a fish for swimming of the whale.",
+        "correct": "The diver touched the flipper of the whale.",
         "flippedLogic": "The diver touched the wing of the whale."
       }
     ],
@@ -1390,27 +1390,27 @@
       "Scientists studied the fossil."
     ],
     "plainMeaning": "the remains of an ancient animal or plant found in rock",
-    "everyday": "remains of an ancient animal or plant in stone",
+    "everyday": "petrified relic",
     "everydays": [
-      "remains of an ancient animal in stone",
-      "remains of an ancient animal in stone",
-      "remains of an ancient animal in stone"
+      "petrified relic",
+      "petrified relic",
+      "petrified relic"
     ],
     "trueMeaningPair": {
-      "correct": "The boy found the remains of an ancient animal in stone on the beach.",
+      "correct": "The boy found the petrified relic on the beach.",
       "flippedLogic": "The boy found the feather on the beach."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The boy found the remains of an ancient animal in stone on the beach.",
+        "correct": "The boy found the petrified relic on the beach.",
         "flippedLogic": "The boy found the feather on the beach."
       },
       {
-        "correct": "Everyone admired the remains of an ancient animal in stone.",
+        "correct": "Everyone admired the petrified relic.",
         "flippedLogic": "Everyone admired the seed."
       },
       {
-        "correct": "Scientists studied the remains of an ancient animal in stone.",
+        "correct": "Scientists studied the petrified relic.",
         "flippedLogic": "Scientists studied the seed."
       }
     ],
@@ -1670,11 +1670,11 @@
       "This fungus can make you sick."
     ],
     "plainMeaning": "a living thing like a mushroom that grows on damp things",
-    "everyday": "plant-like living thing such as a mushroom",
+    "everyday": "mold",
     "everydays": [
       "mold",
-      "plant-like living thing such as a mushroom",
-      "plant-like living thing such as a mushroom"
+      "mold",
+      "mold"
     ],
     "trueMeaningPair": {
       "correct": "The bread was covered with mold.",
@@ -1686,11 +1686,11 @@
         "flippedLogic": "The bread was covered with flower."
       },
       {
-        "correct": "A plant-like living thing such as a mushroom grew on the wall.",
+        "correct": "A mold grew on the wall.",
         "flippedLogic": "A flower grew on the wall."
       },
       {
-        "correct": "This plant-like living thing such as a mushroom can make you sick.",
+        "correct": "This mold can make you sick.",
         "flippedLogic": "This tree can make you sick."
       }
     ],
@@ -1911,27 +1911,27 @@
       "She saw the ghost at midnight."
     ],
     "plainMeaning": "the spirit of a dead person that some people think they see",
-    "everyday": "spirit of a dead person",
+    "everyday": "phantom",
     "everydays": [
-      "spirit of a dead person",
-      "spirit of a dead person",
-      "spirit of a dead person"
+      "phantom",
+      "phantom",
+      "phantom"
     ],
     "trueMeaningPair": {
-      "correct": "The children were afraid of the spirit of a dead person.",
+      "correct": "The children were afraid of the phantom.",
       "flippedLogic": "The children were afraid of the doctor."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The children were afraid of the spirit of a dead person.",
+        "correct": "The children were afraid of the phantom.",
         "flippedLogic": "The children were afraid of the doctor."
       },
       {
-        "correct": "They say a spirit of a dead person lives in the old house.",
+        "correct": "They say a phantom lives in the old house.",
         "flippedLogic": "They say a doctor lives in the old house."
       },
       {
-        "correct": "She saw the spirit of a dead person at midnight.",
+        "correct": "She saw the phantom at midnight.",
         "flippedLogic": "She saw the neighbor at midnight."
       }
     ],
@@ -2142,27 +2142,27 @@
       "Look at the graph on page ten."
     ],
     "plainMeaning": "a drawing that shows how numbers change, using lines or bars",
-    "everyday": "drawing that shows numbers with lines or bars",
+    "everyday": "chart",
     "everydays": [
-      "chart of numbers",
-      "chart of numbers",
-      "chart of numbers"
+      "chart",
+      "chart",
+      "chart"
     ],
     "trueMeaningPair": {
-      "correct": "The teacher drew a chart of numbers on the board.",
+      "correct": "The teacher drew a chart on the board.",
       "flippedLogic": "The teacher drew a poem on the board."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The teacher drew a chart of numbers on the board.",
+        "correct": "The teacher drew a chart on the board.",
         "flippedLogic": "The teacher drew a poem on the board."
       },
       {
-        "correct": "The chart of numbers shows that sales are rising.",
+        "correct": "The chart shows that sales are rising.",
         "flippedLogic": "The poem shows that sales are rising."
       },
       {
-        "correct": "Look at the chart of numbers on page ten.",
+        "correct": "Look at the chart on page ten.",
         "flippedLogic": "Look at the letter on page ten."
       }
     ],
@@ -2350,27 +2350,27 @@
       "The panda's habitat is shrinking."
     ],
     "plainMeaning": "the natural place where an animal or plant lives",
-    "everyday": "natural home of an animal or plant",
+    "everyday": "home",
     "everydays": [
-      "natural home",
-      "natural home",
-      "natural home"
+      "home",
+      "home",
+      "home"
     ],
     "trueMeaningPair": {
-      "correct": "The forest is the bird's natural home.",
+      "correct": "The forest is the bird's home.",
       "flippedLogic": "The forest is the bird's zoo."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The forest is the bird's natural home.",
+        "correct": "The forest is the bird's home.",
         "flippedLogic": "The forest is the bird's zoo."
       },
       {
-        "correct": "Pollution destroys the natural home of fish.",
+        "correct": "Pollution destroys the home of fish.",
         "flippedLogic": "Pollution destroys the cage of fish."
       },
       {
-        "correct": "The panda's natural home is shrinking.",
+        "correct": "The panda's home is shrinking.",
         "flippedLogic": "The panda's cage is shrinking."
       }
     ],
@@ -2480,27 +2480,27 @@
       "We watched the hawk circle above us."
     ],
     "plainMeaning": "a large bird that hunts small animals",
-    "everyday": "large bird that hunts small animals",
+    "everyday": "raptor",
     "everydays": [
-      "large bird that hunts small animals",
-      "large bird that hunts small animals",
-      "large bird that hunts small animals"
+      "raptor",
+      "raptor",
+      "raptor"
     ],
     "trueMeaningPair": {
-      "correct": "The large bird that hunts small animals flew over the field.",
+      "correct": "The raptor flew over the field.",
       "flippedLogic": "The duck flew over the field."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The large bird that hunts small animals flew over the field.",
+        "correct": "The raptor flew over the field.",
         "flippedLogic": "The duck flew over the field."
       },
       {
-        "correct": "A large bird that hunts small animals caught the mouse.",
+        "correct": "A raptor caught the mouse.",
         "flippedLogic": "A duck caught the mouse."
       },
       {
-        "correct": "We watched the large bird that hunts small animals circle above us.",
+        "correct": "We watched the raptor circle above us.",
         "flippedLogic": "We watched the parrot circle above us."
       }
     ],
@@ -2532,27 +2532,27 @@
       "A tall hedge surrounds the garden."
     ],
     "plainMeaning": "a line of bushes that grow close together as a fence",
-    "everyday": "line of bushes growing as a fence",
+    "everyday": "bush row",
     "everydays": [
-      "line of bushes growing as a fence",
-      "line of bushes growing as a fence",
-      "line of bushes growing as a fence"
+      "bush row",
+      "bush row",
+      "bush row"
     ],
     "trueMeaningPair": {
-      "correct": "He cut the line of bushes growing as a fence on Saturday.",
+      "correct": "He cut the bush row on Saturday.",
       "flippedLogic": "He cut the wall on Saturday."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He cut the line of bushes growing as a fence on Saturday.",
+        "correct": "He cut the bush row on Saturday.",
         "flippedLogic": "He cut the wall on Saturday."
       },
       {
-        "correct": "The cat hid behind the line of bushes growing as a fence.",
+        "correct": "The cat hid behind the bush row.",
         "flippedLogic": "The cat hid behind the wall."
       },
       {
-        "correct": "A tall line of bushes growing as a fence surrounds the garden.",
+        "correct": "A tall bush row surrounds the garden.",
         "flippedLogic": "A tall wall surrounds the garden."
       }
     ],
@@ -2674,27 +2674,27 @@
       "His hip hurts when he walks."
     ],
     "plainMeaning": "the part of the body where the leg joins the main body",
-    "everyday": "body part where the leg meets the body",
+    "everyday": "pelvis",
     "everydays": [
-      "body part where the leg meets the body",
-      "body part where the leg meets the body",
-      "body part where the leg meets the body"
+      "pelvis",
+      "pelvis",
+      "pelvis"
     ],
     "trueMeaningPair": {
-      "correct": "She fell and hurt her body part where the leg meets the body.",
+      "correct": "She fell and hurt her pelvis.",
       "flippedLogic": "She fell and hurt her elbow."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She fell and hurt her body part where the leg meets the body.",
+        "correct": "She fell and hurt her pelvis.",
         "flippedLogic": "She fell and hurt her elbow."
       },
       {
-        "correct": "The doctor said his body part where the leg meets the body was broken.",
+        "correct": "The doctor said his pelvis was broken.",
         "flippedLogic": "The doctor said his ankle was broken."
       },
       {
-        "correct": "His body part where the leg meets the body hurts when he walks.",
+        "correct": "His pelvis hurts when he walks.",
         "flippedLogic": "His elbow hurts when he walks."
       }
     ],
@@ -2791,27 +2791,27 @@
       "We looked toward the horizon."
     ],
     "plainMeaning": "the line in the distance where the sky seems to meet the earth or sea",
-    "everyday": "line where the sky seems to meet the land or sea",
+    "everyday": "skyline",
     "everydays": [
-      "line where the sky meets the sea",
-      "line where the sky meets the sea",
-      "line where the sky meets the sea"
+      "skyline",
+      "skyline",
+      "skyline"
     ],
     "trueMeaningPair": {
-      "correct": "The sun sank below the line where the sky meets the sea.",
+      "correct": "The sun sank below the skyline.",
       "flippedLogic": "The sun sank below the peak."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The sun sank below the line where the sky meets the sea.",
+        "correct": "The sun sank below the skyline.",
         "flippedLogic": "The sun sank below the peak."
       },
       {
-        "correct": "A ship appeared on the line where the sky meets the sea.",
+        "correct": "A ship appeared on the skyline.",
         "flippedLogic": "A ship appeared on the shore."
       },
       {
-        "correct": "We looked toward the line where the sky meets the sea.",
+        "correct": "We looked toward the skyline.",
         "flippedLogic": "We looked toward the peak."
       }
     ],
@@ -4167,27 +4167,27 @@
       "She is afraid of the injection."
     ],
     "plainMeaning": "a way of putting medicine into the body with a needle",
-    "everyday": "medicine put into your body with a needle",
+    "everyday": "shot",
     "everydays": [
-      "medicine put into the body with a needle",
-      "medicine put into the body with a needle",
-      "medicine put into the body with a needle"
+      "shot",
+      "shot",
+      "shot"
     ],
     "trueMeaningPair": {
-      "correct": "The nurse gave him the medicine put into the body with a needle.",
+      "correct": "The nurse gave him the shot.",
       "flippedLogic": "The nurse gave him the pill."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The nurse gave him the medicine put into the body with a needle.",
+        "correct": "The nurse gave him the shot.",
         "flippedLogic": "The nurse gave him the pill."
       },
       {
-        "correct": "The medicine put into the body with a needle did not hurt.",
+        "correct": "The shot did not hurt.",
         "flippedLogic": "The pill did not hurt."
       },
       {
-        "correct": "She is afraid of the medicine put into the body with a needle.",
+        "correct": "She is afraid of the shot.",
         "flippedLogic": "She is afraid of the pill."
       }
     ],
@@ -4240,27 +4240,27 @@
       "She is afraid of every insect."
     ],
     "plainMeaning": "a small animal with six legs and often wings",
-    "everyday": "small animal with six legs",
+    "everyday": "bug",
     "everydays": [
-      "small animal with six legs",
-      "small animal with six legs",
-      "small animal with six legs"
+      "bug",
+      "bug",
+      "bug"
     ],
     "trueMeaningPair": {
-      "correct": "The small animal with six legs landed on my arm.",
+      "correct": "The bug landed on my arm.",
       "flippedLogic": "The bird landed on my arm."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The small animal with six legs landed on my arm.",
+        "correct": "The bug landed on my arm.",
         "flippedLogic": "The bird landed on my arm."
       },
       {
-        "correct": "The small animal with six legs has two wings.",
+        "correct": "The bug has two wings.",
         "flippedLogic": "The fish has two wings."
       },
       {
-        "correct": "She is afraid of every small animal with six legs.",
+        "correct": "She is afraid of every bug.",
         "flippedLogic": "She is afraid of every bird."
       }
     ],
