@@ -3389,16 +3389,43 @@
     "l1Hebrew": "חצי"
   },
   {
-    "lemma": "seminar",
-    "level": 9,
-    "chillSentence": "I attended a helpful seminar on saving money last night.",
-    "sharpSentence": "Professor Adams led a weekly research seminar discussing recent advances in quantum computing.",
-    "l2Rephrase": "an educational discussion meeting",
-    "synonymDistractors": [
-      "large lecture",
-      "written exam"
+    "word": "seminar",
+    "difficulty": 9,
+    "sentences": [
+      "She presented her work at the seminar.",
+      "The seminar meets on Thursdays.",
+      "He joined a seminar on history."
     ],
-    "l1Hebrew": "סמינר"
+    "plainMeaning": "a small class in which students discuss a topic with a teacher",
+    "everyday": "small class where students discuss a topic",
+    "everydays": [
+      "small class where students discuss a topic",
+      "small class where students discuss a topic",
+      "small class where students discuss a topic"
+    ],
+    "trueMeaningPair": {
+      "correct": "She presented her work at the small class where students discuss a topic.",
+      "flippedLogic": "She presented her work at the concert."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She presented her work at the small class where students discuss a topic.",
+        "flippedLogic": "She presented her work at the concert."
+      },
+      {
+        "correct": "The small class where students discuss a topic meets on Thursdays.",
+        "flippedLogic": "The party meets on Thursdays."
+      },
+      {
+        "correct": "He joined a small class where students discuss a topic on history.",
+        "flippedLogic": "He joined a party on history."
+      }
+    ],
+    "decoys": [
+      "concert",
+      "party"
+    ],
+    "hebrew": "סמינר"
   },
   {
     "lemma": "sensation",

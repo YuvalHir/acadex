@@ -278,16 +278,43 @@
     "l1Hebrew": "ביצוע"
   },
   {
-    "lemma": "exit",
-    "level": 7,
-    "chillSentence": "Look for the green sign to find the exit door.",
-    "sharpSentence": "Investors look for a profitable exit strategy before committing capital to early-stage technology startups.",
-    "l2Rephrase": "A way out or leaving a place",
-    "synonymDistractors": [
-      "an entrance gate",
-      "a central lobby"
+    "word": "exit",
+    "difficulty": 7,
+    "sentences": [
+      "Use the nearest exit.",
+      "The exit was blocked.",
+      "We found the exit at the end of the hall."
     ],
-    "l1Hebrew": "יציאה"
+    "plainMeaning": "a door or way out of a building or place",
+    "everyday": "door for leaving a place",
+    "everydays": [
+      "door for leaving a place",
+      "door for leaving a place",
+      "door for leaving a place"
+    ],
+    "trueMeaningPair": {
+      "correct": "Use the nearest door for leaving a place.",
+      "flippedLogic": "Use the nearest wall."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Use the nearest door for leaving a place.",
+        "flippedLogic": "Use the nearest wall."
+      },
+      {
+        "correct": "The door for leaving a place was blocked.",
+        "flippedLogic": "The window was blocked."
+      },
+      {
+        "correct": "We found the door for leaving a place at the end of the hall.",
+        "flippedLogic": "We found the wall at the end of the hall."
+      }
+    ],
+    "decoys": [
+      "wall",
+      "window"
+    ],
+    "hebrew": "יציאה"
   },
   {
     "lemma": "expertise",
@@ -2405,17 +2432,43 @@
     "l1Hebrew": "אידאולוגיה"
   },
   {
-    "lemma": "illusion",
-    "level": 7,
-    "span": "illusion",
-    "chillSentence": "The stage magician created a clever illusion with floating mirrors.",
-    "sharpSentence": "Optical sensory data can sometimes generate a persistent illusion of motion.",
-    "l2Rephrase": "something false that seems real",
-    "synonymDistractors": [
-      "evidence",
-      "solution"
+    "word": "illusion",
+    "difficulty": 7,
+    "sentences": [
+      "The mirrors give the illusion of more space.",
+      "The illusion fooled everyone.",
+      "He lived in the illusion that he was safe."
     ],
-    "l1Hebrew": "אשליה"
+    "plainMeaning": "something that seems real or true but is not",
+    "everyday": "false impression",
+    "everydays": [
+      "false impression",
+      "false impression",
+      "false impression"
+    ],
+    "trueMeaningPair": {
+      "correct": "The mirrors give the false impression of more space.",
+      "flippedLogic": "The mirrors give the fact of more space."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The mirrors give the false impression of more space.",
+        "flippedLogic": "The mirrors give the fact of more space."
+      },
+      {
+        "correct": "The false impression fooled everyone.",
+        "flippedLogic": "The proof fooled everyone."
+      },
+      {
+        "correct": "He lived in the false impression that he was safe.",
+        "flippedLogic": "He lived in the proof that he was safe."
+      }
+    ],
+    "decoys": [
+      "fact",
+      "proof"
+    ],
+    "hebrew": "אשליה"
   },
   {
     "lemma": "immune",
@@ -3847,16 +3900,43 @@
     "hebrew": "לא רלוונטי"
   },
   {
-    "lemma": "irrigation",
-    "level": 7,
-    "chillSentence": "The farmers set up new irrigation pipes for their tomatoes.",
-    "sharpSentence": "Advanced drip irrigation systems significantly reduce water waste in arid agricultural regions.",
-    "l2Rephrase": "Watering land using pipes or channels.",
-    "synonymDistractors": [
-      "Soil erosion",
-      "Crop harvesting"
+    "word": "irrigation",
+    "difficulty": 7,
+    "sentences": [
+      "Farmers depend on irrigation.",
+      "The desert needs irrigation.",
+      "The farm uses irrigation from the river."
     ],
-    "l1Hebrew": "השקיה"
+    "plainMeaning": "the act of bringing water to fields so that crops can grow",
+    "everyday": "bringing water to fields",
+    "everydays": [
+      "bringing water to fields",
+      "bringing water to fields",
+      "bringing water to fields"
+    ],
+    "trueMeaningPair": {
+      "correct": "Farmers depend on bringing water to fields.",
+      "flippedLogic": "Farmers depend on harvest."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Farmers depend on bringing water to fields.",
+        "flippedLogic": "Farmers depend on harvest."
+      },
+      {
+        "correct": "The desert needs bringing water to fields.",
+        "flippedLogic": "The desert needs fence."
+      },
+      {
+        "correct": "The farm uses bringing water to fields from the river.",
+        "flippedLogic": "The farm uses harvest from the river."
+      }
+    ],
+    "decoys": [
+      "harvest",
+      "fence"
+    ],
+    "hebrew": "השקיה"
   },
   {
     "word": "jazz",

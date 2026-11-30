@@ -1858,16 +1858,43 @@
     "l1Hebrew": "אסיפה / הרכבה"
   },
   {
-    "lemma": "assignment",
-    "level": 5,
-    "chillSentence": "I need to finish my history assignment before I go outside to play.",
-    "sharpSentence": "The professor gave each student a specific research assignment focusing on renewable energy sources.",
-    "l2Rephrase": "A task or project given out",
-    "synonymDistractors": [
-      "Random reward",
-      "Vacation trip"
+    "word": "assignment",
+    "difficulty": 5,
+    "sentences": [
+      "The assignment is due on Monday.",
+      "She finished the assignment.",
+      "He forgot his assignment at home."
     ],
-    "l1Hebrew": "מטלה"
+    "plainMeaning": "a piece of work that a teacher gives to students",
+    "everyday": "piece of work given by a teacher",
+    "everydays": [
+      "piece of work given by a teacher",
+      "piece of work given by a teacher",
+      "piece of work given by a teacher"
+    ],
+    "trueMeaningPair": {
+      "correct": "The piece of work given by a teacher is due on Monday.",
+      "flippedLogic": "The lunch is due on Monday."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The piece of work given by a teacher is due on Monday.",
+        "flippedLogic": "The lunch is due on Monday."
+      },
+      {
+        "correct": "She finished the piece of work given by a teacher.",
+        "flippedLogic": "She finished the vacation."
+      },
+      {
+        "correct": "He forgot his piece of work given by a teacher at home.",
+        "flippedLogic": "He forgot his lunch at home."
+      }
+    ],
+    "decoys": [
+      "lunch",
+      "vacation"
+    ],
+    "hebrew": "משימה"
   },
   {
     "word": "athletic",

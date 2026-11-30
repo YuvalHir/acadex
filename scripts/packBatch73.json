@@ -1,0 +1,342 @@
+[
+ {
+  "word": "assignment",
+  "sentences": [
+   "The assignment is due on Monday.",
+   "She finished the assignment.",
+   "He forgot his assignment at home."
+  ],
+  "plainMeaning": "a piece of work that a teacher gives to students",
+  "everyday": "piece of work given by a teacher",
+  "everydays": [
+   "piece of work given by a teacher",
+   "piece of work given by a teacher",
+   "piece of work given by a teacher"
+  ],
+  "hebrew": "משימה",
+  "decoys": [
+   "lunch",
+   "vacation"
+  ],
+  "pairs": [
+   [
+    "The piece of work given by a teacher is due on Monday.",
+    "The lunch is due on Monday."
+   ],
+   [
+    "She finished the piece of work given by a teacher.",
+    "She finished the vacation."
+   ],
+   [
+    "He forgot his piece of work given by a teacher at home.",
+    "He forgot his lunch at home."
+   ]
+  ]
+ },
+ {
+  "word": "curriculum",
+  "sentences": [
+   "The new curriculum includes coding.",
+   "The school changed its curriculum.",
+   "The curriculum is the same in every class."
+  ],
+  "plainMeaning": "all the subjects that a school teaches",
+  "everyday": "list of subjects taught in a school",
+  "everydays": [
+   "list of subjects taught in a school",
+   "list of subjects taught in a school",
+   "list of subjects taught in a school"
+  ],
+  "hebrew": "תכנית לימודים",
+  "decoys": [
+   "playground",
+   "canteen"
+  ],
+  "pairs": [
+   [
+    "The new list of subjects taught in a school includes coding.",
+    "The new playground includes coding."
+   ],
+   [
+    "The school changed its list of subjects taught in a school.",
+    "The school changed its canteen."
+   ],
+   [
+    "The list of subjects taught in a school is the same in every class.",
+    "The playground is the same in every class."
+   ]
+  ]
+ },
+ {
+  "word": "exit",
+  "sentences": [
+   "Use the nearest exit.",
+   "The exit was blocked.",
+   "We found the exit at the end of the hall."
+  ],
+  "plainMeaning": "a door or way out of a building or place",
+  "everyday": "door for leaving a place",
+  "everydays": [
+   "door for leaving a place",
+   "door for leaving a place",
+   "door for leaving a place"
+  ],
+  "hebrew": "יציאה",
+  "decoys": [
+   "wall",
+   "window"
+  ],
+  "pairs": [
+   [
+    "Use the nearest door for leaving a place.",
+    "Use the nearest wall."
+   ],
+   [
+    "The door for leaving a place was blocked.",
+    "The window was blocked."
+   ],
+   [
+    "We found the door for leaving a place at the end of the hall.",
+    "We found the wall at the end of the hall."
+   ]
+  ]
+ },
+ {
+  "word": "illusion",
+  "sentences": [
+   "The mirrors give the illusion of more space.",
+   "The illusion fooled everyone.",
+   "He lived in the illusion that he was safe."
+  ],
+  "plainMeaning": "something that seems real or true but is not",
+  "everyday": "false impression",
+  "everydays": [
+   "false impression",
+   "false impression",
+   "false impression"
+  ],
+  "hebrew": "אשליה",
+  "decoys": [
+   "fact",
+   "proof"
+  ],
+  "pairs": [
+   [
+    "The mirrors give the false impression of more space.",
+    "The mirrors give the fact of more space."
+   ],
+   [
+    "The false impression fooled everyone.",
+    "The proof fooled everyone."
+   ],
+   [
+    "He lived in the false impression that he was safe.",
+    "He lived in the proof that he was safe."
+   ]
+  ]
+ },
+ {
+  "word": "irrigation",
+  "sentences": [
+   "Farmers depend on irrigation.",
+   "The desert needs irrigation.",
+   "The farm uses irrigation from the river."
+  ],
+  "plainMeaning": "the act of bringing water to fields so that crops can grow",
+  "everyday": "bringing water to fields",
+  "everydays": [
+   "bringing water to fields",
+   "bringing water to fields",
+   "bringing water to fields"
+  ],
+  "hebrew": "השקיה",
+  "decoys": [
+   "harvest",
+   "fence"
+  ],
+  "pairs": [
+   [
+    "Farmers depend on bringing water to fields.",
+    "Farmers depend on harvest."
+   ],
+   [
+    "The desert needs bringing water to fields.",
+    "The desert needs fence."
+   ],
+   [
+    "The farm uses bringing water to fields from the river.",
+    "The farm uses harvest from the river."
+   ]
+  ]
+ },
+ {
+  "word": "seminar",
+  "sentences": [
+   "She presented her work at the seminar.",
+   "The seminar meets on Thursdays.",
+   "He joined a seminar on history."
+  ],
+  "plainMeaning": "a small class in which students discuss a topic with a teacher",
+  "everyday": "small class where students discuss a topic",
+  "everydays": [
+   "small class where students discuss a topic",
+   "small class where students discuss a topic",
+   "small class where students discuss a topic"
+  ],
+  "hebrew": "סמינר",
+  "decoys": [
+   "concert",
+   "party"
+  ],
+  "pairs": [
+   [
+    "She presented her work at the small class where students discuss a topic.",
+    "She presented her work at the concert."
+   ],
+   [
+    "The small class where students discuss a topic meets on Thursdays.",
+    "The party meets on Thursdays."
+   ],
+   [
+    "He joined a small class where students discuss a topic on history.",
+    "He joined a party on history."
+   ]
+  ]
+ },
+ {
+  "word": "thesis",
+  "sentences": [
+   "He is writing his thesis.",
+   "The thesis has two hundred pages.",
+   "She defended her thesis last week."
+  ],
+  "plainMeaning": "a long piece of writing that a student does to get a university degree",
+  "everyday": "long paper written for a university degree",
+  "everydays": [
+   "long paper written for a university degree",
+   "long paper written for a university degree",
+   "long paper written for a university degree"
+  ],
+  "hebrew": "תזה",
+  "decoys": [
+   "poem",
+   "contract"
+  ],
+  "pairs": [
+   [
+    "He is writing his long paper written for a university degree.",
+    "He is writing his poem."
+   ],
+   [
+    "The long paper written for a university degree has two hundred pages.",
+    "The contract has two hundred pages."
+   ],
+   [
+    "She defended her long paper written for a university degree last week.",
+    "She defended her poem last week."
+   ]
+  ]
+ },
+ {
+  "word": "trait",
+  "sentences": [
+   "Honesty is a good trait.",
+   "Her best trait is patience.",
+   "He gets this trait from his father."
+  ],
+  "plainMeaning": "a quality that is part of a person's character",
+  "everyday": "quality in a person's character",
+  "everydays": [
+   "quality in a person's character",
+   "quality in a person's character",
+   "quality in a person's character"
+  ],
+  "hebrew": "תכונה",
+  "decoys": [
+   "scar",
+   "tool"
+  ],
+  "pairs": [
+   [
+    "Honesty is a good quality in a person's character.",
+    "Honesty is a good tool."
+   ],
+   [
+    "Her best quality in a person's character is patience.",
+    "Her best scar is patience."
+   ],
+   [
+    "He gets this quality in a person's character from his father.",
+    "He gets this scar from his father."
+   ]
+  ]
+ },
+ {
+  "word": "pathway",
+  "sentences": [
+   "We walked along the pathway.",
+   "A pathway leads to the lake.",
+   "The pathway was covered with snow."
+  ],
+  "plainMeaning": "a narrow path for walking",
+  "everyday": "narrow path",
+  "everydays": [
+   "narrow path",
+   "narrow path",
+   "narrow path"
+  ],
+  "hebrew": "שביל",
+  "decoys": [
+   "roof",
+   "wall"
+  ],
+  "pairs": [
+   [
+    "We walked along the narrow path.",
+    "We walked along the wall."
+   ],
+   [
+    "A narrow path leads to the lake.",
+    "A roof leads to the lake."
+   ],
+   [
+    "The narrow path was covered with snow.",
+    "The roof was covered with snow."
+   ]
+  ]
+ },
+ {
+  "word": "wisdom",
+  "sentences": [
+   "The old man shared his wisdom.",
+   "People respect his wisdom.",
+   "Age brings wisdom."
+  ],
+  "plainMeaning": "good judgment that comes from age and experience",
+  "everyday": "good judgment that comes from experience",
+  "everydays": [
+   "good judgment that comes from experience",
+   "good judgment that comes from experience",
+   "good judgment that comes from experience"
+  ],
+  "hebrew": "חוכמה",
+  "decoys": [
+   "wealth",
+   "speed"
+  ],
+  "pairs": [
+   [
+    "The old man shared his good judgment that comes from experience.",
+    "The old man shared his wealth."
+   ],
+   [
+    "People respect his good judgment that comes from experience.",
+    "People respect his speed."
+   ],
+   [
+    "Age brings good judgment that comes from experience.",
+    "Age brings wealth."
+   ]
+  ]
+ }
+]

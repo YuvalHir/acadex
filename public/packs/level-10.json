@@ -1428,16 +1428,43 @@
     "l1Hebrew": "תֶּרְמִי"
   },
   {
-    "lemma": "thesis",
-    "level": 10,
-    "chillSentence": "He spent months writing a long thesis about modern art history.",
-    "sharpSentence": "Her doctoral thesis proposes a novel framework for analyzing quantum entanglement in semiconductors.",
-    "l2Rephrase": "A long academic research paper",
-    "synonymDistractors": [
-      "hypothesis",
-      "syllabus"
+    "word": "thesis",
+    "difficulty": 10,
+    "sentences": [
+      "He is writing his thesis.",
+      "The thesis has two hundred pages.",
+      "She defended her thesis last week."
     ],
-    "l1Hebrew": "תֵּזָה"
+    "plainMeaning": "a long piece of writing that a student does to get a university degree",
+    "everyday": "long paper written for a university degree",
+    "everydays": [
+      "long paper written for a university degree",
+      "long paper written for a university degree",
+      "long paper written for a university degree"
+    ],
+    "trueMeaningPair": {
+      "correct": "He is writing his long paper written for a university degree.",
+      "flippedLogic": "He is writing his poem."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He is writing his long paper written for a university degree.",
+        "flippedLogic": "He is writing his poem."
+      },
+      {
+        "correct": "The long paper written for a university degree has two hundred pages.",
+        "flippedLogic": "The contract has two hundred pages."
+      },
+      {
+        "correct": "She defended her long paper written for a university degree last week.",
+        "flippedLogic": "She defended her poem last week."
+      }
+    ],
+    "decoys": [
+      "poem",
+      "contract"
+    ],
+    "hebrew": "תזה"
   },
   {
     "lemma": "thickness",
@@ -1629,16 +1656,43 @@
     "l1Hebrew": "באופן מסורתי"
   },
   {
-    "lemma": "trait",
-    "level": 10,
-    "chillSentence": "Patience is a great personality trait that helps you succeed.",
-    "sharpSentence": "Genetic mapping helps scientists isolate every single heritable trait within specific populations.",
-    "l2Rephrase": "a distinguishing personal characteristic",
-    "synonymDistractors": [
-      "a loose thread",
-      "a bright path"
+    "word": "trait",
+    "difficulty": 10,
+    "sentences": [
+      "Honesty is a good trait.",
+      "Her best trait is patience.",
+      "He gets this trait from his father."
     ],
-    "l1Hebrew": "תכונה"
+    "plainMeaning": "a quality that is part of a person's character",
+    "everyday": "quality in a person's character",
+    "everydays": [
+      "quality in a person's character",
+      "quality in a person's character",
+      "quality in a person's character"
+    ],
+    "trueMeaningPair": {
+      "correct": "Honesty is a good quality in a person's character.",
+      "flippedLogic": "Honesty is a good tool."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Honesty is a good quality in a person's character.",
+        "flippedLogic": "Honesty is a good tool."
+      },
+      {
+        "correct": "Her best quality in a person's character is patience.",
+        "flippedLogic": "Her best scar is patience."
+      },
+      {
+        "correct": "He gets this quality in a person's character from his father.",
+        "flippedLogic": "He gets this scar from his father."
+      }
+    ],
+    "decoys": [
+      "scar",
+      "tool"
+    ],
+    "hebrew": "תכונה"
   },
   {
     "lemma": "trajectory",
@@ -3199,16 +3253,43 @@
     "hebrew": "נפוץ"
   },
   {
-    "lemma": "wisdom",
-    "level": 10,
-    "chillSentence": "We often turn to our grandparents for guidance and wisdom.",
-    "sharpSentence": "Accumulated historical wisdom helps economists predict future financial market fluctuations more accurately.",
-    "l2Rephrase": "Deep knowledge and good judgment.",
-    "synonymDistractors": [
-      "Quick memory",
-      "Formal education"
+    "word": "wisdom",
+    "difficulty": 10,
+    "sentences": [
+      "The old man shared his wisdom.",
+      "People respect his wisdom.",
+      "Age brings wisdom."
     ],
-    "l1Hebrew": "חכמה"
+    "plainMeaning": "good judgment that comes from age and experience",
+    "everyday": "good judgment that comes from experience",
+    "everydays": [
+      "good judgment that comes from experience",
+      "good judgment that comes from experience",
+      "good judgment that comes from experience"
+    ],
+    "trueMeaningPair": {
+      "correct": "The old man shared his good judgment that comes from experience.",
+      "flippedLogic": "The old man shared his wealth."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The old man shared his good judgment that comes from experience.",
+        "flippedLogic": "The old man shared his wealth."
+      },
+      {
+        "correct": "People respect his good judgment that comes from experience.",
+        "flippedLogic": "People respect his speed."
+      },
+      {
+        "correct": "Age brings good judgment that comes from experience.",
+        "flippedLogic": "Age brings wealth."
+      }
+    ],
+    "decoys": [
+      "wealth",
+      "speed"
+    ],
+    "hebrew": "חוכמה"
   },
   {
     "word": "workshop",

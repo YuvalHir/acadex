@@ -1232,16 +1232,43 @@
     "hebrew": "לרפא"
   },
   {
-    "lemma": "curriculum",
-    "level": 6,
-    "chillSentence": "Our school updated the science curriculum to include computer coding classes.",
-    "sharpSentence": "The university revised its engineering curriculum to emphasize renewable energy technologies and data analytics.",
-    "l2Rephrase": "The subjects comprising a course of study.",
-    "synonymDistractors": [
-      "Daily schedule board",
-      "Teacher payroll system"
+    "word": "curriculum",
+    "difficulty": 6,
+    "sentences": [
+      "The new curriculum includes coding.",
+      "The school changed its curriculum.",
+      "The curriculum is the same in every class."
     ],
-    "l1Hebrew": "תוכנית לימודים"
+    "plainMeaning": "all the subjects that a school teaches",
+    "everyday": "list of subjects taught in a school",
+    "everydays": [
+      "list of subjects taught in a school",
+      "list of subjects taught in a school",
+      "list of subjects taught in a school"
+    ],
+    "trueMeaningPair": {
+      "correct": "The new list of subjects taught in a school includes coding.",
+      "flippedLogic": "The new playground includes coding."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The new list of subjects taught in a school includes coding.",
+        "flippedLogic": "The new playground includes coding."
+      },
+      {
+        "correct": "The school changed its list of subjects taught in a school.",
+        "flippedLogic": "The school changed its canteen."
+      },
+      {
+        "correct": "The list of subjects taught in a school is the same in every class.",
+        "flippedLogic": "The playground is the same in every class."
+      }
+    ],
+    "decoys": [
+      "playground",
+      "canteen"
+    ],
+    "hebrew": "תכנית לימודים"
   },
   {
     "lemma": "cyclic",

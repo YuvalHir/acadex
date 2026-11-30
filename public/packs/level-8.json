@@ -3594,17 +3594,43 @@
     "l1Hebrew": "מחיצה"
   },
   {
-    "lemma": "pathway",
-    "level": 8,
-    "partOfSpeech": "noun",
-    "chillSentence": "A narrow gravel pathway led us through the quiet garden.",
-    "sharpSentence": "The biochemical pathway regulates cellular energy production during intense exercise.",
-    "l2Rephrase": "a track or series of actions",
-    "synonymDistractors": [
-      "dead end",
-      "random jump"
+    "word": "pathway",
+    "difficulty": 8,
+    "sentences": [
+      "We walked along the pathway.",
+      "A pathway leads to the lake.",
+      "The pathway was covered with snow."
     ],
-    "l1Hebrew": "מסלול"
+    "plainMeaning": "a narrow path for walking",
+    "everyday": "narrow path",
+    "everydays": [
+      "narrow path",
+      "narrow path",
+      "narrow path"
+    ],
+    "trueMeaningPair": {
+      "correct": "We walked along the narrow path.",
+      "flippedLogic": "We walked along the wall."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We walked along the narrow path.",
+        "flippedLogic": "We walked along the wall."
+      },
+      {
+        "correct": "A narrow path leads to the lake.",
+        "flippedLogic": "A roof leads to the lake."
+      },
+      {
+        "correct": "The narrow path was covered with snow.",
+        "flippedLogic": "The roof was covered with snow."
+      }
+    ],
+    "decoys": [
+      "roof",
+      "wall"
+    ],
+    "hebrew": "שביל"
   },
   {
     "word": "peasant",
