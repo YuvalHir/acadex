@@ -1,0 +1,342 @@
+[
+ {
+  "word": "pole",
+  "sentences": [
+   "A bird sat on the pole.",
+   "He tied the rope to the pole.",
+   "The pole fell during the storm."
+  ],
+  "plainMeaning": "a long thin post made of wood or metal",
+  "everyday": "long thin post",
+  "everydays": [
+   "long thin post",
+   "long thin post",
+   "long thin post"
+  ],
+  "hebrew": "עמוד",
+  "decoys": [
+   "bowl",
+   "brick"
+  ],
+  "pairs": [
+   [
+    "A bird sat on the long thin post.",
+    "A bird sat on the bowl."
+   ],
+   [
+    "He tied the rope to the long thin post.",
+    "He tied the rope to the brick."
+   ],
+   [
+    "The long thin post fell during the storm.",
+    "The bowl fell during the storm."
+   ]
+  ]
+ },
+ {
+  "word": "radius",
+  "sentences": [
+   "The radius is half of the diameter.",
+   "Measure the radius with a ruler.",
+   "Can you find the radius of this circle?"
+  ],
+  "plainMeaning": "the distance from the center of a circle to its edge",
+  "everyday": "distance from the center to the edge",
+  "everydays": [
+   "distance from the center to the edge",
+   "distance from the center to the edge",
+   "distance from the center to the edge"
+  ],
+  "hebrew": "רדיוס",
+  "decoys": [
+   "color",
+   "weight"
+  ],
+  "pairs": [
+   [
+    "The distance from the center to the edge is half of the diameter.",
+    "The color is half of the diameter."
+   ],
+   [
+    "Measure the distance from the center to the edge with a ruler.",
+    "Measure the weight with a ruler."
+   ],
+   [
+    "Can you find the distance from the center to the edge of this circle?",
+    "Can you find the color of this circle?"
+   ]
+  ]
+ },
+ {
+  "word": "syllable",
+  "sentences": [
+   "Clap once for each syllable.",
+   "The first syllable is stressed.",
+   "Say the word one syllable at a time."
+  ],
+  "plainMeaning": "a part of a word that has one vowel sound",
+  "everyday": "part of a word with one vowel sound",
+  "everydays": [
+   "part of a word with one vowel sound",
+   "part of a word with one vowel sound",
+   "part of a word with one vowel sound"
+  ],
+  "hebrew": "הברה",
+  "decoys": [
+   "sentence",
+   "paragraph"
+  ],
+  "pairs": [
+   [
+    "Clap once for each part of a word with one vowel sound.",
+    "Clap once for each sentence."
+   ],
+   [
+    "The first part of a word with one vowel sound is stressed.",
+    "The first paragraph is stressed."
+   ],
+   [
+    "Say the word one part of a word with one vowel sound at a time.",
+    "Say the word one sentence at a time."
+   ]
+  ]
+ },
+ {
+  "word": "textbook",
+  "sentences": [
+   "She read the textbook before the exam.",
+   "My textbook is heavy.",
+   "The teacher chose a new textbook."
+  ],
+  "plainMeaning": "a book that students use to study a subject",
+  "everyday": "book used for studying a subject",
+  "everydays": [
+   "book used for studying a subject",
+   "book used for studying a subject",
+   "book used for studying a subject"
+  ],
+  "hebrew": "ספר לימוד",
+  "decoys": [
+   "novel",
+   "newspaper"
+  ],
+  "pairs": [
+   [
+    "She read the book used for studying a subject before the exam.",
+    "She read the novel before the exam."
+   ],
+   [
+    "My book used for studying a subject is heavy.",
+    "My newspaper is heavy."
+   ],
+   [
+    "The teacher chose a new book used for studying a subject.",
+    "The teacher chose a new novel."
+   ]
+  ]
+ },
+ {
+  "word": "treaty",
+  "sentences": [
+   "The countries signed the treaty.",
+   "The treaty ended the fighting.",
+   "The president spoke about the treaty."
+  ],
+  "plainMeaning": "a formal written agreement between countries",
+  "everyday": "formal agreement between countries",
+  "everydays": [
+   "formal agreement between countries",
+   "formal agreement between countries",
+   "formal agreement between countries"
+  ],
+  "hebrew": "הסכם",
+  "decoys": [
+   "letter",
+   "flag"
+  ],
+  "pairs": [
+   [
+    "The countries signed the formal agreement between countries.",
+    "The countries signed the flag."
+   ],
+   [
+    "The formal agreement between countries ended the fighting.",
+    "The flag ended the fighting."
+   ],
+   [
+    "The president spoke about the formal agreement between countries.",
+    "The president spoke about the letter."
+   ]
+  ]
+ },
+ {
+  "word": "triangle",
+  "sentences": [
+   "She drew a triangle on the board.",
+   "The triangle has three corners.",
+   "The sign is shaped like a triangle."
+  ],
+  "plainMeaning": "a flat shape with three straight sides and three corners",
+  "everyday": "shape with three sides",
+  "everydays": [
+   "shape with three sides",
+   "shape with three sides",
+   "shape with three sides"
+  ],
+  "hebrew": "משולש",
+  "decoys": [
+   "circle",
+   "square"
+  ],
+  "pairs": [
+   [
+    "She drew a shape with three sides on the board.",
+    "She drew a circle on the board."
+   ],
+   [
+    "The shape with three sides has three corners.",
+    "The square has three corners."
+   ],
+   [
+    "The sign is shaped like a shape with three sides.",
+    "The sign is shaped like a circle."
+   ]
+  ]
+ },
+ {
+  "word": "tumor",
+  "sentences": [
+   "The doctor found a tumor in his lung.",
+   "The tumor was removed.",
+   "The tumor is growing slowly."
+  ],
+  "plainMeaning": "a lump that grows in the body when cells grow in the wrong way",
+  "everyday": "lump that grows in the body",
+  "everydays": [
+   "lump that grows in the body",
+   "lump that grows in the body",
+   "lump that grows in the body"
+  ],
+  "hebrew": "גידול",
+  "decoys": [
+   "scar",
+   "bruise"
+  ],
+  "pairs": [
+   [
+    "The doctor found a lump that grows in the body in his lung.",
+    "The doctor found a scar in his lung."
+   ],
+   [
+    "The lump that grows in the body was removed.",
+    "The bruise was removed."
+   ],
+   [
+    "The lump that grows in the body is growing slowly.",
+    "The scar is growing slowly."
+   ]
+  ]
+ },
+ {
+  "word": "workshop",
+  "sentences": [
+   "My father fixes bikes in his workshop.",
+   "She keeps her tools in the workshop.",
+   "The workshop smells of wood."
+  ],
+  "plainMeaning": "a room or building where people make or fix things",
+  "everyday": "room where things are made or fixed",
+  "everydays": [
+   "room where things are made or fixed",
+   "room where things are made or fixed",
+   "room where things are made or fixed"
+  ],
+  "hebrew": "בית מלאכה",
+  "decoys": [
+   "office",
+   "kitchen"
+  ],
+  "pairs": [
+   [
+    "My father fixes bikes in his room where things are made or fixed.",
+    "My father fixes bikes in his office."
+   ],
+   [
+    "She keeps her tools in the room where things are made or fixed.",
+    "She keeps her tools in the kitchen."
+   ],
+   [
+    "The room where things are made or fixed smells of wood.",
+    "The office smells of wood."
+   ]
+  ]
+ },
+ {
+  "word": "semester",
+  "sentences": [
+   "The first semester ends in January.",
+   "She will study abroad next semester.",
+   "The semester is almost over."
+  ],
+  "plainMeaning": "one of the two main parts of a school or university year",
+  "everyday": "half of a school year",
+  "everydays": [
+   "half of a school year",
+   "half of a school year",
+   "half of a school year"
+  ],
+  "hebrew": "סמסטר",
+  "decoys": [
+   "weekend",
+   "holiday"
+  ],
+  "pairs": [
+   [
+    "The first half of a school year ends in January.",
+    "The first weekend ends in January."
+   ],
+   [
+    "She will study abroad next half of a school year.",
+    "She will study abroad next holiday."
+   ],
+   [
+    "The half of a school year is almost over.",
+    "The weekend is almost over."
+   ]
+  ]
+ },
+ {
+  "word": "tutor",
+  "sentences": [
+   "He hired a tutor to help him.",
+   "The tutor came to our house on Tuesday.",
+   "My tutor explained the problem."
+  ],
+  "plainMeaning": "a teacher who works with one student or a small group",
+  "everyday": "private teacher",
+  "everydays": [
+   "private teacher",
+   "private teacher",
+   "private teacher"
+  ],
+  "hebrew": "מורה פרטי",
+  "decoys": [
+   "doctor",
+   "driver"
+  ],
+  "pairs": [
+   [
+    "He hired a private teacher to help him.",
+    "He hired a doctor to help him."
+   ],
+   [
+    "The private teacher came to our house on Tuesday.",
+    "The driver came to our house on Tuesday."
+   ],
+   [
+    "My private teacher explained the problem.",
+    "My doctor explained the problem."
+   ]
+  ]
+ }
+]

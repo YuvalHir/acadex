@@ -965,16 +965,43 @@
     "hebrew": "חרב"
   },
   {
-    "lemma": "syllable",
-    "level": 10,
-    "chillSentence": "Every single syllable in her name sounds very musical.",
-    "sharpSentence": "Phonetic segmentation breaks down spoken words into individual units called a syllable.",
-    "l2Rephrase": "A single unit of sound",
-    "synonymDistractors": [
-      "A written letter",
-      "A grammar rule"
+    "word": "syllable",
+    "difficulty": 10,
+    "sentences": [
+      "Clap once for each syllable.",
+      "The first syllable is stressed.",
+      "Say the word one syllable at a time."
     ],
-    "l1Hebrew": "הברה"
+    "plainMeaning": "a part of a word that has one vowel sound",
+    "everyday": "part of a word with one vowel sound",
+    "everydays": [
+      "part of a word with one vowel sound",
+      "part of a word with one vowel sound",
+      "part of a word with one vowel sound"
+    ],
+    "trueMeaningPair": {
+      "correct": "Clap once for each part of a word with one vowel sound.",
+      "flippedLogic": "Clap once for each sentence."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Clap once for each part of a word with one vowel sound.",
+        "flippedLogic": "Clap once for each sentence."
+      },
+      {
+        "correct": "The first part of a word with one vowel sound is stressed.",
+        "flippedLogic": "The first paragraph is stressed."
+      },
+      {
+        "correct": "Say the word one part of a word with one vowel sound at a time.",
+        "flippedLogic": "Say the word one sentence at a time."
+      }
+    ],
+    "decoys": [
+      "sentence",
+      "paragraph"
+    ],
+    "hebrew": "הברה"
   },
   {
     "lemma": "syllabus",
@@ -1206,16 +1233,43 @@
     "hebrew": "נורא"
   },
   {
-    "lemma": "textbook",
-    "level": 10,
-    "chillSentence": "Please open your history textbook to page forty-two.",
-    "sharpSentence": "This recovery pattern is a textbook example of market correction.",
-    "l2Rephrase": "Standard book for study or classic.",
-    "synonymDistractors": [
-      "notebook",
-      "handbook"
+    "word": "textbook",
+    "difficulty": 10,
+    "sentences": [
+      "She read the textbook before the exam.",
+      "My textbook is heavy.",
+      "The teacher chose a new textbook."
     ],
-    "l1Hebrew": "ספר לימוד"
+    "plainMeaning": "a book that students use to study a subject",
+    "everyday": "book used for studying a subject",
+    "everydays": [
+      "book used for studying a subject",
+      "book used for studying a subject",
+      "book used for studying a subject"
+    ],
+    "trueMeaningPair": {
+      "correct": "She read the book used for studying a subject before the exam.",
+      "flippedLogic": "She read the novel before the exam."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She read the book used for studying a subject before the exam.",
+        "flippedLogic": "She read the novel before the exam."
+      },
+      {
+        "correct": "My book used for studying a subject is heavy.",
+        "flippedLogic": "My newspaper is heavy."
+      },
+      {
+        "correct": "The teacher chose a new book used for studying a subject.",
+        "flippedLogic": "The teacher chose a new novel."
+      }
+    ],
+    "decoys": [
+      "novel",
+      "newspaper"
+    ],
+    "hebrew": "ספר לימוד"
   },
   {
     "lemma": "theorem",
@@ -1654,17 +1708,43 @@
     "l1Hebrew": "טְרָאוּמָה, חַוָּיָה מְמַסֶּרֶת"
   },
   {
-    "lemma": "treaty",
-    "level": 10,
-    "c1hll": "treaty",
-    "chillSentence": "Both nations signed a historic peace treaty to end conflict.",
-    "sharpSentence": "The international disarmament treaty successfully reduced global nuclear weapon stockpiles.",
-    "l2Rephrase": "A formal agreement between countries.",
-    "synonymDistractors": [
-      "casual promise",
-      "business contract"
+    "word": "treaty",
+    "difficulty": 10,
+    "sentences": [
+      "The countries signed the treaty.",
+      "The treaty ended the fighting.",
+      "The president spoke about the treaty."
     ],
-    "l1Hebrew": "אֲמָנָה, חוֹזֶה בֵּין-לְאֻמִּי"
+    "plainMeaning": "a formal written agreement between countries",
+    "everyday": "formal agreement between countries",
+    "everydays": [
+      "formal agreement between countries",
+      "formal agreement between countries",
+      "formal agreement between countries"
+    ],
+    "trueMeaningPair": {
+      "correct": "The countries signed the formal agreement between countries.",
+      "flippedLogic": "The countries signed the flag."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The countries signed the formal agreement between countries.",
+        "flippedLogic": "The countries signed the flag."
+      },
+      {
+        "correct": "The formal agreement between countries ended the fighting.",
+        "flippedLogic": "The flag ended the fighting."
+      },
+      {
+        "correct": "The president spoke about the formal agreement between countries.",
+        "flippedLogic": "The president spoke about the letter."
+      }
+    ],
+    "decoys": [
+      "letter",
+      "flag"
+    ],
+    "hebrew": "הסכם"
   },
   {
     "word": "tremendous",
@@ -1706,17 +1786,43 @@
     "hebrew": "עצום"
   },
   {
-    "lemma": "triangle",
-    "level": 10,
-    "c1hll": "triangle",
-    "chillSentence": "The sandwich was cut neatly into a small triangle.",
-    "sharpSentence": "A right triangle contains one ninety-degree angle alongside two acute angles.",
-    "l2Rephrase": "A three-sided geometric shape.",
-    "synonymDistractors": [
-      "circular ring",
-      "four-sided box"
+    "word": "triangle",
+    "difficulty": 10,
+    "sentences": [
+      "She drew a triangle on the board.",
+      "The triangle has three corners.",
+      "The sign is shaped like a triangle."
     ],
-    "l1Hebrew": "מְשֻׁלָּשׁ"
+    "plainMeaning": "a flat shape with three straight sides and three corners",
+    "everyday": "shape with three sides",
+    "everydays": [
+      "shape with three sides",
+      "shape with three sides",
+      "shape with three sides"
+    ],
+    "trueMeaningPair": {
+      "correct": "She drew a shape with three sides on the board.",
+      "flippedLogic": "She drew a circle on the board."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She drew a shape with three sides on the board.",
+        "flippedLogic": "She drew a circle on the board."
+      },
+      {
+        "correct": "The shape with three sides has three corners.",
+        "flippedLogic": "The square has three corners."
+      },
+      {
+        "correct": "The sign is shaped like a shape with three sides.",
+        "flippedLogic": "The sign is shaped like a circle."
+      }
+    ],
+    "decoys": [
+      "circle",
+      "square"
+    ],
+    "hebrew": "משולש"
   },
   {
     "word": "tribe",
@@ -1838,16 +1944,43 @@
     "l1Hebrew": "טרופי"
   },
   {
-    "lemma": "tumor",
-    "level": 10,
-    "chillSentence": "The dog had a small tumor removed from his leg.",
-    "sharpSentence": "Advanced imaging technology successfully detected the malignant brain tumor early.",
-    "l2Rephrase": "abnormal mass of tissue growth",
-    "synonymDistractors": [
-      "broken bone",
-      "viral infection"
+    "word": "tumor",
+    "difficulty": 10,
+    "sentences": [
+      "The doctor found a tumor in his lung.",
+      "The tumor was removed.",
+      "The tumor is growing slowly."
     ],
-    "l1Hebrew": "גידול"
+    "plainMeaning": "a lump that grows in the body when cells grow in the wrong way",
+    "everyday": "lump that grows in the body",
+    "everydays": [
+      "lump that grows in the body",
+      "lump that grows in the body",
+      "lump that grows in the body"
+    ],
+    "trueMeaningPair": {
+      "correct": "The doctor found a lump that grows in the body in his lung.",
+      "flippedLogic": "The doctor found a scar in his lung."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The doctor found a lump that grows in the body in his lung.",
+        "flippedLogic": "The doctor found a scar in his lung."
+      },
+      {
+        "correct": "The lump that grows in the body was removed.",
+        "flippedLogic": "The bruise was removed."
+      },
+      {
+        "correct": "The lump that grows in the body is growing slowly.",
+        "flippedLogic": "The scar is growing slowly."
+      }
+    ],
+    "decoys": [
+      "scar",
+      "bruise"
+    ],
+    "hebrew": "גידול"
   },
   {
     "lemma": "turbulent",
@@ -1862,16 +1995,43 @@
     "l1Hebrew": "סוער"
   },
   {
-    "lemma": "tutor",
-    "level": 10,
-    "chillSentence": "My math tutor helped me understand difficult calculus equations today.",
-    "sharpSentence": "The graduate student served as an academic tutor for engineering undergraduates.",
-    "l2Rephrase": "private teacher providing guidance",
-    "synonymDistractors": [
-      "strict boss",
-      "school principal"
+    "word": "tutor",
+    "difficulty": 10,
+    "sentences": [
+      "He hired a tutor to help him.",
+      "The tutor came to our house on Tuesday.",
+      "My tutor explained the problem."
     ],
-    "l1Hebrew": "מורה פרטי"
+    "plainMeaning": "a teacher who works with one student or a small group",
+    "everyday": "private teacher",
+    "everydays": [
+      "private teacher",
+      "private teacher",
+      "private teacher"
+    ],
+    "trueMeaningPair": {
+      "correct": "He hired a private teacher to help him.",
+      "flippedLogic": "He hired a doctor to help him."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He hired a private teacher to help him.",
+        "flippedLogic": "He hired a doctor to help him."
+      },
+      {
+        "correct": "The private teacher came to our house on Tuesday.",
+        "flippedLogic": "The driver came to our house on Tuesday."
+      },
+      {
+        "correct": "My private teacher explained the problem.",
+        "flippedLogic": "My doctor explained the problem."
+      }
+    ],
+    "decoys": [
+      "doctor",
+      "driver"
+    ],
+    "hebrew": "מורה פרטי"
   },
   {
     "lemma": "ultimate",
@@ -2809,16 +2969,43 @@
     "l1Hebrew": "חכמה"
   },
   {
-    "lemma": "workshop",
-    "level": 10,
-    "chillSentence": "He spent the whole Saturday fixing old bicycles in his workshop.",
-    "sharpSentence": "Participants attended an intensive technical workshop focused on machine learning model optimization.",
-    "l2Rephrase": "A collaborative educational or work session.",
-    "synonymDistractors": [
-      "Storage facility",
-      "Retail store"
+    "word": "workshop",
+    "difficulty": 10,
+    "sentences": [
+      "My father fixes bikes in his workshop.",
+      "She keeps her tools in the workshop.",
+      "The workshop smells of wood."
     ],
-    "l1Hebrew": "סדנה"
+    "plainMeaning": "a room or building where people make or fix things",
+    "everyday": "room where things are made or fixed",
+    "everydays": [
+      "room where things are made or fixed",
+      "room where things are made or fixed",
+      "room where things are made or fixed"
+    ],
+    "trueMeaningPair": {
+      "correct": "My father fixes bikes in his room where things are made or fixed.",
+      "flippedLogic": "My father fixes bikes in his office."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "My father fixes bikes in his room where things are made or fixed.",
+        "flippedLogic": "My father fixes bikes in his office."
+      },
+      {
+        "correct": "She keeps her tools in the room where things are made or fixed.",
+        "flippedLogic": "She keeps her tools in the kitchen."
+      },
+      {
+        "correct": "The room where things are made or fixed smells of wood.",
+        "flippedLogic": "The office smells of wood."
+      }
+    ],
+    "decoys": [
+      "office",
+      "kitchen"
+    ],
+    "hebrew": "בית מלאכה"
   },
   {
     "word": "yeast",

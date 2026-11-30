@@ -258,16 +258,43 @@
     "l1Hebrew": "קוטבי"
   },
   {
-    "lemma": "pole",
-    "level": 9,
-    "chillSentence": "The flag fluttered proudly at the top of the tall pole.",
-    "sharpSentence": "Earth's magnetic pole constantly shifts slightly due to molten iron movement in the core.",
-    "l2Rephrase": "long slender piece of wood or metal",
-    "synonymDistractors": [
-      "flat surface",
-      "heavy anchor"
+    "word": "pole",
+    "difficulty": 9,
+    "sentences": [
+      "A bird sat on the pole.",
+      "He tied the rope to the pole.",
+      "The pole fell during the storm."
     ],
-    "l1Hebrew": "מוט"
+    "plainMeaning": "a long thin post made of wood or metal",
+    "everyday": "long thin post",
+    "everydays": [
+      "long thin post",
+      "long thin post",
+      "long thin post"
+    ],
+    "trueMeaningPair": {
+      "correct": "A bird sat on the long thin post.",
+      "flippedLogic": "A bird sat on the bowl."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A bird sat on the long thin post.",
+        "flippedLogic": "A bird sat on the bowl."
+      },
+      {
+        "correct": "He tied the rope to the long thin post.",
+        "flippedLogic": "He tied the rope to the brick."
+      },
+      {
+        "correct": "The long thin post fell during the storm.",
+        "flippedLogic": "The bowl fell during the storm."
+      }
+    ],
+    "decoys": [
+      "bowl",
+      "brick"
+    ],
+    "hebrew": "עמוד"
   },
   {
     "lemma": "politically",
@@ -1545,16 +1572,43 @@
     "l1Hebrew": "קרינה"
   },
   {
-    "lemma": "radius",
-    "level": 9,
-    "chillSentence": "Many local shops are located within a short radius of my house.",
-    "sharpSentence": "The gravitational field decreases proportionally with the square of the orbital radius.",
-    "l2Rephrase": "Distance from center to edge.",
-    "synonymDistractors": [
-      "total boundary length",
-      "cross-sectional diameter"
+    "word": "radius",
+    "difficulty": 9,
+    "sentences": [
+      "The radius is half of the diameter.",
+      "Measure the radius with a ruler.",
+      "Can you find the radius of this circle?"
     ],
-    "l1Hebrew": "רדיוס"
+    "plainMeaning": "the distance from the center of a circle to its edge",
+    "everyday": "distance from the center to the edge",
+    "everydays": [
+      "distance from the center to the edge",
+      "distance from the center to the edge",
+      "distance from the center to the edge"
+    ],
+    "trueMeaningPair": {
+      "correct": "The distance from the center to the edge is half of the diameter.",
+      "flippedLogic": "The color is half of the diameter."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The distance from the center to the edge is half of the diameter.",
+        "flippedLogic": "The color is half of the diameter."
+      },
+      {
+        "correct": "Measure the distance from the center to the edge with a ruler.",
+        "flippedLogic": "Measure the weight with a ruler."
+      },
+      {
+        "correct": "Can you find the distance from the center to the edge of this circle?",
+        "flippedLogic": "Can you find the color of this circle?"
+      }
+    ],
+    "decoys": [
+      "color",
+      "weight"
+    ],
+    "hebrew": "רדיוס"
   },
   {
     "word": "rainfall",
@@ -2855,16 +2909,43 @@
     "l1Hebrew": "סמנטי"
   },
   {
-    "lemma": "semester",
-    "level": 9,
-    "chillSentence": "This college semester ends right before the cold winter holidays.",
-    "sharpSentence": "Students must complete four rigorous courses each semester to graduate within the standard timeframe.",
-    "l2Rephrase": "half of an academic year",
-    "synonymDistractors": [
-      "summer vacation",
-      "academic degree"
+    "word": "semester",
+    "difficulty": 9,
+    "sentences": [
+      "The first semester ends in January.",
+      "She will study abroad next semester.",
+      "The semester is almost over."
     ],
-    "l1Hebrew": "סמסטר"
+    "plainMeaning": "one of the two main parts of a school or university year",
+    "everyday": "half of a school year",
+    "everydays": [
+      "half of a school year",
+      "half of a school year",
+      "half of a school year"
+    ],
+    "trueMeaningPair": {
+      "correct": "The first half of a school year ends in January.",
+      "flippedLogic": "The first weekend ends in January."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The first half of a school year ends in January.",
+        "flippedLogic": "The first weekend ends in January."
+      },
+      {
+        "correct": "She will study abroad next half of a school year.",
+        "flippedLogic": "She will study abroad next holiday."
+      },
+      {
+        "correct": "The half of a school year is almost over.",
+        "flippedLogic": "The weekend is almost over."
+      }
+    ],
+    "decoys": [
+      "weekend",
+      "holiday"
+    ],
+    "hebrew": "סמסטר"
   },
   {
     "lemma": "semi",
