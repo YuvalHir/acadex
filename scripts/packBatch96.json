@@ -1,0 +1,376 @@
+[
+ {
+  "word": "equality",
+  "sentences": [
+   "The law promotes equality for all citizens.",
+   "She fought for gender equality.",
+   "Real equality takes time to achieve."
+  ],
+  "plainMeaning": "the state of having the same rights and status as others",
+  "everyday": "being treated the same",
+  "everydays": [
+   "equal treatment",
+   "equal treatment",
+   "equal treatment"
+  ],
+  "hebrew": "שוויון",
+  "decoys": [
+   "inequality",
+   "privilege"
+  ],
+  "pairs": [
+   [
+    "The law promotes equal treatment for all citizens.",
+    "The law promotes inequality for all citizens."
+   ],
+   [
+    "She fought for gender equal treatment.",
+    "She fought for gender privilege."
+   ],
+   [
+    "Real equal treatment takes time to achieve.",
+    "Real privilege takes time to achieve."
+   ]
+  ]
+ },
+ {
+  "word": "equilibrium",
+  "sentences": [
+   "The market reached equilibrium.",
+   "The gymnast lost her equilibrium.",
+   "Nature seeks equilibrium."
+  ],
+  "plainMeaning": "a state in which opposing forces are balanced",
+  "everyday": "state of balance",
+  "everydays": [
+   "a state of balance",
+   "balance",
+   "balance"
+  ],
+  "hebrew": "שיווי משקל",
+  "decoys": [
+   "chaos",
+   "motion"
+  ],
+  "pairs": [
+   [
+    "The market reached a state of balance.",
+    "The market reached chaos."
+   ],
+   [
+    "The gymnast lost her balance.",
+    "The gymnast lost her motion."
+   ],
+   [
+    "Nature seeks balance.",
+    "Nature seeks chaos."
+   ]
+  ]
+ },
+ {
+  "word": "essence",
+  "sentences": [
+   "Honesty is the essence of friendship.",
+   "Honesty is the essence of trust.",
+   "The book captures the essence of the city."
+  ],
+  "plainMeaning": "the most important quality of something",
+  "everyday": "most important quality",
+  "everydays": [
+   "core",
+   "core",
+   "core"
+  ],
+  "hebrew": "מהות",
+  "decoys": [
+   "detail",
+   "surface"
+  ],
+  "pairs": [
+   [
+    "Honesty is the core of friendship.",
+    "Honesty is the detail of friendship."
+   ],
+   [
+    "Honesty is the core of trust.",
+    "Honesty is the surface of trust."
+   ],
+   [
+    "The book captures the core of the city.",
+    "The book captures the surface of the city."
+   ]
+  ]
+ },
+ {
+  "word": "estimation",
+  "sentences": [
+   "By my estimation, the trip will take two hours.",
+   "The estimation of costs is difficult.",
+   "Her estimation was close to the real number."
+  ],
+  "plainMeaning": "a rough judgment of the size or value of something",
+  "everyday": "rough judgment of an amount",
+  "everydays": [
+   "rough judgment",
+   "rough guessing",
+   "rough guess"
+  ],
+  "hebrew": "אומדן",
+  "decoys": [
+   "measurement",
+   "certainty"
+  ],
+  "pairs": [
+   [
+    "By my rough judgment, the trip will take two hours.",
+    "By my measurement, the trip will take two hours."
+   ],
+   [
+    "The rough guessing of costs is difficult.",
+    "The certainty of costs is difficult."
+   ],
+   [
+    "Her rough guess was close to the real number.",
+    "Her certainty was close to the real number."
+   ]
+  ]
+ },
+ {
+  "word": "ethics",
+  "sentences": [
+   "Medical ethics protects patients.",
+   "She teaches business ethics.",
+   "The committee discussed ethics for hours."
+  ],
+  "plainMeaning": "moral rules about what is right and wrong",
+  "everyday": "rules about right and wrong",
+  "everydays": [
+   "rules of right and wrong",
+   "rules of right and wrong",
+   "right and wrong"
+  ],
+  "hebrew": "אתיקה",
+  "decoys": [
+   "law",
+   "manners"
+  ],
+  "pairs": [
+   [
+    "Medical rules of right and wrong protects patients.",
+    "Medical law protects patients."
+   ],
+   [
+    "She teaches business rules of right and wrong.",
+    "She teaches business manners."
+   ],
+   [
+    "The committee discussed right and wrong for hours.",
+    "The committee discussed manners for hours."
+   ]
+  ]
+ },
+ {
+  "word": "execution",
+  "sentences": [
+   "The execution of the idea was perfect.",
+   "Good ideas need careful execution.",
+   "The execution of the project took months."
+  ],
+  "plainMeaning": "the act of carrying out a plan or task",
+  "everyday": "carrying out of a plan",
+  "everydays": [
+   "carrying out",
+   "carrying out",
+   "carrying out"
+  ],
+  "hebrew": "ביצוע",
+  "decoys": [
+   "planning",
+   "failure"
+  ],
+  "pairs": [
+   [
+    "The carrying out of the idea was perfect.",
+    "The planning of the idea was perfect."
+   ],
+   [
+    "Good ideas need careful carrying out.",
+    "Good ideas need careful failure."
+   ],
+   [
+    "The carrying out of the project took months.",
+    "The failure of the project took months."
+   ]
+  ]
+ },
+ {
+  "word": "expertise",
+  "sentences": [
+   "The job requires technical expertise.",
+   "She shared her expertise with the team.",
+   "His expertise in law is well known."
+  ],
+  "plainMeaning": "special skill or knowledge in a particular area",
+  "everyday": "special skill or knowledge",
+  "everydays": [
+   "special skill",
+   "special knowledge",
+   "special knowledge"
+  ],
+  "hebrew": "מומחיות",
+  "decoys": [
+   "ignorance",
+   "luck"
+  ],
+  "pairs": [
+   [
+    "The job requires technical special skill.",
+    "The job requires technical ignorance."
+   ],
+   [
+    "She shared her special knowledge with the team.",
+    "She shared her luck with the team."
+   ],
+   [
+    "His special knowledge in law is well known.",
+    "His luck in law is well known."
+   ]
+  ]
+ },
+ {
+  "word": "facet",
+  "sentences": [
+   "Each facet of the diamond shines.",
+   "Cost is only one facet of the problem.",
+   "Every facet of her life changed."
+  ],
+  "plainMeaning": "one part or side of something with many parts",
+  "everyday": "one side or part of something",
+  "everydays": [
+   "side",
+   "side",
+   "side"
+  ],
+  "hebrew": "היבט",
+  "decoys": [
+   "whole",
+   "center"
+  ],
+  "pairs": [
+   [
+    "Each side of the diamond shines.",
+    "Each whole of the diamond shines."
+   ],
+   [
+    "Cost is only one side of the problem.",
+    "Cost is only one whole of the problem."
+   ],
+   [
+    "Every side of her life changed.",
+    "Every center of her life changed."
+   ]
+  ]
+ },
+ {
+  "word": "faculty",
+  "sentences": [
+   "The faculty voted on the new rules.",
+   "She joined the university faculty last year.",
+   "The faculty met every Monday."
+  ],
+  "plainMeaning": "the group of teachers at a school or university",
+  "everyday": "teaching staff of a school",
+  "everydays": [
+   "teaching staff",
+   "teaching staff",
+   "teaching staff"
+  ],
+  "hebrew": "סגל",
+  "decoys": [
+   "students",
+   "visitors"
+  ],
+  "pairs": [
+   [
+    "The teaching staff voted on the new rules.",
+    "The students voted on the new rules."
+   ],
+   [
+    "She joined the university teaching staff last year.",
+    "She joined the university visitors last year."
+   ],
+   [
+    "The teaching staff met every Monday.",
+    "The visitors met every Monday."
+   ]
+  ]
+ },
+ {
+  "word": "feedback",
+  "sentences": [
+   "The teacher gave helpful feedback.",
+   "We asked customers for feedback.",
+   "Her feedback improved the draft."
+  ],
+  "plainMeaning": "comments about how well someone has done something",
+  "everyday": "response about how well someone did",
+  "everydays": [
+   "comments",
+   "comments",
+   "comments"
+  ],
+  "hebrew": "משוב",
+  "decoys": [
+   "silence",
+   "order"
+  ],
+  "pairs": [
+   [
+    "The teacher gave helpful comments.",
+    "The teacher gave helpful silence."
+   ],
+   [
+    "We asked customers for comments.",
+    "We asked customers for silence."
+   ],
+   [
+    "Her comments improved the draft.",
+    "Her order improved the draft."
+   ]
+  ]
+ },
+ {
+  "word": "fertility",
+  "sentences": [
+   "Soil fertility affects the harvest.",
+   "The study looked at human fertility.",
+   "The river valley is famous for its fertility."
+  ],
+  "plainMeaning": "the ability to have children or to produce crops",
+  "everyday": "ability to produce young or crops",
+  "everydays": [
+   "ability to grow crops",
+   "ability to have children",
+   "ability to grow crops"
+  ],
+  "hebrew": "פריון",
+  "decoys": [
+   "weakness",
+   "hunger"
+  ],
+  "pairs": [
+   [
+    "Soil ability to grow crops affects the harvest.",
+    "Soil weakness affects the harvest."
+   ],
+   [
+    "The study looked at human ability to have children.",
+    "The study looked at human hunger."
+   ],
+   [
+    "The river valley is famous for its ability to grow crops.",
+    "The river valley is famous for its hunger."
+   ]
+  ]
+ }
+]

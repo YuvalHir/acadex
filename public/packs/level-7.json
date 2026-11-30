@@ -12,28 +12,82 @@
     "l1Hebrew": "אפידמיולוגיה"
   },
   {
-    "lemma": "equality",
-    "level": 7,
-    "chillSentence": "Our school fights hard for equality among all the students.",
-    "sharpSentence": "Mathematical equality forms the foundational basis for solving complex algebraic equations accurately.",
-    "l2Rephrase": "The state of being completely equal.",
-    "synonymDistractors": [
-      "unfair advantage",
-      "speed limit"
+    "word": "equality",
+    "difficulty": 7,
+    "sentences": [
+      "The law promotes equality for all citizens.",
+      "She fought for gender equality.",
+      "Real equality takes time to achieve."
     ],
-    "l1Hebrew": "שִׁוְיוֹן"
+    "plainMeaning": "the state of having the same rights and status as others",
+    "everyday": "being treated the same",
+    "everydays": [
+      "equal treatment",
+      "equal treatment",
+      "equal treatment"
+    ],
+    "trueMeaningPair": {
+      "correct": "The law promotes equal treatment for all citizens.",
+      "flippedLogic": "The law promotes inequality for all citizens."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The law promotes equal treatment for all citizens.",
+        "flippedLogic": "The law promotes inequality for all citizens."
+      },
+      {
+        "correct": "She fought for gender equal treatment.",
+        "flippedLogic": "She fought for gender privilege."
+      },
+      {
+        "correct": "Real equal treatment takes time to achieve.",
+        "flippedLogic": "Real privilege takes time to achieve."
+      }
+    ],
+    "decoys": [
+      "inequality",
+      "privilege"
+    ],
+    "hebrew": "שוויון"
   },
   {
-    "lemma": "equilibrium",
-    "level": 7,
-    "chillSentence": "The tightrope walker struggled to maintain her physical equilibrium.",
-    "sharpSentence": "Chemical equilibrium is reached when the forward and reverse reaction rates become identical.",
-    "l2Rephrase": "A state of stable balance.",
-    "synonymDistractors": [
-      "sudden drop",
-      "rapid motion"
+    "word": "equilibrium",
+    "difficulty": 7,
+    "sentences": [
+      "The market reached equilibrium.",
+      "The gymnast lost her equilibrium.",
+      "Nature seeks equilibrium."
     ],
-    "l1Hebrew": "שְׁוֵה-מִשְׁקָל"
+    "plainMeaning": "a state in which opposing forces are balanced",
+    "everyday": "state of balance",
+    "everydays": [
+      "a state of balance",
+      "balance",
+      "balance"
+    ],
+    "trueMeaningPair": {
+      "correct": "The market reached a state of balance.",
+      "flippedLogic": "The market reached chaos."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The market reached a state of balance.",
+        "flippedLogic": "The market reached chaos."
+      },
+      {
+        "correct": "The gymnast lost her balance.",
+        "flippedLogic": "The gymnast lost her motion."
+      },
+      {
+        "correct": "Nature seeks balance.",
+        "flippedLogic": "Nature seeks chaos."
+      }
+    ],
+    "decoys": [
+      "chaos",
+      "motion"
+    ],
+    "hebrew": "שיווי משקל"
   },
   {
     "lemma": "equivalence",
@@ -87,16 +141,43 @@
     "hebrew": "למחוק"
   },
   {
-    "lemma": "essence",
-    "level": 7,
-    "chillSentence": "The true essence of friendship is loyalty during hard times.",
-    "sharpSentence": "Water extraction captures the aromatic essence of the plant for medical research.",
-    "l2Rephrase": "The core nature of something.",
-    "synonymDistractors": [
-      "outer layer",
-      "random detail"
+    "word": "essence",
+    "difficulty": 7,
+    "sentences": [
+      "Honesty is the essence of friendship.",
+      "Honesty is the essence of trust.",
+      "The book captures the essence of the city."
     ],
-    "l1Hebrew": "מַהוּת"
+    "plainMeaning": "the most important quality of something",
+    "everyday": "most important quality",
+    "everydays": [
+      "core",
+      "core",
+      "core"
+    ],
+    "trueMeaningPair": {
+      "correct": "Honesty is the core of friendship.",
+      "flippedLogic": "Honesty is the detail of friendship."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Honesty is the core of friendship.",
+        "flippedLogic": "Honesty is the detail of friendship."
+      },
+      {
+        "correct": "Honesty is the core of trust.",
+        "flippedLogic": "Honesty is the surface of trust."
+      },
+      {
+        "correct": "The book captures the core of the city.",
+        "flippedLogic": "The book captures the surface of the city."
+      }
+    ],
+    "decoys": [
+      "detail",
+      "surface"
+    ],
+    "hebrew": "מהות"
   },
   {
     "word": "essentially",
@@ -133,16 +214,43 @@
     "hebrew": "בעיקרו של דבר"
   },
   {
-    "lemma": "estimation",
-    "level": 7,
-    "chillSentence": "In my estimation, this movie will win several major awards.",
-    "sharpSentence": "Parameter estimation algorithms provide reliable statistical approximations based on incomplete sample data.",
-    "l2Rephrase": "A rough calculation or opinion.",
-    "synonymDistractors": [
-      "exact measurement",
-      "proven fact"
+    "word": "estimation",
+    "difficulty": 7,
+    "sentences": [
+      "By my estimation, the trip will take two hours.",
+      "The estimation of costs is difficult.",
+      "Her estimation was close to the real number."
     ],
-    "l1Hebrew": "הַעֲרָכָה"
+    "plainMeaning": "a rough judgment of the size or value of something",
+    "everyday": "rough judgment of an amount",
+    "everydays": [
+      "rough judgment",
+      "rough guessing",
+      "rough guess"
+    ],
+    "trueMeaningPair": {
+      "correct": "By my rough judgment, the trip will take two hours.",
+      "flippedLogic": "By my measurement, the trip will take two hours."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "By my rough judgment, the trip will take two hours.",
+        "flippedLogic": "By my measurement, the trip will take two hours."
+      },
+      {
+        "correct": "The rough guessing of costs is difficult.",
+        "flippedLogic": "The certainty of costs is difficult."
+      },
+      {
+        "correct": "Her rough guess was close to the real number.",
+        "flippedLogic": "Her certainty was close to the real number."
+      }
+    ],
+    "decoys": [
+      "measurement",
+      "certainty"
+    ],
+    "hebrew": "אומדן"
   },
   {
     "lemma": "ethical",
@@ -157,16 +265,43 @@
     "l1Hebrew": "אֶתִי"
   },
   {
-    "lemma": "ethics",
-    "level": 7,
-    "chillSentence": "Business ethics teaching helps young entrepreneurs make responsible corporate choices.",
-    "sharpSentence": "Modern bioethics evaluates the moral implications of genetic engineering and artificial intelligence technologies.",
-    "l2Rephrase": "Moral principles governing behavior.",
-    "synonymDistractors": [
-      "market trends",
-      "legal loopholes"
+    "word": "ethics",
+    "difficulty": 7,
+    "sentences": [
+      "Medical ethics protects patients.",
+      "She teaches business ethics.",
+      "The committee discussed ethics for hours."
     ],
-    "l1Hebrew": "אֶתִיקָה"
+    "plainMeaning": "moral rules about what is right and wrong",
+    "everyday": "rules about right and wrong",
+    "everydays": [
+      "rules of right and wrong",
+      "rules of right and wrong",
+      "right and wrong"
+    ],
+    "trueMeaningPair": {
+      "correct": "Medical rules of right and wrong protects patients.",
+      "flippedLogic": "Medical law protects patients."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Medical rules of right and wrong protects patients.",
+        "flippedLogic": "Medical law protects patients."
+      },
+      {
+        "correct": "She teaches business rules of right and wrong.",
+        "flippedLogic": "She teaches business manners."
+      },
+      {
+        "correct": "The committee discussed right and wrong for hours.",
+        "flippedLogic": "The committee discussed manners for hours."
+      }
+    ],
+    "decoys": [
+      "law",
+      "manners"
+    ],
+    "hebrew": "אתיקה"
   },
   {
     "word": "evident",
@@ -266,16 +401,43 @@
     "hebrew": "לבצע"
   },
   {
-    "lemma": "execution",
-    "level": 7,
-    "chillSentence": "The design was great, but the execution felt rushed.",
-    "sharpSentence": "Flawless execution of the automated script ensures zero data loss during nightly database backups.",
-    "l2Rephrase": "The act of performing or carrying out",
-    "synonymDistractors": [
-      "initial brainstorming",
-      "accidental failure"
+    "word": "execution",
+    "difficulty": 7,
+    "sentences": [
+      "The execution of the idea was perfect.",
+      "Good ideas need careful execution.",
+      "The execution of the project took months."
     ],
-    "l1Hebrew": "ביצוע"
+    "plainMeaning": "the act of carrying out a plan or task",
+    "everyday": "carrying out of a plan",
+    "everydays": [
+      "carrying out",
+      "carrying out",
+      "carrying out"
+    ],
+    "trueMeaningPair": {
+      "correct": "The carrying out of the idea was perfect.",
+      "flippedLogic": "The planning of the idea was perfect."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The carrying out of the idea was perfect.",
+        "flippedLogic": "The planning of the idea was perfect."
+      },
+      {
+        "correct": "Good ideas need careful carrying out.",
+        "flippedLogic": "Good ideas need careful failure."
+      },
+      {
+        "correct": "The carrying out of the project took months.",
+        "flippedLogic": "The failure of the project took months."
+      }
+    ],
+    "decoys": [
+      "planning",
+      "failure"
+    ],
+    "hebrew": "ביצוע"
   },
   {
     "word": "exit",
@@ -317,16 +479,43 @@
     "hebrew": "יציאה"
   },
   {
-    "lemma": "expertise",
-    "level": 7,
-    "chillSentence": "She has a lot of expertise in fixing old computers.",
-    "sharpSentence": "External consultants brought specialized cybersecurity expertise to strengthen the corporate network architecture.",
-    "l2Rephrase": "Specialized skill or deep knowledge",
-    "synonymDistractors": [
-      "general ignorance",
-      "basic curiosity"
+    "word": "expertise",
+    "difficulty": 7,
+    "sentences": [
+      "The job requires technical expertise.",
+      "She shared her expertise with the team.",
+      "His expertise in law is well known."
     ],
-    "l1Hebrew": "מומחיות"
+    "plainMeaning": "special skill or knowledge in a particular area",
+    "everyday": "special skill or knowledge",
+    "everydays": [
+      "special skill",
+      "special knowledge",
+      "special knowledge"
+    ],
+    "trueMeaningPair": {
+      "correct": "The job requires technical special skill.",
+      "flippedLogic": "The job requires technical ignorance."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The job requires technical special skill.",
+        "flippedLogic": "The job requires technical ignorance."
+      },
+      {
+        "correct": "She shared her special knowledge with the team.",
+        "flippedLogic": "She shared her luck with the team."
+      },
+      {
+        "correct": "His special knowledge in law is well known.",
+        "flippedLogic": "His luck in law is well known."
+      }
+    ],
+    "decoys": [
+      "ignorance",
+      "luck"
+    ],
+    "hebrew": "מומחיות"
   },
   {
     "word": "explicit",
@@ -487,16 +676,43 @@
     "hebrew": "בד"
   },
   {
-    "lemma": "facet",
-    "level": 7,
-    "chillSentence": "Every facet of the party was planned very carefully.",
-    "sharpSentence": "Researchers must analyze every facet of the data before publishing their final conclusions.",
-    "l2Rephrase": "one side or aspect of something",
-    "synonymDistractors": [
-      "small corner",
-      "heavy weight"
+    "word": "facet",
+    "difficulty": 7,
+    "sentences": [
+      "Each facet of the diamond shines.",
+      "Cost is only one facet of the problem.",
+      "Every facet of her life changed."
     ],
-    "l1Hebrew": "הֶבֵּט / פָּה"
+    "plainMeaning": "one part or side of something with many parts",
+    "everyday": "one side or part of something",
+    "everydays": [
+      "side",
+      "side",
+      "side"
+    ],
+    "trueMeaningPair": {
+      "correct": "Each side of the diamond shines.",
+      "flippedLogic": "Each whole of the diamond shines."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Each side of the diamond shines.",
+        "flippedLogic": "Each whole of the diamond shines."
+      },
+      {
+        "correct": "Cost is only one side of the problem.",
+        "flippedLogic": "Cost is only one whole of the problem."
+      },
+      {
+        "correct": "Every side of her life changed.",
+        "flippedLogic": "Every center of her life changed."
+      }
+    ],
+    "decoys": [
+      "whole",
+      "center"
+    ],
+    "hebrew": "היבט"
   },
   {
     "word": "facilitate",
@@ -550,16 +766,43 @@
     "l1Hebrew": "עֲצֶרֶת"
   },
   {
-    "lemma": "faculty",
-    "level": 7,
-    "chillSentence": "All university faculty members attended the important annual meeting today.",
-    "sharpSentence": "Human cognitive faculty allows for complex abstract reasoning and language acquisition.",
-    "l2Rephrase": "teaching staff or mental ability",
-    "synonymDistractors": [
-      "building entrance",
-      "financial debt"
+    "word": "faculty",
+    "difficulty": 7,
+    "sentences": [
+      "The faculty voted on the new rules.",
+      "She joined the university faculty last year.",
+      "The faculty met every Monday."
     ],
-    "l1Hebrew": "סְגֻלָּה / סגל הוראה"
+    "plainMeaning": "the group of teachers at a school or university",
+    "everyday": "teaching staff of a school",
+    "everydays": [
+      "teaching staff",
+      "teaching staff",
+      "teaching staff"
+    ],
+    "trueMeaningPair": {
+      "correct": "The teaching staff voted on the new rules.",
+      "flippedLogic": "The students voted on the new rules."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The teaching staff voted on the new rules.",
+        "flippedLogic": "The students voted on the new rules."
+      },
+      {
+        "correct": "She joined the university teaching staff last year.",
+        "flippedLogic": "She joined the university visitors last year."
+      },
+      {
+        "correct": "The teaching staff met every Monday.",
+        "flippedLogic": "The visitors met every Monday."
+      }
+    ],
+    "decoys": [
+      "students",
+      "visitors"
+    ],
+    "hebrew": "סגל"
   },
   {
     "word": "fatigue",
@@ -601,28 +844,82 @@
     "hebrew": "עייפות"
   },
   {
-    "lemma": "feedback",
-    "level": 7,
-    "chillSentence": "Students gave positive feedback about the new class activities.",
-    "sharpSentence": "Constructive feedback from peer reviewers is essential for improving academic manuscripts.",
-    "l2Rephrase": "opinions or comments on performance",
-    "synonymDistractors": [
-      "future plan",
-      "food supply"
+    "word": "feedback",
+    "difficulty": 7,
+    "sentences": [
+      "The teacher gave helpful feedback.",
+      "We asked customers for feedback.",
+      "Her feedback improved the draft."
     ],
-    "l1Hebrew": "מְשׁוֹב (פִּידְבָּק)"
+    "plainMeaning": "comments about how well someone has done something",
+    "everyday": "response about how well someone did",
+    "everydays": [
+      "comments",
+      "comments",
+      "comments"
+    ],
+    "trueMeaningPair": {
+      "correct": "The teacher gave helpful comments.",
+      "flippedLogic": "The teacher gave helpful silence."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The teacher gave helpful comments.",
+        "flippedLogic": "The teacher gave helpful silence."
+      },
+      {
+        "correct": "We asked customers for comments.",
+        "flippedLogic": "We asked customers for silence."
+      },
+      {
+        "correct": "Her comments improved the draft.",
+        "flippedLogic": "Her order improved the draft."
+      }
+    ],
+    "decoys": [
+      "silence",
+      "order"
+    ],
+    "hebrew": "משוב"
   },
   {
-    "lemma": "fertility",
-    "level": 7,
-    "chillSentence": "The rich soil ensures high fertility for growing vegetables.",
-    "sharpSentence": "Agricultural scientists study soil fertility to maximize crop yields globally.",
-    "l2Rephrase": "ability to produce crops or offspring",
-    "synonymDistractors": [
-      "fragile state",
-      "futile effort"
+    "word": "fertility",
+    "difficulty": 7,
+    "sentences": [
+      "Soil fertility affects the harvest.",
+      "The study looked at human fertility.",
+      "The river valley is famous for its fertility."
     ],
-    "l1Hebrew": "פּוֹרִיּוּת"
+    "plainMeaning": "the ability to have children or to produce crops",
+    "everyday": "ability to produce young or crops",
+    "everydays": [
+      "ability to grow crops",
+      "ability to have children",
+      "ability to grow crops"
+    ],
+    "trueMeaningPair": {
+      "correct": "Soil ability to grow crops affects the harvest.",
+      "flippedLogic": "Soil weakness affects the harvest."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Soil ability to grow crops affects the harvest.",
+        "flippedLogic": "Soil weakness affects the harvest."
+      },
+      {
+        "correct": "The study looked at human ability to have children.",
+        "flippedLogic": "The study looked at human hunger."
+      },
+      {
+        "correct": "The river valley is famous for its ability to grow crops.",
+        "flippedLogic": "The river valley is famous for its hunger."
+      }
+    ],
+    "decoys": [
+      "weakness",
+      "hunger"
+    ],
+    "hebrew": "פריון"
   },
   {
     "lemma": "fetal",
