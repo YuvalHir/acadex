@@ -4697,16 +4697,43 @@
     "l1Hebrew": "בכל פעם ש־"
   },
   {
-    "lemma": "depression",
-    "level": 4,
-    "chillSentence": "Long winters can sometimes cause feelings of depression.",
-    "sharpSentence": "The geological depression in the valley was formed by ancient glaciers.",
-    "l2Rephrase": "severe sadness or a sunken area",
-    "synonymDistractors": [
-      "sudden elevation",
-      "extreme joy"
+    "word": "depression",
+    "difficulty": 4,
+    "sentences": [
+      "She was treated for depression.",
+      "Her depression made daily tasks feel impossible.",
+      "His depression lasted for months."
     ],
-    "l1Hebrew": "דיכאון / שקע"
+    "plainMeaning": "a medical condition of deep sadness and loss of energy",
+    "everyday": "long period of deep sadness",
+    "everydays": [
+      "deep sadness",
+      "deep sadness",
+      "deep sadness"
+    ],
+    "trueMeaningPair": {
+      "correct": "She was treated for deep sadness.",
+      "flippedLogic": "She was treated for joy."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She was treated for deep sadness.",
+        "flippedLogic": "She was treated for joy."
+      },
+      {
+        "correct": "Her deep sadness made daily tasks feel impossible.",
+        "flippedLogic": "Her anger made daily tasks feel impossible."
+      },
+      {
+        "correct": "His deep sadness lasted for months.",
+        "flippedLogic": "His anger lasted for months."
+      }
+    ],
+    "decoys": [
+      "joy",
+      "anger"
+    ],
+    "hebrew": "דיכאון"
   },
   {
     "word": "guilty",
@@ -6514,16 +6541,43 @@
     "hebrew": "מעצב"
   },
   {
-    "lemma": "strain",
-    "level": 4,
-    "chillSentence": "Lifting that heavy box caused a sharp muscle strain in my back.",
-    "sharpSentence": "Repeated mechanical strain on the metal bridge components led to unexpected structural fatigue.",
-    "l2Rephrase": "pressure or injury from overworking",
-    "synonymDistractors": [
-      "complete relaxation",
-      "sudden cooling"
+    "word": "strain",
+    "difficulty": 4,
+    "sentences": [
+      "The long hours put a strain on her health.",
+      "The bridge cracked under the strain.",
+      "Money problems caused strain in their marriage."
     ],
-    "l1Hebrew": "מאמץ, מתח, מעמסה"
+    "plainMeaning": "a state of stress or pressure that is hard to bear",
+    "everyday": "pressure that causes stress or damage",
+    "everydays": [
+      "heavy pressure",
+      "heavy pressure",
+      "stress"
+    ],
+    "trueMeaningPair": {
+      "correct": "The long hours put a heavy pressure on her health.",
+      "flippedLogic": "The long hours put a relief on her health."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The long hours put a heavy pressure on her health.",
+        "flippedLogic": "The long hours put a relief on her health."
+      },
+      {
+        "correct": "The bridge cracked under the heavy pressure.",
+        "flippedLogic": "The bridge cracked under the relief."
+      },
+      {
+        "correct": "Money problems caused stress in their marriage.",
+        "flippedLogic": "Money problems caused comfort in their marriage."
+      }
+    ],
+    "decoys": [
+      "relief",
+      "comfort"
+    ],
+    "hebrew": "לחץ"
   },
   {
     "word": "innovation",
@@ -9242,16 +9296,43 @@
     "hebrew": "מלוכלך"
   },
   {
-    "lemma": "statistic",
-    "level": 4,
-    "chillSentence": "Every single statistic in that sports report surprised me.",
-    "sharpSentence": "Each recorded statistic provides crucial quantitative data for our demographic research paper.",
-    "l2Rephrase": "a single numerical fact or figure",
-    "synonymDistractors": [
-      "vague theory",
-      "random guess"
+    "word": "statistic",
+    "difficulty": 4,
+    "sentences": [
+      "That statistic surprised the experts.",
+      "The report gave one striking statistic.",
+      "Each statistic comes from a national survey."
     ],
-    "l1Hebrew": "נְתוּן סְטָטִיסְטִי"
+    "plainMeaning": "a number that shows a fact about a large group",
+    "everyday": "number that describes a fact",
+    "everydays": [
+      "number",
+      "number",
+      "number"
+    ],
+    "trueMeaningPair": {
+      "correct": "That number surprised the experts.",
+      "flippedLogic": "That opinion surprised the experts."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "That number surprised the experts.",
+        "flippedLogic": "That opinion surprised the experts."
+      },
+      {
+        "correct": "The report gave one striking number.",
+        "flippedLogic": "The report gave one striking story."
+      },
+      {
+        "correct": "Each number comes from a national survey.",
+        "flippedLogic": "Each opinion comes from a national survey."
+      }
+    ],
+    "decoys": [
+      "opinion",
+      "story"
+    ],
+    "hebrew": "נתון"
   },
   {
     "word": "regularly",
@@ -9371,16 +9452,43 @@
     "hebrew": "ברזל"
   },
   {
-    "lemma": "broadcast",
-    "level": 4,
-    "chillSentence": "They will broadcast the live concert across multiple online channels.",
-    "sharpSentence": "The router uses a local broadcast protocol to discover connected subnet devices.",
-    "l2Rephrase": "sending out radio or TV signals",
-    "synonymDistractors": [
-      "quiet whisper",
-      "hidden storage"
+    "word": "broadcast",
+    "difficulty": 4,
+    "sentences": [
+      "The live broadcast began at noon.",
+      "Millions watched the broadcast.",
+      "The broadcast was about the election."
     ],
-    "l1Hebrew": "שִׁדּוּר"
+    "plainMeaning": "a program that is sent out on television or radio",
+    "everyday": "program sent out on TV or radio",
+    "everydays": [
+      "TV or radio program",
+      "TV program",
+      "radio program"
+    ],
+    "trueMeaningPair": {
+      "correct": "The live TV or radio program began at noon.",
+      "flippedLogic": "The live letter began at noon."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The live TV or radio program began at noon.",
+        "flippedLogic": "The live letter began at noon."
+      },
+      {
+        "correct": "Millions watched the TV program.",
+        "flippedLogic": "Millions watched the recording."
+      },
+      {
+        "correct": "The radio program was about the election.",
+        "flippedLogic": "The letter was about the election."
+      }
+    ],
+    "decoys": [
+      "letter",
+      "recording"
+    ],
+    "hebrew": "שידור"
   },
   {
     "word": "membership",
@@ -10065,16 +10173,43 @@
     "hebrew": "מקביל"
   },
   {
-    "lemma": "gender",
-    "level": 4,
-    "chillSentence": "The survey asked participants to state their age and gender.",
-    "sharpSentence": "Sociologists analyze how gender roles influence professional opportunities in modern corporate environments.",
-    "l2Rephrase": "social or biological sex category",
-    "synonymDistractors": [
-      "family surname",
-      "geographic location"
+    "word": "gender",
+    "difficulty": 4,
+    "sentences": [
+      "The form asks for your gender.",
+      "There is no difference by gender in the results.",
+      "The study included gender and age."
     ],
-    "l1Hebrew": "מגדר"
+    "plainMeaning": "the state of being male, female or another identity",
+    "everyday": "state of being male or female",
+    "everydays": [
+      "identity as male or female",
+      "male or female identity",
+      "male or female identity"
+    ],
+    "trueMeaningPair": {
+      "correct": "The form asks for your identity as male or female.",
+      "flippedLogic": "The form asks for your age."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The form asks for your identity as male or female.",
+        "flippedLogic": "The form asks for your age."
+      },
+      {
+        "correct": "There is no difference by male or female identity in the results.",
+        "flippedLogic": "There is no difference by height in the results."
+      },
+      {
+        "correct": "The study included male or female identity and age.",
+        "flippedLogic": "The study included height and age."
+      }
+    ],
+    "decoys": [
+      "age",
+      "height"
+    ],
+    "hebrew": "מגדר"
   },
   {
     "word": "sponsor",
@@ -10345,16 +10480,43 @@
     "hebrew": "מדבר"
   },
   {
-    "lemma": "mate",
-    "level": 4,
-    "chillSentence": "My flatmate and I share the kitchen cleaning duties.",
-    "sharpSentence": "Biological studies often examine how animal species choose a suitable mate.",
-    "l2Rephrase": "friend, partner, or animal companion",
-    "synonymDistractors": [
-      "stranger",
-      "competitor"
+    "word": "mate",
+    "difficulty": 4,
+    "sentences": [
+      "Birds often keep the same mate for life.",
+      "He is my best mate.",
+      "She went out with her school mate."
     ],
-    "l1Hebrew": "בן זוג"
+    "plainMeaning": "a close friend or a partner",
+    "everyday": "partner or friend",
+    "everydays": [
+      "partner",
+      "friend",
+      "close friend"
+    ],
+    "trueMeaningPair": {
+      "correct": "Birds often keep the same partner for life.",
+      "flippedLogic": "Birds often keep the same enemy for life."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Birds often keep the same partner for life.",
+        "flippedLogic": "Birds often keep the same enemy for life."
+      },
+      {
+        "correct": "He is my best friend.",
+        "flippedLogic": "He is my best enemy."
+      },
+      {
+        "correct": "She went out with her school close friend.",
+        "flippedLogic": "She went out with her school stranger."
+      }
+    ],
+    "decoys": [
+      "enemy",
+      "stranger"
+    ],
+    "hebrew": "בן זוג"
   },
   {
     "word": "occasionally",
@@ -13426,17 +13588,43 @@
     "hebrew": "מיידי"
   },
   {
-    "lemma": "charm",
-    "level": 4,
-    "style": "neutral",
-    "chillSentence": "Her natural charm won over everyone at the family dinner.",
-    "sharpSentence": "Physicists discovered that quarks possess a fundamental quantum property known as charm.",
-    "l2Rephrase": "a pleasing quality that attracts people",
-    "synonymDistractors": [
-      "physical strength",
-      "mental confusion"
+    "word": "charm",
+    "difficulty": 4,
+    "sentences": [
+      "He won them over with his charm.",
+      "The old town has great charm.",
+      "Her charm made her popular."
     ],
-    "l1Hebrew": "קֶסֶם"
+    "plainMeaning": "a quality that makes people like you",
+    "everyday": "pleasing quality that attracts people",
+    "everydays": [
+      "pleasing manner",
+      "attractive quality",
+      "pleasing manner"
+    ],
+    "trueMeaningPair": {
+      "correct": "He won them over with his pleasing manner.",
+      "flippedLogic": "He won them over with his rudeness."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He won them over with his pleasing manner.",
+        "flippedLogic": "He won them over with his rudeness."
+      },
+      {
+        "correct": "The old town has great attractive quality.",
+        "flippedLogic": "The old town has great weakness."
+      },
+      {
+        "correct": "Her pleasing manner made her popular.",
+        "flippedLogic": "Her rudeness made her popular."
+      }
+    ],
+    "decoys": [
+      "rudeness",
+      "weakness"
+    ],
+    "hebrew": "קסם"
   },
   {
     "word": "react",
@@ -13530,17 +13718,43 @@
     "l1Hebrew": "מֵיזַם"
   },
   {
-    "lemma": "compound",
-    "level": 4,
-    "style": "neutral",
-    "chillSentence": "Bad weather will only compound the traffic delays this morning.",
-    "sharpSentence": "Water is a chemical compound consisting of hydrogen and oxygen atoms.",
-    "l2Rephrase": "a substance formed from multiple elements",
-    "synonymDistractors": [
-      "single atom",
-      "pure element"
+    "word": "compound",
+    "difficulty": 4,
+    "sentences": [
+      "Water is a compound of hydrogen and oxygen.",
+      "The chemist tested the compound.",
+      "This compound is used in medicine."
     ],
-    "l1Hebrew": "תְּרֹכֶת"
+    "plainMeaning": "a substance made of two or more elements joined together",
+    "everyday": "substance made of joined parts",
+    "everydays": [
+      "substance made of joined parts",
+      "joined substance",
+      "joined substance"
+    ],
+    "trueMeaningPair": {
+      "correct": "Water is a substance made of joined parts of hydrogen and oxygen.",
+      "flippedLogic": "Water is a tool of hydrogen and oxygen."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Water is a substance made of joined parts of hydrogen and oxygen.",
+        "flippedLogic": "Water is a tool of hydrogen and oxygen."
+      },
+      {
+        "correct": "The chemist tested the joined substance.",
+        "flippedLogic": "The chemist tested the tool."
+      },
+      {
+        "correct": "This joined substance is used in medicine.",
+        "flippedLogic": "This tool is used in medicine."
+      }
+    ],
+    "decoys": [
+      "element",
+      "tool"
+    ],
+    "hebrew": "תרכובת"
   },
   {
     "word": "rescue",
@@ -14322,16 +14536,43 @@
     "l1Hebrew": "להיפטר מ-"
   },
   {
-    "lemma": "divorce",
-    "level": 4,
-    "chillSentence": "Their decision to divorce surprised many of our close friends.",
-    "sharpSentence": "It is scientifically problematic to divorce theoretical models from empirical validation.",
-    "l2Rephrase": "the legal ending of a marriage",
-    "synonymDistractors": [
-      "a lifelong commitment",
-      "a wedding ceremony"
+    "word": "divorce",
+    "difficulty": 4,
+    "sentences": [
+      "They filed for divorce last year.",
+      "The divorce was difficult for the children.",
+      "She went through a painful divorce."
     ],
-    "l1Hebrew": "גירושין"
+    "plainMeaning": "the legal end of a marriage",
+    "everyday": "legal end of a marriage",
+    "everydays": [
+      "legal end of their marriage",
+      "legal end of the marriage",
+      "end of her marriage"
+    ],
+    "trueMeaningPair": {
+      "correct": "They filed for legal end of their marriage last year.",
+      "flippedLogic": "They filed for wedding last year."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They filed for legal end of their marriage last year.",
+        "flippedLogic": "They filed for wedding last year."
+      },
+      {
+        "correct": "The legal end of the marriage was difficult for the children.",
+        "flippedLogic": "The wedding was difficult for the children."
+      },
+      {
+        "correct": "She went through a painful end of her marriage.",
+        "flippedLogic": "She went through a painful engagement."
+      }
+    ],
+    "decoys": [
+      "wedding",
+      "engagement"
+    ],
+    "hebrew": "גירושין"
   },
   {
     "word": "ruin",
@@ -15006,16 +15247,43 @@
     "hebrew": "אלים"
   },
   {
-    "lemma": "slave",
-    "level": 4,
-    "chillSentence": "History books describe how a slave fought hard for freedom.",
-    "sharpSentence": "Historical analysis examines how ancient economies relied heavily upon slave labor.",
-    "l2Rephrase": "person forced to work without pay",
-    "synonymDistractors": [
-      "paid employee",
-      "independent monarch"
+    "word": "slave",
+    "difficulty": 4,
+    "sentences": [
+      "The slave was forced to work without pay.",
+      "He was born a slave.",
+      "The slave dreamed of freedom."
     ],
-    "l1Hebrew": "עבד"
+    "plainMeaning": "a person who is legally owned by another person and forced to work",
+    "everyday": "person owned by another",
+    "everydays": [
+      "person owned by another",
+      "person owned by another",
+      "person owned by another"
+    ],
+    "trueMeaningPair": {
+      "correct": "The person owned by another was forced to work without pay.",
+      "flippedLogic": "The master was forced to work without pay."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The person owned by another was forced to work without pay.",
+        "flippedLogic": "The master was forced to work without pay."
+      },
+      {
+        "correct": "He was born a person owned by another.",
+        "flippedLogic": "He was born a citizen."
+      },
+      {
+        "correct": "The person owned by another dreamed of freedom.",
+        "flippedLogic": "The master dreamed of freedom."
+      }
+    ],
+    "decoys": [
+      "master",
+      "citizen"
+    ],
+    "hebrew": "עבד"
   },
   {
     "word": "wealthy",
@@ -16750,16 +17018,43 @@
     "l1Hebrew": "נגד"
   },
   {
-    "lemma": "deficit",
-    "level": 4,
-    "chillSentence": "The local store had a budget deficit this year.",
-    "sharpSentence": "Chronic sleep deprivation causes significant cognitive deficit in attention and working memory.",
-    "l2Rephrase": "not having enough of something",
-    "synonymDistractors": [
-      "excess extra profit",
-      "balanced financial total"
+    "word": "deficit",
+    "difficulty": 4,
+    "sentences": [
+      "The country has a large budget deficit.",
+      "The deficit grew this year.",
+      "They tried to reduce the deficit."
     ],
-    "l1Hebrew": "גרעון"
+    "plainMeaning": "the amount by which money spent is greater than money received",
+    "everyday": "shortage of money",
+    "everydays": [
+      "shortage of money",
+      "money shortage",
+      "money shortage"
+    ],
+    "trueMeaningPair": {
+      "correct": "The country has a large budget shortage of money.",
+      "flippedLogic": "The country has a large budget surplus."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The country has a large budget shortage of money.",
+        "flippedLogic": "The country has a large budget surplus."
+      },
+      {
+        "correct": "The money shortage grew this year.",
+        "flippedLogic": "The profit grew this year."
+      },
+      {
+        "correct": "They tried to reduce the money shortage.",
+        "flippedLogic": "They tried to reduce the surplus."
+      }
+    ],
+    "decoys": [
+      "surplus",
+      "profit"
+    ],
+    "hebrew": "גירעון"
   },
   {
     "word": "modify",
@@ -17284,16 +17579,43 @@
     "hebrew": "גרון"
   },
   {
-    "lemma": "insight",
-    "level": 4,
-    "chillSentence": "Her advice gave me great insight into solving my problem.",
-    "sharpSentence": "Data analytics provide valuable insight into consumer behavior patterns across global markets.",
-    "l2Rephrase": "a deep understanding of something",
-    "synonymDistractors": [
-      "a public display",
-      "a sudden illusion"
+    "word": "insight",
+    "difficulty": 4,
+    "sentences": [
+      "The book gives valuable insight into history.",
+      "Her insight solved the problem.",
+      "The study offers new insight into the brain."
     ],
-    "l1Hebrew": "תובנה"
+    "plainMeaning": "a clear and deep understanding of something",
+    "everyday": "deep understanding",
+    "everydays": [
+      "deep understanding",
+      "deep understanding",
+      "deep understanding"
+    ],
+    "trueMeaningPair": {
+      "correct": "The book gives valuable deep understanding into history.",
+      "flippedLogic": "The book gives valuable confusion into history."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The book gives valuable deep understanding into history.",
+        "flippedLogic": "The book gives valuable confusion into history."
+      },
+      {
+        "correct": "Her deep understanding solved the problem.",
+        "flippedLogic": "Her guess solved the problem."
+      },
+      {
+        "correct": "The study offers new deep understanding into the brain.",
+        "flippedLogic": "The study offers new confusion into the brain."
+      }
+    ],
+    "decoys": [
+      "confusion",
+      "guess"
+    ],
+    "hebrew": "תובנה"
   },
   {
     "word": "tackle",

@@ -1,0 +1,410 @@
+[
+ {
+  "word": "depression",
+  "sentences": [
+   "She was treated for depression.",
+   "Her depression made daily tasks feel impossible.",
+   "His depression lasted for months."
+  ],
+  "plainMeaning": "a medical condition of deep sadness and loss of energy",
+  "everyday": "long period of deep sadness",
+  "everydays": [
+   "deep sadness",
+   "deep sadness",
+   "deep sadness"
+  ],
+  "hebrew": "דיכאון",
+  "decoys": [
+   "joy",
+   "anger"
+  ],
+  "pairs": [
+   [
+    "She was treated for deep sadness.",
+    "She was treated for joy."
+   ],
+   [
+    "Her deep sadness made daily tasks feel impossible.",
+    "Her anger made daily tasks feel impossible."
+   ],
+   [
+    "His deep sadness lasted for months.",
+    "His anger lasted for months."
+   ]
+  ]
+ },
+ {
+  "word": "strain",
+  "sentences": [
+   "The long hours put a strain on her health.",
+   "The bridge cracked under the strain.",
+   "Money problems caused strain in their marriage."
+  ],
+  "plainMeaning": "a state of stress or pressure that is hard to bear",
+  "everyday": "pressure that causes stress or damage",
+  "everydays": [
+   "heavy pressure",
+   "heavy pressure",
+   "stress"
+  ],
+  "hebrew": "לחץ",
+  "decoys": [
+   "relief",
+   "comfort"
+  ],
+  "pairs": [
+   [
+    "The long hours put a heavy pressure on her health.",
+    "The long hours put a relief on her health."
+   ],
+   [
+    "The bridge cracked under the heavy pressure.",
+    "The bridge cracked under the relief."
+   ],
+   [
+    "Money problems caused stress in their marriage.",
+    "Money problems caused comfort in their marriage."
+   ]
+  ]
+ },
+ {
+  "word": "statistic",
+  "sentences": [
+   "That statistic surprised the experts.",
+   "The report gave one striking statistic.",
+   "Each statistic comes from a national survey."
+  ],
+  "plainMeaning": "a number that shows a fact about a large group",
+  "everyday": "number that describes a fact",
+  "everydays": [
+   "number",
+   "number",
+   "number"
+  ],
+  "hebrew": "נתון",
+  "decoys": [
+   "opinion",
+   "story"
+  ],
+  "pairs": [
+   [
+    "That number surprised the experts.",
+    "That opinion surprised the experts."
+   ],
+   [
+    "The report gave one striking number.",
+    "The report gave one striking story."
+   ],
+   [
+    "Each number comes from a national survey.",
+    "Each opinion comes from a national survey."
+   ]
+  ]
+ },
+ {
+  "word": "broadcast",
+  "sentences": [
+   "The live broadcast began at noon.",
+   "Millions watched the broadcast.",
+   "The broadcast was about the election."
+  ],
+  "plainMeaning": "a program that is sent out on television or radio",
+  "everyday": "program sent out on TV or radio",
+  "everydays": [
+   "TV or radio program",
+   "TV program",
+   "radio program"
+  ],
+  "hebrew": "שידור",
+  "decoys": [
+   "letter",
+   "recording"
+  ],
+  "pairs": [
+   [
+    "The live TV or radio program began at noon.",
+    "The live letter began at noon."
+   ],
+   [
+    "Millions watched the TV program.",
+    "Millions watched the recording."
+   ],
+   [
+    "The radio program was about the election.",
+    "The letter was about the election."
+   ]
+  ]
+ },
+ {
+  "word": "gender",
+  "sentences": [
+   "The form asks for your gender.",
+   "There is no difference by gender in the results.",
+   "The study included gender and age."
+  ],
+  "plainMeaning": "the state of being male, female or another identity",
+  "everyday": "state of being male or female",
+  "everydays": [
+   "identity as male or female",
+   "male or female identity",
+   "male or female identity"
+  ],
+  "hebrew": "מגדר",
+  "decoys": [
+   "age",
+   "height"
+  ],
+  "pairs": [
+   [
+    "The form asks for your identity as male or female.",
+    "The form asks for your age."
+   ],
+   [
+    "There is no difference by male or female identity in the results.",
+    "There is no difference by height in the results."
+   ],
+   [
+    "The study included male or female identity and age.",
+    "The study included height and age."
+   ]
+  ]
+ },
+ {
+  "word": "mate",
+  "sentences": [
+   "Birds often keep the same mate for life.",
+   "He is my best mate.",
+   "She went out with her school mate."
+  ],
+  "plainMeaning": "a close friend or a partner",
+  "everyday": "partner or friend",
+  "everydays": [
+   "partner",
+   "friend",
+   "close friend"
+  ],
+  "hebrew": "בן זוג",
+  "decoys": [
+   "enemy",
+   "stranger"
+  ],
+  "pairs": [
+   [
+    "Birds often keep the same partner for life.",
+    "Birds often keep the same enemy for life."
+   ],
+   [
+    "He is my best friend.",
+    "He is my best enemy."
+   ],
+   [
+    "She went out with her school close friend.",
+    "She went out with her school stranger."
+   ]
+  ]
+ },
+ {
+  "word": "charm",
+  "sentences": [
+   "He won them over with his charm.",
+   "The old town has great charm.",
+   "Her charm made her popular."
+  ],
+  "plainMeaning": "a quality that makes people like you",
+  "everyday": "pleasing quality that attracts people",
+  "everydays": [
+   "pleasing manner",
+   "attractive quality",
+   "pleasing manner"
+  ],
+  "hebrew": "קסם",
+  "decoys": [
+   "rudeness",
+   "weakness"
+  ],
+  "pairs": [
+   [
+    "He won them over with his pleasing manner.",
+    "He won them over with his rudeness."
+   ],
+   [
+    "The old town has great attractive quality.",
+    "The old town has great weakness."
+   ],
+   [
+    "Her pleasing manner made her popular.",
+    "Her rudeness made her popular."
+   ]
+  ]
+ },
+ {
+  "word": "compound",
+  "sentences": [
+   "Water is a compound of hydrogen and oxygen.",
+   "The chemist tested the compound.",
+   "This compound is used in medicine."
+  ],
+  "plainMeaning": "a substance made of two or more elements joined together",
+  "everyday": "substance made of joined parts",
+  "everydays": [
+   "substance made of joined parts",
+   "joined substance",
+   "joined substance"
+  ],
+  "hebrew": "תרכובת",
+  "decoys": [
+   "element",
+   "tool"
+  ],
+  "pairs": [
+   [
+    "Water is a substance made of joined parts of hydrogen and oxygen.",
+    "Water is a tool of hydrogen and oxygen."
+   ],
+   [
+    "The chemist tested the joined substance.",
+    "The chemist tested the tool."
+   ],
+   [
+    "This joined substance is used in medicine.",
+    "This tool is used in medicine."
+   ]
+  ]
+ },
+ {
+  "word": "divorce",
+  "sentences": [
+   "They filed for divorce last year.",
+   "The divorce was difficult for the children.",
+   "She went through a painful divorce."
+  ],
+  "plainMeaning": "the legal end of a marriage",
+  "everyday": "legal end of a marriage",
+  "everydays": [
+   "legal end of their marriage",
+   "legal end of the marriage",
+   "end of her marriage"
+  ],
+  "hebrew": "גירושין",
+  "decoys": [
+   "wedding",
+   "engagement"
+  ],
+  "pairs": [
+   [
+    "They filed for legal end of their marriage last year.",
+    "They filed for wedding last year."
+   ],
+   [
+    "The legal end of the marriage was difficult for the children.",
+    "The wedding was difficult for the children."
+   ],
+   [
+    "She went through a painful end of her marriage.",
+    "She went through a painful engagement."
+   ]
+  ]
+ },
+ {
+  "word": "slave",
+  "sentences": [
+   "The slave was forced to work without pay.",
+   "He was born a slave.",
+   "The slave dreamed of freedom."
+  ],
+  "plainMeaning": "a person who is legally owned by another person and forced to work",
+  "everyday": "person owned by another",
+  "everydays": [
+   "person owned by another",
+   "person owned by another",
+   "person owned by another"
+  ],
+  "hebrew": "עבד",
+  "decoys": [
+   "master",
+   "citizen"
+  ],
+  "pairs": [
+   [
+    "The person owned by another was forced to work without pay.",
+    "The master was forced to work without pay."
+   ],
+   [
+    "He was born a person owned by another.",
+    "He was born a citizen."
+   ],
+   [
+    "The person owned by another dreamed of freedom.",
+    "The master dreamed of freedom."
+   ]
+  ]
+ },
+ {
+  "word": "deficit",
+  "sentences": [
+   "The country has a large budget deficit.",
+   "The deficit grew this year.",
+   "They tried to reduce the deficit."
+  ],
+  "plainMeaning": "the amount by which money spent is greater than money received",
+  "everyday": "shortage of money",
+  "everydays": [
+   "shortage of money",
+   "money shortage",
+   "money shortage"
+  ],
+  "hebrew": "גירעון",
+  "decoys": [
+   "surplus",
+   "profit"
+  ],
+  "pairs": [
+   [
+    "The country has a large budget shortage of money.",
+    "The country has a large budget surplus."
+   ],
+   [
+    "The money shortage grew this year.",
+    "The profit grew this year."
+   ],
+   [
+    "They tried to reduce the money shortage.",
+    "They tried to reduce the surplus."
+   ]
+  ]
+ },
+ {
+  "word": "insight",
+  "sentences": [
+   "The book gives valuable insight into history.",
+   "Her insight solved the problem.",
+   "The study offers new insight into the brain."
+  ],
+  "plainMeaning": "a clear and deep understanding of something",
+  "everyday": "deep understanding",
+  "everydays": [
+   "deep understanding",
+   "deep understanding",
+   "deep understanding"
+  ],
+  "hebrew": "תובנה",
+  "decoys": [
+   "confusion",
+   "guess"
+  ],
+  "pairs": [
+   [
+    "The book gives valuable deep understanding into history.",
+    "The book gives valuable confusion into history."
+   ],
+   [
+    "Her deep understanding solved the problem.",
+    "Her guess solved the problem."
+   ],
+   [
+    "The study offers new deep understanding into the brain.",
+    "The study offers new confusion into the brain."
+   ]
+  ]
+ }
+]
