@@ -1124,16 +1124,43 @@
     "hebrew": "בשר"
   },
   {
-    "lemma": "flexibility",
-    "level": 7,
-    "chillSentence": "Doing daily yoga stretches will greatly improve your overall bodily flexibility.",
-    "sharpSentence": "Material flexibility allows the polymer to withstand severe mechanical stress without permanent structural deformation.",
-    "l2Rephrase": "ability to bend easily",
-    "synonymDistractors": [
-      "rigid structural strength",
-      "heavy mass density"
+    "word": "flexibility",
+    "difficulty": 7,
+    "sentences": [
+      "The job offers great flexibility.",
+      "Yoga improves your flexibility.",
+      "The plan needs more flexibility."
     ],
-    "l1Hebrew": "גמישות"
+    "plainMeaning": "the ability to change easily or to bend without breaking",
+    "everyday": "ability to change or bend easily",
+    "everydays": [
+      "freedom to adjust",
+      "ability to bend",
+      "freedom to adjust"
+    ],
+    "trueMeaningPair": {
+      "correct": "The job offers great freedom to adjust.",
+      "flippedLogic": "The job offers great rigidity."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The job offers great freedom to adjust.",
+        "flippedLogic": "The job offers great rigidity."
+      },
+      {
+        "correct": "Yoga improves your ability to bend.",
+        "flippedLogic": "Yoga improves your rigidity."
+      },
+      {
+        "correct": "The plan needs more freedom to adjust.",
+        "flippedLogic": "The plan needs more rigidity."
+      }
+    ],
+    "decoys": [
+      "rigidity",
+      "weakness"
+    ],
+    "hebrew": "גמישות"
   },
   {
     "lemma": "flip",
@@ -1277,16 +1304,43 @@
     "hebrew": "באופן רשמי"
   },
   {
-    "lemma": "formulation",
-    "level": 7,
-    "chillSentence": "The new recipe requires a careful formulation of spices.",
-    "sharpSentence": "Researchers developed a novel vaccine formulation to improve thermal stability during transport.",
-    "l2Rephrase": "The exact way something is made.",
-    "synonymDistractors": [
-      "Random mixture",
-      "Broken pieces"
+    "word": "formulation",
+    "difficulty": 7,
+    "sentences": [
+      "The formulation of the law was careful.",
+      "The new formulation of the drug works faster.",
+      "Her formulation of the question was clear."
     ],
-    "l1Hebrew": "ניסוח / פורמולציה"
+    "plainMeaning": "the way an idea is expressed or a mixture is prepared",
+    "everyday": "way something is put into words or made",
+    "everydays": [
+      "wording",
+      "recipe",
+      "wording"
+    ],
+    "trueMeaningPair": {
+      "correct": "The wording of the law was careful.",
+      "flippedLogic": "The collapse of the law was careful."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The wording of the law was careful.",
+        "flippedLogic": "The collapse of the law was careful."
+      },
+      {
+        "correct": "The new recipe of the drug works faster.",
+        "flippedLogic": "The new repetition of the drug works faster."
+      },
+      {
+        "correct": "Her wording of the question was clear.",
+        "flippedLogic": "Her repetition of the question was clear."
+      }
+    ],
+    "decoys": [
+      "collapse",
+      "repetition"
+    ],
+    "hebrew": "ניסוח"
   },
   {
     "word": "forum",
@@ -1535,16 +1589,43 @@
     "hebrew": "חיכוך"
   },
   {
-    "lemma": "fringe",
-    "level": 7,
-    "chillSentence": "She wore a lovely jacket with a fringe.",
-    "sharpSentence": "Advanced quantum computing remains on the fringe of mainstream computer science.",
-    "l2Rephrase": "The outer edge or border.",
-    "synonymDistractors": [
-      "The exact center",
-      "A deep inside"
+    "word": "fringe",
+    "difficulty": 7,
+    "sentences": [
+      "They live on the fringe of the city.",
+      "The party is a small fringe group.",
+      "The fringe of the forest was quiet."
     ],
-    "l1Hebrew": "שוליים"
+    "plainMeaning": "the outer edge of an area or group",
+    "everyday": "outer edge",
+    "everydays": [
+      "outer edge",
+      "outer edge",
+      "outer edge"
+    ],
+    "trueMeaningPair": {
+      "correct": "They live on the outer edge of the city.",
+      "flippedLogic": "They live on the center of the city."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They live on the outer edge of the city.",
+        "flippedLogic": "They live on the center of the city."
+      },
+      {
+        "correct": "The party is a small outer edge group.",
+        "flippedLogic": "The party is a small core group."
+      },
+      {
+        "correct": "The outer edge of the forest was quiet.",
+        "flippedLogic": "The core of the forest was quiet."
+      }
+    ],
+    "decoys": [
+      "center",
+      "core"
+    ],
+    "hebrew": "שוליים"
   },
   {
     "word": "fundamentally",
@@ -1620,16 +1701,43 @@
     "hebrew": "פטרייה"
   },
   {
-    "lemma": "fusion",
-    "level": 7,
-    "chillSentence": "Their new restaurant is a fusion of Mexican and Italian food.",
-    "sharpSentence": "Nuclear fusion reactions power the sun and offer potential for clean energy on Earth.",
-    "l2Rephrase": "The process of joining things together",
-    "synonymDistractors": [
-      "nuclear split",
-      "chemical division"
+    "word": "fusion",
+    "difficulty": 7,
+    "sentences": [
+      "The fusion of two cultures created new music.",
+      "The restaurant serves fusion food.",
+      "Nuclear fusion powers the sun."
     ],
-    "l1Hebrew": "היתוך"
+    "plainMeaning": "the process of joining two or more things into one",
+    "everyday": "joining of things into one",
+    "everydays": [
+      "joining",
+      "mixed",
+      "joining of atoms"
+    ],
+    "trueMeaningPair": {
+      "correct": "The joining of two cultures created new music.",
+      "flippedLogic": "The division of two cultures created new music."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The joining of two cultures created new music.",
+        "flippedLogic": "The division of two cultures created new music."
+      },
+      {
+        "correct": "The restaurant serves mixed food.",
+        "flippedLogic": "The restaurant serves division food."
+      },
+      {
+        "correct": "Nuclear joining of atoms powers the sun.",
+        "flippedLogic": "Nuclear removal powers the sun."
+      }
+    ],
+    "decoys": [
+      "division",
+      "removal"
+    ],
+    "hebrew": "היתוך"
   },
   {
     "word": "gauge",
@@ -1671,16 +1779,43 @@
     "hebrew": "מד"
   },
   {
-    "lemma": "generalization",
-    "level": 7,
-    "chillSentence": "Making a broad generalization about all teenagers is usually unfair.",
-    "sharpSentence": "Scientific models require careful validation to prevent hasty generalization from limited empirical data.",
-    "l2Rephrase": "A broad statement based on few facts",
-    "synonymDistractors": [
-      "detailed analysis",
-      "exact measurement"
+    "word": "generalization",
+    "difficulty": 7,
+    "sentences": [
+      "He made a hasty generalization.",
+      "Avoid a careless generalization.",
+      "The generalization ignores the exceptions."
     ],
-    "l1Hebrew": "הכנלה"
+    "plainMeaning": "a broad statement based on only a few examples",
+    "everyday": "broad statement from few cases",
+    "everydays": [
+      "broad claim",
+      "broad claim",
+      "broad claim"
+    ],
+    "trueMeaningPair": {
+      "correct": "He made a hasty broad claim.",
+      "flippedLogic": "He made a hasty detail."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He made a hasty broad claim.",
+        "flippedLogic": "He made a hasty detail."
+      },
+      {
+        "correct": "Avoid a careless broad claim.",
+        "flippedLogic": "Avoid a careless detail."
+      },
+      {
+        "correct": "The broad claim ignores the exceptions.",
+        "flippedLogic": "The detail ignores the exceptions."
+      }
+    ],
+    "decoys": [
+      "detail",
+      "fact"
+    ],
+    "hebrew": "הכללה"
   },
   {
     "word": "generalize",
@@ -1843,28 +1978,82 @@
     "l1Hebrew": "טוב לב / איכות"
   },
   {
-    "lemma": "goods",
-    "level": 7,
-    "chillSentence": "The local store delivers heavy grocery goods right to your door.",
-    "sharpSentence": "International trade agreements regulate the movement of manufactured goods across global borders.",
-    "l2Rephrase": "physical items for sale",
-    "synonymDistractors": [
-      "bad services",
-      "moral actions"
+    "word": "goods",
+    "difficulty": 7,
+    "sentences": [
+      "The shop sells household goods.",
+      "Trucks deliver the goods to stores.",
+      "Tax on imported goods rose."
     ],
-    "l1Hebrew": "סחורה / מוצרים"
+    "plainMeaning": "items that are made or grown to be sold",
+    "everyday": "things for sale",
+    "everydays": [
+      "items for sale",
+      "items for sale",
+      "items for sale"
+    ],
+    "trueMeaningPair": {
+      "correct": "The shop sells household items for sale.",
+      "flippedLogic": "The shop sells household services."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The shop sells household items for sale.",
+        "flippedLogic": "The shop sells household services."
+      },
+      {
+        "correct": "Trucks deliver the items for sale to stores.",
+        "flippedLogic": "Trucks deliver the debts to stores."
+      },
+      {
+        "correct": "Tax on imported items for sale rose.",
+        "flippedLogic": "Tax on imported debts rose."
+      }
+    ],
+    "decoys": [
+      "services",
+      "debts"
+    ],
+    "hebrew": "סחורות"
   },
   {
-    "lemma": "gradient",
-    "level": 7,
-    "chillSentence": "Hiking up the steep grassy gradient left us completely breathless.",
-    "sharpSentence": "The temperature gradient across the boundary layer affects heat transfer efficiency.",
-    "l2Rephrase": "rate of physical change",
-    "synonymDistractors": [
-      "flat surface",
-      "sharp corner"
+    "word": "gradient",
+    "difficulty": 7,
+    "sentences": [
+      "The road has a steep gradient.",
+      "Cyclists dislike a steep gradient.",
+      "The gradient of the hill is gentle."
     ],
-    "l1Hebrew": "מדרג / שיפוע"
+    "plainMeaning": "the degree to which a surface slopes up or down",
+    "everyday": "rate of slope",
+    "everydays": [
+      "slope",
+      "slope",
+      "slope"
+    ],
+    "trueMeaningPair": {
+      "correct": "The road has a steep slope.",
+      "flippedLogic": "The road has a steep plateau."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The road has a steep slope.",
+        "flippedLogic": "The road has a steep plateau."
+      },
+      {
+        "correct": "Cyclists dislike a steep slope.",
+        "flippedLogic": "Cyclists dislike a steep valley."
+      },
+      {
+        "correct": "The slope of the hill is gentle.",
+        "flippedLogic": "The valley of the hill is gentle."
+      }
+    ],
+    "decoys": [
+      "plateau",
+      "valley"
+    ],
+    "hebrew": "שיפוע"
   },
   {
     "lemma": "gram",
@@ -2730,30 +2919,82 @@
     "hebrew": "זהה"
   },
   {
-    "lemma": "identification",
-    "level": 7,
-    "span": "identification",
-    "chillSentence": "Please show your identification before entering the secure building.",
-    "sharpSentence": "Accurate species identification relies heavily on genetic sequencing rather than morphology.",
-    "l2Rephrase": "proving who someone or something is",
-    "synonymDistractors": [
-      "fabrication",
-      "exaggeration"
+    "word": "identification",
+    "difficulty": 7,
+    "sentences": [
+      "The guard asked for identification.",
+      "Early identification of the problem saved time.",
+      "The police helped with the identification of the body."
     ],
-    "l1Hebrew": "זיהוי"
+    "plainMeaning": "the act of showing or proving who someone or what something is",
+    "everyday": "proving who someone is",
+    "everydays": [
+      "proof of who you are",
+      "recognizing",
+      "recognizing"
+    ],
+    "trueMeaningPair": {
+      "correct": "The guard asked for proof of who you are.",
+      "flippedLogic": "The guard asked for disguise."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The guard asked for proof of who you are.",
+        "flippedLogic": "The guard asked for disguise."
+      },
+      {
+        "correct": "Early recognizing of the problem saved time.",
+        "flippedLogic": "Early confusion of the problem saved time."
+      },
+      {
+        "correct": "The police helped with the recognizing of the body.",
+        "flippedLogic": "The police helped with the disguise of the body."
+      }
+    ],
+    "decoys": [
+      "disguise",
+      "confusion"
+    ],
+    "hebrew": "זיהוי"
   },
   {
-    "lemma": "ideology",
-    "level": 7,
-    "span": "ideology",
-    "chillSentence": "Their political ideology shapes how they view economic equality today.",
-    "sharpSentence": "The dominant political ideology restricted policy reform during the financial crisis.",
-    "l2Rephrase": "a system of political beliefs",
-    "synonymDistractors": [
-      "technology",
-      "geography"
+    "word": "ideology",
+    "difficulty": 7,
+    "sentences": [
+      "The party follows a strict ideology.",
+      "His ideology shaped his politics.",
+      "Each ideology offers a view of society."
     ],
-    "l1Hebrew": "אידאולוגיה"
+    "plainMeaning": "a set of ideas and beliefs held by a group or party",
+    "everyday": "set of beliefs about society",
+    "everydays": [
+      "set of beliefs",
+      "set of beliefs",
+      "set of beliefs"
+    ],
+    "trueMeaningPair": {
+      "correct": "The party follows a strict set of beliefs.",
+      "flippedLogic": "The party follows a strict habit."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The party follows a strict set of beliefs.",
+        "flippedLogic": "The party follows a strict habit."
+      },
+      {
+        "correct": "His set of beliefs shaped his politics.",
+        "flippedLogic": "His fact shaped his politics."
+      },
+      {
+        "correct": "Each set of beliefs offers a view of society.",
+        "flippedLogic": "Each fact offers a view of society."
+      }
+    ],
+    "decoys": [
+      "fact",
+      "habit"
+    ],
+    "hebrew": "אידיאולוגיה"
   },
   {
     "word": "illusion",
@@ -2868,17 +3109,43 @@
     "l1Hebrew": "באופן חשוב"
   },
   {
-    "lemma": "impulse",
-    "level": 7,
-    "span": "impulse",
-    "chillSentence": "She fought the sudden impulse to buy the expensive shoes.",
-    "sharpSentence": "A neurological impulse travels rapidly along the axon to the synapse.",
-    "l2Rephrase": "a sudden urge to act",
-    "synonymDistractors": [
-      "hesitation",
-      "planning"
+    "word": "impulse",
+    "difficulty": 7,
+    "sentences": [
+      "She bought the dress on impulse.",
+      "He resisted the impulse to shout.",
+      "Her first impulse was to run."
     ],
-    "l1Hebrew": "דחף"
+    "plainMeaning": "a sudden strong wish to do something",
+    "everyday": "sudden urge to act",
+    "everydays": [
+      "sudden urge",
+      "sudden urge",
+      "sudden urge"
+    ],
+    "trueMeaningPair": {
+      "correct": "She bought the dress on sudden urge.",
+      "flippedLogic": "She bought the dress on plan."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She bought the dress on sudden urge.",
+        "flippedLogic": "She bought the dress on plan."
+      },
+      {
+        "correct": "He resisted the sudden urge to shout.",
+        "flippedLogic": "He resisted the plan to shout."
+      },
+      {
+        "correct": "Her first sudden urge was to run.",
+        "flippedLogic": "Her first habit was to run."
+      }
+    ],
+    "decoys": [
+      "plan",
+      "habit"
+    ],
+    "hebrew": "דחף"
   },
   {
     "lemma": "incidence",
@@ -3043,28 +3310,82 @@
     "hebrew": "בנפרד"
   },
   {
-    "lemma": "indicator",
-    "level": 7,
-    "chillSentence": "A sudden drop in temperature is a reliable indicator of rain.",
-    "sharpSentence": "Chemical dyes serve as a pH indicator in various laboratory titration experiments.",
-    "l2Rephrase": "a sign showing a condition",
-    "synonymDistractors": [
-      "main controller",
-      "storage device"
+    "word": "indicator",
+    "difficulty": 7,
+    "sentences": [
+      "Prices are a key indicator of inflation.",
+      "Fever is a common indicator of infection.",
+      "The indicator showed that sales were falling."
     ],
-    "l1Hebrew": "מחוון"
+    "plainMeaning": "a sign or number that shows the state of something",
+    "everyday": "sign that shows something",
+    "everydays": [
+      "sign",
+      "sign",
+      "sign"
+    ],
+    "trueMeaningPair": {
+      "correct": "Prices are a key sign of inflation.",
+      "flippedLogic": "Prices are a key cause of inflation."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Prices are a key sign of inflation.",
+        "flippedLogic": "Prices are a key cause of inflation."
+      },
+      {
+        "correct": "Fever is a common sign of infection.",
+        "flippedLogic": "Fever is a common result of infection."
+      },
+      {
+        "correct": "The sign showed that sales were falling.",
+        "flippedLogic": "The result showed that sales were falling."
+      }
+    ],
+    "decoys": [
+      "cause",
+      "result"
+    ],
+    "hebrew": "מדד"
   },
   {
-    "lemma": "indifference",
-    "level": 7,
-    "chillSentence": "Her total indifference to the movie surprised the rest of us.",
-    "sharpSentence": "Public indifference toward energy conservation poses a significant challenge for climate policy.",
-    "l2Rephrase": "lack of interest or concern",
-    "synonymDistractors": [
-      "intense anger",
-      "careful attention"
+    "word": "indifference",
+    "difficulty": 7,
+    "sentences": [
+      "He met the news with indifference.",
+      "Their indifference hurt her feelings.",
+      "Public indifference slowed the reform."
     ],
-    "l1Hebrew": "אדישות"
+    "plainMeaning": "a lack of interest or concern",
+    "everyday": "lack of interest",
+    "everydays": [
+      "lack of interest",
+      "lack of interest",
+      "lack of interest"
+    ],
+    "trueMeaningPair": {
+      "correct": "He met the news with lack of interest.",
+      "flippedLogic": "He met the news with concern."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He met the news with lack of interest.",
+        "flippedLogic": "He met the news with concern."
+      },
+      {
+        "correct": "Their lack of interest hurt her feelings.",
+        "flippedLogic": "Their enthusiasm hurt her feelings."
+      },
+      {
+        "correct": "Public lack of interest slowed the reform.",
+        "flippedLogic": "Public enthusiasm slowed the reform."
+      }
+    ],
+    "decoys": [
+      "concern",
+      "enthusiasm"
+    ],
+    "hebrew": "אדישות"
   },
   {
     "lemma": "indigenous",

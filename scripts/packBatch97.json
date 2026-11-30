@@ -1,0 +1,410 @@
+[
+ {
+  "word": "flexibility",
+  "sentences": [
+   "The job offers great flexibility.",
+   "Yoga improves your flexibility.",
+   "The plan needs more flexibility."
+  ],
+  "plainMeaning": "the ability to change easily or to bend without breaking",
+  "everyday": "ability to change or bend easily",
+  "everydays": [
+   "freedom to adjust",
+   "ability to bend",
+   "freedom to adjust"
+  ],
+  "hebrew": "גמישות",
+  "decoys": [
+   "rigidity",
+   "weakness"
+  ],
+  "pairs": [
+   [
+    "The job offers great freedom to adjust.",
+    "The job offers great rigidity."
+   ],
+   [
+    "Yoga improves your ability to bend.",
+    "Yoga improves your rigidity."
+   ],
+   [
+    "The plan needs more freedom to adjust.",
+    "The plan needs more rigidity."
+   ]
+  ]
+ },
+ {
+  "word": "formulation",
+  "sentences": [
+   "The formulation of the law was careful.",
+   "The new formulation of the drug works faster.",
+   "Her formulation of the question was clear."
+  ],
+  "plainMeaning": "the way an idea is expressed or a mixture is prepared",
+  "everyday": "way something is put into words or made",
+  "everydays": [
+   "wording",
+   "recipe",
+   "wording"
+  ],
+  "hebrew": "ניסוח",
+  "decoys": [
+   "collapse",
+   "repetition"
+  ],
+  "pairs": [
+   [
+    "The wording of the law was careful.",
+    "The collapse of the law was careful."
+   ],
+   [
+    "The new recipe of the drug works faster.",
+    "The new repetition of the drug works faster."
+   ],
+   [
+    "Her wording of the question was clear.",
+    "Her repetition of the question was clear."
+   ]
+  ]
+ },
+ {
+  "word": "fringe",
+  "sentences": [
+   "They live on the fringe of the city.",
+   "The party is a small fringe group.",
+   "The fringe of the forest was quiet."
+  ],
+  "plainMeaning": "the outer edge of an area or group",
+  "everyday": "outer edge",
+  "everydays": [
+   "outer edge",
+   "outer edge",
+   "outer edge"
+  ],
+  "hebrew": "שוליים",
+  "decoys": [
+   "center",
+   "core"
+  ],
+  "pairs": [
+   [
+    "They live on the outer edge of the city.",
+    "They live on the center of the city."
+   ],
+   [
+    "The party is a small outer edge group.",
+    "The party is a small core group."
+   ],
+   [
+    "The outer edge of the forest was quiet.",
+    "The core of the forest was quiet."
+   ]
+  ]
+ },
+ {
+  "word": "fusion",
+  "sentences": [
+   "The fusion of two cultures created new music.",
+   "The restaurant serves fusion food.",
+   "Nuclear fusion powers the sun."
+  ],
+  "plainMeaning": "the process of joining two or more things into one",
+  "everyday": "joining of things into one",
+  "everydays": [
+   "joining",
+   "mixed",
+   "joining of atoms"
+  ],
+  "hebrew": "היתוך",
+  "decoys": [
+   "division",
+   "removal"
+  ],
+  "pairs": [
+   [
+    "The joining of two cultures created new music.",
+    "The division of two cultures created new music."
+   ],
+   [
+    "The restaurant serves mixed food.",
+    "The restaurant serves division food."
+   ],
+   [
+    "Nuclear joining of atoms powers the sun.",
+    "Nuclear removal powers the sun."
+   ]
+  ]
+ },
+ {
+  "word": "generalization",
+  "sentences": [
+   "He made a hasty generalization.",
+   "Avoid a careless generalization.",
+   "The generalization ignores the exceptions."
+  ],
+  "plainMeaning": "a broad statement based on only a few examples",
+  "everyday": "broad statement from few cases",
+  "everydays": [
+   "broad claim",
+   "broad claim",
+   "broad claim"
+  ],
+  "hebrew": "הכללה",
+  "decoys": [
+   "detail",
+   "fact"
+  ],
+  "pairs": [
+   [
+    "He made a hasty broad claim.",
+    "He made a hasty detail."
+   ],
+   [
+    "Avoid a careless broad claim.",
+    "Avoid a careless detail."
+   ],
+   [
+    "The broad claim ignores the exceptions.",
+    "The detail ignores the exceptions."
+   ]
+  ]
+ },
+ {
+  "word": "gradient",
+  "sentences": [
+   "The road has a steep gradient.",
+   "Cyclists dislike a steep gradient.",
+   "The gradient of the hill is gentle."
+  ],
+  "plainMeaning": "the degree to which a surface slopes up or down",
+  "everyday": "rate of slope",
+  "everydays": [
+   "slope",
+   "slope",
+   "slope"
+  ],
+  "hebrew": "שיפוע",
+  "decoys": [
+   "plateau",
+   "valley"
+  ],
+  "pairs": [
+   [
+    "The road has a steep slope.",
+    "The road has a steep plateau."
+   ],
+   [
+    "Cyclists dislike a steep slope.",
+    "Cyclists dislike a steep valley."
+   ],
+   [
+    "The slope of the hill is gentle.",
+    "The valley of the hill is gentle."
+   ]
+  ]
+ },
+ {
+  "word": "identification",
+  "sentences": [
+   "The guard asked for identification.",
+   "Early identification of the problem saved time.",
+   "The police helped with the identification of the body."
+  ],
+  "plainMeaning": "the act of showing or proving who someone or what something is",
+  "everyday": "proving who someone is",
+  "everydays": [
+   "proof of who you are",
+   "recognizing",
+   "recognizing"
+  ],
+  "hebrew": "זיהוי",
+  "decoys": [
+   "disguise",
+   "confusion"
+  ],
+  "pairs": [
+   [
+    "The guard asked for proof of who you are.",
+    "The guard asked for disguise."
+   ],
+   [
+    "Early recognizing of the problem saved time.",
+    "Early confusion of the problem saved time."
+   ],
+   [
+    "The police helped with the recognizing of the body.",
+    "The police helped with the disguise of the body."
+   ]
+  ]
+ },
+ {
+  "word": "ideology",
+  "sentences": [
+   "The party follows a strict ideology.",
+   "His ideology shaped his politics.",
+   "Each ideology offers a view of society."
+  ],
+  "plainMeaning": "a set of ideas and beliefs held by a group or party",
+  "everyday": "set of beliefs about society",
+  "everydays": [
+   "set of beliefs",
+   "set of beliefs",
+   "set of beliefs"
+  ],
+  "hebrew": "אידיאולוגיה",
+  "decoys": [
+   "fact",
+   "habit"
+  ],
+  "pairs": [
+   [
+    "The party follows a strict set of beliefs.",
+    "The party follows a strict habit."
+   ],
+   [
+    "His set of beliefs shaped his politics.",
+    "His fact shaped his politics."
+   ],
+   [
+    "Each set of beliefs offers a view of society.",
+    "Each fact offers a view of society."
+   ]
+  ]
+ },
+ {
+  "word": "impulse",
+  "sentences": [
+   "She bought the dress on impulse.",
+   "He resisted the impulse to shout.",
+   "Her first impulse was to run."
+  ],
+  "plainMeaning": "a sudden strong wish to do something",
+  "everyday": "sudden urge to act",
+  "everydays": [
+   "sudden urge",
+   "sudden urge",
+   "sudden urge"
+  ],
+  "hebrew": "דחף",
+  "decoys": [
+   "plan",
+   "habit"
+  ],
+  "pairs": [
+   [
+    "She bought the dress on sudden urge.",
+    "She bought the dress on plan."
+   ],
+   [
+    "He resisted the sudden urge to shout.",
+    "He resisted the plan to shout."
+   ],
+   [
+    "Her first sudden urge was to run.",
+    "Her first habit was to run."
+   ]
+  ]
+ },
+ {
+  "word": "indicator",
+  "sentences": [
+   "Prices are a key indicator of inflation.",
+   "Fever is a common indicator of infection.",
+   "The indicator showed that sales were falling."
+  ],
+  "plainMeaning": "a sign or number that shows the state of something",
+  "everyday": "sign that shows something",
+  "everydays": [
+   "sign",
+   "sign",
+   "sign"
+  ],
+  "hebrew": "מדד",
+  "decoys": [
+   "cause",
+   "result"
+  ],
+  "pairs": [
+   [
+    "Prices are a key sign of inflation.",
+    "Prices are a key cause of inflation."
+   ],
+   [
+    "Fever is a common sign of infection.",
+    "Fever is a common result of infection."
+   ],
+   [
+    "The sign showed that sales were falling.",
+    "The result showed that sales were falling."
+   ]
+  ]
+ },
+ {
+  "word": "indifference",
+  "sentences": [
+   "He met the news with indifference.",
+   "Their indifference hurt her feelings.",
+   "Public indifference slowed the reform."
+  ],
+  "plainMeaning": "a lack of interest or concern",
+  "everyday": "lack of interest",
+  "everydays": [
+   "lack of interest",
+   "lack of interest",
+   "lack of interest"
+  ],
+  "hebrew": "אדישות",
+  "decoys": [
+   "concern",
+   "enthusiasm"
+  ],
+  "pairs": [
+   [
+    "He met the news with lack of interest.",
+    "He met the news with concern."
+   ],
+   [
+    "Their lack of interest hurt her feelings.",
+    "Their enthusiasm hurt her feelings."
+   ],
+   [
+    "Public lack of interest slowed the reform.",
+    "Public enthusiasm slowed the reform."
+   ]
+  ]
+ },
+ {
+  "word": "goods",
+  "sentences": [
+   "The shop sells household goods.",
+   "Trucks deliver the goods to stores.",
+   "Tax on imported goods rose."
+  ],
+  "plainMeaning": "items that are made or grown to be sold",
+  "everyday": "things for sale",
+  "everydays": [
+   "items for sale",
+   "items for sale",
+   "items for sale"
+  ],
+  "hebrew": "סחורות",
+  "decoys": [
+   "services",
+   "debts"
+  ],
+  "pairs": [
+   [
+    "The shop sells household items for sale.",
+    "The shop sells household services."
+   ],
+   [
+    "Trucks deliver the items for sale to stores.",
+    "Trucks deliver the debts to stores."
+   ],
+   [
+    "Tax on imported items for sale rose.",
+    "Tax on imported debts rose."
+   ]
+  ]
+ }
+]
