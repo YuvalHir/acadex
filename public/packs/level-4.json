@@ -3242,6 +3242,11 @@
     ],
     "plainMeaning": "to completely remove something",
     "everyday": "get rid of",
+    "everydays": [
+      "get rid of",
+      "get rid of",
+      "remove"
+    ],
     "trueMeaningPair": {
       "correct": "The company plans to get rid of paper forms.",
       "flippedLogic": "The company plans to print more paper forms."
@@ -3256,7 +3261,7 @@
         "flippedLogic": "Poor sleep can cause most headaches."
       },
       {
-        "correct": "The loss will get rid of them from the cup.",
+        "correct": "The loss will remove them from the cup.",
         "flippedLogic": "The win will keep them in the cup."
       }
     ],
@@ -8826,6 +8831,11 @@
     ],
     "plainMeaning": "to ask an expert or a source for advice",
     "everyday": "ask",
+    "everydays": [
+      "ask",
+      "check",
+      "ask"
+    ],
     "trueMeaningPair": {
       "correct": "You should ask a doctor first.",
       "flippedLogic": "You should avoid a doctor first."
@@ -8836,7 +8846,7 @@
         "flippedLogic": "You should avoid a doctor first."
       },
       {
-        "correct": "Please ask the manual before use.",
+        "correct": "Please check the manual before use.",
         "flippedLogic": "Please skip the manual before use."
       },
       {

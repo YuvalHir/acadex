@@ -110,9 +110,14 @@
     "Poor sleep can cause most headaches."
    ],
    [
-    "The loss will get rid of them from the cup.",
+    "The loss will remove them from the cup.",
     "The win will keep them in the cup."
    ]
+  ],
+  "everydays": [
+   "get rid of",
+   "get rid of",
+   "remove"
   ]
  },
  {
@@ -193,13 +198,18 @@
     "You should avoid a doctor first."
    ],
    [
-    "Please ask the manual before use.",
+    "Please check the manual before use.",
     "Please skip the manual before use."
    ],
    [
     "The mayor will ask local residents.",
     "The mayor will ignore local residents."
    ]
+  ],
+  "everydays": [
+   "ask",
+   "check",
+   "ask"
   ]
  },
  {
