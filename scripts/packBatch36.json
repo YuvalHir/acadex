@@ -7,11 +7,11 @@
    "I bought a new skirt yesterday."
   ],
   "plainMeaning": "a piece of clothing that hangs from the waist",
-  "everyday": "piece of clothing that hangs from the waist",
+  "everyday": "garment",
   "everydays": [
-   "piece of clothing that hangs from the waist",
-   "piece of clothing that hangs from the waist",
-   "piece of clothing that hangs from the waist"
+   "garment",
+   "garment",
+   "garment"
   ],
   "hebrew": "חצאית",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "She wore a red piece of clothing that hangs from the waist to the party.",
+    "She wore a red garment to the party.",
     "She wore a red helmet to the party."
    ],
    [
-    "The piece of clothing that hangs from the waist was too long for her.",
+    "The garment was too long for her.",
     "The glove was too long for her."
    ],
    [
-    "I bought a new piece of clothing that hangs from the waist yesterday.",
+    "I bought a new garment yesterday.",
     "I bought a new helmet yesterday."
    ]
   ]
@@ -41,11 +41,11 @@
    "He built a shelf for his toys."
   ],
   "plainMeaning": "a flat board on a wall for holding things",
-  "everyday": "flat board on a wall for holding things",
+  "everyday": "ledge",
   "everydays": [
-   "flat board on a wall for holding things",
-   "flat board on a wall for holding things",
-   "flat board on a wall for holding things"
+   "ledge",
+   "ledge",
+   "ledge"
   ],
   "hebrew": "מדף",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "Put the book on the flat board on a wall for holding things.",
+    "Put the book on the ledge.",
     "Put the book in the drawer."
    ],
    [
-    "The top flat board on a wall for holding things is too high for me.",
+    "The top ledge is too high for me.",
     "The top drawer is too high for me."
    ],
    [
-    "He built a flat board on a wall for holding things for his toys.",
+    "He built a ledge for his toys.",
     "He built a drawer for his toys."
    ]
   ]
@@ -75,11 +75,11 @@
    "She bought some cheese at the market."
   ],
   "plainMeaning": "a food made from milk, often yellow or white",
-  "everyday": "food made from milk",
+  "everyday": "cheddar",
   "everydays": [
-   "food made from milk",
-   "food made from milk",
-   "food made from milk"
+   "cheddar",
+   "cheddar",
+   "cheddar"
   ],
   "hebrew": "גבינה",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "I like food made from milk on my pizza.",
+    "I like cheddar on my pizza.",
     "I like bread on my pizza."
    ],
    [
-    "The mouse ate the food made from milk.",
+    "The mouse ate the cheddar.",
     "The mouse ate the bread."
    ],
    [
-    "She bought some food made from milk at the market.",
+    "She bought some cheddar at the market.",
     "She bought some soup at the market."
    ]
   ]
@@ -109,11 +109,11 @@
    "The knife is on the table."
   ],
   "plainMeaning": "a sharp tool used for cutting",
-  "everyday": "sharp tool for cutting food",
+  "everyday": "blade",
   "everydays": [
-   "sharp tool for cutting food",
-   "sharp tool for cutting food",
-   "sharp tool for cutting food"
+   "blade",
+   "blade",
+   "blade"
   ],
   "hebrew": "סכין",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "Be careful with that sharp tool for cutting food.",
+    "Be careful with that blade.",
     "Be careful with that spoon."
    ],
    [
-    "He cut the bread with a sharp tool for cutting food.",
+    "He cut the bread with a blade.",
     "He cut the bread with a spoon."
    ],
    [
-    "The sharp tool for cutting food is on the table.",
+    "The blade is on the table.",
     "The fork is on the table."
    ]
   ]
@@ -143,11 +143,11 @@
    "The castle has very thick walls."
   ],
   "plainMeaning": "a large old building with thick walls where a king or queen lived",
-  "everyday": "big old stone building where a king lived",
+  "everyday": "fortress",
   "everydays": [
-   "big old stone building with thick walls",
-   "big old stone building where a king lived",
-   "big old stone building where a king lived"
+   "fortress",
+   "fortress",
+   "fortress"
   ],
   "hebrew": "טירה",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "Princess Anna lived in a big old stone building with thick walls.",
+    "Princess Anna lived in a fortress.",
     "Princess Anna lived in a cottage."
    ],
    [
-    "We saw the big old stone building where a king lived from the road.",
+    "We saw the fortress from the road.",
     "We saw the cottage from the road."
    ],
    [
-    "The big old stone building where a king lived has very thick walls.",
+    "The fortress has very thick walls.",
     "The bridge has very thick walls."
    ]
   ]
@@ -177,11 +177,11 @@
    "The ocean was calm this morning."
   ],
   "plainMeaning": "a very large area of salt water between continents",
-  "everyday": "very large area of salt water",
+  "everyday": "sea",
   "everydays": [
-   "very large area of salt water",
-   "very large area of salt water",
-   "very large area of salt water"
+   "sea",
+   "sea",
+   "sea"
   ],
   "hebrew": "אוקיינוס",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "The ship crossed the very large area of salt water.",
+    "The ship crossed the sea.",
     "The ship crossed the desert."
    ],
    [
-    "Whales live in the very large area of salt water.",
+    "Whales live in the sea.",
     "Whales live in the lake."
    ],
    [
-    "The very large area of salt water was calm this morning.",
+    "The sea was calm this morning.",
     "The desert was calm this morning."
    ]
   ]
@@ -211,11 +211,11 @@
    "Can you help me put up the tent?"
   ],
   "plainMeaning": "a shelter made of cloth that you use when camping",
-  "everyday": "shelter made of cloth that you sleep in outside",
+  "everyday": "canvas shelter",
   "everydays": [
-   "shelter made of cloth that you sleep in outside",
-   "shelter made of cloth that you sleep in outside",
-   "shelter made of cloth that you sleep in outside"
+   "canvas shelter",
+   "canvas shelter",
+   "canvas shelter"
   ],
   "hebrew": "אוהל",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "We slept in a shelter made of cloth that you sleep in outside by the river.",
+    "We slept in a canvas shelter by the river.",
     "We slept in a house by the river."
    ],
    [
-    "The shelter made of cloth that you sleep in outside fell down in the wind.",
+    "The canvas shelter fell down in the wind.",
     "The house fell down in the wind."
    ],
    [
-    "Can you help me put up the shelter made of cloth that you sleep in outside?",
+    "Can you help me put up the canvas shelter?",
     "Can you help me put up the boat?"
    ]
   ]
@@ -245,11 +245,11 @@
    "Do you want more rice?"
   ],
   "plainMeaning": "small white grains that people cook and eat",
-  "everyday": "small white grains that people cook and eat",
+  "everyday": "basmati",
   "everydays": [
-   "small white grains that people cook and eat",
-   "small white grains that people cook and eat",
-   "small white grains that people cook and eat"
+   "basmati",
+   "basmati",
+   "basmati"
   ],
   "hebrew": "אורז",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "We had chicken and small white grains that people cook and eat for dinner.",
+    "We had chicken and basmati for dinner.",
     "We had chicken and pasta for dinner."
    ],
    [
-    "She cooked a pot of small white grains that people cook and eat.",
+    "She cooked a pot of basmati.",
     "She cooked a pot of pasta."
    ],
    [
-    "Do you want more small white grains that people cook and eat?",
+    "Do you want more basmati?",
     "Do you want more pasta?"
    ]
   ]
@@ -279,11 +279,11 @@
    "The cow has a bell around its neck."
   ],
   "plainMeaning": "a metal object that makes a ringing sound",
-  "everyday": "metal object that rings",
+  "everyday": "chime",
   "everydays": [
-   "metal object that rings",
-   "metal object that rings",
-   "metal object that rings"
+   "chime",
+   "chime",
+   "chime"
   ],
   "hebrew": "פעמון",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "The metal object that rings rang at noon.",
+    "The chime rang at noon.",
     "The drum rang at noon."
    ],
    [
-    "Ring the metal object that rings when you arrive.",
+    "Ring the chime when you arrive.",
     "Beat the drum when you arrive."
    ],
    [
-    "The cow has a metal object that rings around its neck.",
+    "The cow has a chime around its neck.",
     "The cow has a whistle around its neck."
    ]
   ]
@@ -313,11 +313,11 @@
    "Write the address on the envelope."
   ],
   "plainMeaning": "a flat paper cover that you put a letter in",
-  "everyday": "paper cover for a letter",
+  "everyday": "mailer",
   "everydays": [
-   "paper cover for a letter",
-   "paper cover for a letter",
-   "paper cover for a letter"
+   "mailer",
+   "mailer",
+   "mailer"
   ],
   "hebrew": "מעטפה",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "She put the letter in the paper cover for a letter.",
+    "She put the letter in the mailer.",
     "She put the letter in the parcel."
    ],
    [
-    "The paper cover for a letter was empty.",
+    "The mailer was empty.",
     "The parcel was empty."
    ],
    [
-    "Write the address on the paper cover for a letter.",
+    "Write the address on the mailer.",
     "Write the address on the parcel."
    ]
   ]
@@ -347,11 +347,11 @@
    "They bought a new carpet for the living room."
   ],
   "plainMeaning": "a thick soft cover for a floor",
-  "everyday": "thick cover for a floor",
+  "everyday": "rug",
   "everydays": [
-   "thick cover for a floor",
-   "thick cover for a floor",
-   "thick cover for a floor"
+   "rug",
+   "rug",
+   "rug"
   ],
   "hebrew": "שטיח",
   "decoys": [
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "The baby crawled on the thick cover for a floor.",
+    "The baby crawled on the rug.",
     "The baby crawled on the curtain."
    ],
    [
-    "We need to clean the thick cover for a floor.",
+    "We need to clean the rug.",
     "We need to clean the curtain."
    ],
    [
-    "They bought a new thick cover for a floor for the living room.",
+    "They bought a new rug for the living room.",
     "They bought a new curtain for the living room."
    ]
   ]
@@ -381,11 +381,11 @@
    "The old coin was made of silver."
   ],
   "plainMeaning": "a small round piece of metal used as money",
-  "everyday": "small round piece of metal money",
+  "everyday": "penny",
   "everydays": [
-   "small round piece of metal money",
-   "small round piece of metal money",
-   "small round piece of metal money"
+   "penny",
+   "penny",
+   "penny"
   ],
   "hebrew": "מטבע",
   "decoys": [
@@ -394,15 +394,15 @@
   ],
   "pairs": [
    [
-    "He found a small round piece of metal money on the street.",
+    "He found a penny on the street.",
     "He found a button on the street."
    ],
    [
-    "She dropped a small round piece of metal money into the box.",
+    "She dropped a penny into the box.",
     "She dropped a button into the box."
    ],
    [
-    "The old small round piece of metal money was made of silver.",
+    "The old penny was made of silver.",
     "The old button was made of silver."
    ]
   ]
@@ -415,9 +415,9 @@
    "I think the painting is ugly."
   ],
   "plainMeaning": "not nice to look at",
-  "everyday": "not nice to look at",
+  "everyday": "unattractive",
   "everydays": [
-   "not nice to look at",
+   "unattractive",
    "unattractive",
    "unattractive"
   ],
@@ -428,7 +428,7 @@
   ],
   "pairs": [
    [
-    "The old building was not nice to look at.",
+    "The old building was unattractive.",
     "The old building was beautiful."
    ],
    [
@@ -449,11 +449,11 @@
    "Don't be so lazy."
   ],
   "plainMeaning": "not wanting to work or be active",
-  "everyday": "not wanting to work",
+  "everyday": "idle",
   "everydays": [
-   "unwilling to work",
-   "unwilling to work",
-   "unwilling to work"
+   "idle",
+   "idle",
+   "idle"
   ],
   "hebrew": "עצלן",
   "decoys": [
@@ -462,15 +462,15 @@
   ],
   "pairs": [
    [
-    "He is very unwilling to work.",
+    "He is very idle.",
     "He is very busy."
    ],
    [
-    "My brother is unwilling to work on weekends.",
+    "My brother is idle on weekends.",
     "My brother is busy on weekends."
    ],
    [
-    "Don't be so unwilling to work.",
+    "Don't be so idle.",
     "Don't be so busy."
    ]
   ]
@@ -517,11 +517,11 @@
    "His skin turned pale."
   ],
   "plainMeaning": "light in color, with little color in it",
-  "everyday": "light in color, with little color",
+  "everyday": "washed-out",
   "everydays": [
-   "light in color",
-   "light in color",
-   "light in color"
+   "washed-out",
+   "washed-out",
+   "washed-out"
   ],
   "hebrew": "חיוור",
   "decoys": [
@@ -530,15 +530,15 @@
   ],
   "pairs": [
    [
-    "Her face was light in color.",
+    "Her face was washed-out.",
     "Her face was dark."
    ],
    [
-    "The sky looks light in color today.",
+    "The sky looks washed-out today.",
     "The sky looks dark today."
    ],
    [
-    "His skin turned light in color.",
+    "His skin turned washed-out.",
     "His skin turned dark."
    ]
   ]
@@ -551,11 +551,11 @@
    "He would wander along the beach for hours."
   ],
   "plainMeaning": "to walk around slowly with no clear goal",
-  "everyday": "walk around without a goal",
+  "everyday": "roam",
   "everydays": [
-   "walk around without a goal",
-   "walk around without a goal",
-   "walk around without a goal"
+   "roam",
+   "roam",
+   "roam"
   ],
   "hebrew": "לשוטט",
   "decoys": [
@@ -564,15 +564,15 @@
   ],
   "pairs": [
    [
-    "We like to walk around without a goal through the old city.",
+    "We like to roam through the old city.",
     "We like to march through the old city."
    ],
    [
-    "Do not walk around without a goal in the forest.",
+    "Do not roam in the forest.",
     "Do not rush in the forest."
    ],
    [
-    "He would walk around without a goal along the beach for hours.",
+    "He would roam along the beach for hours.",
     "He would march along the beach for hours."
    ]
   ]
@@ -619,11 +619,11 @@
    "I tried not to cough."
   ],
   "plainMeaning": "to push air out of your throat with a sudden noise",
-  "everyday": "push air out of your throat with a loud noise",
+  "everyday": "hack",
   "everydays": [
-   "push air out of his throat with a noise",
-   "push air out of your throat with a noise",
-   "push air out of my throat with a noise"
+   "hack",
+   "hack",
+   "hack"
   ],
   "hebrew": "להשתעל",
   "decoys": [
@@ -632,15 +632,15 @@
   ],
   "pairs": [
    [
-    "He began to push air out of his throat with a noise at night.",
+    "He began to hack at night.",
     "He began to yawn at night."
    ],
    [
-    "Please cover your mouth when you push air out of your throat with a noise.",
+    "Please cover your mouth when you hack.",
     "Please cover your mouth when you yawn."
    ],
    [
-    "I tried not to push air out of my throat with a noise.",
+    "I tried not to hack.",
     "I tried not to yawn."
    ]
   ]

@@ -4451,27 +4451,27 @@
       "The ship will sail at noon."
     ],
     "plainMeaning": "to travel on water in a boat",
-    "everyday": "travel by boat",
+    "everyday": "travel",
     "everydays": [
-      "travel by boat",
-      "travel by boat",
-      "leave by water"
+      "travel",
+      "go boating",
+      "set off"
     ],
     "trueMeaningPair": {
-      "correct": "They will travel by boat across the sea.",
+      "correct": "They will travel across the sea.",
       "flippedLogic": "They will drive across the sea."
     },
     "trueMeaningPairs": [
       {
-        "correct": "They will travel by boat across the sea.",
+        "correct": "They will travel across the sea.",
         "flippedLogic": "They will drive across the sea."
       },
       {
-        "correct": "We like to travel by boat on weekends.",
+        "correct": "We like to go boating on weekends.",
         "flippedLogic": "We like to fly on weekends."
       },
       {
-        "correct": "The ship will leave by water at noon.",
+        "correct": "The ship will set off at noon.",
         "flippedLogic": "The ship will land at noon."
       }
     ],
@@ -15023,10 +15023,10 @@
       "We had frequent problems with the old bus."
     ],
     "plainMeaning": "happening again and again, often",
-    "everyday": "happening often",
+    "everyday": "repeated",
     "everydays": [
       "repeated",
-      "happening often",
+      "common",
       "repeated"
     ],
     "trueMeaningPair": {
@@ -15039,7 +15039,7 @@
         "flippedLogic": "He makes rare visits to his grandmother."
       },
       {
-        "correct": "Rain is happening often in winter.",
+        "correct": "Rain is common in winter.",
         "flippedLogic": "Rain is rare in winter."
       },
       {
@@ -15410,19 +15410,19 @@
       "The castle looked impressive."
     ],
     "plainMeaning": "causing admiration because it is very good",
-    "everyday": "very good",
+    "everyday": "excellent",
     "everydays": [
-      "very good",
       "excellent",
-      "very grand"
+      "excellent",
+      "grand"
     ],
     "trueMeaningPair": {
-      "correct": "Her speech was very good.",
+      "correct": "Her speech was excellent.",
       "flippedLogic": "Her speech was boring."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Her speech was very good.",
+        "correct": "Her speech was excellent.",
         "flippedLogic": "Her speech was boring."
       },
       {
@@ -15430,7 +15430,7 @@
         "flippedLogic": "That is a poor result."
       },
       {
-        "correct": "The castle looked very grand.",
+        "correct": "The castle looked grand.",
         "flippedLogic": "The castle looked dull."
       }
     ],
@@ -15527,27 +15527,27 @@
       "He became violent when he was angry."
     ],
     "plainMeaning": "using physical force to hurt people or things",
-    "everyday": "using hurting force",
+    "everyday": "brutal",
     "everydays": [
-      "full of fighting",
-      "very strong and destructive",
-      "ready to hurt people"
+      "brutal",
+      "fierce",
+      "aggressive"
     ],
     "trueMeaningPair": {
-      "correct": "The movie was too full of fighting for children.",
+      "correct": "The movie was too brutal for children.",
       "flippedLogic": "The movie was too gentle for children."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The movie was too full of fighting for children.",
+        "correct": "The movie was too brutal for children.",
         "flippedLogic": "The movie was too gentle for children."
       },
       {
-        "correct": "A very strong and destructive storm hit the coast.",
+        "correct": "A fierce storm hit the coast.",
         "flippedLogic": "A gentle storm hit the coast."
       },
       {
-        "correct": "He became ready to hurt people when he was angry.",
+        "correct": "He became aggressive when he was angry.",
         "flippedLogic": "He became peaceful when he was angry."
       }
     ],
@@ -16053,19 +16053,19 @@
       "The feeling is mutual."
     ],
     "plainMeaning": "felt or done by two people toward each other",
-    "everyday": "shared by both",
+    "everyday": "shared",
     "everydays": [
-      "shared by both",
       "shared",
-      "shared by both of us"
+      "shared",
+      "shared"
     ],
     "trueMeaningPair": {
-      "correct": "Their love is shared by both.",
+      "correct": "Their love is shared.",
       "flippedLogic": "Their love is one-sided."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Their love is shared by both.",
+        "correct": "Their love is shared.",
         "flippedLogic": "Their love is one-sided."
       },
       {
@@ -16073,7 +16073,7 @@
         "flippedLogic": "We have a private friend."
       },
       {
-        "correct": "The feeling is shared by both of us.",
+        "correct": "The feeling is shared.",
         "flippedLogic": "The feeling is hidden."
       }
     ],
@@ -16440,27 +16440,27 @@
       "I bought a new skirt yesterday."
     ],
     "plainMeaning": "a piece of clothing that hangs from the waist",
-    "everyday": "piece of clothing that hangs from the waist",
+    "everyday": "garment",
     "everydays": [
-      "piece of clothing that hangs from the waist",
-      "piece of clothing that hangs from the waist",
-      "piece of clothing that hangs from the waist"
+      "garment",
+      "garment",
+      "garment"
     ],
     "trueMeaningPair": {
-      "correct": "She wore a red piece of clothing that hangs from the waist to the party.",
+      "correct": "She wore a red garment to the party.",
       "flippedLogic": "She wore a red helmet to the party."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She wore a red piece of clothing that hangs from the waist to the party.",
+        "correct": "She wore a red garment to the party.",
         "flippedLogic": "She wore a red helmet to the party."
       },
       {
-        "correct": "The piece of clothing that hangs from the waist was too long for her.",
+        "correct": "The garment was too long for her.",
         "flippedLogic": "The glove was too long for her."
       },
       {
-        "correct": "I bought a new piece of clothing that hangs from the waist yesterday.",
+        "correct": "I bought a new garment yesterday.",
         "flippedLogic": "I bought a new helmet yesterday."
       }
     ],
@@ -17457,27 +17457,27 @@
       "You can modify the recipe."
     ],
     "plainMeaning": "to change something a little",
-    "everyday": "change a little",
+    "everyday": "adjust",
     "everydays": [
-      "make small changes to",
-      "make small changes to",
-      "make small changes to"
+      "adjust",
+      "adjust",
+      "adjust"
     ],
     "trueMeaningPair": {
-      "correct": "We had to make small changes to the plan.",
+      "correct": "We had to adjust the plan.",
       "flippedLogic": "We had to destroy the plan."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We had to make small changes to the plan.",
+        "correct": "We had to adjust the plan.",
         "flippedLogic": "We had to destroy the plan."
       },
       {
-        "correct": "He wants to make small changes to his car.",
+        "correct": "He wants to adjust his car.",
         "flippedLogic": "He wants to keep his car."
       },
       {
-        "correct": "You can make small changes to the recipe.",
+        "correct": "You can adjust the recipe.",
         "flippedLogic": "You can ignore the recipe."
       }
     ],
@@ -17727,27 +17727,27 @@
       "Who will assign the roles?"
     ],
     "plainMeaning": "to give someone a job or task",
-    "everyday": "give as a task",
+    "everyday": "set",
     "everydays": [
-      "give out",
-      "send",
-      "hand out"
+      "set",
+      "post",
+      "give"
     ],
     "trueMeaningPair": {
-      "correct": "The teacher will give out homework.",
+      "correct": "The teacher will set homework.",
       "flippedLogic": "The teacher will cancel homework."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The teacher will give out homework.",
+        "correct": "The teacher will set homework.",
         "flippedLogic": "The teacher will cancel homework."
       },
       {
-        "correct": "They send a guard to each door.",
+        "correct": "They post a guard to each door.",
         "flippedLogic": "They remove a guard from each door."
       },
       {
-        "correct": "Who will hand out the roles?",
+        "correct": "Who will give the roles?",
         "flippedLogic": "Who will refuse the roles?"
       }
     ],
@@ -17883,27 +17883,27 @@
       "She found a remote cabin in the mountains."
     ],
     "plainMeaning": "far away from other places or people",
-    "everyday": "far away",
+    "everyday": "far-off",
     "everydays": [
-      "far-away",
-      "far from everything",
-      "faraway"
+      "far-off",
+      "far-off",
+      "far-off"
     ],
     "trueMeaningPair": {
-      "correct": "They live in a far-away village.",
+      "correct": "They live in a far-off village.",
       "flippedLogic": "They live in a crowded village."
     },
     "trueMeaningPairs": [
       {
-        "correct": "They live in a far-away village.",
+        "correct": "They live in a far-off village.",
         "flippedLogic": "They live in a crowded village."
       },
       {
-        "correct": "The island is very far from everything.",
+        "correct": "The island is very far-off.",
         "flippedLogic": "The island is very close."
       },
       {
-        "correct": "She found a faraway cabin in the mountains.",
+        "correct": "She found a far-off cabin in the mountains.",
         "flippedLogic": "She found a nearby cabin in the mountains."
       }
     ],
@@ -19244,27 +19244,27 @@
       "He built a shelf for his toys."
     ],
     "plainMeaning": "a flat board on a wall for holding things",
-    "everyday": "flat board on a wall for holding things",
+    "everyday": "ledge",
     "everydays": [
-      "flat board on a wall for holding things",
-      "flat board on a wall for holding things",
-      "flat board on a wall for holding things"
+      "ledge",
+      "ledge",
+      "ledge"
     ],
     "trueMeaningPair": {
-      "correct": "Put the book on the flat board on a wall for holding things.",
+      "correct": "Put the book on the ledge.",
       "flippedLogic": "Put the book in the drawer."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Put the book on the flat board on a wall for holding things.",
+        "correct": "Put the book on the ledge.",
         "flippedLogic": "Put the book in the drawer."
       },
       {
-        "correct": "The top flat board on a wall for holding things is too high for me.",
+        "correct": "The top ledge is too high for me.",
         "flippedLogic": "The top drawer is too high for me."
       },
       {
-        "correct": "He built a flat board on a wall for holding things for his toys.",
+        "correct": "He built a ledge for his toys.",
         "flippedLogic": "He built a drawer for his toys."
       }
     ],
@@ -20451,27 +20451,27 @@
       "She bought some cheese at the market."
     ],
     "plainMeaning": "a food made from milk, often yellow or white",
-    "everyday": "food made from milk",
+    "everyday": "cheddar",
     "everydays": [
-      "food made from milk",
-      "food made from milk",
-      "food made from milk"
+      "cheddar",
+      "cheddar",
+      "cheddar"
     ],
     "trueMeaningPair": {
-      "correct": "I like food made from milk on my pizza.",
+      "correct": "I like cheddar on my pizza.",
       "flippedLogic": "I like bread on my pizza."
     },
     "trueMeaningPairs": [
       {
-        "correct": "I like food made from milk on my pizza.",
+        "correct": "I like cheddar on my pizza.",
         "flippedLogic": "I like bread on my pizza."
       },
       {
-        "correct": "The mouse ate the food made from milk.",
+        "correct": "The mouse ate the cheddar.",
         "flippedLogic": "The mouse ate the bread."
       },
       {
-        "correct": "She bought some food made from milk at the market.",
+        "correct": "She bought some cheddar at the market.",
         "flippedLogic": "She bought some soup at the market."
       }
     ],
@@ -21144,27 +21144,27 @@
       "The old coin was made of silver."
     ],
     "plainMeaning": "a small round piece of metal used as money",
-    "everyday": "small round piece of metal money",
+    "everyday": "penny",
     "everydays": [
-      "small round piece of metal money",
-      "small round piece of metal money",
-      "small round piece of metal money"
+      "penny",
+      "penny",
+      "penny"
     ],
     "trueMeaningPair": {
-      "correct": "He found a small round piece of metal money on the street.",
+      "correct": "He found a penny on the street.",
       "flippedLogic": "He found a button on the street."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He found a small round piece of metal money on the street.",
+        "correct": "He found a penny on the street.",
         "flippedLogic": "He found a button on the street."
       },
       {
-        "correct": "She dropped a small round piece of metal money into the box.",
+        "correct": "She dropped a penny into the box.",
         "flippedLogic": "She dropped a button into the box."
       },
       {
-        "correct": "The old small round piece of metal money was made of silver.",
+        "correct": "The old penny was made of silver.",
         "flippedLogic": "The old button was made of silver."
       }
     ],
@@ -21587,27 +21587,27 @@
       "They barely had enough food."
     ],
     "plainMeaning": "only just; almost not at all",
-    "everyday": "only just",
+    "everyday": "hardly",
     "everydays": [
-      "only just",
-      "only just",
-      "only just"
+      "hardly",
+      "hardly",
+      "hardly"
     ],
     "trueMeaningPair": {
-      "correct": "I could only just hear him.",
+      "correct": "I could hardly hear him.",
       "flippedLogic": "I could easily hear him."
     },
     "trueMeaningPairs": [
       {
-        "correct": "I could only just hear him.",
+        "correct": "I could hardly hear him.",
         "flippedLogic": "I could easily hear him."
       },
       {
-        "correct": "She only just passed the test.",
+        "correct": "She hardly passed the test.",
         "flippedLogic": "She easily passed the test."
       },
       {
-        "correct": "They only just had enough food.",
+        "correct": "They hardly had enough food.",
         "flippedLogic": "They fully had enough food."
       }
     ],
@@ -21830,27 +21830,27 @@
       "Push the door firmly."
     ],
     "plainMeaning": "in a strong and steady way",
-    "everyday": "very strongly",
+    "everyday": "tightly",
     "everydays": [
-      "very tightly",
-      "very strongly",
-      "with strong pressure"
+      "tightly",
+      "strongly",
+      "hard"
     ],
     "trueMeaningPair": {
-      "correct": "She held the rope very tightly.",
+      "correct": "She held the rope tightly.",
       "flippedLogic": "She held the rope weakly."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She held the rope very tightly.",
+        "correct": "She held the rope tightly.",
         "flippedLogic": "She held the rope weakly."
       },
       {
-        "correct": "He very strongly refused to leave.",
+        "correct": "He strongly refused to leave.",
         "flippedLogic": "He weakly refused to leave."
       },
       {
-        "correct": "Push the door with strong pressure.",
+        "correct": "Push the door hard.",
         "flippedLogic": "Push the door gently."
       }
     ],
@@ -22379,27 +22379,27 @@
       "Write the address on the envelope."
     ],
     "plainMeaning": "a flat paper cover that you put a letter in",
-    "everyday": "paper cover for a letter",
+    "everyday": "mailer",
     "everydays": [
-      "paper cover for a letter",
-      "paper cover for a letter",
-      "paper cover for a letter"
+      "mailer",
+      "mailer",
+      "mailer"
     ],
     "trueMeaningPair": {
-      "correct": "She put the letter in the paper cover for a letter.",
+      "correct": "She put the letter in the mailer.",
       "flippedLogic": "She put the letter in the parcel."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She put the letter in the paper cover for a letter.",
+        "correct": "She put the letter in the mailer.",
         "flippedLogic": "She put the letter in the parcel."
       },
       {
-        "correct": "The paper cover for a letter was empty.",
+        "correct": "The mailer was empty.",
         "flippedLogic": "The parcel was empty."
       },
       {
-        "correct": "Write the address on the paper cover for a letter.",
+        "correct": "Write the address on the mailer.",
         "flippedLogic": "Write the address on the parcel."
       }
     ],
@@ -22418,27 +22418,27 @@
       "The knife is on the table."
     ],
     "plainMeaning": "a sharp tool used for cutting",
-    "everyday": "sharp tool for cutting food",
+    "everyday": "blade",
     "everydays": [
-      "sharp tool for cutting food",
-      "sharp tool for cutting food",
-      "sharp tool for cutting food"
+      "blade",
+      "blade",
+      "blade"
     ],
     "trueMeaningPair": {
-      "correct": "Be careful with that sharp tool for cutting food.",
+      "correct": "Be careful with that blade.",
       "flippedLogic": "Be careful with that spoon."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Be careful with that sharp tool for cutting food.",
+        "correct": "Be careful with that blade.",
         "flippedLogic": "Be careful with that spoon."
       },
       {
-        "correct": "He cut the bread with a sharp tool for cutting food.",
+        "correct": "He cut the bread with a blade.",
         "flippedLogic": "He cut the bread with a spoon."
       },
       {
-        "correct": "The sharp tool for cutting food is on the table.",
+        "correct": "The blade is on the table.",
         "flippedLogic": "The fork is on the table."
       }
     ],
@@ -22748,27 +22748,27 @@
       "The ocean was calm this morning."
     ],
     "plainMeaning": "a very large area of salt water between continents",
-    "everyday": "very large area of salt water",
+    "everyday": "sea",
     "everydays": [
-      "very large area of salt water",
-      "very large area of salt water",
-      "very large area of salt water"
+      "sea",
+      "sea",
+      "sea"
     ],
     "trueMeaningPair": {
-      "correct": "The ship crossed the very large area of salt water.",
+      "correct": "The ship crossed the sea.",
       "flippedLogic": "The ship crossed the desert."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The ship crossed the very large area of salt water.",
+        "correct": "The ship crossed the sea.",
         "flippedLogic": "The ship crossed the desert."
       },
       {
-        "correct": "Whales live in the very large area of salt water.",
+        "correct": "Whales live in the sea.",
         "flippedLogic": "Whales live in the lake."
       },
       {
-        "correct": "The very large area of salt water was calm this morning.",
+        "correct": "The sea was calm this morning.",
         "flippedLogic": "The desert was calm this morning."
       }
     ],
@@ -22787,27 +22787,27 @@
       "The cat walked quietly across the room."
     ],
     "plainMeaning": "in a way that makes little or no noise",
-    "everyday": "without noise",
+    "everyday": "softly",
     "everydays": [
-      "very softly",
-      "in soft voices",
-      "without a sound"
+      "softly",
+      "softly",
+      "silently"
     ],
     "trueMeaningPair": {
-      "correct": "She very softly closed the door.",
+      "correct": "She softly closed the door.",
       "flippedLogic": "She loudly closed the door."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She very softly closed the door.",
+        "correct": "She softly closed the door.",
         "flippedLogic": "She loudly closed the door."
       },
       {
-        "correct": "They spoke in soft voices.",
+        "correct": "They spoke softly.",
         "flippedLogic": "They spoke loudly."
       },
       {
-        "correct": "The cat walked without a sound across the room.",
+        "correct": "The cat walked silently across the room.",
         "flippedLogic": "The cat walked loudly across the room."
       }
     ],
@@ -22826,27 +22826,27 @@
       "The castle has very thick walls."
     ],
     "plainMeaning": "a large old building with thick walls where a king or queen lived",
-    "everyday": "big old stone building where a king lived",
+    "everyday": "fortress",
     "everydays": [
-      "big old stone building with thick walls",
-      "big old stone building where a king lived",
-      "big old stone building where a king lived"
+      "fortress",
+      "fortress",
+      "fortress"
     ],
     "trueMeaningPair": {
-      "correct": "Princess Anna lived in a big old stone building with thick walls.",
+      "correct": "Princess Anna lived in a fortress.",
       "flippedLogic": "Princess Anna lived in a cottage."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Princess Anna lived in a big old stone building with thick walls.",
+        "correct": "Princess Anna lived in a fortress.",
         "flippedLogic": "Princess Anna lived in a cottage."
       },
       {
-        "correct": "We saw the big old stone building where a king lived from the road.",
+        "correct": "We saw the fortress from the road.",
         "flippedLogic": "We saw the cottage from the road."
       },
       {
-        "correct": "The big old stone building where a king lived has very thick walls.",
+        "correct": "The fortress has very thick walls.",
         "flippedLogic": "The bridge has very thick walls."
       }
     ],
@@ -22991,27 +22991,27 @@
       "They bought a new carpet for the living room."
     ],
     "plainMeaning": "a thick soft cover for a floor",
-    "everyday": "thick cover for a floor",
+    "everyday": "rug",
     "everydays": [
-      "thick cover for a floor",
-      "thick cover for a floor",
-      "thick cover for a floor"
+      "rug",
+      "rug",
+      "rug"
     ],
     "trueMeaningPair": {
-      "correct": "The baby crawled on the thick cover for a floor.",
+      "correct": "The baby crawled on the rug.",
       "flippedLogic": "The baby crawled on the curtain."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The baby crawled on the thick cover for a floor.",
+        "correct": "The baby crawled on the rug.",
         "flippedLogic": "The baby crawled on the curtain."
       },
       {
-        "correct": "We need to clean the thick cover for a floor.",
+        "correct": "We need to clean the rug.",
         "flippedLogic": "We need to clean the curtain."
       },
       {
-        "correct": "They bought a new thick cover for a floor for the living room.",
+        "correct": "They bought a new rug for the living room.",
         "flippedLogic": "They bought a new curtain for the living room."
       }
     ],
@@ -23231,27 +23231,27 @@
       "The cow has a bell around its neck."
     ],
     "plainMeaning": "a metal object that makes a ringing sound",
-    "everyday": "metal object that rings",
+    "everyday": "chime",
     "everydays": [
-      "metal object that rings",
-      "metal object that rings",
-      "metal object that rings"
+      "chime",
+      "chime",
+      "chime"
     ],
     "trueMeaningPair": {
-      "correct": "The metal object that rings rang at noon.",
+      "correct": "The chime rang at noon.",
       "flippedLogic": "The drum rang at noon."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The metal object that rings rang at noon.",
+        "correct": "The chime rang at noon.",
         "flippedLogic": "The drum rang at noon."
       },
       {
-        "correct": "Ring the metal object that rings when you arrive.",
+        "correct": "Ring the chime when you arrive.",
         "flippedLogic": "Beat the drum when you arrive."
       },
       {
-        "correct": "The cow has a metal object that rings around its neck.",
+        "correct": "The cow has a chime around its neck.",
         "flippedLogic": "The cow has a whistle around its neck."
       }
     ],
@@ -23360,27 +23360,27 @@
       "Do you want more rice?"
     ],
     "plainMeaning": "small white grains that people cook and eat",
-    "everyday": "small white grains that people cook and eat",
+    "everyday": "basmati",
     "everydays": [
-      "small white grains that people cook and eat",
-      "small white grains that people cook and eat",
-      "small white grains that people cook and eat"
+      "basmati",
+      "basmati",
+      "basmati"
     ],
     "trueMeaningPair": {
-      "correct": "We had chicken and small white grains that people cook and eat for dinner.",
+      "correct": "We had chicken and basmati for dinner.",
       "flippedLogic": "We had chicken and pasta for dinner."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We had chicken and small white grains that people cook and eat for dinner.",
+        "correct": "We had chicken and basmati for dinner.",
         "flippedLogic": "We had chicken and pasta for dinner."
       },
       {
-        "correct": "She cooked a pot of small white grains that people cook and eat.",
+        "correct": "She cooked a pot of basmati.",
         "flippedLogic": "She cooked a pot of pasta."
       },
       {
-        "correct": "Do you want more small white grains that people cook and eat?",
+        "correct": "Do you want more basmati?",
         "flippedLogic": "Do you want more pasta?"
       }
     ],
@@ -24107,27 +24107,27 @@
       "Can you help me put up the tent?"
     ],
     "plainMeaning": "a shelter made of cloth that you use when camping",
-    "everyday": "shelter made of cloth that you sleep in outside",
+    "everyday": "canvas shelter",
     "everydays": [
-      "shelter made of cloth that you sleep in outside",
-      "shelter made of cloth that you sleep in outside",
-      "shelter made of cloth that you sleep in outside"
+      "canvas shelter",
+      "canvas shelter",
+      "canvas shelter"
     ],
     "trueMeaningPair": {
-      "correct": "We slept in a shelter made of cloth that you sleep in outside by the river.",
+      "correct": "We slept in a canvas shelter by the river.",
       "flippedLogic": "We slept in a house by the river."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We slept in a shelter made of cloth that you sleep in outside by the river.",
+        "correct": "We slept in a canvas shelter by the river.",
         "flippedLogic": "We slept in a house by the river."
       },
       {
-        "correct": "The shelter made of cloth that you sleep in outside fell down in the wind.",
+        "correct": "The canvas shelter fell down in the wind.",
         "flippedLogic": "The house fell down in the wind."
       },
       {
-        "correct": "Can you help me put up the shelter made of cloth that you sleep in outside?",
+        "correct": "Can you help me put up the canvas shelter?",
         "flippedLogic": "Can you help me put up the boat?"
       }
     ],
@@ -24768,27 +24768,27 @@
       "He would wander along the beach for hours."
     ],
     "plainMeaning": "to walk around slowly with no clear goal",
-    "everyday": "walk around without a goal",
+    "everyday": "roam",
     "everydays": [
-      "walk around without a goal",
-      "walk around without a goal",
-      "walk around without a goal"
+      "roam",
+      "roam",
+      "roam"
     ],
     "trueMeaningPair": {
-      "correct": "We like to walk around without a goal through the old city.",
+      "correct": "We like to roam through the old city.",
       "flippedLogic": "We like to march through the old city."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We like to walk around without a goal through the old city.",
+        "correct": "We like to roam through the old city.",
         "flippedLogic": "We like to march through the old city."
       },
       {
-        "correct": "Do not walk around without a goal in the forest.",
+        "correct": "Do not roam in the forest.",
         "flippedLogic": "Do not rush in the forest."
       },
       {
-        "correct": "He would walk around without a goal along the beach for hours.",
+        "correct": "He would roam along the beach for hours.",
         "flippedLogic": "He would march along the beach for hours."
       }
     ],
@@ -24996,27 +24996,27 @@
       "His skin turned pale."
     ],
     "plainMeaning": "light in color, with little color in it",
-    "everyday": "light in color, with little color",
+    "everyday": "washed-out",
     "everydays": [
-      "light in color",
-      "light in color",
-      "light in color"
+      "washed-out",
+      "washed-out",
+      "washed-out"
     ],
     "trueMeaningPair": {
-      "correct": "Her face was light in color.",
+      "correct": "Her face was washed-out.",
       "flippedLogic": "Her face was dark."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Her face was light in color.",
+        "correct": "Her face was washed-out.",
         "flippedLogic": "Her face was dark."
       },
       {
-        "correct": "The sky looks light in color today.",
+        "correct": "The sky looks washed-out today.",
         "flippedLogic": "The sky looks dark today."
       },
       {
-        "correct": "His skin turned light in color.",
+        "correct": "His skin turned washed-out.",
         "flippedLogic": "His skin turned dark."
       }
     ],
@@ -25431,27 +25431,27 @@
       "I tried not to cough."
     ],
     "plainMeaning": "to push air out of your throat with a sudden noise",
-    "everyday": "push air out of your throat with a loud noise",
+    "everyday": "hack",
     "everydays": [
-      "push air out of his throat with a noise",
-      "push air out of your throat with a noise",
-      "push air out of my throat with a noise"
+      "hack",
+      "hack",
+      "hack"
     ],
     "trueMeaningPair": {
-      "correct": "He began to push air out of his throat with a noise at night.",
+      "correct": "He began to hack at night.",
       "flippedLogic": "He began to yawn at night."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He began to push air out of his throat with a noise at night.",
+        "correct": "He began to hack at night.",
         "flippedLogic": "He began to yawn at night."
       },
       {
-        "correct": "Please cover your mouth when you push air out of your throat with a noise.",
+        "correct": "Please cover your mouth when you hack.",
         "flippedLogic": "Please cover your mouth when you yawn."
       },
       {
-        "correct": "I tried not to push air out of my throat with a noise.",
+        "correct": "I tried not to hack.",
         "flippedLogic": "I tried not to yawn."
       }
     ],
@@ -25776,19 +25776,19 @@
       "I think the painting is ugly."
     ],
     "plainMeaning": "not nice to look at",
-    "everyday": "not nice to look at",
+    "everyday": "unattractive",
     "everydays": [
-      "not nice to look at",
+      "unattractive",
       "unattractive",
       "unattractive"
     ],
     "trueMeaningPair": {
-      "correct": "The old building was not nice to look at.",
+      "correct": "The old building was unattractive.",
       "flippedLogic": "The old building was beautiful."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The old building was not nice to look at.",
+        "correct": "The old building was unattractive.",
         "flippedLogic": "The old building was beautiful."
       },
       {
@@ -26070,27 +26070,27 @@
       "Don't be so lazy."
     ],
     "plainMeaning": "not wanting to work or be active",
-    "everyday": "not wanting to work",
+    "everyday": "idle",
     "everydays": [
-      "unwilling to work",
-      "unwilling to work",
-      "unwilling to work"
+      "idle",
+      "idle",
+      "idle"
     ],
     "trueMeaningPair": {
-      "correct": "He is very unwilling to work.",
+      "correct": "He is very idle.",
       "flippedLogic": "He is very busy."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He is very unwilling to work.",
+        "correct": "He is very idle.",
         "flippedLogic": "He is very busy."
       },
       {
-        "correct": "My brother is unwilling to work on weekends.",
+        "correct": "My brother is idle on weekends.",
         "flippedLogic": "My brother is busy on weekends."
       },
       {
-        "correct": "Don't be so unwilling to work.",
+        "correct": "Don't be so idle.",
         "flippedLogic": "Don't be so busy."
       }
     ],
