@@ -7,11 +7,11 @@
    "We sat in the hall during the assembly."
   ],
   "plainMeaning": "a meeting of all the students and teachers in a school",
-  "everyday": "meeting of the whole school",
+  "everyday": "school meeting",
   "everydays": [
-   "meeting of the whole school",
-   "meeting of the whole school",
-   "meeting of the whole school"
+   "school meeting",
+   "school meeting",
+   "school meeting"
   ],
   "hebrew": "אסיפה",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The principal spoke at the meeting of the whole school.",
+    "The principal spoke at the school meeting.",
     "The principal spoke at the lunch."
    ],
    [
-    "The students gathered for the meeting of the whole school.",
+    "The students gathered for the school meeting.",
     "The students gathered for the exam."
    ],
    [
-    "We sat in the hall during the meeting of the whole school.",
+    "We sat in the hall during the school meeting.",
     "We sat in the hall during the lunch."
    ]
   ]
@@ -41,11 +41,11 @@
    "We returned the toy because of a defect."
   ],
   "plainMeaning": "a fault or problem in something that was made",
-  "everyday": "fault in how something was made",
+  "everyday": "flaw",
   "everydays": [
-   "fault in how something was made",
-   "fault in how something was made",
-   "fault in how something was made"
+   "flaw",
+   "flaw",
+   "flaw"
   ],
   "hebrew": "פגם",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "The car has a fault in how something was made in the brakes.",
+    "The car has a flaw in the brakes.",
     "The car has a label in the brakes."
    ],
    [
-    "The company found a fault in how something was made.",
+    "The company found a flaw.",
     "The company found a price."
    ],
    [
-    "We returned the toy because of a fault in how something was made.",
+    "We returned the toy because of a flaw.",
     "We returned the toy because of a label."
    ]
   ]
@@ -75,11 +75,11 @@
    "Thousands fled during the invasion."
   ],
   "plainMeaning": "an attack in which an army enters another country",
-  "everyday": "attack that sends an army into another country",
+  "everyday": "armed attack",
   "everydays": [
-   "attack that sends an army into another country",
-   "attack that sends an army into another country",
-   "attack that sends an army into another country"
+   "armed attack",
+   "armed attack",
+   "armed attack"
   ],
   "hebrew": "פלישה",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "The attack that sends an army into another country began at dawn.",
+    "The armed attack began at dawn.",
     "The holiday began at dawn."
    ],
    [
-    "The country prepared for the attack that sends an army into another country.",
+    "The country prepared for the armed attack.",
     "The country prepared for the holiday."
    ],
    [
-    "Thousands fled during the attack that sends an army into another country.",
+    "Thousands fled during the armed attack.",
     "Thousands fled during the trade."
    ]
   ]
@@ -109,11 +109,11 @@
    "Check the layout of the page before printing."
   ],
   "plainMeaning": "the way the parts of something are arranged",
-  "everyday": "arrangement of the parts",
+  "everyday": "plan",
   "everydays": [
-   "arrangement of the parts",
-   "arrangement of the parts",
-   "arrangement of the parts"
+   "plan",
+   "plan",
+   "plan"
   ],
   "hebrew": "פריסה",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The designer changed the arrangement of the parts.",
+    "The designer changed the plan.",
     "The designer changed the topic."
    ],
    [
-    "The new arrangement of the parts makes the room bigger.",
+    "The new plan makes the room bigger.",
     "The new price makes the room bigger."
    ],
    [
-    "Check the arrangement of the parts of the page before printing.",
+    "Check the plan of the page before printing.",
     "Check the topic of the page before printing."
    ]
   ]
@@ -143,11 +143,11 @@
    "They spent their leisure at the beach."
   ],
   "plainMeaning": "time when you are free to do what you enjoy",
-  "everyday": "free time",
+  "everyday": "spare time",
   "everydays": [
-   "free time",
-   "free time",
-   "free time"
+   "spare time",
+   "spare time",
+   "spare time"
   ],
   "hebrew": "פנאי",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "He reads for free time.",
+    "He reads for spare time.",
     "He reads for traffic."
    ],
    [
-    "She has little free time.",
+    "She has little spare time.",
     "She has little danger."
    ],
    [
-    "They spent their free time at the beach.",
+    "They spent their spare time at the beach.",
     "They spent their danger at the beach."
    ]
   ]
@@ -177,11 +177,11 @@
    "Draw a dot at the node."
   ],
   "plainMeaning": "a point where two or more lines meet",
-  "everyday": "point where lines meet",
+  "everyday": "junction",
   "everydays": [
-   "point where lines meet",
-   "point where lines meet",
-   "point where lines meet"
+   "junction",
+   "junction",
+   "junction"
   ],
   "hebrew": "צומת",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "Each point where lines meet connects to three others.",
+    "Each junction connects to three others.",
     "Each line connects to three others."
    ],
    [
-    "The network has a broken point where lines meet.",
+    "The network has a broken junction.",
     "The network has a broken circle."
    ],
    [
-    "Draw a dot at the point where lines meet.",
+    "Draw a dot at the junction.",
     "Draw a dot at the circle."
    ]
   ]
@@ -211,11 +211,11 @@
    "The probe sent back pictures."
   ],
   "plainMeaning": "a device sent into space or the sea to explore and send back information",
-  "everyday": "device sent to explore a place",
+  "everyday": "space device",
   "everydays": [
-   "device sent to explore a place",
-   "device sent to explore a place",
-   "device sent to explore a place"
+   "space device",
+   "space device",
+   "space device"
   ],
   "hebrew": "גשושית",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "The device sent to explore a place landed on Mars.",
+    "The space device landed on Mars.",
     "The kettle landed on Mars."
    ],
    [
-    "NASA launched a device sent to explore a place to Jupiter.",
+    "NASA launched a space device to Jupiter.",
     "NASA launched a carpet to Jupiter."
    ],
    [
-    "The device sent to explore a place sent back pictures.",
+    "The space device sent back pictures.",
     "The kettle sent back pictures."
    ]
   ]
@@ -279,11 +279,11 @@
    "The scenario is not likely."
   ],
   "plainMeaning": "a situation that you imagine might happen",
-  "everyday": "situation that might happen",
+  "everyday": "possible case",
   "everydays": [
-   "situation that might happen",
-   "situation that might happen",
-   "situation that might happen"
+   "possible case",
+   "possible case",
+   "possible case"
   ],
   "hebrew": "תרחיש",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "In the worst situation that might happen, we lose everything.",
+    "In the worst possible case, we lose everything.",
     "In the worst building, we lose everything."
    ],
    [
-    "The teacher described a situation that might happen.",
+    "The teacher described a possible case.",
     "The teacher described a spoon."
    ],
    [
-    "The situation that might happen is not likely.",
+    "The possible case is not likely.",
     "The building is not likely."
    ]
   ]
@@ -313,11 +313,11 @@
    "The surplus was given to the poor."
   ],
   "plainMeaning": "an amount of something that is more than you need",
-  "everyday": "leftover supply",
+  "everyday": "extra stock",
   "everydays": [
-   "leftover supply",
-   "leftover supply",
-   "leftover supply"
+   "extra stock",
+   "extra stock",
+   "extra stock"
   ],
   "hebrew": "עודף",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "The farm had a leftover supply of wheat.",
+    "The farm had an extra stock of wheat.",
     "The farm had a debt of wheat."
    ],
    [
-    "The country sold its leftover supply.",
+    "The country sold its extra stock.",
     "The country sold its loss."
    ],
    [
-    "The leftover supply was given to the poor.",
+    "The extra stock was given to the poor.",
     "The loss was given to the poor."
    ]
   ]
@@ -347,11 +347,11 @@
    "Scientists calculated the trajectory."
   ],
   "plainMeaning": "the curved path that a flying object follows",
-  "everyday": "path of a flying object",
+  "everyday": "flight path",
   "everydays": [
-   "path of a flying object",
-   "path of a flying object",
-   "path of a flying object"
+   "flight path",
+   "flight path",
+   "flight path"
   ],
   "hebrew": "מסלול",
   "decoys": [
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "The rocket changed its path of a flying object.",
+    "The rocket changed its flight path.",
     "The rocket changed its weight."
    ],
    [
-    "The path of a flying object of the ball was high.",
+    "The flight path of the ball was high.",
     "The weight of the ball was high."
    ],
    [
-    "Scientists calculated the path of a flying object.",
+    "Scientists calculated the flight path.",
     "Scientists calculated the name."
    ]
   ]

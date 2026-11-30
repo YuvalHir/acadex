@@ -448,27 +448,27 @@
       "We found the exit at the end of the hall."
     ],
     "plainMeaning": "a door or way out of a building or place",
-    "everyday": "door for leaving a place",
+    "everyday": "way out",
     "everydays": [
-      "door for leaving a place",
-      "door for leaving a place",
-      "door for leaving a place"
+      "way out",
+      "way out",
+      "way out"
     ],
     "trueMeaningPair": {
-      "correct": "Use the nearest door for leaving a place.",
+      "correct": "Use the nearest way out.",
       "flippedLogic": "Use the nearest wall."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Use the nearest door for leaving a place.",
+        "correct": "Use the nearest way out.",
         "flippedLogic": "Use the nearest wall."
       },
       {
-        "correct": "The door for leaving a place was blocked.",
+        "correct": "The way out was blocked.",
         "flippedLogic": "The window was blocked."
       },
       {
-        "correct": "We found the door for leaving a place at the end of the hall.",
+        "correct": "We found the way out at the end of the hall.",
         "flippedLogic": "We found the wall at the end of the hall."
       }
     ],
@@ -2635,27 +2635,27 @@
       "He climbed the hierarchy quickly."
     ],
     "plainMeaning": "a system in which people are ranked from the highest to the lowest",
-    "everyday": "system with people ranked from high to low",
+    "everyday": "ranking",
     "everydays": [
-      "system with people ranked from high to low",
-      "system with people ranked from high to low",
-      "system with people ranked from high to low"
+      "ranking",
+      "ranking",
+      "ranking"
     ],
     "trueMeaningPair": {
-      "correct": "The army has a strict system with people ranked from high to low.",
+      "correct": "The army has a strict ranking.",
       "flippedLogic": "The army has a strict picnic."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The army has a strict system with people ranked from high to low.",
+        "correct": "The army has a strict ranking.",
         "flippedLogic": "The army has a strict picnic."
       },
       {
-        "correct": "The system with people ranked from high to low puts the manager above the workers.",
+        "correct": "The ranking puts the manager above the workers.",
         "flippedLogic": "The circle puts the manager above the workers."
       },
       {
-        "correct": "He climbed the system with people ranked from high to low quickly.",
+        "correct": "He climbed the ranking quickly.",
         "flippedLogic": "He climbed the picnic quickly."
       }
     ],
@@ -3059,27 +3059,27 @@
       "He lived in the illusion that he was safe."
     ],
     "plainMeaning": "something that seems real or true but is not",
-    "everyday": "false impression",
+    "everyday": "false image",
     "everydays": [
-      "false impression",
-      "false impression",
-      "false impression"
+      "false image",
+      "false image",
+      "false image"
     ],
     "trueMeaningPair": {
-      "correct": "The mirrors give the false impression of more space.",
+      "correct": "The mirrors give the false image of more space.",
       "flippedLogic": "The mirrors give the fact of more space."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The mirrors give the false impression of more space.",
+        "correct": "The mirrors give the false image of more space.",
         "flippedLogic": "The mirrors give the fact of more space."
       },
       {
-        "correct": "The false impression fooled everyone.",
+        "correct": "The false image fooled everyone.",
         "flippedLogic": "The proof fooled everyone."
       },
       {
-        "correct": "He lived in the false impression that he was safe.",
+        "correct": "He lived in the false image that he was safe.",
         "flippedLogic": "He lived in the proof that he was safe."
       }
     ],
@@ -4846,27 +4846,27 @@
       "Thousands fled during the invasion."
     ],
     "plainMeaning": "an attack in which an army enters another country",
-    "everyday": "attack that sends an army into another country",
+    "everyday": "armed attack",
     "everydays": [
-      "attack that sends an army into another country",
-      "attack that sends an army into another country",
-      "attack that sends an army into another country"
+      "armed attack",
+      "armed attack",
+      "armed attack"
     ],
     "trueMeaningPair": {
-      "correct": "The attack that sends an army into another country began at dawn.",
+      "correct": "The armed attack began at dawn.",
       "flippedLogic": "The holiday began at dawn."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The attack that sends an army into another country began at dawn.",
+        "correct": "The armed attack began at dawn.",
         "flippedLogic": "The holiday began at dawn."
       },
       {
-        "correct": "The country prepared for the attack that sends an army into another country.",
+        "correct": "The country prepared for the armed attack.",
         "flippedLogic": "The country prepared for the holiday."
       },
       {
-        "correct": "Thousands fled during the attack that sends an army into another country.",
+        "correct": "Thousands fled during the armed attack.",
         "flippedLogic": "Thousands fled during the trade."
       }
     ],
@@ -4982,27 +4982,27 @@
       "The farm uses irrigation from the river."
     ],
     "plainMeaning": "the act of bringing water to fields so that crops can grow",
-    "everyday": "bringing water to fields",
+    "everyday": "watering",
     "everydays": [
-      "bringing water to fields",
-      "bringing water to fields",
-      "bringing water to fields"
+      "watering",
+      "watering",
+      "watering"
     ],
     "trueMeaningPair": {
-      "correct": "Farmers depend on bringing water to fields.",
+      "correct": "Farmers depend on watering.",
       "flippedLogic": "Farmers depend on harvest."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Farmers depend on bringing water to fields.",
+        "correct": "Farmers depend on watering.",
         "flippedLogic": "Farmers depend on harvest."
       },
       {
-        "correct": "The desert needs bringing water to fields.",
+        "correct": "The desert needs watering.",
         "flippedLogic": "The desert needs fence."
       },
       {
-        "correct": "The farm uses bringing water to fields from the river.",
+        "correct": "The farm uses watering from the river.",
         "flippedLogic": "The farm uses harvest from the river."
       }
     ],

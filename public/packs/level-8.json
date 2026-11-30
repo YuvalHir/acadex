@@ -86,27 +86,27 @@
       "Check the layout of the page before printing."
     ],
     "plainMeaning": "the way the parts of something are arranged",
-    "everyday": "arrangement of the parts",
+    "everyday": "plan",
     "everydays": [
-      "arrangement of the parts",
-      "arrangement of the parts",
-      "arrangement of the parts"
+      "plan",
+      "plan",
+      "plan"
     ],
     "trueMeaningPair": {
-      "correct": "The designer changed the arrangement of the parts.",
+      "correct": "The designer changed the plan.",
       "flippedLogic": "The designer changed the topic."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The designer changed the arrangement of the parts.",
+        "correct": "The designer changed the plan.",
         "flippedLogic": "The designer changed the topic."
       },
       {
-        "correct": "The new arrangement of the parts makes the room bigger.",
+        "correct": "The new plan makes the room bigger.",
         "flippedLogic": "The new price makes the room bigger."
       },
       {
-        "correct": "Check the arrangement of the parts of the page before printing.",
+        "correct": "Check the plan of the page before printing.",
         "flippedLogic": "Check the topic of the page before printing."
       }
     ],
@@ -276,27 +276,27 @@
       "They spent their leisure at the beach."
     ],
     "plainMeaning": "time when you are free to do what you enjoy",
-    "everyday": "free time",
+    "everyday": "spare time",
     "everydays": [
-      "free time",
-      "free time",
-      "free time"
+      "spare time",
+      "spare time",
+      "spare time"
     ],
     "trueMeaningPair": {
-      "correct": "He reads for free time.",
+      "correct": "He reads for spare time.",
       "flippedLogic": "He reads for traffic."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He reads for free time.",
+        "correct": "He reads for spare time.",
         "flippedLogic": "He reads for traffic."
       },
       {
-        "correct": "She has little free time.",
+        "correct": "She has little spare time.",
         "flippedLogic": "She has little danger."
       },
       {
-        "correct": "They spent their free time at the beach.",
+        "correct": "They spent their spare time at the beach.",
         "flippedLogic": "They spent their danger at the beach."
       }
     ],
@@ -2776,27 +2776,27 @@
       "The motif returns at the end."
     ],
     "plainMeaning": "a pattern or idea that is repeated in a work of art or music",
-    "everyday": "pattern or idea that repeats",
+    "everyday": "repeated theme",
     "everydays": [
-      "pattern or idea that repeats",
-      "pattern or idea that repeats",
-      "pattern or idea that repeats"
+      "repeated theme",
+      "repeated theme",
+      "repeated theme"
     ],
     "trueMeaningPair": {
-      "correct": "The same pattern or idea that repeats appears in every painting.",
+      "correct": "The same repeated theme appears in every painting.",
       "flippedLogic": "The same engine appears in every painting."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The same pattern or idea that repeats appears in every painting.",
+        "correct": "The same repeated theme appears in every painting.",
         "flippedLogic": "The same engine appears in every painting."
       },
       {
-        "correct": "The artist used a pattern or idea that repeats on the curtains.",
+        "correct": "The artist used a repeated theme on the curtains.",
         "flippedLogic": "The artist used a lunch on the curtains."
       },
       {
-        "correct": "The pattern or idea that repeats returns at the end.",
+        "correct": "The repeated theme returns at the end.",
         "flippedLogic": "The engine returns at the end."
       }
     ],
@@ -3519,27 +3519,27 @@
       "Draw a dot at the node."
     ],
     "plainMeaning": "a point where two or more lines meet",
-    "everyday": "point where lines meet",
+    "everyday": "junction",
     "everydays": [
-      "point where lines meet",
-      "point where lines meet",
-      "point where lines meet"
+      "junction",
+      "junction",
+      "junction"
     ],
     "trueMeaningPair": {
-      "correct": "Each point where lines meet connects to three others.",
+      "correct": "Each junction connects to three others.",
       "flippedLogic": "Each line connects to three others."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Each point where lines meet connects to three others.",
+        "correct": "Each junction connects to three others.",
         "flippedLogic": "Each line connects to three others."
       },
       {
-        "correct": "The network has a broken point where lines meet.",
+        "correct": "The network has a broken junction.",
         "flippedLogic": "The network has a broken circle."
       },
       {
-        "correct": "Draw a dot at the point where lines meet.",
+        "correct": "Draw a dot at the junction.",
         "flippedLogic": "Draw a dot at the circle."
       }
     ],
@@ -5271,27 +5271,27 @@
       "The pathway was covered with snow."
     ],
     "plainMeaning": "a narrow path for walking",
-    "everyday": "narrow path",
+    "everyday": "trail",
     "everydays": [
-      "narrow path",
-      "narrow path",
-      "narrow path"
+      "trail",
+      "trail",
+      "trail"
     ],
     "trueMeaningPair": {
-      "correct": "We walked along the narrow path.",
+      "correct": "We walked along the trail.",
       "flippedLogic": "We walked along the wall."
     },
     "trueMeaningPairs": [
       {
-        "correct": "We walked along the narrow path.",
+        "correct": "We walked along the trail.",
         "flippedLogic": "We walked along the wall."
       },
       {
-        "correct": "A narrow path leads to the lake.",
+        "correct": "A trail leads to the lake.",
         "flippedLogic": "A roof leads to the lake."
       },
       {
-        "correct": "The narrow path was covered with snow.",
+        "correct": "The trail was covered with snow.",
         "flippedLogic": "The roof was covered with snow."
       }
     ],

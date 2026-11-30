@@ -266,27 +266,27 @@
       "The solvent removed the stain."
     ],
     "plainMeaning": "a liquid that can dissolve other substances",
-    "everyday": "liquid that dissolves other things",
+    "everyday": "dissolving liquid",
     "everydays": [
-      "liquid that dissolves other things",
-      "liquid that dissolves other things",
-      "liquid that dissolves other things"
+      "dissolving liquid",
+      "dissolving liquid",
+      "dissolving liquid"
     ],
     "trueMeaningPair": {
-      "correct": "Water is a common liquid that dissolves other things.",
+      "correct": "Water is a common dissolving liquid.",
       "flippedLogic": "Water is a common fabric."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Water is a common liquid that dissolves other things.",
+        "correct": "Water is a common dissolving liquid.",
         "flippedLogic": "Water is a common fabric."
       },
       {
-        "correct": "The paint was cleaned with a liquid that dissolves other things.",
+        "correct": "The paint was cleaned with a dissolving liquid.",
         "flippedLogic": "The paint was cleaned with a brick."
       },
       {
-        "correct": "The liquid that dissolves other things removed the stain.",
+        "correct": "The dissolving liquid removed the stain.",
         "flippedLogic": "The fabric removed the stain."
       }
     ],
@@ -806,27 +806,27 @@
       "The stimulus was too weak."
     ],
     "plainMeaning": "something that causes a person or animal to react",
-    "everyday": "thing that makes you react",
+    "everyday": "trigger",
     "everydays": [
-      "thing that makes you react",
-      "thing that makes you react",
-      "thing that makes you react"
+      "trigger",
+      "trigger",
+      "trigger"
     ],
     "trueMeaningPair": {
-      "correct": "A loud noise is a thing that makes you react.",
+      "correct": "A loud noise is a trigger.",
       "flippedLogic": "A loud noise is a trophy."
     },
     "trueMeaningPairs": [
       {
-        "correct": "A loud noise is a thing that makes you react.",
+        "correct": "A loud noise is a trigger.",
         "flippedLogic": "A loud noise is a trophy."
       },
       {
-        "correct": "The animal reacted to the thing that makes you react.",
+        "correct": "The animal reacted to the trigger.",
         "flippedLogic": "The animal reacted to the blanket."
       },
       {
-        "correct": "The thing that makes you react was too weak.",
+        "correct": "The trigger was too weak.",
         "flippedLogic": "The blanket was too weak."
       }
     ],
@@ -1389,27 +1389,27 @@
       "The surplus was given to the poor."
     ],
     "plainMeaning": "an amount of something that is more than you need",
-    "everyday": "leftover supply",
+    "everyday": "extra stock",
     "everydays": [
-      "leftover supply",
-      "leftover supply",
-      "leftover supply"
+      "extra stock",
+      "extra stock",
+      "extra stock"
     ],
     "trueMeaningPair": {
-      "correct": "The farm had a leftover supply of wheat.",
+      "correct": "The farm had an extra stock of wheat.",
       "flippedLogic": "The farm had a debt of wheat."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The farm had a leftover supply of wheat.",
+        "correct": "The farm had an extra stock of wheat.",
         "flippedLogic": "The farm had a debt of wheat."
       },
       {
-        "correct": "The country sold its leftover supply.",
+        "correct": "The country sold its extra stock.",
         "flippedLogic": "The country sold its loss."
       },
       {
-        "correct": "The leftover supply was given to the poor.",
+        "correct": "The extra stock was given to the poor.",
         "flippedLogic": "The loss was given to the poor."
       }
     ],
@@ -1742,27 +1742,27 @@
       "The programmer made an error in the syntax."
     ],
     "plainMeaning": "the rules for putting words in order to make sentences",
-    "everyday": "rules for putting words in order",
+    "everyday": "word order rules",
     "everydays": [
-      "rules for putting words in order",
-      "rules for putting words in order",
-      "rules for putting words in order"
+      "word order rules",
+      "word order rules",
+      "word order rules"
     ],
     "trueMeaningPair": {
-      "correct": "She studies the rules for putting words in order of Hebrew.",
+      "correct": "She studies the word order rules of Hebrew.",
       "flippedLogic": "She studies the ink of Hebrew."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She studies the rules for putting words in order of Hebrew.",
+        "correct": "She studies the word order rules of Hebrew.",
         "flippedLogic": "She studies the ink of Hebrew."
       },
       {
-        "correct": "The rules for putting words in order of this sentence is wrong.",
+        "correct": "The word order rules of this sentence is wrong.",
         "flippedLogic": "The paper of this sentence is wrong."
       },
       {
-        "correct": "The programmer made an error in the rules for putting words in order.",
+        "correct": "The programmer made an error in the word order rules.",
         "flippedLogic": "The programmer made an error in the ink."
       }
     ],
@@ -2292,27 +2292,27 @@
       "She defended her thesis last week."
     ],
     "plainMeaning": "a long piece of writing that a student does to get a university degree",
-    "everyday": "long paper written for a university degree",
+    "everyday": "long essay",
     "everydays": [
-      "long paper written for a university degree",
-      "long paper written for a university degree",
-      "long paper written for a university degree"
+      "long essay",
+      "long essay",
+      "long essay"
     ],
     "trueMeaningPair": {
-      "correct": "He is writing his long paper written for a university degree.",
+      "correct": "He is writing his long essay.",
       "flippedLogic": "He is writing his poem."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He is writing his long paper written for a university degree.",
+        "correct": "He is writing his long essay.",
         "flippedLogic": "He is writing his poem."
       },
       {
-        "correct": "The long paper written for a university degree has two hundred pages.",
+        "correct": "The long essay has two hundred pages.",
         "flippedLogic": "The contract has two hundred pages."
       },
       {
-        "correct": "She defended her long paper written for a university degree last week.",
+        "correct": "She defended her long essay last week.",
         "flippedLogic": "She defended her poem last week."
       }
     ],
@@ -2628,27 +2628,27 @@
       "He gets this trait from his father."
     ],
     "plainMeaning": "a quality that is part of a person's character",
-    "everyday": "quality in a person's character",
+    "everyday": "quirk",
     "everydays": [
-      "quality in a person's character",
-      "quality in a person's character",
-      "quality in a person's character"
+      "quirk",
+      "quirk",
+      "quirk"
     ],
     "trueMeaningPair": {
-      "correct": "Honesty is a good quality in a person's character.",
+      "correct": "Honesty is a good quirk.",
       "flippedLogic": "Honesty is a good tool."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Honesty is a good quality in a person's character.",
+        "correct": "Honesty is a good quirk.",
         "flippedLogic": "Honesty is a good tool."
       },
       {
-        "correct": "Her best quality in a person's character is patience.",
+        "correct": "Her best quirk is patience.",
         "flippedLogic": "Her best scar is patience."
       },
       {
-        "correct": "He gets this quality in a person's character from his father.",
+        "correct": "He gets this quirk from his father.",
         "flippedLogic": "He gets this scar from his father."
       }
     ],
@@ -2667,27 +2667,27 @@
       "Scientists calculated the trajectory."
     ],
     "plainMeaning": "the curved path that a flying object follows",
-    "everyday": "path of a flying object",
+    "everyday": "flight path",
     "everydays": [
-      "path of a flying object",
-      "path of a flying object",
-      "path of a flying object"
+      "flight path",
+      "flight path",
+      "flight path"
     ],
     "trueMeaningPair": {
-      "correct": "The rocket changed its path of a flying object.",
+      "correct": "The rocket changed its flight path.",
       "flippedLogic": "The rocket changed its weight."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The rocket changed its path of a flying object.",
+        "correct": "The rocket changed its flight path.",
         "flippedLogic": "The rocket changed its weight."
       },
       {
-        "correct": "The path of a flying object of the ball was high.",
+        "correct": "The flight path of the ball was high.",
         "flippedLogic": "The weight of the ball was high."
       },
       {
-        "correct": "Scientists calculated the path of a flying object.",
+        "correct": "Scientists calculated the flight path.",
         "flippedLogic": "Scientists calculated the name."
       }
     ],
@@ -5032,27 +5032,27 @@
       "Age brings wisdom."
     ],
     "plainMeaning": "good judgment that comes from age and experience",
-    "everyday": "good judgment that comes from experience",
+    "everyday": "good sense",
     "everydays": [
-      "good judgment that comes from experience",
-      "good judgment that comes from experience",
-      "good judgment that comes from experience"
+      "good sense",
+      "good sense",
+      "good sense"
     ],
     "trueMeaningPair": {
-      "correct": "The old man shared his good judgment that comes from experience.",
+      "correct": "The old man shared his good sense.",
       "flippedLogic": "The old man shared his wealth."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The old man shared his good judgment that comes from experience.",
+        "correct": "The old man shared his good sense.",
         "flippedLogic": "The old man shared his wealth."
       },
       {
-        "correct": "People respect his good judgment that comes from experience.",
+        "correct": "People respect his good sense.",
         "flippedLogic": "People respect his speed."
       },
       {
-        "correct": "Age brings good judgment that comes from experience.",
+        "correct": "Age brings good sense.",
         "flippedLogic": "Age brings wealth."
       }
     ],

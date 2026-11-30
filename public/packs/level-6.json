@@ -1758,27 +1758,27 @@
       "The cortex is folded."
     ],
     "plainMeaning": "the outer layer of the brain, which controls thinking",
-    "everyday": "outer layer of the brain",
+    "everyday": "brain layer",
     "everydays": [
-      "outer layer of the brain",
-      "outer layer of the brain",
-      "outer layer of the brain"
+      "brain layer",
+      "brain layer",
+      "brain layer"
     ],
     "trueMeaningPair": {
-      "correct": "The outer layer of the brain controls thinking.",
+      "correct": "The brain layer controls thinking.",
       "flippedLogic": "The heart controls thinking."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The outer layer of the brain controls thinking.",
+        "correct": "The brain layer controls thinking.",
         "flippedLogic": "The heart controls thinking."
       },
       {
-        "correct": "Doctors scanned the outer layer of the brain.",
+        "correct": "Doctors scanned the brain layer.",
         "flippedLogic": "Doctors scanned the wing."
       },
       {
-        "correct": "The outer layer of the brain is folded.",
+        "correct": "The brain layer is folded.",
         "flippedLogic": "The wing is folded."
       }
     ],
@@ -2104,27 +2104,27 @@
       "The curriculum is the same in every class."
     ],
     "plainMeaning": "all the subjects that a school teaches",
-    "everyday": "list of subjects taught in a school",
+    "everyday": "course list",
     "everydays": [
-      "list of subjects taught in a school",
-      "list of subjects taught in a school",
-      "list of subjects taught in a school"
+      "course list",
+      "course list",
+      "course list"
     ],
     "trueMeaningPair": {
-      "correct": "The new list of subjects taught in a school includes coding.",
+      "correct": "The new course list includes coding.",
       "flippedLogic": "The new playground includes coding."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The new list of subjects taught in a school includes coding.",
+        "correct": "The new course list includes coding.",
         "flippedLogic": "The new playground includes coding."
       },
       {
-        "correct": "The school changed its list of subjects taught in a school.",
+        "correct": "The school changed its course list.",
         "flippedLogic": "The school changed its canteen."
       },
       {
-        "correct": "The list of subjects taught in a school is the same in every class.",
+        "correct": "The course list is the same in every class.",
         "flippedLogic": "The playground is the same in every class."
       }
     ],
@@ -2340,27 +2340,27 @@
       "We returned the toy because of a defect."
     ],
     "plainMeaning": "a fault or problem in something that was made",
-    "everyday": "fault in how something was made",
+    "everyday": "flaw",
     "everydays": [
-      "fault in how something was made",
-      "fault in how something was made",
-      "fault in how something was made"
+      "flaw",
+      "flaw",
+      "flaw"
     ],
     "trueMeaningPair": {
-      "correct": "The car has a fault in how something was made in the brakes.",
+      "correct": "The car has a flaw in the brakes.",
       "flippedLogic": "The car has a label in the brakes."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The car has a fault in how something was made in the brakes.",
+        "correct": "The car has a flaw in the brakes.",
         "flippedLogic": "The car has a label in the brakes."
       },
       {
-        "correct": "The company found a fault in how something was made.",
+        "correct": "The company found a flaw.",
         "flippedLogic": "The company found a price."
       },
       {
-        "correct": "We returned the toy because of a fault in how something was made.",
+        "correct": "We returned the toy because of a flaw.",
         "flippedLogic": "We returned the toy because of a label."
       }
     ],

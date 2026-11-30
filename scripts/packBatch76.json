@@ -7,11 +7,11 @@
    "The supplier raised its prices."
   ],
   "plainMeaning": "a business that sells goods to shops or factories",
-  "everyday": "business that sells goods to shops",
+  "everyday": "wholesaler",
   "everydays": [
-   "business that sells goods to shops",
-   "business that sells goods to shops",
-   "business that sells goods to shops"
+   "wholesaler",
+   "wholesaler",
+   "wholesaler"
   ],
   "hebrew": "ספק",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The business that sells goods to shops delivers fruit every week.",
+    "The wholesaler delivers fruit every week.",
     "The customer delivers fruit every week."
    ],
    [
-    "We changed our business that sells goods to shops.",
+    "We changed our wholesaler.",
     "We changed our doctor."
    ],
    [
-    "The business that sells goods to shops raised its prices.",
+    "The wholesaler raised its prices.",
     "The customer raised its prices."
    ]
   ]
@@ -41,11 +41,11 @@
    "He received a prize for his story."
   ],
   "plainMeaning": "a reward that is given to the winner of a contest",
-  "everyday": "reward for winning",
+  "everyday": "award",
   "everydays": [
-   "reward for winning",
-   "reward for winning",
-   "reward for winning"
+   "award",
+   "award",
+   "award"
   ],
   "hebrew": "פרס",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "She won first reward for winning.",
+    "She won first award.",
     "She won first penalty."
    ],
    [
-    "The reward for winning was a new bike.",
+    "The award was a new bike.",
     "The penalty was a new bike."
    ],
    [
-    "He received a reward for winning for his story.",
+    "He received an award for his story.",
     "He received a ticket for his story."
    ]
   ]
@@ -75,11 +75,11 @@
    "Do not compare yourself with every peer."
   ],
   "plainMeaning": "a person who is the same age or has the same position as you",
-  "everyday": "person of the same age",
+  "everyday": "equal",
   "everydays": [
-   "person of the same age",
-   "person of the same age",
-   "person of the same age"
+   "equal",
+   "equal",
+   "equal"
   ],
   "hebrew": "עמית",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "He asked a person of the same age for help.",
+    "He asked an equal for help.",
     "He asked a teacher for help."
    ],
    [
-    "Her person of the same age got the same grade.",
+    "Her equal got the same grade.",
     "Her teacher got the same grade."
    ],
    [
-    "Do not compare yourself with every person of the same age.",
+    "Do not compare yourself with every equal.",
     "Do not compare yourself with every parent."
    ]
   ]
@@ -109,11 +109,11 @@
    "They look forward to retirement."
   ],
   "plainMeaning": "the time of life after a person stops working",
-  "everyday": "life after finishing a career",
+  "everyday": "later life",
   "everydays": [
-   "life after finishing a career",
-   "life after finishing a career",
-   "life after finishing a career"
+   "later life",
+   "later life",
+   "later life"
   ],
   "hebrew": "פרישה",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "He enjoys his life after finishing a career.",
+    "He enjoys his later life.",
     "He enjoys his birthday."
    ],
    [
-    "She plans her life after finishing a career.",
+    "She plans her later life.",
     "She plans her wedding."
    ],
    [
-    "They look forward to life after finishing a career.",
+    "They look forward to later life.",
     "They look forward to wedding."
    ]
   ]
@@ -143,11 +143,11 @@
    "Wear an extra layer today."
   ],
   "plainMeaning": "a flat covering or level that lies over or under another",
-  "everyday": "flat covering over a surface",
+  "everyday": "coating",
   "everydays": [
-   "flat covering over a surface",
-   "flat covering over a surface",
-   "flat covering over a surface"
+   "coating",
+   "coating",
+   "coating"
   ],
   "hebrew": "שכבה",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "A thin flat covering over a surface of snow covered the road.",
+    "A thin coating of snow covered the road.",
     "A thin corner of snow covered the road."
    ],
    [
-    "Peel off the top flat covering over a surface.",
+    "Peel off the top coating.",
     "Peel off the top corner."
    ],
    [
-    "Wear an extra flat covering over a surface today.",
+    "Wear an extra coating today.",
     "Wear an extra edge today."
    ]
   ]
@@ -177,11 +177,11 @@
    "Add this topic to the agenda."
   ],
   "plainMeaning": "a list of the things to be discussed at a meeting",
-  "everyday": "list of things to discuss",
+  "everyday": "meeting list",
   "everydays": [
-   "list of things to discuss",
-   "list of things to discuss",
-   "list of things to discuss"
+   "meeting list",
+   "meeting list",
+   "meeting list"
   ],
   "hebrew": "סדר יום",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "The list of things to discuss has five items.",
+    "The meeting list has five items.",
     "The invoice has five items."
    ],
    [
-    "Please send the list of things to discuss before the meeting.",
+    "Please send the meeting list before the meeting.",
     "Please send the souvenir before the meeting."
    ],
    [
-    "Add this topic to the list of things to discuss.",
+    "Add this topic to the meeting list.",
     "Add this topic to the invoice."
    ]
   ]
@@ -211,11 +211,11 @@
    "This edition is sold out."
   ],
   "plainMeaning": "a version of a book or newspaper that is printed at one time",
-  "everyday": "version of a book printed at one time",
+  "everyday": "printing",
   "everydays": [
-   "version of a book printed at one time",
-   "version of a book printed at one time",
-   "version of a book printed at one time"
+   "printing",
+   "printing",
+   "printing"
   ],
   "hebrew": "מהדורה",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "I bought the first version of a book printed at one time.",
+    "I bought the first printing.",
     "I bought the first page."
    ],
    [
-    "The new version of a book printed at one time has color pictures.",
+    "The new printing has color pictures.",
     "The new author has color pictures."
    ],
    [
-    "This version of a book printed at one time is sold out.",
+    "This printing is sold out.",
     "This author is sold out."
    ]
   ]
@@ -245,11 +245,11 @@
    "Her publication was reviewed by critics."
   ],
   "plainMeaning": "a book, magazine or paper that is printed and sold",
-  "everyday": "book or magazine that is printed",
+  "everyday": "printed work",
   "everydays": [
-   "book or magazine that is printed",
-   "book or magazine that is printed",
-   "book or magazine that is printed"
+   "printed work",
+   "printed work",
+   "printed work"
   ],
   "hebrew": "פרסום",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "This book or magazine that is printed comes out every month.",
+    "This printed work comes out every month.",
     "This invention comes out every month."
    ],
    [
-    "The library keeps every book or magazine that is printed.",
+    "The library keeps every printed work.",
     "The library keeps every sculpture."
    ],
    [
-    "Her book or magazine that is printed was reviewed by critics.",
+    "Her printed work was reviewed by critics.",
     "Her sculpture was reviewed by critics."
    ]
   ]
@@ -279,11 +279,11 @@
    "The police closed the zone."
   ],
   "plainMeaning": "an area that is used for a special purpose",
-  "everyday": "area used for a special purpose",
+  "everyday": "district",
   "everydays": [
-   "area used for a special purpose",
-   "area used for a special purpose",
-   "area used for a special purpose"
+   "district",
+   "district",
+   "district"
   ],
   "hebrew": "אזור",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "Cars are not allowed in this area used for a special purpose.",
+    "Cars are not allowed in this district.",
     "Cars are not allowed in this sandwich."
    ],
    [
-    "The area used for a special purpose near the border is dangerous.",
+    "The district near the border is dangerous.",
     "The hat near the border is dangerous."
    ],
    [
-    "The police closed the area used for a special purpose.",
+    "The police closed the district.",
     "The police closed the hat."
    ]
   ]
@@ -313,11 +313,11 @@
    "The governor visited the town."
   ],
   "plainMeaning": "the person who is the leader of a state or region",
-  "everyday": "leader of a state",
+  "everyday": "state leader",
   "everydays": [
-   "leader of a state",
-   "leader of a state",
-   "leader of a state"
+   "state leader",
+   "state leader",
+   "state leader"
   ],
   "hebrew": "מושל",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "The leader of a state signed the law.",
+    "The state leader signed the law.",
     "The farmer signed the law."
    ],
    [
-    "The people voted for the leader of a state.",
+    "The people voted for the state leader.",
     "The people voted for the tourist."
    ],
    [
-    "The leader of a state visited the town.",
+    "The state leader visited the town.",
     "The tourist visited the town."
    ]
   ]
@@ -347,11 +347,11 @@
    "She wrote the formula on the board."
   ],
   "plainMeaning": "a rule in math or science that is written with letters and numbers",
-  "everyday": "rule written with letters and numbers",
+  "everyday": "equation",
   "everydays": [
-   "rule written with letters and numbers",
-   "rule written with letters and numbers",
-   "rule written with letters and numbers"
+   "equation",
+   "equation",
+   "equation"
   ],
   "hebrew": "נוסחה",
   "decoys": [
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "Use the rule written with letters and numbers to find the area.",
+    "Use the equation to find the area.",
     "Use the song to find the area."
    ],
    [
-    "The rule written with letters and numbers is easy to remember.",
+    "The equation is easy to remember.",
     "The map is easy to remember."
    ],
    [
-    "She wrote the rule written with letters and numbers on the board.",
+    "She wrote the equation on the board.",
     "She wrote the song on the board."
    ]
   ]
@@ -381,11 +381,11 @@
    "Rescue teams arrived after the disaster."
   ],
   "plainMeaning": "a very bad event, such as a flood, that causes great damage",
-  "everyday": "very bad event that causes great damage",
+  "everyday": "catastrophe",
   "everydays": [
-   "very bad event that causes great damage",
-   "very bad event that causes great damage",
-   "very bad event that causes great damage"
+   "catastrophe",
+   "catastrophe",
+   "catastrophe"
   ],
   "hebrew": "אסון",
   "decoys": [
@@ -394,15 +394,15 @@
   ],
   "pairs": [
    [
-    "The flood was a very bad event that causes great damage.",
+    "The flood was a catastrophe.",
     "The flood was a festival."
    ],
    [
-    "The very bad event that causes great damage destroyed the town.",
+    "The catastrophe destroyed the town.",
     "The festival destroyed the town."
    ],
    [
-    "Rescue teams arrived after the very bad event that causes great damage.",
+    "Rescue teams arrived after the catastrophe.",
     "Rescue teams arrived after the picnic."
    ]
   ]

@@ -2448,27 +2448,27 @@
       "We sat in the hall during the assembly."
     ],
     "plainMeaning": "a meeting of all the students and teachers in a school",
-    "everyday": "meeting of the whole school",
+    "everyday": "school meeting",
     "everydays": [
-      "meeting of the whole school",
-      "meeting of the whole school",
-      "meeting of the whole school"
+      "school meeting",
+      "school meeting",
+      "school meeting"
     ],
     "trueMeaningPair": {
-      "correct": "The principal spoke at the meeting of the whole school.",
+      "correct": "The principal spoke at the school meeting.",
       "flippedLogic": "The principal spoke at the lunch."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The principal spoke at the meeting of the whole school.",
+        "correct": "The principal spoke at the school meeting.",
         "flippedLogic": "The principal spoke at the lunch."
       },
       {
-        "correct": "The students gathered for the meeting of the whole school.",
+        "correct": "The students gathered for the school meeting.",
         "flippedLogic": "The students gathered for the exam."
       },
       {
-        "correct": "We sat in the hall during the meeting of the whole school.",
+        "correct": "We sat in the hall during the school meeting.",
         "flippedLogic": "We sat in the hall during the lunch."
       }
     ],
@@ -2487,27 +2487,27 @@
       "He forgot his assignment at home."
     ],
     "plainMeaning": "a piece of work that a teacher gives to students",
-    "everyday": "piece of work given by a teacher",
+    "everyday": "homework task",
     "everydays": [
-      "piece of work given by a teacher",
-      "piece of work given by a teacher",
-      "piece of work given by a teacher"
+      "homework task",
+      "homework task",
+      "homework task"
     ],
     "trueMeaningPair": {
-      "correct": "The piece of work given by a teacher is due on Monday.",
+      "correct": "The homework task is due on Monday.",
       "flippedLogic": "The lunch is due on Monday."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The piece of work given by a teacher is due on Monday.",
+        "correct": "The homework task is due on Monday.",
         "flippedLogic": "The lunch is due on Monday."
       },
       {
-        "correct": "She finished the piece of work given by a teacher.",
+        "correct": "She finished the homework task.",
         "flippedLogic": "She finished the vacation."
       },
       {
-        "correct": "He forgot his piece of work given by a teacher at home.",
+        "correct": "He forgot his homework task at home.",
         "flippedLogic": "He forgot his lunch at home."
       }
     ],

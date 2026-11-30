@@ -7,11 +7,11 @@
    "He forgot his assignment at home."
   ],
   "plainMeaning": "a piece of work that a teacher gives to students",
-  "everyday": "piece of work given by a teacher",
+  "everyday": "homework task",
   "everydays": [
-   "piece of work given by a teacher",
-   "piece of work given by a teacher",
-   "piece of work given by a teacher"
+   "homework task",
+   "homework task",
+   "homework task"
   ],
   "hebrew": "משימה",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The piece of work given by a teacher is due on Monday.",
+    "The homework task is due on Monday.",
     "The lunch is due on Monday."
    ],
    [
-    "She finished the piece of work given by a teacher.",
+    "She finished the homework task.",
     "She finished the vacation."
    ],
    [
-    "He forgot his piece of work given by a teacher at home.",
+    "He forgot his homework task at home.",
     "He forgot his lunch at home."
    ]
   ]
@@ -41,11 +41,11 @@
    "The curriculum is the same in every class."
   ],
   "plainMeaning": "all the subjects that a school teaches",
-  "everyday": "list of subjects taught in a school",
+  "everyday": "course list",
   "everydays": [
-   "list of subjects taught in a school",
-   "list of subjects taught in a school",
-   "list of subjects taught in a school"
+   "course list",
+   "course list",
+   "course list"
   ],
   "hebrew": "תכנית לימודים",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "The new list of subjects taught in a school includes coding.",
+    "The new course list includes coding.",
     "The new playground includes coding."
    ],
    [
-    "The school changed its list of subjects taught in a school.",
+    "The school changed its course list.",
     "The school changed its canteen."
    ],
    [
-    "The list of subjects taught in a school is the same in every class.",
+    "The course list is the same in every class.",
     "The playground is the same in every class."
    ]
   ]
@@ -75,11 +75,11 @@
    "We found the exit at the end of the hall."
   ],
   "plainMeaning": "a door or way out of a building or place",
-  "everyday": "door for leaving a place",
+  "everyday": "way out",
   "everydays": [
-   "door for leaving a place",
-   "door for leaving a place",
-   "door for leaving a place"
+   "way out",
+   "way out",
+   "way out"
   ],
   "hebrew": "יציאה",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "Use the nearest door for leaving a place.",
+    "Use the nearest way out.",
     "Use the nearest wall."
    ],
    [
-    "The door for leaving a place was blocked.",
+    "The way out was blocked.",
     "The window was blocked."
    ],
    [
-    "We found the door for leaving a place at the end of the hall.",
+    "We found the way out at the end of the hall.",
     "We found the wall at the end of the hall."
    ]
   ]
@@ -109,11 +109,11 @@
    "He lived in the illusion that he was safe."
   ],
   "plainMeaning": "something that seems real or true but is not",
-  "everyday": "false impression",
+  "everyday": "false image",
   "everydays": [
-   "false impression",
-   "false impression",
-   "false impression"
+   "false image",
+   "false image",
+   "false image"
   ],
   "hebrew": "אשליה",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The mirrors give the false impression of more space.",
+    "The mirrors give the false image of more space.",
     "The mirrors give the fact of more space."
    ],
    [
-    "The false impression fooled everyone.",
+    "The false image fooled everyone.",
     "The proof fooled everyone."
    ],
    [
-    "He lived in the false impression that he was safe.",
+    "He lived in the false image that he was safe.",
     "He lived in the proof that he was safe."
    ]
   ]
@@ -143,11 +143,11 @@
    "The farm uses irrigation from the river."
   ],
   "plainMeaning": "the act of bringing water to fields so that crops can grow",
-  "everyday": "bringing water to fields",
+  "everyday": "watering",
   "everydays": [
-   "bringing water to fields",
-   "bringing water to fields",
-   "bringing water to fields"
+   "watering",
+   "watering",
+   "watering"
   ],
   "hebrew": "השקיה",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "Farmers depend on bringing water to fields.",
+    "Farmers depend on watering.",
     "Farmers depend on harvest."
    ],
    [
-    "The desert needs bringing water to fields.",
+    "The desert needs watering.",
     "The desert needs fence."
    ],
    [
-    "The farm uses bringing water to fields from the river.",
+    "The farm uses watering from the river.",
     "The farm uses harvest from the river."
    ]
   ]
@@ -177,11 +177,11 @@
    "He joined a seminar on history."
   ],
   "plainMeaning": "a small class in which students discuss a topic with a teacher",
-  "everyday": "small class where students discuss a topic",
+  "everyday": "study group",
   "everydays": [
-   "small class where students discuss a topic",
-   "small class where students discuss a topic",
-   "small class where students discuss a topic"
+   "study group",
+   "study group",
+   "study group"
   ],
   "hebrew": "סמינר",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "She presented her work at the small class where students discuss a topic.",
+    "She presented her work at the study group.",
     "She presented her work at the concert."
    ],
    [
-    "The small class where students discuss a topic meets on Thursdays.",
+    "The study group meets on Thursdays.",
     "The party meets on Thursdays."
    ],
    [
-    "He joined a small class where students discuss a topic on history.",
+    "He joined a study group on history.",
     "He joined a party on history."
    ]
   ]
@@ -211,11 +211,11 @@
    "She defended her thesis last week."
   ],
   "plainMeaning": "a long piece of writing that a student does to get a university degree",
-  "everyday": "long paper written for a university degree",
+  "everyday": "long essay",
   "everydays": [
-   "long paper written for a university degree",
-   "long paper written for a university degree",
-   "long paper written for a university degree"
+   "long essay",
+   "long essay",
+   "long essay"
   ],
   "hebrew": "תזה",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "He is writing his long paper written for a university degree.",
+    "He is writing his long essay.",
     "He is writing his poem."
    ],
    [
-    "The long paper written for a university degree has two hundred pages.",
+    "The long essay has two hundred pages.",
     "The contract has two hundred pages."
    ],
    [
-    "She defended her long paper written for a university degree last week.",
+    "She defended her long essay last week.",
     "She defended her poem last week."
    ]
   ]
@@ -245,11 +245,11 @@
    "He gets this trait from his father."
   ],
   "plainMeaning": "a quality that is part of a person's character",
-  "everyday": "quality in a person's character",
+  "everyday": "quirk",
   "everydays": [
-   "quality in a person's character",
-   "quality in a person's character",
-   "quality in a person's character"
+   "quirk",
+   "quirk",
+   "quirk"
   ],
   "hebrew": "תכונה",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "Honesty is a good quality in a person's character.",
+    "Honesty is a good quirk.",
     "Honesty is a good tool."
    ],
    [
-    "Her best quality in a person's character is patience.",
+    "Her best quirk is patience.",
     "Her best scar is patience."
    ],
    [
-    "He gets this quality in a person's character from his father.",
+    "He gets this quirk from his father.",
     "He gets this scar from his father."
    ]
   ]
@@ -279,11 +279,11 @@
    "The pathway was covered with snow."
   ],
   "plainMeaning": "a narrow path for walking",
-  "everyday": "narrow path",
+  "everyday": "trail",
   "everydays": [
-   "narrow path",
-   "narrow path",
-   "narrow path"
+   "trail",
+   "trail",
+   "trail"
   ],
   "hebrew": "שביל",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "We walked along the narrow path.",
+    "We walked along the trail.",
     "We walked along the wall."
    ],
    [
-    "A narrow path leads to the lake.",
+    "A trail leads to the lake.",
     "A roof leads to the lake."
    ],
    [
-    "The narrow path was covered with snow.",
+    "The trail was covered with snow.",
     "The roof was covered with snow."
    ]
   ]
@@ -313,11 +313,11 @@
    "Age brings wisdom."
   ],
   "plainMeaning": "good judgment that comes from age and experience",
-  "everyday": "good judgment that comes from experience",
+  "everyday": "good sense",
   "everydays": [
-   "good judgment that comes from experience",
-   "good judgment that comes from experience",
-   "good judgment that comes from experience"
+   "good sense",
+   "good sense",
+   "good sense"
   ],
   "hebrew": "חוכמה",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "The old man shared his good judgment that comes from experience.",
+    "The old man shared his good sense.",
     "The old man shared his wealth."
    ],
    [
-    "People respect his good judgment that comes from experience.",
+    "People respect his good sense.",
     "People respect his speed."
    ],
    [
-    "Age brings good judgment that comes from experience.",
+    "Age brings good sense.",
     "Age brings wealth."
    ]
   ]

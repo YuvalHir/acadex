@@ -394,27 +394,27 @@
       "The supplier raised its prices."
     ],
     "plainMeaning": "a business that sells goods to shops or factories",
-    "everyday": "business that sells goods to shops",
+    "everyday": "wholesaler",
     "everydays": [
-      "business that sells goods to shops",
-      "business that sells goods to shops",
-      "business that sells goods to shops"
+      "wholesaler",
+      "wholesaler",
+      "wholesaler"
     ],
     "trueMeaningPair": {
-      "correct": "The business that sells goods to shops delivers fruit every week.",
+      "correct": "The wholesaler delivers fruit every week.",
       "flippedLogic": "The customer delivers fruit every week."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The business that sells goods to shops delivers fruit every week.",
+        "correct": "The wholesaler delivers fruit every week.",
         "flippedLogic": "The customer delivers fruit every week."
       },
       {
-        "correct": "We changed our business that sells goods to shops.",
+        "correct": "We changed our wholesaler.",
         "flippedLogic": "We changed our doctor."
       },
       {
-        "correct": "The business that sells goods to shops raised its prices.",
+        "correct": "The wholesaler raised its prices.",
         "flippedLogic": "The customer raised its prices."
       }
     ],
@@ -433,27 +433,27 @@
       "He received a prize for his story."
     ],
     "plainMeaning": "a reward that is given to the winner of a contest",
-    "everyday": "reward for winning",
+    "everyday": "award",
     "everydays": [
-      "reward for winning",
-      "reward for winning",
-      "reward for winning"
+      "award",
+      "award",
+      "award"
     ],
     "trueMeaningPair": {
-      "correct": "She won first reward for winning.",
+      "correct": "She won first award.",
       "flippedLogic": "She won first penalty."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She won first reward for winning.",
+        "correct": "She won first award.",
         "flippedLogic": "She won first penalty."
       },
       {
-        "correct": "The reward for winning was a new bike.",
+        "correct": "The award was a new bike.",
         "flippedLogic": "The penalty was a new bike."
       },
       {
-        "correct": "He received a reward for winning for his story.",
+        "correct": "He received an award for his story.",
         "flippedLogic": "He received a ticket for his story."
       }
     ],
@@ -511,27 +511,27 @@
       "Do not compare yourself with every peer."
     ],
     "plainMeaning": "a person who is the same age or has the same position as you",
-    "everyday": "person of the same age",
+    "everyday": "equal",
     "everydays": [
-      "person of the same age",
-      "person of the same age",
-      "person of the same age"
+      "equal",
+      "equal",
+      "equal"
     ],
     "trueMeaningPair": {
-      "correct": "He asked a person of the same age for help.",
+      "correct": "He asked an equal for help.",
       "flippedLogic": "He asked a teacher for help."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He asked a person of the same age for help.",
+        "correct": "He asked an equal for help.",
         "flippedLogic": "He asked a teacher for help."
       },
       {
-        "correct": "Her person of the same age got the same grade.",
+        "correct": "Her equal got the same grade.",
         "flippedLogic": "Her teacher got the same grade."
       },
       {
-        "correct": "Do not compare yourself with every person of the same age.",
+        "correct": "Do not compare yourself with every equal.",
         "flippedLogic": "Do not compare yourself with every parent."
       }
     ],
@@ -901,27 +901,27 @@
       "They look forward to retirement."
     ],
     "plainMeaning": "the time of life after a person stops working",
-    "everyday": "life after finishing a career",
+    "everyday": "later life",
     "everydays": [
-      "life after finishing a career",
-      "life after finishing a career",
-      "life after finishing a career"
+      "later life",
+      "later life",
+      "later life"
     ],
     "trueMeaningPair": {
-      "correct": "He enjoys his life after finishing a career.",
+      "correct": "He enjoys his later life.",
       "flippedLogic": "He enjoys his birthday."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He enjoys his life after finishing a career.",
+        "correct": "He enjoys his later life.",
         "flippedLogic": "He enjoys his birthday."
       },
       {
-        "correct": "She plans her life after finishing a career.",
+        "correct": "She plans her later life.",
         "flippedLogic": "She plans her wedding."
       },
       {
-        "correct": "They look forward to life after finishing a career.",
+        "correct": "They look forward to later life.",
         "flippedLogic": "They look forward to wedding."
       }
     ],
@@ -1120,27 +1120,27 @@
       "Wear an extra layer today."
     ],
     "plainMeaning": "a flat covering or level that lies over or under another",
-    "everyday": "flat covering over a surface",
+    "everyday": "coating",
     "everydays": [
-      "flat covering over a surface",
-      "flat covering over a surface",
-      "flat covering over a surface"
+      "coating",
+      "coating",
+      "coating"
     ],
     "trueMeaningPair": {
-      "correct": "A thin flat covering over a surface of snow covered the road.",
+      "correct": "A thin coating of snow covered the road.",
       "flippedLogic": "A thin corner of snow covered the road."
     },
     "trueMeaningPairs": [
       {
-        "correct": "A thin flat covering over a surface of snow covered the road.",
+        "correct": "A thin coating of snow covered the road.",
         "flippedLogic": "A thin corner of snow covered the road."
       },
       {
-        "correct": "Peel off the top flat covering over a surface.",
+        "correct": "Peel off the top coating.",
         "flippedLogic": "Peel off the top corner."
       },
       {
-        "correct": "Wear an extra flat covering over a surface today.",
+        "correct": "Wear an extra coating today.",
         "flippedLogic": "Wear an extra edge today."
       }
     ],
@@ -1328,27 +1328,27 @@
       "Add this topic to the agenda."
     ],
     "plainMeaning": "a list of the things to be discussed at a meeting",
-    "everyday": "list of things to discuss",
+    "everyday": "meeting list",
     "everydays": [
-      "list of things to discuss",
-      "list of things to discuss",
-      "list of things to discuss"
+      "meeting list",
+      "meeting list",
+      "meeting list"
     ],
     "trueMeaningPair": {
-      "correct": "The list of things to discuss has five items.",
+      "correct": "The meeting list has five items.",
       "flippedLogic": "The invoice has five items."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The list of things to discuss has five items.",
+        "correct": "The meeting list has five items.",
         "flippedLogic": "The invoice has five items."
       },
       {
-        "correct": "Please send the list of things to discuss before the meeting.",
+        "correct": "Please send the meeting list before the meeting.",
         "flippedLogic": "Please send the souvenir before the meeting."
       },
       {
-        "correct": "Add this topic to the list of things to discuss.",
+        "correct": "Add this topic to the meeting list.",
         "flippedLogic": "Add this topic to the invoice."
       }
     ],
@@ -1406,27 +1406,27 @@
       "This edition is sold out."
     ],
     "plainMeaning": "a version of a book or newspaper that is printed at one time",
-    "everyday": "version of a book printed at one time",
+    "everyday": "printing",
     "everydays": [
-      "version of a book printed at one time",
-      "version of a book printed at one time",
-      "version of a book printed at one time"
+      "printing",
+      "printing",
+      "printing"
     ],
     "trueMeaningPair": {
-      "correct": "I bought the first version of a book printed at one time.",
+      "correct": "I bought the first printing.",
       "flippedLogic": "I bought the first page."
     },
     "trueMeaningPairs": [
       {
-        "correct": "I bought the first version of a book printed at one time.",
+        "correct": "I bought the first printing.",
         "flippedLogic": "I bought the first page."
       },
       {
-        "correct": "The new version of a book printed at one time has color pictures.",
+        "correct": "The new printing has color pictures.",
         "flippedLogic": "The new author has color pictures."
       },
       {
-        "correct": "This version of a book printed at one time is sold out.",
+        "correct": "This printing is sold out.",
         "flippedLogic": "This author is sold out."
       }
     ],
@@ -1725,27 +1725,27 @@
       "Her publication was reviewed by critics."
     ],
     "plainMeaning": "a book, magazine or paper that is printed and sold",
-    "everyday": "book or magazine that is printed",
+    "everyday": "printed work",
     "everydays": [
-      "book or magazine that is printed",
-      "book or magazine that is printed",
-      "book or magazine that is printed"
+      "printed work",
+      "printed work",
+      "printed work"
     ],
     "trueMeaningPair": {
-      "correct": "This book or magazine that is printed comes out every month.",
+      "correct": "This printed work comes out every month.",
       "flippedLogic": "This invention comes out every month."
     },
     "trueMeaningPairs": [
       {
-        "correct": "This book or magazine that is printed comes out every month.",
+        "correct": "This printed work comes out every month.",
         "flippedLogic": "This invention comes out every month."
       },
       {
-        "correct": "The library keeps every book or magazine that is printed.",
+        "correct": "The library keeps every printed work.",
         "flippedLogic": "The library keeps every sculpture."
       },
       {
-        "correct": "Her book or magazine that is printed was reviewed by critics.",
+        "correct": "Her printed work was reviewed by critics.",
         "flippedLogic": "Her sculpture was reviewed by critics."
       }
     ],
@@ -1876,27 +1876,27 @@
       "The police closed the zone."
     ],
     "plainMeaning": "an area that is used for a special purpose",
-    "everyday": "area used for a special purpose",
+    "everyday": "district",
     "everydays": [
-      "area used for a special purpose",
-      "area used for a special purpose",
-      "area used for a special purpose"
+      "district",
+      "district",
+      "district"
     ],
     "trueMeaningPair": {
-      "correct": "Cars are not allowed in this area used for a special purpose.",
+      "correct": "Cars are not allowed in this district.",
       "flippedLogic": "Cars are not allowed in this sandwich."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Cars are not allowed in this area used for a special purpose.",
+        "correct": "Cars are not allowed in this district.",
         "flippedLogic": "Cars are not allowed in this sandwich."
       },
       {
-        "correct": "The area used for a special purpose near the border is dangerous.",
+        "correct": "The district near the border is dangerous.",
         "flippedLogic": "The hat near the border is dangerous."
       },
       {
-        "correct": "The police closed the area used for a special purpose.",
+        "correct": "The police closed the district.",
         "flippedLogic": "The police closed the hat."
       }
     ],
@@ -2195,27 +2195,27 @@
       "The governor visited the town."
     ],
     "plainMeaning": "the person who is the leader of a state or region",
-    "everyday": "leader of a state",
+    "everyday": "state leader",
     "everydays": [
-      "leader of a state",
-      "leader of a state",
-      "leader of a state"
+      "state leader",
+      "state leader",
+      "state leader"
     ],
     "trueMeaningPair": {
-      "correct": "The leader of a state signed the law.",
+      "correct": "The state leader signed the law.",
       "flippedLogic": "The farmer signed the law."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The leader of a state signed the law.",
+        "correct": "The state leader signed the law.",
         "flippedLogic": "The farmer signed the law."
       },
       {
-        "correct": "The people voted for the leader of a state.",
+        "correct": "The people voted for the state leader.",
         "flippedLogic": "The people voted for the tourist."
       },
       {
-        "correct": "The leader of a state visited the town.",
+        "correct": "The state leader visited the town.",
         "flippedLogic": "The tourist visited the town."
       }
     ],
@@ -3935,27 +3935,27 @@
       "She wrote the formula on the board."
     ],
     "plainMeaning": "a rule in math or science that is written with letters and numbers",
-    "everyday": "rule written with letters and numbers",
+    "everyday": "equation",
     "everydays": [
-      "rule written with letters and numbers",
-      "rule written with letters and numbers",
-      "rule written with letters and numbers"
+      "equation",
+      "equation",
+      "equation"
     ],
     "trueMeaningPair": {
-      "correct": "Use the rule written with letters and numbers to find the area.",
+      "correct": "Use the equation to find the area.",
       "flippedLogic": "Use the song to find the area."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Use the rule written with letters and numbers to find the area.",
+        "correct": "Use the equation to find the area.",
         "flippedLogic": "Use the song to find the area."
       },
       {
-        "correct": "The rule written with letters and numbers is easy to remember.",
+        "correct": "The equation is easy to remember.",
         "flippedLogic": "The map is easy to remember."
       },
       {
-        "correct": "She wrote the rule written with letters and numbers on the board.",
+        "correct": "She wrote the equation on the board.",
         "flippedLogic": "She wrote the song on the board."
       }
     ],
@@ -4042,27 +4042,27 @@
       "The new job changed his routine."
     ],
     "plainMeaning": "the usual way that you do things every day",
-    "everyday": "usual way of doing things every day",
+    "everyday": "daily habit",
     "everydays": [
-      "usual way of doing things every day",
-      "usual way of doing things every day",
-      "usual way of doing things every day"
+      "daily habit",
+      "daily habit",
+      "daily habit"
     ],
     "trueMeaningPair": {
-      "correct": "He broke his usual way of doing things every day.",
+      "correct": "He broke his daily habit.",
       "flippedLogic": "He broke his surprise."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He broke his usual way of doing things every day.",
+        "correct": "He broke his daily habit.",
         "flippedLogic": "He broke his surprise."
       },
       {
-        "correct": "Exercise is part of her usual way of doing things every day.",
+        "correct": "Exercise is part of her daily habit.",
         "flippedLogic": "Exercise is part of her accident."
       },
       {
-        "correct": "The new job changed his usual way of doing things every day.",
+        "correct": "The new job changed his daily habit.",
         "flippedLogic": "The new job changed his surprise."
       }
     ],
@@ -4490,27 +4490,27 @@
       "Rescue teams arrived after the disaster."
     ],
     "plainMeaning": "a very bad event, such as a flood, that causes great damage",
-    "everyday": "very bad event that causes great damage",
+    "everyday": "catastrophe",
     "everydays": [
-      "very bad event that causes great damage",
-      "very bad event that causes great damage",
-      "very bad event that causes great damage"
+      "catastrophe",
+      "catastrophe",
+      "catastrophe"
     ],
     "trueMeaningPair": {
-      "correct": "The flood was a very bad event that causes great damage.",
+      "correct": "The flood was a catastrophe.",
       "flippedLogic": "The flood was a festival."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The flood was a very bad event that causes great damage.",
+        "correct": "The flood was a catastrophe.",
         "flippedLogic": "The flood was a festival."
       },
       {
-        "correct": "The very bad event that causes great damage destroyed the town.",
+        "correct": "The catastrophe destroyed the town.",
         "flippedLogic": "The festival destroyed the town."
       },
       {
-        "correct": "Rescue teams arrived after the very bad event that causes great damage.",
+        "correct": "Rescue teams arrived after the catastrophe.",
         "flippedLogic": "Rescue teams arrived after the picnic."
       }
     ],
@@ -4614,27 +4614,27 @@
       "The terrorist was caught at the airport."
     ],
     "plainMeaning": "a person who uses violence to frighten people for a political reason",
-    "everyday": "person who uses violence to frighten people",
+    "everyday": "violent extremist",
     "everydays": [
-      "person who uses violence to frighten people",
-      "person who uses violence to frighten people",
-      "person who uses violence to frighten people"
+      "violent extremist",
+      "violent extremist",
+      "violent extremist"
     ],
     "trueMeaningPair": {
-      "correct": "The police arrested the person who uses violence to frighten people.",
+      "correct": "The police arrested the violent extremist.",
       "flippedLogic": "The police arrested the teacher."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The police arrested the person who uses violence to frighten people.",
+        "correct": "The police arrested the violent extremist.",
         "flippedLogic": "The police arrested the teacher."
       },
       {
-        "correct": "A person who uses violence to frighten people planted the bomb.",
+        "correct": "A violent extremist planted the bomb.",
         "flippedLogic": "A neighbor planted the bomb."
       },
       {
-        "correct": "The person who uses violence to frighten people was caught at the airport.",
+        "correct": "The violent extremist was caught at the airport.",
         "flippedLogic": "The neighbor was caught at the airport."
       }
     ],
@@ -6221,27 +6221,27 @@
       "The symbol is on the flag."
     ],
     "plainMeaning": "a sign, shape or object that stands for an idea",
-    "everyday": "sign that stands for an idea",
+    "everyday": "emblem",
     "everydays": [
-      "sign that stands for an idea",
-      "sign that stands for an idea",
-      "sign that stands for an idea"
+      "emblem",
+      "emblem",
+      "emblem"
     ],
     "trueMeaningPair": {
-      "correct": "The dove is a sign that stands for an idea of peace.",
+      "correct": "The dove is an emblem of peace.",
       "flippedLogic": "The dove is a shadow of peace."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The dove is a sign that stands for an idea of peace.",
+        "correct": "The dove is an emblem of peace.",
         "flippedLogic": "The dove is a shadow of peace."
       },
       {
-        "correct": "What does this sign that stands for an idea mean?",
+        "correct": "What does this emblem mean?",
         "flippedLogic": "What does this echo mean?"
       },
       {
-        "correct": "The sign that stands for an idea is on the flag.",
+        "correct": "The emblem is on the flag.",
         "flippedLogic": "The echo is on the flag."
       }
     ],
@@ -6650,27 +6650,27 @@
       "The designer chose bright colors."
     ],
     "plainMeaning": "a person whose job is to plan how things will look",
-    "everyday": "person who plans how things will look",
+    "everyday": "stylist",
     "everydays": [
-      "person who plans how things will look",
-      "person who plans how things will look",
-      "person who plans how things will look"
+      "stylist",
+      "stylist",
+      "stylist"
     ],
     "trueMeaningPair": {
-      "correct": "The person who plans how things will look drew the dress.",
+      "correct": "The stylist drew the dress.",
       "flippedLogic": "The plumber drew the dress."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The person who plans how things will look drew the dress.",
+        "correct": "The stylist drew the dress.",
         "flippedLogic": "The plumber drew the dress."
       },
       {
-        "correct": "She works as a person who plans how things will look.",
+        "correct": "She works as a stylist.",
         "flippedLogic": "She works as a pilot."
       },
       {
-        "correct": "The person who plans how things will look chose bright colors.",
+        "correct": "The stylist chose bright colors.",
         "flippedLogic": "The plumber chose bright colors."
       }
     ],
@@ -7001,27 +7001,27 @@
       "They spent their wealth on a castle."
     ],
     "plainMeaning": "a large amount of money and things that you own",
-    "everyday": "large amount of money and property",
+    "everyday": "riches",
     "everydays": [
-      "large amount of money and property",
-      "large amount of money and property",
-      "large amount of money and property"
+      "riches",
+      "riches",
+      "riches"
     ],
     "trueMeaningPair": {
-      "correct": "The large amount of money and property of the family grew.",
+      "correct": "The riches of the family grew.",
       "flippedLogic": "The hunger of the family grew."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The large amount of money and property of the family grew.",
+        "correct": "The riches of the family grew.",
         "flippedLogic": "The hunger of the family grew."
       },
       {
-        "correct": "Health is more important than large amount of money and property.",
+        "correct": "Health is more important than riches.",
         "flippedLogic": "Health is more important than noise."
       },
       {
-        "correct": "They spent their large amount of money and property on a castle.",
+        "correct": "They spent their riches on a castle.",
         "flippedLogic": "They spent their noise on a castle."
       }
     ],
@@ -7398,27 +7398,27 @@
       "She chose a small breed."
     ],
     "plainMeaning": "a particular kind of dog, cow or other animal",
-    "everyday": "kind of dog or other animal",
+    "everyday": "kind",
     "everydays": [
-      "kind of dog or other animal",
-      "kind of dog or other animal",
-      "kind of dog or other animal"
+      "kind",
+      "kind",
+      "kind"
     ],
     "trueMeaningPair": {
-      "correct": "What kind of dog or other animal is your dog?",
+      "correct": "What kind is your dog?",
       "flippedLogic": "What color is your dog?"
     },
     "trueMeaningPairs": [
       {
-        "correct": "What kind of dog or other animal is your dog?",
+        "correct": "What kind is your dog?",
         "flippedLogic": "What color is your dog?"
       },
       {
-        "correct": "This kind of dog or other animal has long ears.",
+        "correct": "This kind has long ears.",
         "flippedLogic": "This owner has long ears."
       },
       {
-        "correct": "She chose a small kind of dog or other animal.",
+        "correct": "She chose a small kind.",
         "flippedLogic": "She chose a small owner."
       }
     ],
@@ -7936,27 +7936,27 @@
       "He thanked the competitor after the race."
     ],
     "plainMeaning": "a person or team that tries to win against others",
-    "everyday": "person who tries to win against others",
+    "everyday": "rival",
     "everydays": [
-      "person who tries to win against others",
-      "person who tries to win against others",
-      "person who tries to win against others"
+      "rival",
+      "rival",
+      "rival"
     ],
     "trueMeaningPair": {
-      "correct": "She beat every person who tries to win against others.",
+      "correct": "She beat every rival.",
       "flippedLogic": "She beat every judge."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She beat every person who tries to win against others.",
+        "correct": "She beat every rival.",
         "flippedLogic": "She beat every judge."
       },
       {
-        "correct": "The person who tries to win against others crossed the line first.",
+        "correct": "The rival crossed the line first.",
         "flippedLogic": "The referee crossed the line first."
       },
       {
-        "correct": "He thanked the person who tries to win against others after the race.",
+        "correct": "He thanked the rival after the race.",
         "flippedLogic": "He thanked the judge after the race."
       }
     ],
@@ -9347,27 +9347,27 @@
       "The infection spread quickly."
     ],
     "plainMeaning": "an illness that is caused by germs",
-    "everyday": "illness caused by germs",
+    "everyday": "illness",
     "everydays": [
-      "illness caused by germs",
-      "illness caused by germs",
-      "illness caused by germs"
+      "illness",
+      "illness",
+      "illness"
     ],
     "trueMeaningPair": {
-      "correct": "The wound got an illness caused by germs.",
+      "correct": "The wound got an illness.",
       "flippedLogic": "The wound got an accident."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The wound got an illness caused by germs.",
+        "correct": "The wound got an illness.",
         "flippedLogic": "The wound got an accident."
       },
       {
-        "correct": "She took medicine for the illness caused by germs.",
+        "correct": "She took medicine for the illness.",
         "flippedLogic": "She took medicine for the blanket."
       },
       {
-        "correct": "The illness caused by germs spread quickly.",
+        "correct": "The illness spread quickly.",
         "flippedLogic": "The blanket spread quickly."
       }
     ],
@@ -10419,27 +10419,27 @@
       "We thanked the sponsor."
     ],
     "plainMeaning": "a person or company that pays for an event or a team",
-    "everyday": "company that pays for an event",
+    "everyday": "backer",
     "everydays": [
-      "company that pays for an event",
-      "company that pays for an event",
-      "company that pays for an event"
+      "backer",
+      "backer",
+      "backer"
     ],
     "trueMeaningPair": {
-      "correct": "The company that pays for an event paid for the race.",
+      "correct": "The backer paid for the race.",
       "flippedLogic": "The spectator paid for the race."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The company that pays for an event paid for the race.",
+        "correct": "The backer paid for the race.",
         "flippedLogic": "The spectator paid for the race."
       },
       {
-        "correct": "Our main company that pays for an event is a bank.",
+        "correct": "Our main backer is a bank.",
         "flippedLogic": "Our main cook is a bank."
       },
       {
-        "correct": "We thanked the company that pays for an event.",
+        "correct": "We thanked the backer.",
         "flippedLogic": "We thanked the cook."
       }
     ],
@@ -10531,27 +10531,27 @@
       "She became a dealer in old coins."
     ],
     "plainMeaning": "a person whose job is to buy and sell goods",
-    "everyday": "person who buys and sells goods",
+    "everyday": "trader",
     "everydays": [
-      "person who buys and sells goods",
-      "person who buys and sells goods",
-      "person who buys and sells goods"
+      "trader",
+      "trader",
+      "trader"
     ],
     "trueMeaningPair": {
-      "correct": "He sold his painting to a person who buys and sells goods.",
+      "correct": "He sold his painting to a trader.",
       "flippedLogic": "He sold his painting to a baker."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He sold his painting to a person who buys and sells goods.",
+        "correct": "He sold his painting to a trader.",
         "flippedLogic": "He sold his painting to a baker."
       },
       {
-        "correct": "The person who buys and sells goods offered a fair price.",
+        "correct": "The trader offered a fair price.",
         "flippedLogic": "The guest offered a fair price."
       },
       {
-        "correct": "She became a person who buys and sells goods in old coins.",
+        "correct": "She became a trader in old coins.",
         "flippedLogic": "She became a baker in old coins."
       }
     ],
@@ -10609,27 +10609,27 @@
       "She did not want to be a burden."
     ],
     "plainMeaning": "a heavy load or a worry that is hard to carry",
-    "everyday": "heavy load that is hard to carry",
+    "everyday": "heavy load",
     "everydays": [
-      "heavy load that is hard to carry",
-      "heavy load that is hard to carry",
-      "heavy load that is hard to carry"
+      "heavy load",
+      "heavy load",
+      "heavy load"
     ],
     "trueMeaningPair": {
-      "correct": "He carried the heavy load that is hard to carry up the hill.",
+      "correct": "He carried the heavy load up the hill.",
       "flippedLogic": "He carried the pillow up the hill."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He carried the heavy load that is hard to carry up the hill.",
+        "correct": "He carried the heavy load up the hill.",
         "flippedLogic": "He carried the pillow up the hill."
       },
       {
-        "correct": "The debt became a heavy load that is hard to carry.",
+        "correct": "The debt became a heavy load.",
         "flippedLogic": "The debt became a reward."
       },
       {
-        "correct": "She did not want to be a heavy load that is hard to carry.",
+        "correct": "She did not want to be a heavy load.",
         "flippedLogic": "She did not want to be a pillow."
       }
     ],
@@ -11077,27 +11077,27 @@
       "The class discussed Greek philosophy."
     ],
     "plainMeaning": "the study of big questions about life, truth and knowledge",
-    "everyday": "study of big questions about life",
+    "everyday": "deep thinking",
     "everydays": [
-      "the big questions about life",
-      "books on the big questions of life",
-      "ideas about the big questions of life"
+      "deep thinking",
+      "deep thinking",
+      "deep thinking"
     ],
     "trueMeaningPair": {
-      "correct": "He studies the big questions about life at university.",
+      "correct": "He studies deep thinking at university.",
       "flippedLogic": "He studies soccer at university."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He studies the big questions about life at university.",
+        "correct": "He studies deep thinking at university.",
         "flippedLogic": "He studies soccer at university."
       },
       {
-        "correct": "She likes to read books on the big questions of life.",
+        "correct": "She likes to read deep thinking.",
         "flippedLogic": "She likes to read gardening."
       },
       {
-        "correct": "The class discussed Greek ideas about the big questions of life.",
+        "correct": "The class discussed Greek deep thinking.",
         "flippedLogic": "The class discussed Greek soccer."
       }
     ],
@@ -11625,27 +11625,27 @@
       "She checked the deposit on her phone."
     ],
     "plainMeaning": "money that you put into a bank account",
-    "everyday": "payment into a bank account",
+    "everyday": "payment",
     "everydays": [
-      "payment into a bank account",
-      "payment into a bank account",
-      "payment into a bank account"
+      "payment",
+      "payment",
+      "payment"
     ],
     "trueMeaningPair": {
-      "correct": "He made a payment into a bank account at the bank.",
+      "correct": "He made a payment at the bank.",
       "flippedLogic": "He made a bill at the bank."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He made a payment into a bank account at the bank.",
+        "correct": "He made a payment at the bank.",
         "flippedLogic": "He made a bill at the bank."
       },
       {
-        "correct": "The payment into a bank account reached her account.",
+        "correct": "The payment reached her account.",
         "flippedLogic": "The tax reached her account."
       },
       {
-        "correct": "She checked the payment into a bank account on her phone.",
+        "correct": "She checked the payment on her phone.",
         "flippedLogic": "She checked the bill on her phone."
       }
     ],
@@ -11749,27 +11749,27 @@
       "The summary is only one page."
     ],
     "plainMeaning": "a short version of something that gives only the main points",
-    "everyday": "short version with the main points",
+    "everyday": "short recap",
     "everydays": [
-      "short version with the main points",
-      "short version with the main points",
-      "short version with the main points"
+      "short recap",
+      "short recap",
+      "short recap"
     ],
     "trueMeaningPair": {
-      "correct": "Write a short version with the main points of the story.",
+      "correct": "Write a short recap of the story.",
       "flippedLogic": "Write a headline of the story."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Write a short version with the main points of the story.",
+        "correct": "Write a short recap of the story.",
         "flippedLogic": "Write a headline of the story."
       },
       {
-        "correct": "She read a short version with the main points of the book.",
+        "correct": "She read a short recap of the book.",
         "flippedLogic": "She read a question of the book."
       },
       {
-        "correct": "The short version with the main points is only one page.",
+        "correct": "The short recap is only one page.",
         "flippedLogic": "The headline is only one page."
       }
     ],
@@ -12543,27 +12543,27 @@
       "Music can reduce anxiety."
     ],
     "plainMeaning": "a strong feeling of worry or fear",
-    "everyday": "strong worry",
+    "everyday": "worry",
     "everydays": [
-      "strong worry",
-      "strong worry",
-      "strong worry"
+      "worry",
+      "worry",
+      "worry"
     ],
     "trueMeaningPair": {
-      "correct": "She felt strong worry before the exam.",
+      "correct": "She felt worry before the exam.",
       "flippedLogic": "She felt joy before the exam."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She felt strong worry before the exam.",
+        "correct": "She felt worry before the exam.",
         "flippedLogic": "She felt joy before the exam."
       },
       {
-        "correct": "His strong worry kept him awake.",
+        "correct": "His worry kept him awake.",
         "flippedLogic": "His hunger kept him awake."
       },
       {
-        "correct": "Music can reduce strong worry.",
+        "correct": "Music can reduce worry.",
         "flippedLogic": "Music can reduce hunger."
       }
     ],
@@ -13632,27 +13632,27 @@
       "Each country has its own custom."
     ],
     "plainMeaning": "a tradition that people in a place or group follow",
-    "everyday": "tradition that a group follows",
+    "everyday": "tradition",
     "everydays": [
-      "tradition that a group follows",
-      "tradition that a group follows",
-      "tradition that a group follows"
+      "tradition",
+      "tradition",
+      "tradition"
     ],
     "trueMeaningPair": {
-      "correct": "It is a tradition that a group follows to remove your shoes.",
+      "correct": "It is a tradition to remove your shoes.",
       "flippedLogic": "It is a machine to remove your shoes."
     },
     "trueMeaningPairs": [
       {
-        "correct": "It is a tradition that a group follows to remove your shoes.",
+        "correct": "It is a tradition to remove your shoes.",
         "flippedLogic": "It is a machine to remove your shoes."
       },
       {
-        "correct": "This tradition that a group follows began long ago.",
+        "correct": "This tradition began long ago.",
         "flippedLogic": "This coin began long ago."
       },
       {
-        "correct": "Each country has its own tradition that a group follows.",
+        "correct": "Each country has its own tradition.",
         "flippedLogic": "Each country has its own coin."
       }
     ],
@@ -14217,27 +14217,27 @@
       "The league has twelve teams."
     ],
     "plainMeaning": "a group of sports teams that play against each other",
-    "everyday": "group of teams that play each other",
+    "everyday": "division",
     "everydays": [
-      "group of teams that play each other",
-      "group of teams that play each other",
-      "group of teams that play each other"
+      "division",
+      "division",
+      "division"
     ],
     "trueMeaningPair": {
-      "correct": "Our team won the group of teams that play each other.",
+      "correct": "Our team won the division.",
       "flippedLogic": "Our team won the stadium."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Our team won the group of teams that play each other.",
+        "correct": "Our team won the division.",
         "flippedLogic": "Our team won the stadium."
       },
       {
-        "correct": "She plays in a local group of teams that play each other.",
+        "correct": "She plays in a local division.",
         "flippedLogic": "She plays in a local stadium."
       },
       {
-        "correct": "The group of teams that play each other has twelve teams.",
+        "correct": "The division has twelve teams.",
         "flippedLogic": "The whistle has twelve teams."
       }
     ],
@@ -14458,27 +14458,27 @@
       "The margin is two centimeters."
     ],
     "plainMeaning": "the empty space at the edge of a page",
-    "everyday": "empty space at the edge of a page",
+    "everyday": "border",
     "everydays": [
-      "empty space at the edge of a page",
-      "empty space at the edge of a page",
-      "empty space at the edge of a page"
+      "border",
+      "border",
+      "border"
     ],
     "trueMeaningPair": {
-      "correct": "He wrote a note in the empty space at the edge of a page.",
+      "correct": "He wrote a note in the border.",
       "flippedLogic": "He wrote a note in the title."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He wrote a note in the empty space at the edge of a page.",
+        "correct": "He wrote a note in the border.",
         "flippedLogic": "He wrote a note in the title."
       },
       {
-        "correct": "Leave a wide empty space at the edge of a page on the page.",
+        "correct": "Leave a wide border on the page.",
         "flippedLogic": "Leave a wide title on the page."
       },
       {
-        "correct": "The empty space at the edge of a page is two centimeters.",
+        "correct": "The border is two centimeters.",
         "flippedLogic": "The photo is two centimeters."
       }
     ],
@@ -14777,27 +14777,27 @@
       "A barrier stopped the crowd."
     ],
     "plainMeaning": "a fence, wall or other thing that blocks the way",
-    "everyday": "fence or wall that blocks the way",
+    "everyday": "obstacle",
     "everydays": [
-      "fence or wall that blocks the way",
-      "fence or wall that blocks the way",
-      "fence or wall that blocks the way"
+      "obstacle",
+      "obstacle",
+      "obstacle"
     ],
     "trueMeaningPair": {
-      "correct": "The police put up a fence or wall that blocks the way.",
+      "correct": "The police put up an obstacle.",
       "flippedLogic": "The police put up a ladder."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The police put up a fence or wall that blocks the way.",
+        "correct": "The police put up an obstacle.",
         "flippedLogic": "The police put up a ladder."
       },
       {
-        "correct": "The car crashed into the fence or wall that blocks the way.",
+        "correct": "The car crashed into the obstacle.",
         "flippedLogic": "The car crashed into the bridge."
       },
       {
-        "correct": "A fence or wall that blocks the way stopped the crowd.",
+        "correct": "An obstacle stopped the crowd.",
         "flippedLogic": "A ladder stopped the crowd."
       }
     ],
@@ -15975,27 +15975,27 @@
       "Wealth gave her every privilege."
     ],
     "plainMeaning": "a special right or advantage that only some people have",
-    "everyday": "special right that few people have",
+    "everyday": "special right",
     "everydays": [
-      "special right that few people have",
-      "special right that few people have",
-      "special right that few people have"
+      "special right",
+      "special right",
+      "special right"
     ],
     "trueMeaningPair": {
-      "correct": "Voting is a special right that few people have.",
+      "correct": "Voting is a special right.",
       "flippedLogic": "Voting is a chore."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Voting is a special right that few people have.",
+        "correct": "Voting is a special right.",
         "flippedLogic": "Voting is a chore."
       },
       {
-        "correct": "He enjoyed the special right that few people have of meeting the king.",
+        "correct": "He enjoyed the special right of meeting the king.",
         "flippedLogic": "He enjoyed the insult of meeting the king."
       },
       {
-        "correct": "Wealth gave her every special right that few people have.",
+        "correct": "Wealth gave her every special right.",
         "flippedLogic": "Wealth gave her every chore."
       }
     ],
@@ -16014,27 +16014,27 @@
       "The buyer asked for a discount."
     ],
     "plainMeaning": "a person who buys something",
-    "everyday": "person who is buying something",
+    "everyday": "shopper",
     "everydays": [
-      "person who is buying something",
-      "person who is buying something",
-      "person who is buying something"
+      "shopper",
+      "shopper",
+      "shopper"
     ],
     "trueMeaningPair": {
-      "correct": "The person who is buying something paid in cash.",
+      "correct": "The shopper paid in cash.",
       "flippedLogic": "The thief paid in cash."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The person who is buying something paid in cash.",
+        "correct": "The shopper paid in cash.",
         "flippedLogic": "The thief paid in cash."
       },
       {
-        "correct": "We found a person who is buying something for our house.",
+        "correct": "We found a shopper for our house.",
         "flippedLogic": "We found a guard for our house."
       },
       {
-        "correct": "The person who is buying something asked for a discount.",
+        "correct": "The shopper asked for a discount.",
         "flippedLogic": "The guard asked for a discount."
       }
     ],

@@ -7,11 +7,11 @@
    "The new job changed his routine."
   ],
   "plainMeaning": "the usual way that you do things every day",
-  "everyday": "usual way of doing things every day",
+  "everyday": "daily habit",
   "everydays": [
-   "usual way of doing things every day",
-   "usual way of doing things every day",
-   "usual way of doing things every day"
+   "daily habit",
+   "daily habit",
+   "daily habit"
   ],
   "hebrew": "שגרה",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "He broke his usual way of doing things every day.",
+    "He broke his daily habit.",
     "He broke his surprise."
    ],
    [
-    "Exercise is part of her usual way of doing things every day.",
+    "Exercise is part of her daily habit.",
     "Exercise is part of her accident."
    ],
    [
-    "The new job changed his usual way of doing things every day.",
+    "The new job changed his daily habit.",
     "The new job changed his surprise."
    ]
   ]
@@ -41,11 +41,11 @@
    "The summary is only one page."
   ],
   "plainMeaning": "a short version of something that gives only the main points",
-  "everyday": "short version with the main points",
+  "everyday": "short recap",
   "everydays": [
-   "short version with the main points",
-   "short version with the main points",
-   "short version with the main points"
+   "short recap",
+   "short recap",
+   "short recap"
   ],
   "hebrew": "סיכום",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "Write a short version with the main points of the story.",
+    "Write a short recap of the story.",
     "Write a headline of the story."
    ],
    [
-    "She read a short version with the main points of the book.",
+    "She read a short recap of the book.",
     "She read a question of the book."
    ],
    [
-    "The short version with the main points is only one page.",
+    "The short recap is only one page.",
     "The headline is only one page."
    ]
   ]
@@ -75,11 +75,11 @@
    "The buyer asked for a discount."
   ],
   "plainMeaning": "a person who buys something",
-  "everyday": "person who is buying something",
+  "everyday": "shopper",
   "everydays": [
-   "person who is buying something",
-   "person who is buying something",
-   "person who is buying something"
+   "shopper",
+   "shopper",
+   "shopper"
   ],
   "hebrew": "קונה",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "The person who is buying something paid in cash.",
+    "The shopper paid in cash.",
     "The thief paid in cash."
    ],
    [
-    "We found a person who is buying something for our house.",
+    "We found a shopper for our house.",
     "We found a guard for our house."
    ],
    [
-    "The person who is buying something asked for a discount.",
+    "The shopper asked for a discount.",
     "The guard asked for a discount."
    ]
   ]
@@ -109,11 +109,11 @@
    "The league has twelve teams."
   ],
   "plainMeaning": "a group of sports teams that play against each other",
-  "everyday": "group of teams that play each other",
+  "everyday": "division",
   "everydays": [
-   "group of teams that play each other",
-   "group of teams that play each other",
-   "group of teams that play each other"
+   "division",
+   "division",
+   "division"
   ],
   "hebrew": "ליגה",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "Our team won the group of teams that play each other.",
+    "Our team won the division.",
     "Our team won the stadium."
    ],
    [
-    "She plays in a local group of teams that play each other.",
+    "She plays in a local division.",
     "She plays in a local stadium."
    ],
    [
-    "The group of teams that play each other has twelve teams.",
+    "The division has twelve teams.",
     "The whistle has twelve teams."
    ]
   ]
@@ -143,11 +143,11 @@
    "A barrier stopped the crowd."
   ],
   "plainMeaning": "a fence, wall or other thing that blocks the way",
-  "everyday": "fence or wall that blocks the way",
+  "everyday": "obstacle",
   "everydays": [
-   "fence or wall that blocks the way",
-   "fence or wall that blocks the way",
-   "fence or wall that blocks the way"
+   "obstacle",
+   "obstacle",
+   "obstacle"
   ],
   "hebrew": "מחסום",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "The police put up a fence or wall that blocks the way.",
+    "The police put up an obstacle.",
     "The police put up a ladder."
    ],
    [
-    "The car crashed into the fence or wall that blocks the way.",
+    "The car crashed into the obstacle.",
     "The car crashed into the bridge."
    ],
    [
-    "A fence or wall that blocks the way stopped the crowd.",
+    "An obstacle stopped the crowd.",
     "A ladder stopped the crowd."
    ]
   ]
@@ -211,11 +211,11 @@
    "She checked the deposit on her phone."
   ],
   "plainMeaning": "money that you put into a bank account",
-  "everyday": "payment into a bank account",
+  "everyday": "payment",
   "everydays": [
-   "payment into a bank account",
-   "payment into a bank account",
-   "payment into a bank account"
+   "payment",
+   "payment",
+   "payment"
   ],
   "hebrew": "הפקדה",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "He made a payment into a bank account at the bank.",
+    "He made a payment at the bank.",
     "He made a bill at the bank."
    ],
    [
-    "The payment into a bank account reached her account.",
+    "The payment reached her account.",
     "The tax reached her account."
    ],
    [
-    "She checked the payment into a bank account on her phone.",
+    "She checked the payment on her phone.",
     "She checked the bill on her phone."
    ]
   ]
@@ -245,11 +245,11 @@
    "Music can reduce anxiety."
   ],
   "plainMeaning": "a strong feeling of worry or fear",
-  "everyday": "strong worry",
+  "everyday": "worry",
   "everydays": [
-   "strong worry",
-   "strong worry",
-   "strong worry"
+   "worry",
+   "worry",
+   "worry"
   ],
   "hebrew": "חרדה",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "She felt strong worry before the exam.",
+    "She felt worry before the exam.",
     "She felt joy before the exam."
    ],
    [
-    "His strong worry kept him awake.",
+    "His worry kept him awake.",
     "His hunger kept him awake."
    ],
    [
-    "Music can reduce strong worry.",
+    "Music can reduce worry.",
     "Music can reduce hunger."
    ]
   ]
@@ -279,11 +279,11 @@
    "Each country has its own custom."
   ],
   "plainMeaning": "a tradition that people in a place or group follow",
-  "everyday": "tradition that a group follows",
+  "everyday": "tradition",
   "everydays": [
-   "tradition that a group follows",
-   "tradition that a group follows",
-   "tradition that a group follows"
+   "tradition",
+   "tradition",
+   "tradition"
   ],
   "hebrew": "מנהג",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "It is a tradition that a group follows to remove your shoes.",
+    "It is a tradition to remove your shoes.",
     "It is a machine to remove your shoes."
    ],
    [
-    "This tradition that a group follows began long ago.",
+    "This tradition began long ago.",
     "This coin began long ago."
    ],
    [
-    "Each country has its own tradition that a group follows.",
+    "Each country has its own tradition.",
     "Each country has its own coin."
    ]
   ]
@@ -313,11 +313,11 @@
    "Wealth gave her every privilege."
   ],
   "plainMeaning": "a special right or advantage that only some people have",
-  "everyday": "special right that few people have",
+  "everyday": "special right",
   "everydays": [
-   "special right that few people have",
-   "special right that few people have",
-   "special right that few people have"
+   "special right",
+   "special right",
+   "special right"
   ],
   "hebrew": "זכות יתר",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "Voting is a special right that few people have.",
+    "Voting is a special right.",
     "Voting is a chore."
    ],
    [
-    "He enjoyed the special right that few people have of meeting the king.",
+    "He enjoyed the special right of meeting the king.",
     "He enjoyed the insult of meeting the king."
    ],
    [
-    "Wealth gave her every special right that few people have.",
+    "Wealth gave her every special right.",
     "Wealth gave her every chore."
    ]
   ]
@@ -347,11 +347,11 @@
    "The margin is two centimeters."
   ],
   "plainMeaning": "the empty space at the edge of a page",
-  "everyday": "empty space at the edge of a page",
+  "everyday": "border",
   "everydays": [
-   "empty space at the edge of a page",
-   "empty space at the edge of a page",
-   "empty space at the edge of a page"
+   "border",
+   "border",
+   "border"
   ],
   "hebrew": "שוליים",
   "decoys": [
@@ -360,15 +360,15 @@
   ],
   "pairs": [
    [
-    "He wrote a note in the empty space at the edge of a page.",
+    "He wrote a note in the border.",
     "He wrote a note in the title."
    ],
    [
-    "Leave a wide empty space at the edge of a page on the page.",
+    "Leave a wide border on the page.",
     "Leave a wide title on the page."
    ],
    [
-    "The empty space at the edge of a page is two centimeters.",
+    "The border is two centimeters.",
     "The photo is two centimeters."
    ]
   ]

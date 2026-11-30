@@ -404,27 +404,27 @@
       "Is this word in the plural?"
     ],
     "plainMeaning": "the form of a word that means more than one",
-    "everyday": "form of a word meaning more than one",
+    "everyday": "multiple form",
     "everydays": [
-      "form of a word meaning more than one",
-      "form of a word meaning more than one",
-      "form of a word meaning more than one"
+      "multiple form",
+      "multiple form",
+      "multiple form"
     ],
     "trueMeaningPair": {
-      "correct": "The form of a word meaning more than one of child is children.",
+      "correct": "The multiple form of child is children.",
       "flippedLogic": "The capital of child is children."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The form of a word meaning more than one of child is children.",
+        "correct": "The multiple form of child is children.",
         "flippedLogic": "The capital of child is children."
       },
       {
-        "correct": "Add s to make the form of a word meaning more than one.",
+        "correct": "Add s to make the multiple form.",
         "flippedLogic": "Add s to make the comma."
       },
       {
-        "correct": "Is this word in the form of a word meaning more than one?",
+        "correct": "Is this word in the multiple form?",
         "flippedLogic": "Is this word in the capital?"
       }
     ],
@@ -1326,27 +1326,27 @@
       "The probe sent back pictures."
     ],
     "plainMeaning": "a device sent into space or the sea to explore and send back information",
-    "everyday": "device sent to explore a place",
+    "everyday": "space device",
     "everydays": [
-      "device sent to explore a place",
-      "device sent to explore a place",
-      "device sent to explore a place"
+      "space device",
+      "space device",
+      "space device"
     ],
     "trueMeaningPair": {
-      "correct": "The device sent to explore a place landed on Mars.",
+      "correct": "The space device landed on Mars.",
       "flippedLogic": "The kettle landed on Mars."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The device sent to explore a place landed on Mars.",
+        "correct": "The space device landed on Mars.",
         "flippedLogic": "The kettle landed on Mars."
       },
       {
-        "correct": "NASA launched a device sent to explore a place to Jupiter.",
+        "correct": "NASA launched a space device to Jupiter.",
         "flippedLogic": "NASA launched a carpet to Jupiter."
       },
       {
-        "correct": "The device sent to explore a place sent back pictures.",
+        "correct": "The space device sent back pictures.",
         "flippedLogic": "The kettle sent back pictures."
       }
     ],
@@ -1779,27 +1779,27 @@
       "The new protocol was tested."
     ],
     "plainMeaning": "an official set of rules or steps that people must follow",
-    "everyday": "official set of steps to follow",
+    "everyday": "procedure",
     "everydays": [
-      "official set of steps to follow",
-      "official set of steps to follow",
-      "official set of steps to follow"
+      "procedure",
+      "procedure",
+      "procedure"
     ],
     "trueMeaningPair": {
-      "correct": "Doctors follow the official set of steps to follow.",
+      "correct": "Doctors follow the procedure.",
       "flippedLogic": "Doctors follow the bridge."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Doctors follow the official set of steps to follow.",
+        "correct": "Doctors follow the procedure.",
         "flippedLogic": "Doctors follow the bridge."
       },
       {
-        "correct": "The official set of steps to follow says to wash your hands.",
+        "correct": "The procedure says to wash your hands.",
         "flippedLogic": "The shoe says to wash your hands."
       },
       {
-        "correct": "The new official set of steps to follow was tested.",
+        "correct": "The new procedure was tested.",
         "flippedLogic": "The new bridge was tested."
       }
     ],
@@ -2559,27 +2559,27 @@
       "The radiation came from the sun."
     ],
     "plainMeaning": "invisible energy that comes from the sun, atoms or machines and can harm living things",
-    "everyday": "invisible energy that can harm",
+    "everyday": "unseen energy",
     "everydays": [
-      "invisible energy that can harm",
-      "invisible energy that can harm",
-      "invisible energy that can harm"
+      "unseen energy",
+      "unseen energy",
+      "unseen energy"
     ],
     "trueMeaningPair": {
-      "correct": "Too much invisible energy that can harm can cause cancer.",
+      "correct": "Too much unseen energy can cause cancer.",
       "flippedLogic": "Too much smell can cause cancer."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Too much invisible energy that can harm can cause cancer.",
+        "correct": "Too much unseen energy can cause cancer.",
         "flippedLogic": "Too much smell can cause cancer."
       },
       {
-        "correct": "The doctor protected him from the invisible energy that can harm.",
+        "correct": "The doctor protected him from the unseen energy.",
         "flippedLogic": "The doctor protected him from the noise."
       },
       {
-        "correct": "The invisible energy that can harm came from the sun.",
+        "correct": "The unseen energy came from the sun.",
         "flippedLogic": "The smell came from the sun."
       }
     ],
@@ -4379,27 +4379,27 @@
       "The scenario is not likely."
     ],
     "plainMeaning": "a situation that you imagine might happen",
-    "everyday": "situation that might happen",
+    "everyday": "possible case",
     "everydays": [
-      "situation that might happen",
-      "situation that might happen",
-      "situation that might happen"
+      "possible case",
+      "possible case",
+      "possible case"
     ],
     "trueMeaningPair": {
-      "correct": "In the worst situation that might happen, we lose everything.",
+      "correct": "In the worst possible case, we lose everything.",
       "flippedLogic": "In the worst building, we lose everything."
     },
     "trueMeaningPairs": [
       {
-        "correct": "In the worst situation that might happen, we lose everything.",
+        "correct": "In the worst possible case, we lose everything.",
         "flippedLogic": "In the worst building, we lose everything."
       },
       {
-        "correct": "The teacher described a situation that might happen.",
+        "correct": "The teacher described a possible case.",
         "flippedLogic": "The teacher described a spoon."
       },
       {
-        "correct": "The situation that might happen is not likely.",
+        "correct": "The possible case is not likely.",
         "flippedLogic": "The building is not likely."
       }
     ],
@@ -4737,27 +4737,27 @@
       "He joined a seminar on history."
     ],
     "plainMeaning": "a small class in which students discuss a topic with a teacher",
-    "everyday": "small class where students discuss a topic",
+    "everyday": "study group",
     "everydays": [
-      "small class where students discuss a topic",
-      "small class where students discuss a topic",
-      "small class where students discuss a topic"
+      "study group",
+      "study group",
+      "study group"
     ],
     "trueMeaningPair": {
-      "correct": "She presented her work at the small class where students discuss a topic.",
+      "correct": "She presented her work at the study group.",
       "flippedLogic": "She presented her work at the concert."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She presented her work at the small class where students discuss a topic.",
+        "correct": "She presented her work at the study group.",
         "flippedLogic": "She presented her work at the concert."
       },
       {
-        "correct": "The small class where students discuss a topic meets on Thursdays.",
+        "correct": "The study group meets on Thursdays.",
         "flippedLogic": "The party meets on Thursdays."
       },
       {
-        "correct": "He joined a small class where students discuss a topic on history.",
+        "correct": "He joined a study group on history.",
         "flippedLogic": "He joined a party on history."
       }
     ],
@@ -5325,27 +5325,27 @@
       "The priest spoke about the sin."
     ],
     "plainMeaning": "an act that is wrong according to religion",
-    "everyday": "wrong act against religion",
+    "everyday": "wrongdoing",
     "everydays": [
-      "wrong act against religion",
-      "wrong act against religion",
-      "wrong act against religion"
+      "wrongdoing",
+      "wrongdoing",
+      "wrongdoing"
     ],
     "trueMeaningPair": {
-      "correct": "Lying is a wrong act against religion.",
+      "correct": "Lying is a wrongdoing.",
       "flippedLogic": "Lying is a gift."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Lying is a wrong act against religion.",
+        "correct": "Lying is a wrongdoing.",
         "flippedLogic": "Lying is a gift."
       },
       {
-        "correct": "He asked forgiveness for his wrong act against religion.",
+        "correct": "He asked forgiveness for his wrongdoing.",
         "flippedLogic": "He asked forgiveness for his gift."
       },
       {
-        "correct": "The priest spoke about the wrong act against religion.",
+        "correct": "The priest spoke about the wrongdoing.",
         "flippedLogic": "The priest spoke about the trophy."
       }
     ],
