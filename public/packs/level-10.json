@@ -1,15 +1,42 @@
 [
   {
-    "lemma": "sneeze",
-    "level": 10,
-    "chillSentence": "Dust in the old attic made me sneeze three times in a row.",
-    "sharpSentence": "An involuntary sneeze releases thousands of microscopic droplets containing airborne infectious pathogens into the surrounding space.",
-    "l2Rephrase": "Blow air suddenly from nose",
-    "synonymDistractors": [
-      "cough loudly",
-      "breathe heavily"
+    "word": "sneeze",
+    "difficulty": 10,
+    "sentences": [
+      "I felt a sneeze coming.",
+      "His sneeze woke the baby.",
+      "She tried to stop the sneeze."
     ],
-    "l1Hebrew": "להתעטש"
+    "plainMeaning": "a sudden loud breath that comes out through the nose",
+    "everyday": "sudden loud breath out through the nose",
+    "everydays": [
+      "sudden loud breath out through the nose",
+      "sudden loud breath out through the nose",
+      "sudden loud breath out through the nose"
+    ],
+    "trueMeaningPair": {
+      "correct": "I felt a sudden loud breath out through the nose coming.",
+      "flippedLogic": "I felt a whistle coming."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I felt a sudden loud breath out through the nose coming.",
+        "flippedLogic": "I felt a whistle coming."
+      },
+      {
+        "correct": "His sudden loud breath out through the nose woke the baby.",
+        "flippedLogic": "His whistle woke the baby."
+      },
+      {
+        "correct": "She tried to stop the sudden loud breath out through the nose.",
+        "flippedLogic": "She tried to stop the smile."
+      }
+    ],
+    "decoys": [
+      "whistle",
+      "smile"
+    ],
+    "hebrew": "התעטשות"
   },
   {
     "lemma": "sniff",
@@ -2904,16 +2931,43 @@
     "l1Hebrew": "נקודת מפנה"
   },
   {
-    "lemma": "wavelength",
-    "level": 10,
-    "chillSentence": "We rarely see things on the same wavelength during team projects.",
-    "sharpSentence": "Different colors of visible light travel at a unique and measurable wavelength.",
-    "l2Rephrase": "Distance between peaks in a wave.",
-    "synonymDistractors": [
-      "Audio frequency",
-      "Signal strength"
+    "word": "wavelength",
+    "difficulty": 10,
+    "sentences": [
+      "Red light has a long wavelength.",
+      "The wavelength is measured in meters.",
+      "Scientists measured the wavelength."
     ],
-    "l1Hebrew": "אורך גל"
+    "plainMeaning": "the distance between the tops of two waves that follow each other",
+    "everyday": "distance between two wave tops",
+    "everydays": [
+      "distance between two wave tops",
+      "distance between two wave tops",
+      "distance between two wave tops"
+    ],
+    "trueMeaningPair": {
+      "correct": "Red light has a long distance between two wave tops.",
+      "flippedLogic": "Red light has a long price."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Red light has a long distance between two wave tops.",
+        "flippedLogic": "Red light has a long price."
+      },
+      {
+        "correct": "The distance between two wave tops is measured in meters.",
+        "flippedLogic": "The volume is measured in meters."
+      },
+      {
+        "correct": "Scientists measured the distance between two wave tops.",
+        "flippedLogic": "Scientists measured the price."
+      }
+    ],
+    "decoys": [
+      "volume",
+      "price"
+    ],
+    "hebrew": "אורך גל"
   },
   {
     "word": "weave",

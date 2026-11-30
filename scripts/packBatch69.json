@@ -1,0 +1,342 @@
+[
+ {
+  "word": "mortgage",
+  "sentences": [
+   "They took out a mortgage.",
+   "The mortgage is almost paid.",
+   "We pay the mortgage every month."
+  ],
+  "plainMeaning": "a loan of money from a bank that you use to buy a house",
+  "everyday": "loan for buying a house",
+  "everydays": [
+   "loan for buying a house",
+   "loan for buying a house",
+   "loan for buying a house"
+  ],
+  "hebrew": "משכנתא",
+  "decoys": [
+   "gift",
+   "salary"
+  ],
+  "pairs": [
+   [
+    "They took out a loan for buying a house.",
+    "They took out a gift."
+   ],
+   [
+    "The loan for buying a house is almost paid.",
+    "The salary is almost paid."
+   ],
+   [
+    "We pay the loan for buying a house every month.",
+    "We pay the gift every month."
+   ]
+  ]
+ },
+ {
+  "word": "accent",
+  "sentences": [
+   "She has a French accent.",
+   "I like his accent.",
+   "I could not understand her accent."
+  ],
+  "plainMeaning": "the way a person pronounces words, which shows where they are from",
+  "everyday": "way of speaking that shows where you are from",
+  "everydays": [
+   "way of speaking that shows where you are from",
+   "way of speaking that shows where you are from",
+   "way of speaking that shows where you are from"
+  ],
+  "hebrew": "מבטא",
+  "decoys": [
+   "habit",
+   "costume"
+  ],
+  "pairs": [
+   [
+    "She has a French way of speaking that shows where you are from.",
+    "She has a French habit."
+   ],
+   [
+    "I like his way of speaking that shows where you are from.",
+    "I like his costume."
+   ],
+   [
+    "I could not understand her way of speaking that shows where you are from.",
+    "I could not understand her habit."
+   ]
+  ]
+ },
+ {
+  "word": "acid",
+  "sentences": [
+   "Lemon juice contains acid.",
+   "The acid burned a hole in the cloth.",
+   "Wear gloves when you touch the acid."
+  ],
+  "plainMeaning": "a sour substance that can burn things",
+  "everyday": "sour substance that can burn",
+  "everydays": [
+   "sour substance that can burn",
+   "sour substance that can burn",
+   "sour substance that can burn"
+  ],
+  "hebrew": "חומצה",
+  "decoys": [
+   "honey",
+   "sugar"
+  ],
+  "pairs": [
+   [
+    "Lemon juice contains sour substance that can burn.",
+    "Lemon juice contains honey."
+   ],
+   [
+    "The sour substance that can burn burned a hole in the cloth.",
+    "The honey burned a hole in the cloth."
+   ],
+   [
+    "Wear gloves when you touch the sour substance that can burn.",
+    "Wear gloves when you touch the sugar."
+   ]
+  ]
+ },
+ {
+  "word": "antibody",
+  "sentences": [
+   "The blood test found the antibody.",
+   "Each antibody fights one kind of germ.",
+   "The vaccine helps the body produce the antibody."
+  ],
+  "plainMeaning": "a protein that the body makes to fight germs",
+  "everyday": "protein the body makes to fight germs",
+  "everydays": [
+   "protein the body makes to fight germs",
+   "protein the body makes to fight germs",
+   "protein the body makes to fight germs"
+  ],
+  "hebrew": "נוגדן",
+  "decoys": [
+   "germ",
+   "bone"
+  ],
+  "pairs": [
+   [
+    "The blood test found the protein the body makes to fight germs.",
+    "The blood test found the germ."
+   ],
+   [
+    "Each protein the body makes to fight germs fights one kind of germ.",
+    "Each bone fights one kind of germ."
+   ],
+   [
+    "The vaccine helps the body produce the protein the body makes to fight germs.",
+    "The vaccine helps the body produce the bone."
+   ]
+  ]
+ },
+ {
+  "word": "conference",
+  "sentences": [
+   "She spoke at a conference in Paris.",
+   "The conference lasts three days.",
+   "He flew to the conference."
+  ],
+  "plainMeaning": "a big meeting where experts talk about a subject",
+  "everyday": "big meeting of experts",
+  "everydays": [
+   "big meeting of experts",
+   "big meeting of experts",
+   "big meeting of experts"
+  ],
+  "hebrew": "כנס",
+  "decoys": [
+   "holiday",
+   "lunch"
+  ],
+  "pairs": [
+   [
+    "She spoke at a big meeting of experts in Paris.",
+    "She spoke at a holiday in Paris."
+   ],
+   [
+    "The big meeting of experts lasts three days.",
+    "The holiday lasts three days."
+   ],
+   [
+    "He flew to the big meeting of experts.",
+    "He flew to the lunch."
+   ]
+  ]
+ },
+ {
+  "word": "nitrogen",
+  "sentences": [
+   "Air is mostly nitrogen.",
+   "Plants need nitrogen to grow.",
+   "The tank is full of nitrogen."
+  ],
+  "plainMeaning": "the gas that makes up most of the air",
+  "everyday": "gas that makes up most of the air",
+  "everydays": [
+   "gas that makes up most of the air",
+   "gas that makes up most of the air",
+   "gas that makes up most of the air"
+  ],
+  "hebrew": "חנקן",
+  "decoys": [
+   "smoke",
+   "steam"
+  ],
+  "pairs": [
+   [
+    "Air is mostly gas that makes up most of the air.",
+    "Air is mostly smoke."
+   ],
+   [
+    "Plants need gas that makes up most of the air to grow.",
+    "Plants need steam to grow."
+   ],
+   [
+    "The tank is full of gas that makes up most of the air.",
+    "The tank is full of smoke."
+   ]
+  ]
+ },
+ {
+  "word": "marrow",
+  "sentences": [
+   "The doctor tested the marrow.",
+   "Blood cells grow in the marrow.",
+   "The donor gave her marrow."
+  ],
+  "plainMeaning": "the soft tissue inside bones where blood cells are made",
+  "everyday": "soft tissue inside bones",
+  "everydays": [
+   "soft tissue inside bones",
+   "soft tissue inside bones",
+   "soft tissue inside bones"
+  ],
+  "hebrew": "מח עצם",
+  "decoys": [
+   "shell",
+   "skin"
+  ],
+  "pairs": [
+   [
+    "The doctor tested the soft tissue inside bones.",
+    "The doctor tested the shell."
+   ],
+   [
+    "Blood cells grow in the soft tissue inside bones.",
+    "Blood cells grow in the skin."
+   ],
+   [
+    "The donor gave her soft tissue inside bones.",
+    "The donor gave her skin."
+   ]
+  ]
+ },
+ {
+  "word": "quotation",
+  "sentences": [
+   "The essay opens with a quotation.",
+   "She read a quotation from the poem.",
+   "He added a quotation to the speech."
+  ],
+  "plainMeaning": "words that you repeat exactly from what someone else said or wrote",
+  "everyday": "sentence taken from someone else's words",
+  "everydays": [
+   "sentence taken from someone else's words",
+   "sentence taken from someone else's words",
+   "sentence taken from someone else's words"
+  ],
+  "hebrew": "ציטוט",
+  "decoys": [
+   "picture",
+   "title"
+  ],
+  "pairs": [
+   [
+    "The essay opens with a sentence taken from someone else's words.",
+    "The essay opens with a picture."
+   ],
+   [
+    "She read a sentence taken from someone else's words from the poem.",
+    "She read a title from the poem."
+   ],
+   [
+    "He added a sentence taken from someone else's words to the speech.",
+    "He added a picture to the speech."
+   ]
+  ]
+ },
+ {
+  "word": "wavelength",
+  "sentences": [
+   "Red light has a long wavelength.",
+   "The wavelength is measured in meters.",
+   "Scientists measured the wavelength."
+  ],
+  "plainMeaning": "the distance between the tops of two waves that follow each other",
+  "everyday": "distance between two wave tops",
+  "everydays": [
+   "distance between two wave tops",
+   "distance between two wave tops",
+   "distance between two wave tops"
+  ],
+  "hebrew": "אורך גל",
+  "decoys": [
+   "volume",
+   "price"
+  ],
+  "pairs": [
+   [
+    "Red light has a long distance between two wave tops.",
+    "Red light has a long price."
+   ],
+   [
+    "The distance between two wave tops is measured in meters.",
+    "The volume is measured in meters."
+   ],
+   [
+    "Scientists measured the distance between two wave tops.",
+    "Scientists measured the price."
+   ]
+  ]
+ },
+ {
+  "word": "sneeze",
+  "sentences": [
+   "I felt a sneeze coming.",
+   "His sneeze woke the baby.",
+   "She tried to stop the sneeze."
+  ],
+  "plainMeaning": "a sudden loud breath that comes out through the nose",
+  "everyday": "sudden loud breath out through the nose",
+  "everydays": [
+   "sudden loud breath out through the nose",
+   "sudden loud breath out through the nose",
+   "sudden loud breath out through the nose"
+  ],
+  "hebrew": "התעטשות",
+  "decoys": [
+   "whistle",
+   "smile"
+  ],
+  "pairs": [
+   [
+    "I felt a sudden loud breath out through the nose coming.",
+    "I felt a whistle coming."
+   ],
+   [
+    "His sudden loud breath out through the nose woke the baby.",
+    "His whistle woke the baby."
+   ],
+   [
+    "She tried to stop the sudden loud breath out through the nose.",
+    "She tried to stop the smile."
+   ]
+  ]
+ }
+]

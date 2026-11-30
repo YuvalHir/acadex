@@ -939,17 +939,43 @@
     "hebrew": "טוש"
   },
   {
-    "lemma": "marrow",
-    "level": 8,
-    "current_level": 8,
-    "chillSentence": "The roasted bone marrow was served with toasted bread and salt.",
-    "sharpSentence": "Stem cell research often focuses on bone marrow because of its regenerative properties.",
-    "l2Rephrase": "soft tissue inside bones",
-    "synonymDistractors": [
-      "outer shell",
-      "muscle fiber"
+    "word": "marrow",
+    "difficulty": 8,
+    "sentences": [
+      "The doctor tested the marrow.",
+      "Blood cells grow in the marrow.",
+      "The donor gave her marrow."
     ],
-    "l1Hebrew": "מוֹחַ הָעֶצֶם"
+    "plainMeaning": "the soft tissue inside bones where blood cells are made",
+    "everyday": "soft tissue inside bones",
+    "everydays": [
+      "soft tissue inside bones",
+      "soft tissue inside bones",
+      "soft tissue inside bones"
+    ],
+    "trueMeaningPair": {
+      "correct": "The doctor tested the soft tissue inside bones.",
+      "flippedLogic": "The doctor tested the shell."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The doctor tested the soft tissue inside bones.",
+        "flippedLogic": "The doctor tested the shell."
+      },
+      {
+        "correct": "Blood cells grow in the soft tissue inside bones.",
+        "flippedLogic": "Blood cells grow in the skin."
+      },
+      {
+        "correct": "The donor gave her soft tissue inside bones.",
+        "flippedLogic": "The donor gave her skin."
+      }
+    ],
+    "decoys": [
+      "shell",
+      "skin"
+    ],
+    "hebrew": "מח עצם"
   },
   {
     "lemma": "maternal",
@@ -2315,16 +2341,43 @@
     "l1Hebrew": "נישה"
   },
   {
-    "lemma": "nitrogen",
-    "level": 8,
-    "chillSentence": "Liquid nitrogen makes the science experiment freeze things super fast.",
-    "sharpSentence": "Nitrogen gas constitutes the majority of Earth's atmosphere by total volume.",
-    "l2Rephrase": "A colorless, odorless atmospheric gas.",
-    "synonymDistractors": [
-      "heavy metal",
-      "liquid oxygen"
+    "word": "nitrogen",
+    "difficulty": 8,
+    "sentences": [
+      "Air is mostly nitrogen.",
+      "Plants need nitrogen to grow.",
+      "The tank is full of nitrogen."
     ],
-    "l1Hebrew": "חנקן"
+    "plainMeaning": "the gas that makes up most of the air",
+    "everyday": "gas that makes up most of the air",
+    "everydays": [
+      "gas that makes up most of the air",
+      "gas that makes up most of the air",
+      "gas that makes up most of the air"
+    ],
+    "trueMeaningPair": {
+      "correct": "Air is mostly gas that makes up most of the air.",
+      "flippedLogic": "Air is mostly smoke."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Air is mostly gas that makes up most of the air.",
+        "flippedLogic": "Air is mostly smoke."
+      },
+      {
+        "correct": "Plants need gas that makes up most of the air to grow.",
+        "flippedLogic": "Plants need steam to grow."
+      },
+      {
+        "correct": "The tank is full of gas that makes up most of the air.",
+        "flippedLogic": "The tank is full of smoke."
+      }
+    ],
+    "decoys": [
+      "smoke",
+      "steam"
+    ],
+    "hebrew": "חנקן"
   },
   {
     "word": "noble",

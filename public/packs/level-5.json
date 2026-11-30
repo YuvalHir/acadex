@@ -437,16 +437,43 @@
     "l1Hebrew": "תַּאֲצָץ"
   },
   {
-    "lemma": "accent",
-    "level": 5,
-    "chillSentence": "She speaks English with a lovely French accent.",
-    "sharpSentence": "Phoneticians analyze how a regional accent influences vowel pronunciation in spoken discourse.",
-    "l2Rephrase": "a distinctive way of pronouncing words",
-    "synonymDistractors": [
-      "silent letter",
-      "grammatical error"
+    "word": "accent",
+    "difficulty": 5,
+    "sentences": [
+      "She has a French accent.",
+      "I like his accent.",
+      "I could not understand her accent."
     ],
-    "l1Hebrew": "מִבְטָא"
+    "plainMeaning": "the way a person pronounces words, which shows where they are from",
+    "everyday": "way of speaking that shows where you are from",
+    "everydays": [
+      "way of speaking that shows where you are from",
+      "way of speaking that shows where you are from",
+      "way of speaking that shows where you are from"
+    ],
+    "trueMeaningPair": {
+      "correct": "She has a French way of speaking that shows where you are from.",
+      "flippedLogic": "She has a French habit."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She has a French way of speaking that shows where you are from.",
+        "flippedLogic": "She has a French habit."
+      },
+      {
+        "correct": "I like his way of speaking that shows where you are from.",
+        "flippedLogic": "I like his costume."
+      },
+      {
+        "correct": "I could not understand her way of speaking that shows where you are from.",
+        "flippedLogic": "I could not understand her habit."
+      }
+    ],
+    "decoys": [
+      "habit",
+      "costume"
+    ],
+    "hebrew": "מבטא"
   },
   {
     "word": "accumulate",
@@ -551,16 +578,43 @@
     "hebrew": "במדויק"
   },
   {
-    "lemma": "acid",
-    "level": 5,
-    "chillSentence": "Lemon juice contains a natural acid that tastes very sour.",
-    "sharpSentence": "Hydrochloric acid reacts strongly with reactive metals to produce hydrogen gas bubbles.",
-    "l2Rephrase": "a corrosive chemical substance",
-    "synonymDistractors": [
-      "a sweet liquid",
-      "a neutral base"
+    "word": "acid",
+    "difficulty": 5,
+    "sentences": [
+      "Lemon juice contains acid.",
+      "The acid burned a hole in the cloth.",
+      "Wear gloves when you touch the acid."
     ],
-    "l1Hebrew": "חَوْמֶץ"
+    "plainMeaning": "a sour substance that can burn things",
+    "everyday": "sour substance that can burn",
+    "everydays": [
+      "sour substance that can burn",
+      "sour substance that can burn",
+      "sour substance that can burn"
+    ],
+    "trueMeaningPair": {
+      "correct": "Lemon juice contains sour substance that can burn.",
+      "flippedLogic": "Lemon juice contains honey."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Lemon juice contains sour substance that can burn.",
+        "flippedLogic": "Lemon juice contains honey."
+      },
+      {
+        "correct": "The sour substance that can burn burned a hole in the cloth.",
+        "flippedLogic": "The honey burned a hole in the cloth."
+      },
+      {
+        "correct": "Wear gloves when you touch the sour substance that can burn.",
+        "flippedLogic": "Wear gloves when you touch the sugar."
+      }
+    ],
+    "decoys": [
+      "honey",
+      "sugar"
+    ],
+    "hebrew": "חומצה"
   },
   {
     "lemma": "acidic",
@@ -1230,16 +1284,43 @@
     "hebrew": "אנטיביוטיקה"
   },
   {
-    "lemma": "antibody",
-    "level": 5,
-    "chillSentence": "Her body made a strong antibody to fight the flu.",
-    "sharpSentence": "The immune system produces a specific antibody to neutralize invading viral antigens.",
-    "l2Rephrase": "blood protein that fights off infection",
-    "synonymDistractors": [
-      "harmful germ",
-      "red blood cell"
+    "word": "antibody",
+    "difficulty": 5,
+    "sentences": [
+      "The blood test found the antibody.",
+      "Each antibody fights one kind of germ.",
+      "The vaccine helps the body produce the antibody."
     ],
-    "l1Hebrew": "נוגדן"
+    "plainMeaning": "a protein that the body makes to fight germs",
+    "everyday": "protein the body makes to fight germs",
+    "everydays": [
+      "protein the body makes to fight germs",
+      "protein the body makes to fight germs",
+      "protein the body makes to fight germs"
+    ],
+    "trueMeaningPair": {
+      "correct": "The blood test found the protein the body makes to fight germs.",
+      "flippedLogic": "The blood test found the germ."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The blood test found the protein the body makes to fight germs.",
+        "flippedLogic": "The blood test found the germ."
+      },
+      {
+        "correct": "Each protein the body makes to fight germs fights one kind of germ.",
+        "flippedLogic": "Each bone fights one kind of germ."
+      },
+      {
+        "correct": "The vaccine helps the body produce the protein the body makes to fight germs.",
+        "flippedLogic": "The vaccine helps the body produce the bone."
+      }
+    ],
+    "decoys": [
+      "germ",
+      "bone"
+    ],
+    "hebrew": "נוגדן"
   },
   {
     "lemma": "antiquity",

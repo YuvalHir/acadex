@@ -1631,16 +1631,43 @@
     "hebrew": "חידון"
   },
   {
-    "lemma": "quotation",
-    "level": 9,
-    "chillSentence": "He included a funny quotation from his grandfather in the speech.",
-    "sharpSentence": "Each formal quotation must be properly cited according to academic formatting standards.",
-    "l2Rephrase": "Repeating someone else's exact words.",
-    "synonymDistractors": [
-      "personal opinion piece",
-      "fictional narrative plot"
+    "word": "quotation",
+    "difficulty": 9,
+    "sentences": [
+      "The essay opens with a quotation.",
+      "She read a quotation from the poem.",
+      "He added a quotation to the speech."
     ],
-    "l1Hebrew": "ציטוט"
+    "plainMeaning": "words that you repeat exactly from what someone else said or wrote",
+    "everyday": "sentence taken from someone else's words",
+    "everydays": [
+      "sentence taken from someone else's words",
+      "sentence taken from someone else's words",
+      "sentence taken from someone else's words"
+    ],
+    "trueMeaningPair": {
+      "correct": "The essay opens with a sentence taken from someone else's words.",
+      "flippedLogic": "The essay opens with a picture."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The essay opens with a sentence taken from someone else's words.",
+        "flippedLogic": "The essay opens with a picture."
+      },
+      {
+        "correct": "She read a sentence taken from someone else's words from the poem.",
+        "flippedLogic": "She read a title from the poem."
+      },
+      {
+        "correct": "He added a sentence taken from someone else's words to the speech.",
+        "flippedLogic": "He added a picture to the speech."
+      }
+    ],
+    "decoys": [
+      "picture",
+      "title"
+    ],
+    "hebrew": "ציטוט"
   },
   {
     "word": "rack",

@@ -283,16 +283,43 @@
     "hebrew": "חרוט"
   },
   {
-    "lemma": "conference",
-    "level": 6,
-    "chillSentence": "She flew to Chicago to attend a large business conference.",
-    "sharpSentence": "The annual academic conference showcased breakthrough findings in renewable energy generation.",
-    "l2Rephrase": "a formal meeting for discussion",
-    "synonymDistractors": [
-      "a private holiday",
-      "a sports tournament"
+    "word": "conference",
+    "difficulty": 6,
+    "sentences": [
+      "She spoke at a conference in Paris.",
+      "The conference lasts three days.",
+      "He flew to the conference."
     ],
-    "l1Hebrew": "כנס, ועידה"
+    "plainMeaning": "a big meeting where experts talk about a subject",
+    "everyday": "big meeting of experts",
+    "everydays": [
+      "big meeting of experts",
+      "big meeting of experts",
+      "big meeting of experts"
+    ],
+    "trueMeaningPair": {
+      "correct": "She spoke at a big meeting of experts in Paris.",
+      "flippedLogic": "She spoke at a holiday in Paris."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She spoke at a big meeting of experts in Paris.",
+        "flippedLogic": "She spoke at a holiday in Paris."
+      },
+      {
+        "correct": "The big meeting of experts lasts three days.",
+        "flippedLogic": "The holiday lasts three days."
+      },
+      {
+        "correct": "He flew to the big meeting of experts.",
+        "flippedLogic": "He flew to the lunch."
+      }
+    ],
+    "decoys": [
+      "holiday",
+      "lunch"
+    ],
+    "hebrew": "כנס"
   },
   {
     "lemma": "configuration",

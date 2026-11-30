@@ -12689,16 +12689,43 @@
     "hebrew": "מעבדה"
   },
   {
-    "lemma": "mortgage",
-    "level": 4,
-    "chillSentence": "They finally paid off their house mortgage after twenty years.",
-    "sharpSentence": "Rising interest rates made the monthly mortgage payment unaffordable for many new homeowners.",
-    "l2Rephrase": "a loan to buy property",
-    "synonymDistractors": [
-      "a cash rental agreement",
-      "a stock market share"
+    "word": "mortgage",
+    "difficulty": 4,
+    "sentences": [
+      "They took out a mortgage.",
+      "The mortgage is almost paid.",
+      "We pay the mortgage every month."
     ],
-    "l1Hebrew": "משכנתא"
+    "plainMeaning": "a loan of money from a bank that you use to buy a house",
+    "everyday": "loan for buying a house",
+    "everydays": [
+      "loan for buying a house",
+      "loan for buying a house",
+      "loan for buying a house"
+    ],
+    "trueMeaningPair": {
+      "correct": "They took out a loan for buying a house.",
+      "flippedLogic": "They took out a gift."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They took out a loan for buying a house.",
+        "flippedLogic": "They took out a gift."
+      },
+      {
+        "correct": "The loan for buying a house is almost paid.",
+        "flippedLogic": "The salary is almost paid."
+      },
+      {
+        "correct": "We pay the loan for buying a house every month.",
+        "flippedLogic": "We pay the gift every month."
+      }
+    ],
+    "decoys": [
+      "gift",
+      "salary"
+    ],
+    "hebrew": "משכנתא"
   },
   {
     "lemma": "promotion",
