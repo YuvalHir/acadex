@@ -1,0 +1,342 @@
+[
+ {
+  "word": "charity",
+  "sentences": [
+   "She gave money to the charity.",
+   "The charity feeds poor families.",
+   "He works for a charity."
+  ],
+  "plainMeaning": "a group that collects money and gives help to people in need",
+  "everyday": "group that helps people in need",
+  "everydays": [
+   "group that helps people in need",
+   "group that helps people in need",
+   "group that helps people in need"
+  ],
+  "hebrew": "ארגון צדקה",
+  "decoys": [
+   "bank",
+   "theater"
+  ],
+  "pairs": [
+   [
+    "She gave money to the group that helps people in need.",
+    "She gave money to the bank."
+   ],
+   [
+    "The group that helps people in need feeds poor families.",
+    "The theater feeds poor families."
+   ],
+   [
+    "He works for a group that helps people in need.",
+    "He works for a theater."
+   ]
+  ]
+ },
+ {
+  "word": "publisher",
+  "sentences": [
+   "The publisher accepted her novel.",
+   "The publisher sent us ten copies.",
+   "He wrote to the publisher."
+  ],
+  "plainMeaning": "a company that prints and sells books",
+  "everyday": "company that prints and sells books",
+  "everydays": [
+   "company that prints and sells books",
+   "company that prints and sells books",
+   "company that prints and sells books"
+  ],
+  "hebrew": "הוצאה לאור",
+  "decoys": [
+   "school",
+   "museum"
+  ],
+  "pairs": [
+   [
+    "The company that prints and sells books accepted her novel.",
+    "The school accepted her novel."
+   ],
+   [
+    "The company that prints and sells books sent us ten copies.",
+    "The museum sent us ten copies."
+   ],
+   [
+    "He wrote to the company that prints and sells books.",
+    "He wrote to the museum."
+   ]
+  ]
+ },
+ {
+  "word": "entrance",
+  "sentences": [
+   "Meet me at the entrance.",
+   "The entrance was locked.",
+   "A guard stood by the entrance."
+  ],
+  "plainMeaning": "the door or gate where you go into a place",
+  "everyday": "door or gate where you go in",
+  "everydays": [
+   "door or gate where you go in",
+   "door or gate where you go in",
+   "door or gate where you go in"
+  ],
+  "hebrew": "כניסה",
+  "decoys": [
+   "exit",
+   "roof"
+  ],
+  "pairs": [
+   [
+    "Meet me at the door or gate where you go in.",
+    "Meet me at the roof."
+   ],
+   [
+    "The door or gate where you go in was locked.",
+    "The roof was locked."
+   ],
+   [
+    "A guard stood by the door or gate where you go in.",
+    "A guard stood by the roof."
+   ]
+  ]
+ },
+ {
+  "word": "log",
+  "sentences": [
+   "He sat on a log by the fire.",
+   "The log floated down the river.",
+   "They cut the log into pieces."
+  ],
+  "plainMeaning": "a thick piece of a tree trunk or a big branch",
+  "everyday": "thick piece of a tree trunk",
+  "everydays": [
+   "thick piece of a tree trunk",
+   "thick piece of a tree trunk",
+   "thick piece of a tree trunk"
+  ],
+  "hebrew": "בול עץ",
+  "decoys": [
+   "stone",
+   "rope"
+  ],
+  "pairs": [
+   [
+    "He sat on a thick piece of a tree trunk by the fire.",
+    "He sat on a stone by the fire."
+   ],
+   [
+    "The thick piece of a tree trunk floated down the river.",
+    "The rope floated down the river."
+   ],
+   [
+    "They cut the thick piece of a tree trunk into pieces.",
+    "They cut the rope into pieces."
+   ]
+  ]
+ },
+ {
+  "word": "calcium",
+  "sentences": [
+   "Milk has a lot of calcium.",
+   "Bones need calcium.",
+   "The doctor said she needs more calcium."
+  ],
+  "plainMeaning": "a mineral in milk that makes bones and teeth strong",
+  "everyday": "mineral that makes bones strong",
+  "everydays": [
+   "mineral that makes bones strong",
+   "mineral that makes bones strong",
+   "mineral that makes bones strong"
+  ],
+  "hebrew": "סידן",
+  "decoys": [
+   "sugar",
+   "salt"
+  ],
+  "pairs": [
+   [
+    "Milk has a lot of mineral that makes bones strong.",
+    "Milk has a lot of sugar."
+   ],
+   [
+    "Bones need mineral that makes bones strong.",
+    "Bones need salt."
+   ],
+   [
+    "The doctor said she needs more mineral that makes bones strong.",
+    "The doctor said she needs more sugar."
+   ]
+  ]
+ },
+ {
+  "word": "chromosome",
+  "sentences": [
+   "The chromosome is inside the nucleus.",
+   "The scientist counted each chromosome.",
+   "A damaged chromosome can cause disease."
+  ],
+  "plainMeaning": "a thread-like part inside a cell that carries genes",
+  "everyday": "thread-like part of a cell with genes",
+  "everydays": [
+   "thread-like part of a cell with genes",
+   "thread-like part of a cell with genes",
+   "thread-like part of a cell with genes"
+  ],
+  "hebrew": "כרומוזום",
+  "decoys": [
+   "feather",
+   "tooth"
+  ],
+  "pairs": [
+   [
+    "The thread-like part of a cell with genes is inside the nucleus.",
+    "The tooth is inside the nucleus."
+   ],
+   [
+    "The scientist counted each thread-like part of a cell with genes.",
+    "The scientist counted each feather."
+   ],
+   [
+    "A damaged thread-like part of a cell with genes can cause disease.",
+    "A damaged tooth can cause disease."
+   ]
+  ]
+ },
+ {
+  "word": "altitude",
+  "sentences": [
+   "The plane flew at a high altitude.",
+   "It is hard to breathe at this altitude.",
+   "The altitude of the town is 800 meters."
+  ],
+  "plainMeaning": "the height of a place above the level of the sea",
+  "everyday": "height above sea level",
+  "everydays": [
+   "height above sea level",
+   "height above sea level",
+   "height above sea level"
+  ],
+  "hebrew": "גובה",
+  "decoys": [
+   "temperature",
+   "speed"
+  ],
+  "pairs": [
+   [
+    "The plane flew at a high height above sea level.",
+    "The plane flew at a high speed."
+   ],
+   [
+    "It is hard to breathe at this height above sea level.",
+    "It is hard to breathe at this temperature."
+   ],
+   [
+    "The height above sea level of the town is 800 meters.",
+    "The speed of the town is 800 meters."
+   ]
+  ]
+ },
+ {
+  "word": "neuron",
+  "sentences": [
+   "Signals travel along the neuron.",
+   "The scientist studied a single neuron.",
+   "Each neuron is connected to others."
+  ],
+  "plainMeaning": "a nerve cell that carries signals in the brain and body",
+  "everyday": "cell that carries signals in the brain",
+  "everydays": [
+   "cell that carries signals in the brain",
+   "cell that carries signals in the brain",
+   "cell that carries signals in the brain"
+  ],
+  "hebrew": "נוירון",
+  "decoys": [
+   "bone",
+   "hair"
+  ],
+  "pairs": [
+   [
+    "Signals travel along the cell that carries signals in the brain.",
+    "Signals travel along the bone."
+   ],
+   [
+    "The scientist studied a single cell that carries signals in the brain.",
+    "The scientist studied a single hair."
+   ],
+   [
+    "Each cell that carries signals in the brain is connected to others.",
+    "Each bone is connected to others."
+   ]
+  ]
+ },
+ {
+  "word": "mechanic",
+  "sentences": [
+   "The mechanic fixed our car.",
+   "My uncle is a mechanic.",
+   "The mechanic checked the engine."
+  ],
+  "plainMeaning": "a person whose job is to fix cars and machines",
+  "everyday": "person who fixes cars and machines",
+  "everydays": [
+   "person who fixes cars and machines",
+   "person who fixes cars and machines",
+   "person who fixes cars and machines"
+  ],
+  "hebrew": "מכונאי",
+  "decoys": [
+   "farmer",
+   "dentist"
+  ],
+  "pairs": [
+   [
+    "The person who fixes cars and machines fixed our car.",
+    "The dentist fixed our car."
+   ],
+   [
+    "My uncle is a person who fixes cars and machines.",
+    "My uncle is a farmer."
+   ],
+   [
+    "The person who fixes cars and machines checked the engine.",
+    "The farmer checked the engine."
+   ]
+  ]
+ },
+ {
+  "word": "philosopher",
+  "sentences": [
+   "Socrates was a famous philosopher.",
+   "The philosopher asked what is truth.",
+   "She wants to be a philosopher."
+  ],
+  "plainMeaning": "a person who thinks and writes about big questions, such as what is true",
+  "everyday": "person who studies big questions about life",
+  "everydays": [
+   "person who studies big questions about life",
+   "person who studies big questions about life",
+   "person who studies big questions about life"
+  ],
+  "hebrew": "פילוסוף",
+  "decoys": [
+   "soldier",
+   "baker"
+  ],
+  "pairs": [
+   [
+    "Socrates was a famous person who studies big questions about life.",
+    "Socrates was a famous soldier."
+   ],
+   [
+    "The person who studies big questions about life asked what is truth.",
+    "The baker asked what is truth."
+   ],
+   [
+    "She wants to be a person who studies big questions about life.",
+    "She wants to be a baker."
+   ]
+  ]
+ }
+]

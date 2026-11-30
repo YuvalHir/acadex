@@ -1014,16 +1014,43 @@
     "l1Hebrew": "הקצאה"
   },
   {
-    "lemma": "altitude",
-    "level": 5,
-    "chillSentence": "The plane flew at a high altitude above the clouds.",
-    "sharpSentence": "Climbers often experience oxygen deprivation when ascending to extreme altitude in mountain ranges.",
-    "l2Rephrase": "Height above sea level",
-    "synonymDistractors": [
-      "speed of travel",
-      "deep ocean depth"
+    "word": "altitude",
+    "difficulty": 5,
+    "sentences": [
+      "The plane flew at a high altitude.",
+      "It is hard to breathe at this altitude.",
+      "The altitude of the town is 800 meters."
     ],
-    "l1Hebrew": "גובה"
+    "plainMeaning": "the height of a place above the level of the sea",
+    "everyday": "height above sea level",
+    "everydays": [
+      "height above sea level",
+      "height above sea level",
+      "height above sea level"
+    ],
+    "trueMeaningPair": {
+      "correct": "The plane flew at a high height above sea level.",
+      "flippedLogic": "The plane flew at a high speed."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The plane flew at a high height above sea level.",
+        "flippedLogic": "The plane flew at a high speed."
+      },
+      {
+        "correct": "It is hard to breathe at this height above sea level.",
+        "flippedLogic": "It is hard to breathe at this temperature."
+      },
+      {
+        "correct": "The height above sea level of the town is 800 meters.",
+        "flippedLogic": "The speed of the town is 800 meters."
+      }
+    ],
+    "decoys": [
+      "temperature",
+      "speed"
+    ],
+    "hebrew": "גובה"
   },
   {
     "word": "aluminum",
@@ -2777,16 +2804,43 @@
     "hebrew": "חבילה"
   },
   {
-    "lemma": "calcium",
-    "level": 5,
-    "chillSentence": "Drinking cold milk gives your growing bones extra calcium daily.",
-    "sharpSentence": "Calcium ions play a crucial role in cellular signaling pathways.",
-    "l2Rephrase": "mineral essential for strong bones",
-    "synonymDistractors": [
-      "vitamin nutrient",
-      "liquid protein"
+    "word": "calcium",
+    "difficulty": 5,
+    "sentences": [
+      "Milk has a lot of calcium.",
+      "Bones need calcium.",
+      "The doctor said she needs more calcium."
     ],
-    "l1Hebrew": "סידן"
+    "plainMeaning": "a mineral in milk that makes bones and teeth strong",
+    "everyday": "mineral that makes bones strong",
+    "everydays": [
+      "mineral that makes bones strong",
+      "mineral that makes bones strong",
+      "mineral that makes bones strong"
+    ],
+    "trueMeaningPair": {
+      "correct": "Milk has a lot of mineral that makes bones strong.",
+      "flippedLogic": "Milk has a lot of sugar."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Milk has a lot of mineral that makes bones strong.",
+        "flippedLogic": "Milk has a lot of sugar."
+      },
+      {
+        "correct": "Bones need mineral that makes bones strong.",
+        "flippedLogic": "Bones need salt."
+      },
+      {
+        "correct": "The doctor said she needs more mineral that makes bones strong.",
+        "flippedLogic": "The doctor said she needs more sugar."
+      }
+    ],
+    "decoys": [
+      "sugar",
+      "salt"
+    ],
+    "hebrew": "סידן"
   },
   {
     "lemma": "calculation",
@@ -3194,16 +3248,43 @@
     "l1Hebrew": "כלוריד"
   },
   {
-    "lemma": "chromosome",
-    "level": 5,
-    "chillSentence": "Every human cell contains multiple pairs of tightly packed chromosome structures.",
-    "sharpSentence": "An abnormal chromosome deletion during cell division can lead to genetic disorders.",
-    "l2Rephrase": "genetic structure carrying DNA inside cells",
-    "synonymDistractors": [
-      "cellular wall",
-      "lipid membrane"
+    "word": "chromosome",
+    "difficulty": 5,
+    "sentences": [
+      "The chromosome is inside the nucleus.",
+      "The scientist counted each chromosome.",
+      "A damaged chromosome can cause disease."
     ],
-    "l1Hebrew": "כרומוזום"
+    "plainMeaning": "a thread-like part inside a cell that carries genes",
+    "everyday": "thread-like part of a cell with genes",
+    "everydays": [
+      "thread-like part of a cell with genes",
+      "thread-like part of a cell with genes",
+      "thread-like part of a cell with genes"
+    ],
+    "trueMeaningPair": {
+      "correct": "The thread-like part of a cell with genes is inside the nucleus.",
+      "flippedLogic": "The tooth is inside the nucleus."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The thread-like part of a cell with genes is inside the nucleus.",
+        "flippedLogic": "The tooth is inside the nucleus."
+      },
+      {
+        "correct": "The scientist counted each thread-like part of a cell with genes.",
+        "flippedLogic": "The scientist counted each feather."
+      },
+      {
+        "correct": "A damaged thread-like part of a cell with genes can cause disease.",
+        "flippedLogic": "A damaged tooth can cause disease."
+      }
+    ],
+    "decoys": [
+      "feather",
+      "tooth"
+    ],
+    "hebrew": "כרומוזום"
   },
   {
     "word": "chronic",

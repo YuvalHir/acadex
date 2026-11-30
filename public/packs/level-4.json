@@ -6556,28 +6556,82 @@
     "l1Hebrew": "עומק"
   },
   {
-    "lemma": "entrance",
-    "level": 4,
-    "chillSentence": "We waited near the main entrance of the shopping mall.",
-    "sharpSentence": "The primary entrance to the laboratory requires biometric security clearance.",
-    "l2Rephrase": "Way to get inside.",
-    "synonymDistractors": [
-      "emergency exit",
-      "waiting room"
+    "word": "entrance",
+    "difficulty": 4,
+    "sentences": [
+      "Meet me at the entrance.",
+      "The entrance was locked.",
+      "A guard stood by the entrance."
     ],
-    "l1Hebrew": "כניסה"
+    "plainMeaning": "the door or gate where you go into a place",
+    "everyday": "door or gate where you go in",
+    "everydays": [
+      "door or gate where you go in",
+      "door or gate where you go in",
+      "door or gate where you go in"
+    ],
+    "trueMeaningPair": {
+      "correct": "Meet me at the door or gate where you go in.",
+      "flippedLogic": "Meet me at the roof."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Meet me at the door or gate where you go in.",
+        "flippedLogic": "Meet me at the roof."
+      },
+      {
+        "correct": "The door or gate where you go in was locked.",
+        "flippedLogic": "The roof was locked."
+      },
+      {
+        "correct": "A guard stood by the door or gate where you go in.",
+        "flippedLogic": "A guard stood by the roof."
+      }
+    ],
+    "decoys": [
+      "exit",
+      "roof"
+    ],
+    "hebrew": "כניסה"
   },
   {
-    "lemma": "log",
-    "level": 4,
-    "chillSentence": "He sat on a heavy wooden log by the campfire.",
-    "sharpSentence": "The system administrator reviewed the security log for unauthorized access attempts.",
-    "l2Rephrase": "Record of events or wood piece.",
-    "synonymDistractors": [
-      "digital screen",
-      "plastic chair"
+    "word": "log",
+    "difficulty": 4,
+    "sentences": [
+      "He sat on a log by the fire.",
+      "The log floated down the river.",
+      "They cut the log into pieces."
     ],
-    "l1Hebrew": "יומן רישום / בול עץ"
+    "plainMeaning": "a thick piece of a tree trunk or a big branch",
+    "everyday": "thick piece of a tree trunk",
+    "everydays": [
+      "thick piece of a tree trunk",
+      "thick piece of a tree trunk",
+      "thick piece of a tree trunk"
+    ],
+    "trueMeaningPair": {
+      "correct": "He sat on a thick piece of a tree trunk by the fire.",
+      "flippedLogic": "He sat on a stone by the fire."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He sat on a thick piece of a tree trunk by the fire.",
+        "flippedLogic": "He sat on a stone by the fire."
+      },
+      {
+        "correct": "The thick piece of a tree trunk floated down the river.",
+        "flippedLogic": "The rope floated down the river."
+      },
+      {
+        "correct": "They cut the thick piece of a tree trunk into pieces.",
+        "flippedLogic": "They cut the rope into pieces."
+      }
+    ],
+    "decoys": [
+      "stone",
+      "rope"
+    ],
+    "hebrew": "בול עץ"
   },
   {
     "word": "giant",
@@ -10173,16 +10227,43 @@
     "hebrew": "לא חוקי"
   },
   {
-    "lemma": "charity",
-    "level": 4,
-    "chillSentence": "They organized a massive bake sale to raise money for charity.",
-    "sharpSentence": "Philanthropic foundations allocate substantial grants to support registered educational charity organizations worldwide.",
-    "l2Rephrase": "An organization helping people in need.",
-    "synonymDistractors": [
-      "private corporation",
-      "government tax"
+    "word": "charity",
+    "difficulty": 4,
+    "sentences": [
+      "She gave money to the charity.",
+      "The charity feeds poor families.",
+      "He works for a charity."
     ],
-    "l1Hebrew": "צדקה"
+    "plainMeaning": "a group that collects money and gives help to people in need",
+    "everyday": "group that helps people in need",
+    "everydays": [
+      "group that helps people in need",
+      "group that helps people in need",
+      "group that helps people in need"
+    ],
+    "trueMeaningPair": {
+      "correct": "She gave money to the group that helps people in need.",
+      "flippedLogic": "She gave money to the bank."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She gave money to the group that helps people in need.",
+        "flippedLogic": "She gave money to the bank."
+      },
+      {
+        "correct": "The group that helps people in need feeds poor families.",
+        "flippedLogic": "The theater feeds poor families."
+      },
+      {
+        "correct": "He works for a group that helps people in need.",
+        "flippedLogic": "He works for a theater."
+      }
+    ],
+    "decoys": [
+      "bank",
+      "theater"
+    ],
+    "hebrew": "ארגון צדקה"
   },
   {
     "word": "universal",
@@ -13436,16 +13517,43 @@
     "hebrew": "משאבה"
   },
   {
-    "lemma": "publisher",
-    "level": 4,
-    "chillSentence": "The famous book publisher announced a new novel coming soon.",
-    "sharpSentence": "The academic publisher peer-reviewed the submitted manuscript before final journal printing.",
-    "l2Rephrase": "company that prints and sells books",
-    "synonymDistractors": [
-      "author of a text",
-      "library book archivist"
+    "word": "publisher",
+    "difficulty": 4,
+    "sentences": [
+      "The publisher accepted her novel.",
+      "The publisher sent us ten copies.",
+      "He wrote to the publisher."
     ],
-    "l1Hebrew": "מוציא לאור"
+    "plainMeaning": "a company that prints and sells books",
+    "everyday": "company that prints and sells books",
+    "everydays": [
+      "company that prints and sells books",
+      "company that prints and sells books",
+      "company that prints and sells books"
+    ],
+    "trueMeaningPair": {
+      "correct": "The company that prints and sells books accepted her novel.",
+      "flippedLogic": "The school accepted her novel."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The company that prints and sells books accepted her novel.",
+        "flippedLogic": "The school accepted her novel."
+      },
+      {
+        "correct": "The company that prints and sells books sent us ten copies.",
+        "flippedLogic": "The museum sent us ten copies."
+      },
+      {
+        "correct": "He wrote to the company that prints and sells books.",
+        "flippedLogic": "He wrote to the museum."
+      }
+    ],
+    "decoys": [
+      "school",
+      "museum"
+    ],
+    "hebrew": "הוצאה לאור"
   },
   {
     "word": "celebration",

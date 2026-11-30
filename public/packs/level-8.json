@@ -1039,16 +1039,43 @@
     "l1Hebrew": "בעל משמעות"
   },
   {
-    "lemma": "mechanic",
-    "level": 8,
-    "chillSentence": "Our trusted local mechanic fixed the broken car engine quickly.",
-    "sharpSentence": "A quantum mechanic analyzes microscopic phenomena using probabilistic wave equations.",
-    "l2Rephrase": "person who repairs machines",
-    "synonymDistractors": [
-      "monarch",
-      "medic"
+    "word": "mechanic",
+    "difficulty": 8,
+    "sentences": [
+      "The mechanic fixed our car.",
+      "My uncle is a mechanic.",
+      "The mechanic checked the engine."
     ],
-    "l1Hebrew": "מכונאי"
+    "plainMeaning": "a person whose job is to fix cars and machines",
+    "everyday": "person who fixes cars and machines",
+    "everydays": [
+      "person who fixes cars and machines",
+      "person who fixes cars and machines",
+      "person who fixes cars and machines"
+    ],
+    "trueMeaningPair": {
+      "correct": "The person who fixes cars and machines fixed our car.",
+      "flippedLogic": "The dentist fixed our car."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The person who fixes cars and machines fixed our car.",
+        "flippedLogic": "The dentist fixed our car."
+      },
+      {
+        "correct": "My uncle is a person who fixes cars and machines.",
+        "flippedLogic": "My uncle is a farmer."
+      },
+      {
+        "correct": "The person who fixes cars and machines checked the engine.",
+        "flippedLogic": "The farmer checked the engine."
+      }
+    ],
+    "decoys": [
+      "farmer",
+      "dentist"
+    ],
+    "hebrew": "מכונאי"
   },
   {
     "lemma": "mechanical",
@@ -2164,16 +2191,43 @@
     "l1Hebrew": "עצבי"
   },
   {
-    "lemma": "neuron",
-    "level": 8,
-    "chillSentence": "Each neuron transmits electrical signals throughout our complex nervous system.",
-    "sharpSentence": "A single damaged neuron can disrupt signal transmission across the cerebral cortex.",
-    "l2Rephrase": "A nerve cell.",
-    "synonymDistractors": [
-      "nucleus",
-      "artery"
+    "word": "neuron",
+    "difficulty": 8,
+    "sentences": [
+      "Signals travel along the neuron.",
+      "The scientist studied a single neuron.",
+      "Each neuron is connected to others."
     ],
-    "l1Hebrew": "נוירון"
+    "plainMeaning": "a nerve cell that carries signals in the brain and body",
+    "everyday": "cell that carries signals in the brain",
+    "everydays": [
+      "cell that carries signals in the brain",
+      "cell that carries signals in the brain",
+      "cell that carries signals in the brain"
+    ],
+    "trueMeaningPair": {
+      "correct": "Signals travel along the cell that carries signals in the brain.",
+      "flippedLogic": "Signals travel along the bone."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Signals travel along the cell that carries signals in the brain.",
+        "flippedLogic": "Signals travel along the bone."
+      },
+      {
+        "correct": "The scientist studied a single cell that carries signals in the brain.",
+        "flippedLogic": "The scientist studied a single hair."
+      },
+      {
+        "correct": "Each cell that carries signals in the brain is connected to others.",
+        "flippedLogic": "Each bone is connected to others."
+      }
+    ],
+    "decoys": [
+      "bone",
+      "hair"
+    ],
+    "hebrew": "נוירון"
   },
   {
     "word": "neutral",

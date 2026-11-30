@@ -12,16 +12,43 @@
     "l1Hebrew": "פנומנלי"
   },
   {
-    "lemma": "philosopher",
-    "level": 9,
-    "chillSentence": "That ancient philosopher wrote deeply about ethics and human nature.",
-    "sharpSentence": "The modern political philosopher critiqued traditional frameworks of justice and rights.",
-    "l2Rephrase": "A thinker studying fundamental knowledge.",
-    "synonymDistractors": [
-      "Physical scientist",
-      "Skilled politician"
+    "word": "philosopher",
+    "difficulty": 9,
+    "sentences": [
+      "Socrates was a famous philosopher.",
+      "The philosopher asked what is truth.",
+      "She wants to be a philosopher."
     ],
-    "l1Hebrew": "פילוסוף"
+    "plainMeaning": "a person who thinks and writes about big questions, such as what is true",
+    "everyday": "person who studies big questions about life",
+    "everydays": [
+      "person who studies big questions about life",
+      "person who studies big questions about life",
+      "person who studies big questions about life"
+    ],
+    "trueMeaningPair": {
+      "correct": "Socrates was a famous person who studies big questions about life.",
+      "flippedLogic": "Socrates was a famous soldier."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Socrates was a famous person who studies big questions about life.",
+        "flippedLogic": "Socrates was a famous soldier."
+      },
+      {
+        "correct": "The person who studies big questions about life asked what is truth.",
+        "flippedLogic": "The baker asked what is truth."
+      },
+      {
+        "correct": "She wants to be a person who studies big questions about life.",
+        "flippedLogic": "She wants to be a baker."
+      }
+    ],
+    "decoys": [
+      "soldier",
+      "baker"
+    ],
+    "hebrew": "פילוסוף"
   },
   {
     "lemma": "philosophical",
