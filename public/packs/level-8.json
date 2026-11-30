@@ -900,17 +900,43 @@
     "hebrew": "שולי / זעום"
   },
   {
-    "lemma": "marker",
-    "level": 8,
-    "current_level": 8,
-    "chillSentence": "He used a black permanent marker to label his moving boxes.",
-    "sharpSentence": "Biological markers in the blood help doctors diagnose diseases at an early stage.",
-    "l2Rephrase": "pen or identifying sign",
-    "synonymDistractors": [
-      "blank paper",
-      "eraser tool"
+    "word": "marker",
+    "difficulty": 8,
+    "sentences": [
+      "She wrote on the board with a marker.",
+      "The marker ran out of ink.",
+      "I need a marker for the poster."
     ],
-    "l1Hebrew": "לְהַבְלִיט, מַרְקֵר, סִמְנָה"
+    "plainMeaning": "a thick pen with colored ink",
+    "everyday": "thick colored pen",
+    "everydays": [
+      "thick colored pen",
+      "thick colored pen",
+      "thick colored pen"
+    ],
+    "trueMeaningPair": {
+      "correct": "She wrote on the board with a thick colored pen.",
+      "flippedLogic": "She wrote on the board with an eraser."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She wrote on the board with a thick colored pen.",
+        "flippedLogic": "She wrote on the board with an eraser."
+      },
+      {
+        "correct": "The thick colored pen ran out of ink.",
+        "flippedLogic": "The stamp ran out of ink."
+      },
+      {
+        "correct": "I need a thick colored pen for the poster.",
+        "flippedLogic": "I need a stamp for the poster."
+      }
+    ],
+    "decoys": [
+      "eraser",
+      "stamp"
+    ],
+    "hebrew": "טוש"
   },
   {
     "lemma": "marrow",
@@ -1856,17 +1882,43 @@
     "l1Hebrew": "מוטציה"
   },
   {
-    "lemma": "myth",
-    "level": 8,
-    "qecStatus": "ready",
-    "chillSentence": "It is a common myth that sharks can never stop swimming.",
-    "sharpSentence": "Anthropologists study how ancient cultures use myth to explain natural meteorological phenomena.",
-    "l2Rephrase": "A widely held false belief",
-    "synonymDistractors": [
-      "Proven fact",
-      "Historical record"
+    "word": "myth",
+    "difficulty": 8,
+    "sentences": [
+      "We read the myth in class.",
+      "The myth is thousands of years old.",
+      "The myth tells how the world began."
     ],
-    "l1Hebrew": "מיתוס"
+    "plainMeaning": "an old story about gods or heroes that people told long ago",
+    "everyday": "old story about gods or heroes",
+    "everydays": [
+      "old story about gods or heroes",
+      "old story about gods or heroes",
+      "old story about gods or heroes"
+    ],
+    "trueMeaningPair": {
+      "correct": "We read the old story about gods or heroes in class.",
+      "flippedLogic": "We read the report in class."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We read the old story about gods or heroes in class.",
+        "flippedLogic": "We read the report in class."
+      },
+      {
+        "correct": "The old story about gods or heroes is thousands of years old.",
+        "flippedLogic": "The recipe is thousands of years old."
+      },
+      {
+        "correct": "The old story about gods or heroes tells how the world began.",
+        "flippedLogic": "The report tells how the world began."
+      }
+    ],
+    "decoys": [
+      "report",
+      "recipe"
+    ],
+    "hebrew": "מיתוס"
   },
   {
     "word": "naked",

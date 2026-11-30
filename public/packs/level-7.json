@@ -821,16 +821,43 @@
     "l1Hebrew": "שצף / שטף"
   },
   {
-    "lemma": "footnote",
-    "level": 7,
-    "chillSentence": "You can read the translator's interesting note at the bottom footnote on page ten.",
-    "sharpSentence": "Academic researchers use a footnote to provide supplementary bibliographic citations and methodological clarifications.",
-    "l2Rephrase": "explanatory note at page bottom",
-    "synonymDistractors": [
-      "main chapter title",
-      "introductory summary paragraph"
+    "word": "footnote",
+    "difficulty": 7,
+    "sentences": [
+      "Read the footnote on page ten.",
+      "The footnote explains the word.",
+      "He added a footnote."
     ],
-    "l1Hebrew": "הערת שוליים"
+    "plainMeaning": "a short note at the bottom of a page that gives more information",
+    "everyday": "note at the bottom of a page",
+    "everydays": [
+      "note at the bottom of a page",
+      "note at the bottom of a page",
+      "note at the bottom of a page"
+    ],
+    "trueMeaningPair": {
+      "correct": "Read the note at the bottom of a page on page ten.",
+      "flippedLogic": "Read the headline on page ten."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Read the note at the bottom of a page on page ten.",
+        "flippedLogic": "Read the headline on page ten."
+      },
+      {
+        "correct": "The note at the bottom of a page explains the word.",
+        "flippedLogic": "The title explains the word."
+      },
+      {
+        "correct": "He added a note at the bottom of a page.",
+        "flippedLogic": "He added a title."
+      }
+    ],
+    "decoys": [
+      "headline",
+      "title"
+    ],
+    "hebrew": "הערת שוליים"
   },
   {
     "word": "formally",
@@ -1010,16 +1037,43 @@
     "hebrew": "בחופשיות"
   },
   {
-    "lemma": "friction",
-    "level": 7,
-    "chillSentence": "Rubbing your hands together creates warmth from friction.",
-    "sharpSentence": "Lubricants are applied to mechanical gears to minimize energy loss from friction.",
-    "l2Rephrase": "Resistance when surfaces rub together.",
-    "synonymDistractors": [
-      "Smooth glide",
-      "Magnetic pull"
+    "word": "friction",
+    "difficulty": 7,
+    "sentences": [
+      "Ice has little friction.",
+      "Rubbing your hands creates friction.",
+      "The brakes use friction to stop the car."
     ],
-    "l1Hebrew": "חיכוך"
+    "plainMeaning": "a force that slows down things that rub against each other",
+    "everyday": "force that slows things that rub together",
+    "everydays": [
+      "force that slows things that rub together",
+      "force that slows things that rub together",
+      "force that slows things that rub together"
+    ],
+    "trueMeaningPair": {
+      "correct": "Ice has little force that slows things that rub together.",
+      "flippedLogic": "Ice has little light."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Ice has little force that slows things that rub together.",
+        "flippedLogic": "Ice has little light."
+      },
+      {
+        "correct": "Rubbing your hands creates force that slows things that rub together.",
+        "flippedLogic": "Rubbing your hands creates sound."
+      },
+      {
+        "correct": "The brakes use force that slows things that rub together to stop the car.",
+        "flippedLogic": "The brakes use light to stop the car."
+      }
+    ],
+    "decoys": [
+      "light",
+      "sound"
+    ],
+    "hebrew": "חיכוך"
   },
   {
     "lemma": "fringe",
@@ -1429,16 +1483,43 @@
     "hebrew": "להבין"
   },
   {
-    "lemma": "gravity",
-    "level": 7,
-    "chillSentence": "Earth's gravity pulls every dropped object toward the ground.",
-    "sharpSentence": "Einstein's theory of general relativity describes gravity as spacetime curvature.",
-    "l2Rephrase": "force pulling objects down",
-    "synonymDistractors": [
-      "extreme joy",
-      "light weight"
+    "word": "gravity",
+    "difficulty": 7,
+    "sentences": [
+      "The apple fell because of gravity.",
+      "There is less gravity on the moon.",
+      "Astronauts float because there is no gravity."
     ],
-    "l1Hebrew": "כוח כבידה / רצינות"
+    "plainMeaning": "the force that pulls things down toward the Earth",
+    "everyday": "force that pulls things toward the Earth",
+    "everydays": [
+      "force that pulls things toward the Earth",
+      "force that pulls things toward the Earth",
+      "force that pulls things toward the Earth"
+    ],
+    "trueMeaningPair": {
+      "correct": "The apple fell because of force that pulls things toward the Earth.",
+      "flippedLogic": "The apple fell because of wind."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The apple fell because of force that pulls things toward the Earth.",
+        "flippedLogic": "The apple fell because of wind."
+      },
+      {
+        "correct": "There is less force that pulls things toward the Earth on the moon.",
+        "flippedLogic": "There is less heat on the moon."
+      },
+      {
+        "correct": "Astronauts float because there is no force that pulls things toward the Earth.",
+        "flippedLogic": "Astronauts float because there is no heat."
+      }
+    ],
+    "decoys": [
+      "wind",
+      "heat"
+    ],
+    "hebrew": "כוח משיכה"
   },
   {
     "word": "grid",

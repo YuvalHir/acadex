@@ -13325,16 +13325,43 @@
     "hebrew": "חגיגה"
   },
   {
-    "lemma": "golf",
-    "level": 4,
-    "chillSentence": "My dad likes to play golf on sunny weekends.",
-    "sharpSentence": "Biomechanically, the golf swing requires precise torque generation across multiple body joints.",
-    "l2Rephrase": "sport hitting balls into holes",
-    "synonymDistractors": [
-      "grass cutting tool",
-      "indoor tennis game"
+    "word": "golf",
+    "difficulty": 4,
+    "sentences": [
+      "He plays golf every Sunday.",
+      "We watched golf on TV.",
+      "My father loves golf."
     ],
-    "l1Hebrew": "גולף"
+    "plainMeaning": "a game in which people hit a small ball into holes with a club",
+    "everyday": "game played with clubs and a small ball",
+    "everydays": [
+      "game played with clubs and a small ball",
+      "game played with clubs and a small ball",
+      "game played with clubs and a small ball"
+    ],
+    "trueMeaningPair": {
+      "correct": "He plays game played with clubs and a small ball every Sunday.",
+      "flippedLogic": "He plays chess every Sunday."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He plays game played with clubs and a small ball every Sunday.",
+        "flippedLogic": "He plays chess every Sunday."
+      },
+      {
+        "correct": "We watched game played with clubs and a small ball on TV.",
+        "flippedLogic": "We watched soccer on TV."
+      },
+      {
+        "correct": "My father loves game played with clubs and a small ball.",
+        "flippedLogic": "My father loves chess."
+      }
+    ],
+    "decoys": [
+      "chess",
+      "soccer"
+    ],
+    "hebrew": "גולף"
   },
   {
     "lemma": "compensation",
@@ -15774,16 +15801,43 @@
     "l1Hebrew": "רַק, בְּלִי יוֹתֵר מִ-"
   },
   {
-    "lemma": "carbon",
-    "level": 4,
-    "chillSentence": "Trees absorb carbon from the air to grow big.",
-    "sharpSentence": "Carbon emissions are a primary driver of global climate change.",
-    "l2Rephrase": "a basic chemical element",
-    "synonymDistractors": [
-      "golden metal",
-      "bright liquid"
+    "word": "carbon",
+    "difficulty": 4,
+    "sentences": [
+      "Diamonds are made of carbon.",
+      "Coal is mostly carbon.",
+      "All living things contain carbon."
     ],
-    "l1Hebrew": "פַּחְמָן"
+    "plainMeaning": "a black substance found in coal, diamonds and all living things",
+    "everyday": "black substance found in coal",
+    "everydays": [
+      "black substance found in coal",
+      "black substance found in coal",
+      "black substance found in coal"
+    ],
+    "trueMeaningPair": {
+      "correct": "Diamonds are made of black substance found in coal.",
+      "flippedLogic": "Diamonds are made of glass."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Diamonds are made of black substance found in coal.",
+        "flippedLogic": "Diamonds are made of glass."
+      },
+      {
+        "correct": "Coal is mostly black substance found in coal.",
+        "flippedLogic": "Coal is mostly iron."
+      },
+      {
+        "correct": "All living things contain black substance found in coal.",
+        "flippedLogic": "All living things contain glass."
+      }
+    ],
+    "decoys": [
+      "iron",
+      "glass"
+    ],
+    "hebrew": "פחמן"
   },
   {
     "lemma": "regulate",
@@ -16017,28 +16071,82 @@
     "hebrew": "פסנתר"
   },
   {
-    "lemma": "magic",
-    "level": 4,
-    "chillSentence": "The clever street magician performed a fun trick with a coin.",
-    "sharpSentence": "Human cognitive biases often create the illusion of magic during complex psychological experiments.",
-    "l2Rephrase": "Tricks that seem to break natural laws.",
-    "synonymDistractors": [
-      "hard physics",
-      "clear logic"
+    "word": "magic",
+    "difficulty": 4,
+    "sentences": [
+      "The wizard used magic.",
+      "She believes in magic.",
+      "The trick looked like magic."
     ],
-    "l1Hebrew": "קסם"
+    "plainMeaning": "a special power that makes impossible things happen",
+    "everyday": "power to do impossible things",
+    "everydays": [
+      "power to do impossible things",
+      "power to do impossible things",
+      "power to do impossible things"
+    ],
+    "trueMeaningPair": {
+      "correct": "The wizard used power to do impossible things.",
+      "flippedLogic": "The wizard used luck."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The wizard used power to do impossible things.",
+        "flippedLogic": "The wizard used luck."
+      },
+      {
+        "correct": "She believes in power to do impossible things.",
+        "flippedLogic": "She believes in music."
+      },
+      {
+        "correct": "The trick looked like power to do impossible things.",
+        "flippedLogic": "The trick looked like luck."
+      }
+    ],
+    "decoys": [
+      "luck",
+      "music"
+    ],
+    "hebrew": "קסם"
   },
   {
-    "lemma": "mystery",
-    "level": 4,
-    "chillSentence": "The missing keys remained a total mystery to everyone in the house.",
-    "sharpSentence": "Unresolved anomalies in quantum mechanics present a profound mystery for modern theoretical physicists.",
-    "l2Rephrase": "Something that is difficult to understand.",
-    "synonymDistractors": [
-      "known fact",
-      "simple puzzle"
+    "word": "mystery",
+    "difficulty": 4,
+    "sentences": [
+      "The missing key is a mystery.",
+      "The police solved the mystery.",
+      "The cause of the fire is still a mystery."
     ],
-    "l1Hebrew": "תעלומה"
+    "plainMeaning": "something strange that nobody can explain",
+    "everyday": "strange thing nobody can explain",
+    "everydays": [
+      "strange thing nobody can explain",
+      "strange thing nobody can explain",
+      "strange thing nobody can explain"
+    ],
+    "trueMeaningPair": {
+      "correct": "The missing key is a strange thing nobody can explain.",
+      "flippedLogic": "The missing key is a gift."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The missing key is a strange thing nobody can explain.",
+        "flippedLogic": "The missing key is a gift."
+      },
+      {
+        "correct": "The police solved the strange thing nobody can explain.",
+        "flippedLogic": "The police solved the habit."
+      },
+      {
+        "correct": "The cause of the fire is still a strange thing nobody can explain.",
+        "flippedLogic": "The cause of the fire is still a gift."
+      }
+    ],
+    "decoys": [
+      "gift",
+      "habit"
+    ],
+    "hebrew": "תעלומה"
   },
   {
     "lemma": "ski",

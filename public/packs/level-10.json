@@ -2599,16 +2599,43 @@
     "l1Hebrew": "וֶקְטוֹר, נוֹשֵׂא"
   },
   {
-    "lemma": "vegetation",
-    "level": 10,
-    "chillSentence": "Lush green vegetation covered the entire side of the mountain.",
-    "sharpSentence": "Satellite sensors monitor deforestation by tracking rapid changes in regional forest vegetation cover.",
-    "l2Rephrase": "Plants collectively in an area.",
-    "synonymDistractors": [
-      "concrete structures",
-      "barren desert"
+    "word": "vegetation",
+    "difficulty": 10,
+    "sentences": [
+      "The jungle has thick vegetation.",
+      "The desert has little vegetation.",
+      "Fire destroyed the vegetation."
     ],
-    "l1Hebrew": "צְמִיחָה, צִמְחִיָּה"
+    "plainMeaning": "all the plants that grow in a place",
+    "everyday": "plant life",
+    "everydays": [
+      "plant life",
+      "plant life",
+      "plant life"
+    ],
+    "trueMeaningPair": {
+      "correct": "The jungle has thick plant life.",
+      "flippedLogic": "The jungle has thick traffic."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The jungle has thick plant life.",
+        "flippedLogic": "The jungle has thick traffic."
+      },
+      {
+        "correct": "The desert has little plant life.",
+        "flippedLogic": "The desert has little furniture."
+      },
+      {
+        "correct": "Fire destroyed the plant life.",
+        "flippedLogic": "Fire destroyed the furniture."
+      }
+    ],
+    "decoys": [
+      "traffic",
+      "furniture"
+    ],
+    "hebrew": "צמחייה"
   },
   {
     "word": "vein",
