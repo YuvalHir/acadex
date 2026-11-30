@@ -8,27 +8,27 @@
       "She spent all day in the lab."
     ],
     "plainMeaning": "a room where scientists do experiments",
-    "everyday": "room for science experiments",
+    "everyday": "test room",
     "everydays": [
-      "room for science experiments",
-      "room for science experiments",
-      "room for science experiments"
+      "test room",
+      "test room",
+      "test room"
     ],
     "trueMeaningPair": {
-      "correct": "The students worked in the room for science experiments.",
+      "correct": "The students worked in the test room.",
       "flippedLogic": "The students worked in the library."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The students worked in the room for science experiments.",
+        "correct": "The students worked in the test room.",
         "flippedLogic": "The students worked in the library."
       },
       {
-        "correct": "The room for science experiments is full of microscopes.",
+        "correct": "The test room is full of microscopes.",
         "flippedLogic": "The gym is full of microscopes."
       },
       {
-        "correct": "She spent all day in the room for science experiments.",
+        "correct": "She spent all day in the test room.",
         "flippedLogic": "She spent all day in the gym."
       }
     ],
@@ -1220,27 +1220,27 @@
       "They found an old manuscript in the library."
     ],
     "plainMeaning": "the written or typed text of a book before it is printed",
-    "everyday": "text of a book before it is printed",
+    "everyday": "draft",
     "everydays": [
-      "text of a book before it is printed",
-      "text of a book before it is printed",
-      "text of a book before it is printed"
+      "draft",
+      "draft",
+      "draft"
     ],
     "trueMeaningPair": {
-      "correct": "The author sent the text of a book before it is printed to the publisher.",
+      "correct": "The author sent the draft to the publisher.",
       "flippedLogic": "The author sent the printer to the publisher."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The author sent the text of a book before it is printed to the publisher.",
+        "correct": "The author sent the draft to the publisher.",
         "flippedLogic": "The author sent the printer to the publisher."
       },
       {
-        "correct": "The text of a book before it is printed was written by hand.",
+        "correct": "The draft was written by hand.",
         "flippedLogic": "The cover was written by hand."
       },
       {
-        "correct": "They found an old text of a book before it is printed in the library.",
+        "correct": "They found an old draft in the library.",
         "flippedLogic": "They found an old printer in the library."
       }
     ],
@@ -1734,27 +1734,27 @@
       "The doctor examined the membrane."
     ],
     "plainMeaning": "a thin layer of tissue that covers or separates parts of a living thing",
-    "everyday": "thin layer that covers or separates parts",
+    "everyday": "thin layer",
     "everydays": [
-      "thin layer that covers or separates parts",
-      "thin layer that covers or separates parts",
-      "thin layer that covers or separates parts"
+      "thin layer",
+      "thin layer",
+      "thin layer"
     ],
     "trueMeaningPair": {
-      "correct": "A thin layer that covers or separates parts surrounds the cell.",
+      "correct": "A thin layer surrounds the cell.",
       "flippedLogic": "A wall surrounds the cell."
     },
     "trueMeaningPairs": [
       {
-        "correct": "A thin layer that covers or separates parts surrounds the cell.",
+        "correct": "A thin layer surrounds the cell.",
         "flippedLogic": "A wall surrounds the cell."
       },
       {
-        "correct": "The thin layer that covers or separates parts lets water pass through.",
+        "correct": "The thin layer lets water pass through.",
         "flippedLogic": "The bone lets water pass through."
       },
       {
-        "correct": "The doctor examined the thin layer that covers or separates parts.",
+        "correct": "The doctor examined the thin layer.",
         "flippedLogic": "The doctor examined the bone."
       }
     ],
@@ -1812,27 +1812,27 @@
       "My mentor taught me everything."
     ],
     "plainMeaning": "an experienced person who gives advice and help to someone younger",
-    "everyday": "experienced person who gives advice",
+    "everyday": "guide",
     "everydays": [
-      "experienced person who gives advice",
-      "experienced person who gives advice",
-      "experienced person who gives advice"
+      "guide",
+      "guide",
+      "guide"
     ],
     "trueMeaningPair": {
-      "correct": "She is my experienced person who gives advice at work.",
+      "correct": "She is my guide at work.",
       "flippedLogic": "She is my rival at work."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She is my experienced person who gives advice at work.",
+        "correct": "She is my guide at work.",
         "flippedLogic": "She is my rival at work."
       },
       {
-        "correct": "He thanked his experienced person who gives advice.",
+        "correct": "He thanked his guide.",
         "flippedLogic": "He thanked his stranger."
       },
       {
-        "correct": "My experienced person who gives advice taught me everything.",
+        "correct": "My guide taught me everything.",
         "flippedLogic": "My stranger taught me everything."
       }
     ],
@@ -2477,27 +2477,27 @@
       "Scientists drew the molecule on the board."
     ],
     "plainMeaning": "a tiny group of atoms joined together, the smallest part of a substance",
-    "everyday": "tiny group of atoms joined together",
+    "everyday": "tiny cluster",
     "everydays": [
-      "tiny group of atoms joined together",
-      "tiny group of atoms joined together",
-      "tiny group of atoms joined together"
+      "tiny cluster",
+      "tiny cluster",
+      "tiny cluster"
     ],
     "trueMeaningPair": {
-      "correct": "Each tiny group of atoms joined together is too small to see.",
+      "correct": "Each tiny cluster is too small to see.",
       "flippedLogic": "Each planet is too small to see."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Each tiny group of atoms joined together is too small to see.",
+        "correct": "Each tiny cluster is too small to see.",
         "flippedLogic": "Each planet is too small to see."
       },
       {
-        "correct": "The tiny group of atoms joined together contains carbon.",
+        "correct": "The tiny cluster contains carbon.",
         "flippedLogic": "The planet contains carbon."
       },
       {
-        "correct": "Scientists drew the tiny group of atoms joined together on the board.",
+        "correct": "Scientists drew the tiny cluster on the board.",
         "flippedLogic": "Scientists drew the cell on the board."
       }
     ],
@@ -3933,27 +3933,27 @@
       "Plants take each nutrient from the soil."
     ],
     "plainMeaning": "a substance that plants, animals and people need to live and grow",
-    "everyday": "substance that living things need to grow",
+    "everyday": "nourishment",
     "everydays": [
-      "substance that living things need to grow",
-      "substance that living things need to grow",
-      "substance that living things need to grow"
+      "nourishment",
+      "nourishment",
+      "nourishment"
     ],
     "trueMeaningPair": {
-      "correct": "Vitamin C is a substance that living things need to grow.",
+      "correct": "Vitamin C is a nourishment.",
       "flippedLogic": "Vitamin C is a poison."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Vitamin C is a substance that living things need to grow.",
+        "correct": "Vitamin C is a nourishment.",
         "flippedLogic": "Vitamin C is a poison."
       },
       {
-        "correct": "The soil lacks an important substance that living things need to grow.",
+        "correct": "The soil lacks an important nourishment.",
         "flippedLogic": "The soil lacks an important toy."
       },
       {
-        "correct": "Plants take each substance that living things need to grow from the soil.",
+        "correct": "Plants take each nourishment from the soil.",
         "flippedLogic": "Plants take each poison from the soil."
       }
     ],
@@ -4196,27 +4196,27 @@
       "The bird protects its offspring."
     ],
     "plainMeaning": "the young animal or animals born to a parent",
-    "everyday": "young born to an animal",
+    "everyday": "young",
     "everydays": [
-      "young born to an animal",
-      "young born to an animal",
-      "young born to an animal"
+      "young",
+      "young",
+      "young"
     ],
     "trueMeaningPair": {
-      "correct": "The lion fed its young born to an animal.",
+      "correct": "The lion fed its young.",
       "flippedLogic": "The lion fed its ancestor."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The lion fed its young born to an animal.",
+        "correct": "The lion fed its young.",
         "flippedLogic": "The lion fed its ancestor."
       },
       {
-        "correct": "Each young born to an animal looks like its mother.",
+        "correct": "Each young looks like its mother.",
         "flippedLogic": "Each ancestor looks like its mother."
       },
       {
-        "correct": "The bird protects its young born to an animal.",
+        "correct": "The bird protects its young.",
         "flippedLogic": "The bird protects its parent."
       }
     ],
@@ -4592,27 +4592,27 @@
       "I need to find the outlet."
     ],
     "plainMeaning": "a place in a wall where you plug in a machine to get electricity",
-    "everyday": "place in a wall where you plug in a machine",
+    "everyday": "wall socket",
     "everydays": [
-      "place in a wall where you plug in a machine",
-      "place in a wall where you plug in a machine",
-      "place in a wall where you plug in a machine"
+      "wall socket",
+      "wall socket",
+      "wall socket"
     ],
     "trueMeaningPair": {
-      "correct": "Plug it into the place in a wall where you plug in a machine.",
+      "correct": "Plug it into the wall socket.",
       "flippedLogic": "Plug it into the window."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Plug it into the place in a wall where you plug in a machine.",
+        "correct": "Plug it into the wall socket.",
         "flippedLogic": "Plug it into the window."
       },
       {
-        "correct": "The place in a wall where you plug in a machine does not work.",
+        "correct": "The wall socket does not work.",
         "flippedLogic": "The ceiling does not work."
       },
       {
-        "correct": "I need to find the place in a wall where you plug in a machine.",
+        "correct": "I need to find the wall socket.",
         "flippedLogic": "I need to find the window."
       }
     ],

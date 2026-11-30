@@ -2402,27 +2402,27 @@
       "Read the handout before class."
     ],
     "plainMeaning": "a page of information that a teacher gives to students",
-    "everyday": "page given out to students",
+    "everyday": "worksheet",
     "everydays": [
-      "page given out to students",
-      "page given out to students",
-      "page given out to students"
+      "worksheet",
+      "worksheet",
+      "worksheet"
     ],
     "trueMeaningPair": {
-      "correct": "The teacher gave us a page given out to students.",
+      "correct": "The teacher gave us a worksheet.",
       "flippedLogic": "The teacher gave us an exam."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The teacher gave us a page given out to students.",
+        "correct": "The teacher gave us a worksheet.",
         "flippedLogic": "The teacher gave us an exam."
       },
       {
-        "correct": "I lost the page given out to students.",
+        "correct": "I lost the worksheet.",
         "flippedLogic": "I lost the invoice."
       },
       {
-        "correct": "Read the page given out to students before class.",
+        "correct": "Read the worksheet before class.",
         "flippedLogic": "Read the exam before class."
       }
     ],
@@ -2869,27 +2869,27 @@
       "The gland releases the hormone into the blood."
     ],
     "plainMeaning": "a chemical made in the body that controls how it grows and works",
-    "everyday": "chemical made in the body",
+    "everyday": "secretion",
     "everydays": [
-      "chemical made in the body",
-      "chemical made in the body",
-      "chemical made in the body"
+      "secretion",
+      "secretion",
+      "secretion"
     ],
     "trueMeaningPair": {
-      "correct": "The body makes a chemical made in the body that controls growth.",
+      "correct": "The body makes a secretion that controls growth.",
       "flippedLogic": "The body makes a vitamin that controls growth."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The body makes a chemical made in the body that controls growth.",
+        "correct": "The body makes a secretion that controls growth.",
         "flippedLogic": "The body makes a vitamin that controls growth."
       },
       {
-        "correct": "A chemical made in the body tells the body to grow.",
+        "correct": "A secretion tells the body to grow.",
         "flippedLogic": "A germ tells the body to grow."
       },
       {
-        "correct": "The gland releases the chemical made in the body into the blood.",
+        "correct": "The gland releases the secretion into the blood.",
         "flippedLogic": "The gland releases the vitamin into the blood."
       }
     ],
@@ -2908,27 +2908,27 @@
       "Scientists use hydrogen as fuel."
     ],
     "plainMeaning": "the lightest gas, which is found in water",
-    "everyday": "very light gas",
+    "everyday": "light gas",
     "everydays": [
-      "very light gas",
-      "very light gas",
-      "very light gas"
+      "light gas",
+      "light gas",
+      "light gas"
     ],
     "trueMeaningPair": {
-      "correct": "Water contains very light gas and oxygen.",
+      "correct": "Water contains light gas and oxygen.",
       "flippedLogic": "Water contains iron and oxygen."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Water contains very light gas and oxygen.",
+        "correct": "Water contains light gas and oxygen.",
         "flippedLogic": "Water contains iron and oxygen."
       },
       {
-        "correct": "The balloon was filled with very light gas.",
+        "correct": "The balloon was filled with light gas.",
         "flippedLogic": "The balloon was filled with sand."
       },
       {
-        "correct": "Scientists use very light gas as fuel.",
+        "correct": "Scientists use light gas as fuel.",
         "flippedLogic": "Scientists use sand as fuel."
       }
     ],

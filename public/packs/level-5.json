@@ -1829,27 +1829,27 @@
       "The author added an appendix."
     ],
     "plainMeaning": "an extra section at the end of a book with more information",
-    "everyday": "extra section at the end of a book",
+    "everyday": "addendum",
     "everydays": [
-      "extra section at the end of a book",
-      "extra section at the end of a book",
-      "extra section at the end of a book"
+      "addendum",
+      "addendum",
+      "addendum"
     ],
     "trueMeaningPair": {
-      "correct": "Look at the extra section at the end of a book for the tables.",
+      "correct": "Look at the addendum for the tables.",
       "flippedLogic": "Look at the cover for the tables."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Look at the extra section at the end of a book for the tables.",
+        "correct": "Look at the addendum for the tables.",
         "flippedLogic": "Look at the cover for the tables."
       },
       {
-        "correct": "The map is in the extra section at the end of a book.",
+        "correct": "The map is in the addendum.",
         "flippedLogic": "The map is in the title."
       },
       {
-        "correct": "The author added an extra section at the end of a book.",
+        "correct": "The author added an addendum.",
         "flippedLogic": "The author added a title."
       }
     ],
@@ -2370,27 +2370,27 @@
       "The artwork sold for a lot of money."
     ],
     "plainMeaning": "a painting, drawing or sculpture made as art",
-    "everyday": "painting or sculpture",
+    "everyday": "creation",
     "everydays": [
-      "painting or sculpture",
-      "painting or sculpture",
-      "painting or sculpture"
+      "creation",
+      "creation",
+      "creation"
     ],
     "trueMeaningPair": {
-      "correct": "The museum bought the painting or sculpture.",
+      "correct": "The museum bought the creation.",
       "flippedLogic": "The museum bought the tool."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The museum bought the painting or sculpture.",
+        "correct": "The museum bought the creation.",
         "flippedLogic": "The museum bought the tool."
       },
       {
-        "correct": "She hung the painting or sculpture in the hall.",
+        "correct": "She hung the creation in the hall.",
         "flippedLogic": "She hung the toy in the hall."
       },
       {
-        "correct": "The painting or sculpture sold for a lot of money.",
+        "correct": "The creation sold for a lot of money.",
         "flippedLogic": "The toy sold for a lot of money."
       }
     ],
@@ -3715,27 +3715,27 @@
       "The bracket is rusty."
     ],
     "plainMeaning": "a metal support fixed to a wall that holds up a shelf",
-    "everyday": "metal support that holds a shelf",
+    "everyday": "wall support",
     "everydays": [
-      "metal support that holds a shelf",
-      "metal support that holds a shelf",
-      "metal support that holds a shelf"
+      "wall support",
+      "wall support",
+      "wall support"
     ],
     "trueMeaningPair": {
-      "correct": "The shelf hangs on a metal support that holds a shelf.",
+      "correct": "The shelf hangs on a wall support.",
       "flippedLogic": "The shelf hangs on a carpet."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The shelf hangs on a metal support that holds a shelf.",
+        "correct": "The shelf hangs on a wall support.",
         "flippedLogic": "The shelf hangs on a carpet."
       },
       {
-        "correct": "He screwed the metal support that holds a shelf to the wall.",
+        "correct": "He screwed the wall support to the wall.",
         "flippedLogic": "He screwed the lamp to the wall."
       },
       {
-        "correct": "The metal support that holds a shelf is rusty.",
+        "correct": "The wall support is rusty.",
         "flippedLogic": "The carpet is rusty."
       }
     ],

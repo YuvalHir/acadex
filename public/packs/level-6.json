@@ -2155,27 +2155,27 @@
       "He drew a cylinder on the board."
     ],
     "plainMeaning": "a solid shape like a tube with two flat round ends",
-    "everyday": "tube-shaped solid with round ends",
+    "everyday": "drum",
     "everydays": [
-      "tube-shaped solid with round ends",
-      "tube-shaped solid with round ends",
-      "tube-shaped solid with round ends"
+      "drum",
+      "drum",
+      "drum"
     ],
     "trueMeaningPair": {
-      "correct": "A can is shaped like a tube-shaped solid with round ends.",
+      "correct": "A can is shaped like a drum.",
       "flippedLogic": "A can is shaped like a cube."
     },
     "trueMeaningPairs": [
       {
-        "correct": "A can is shaped like a tube-shaped solid with round ends.",
+        "correct": "A can is shaped like a drum.",
         "flippedLogic": "A can is shaped like a cube."
       },
       {
-        "correct": "The tube-shaped solid with round ends has two flat circles.",
+        "correct": "The drum has two flat circles.",
         "flippedLogic": "The cone has two flat circles."
       },
       {
-        "correct": "He drew a tube-shaped solid with round ends on the board.",
+        "correct": "He drew a drum on the board.",
         "flippedLogic": "He drew a cube on the board."
       }
     ],
@@ -3057,27 +3057,27 @@
       "The dialect has words that others do not know."
     ],
     "plainMeaning": "a form of a language that is spoken in one area",
-    "everyday": "form of a language used in one area",
+    "everyday": "regional speech",
     "everydays": [
-      "form of a language used in one area",
-      "form of a language used in one area",
-      "form of a language used in one area"
+      "regional speech",
+      "regional speech",
+      "regional speech"
     ],
     "trueMeaningPair": {
-      "correct": "People in the north speak a different form of a language used in one area.",
+      "correct": "People in the north speak a different regional speech.",
       "flippedLogic": "People in the north speak a different alphabet."
     },
     "trueMeaningPairs": [
       {
-        "correct": "People in the north speak a different form of a language used in one area.",
+        "correct": "People in the north speak a different regional speech.",
         "flippedLogic": "People in the north speak a different alphabet."
       },
       {
-        "correct": "I could not understand the local form of a language used in one area.",
+        "correct": "I could not understand the local regional speech.",
         "flippedLogic": "I could not understand the local alphabet."
       },
       {
-        "correct": "The form of a language used in one area has words that others do not know.",
+        "correct": "The regional speech has words that others do not know.",
         "flippedLogic": "The dictionary has words that others do not know."
       }
     ],
@@ -3096,27 +3096,27 @@
       "The pipe has a diameter of ten centimeters."
     ],
     "plainMeaning": "the distance across a circle, measured through its center",
-    "everyday": "distance across a circle",
+    "everyday": "width",
     "everydays": [
-      "distance across a circle",
-      "distance across a circle",
-      "distance across a circle"
+      "width",
+      "width",
+      "width"
     ],
     "trueMeaningPair": {
-      "correct": "Measure the distance across a circle with a ruler.",
+      "correct": "Measure the width with a ruler.",
       "flippedLogic": "Measure the speed with a ruler."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Measure the distance across a circle with a ruler.",
+        "correct": "Measure the width with a ruler.",
         "flippedLogic": "Measure the speed with a ruler."
       },
       {
-        "correct": "The distance across a circle is twice the radius.",
+        "correct": "The width is twice the radius.",
         "flippedLogic": "The speed is twice the radius."
       },
       {
-        "correct": "The pipe has a distance across a circle of ten centimeters.",
+        "correct": "The pipe has a width of ten centimeters.",
         "flippedLogic": "The pipe has a speed of ten centimeters."
       }
     ],
@@ -3926,27 +3926,27 @@
       "A kind donor gave money for the school."
     ],
     "plainMeaning": "a person who gives something, such as blood or money, to help others",
-    "everyday": "person who gives blood or money to help",
+    "everyday": "giver",
     "everydays": [
-      "person who gives blood or money to help",
-      "person who gives blood or money to help",
-      "person who gives blood or money to help"
+      "giver",
+      "giver",
+      "giver"
     ],
     "trueMeaningPair": {
-      "correct": "The person who gives blood or money to help gave blood.",
+      "correct": "The giver gave blood.",
       "flippedLogic": "The patient gave blood."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The person who gives blood or money to help gave blood.",
+        "correct": "The giver gave blood.",
         "flippedLogic": "The patient gave blood."
       },
       {
-        "correct": "We thanked the person who gives blood or money to help.",
+        "correct": "We thanked the giver.",
         "flippedLogic": "We thanked the thief."
       },
       {
-        "correct": "A kind person who gives blood or money to help gave money for the school.",
+        "correct": "A kind giver gave money for the school.",
         "flippedLogic": "A kind thief gave money for the school."
       }
     ],
@@ -4420,27 +4420,27 @@
       "The electron is much smaller than the atom."
     ],
     "plainMeaning": "a tiny particle with a negative charge that moves around the center of an atom",
-    "everyday": "tiny particle with a negative charge",
+    "everyday": "charged particle",
     "everydays": [
-      "tiny particle with a negative charge",
-      "tiny particle with a negative charge",
-      "tiny particle with a negative charge"
+      "charged particle",
+      "charged particle",
+      "charged particle"
     ],
     "trueMeaningPair": {
-      "correct": "The tiny particle with a negative charge moves around the nucleus.",
+      "correct": "The charged particle moves around the nucleus.",
       "flippedLogic": "The star moves around the nucleus."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The tiny particle with a negative charge moves around the nucleus.",
+        "correct": "The charged particle moves around the nucleus.",
         "flippedLogic": "The star moves around the nucleus."
       },
       {
-        "correct": "Scientists found the tiny particle with a negative charge in 1897.",
+        "correct": "Scientists found the charged particle in 1897.",
         "flippedLogic": "Scientists found the magnet in 1897."
       },
       {
-        "correct": "The tiny particle with a negative charge is much smaller than the atom.",
+        "correct": "The charged particle is much smaller than the atom.",
         "flippedLogic": "The star is much smaller than the atom."
       }
     ],
@@ -5019,27 +5019,27 @@
       "This enzyme helps the body digest milk."
     ],
     "plainMeaning": "a protein made by the body that speeds up changes such as digestion",
-    "everyday": "protein that speeds up changes in the body",
+    "everyday": "catalyst",
     "everydays": [
-      "protein that speeds up changes in the body",
-      "protein that speeds up changes in the body",
-      "protein that speeds up changes in the body"
+      "catalyst",
+      "catalyst",
+      "catalyst"
     ],
     "trueMeaningPair": {
-      "correct": "The protein that speeds up changes in the body in saliva breaks down food.",
+      "correct": "The catalyst in saliva breaks down food.",
       "flippedLogic": "The mineral in saliva breaks down food."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The protein that speeds up changes in the body in saliva breaks down food.",
+        "correct": "The catalyst in saliva breaks down food.",
         "flippedLogic": "The mineral in saliva breaks down food."
       },
       {
-        "correct": "Each protein that speeds up changes in the body has a special job.",
+        "correct": "Each catalyst has a special job.",
         "flippedLogic": "Each germ has a special job."
       },
       {
-        "correct": "This protein that speeds up changes in the body helps the body digest milk.",
+        "correct": "This catalyst helps the body digest milk.",
         "flippedLogic": "This germ helps the body digest milk."
       }
     ],

@@ -287,27 +287,27 @@
       "The plantation grows coffee."
     ],
     "plainMeaning": "a very large farm where one crop, such as tea or cotton, is grown",
-    "everyday": "large farm that grows one crop",
+    "everyday": "estate",
     "everydays": [
-      "large farm that grows one crop",
-      "large farm that grows one crop",
-      "large farm that grows one crop"
+      "estate",
+      "estate",
+      "estate"
     ],
     "trueMeaningPair": {
-      "correct": "The workers picked cotton on the large farm that grows one crop.",
+      "correct": "The workers picked cotton on the estate.",
       "flippedLogic": "The workers picked cotton on the village."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The workers picked cotton on the large farm that grows one crop.",
+        "correct": "The workers picked cotton on the estate.",
         "flippedLogic": "The workers picked cotton on the village."
       },
       {
-        "correct": "They own a large farm that grows one crop in Brazil.",
+        "correct": "They own an estate in Brazil.",
         "flippedLogic": "They own a harbor in Brazil."
       },
       {
-        "correct": "The large farm that grows one crop grows coffee.",
+        "correct": "The estate grows coffee.",
         "flippedLogic": "The village grows coffee."
       }
     ],
@@ -533,27 +533,27 @@
       "The portfolio had twenty drawings."
     ],
     "plainMeaning": "a folder of a person's best work that they show to others",
-    "everyday": "folder of a person's best work",
+    "everyday": "work folder",
     "everydays": [
-      "folder of a person's best work",
-      "folder of a person's best work",
-      "folder of a person's best work"
+      "work folder",
+      "work folder",
+      "work folder"
     ],
     "trueMeaningPair": {
-      "correct": "She applied to the school with a folder of a person's best work.",
+      "correct": "She applied to the school with a work folder.",
       "flippedLogic": "She applied to the school with a wallet."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She applied to the school with a folder of a person's best work.",
+        "correct": "She applied to the school with a work folder.",
         "flippedLogic": "She applied to the school with a wallet."
       },
       {
-        "correct": "The designer showed us the folder of a person's best work.",
+        "correct": "The designer showed us the work folder.",
         "flippedLogic": "The designer showed us the menu."
       },
       {
-        "correct": "The folder of a person's best work had twenty drawings.",
+        "correct": "The work folder had twenty drawings.",
         "flippedLogic": "The menu had twenty drawings."
       }
     ],
@@ -1818,27 +1818,27 @@
       "The proton is heavier than the electron."
     ],
     "plainMeaning": "a tiny particle with a positive charge in the center of an atom",
-    "everyday": "tiny particle with a positive charge",
+    "everyday": "positive particle",
     "everydays": [
-      "tiny particle with a positive charge",
-      "tiny particle with a positive charge",
-      "tiny particle with a positive charge"
+      "positive particle",
+      "positive particle",
+      "positive particle"
     ],
     "trueMeaningPair": {
-      "correct": "The tiny particle with a positive charge stays in the nucleus.",
+      "correct": "The positive particle stays in the nucleus.",
       "flippedLogic": "The planet stays in the nucleus."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The tiny particle with a positive charge stays in the nucleus.",
+        "correct": "The positive particle stays in the nucleus.",
         "flippedLogic": "The planet stays in the nucleus."
       },
       {
-        "correct": "Scientists measured the tiny particle with a positive charge.",
+        "correct": "Scientists measured the positive particle.",
         "flippedLogic": "Scientists measured the cell."
       },
       {
-        "correct": "The tiny particle with a positive charge is heavier than the electron.",
+        "correct": "The positive particle is heavier than the electron.",
         "flippedLogic": "The cell is heavier than the electron."
       }
     ],
@@ -4072,27 +4072,27 @@
       "The ritual takes place every spring."
     ],
     "plainMeaning": "a set of actions that people do in the same way each time",
-    "everyday": "set of actions done the same way each time",
+    "everyday": "custom",
     "everydays": [
-      "set of actions done the same way each time",
-      "set of actions done the same way each time",
-      "set of actions done the same way each time"
+      "custom",
+      "custom",
+      "custom"
     ],
     "trueMeaningPair": {
-      "correct": "Drinking tea is a set of actions done the same way each time in our family.",
+      "correct": "Drinking tea is a custom in our family.",
       "flippedLogic": "Drinking tea is an accident in our family."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Drinking tea is a set of actions done the same way each time in our family.",
+        "correct": "Drinking tea is a custom in our family.",
         "flippedLogic": "Drinking tea is an accident in our family."
       },
       {
-        "correct": "The priest performed the set of actions done the same way each time.",
+        "correct": "The priest performed the custom.",
         "flippedLogic": "The priest performed the mistake."
       },
       {
-        "correct": "The set of actions done the same way each time takes place every spring.",
+        "correct": "The custom takes place every spring.",
         "flippedLogic": "The accident takes place every spring."
       }
     ],
@@ -4418,27 +4418,27 @@
       "The scholarship was given to the best student."
     ],
     "plainMeaning": "money that is given to a student to pay for school",
-    "everyday": "gift of money for study",
+    "everyday": "grant",
     "everydays": [
-      "gift of money for study",
-      "gift of money for study",
-      "gift of money for study"
+      "grant",
+      "grant",
+      "grant"
     ],
     "trueMeaningPair": {
-      "correct": "He needs a gift of money for study to go to university.",
+      "correct": "He needs a grant to go to university.",
       "flippedLogic": "He needs a ticket to go to university."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He needs a gift of money for study to go to university.",
+        "correct": "He needs a grant to go to university.",
         "flippedLogic": "He needs a ticket to go to university."
       },
       {
-        "correct": "The gift of money for study pays for his books.",
+        "correct": "The grant pays for his books.",
         "flippedLogic": "The fine pays for his books."
       },
       {
-        "correct": "The gift of money for study was given to the best student.",
+        "correct": "The grant was given to the best student.",
         "flippedLogic": "The ticket was given to the best student."
       }
     ],
@@ -4574,27 +4574,27 @@
       "Scientists studied the sediment from the sea."
     ],
     "plainMeaning": "small pieces of sand and mud that sink to the bottom of water",
-    "everyday": "small pieces of sand and mud at the bottom of water",
+    "everyday": "silt",
     "everydays": [
-      "small pieces of sand and mud at the bottom of water",
-      "small pieces of sand and mud at the bottom of water",
-      "small pieces of sand and mud at the bottom of water"
+      "silt",
+      "silt",
+      "silt"
     ],
     "trueMeaningPair": {
-      "correct": "The river left small pieces of sand and mud at the bottom of water on the bank.",
+      "correct": "The river left silt on the bank.",
       "flippedLogic": "The river left foam on the bank."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The river left small pieces of sand and mud at the bottom of water on the bank.",
+        "correct": "The river left silt on the bank.",
         "flippedLogic": "The river left foam on the bank."
       },
       {
-        "correct": "The small pieces of sand and mud at the bottom of water settled at the bottom of the lake.",
+        "correct": "The silt settled at the bottom of the lake.",
         "flippedLogic": "The wave settled at the bottom of the lake."
       },
       {
-        "correct": "Scientists studied the small pieces of sand and mud at the bottom of water from the sea.",
+        "correct": "Scientists studied the silt from the sea.",
         "flippedLogic": "Scientists studied the foam from the sea."
       }
     ],

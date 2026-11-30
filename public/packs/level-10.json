@@ -137,27 +137,27 @@
       "The label shows how much sodium is in the soup."
     ],
     "plainMeaning": "a soft silver metal that is found in salt",
-    "everyday": "soft metal found in salt",
+    "everyday": "soft metal",
     "everydays": [
-      "soft metal found in salt",
-      "soft metal found in salt",
-      "soft metal found in salt"
+      "soft metal",
+      "soft metal",
+      "soft metal"
     ],
     "trueMeaningPair": {
-      "correct": "Salt contains soft metal found in salt and chlorine.",
+      "correct": "Salt contains soft metal and chlorine.",
       "flippedLogic": "Salt contains sugar and chlorine."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Salt contains soft metal found in salt and chlorine.",
+        "correct": "Salt contains soft metal and chlorine.",
         "flippedLogic": "Salt contains sugar and chlorine."
       },
       {
-        "correct": "Too much soft metal found in salt is bad for the heart.",
+        "correct": "Too much soft metal is bad for the heart.",
         "flippedLogic": "Too much sugar is bad for the heart."
       },
       {
-        "correct": "The label shows how much soft metal found in salt is in the soup.",
+        "correct": "The label shows how much soft metal is in the soup.",
         "flippedLogic": "The label shows how much milk is in the soup."
       }
     ],
@@ -1652,27 +1652,27 @@
       "The syllabus includes three books."
     ],
     "plainMeaning": "a plan that lists what a course will teach",
-    "everyday": "plan of what a course will teach",
+    "everyday": "course outline",
     "everydays": [
-      "plan of what a course will teach",
-      "plan of what a course will teach",
-      "plan of what a course will teach"
+      "course outline",
+      "course outline",
+      "course outline"
     ],
     "trueMeaningPair": {
-      "correct": "The teacher gave us the plan of what a course will teach.",
+      "correct": "The teacher gave us the course outline.",
       "flippedLogic": "The teacher gave us the exam."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The teacher gave us the plan of what a course will teach.",
+        "correct": "The teacher gave us the course outline.",
         "flippedLogic": "The teacher gave us the exam."
       },
       {
-        "correct": "Check the plan of what a course will teach for the dates.",
+        "correct": "Check the course outline for the dates.",
         "flippedLogic": "Check the uniform for the dates."
       },
       {
-        "correct": "The plan of what a course will teach includes three books.",
+        "correct": "The course outline includes three books.",
         "flippedLogic": "The exam includes three books."
       }
     ],
