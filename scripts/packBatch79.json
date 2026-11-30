@@ -1,0 +1,410 @@
+[
+ {
+  "word": "profile",
+  "sentences": [
+   "The magazine published a profile of the actor.",
+   "Her online profile lists her skills.",
+   "Read his profile before the interview."
+  ],
+  "plainMeaning": "a short description that gives the main facts about a person",
+  "everyday": "short description of a person",
+  "everydays": [
+   "short description of a person",
+   "short description of her",
+   "short description"
+  ],
+  "hebrew": "פרופיל",
+  "decoys": [
+   "review",
+   "advertisement"
+  ],
+  "pairs": [
+   [
+    "The magazine published a short description of a person of the actor.",
+    "The magazine published a review of the actor."
+   ],
+   [
+    "Her online short description of her lists her skills.",
+    "Her online advertisement lists her skills."
+   ],
+   [
+    "Read his short description before the interview.",
+    "Read his review before the interview."
+   ]
+  ]
+ },
+ {
+  "word": "coverage",
+  "sentences": [
+   "The election received live coverage.",
+   "Their coverage of the storm lasted all night.",
+   "We watched the coverage on television."
+  ],
+  "plainMeaning": "reporting about an event in newspapers, on television or online",
+  "everyday": "news reporting",
+  "everydays": [
+   "news reporting",
+   "news reporting",
+   "news reporting"
+  ],
+  "hebrew": "סיקור",
+  "decoys": [
+   "advertising",
+   "entertainment"
+  ],
+  "pairs": [
+   [
+    "The election received live news reporting.",
+    "The election received live entertainment."
+   ],
+   [
+    "Their news reporting of the storm lasted all night.",
+    "Their advertising of the storm lasted all night."
+   ],
+   [
+    "We watched the news reporting on television.",
+    "We watched the advertising on television."
+   ]
+  ]
+ },
+ {
+  "word": "tension",
+  "sentences": [
+   "You could feel the tension in the room.",
+   "The argument created tension between them.",
+   "She tried to ease the tension."
+  ],
+  "plainMeaning": "a feeling of worry or stress that makes it hard to relax",
+  "everyday": "feeling of worry or stress",
+  "everydays": [
+   "feeling of worry or stress",
+   "a feeling of worry or stress",
+   "feeling of worry or stress"
+  ],
+  "hebrew": "מתח",
+  "decoys": [
+   "excitement",
+   "relief"
+  ],
+  "pairs": [
+   [
+    "You could feel the feeling of worry or stress in the room.",
+    "You could feel the excitement in the room."
+   ],
+   [
+    "The argument created a feeling of worry or stress between them.",
+    "The argument created relief between them."
+   ],
+   [
+    "She tried to ease the feeling of worry or stress.",
+    "She tried to ease the excitement."
+   ]
+  ]
+ },
+ {
+  "word": "welfare",
+  "sentences": [
+   "The charity protects the welfare of children.",
+   "Animal welfare matters to her.",
+   "Their welfare is our main concern."
+  ],
+  "plainMeaning": "the health, happiness and good living conditions of people or animals",
+  "everyday": "health and happiness",
+  "everydays": [
+   "health and happiness",
+   "health and happiness",
+   "health and happiness"
+  ],
+  "hebrew": "רווחה",
+  "decoys": [
+   "appearance",
+   "popularity"
+  ],
+  "pairs": [
+   [
+    "The charity protects the health and happiness of children.",
+    "The charity protects the popularity of children."
+   ],
+   [
+    "Animal health and happiness matters to her.",
+    "Animal appearance matters to her."
+   ],
+   [
+    "Their health and happiness is our main concern.",
+    "Their popularity is our main concern."
+   ]
+  ]
+ },
+ {
+  "word": "expansion",
+  "sentences": [
+   "The company plans further expansion.",
+   "Rapid expansion brought new problems.",
+   "The expansion of the city continued."
+  ],
+  "plainMeaning": "an increase in the size or amount of something",
+  "everyday": "growth in size",
+  "everydays": [
+   "growth in size",
+   "growth in size",
+   "growth in size"
+  ],
+  "hebrew": "התרחבות",
+  "decoys": [
+   "decline",
+   "replacement"
+  ],
+  "pairs": [
+   [
+    "The company plans further growth in size.",
+    "The company plans further decline."
+   ],
+   [
+    "Rapid growth in size brought new problems.",
+    "Rapid replacement brought new problems."
+   ],
+   [
+    "The growth in size of the city continued.",
+    "The decline of the city continued."
+   ]
+  ]
+ },
+ {
+  "word": "restriction",
+  "sentences": [
+   "There is a restriction on parking here.",
+   "The new restriction affects all drivers.",
+   "They removed the restriction last week."
+  ],
+  "plainMeaning": "a rule that limits what someone can do",
+  "everyday": "rule that limits what you can do",
+  "everydays": [
+   "rule that limits what you can do",
+   "rule that limits what you can do",
+   "rule that limits what you can do"
+  ],
+  "hebrew": "הגבלה",
+  "decoys": [
+   "reward",
+   "suggestion"
+  ],
+  "pairs": [
+   [
+    "There is a rule that limits what you can do on parking here.",
+    "There is a reward on parking here."
+   ],
+   [
+    "The new rule that limits what you can do affects all drivers.",
+    "The new suggestion affects all drivers."
+   ],
+   [
+    "They removed the rule that limits what you can do last week.",
+    "They removed the reward last week."
+   ]
+  ]
+ },
+ {
+  "word": "foundation",
+  "sentences": [
+   "The house needs a strong foundation.",
+   "Trust is the foundation of their friendship.",
+   "They checked the foundation for cracks."
+  ],
+  "plainMeaning": "a strong base on which something is built or developed",
+  "everyday": "solid base",
+  "everydays": [
+   "solid base",
+   "solid base",
+   "solid base"
+  ],
+  "hebrew": "יסוד",
+  "decoys": [
+   "roof",
+   "decoration"
+  ],
+  "pairs": [
+   [
+    "The house needs a strong solid base.",
+    "The house needs a strong roof."
+   ],
+   [
+    "Trust is the solid base of their friendship.",
+    "Trust is the decoration of their friendship."
+   ],
+   [
+    "They checked the solid base for cracks.",
+    "They checked the roof for cracks."
+   ]
+  ]
+ },
+ {
+  "word": "innovation",
+  "sentences": [
+   "This innovation saves time.",
+   "The award celebrates innovation.",
+   "We need more innovation in medicine."
+  ],
+  "plainMeaning": "a new idea, product or way of doing something",
+  "everyday": "new idea or way of doing something",
+  "everydays": [
+   "new idea or way of doing something",
+   "new ideas and ways of doing things",
+   "new ideas and ways of doing things"
+  ],
+  "hebrew": "חדשנות",
+  "decoys": [
+   "tradition",
+   "imitation"
+  ],
+  "pairs": [
+   [
+    "This new idea or way of doing something saves time.",
+    "This tradition saves time."
+   ],
+   [
+    "The award celebrates new ideas and ways of doing things.",
+    "The award celebrates imitation."
+   ],
+   [
+    "We need more new ideas and ways of doing things in medicine.",
+    "We need more imitation in medicine."
+   ]
+  ]
+ },
+ {
+  "word": "extension",
+  "sentences": [
+   "They built an extension behind the house.",
+   "The extension contains a new kitchen.",
+   "Their home needs an extension."
+  ],
+  "plainMeaning": "an extra part that is added to a building",
+  "everyday": "extra part added to a building",
+  "everydays": [
+   "extra part of the building",
+   "extra part added to the building",
+   "extra part added to the building"
+  ],
+  "hebrew": "הרחבה",
+  "decoys": [
+   "fence",
+   "garden"
+  ],
+  "pairs": [
+   [
+    "They built an extra part of the building behind the house.",
+    "They built a fence behind the house."
+   ],
+   [
+    "The extra part added to the building contains a new kitchen.",
+    "The garden contains a new kitchen."
+   ],
+   [
+    "Their home needs an extra part added to the building.",
+    "Their home needs a garden."
+   ]
+  ]
+ },
+ {
+  "word": "transition",
+  "sentences": [
+   "The transition from school to work was hard.",
+   "We want a smooth transition to the new system.",
+   "The country is going through a transition."
+  ],
+  "plainMeaning": "a change from one state, situation or activity to another",
+  "everyday": "change from one state to another",
+  "everydays": [
+   "change",
+   "change",
+   "change from one state to another"
+  ],
+  "hebrew": "מעבר",
+  "decoys": [
+   "delay",
+   "repetition"
+  ],
+  "pairs": [
+   [
+    "The change from school to work was hard.",
+    "The delay from school to work was hard."
+   ],
+   [
+    "We want a smooth change to the new system.",
+    "We want a smooth repetition to the new system."
+   ],
+   [
+    "The country is going through a change from one state to another.",
+    "The country is going through a repetition."
+   ]
+  ]
+ },
+ {
+  "word": "efficiency",
+  "sentences": [
+   "The new machine improves efficiency.",
+   "We measured the efficiency of the engine.",
+   "Her efficiency impressed the manager."
+  ],
+  "plainMeaning": "the ability to do something well without wasting time, money or energy",
+  "everyday": "ability to work well without wasting time or energy",
+  "everydays": [
+   "the ability to work well without wasting energy",
+   "ability to work well without wasting energy",
+   "ability to work well without wasting time"
+  ],
+  "hebrew": "יעילות",
+  "decoys": [
+   "speed",
+   "size"
+  ],
+  "pairs": [
+   [
+    "The new machine improves the ability to work well without wasting energy.",
+    "The new machine improves size."
+   ],
+   [
+    "We measured the ability to work well without wasting energy of the engine.",
+    "We measured the size of the engine."
+   ],
+   [
+    "Her ability to work well without wasting time impressed the manager.",
+    "Her speed impressed the manager."
+   ]
+  ]
+ },
+ {
+  "word": "membership",
+  "sentences": [
+   "She applied for membership in the club.",
+   "His membership expires in June.",
+   "The fee includes membership for one year."
+  ],
+  "plainMeaning": "the status of belonging to a club or organization",
+  "everyday": "status of being a member",
+  "everydays": [
+   "the right to be a member",
+   "right to be a member",
+   "the right to be a member"
+  ],
+  "hebrew": "חברות",
+  "decoys": [
+   "leadership",
+   "ownership"
+  ],
+  "pairs": [
+   [
+    "She applied for the right to be a member in the club.",
+    "She applied for leadership in the club."
+   ],
+   [
+    "His right to be a member expires in June.",
+    "His ownership expires in June."
+   ],
+   [
+    "The fee includes the right to be a member for one year.",
+    "The fee includes leadership for one year."
+   ]
+  ]
+ }
+]

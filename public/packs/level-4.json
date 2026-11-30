@@ -2181,16 +2181,43 @@
     "hebrew": "להבטיח / להרגיע"
   },
   {
-    "lemma": "profile",
-    "level": 4,
-    "chillSentence": "She updated her online profile with a new picture.",
-    "sharpSentence": "Researchers generated a genetic profile to identify potential disease markers.",
-    "l2Rephrase": "a short description or summary",
-    "synonymDistractors": [
-      "a heavy weight",
-      "a sharp angle"
+    "word": "profile",
+    "difficulty": 4,
+    "sentences": [
+      "The magazine published a profile of the actor.",
+      "Her online profile lists her skills.",
+      "Read his profile before the interview."
     ],
-    "l1Hebrew": "פרופיל"
+    "plainMeaning": "a short description that gives the main facts about a person",
+    "everyday": "short description of a person",
+    "everydays": [
+      "short description of a person",
+      "short description of her",
+      "short description"
+    ],
+    "trueMeaningPair": {
+      "correct": "The magazine published a short description of a person of the actor.",
+      "flippedLogic": "The magazine published a review of the actor."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The magazine published a short description of a person of the actor.",
+        "flippedLogic": "The magazine published a review of the actor."
+      },
+      {
+        "correct": "Her online short description of her lists her skills.",
+        "flippedLogic": "Her online advertisement lists her skills."
+      },
+      {
+        "correct": "Read his short description before the interview.",
+        "flippedLogic": "Read his review before the interview."
+      }
+    ],
+    "decoys": [
+      "review",
+      "advertisement"
+    ],
+    "hebrew": "פרופיל"
   },
   {
     "word": "mood",
@@ -2495,28 +2522,82 @@
     "hebrew": "תקופה"
   },
   {
-    "lemma": "coverage",
-    "level": 4,
-    "chillSentence": "Our health insurance coverage includes dental and vision care.",
-    "sharpSentence": "Satellite coverage of remote polar regions has improved significantly in recent years.",
-    "l2Rephrase": "The extent of protection or reporting.",
-    "synonymDistractors": [
-      "hidden barrier",
-      "secret passage"
+    "word": "coverage",
+    "difficulty": 4,
+    "sentences": [
+      "The election received live coverage.",
+      "Their coverage of the storm lasted all night.",
+      "We watched the coverage on television."
     ],
-    "l1Hebrew": "כיסוי"
+    "plainMeaning": "reporting about an event in newspapers, on television or online",
+    "everyday": "news reporting",
+    "everydays": [
+      "news reporting",
+      "news reporting",
+      "news reporting"
+    ],
+    "trueMeaningPair": {
+      "correct": "The election received live news reporting.",
+      "flippedLogic": "The election received live entertainment."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The election received live news reporting.",
+        "flippedLogic": "The election received live entertainment."
+      },
+      {
+        "correct": "Their news reporting of the storm lasted all night.",
+        "flippedLogic": "Their advertising of the storm lasted all night."
+      },
+      {
+        "correct": "We watched the news reporting on television.",
+        "flippedLogic": "We watched the advertising on television."
+      }
+    ],
+    "decoys": [
+      "advertising",
+      "entertainment"
+    ],
+    "hebrew": "סיקור"
   },
   {
-    "lemma": "tension",
-    "level": 4,
-    "chillSentence": "There was a lot of tension in the room during the meeting.",
-    "sharpSentence": "Surface tension allows small insects to walk across the water without sinking.",
-    "l2Rephrase": "Mental stress or physical force pulling.",
-    "synonymDistractors": [
-      "peaceful rest",
-      "complete relief"
+    "word": "tension",
+    "difficulty": 4,
+    "sentences": [
+      "You could feel the tension in the room.",
+      "The argument created tension between them.",
+      "She tried to ease the tension."
     ],
-    "l1Hebrew": "מתח"
+    "plainMeaning": "a feeling of worry or stress that makes it hard to relax",
+    "everyday": "feeling of worry or stress",
+    "everydays": [
+      "feeling of worry or stress",
+      "a feeling of worry or stress",
+      "feeling of worry or stress"
+    ],
+    "trueMeaningPair": {
+      "correct": "You could feel the feeling of worry or stress in the room.",
+      "flippedLogic": "You could feel the excitement in the room."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "You could feel the feeling of worry or stress in the room.",
+        "flippedLogic": "You could feel the excitement in the room."
+      },
+      {
+        "correct": "The argument created a feeling of worry or stress between them.",
+        "flippedLogic": "The argument created relief between them."
+      },
+      {
+        "correct": "She tried to ease the feeling of worry or stress.",
+        "flippedLogic": "She tried to ease the excitement."
+      }
+    ],
+    "decoys": [
+      "excitement",
+      "relief"
+    ],
+    "hebrew": "מתח"
   },
   {
     "word": "cable",
@@ -2872,16 +2953,43 @@
     "hebrew": "משני"
   },
   {
-    "lemma": "welfare",
-    "level": 4,
-    "chillSentence": "The local community center looks after the welfare of stray animals.",
-    "sharpSentence": "Social welfare programs significantly reduce poverty rates across urban industrialized populations.",
-    "l2Rephrase": "health, happiness, and well-being",
-    "synonymDistractors": [
-      "financial debt",
-      "public transport"
+    "word": "welfare",
+    "difficulty": 4,
+    "sentences": [
+      "The charity protects the welfare of children.",
+      "Animal welfare matters to her.",
+      "Their welfare is our main concern."
     ],
-    "l1Hebrew": "רווחה"
+    "plainMeaning": "the health, happiness and good living conditions of people or animals",
+    "everyday": "health and happiness",
+    "everydays": [
+      "health and happiness",
+      "health and happiness",
+      "health and happiness"
+    ],
+    "trueMeaningPair": {
+      "correct": "The charity protects the health and happiness of children.",
+      "flippedLogic": "The charity protects the popularity of children."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The charity protects the health and happiness of children.",
+        "flippedLogic": "The charity protects the popularity of children."
+      },
+      {
+        "correct": "Animal health and happiness matters to her.",
+        "flippedLogic": "Animal appearance matters to her."
+      },
+      {
+        "correct": "Their health and happiness is our main concern.",
+        "flippedLogic": "Their popularity is our main concern."
+      }
+    ],
+    "decoys": [
+      "appearance",
+      "popularity"
+    ],
+    "hebrew": "רווחה"
   },
   {
     "word": "recruit",
@@ -4944,16 +5052,43 @@
     "l1Hebrew": "מערבי"
   },
   {
-    "lemma": "expansion",
-    "level": 4,
-    "chillSentence": "The town is planning an expansion of the public park.",
-    "sharpSentence": "Thermal expansion causes the metal bridge joints to widen during hot summer days.",
-    "l2Rephrase": "becoming larger or wider",
-    "synonymDistractors": [
-      "shrinking down",
-      "complete destruction"
+    "word": "expansion",
+    "difficulty": 4,
+    "sentences": [
+      "The company plans further expansion.",
+      "Rapid expansion brought new problems.",
+      "The expansion of the city continued."
     ],
-    "l1Hebrew": "התרחבות"
+    "plainMeaning": "an increase in the size or amount of something",
+    "everyday": "growth in size",
+    "everydays": [
+      "growth in size",
+      "growth in size",
+      "growth in size"
+    ],
+    "trueMeaningPair": {
+      "correct": "The company plans further growth in size.",
+      "flippedLogic": "The company plans further decline."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The company plans further growth in size.",
+        "flippedLogic": "The company plans further decline."
+      },
+      {
+        "correct": "Rapid growth in size brought new problems.",
+        "flippedLogic": "Rapid replacement brought new problems."
+      },
+      {
+        "correct": "The growth in size of the city continued.",
+        "flippedLogic": "The decline of the city continued."
+      }
+    ],
+    "decoys": [
+      "decline",
+      "replacement"
+    ],
+    "hebrew": "התרחבות"
   },
   {
     "word": "constantly",
@@ -5642,28 +5777,82 @@
     "hebrew": "פצע"
   },
   {
-    "lemma": "restriction",
-    "level": 4,
-    "chillSentence": "The new park rules include a strict restriction on late-night noise.",
-    "sharpSentence": "Memory restriction in the legacy hardware prevented the execution of large data algorithms.",
-    "l2Rephrase": "a rule that limits what you can do",
-    "synonymDistractors": [
-      "a helpful suggestion",
-      "an open invitation"
+    "word": "restriction",
+    "difficulty": 4,
+    "sentences": [
+      "There is a restriction on parking here.",
+      "The new restriction affects all drivers.",
+      "They removed the restriction last week."
     ],
-    "l1Hebrew": "הגבלה"
+    "plainMeaning": "a rule that limits what someone can do",
+    "everyday": "rule that limits what you can do",
+    "everydays": [
+      "rule that limits what you can do",
+      "rule that limits what you can do",
+      "rule that limits what you can do"
+    ],
+    "trueMeaningPair": {
+      "correct": "There is a rule that limits what you can do on parking here.",
+      "flippedLogic": "There is a reward on parking here."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There is a rule that limits what you can do on parking here.",
+        "flippedLogic": "There is a reward on parking here."
+      },
+      {
+        "correct": "The new rule that limits what you can do affects all drivers.",
+        "flippedLogic": "The new suggestion affects all drivers."
+      },
+      {
+        "correct": "They removed the rule that limits what you can do last week.",
+        "flippedLogic": "They removed the reward last week."
+      }
+    ],
+    "decoys": [
+      "reward",
+      "suggestion"
+    ],
+    "hebrew": "הגבלה"
   },
   {
-    "lemma": "foundation",
-    "level": 4,
-    "chillSentence": "Solid concrete pillars provide a strong foundation for the wooden house.",
-    "sharpSentence": "Mathematics serves as the essential logical foundation for advanced theoretical computer science.",
-    "l2Rephrase": "the base that supports a structure",
-    "synonymDistractors": [
-      "the final roof",
-      "a temporary wall"
+    "word": "foundation",
+    "difficulty": 4,
+    "sentences": [
+      "The house needs a strong foundation.",
+      "Trust is the foundation of their friendship.",
+      "They checked the foundation for cracks."
     ],
-    "l1Hebrew": "יסוד, בסיס"
+    "plainMeaning": "a strong base on which something is built or developed",
+    "everyday": "solid base",
+    "everydays": [
+      "solid base",
+      "solid base",
+      "solid base"
+    ],
+    "trueMeaningPair": {
+      "correct": "The house needs a strong solid base.",
+      "flippedLogic": "The house needs a strong roof."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The house needs a strong solid base.",
+        "flippedLogic": "The house needs a strong roof."
+      },
+      {
+        "correct": "Trust is the solid base of their friendship.",
+        "flippedLogic": "Trust is the decoration of their friendship."
+      },
+      {
+        "correct": "They checked the solid base for cracks.",
+        "flippedLogic": "They checked the roof for cracks."
+      }
+    ],
+    "decoys": [
+      "roof",
+      "decoration"
+    ],
+    "hebrew": "יסוד"
   },
   {
     "word": "designer",
@@ -5717,16 +5906,43 @@
     "l1Hebrew": "מאמץ, מתח, מעמסה"
   },
   {
-    "lemma": "innovation",
-    "level": 4,
-    "chillSentence": "Online grocery delivery is a great innovation for busy parents.",
-    "sharpSentence": "Continuous technological innovation drives economic growth and improves efficiency in modern manufacturing sectors.",
-    "l2Rephrase": "a new idea or method",
-    "synonymDistractors": [
-      "an old tradition",
-      "a quiet failure"
+    "word": "innovation",
+    "difficulty": 4,
+    "sentences": [
+      "This innovation saves time.",
+      "The award celebrates innovation.",
+      "We need more innovation in medicine."
     ],
-    "l1Hebrew": "חדשנות"
+    "plainMeaning": "a new idea, product or way of doing something",
+    "everyday": "new idea or way of doing something",
+    "everydays": [
+      "new idea or way of doing something",
+      "new ideas and ways of doing things",
+      "new ideas and ways of doing things"
+    ],
+    "trueMeaningPair": {
+      "correct": "This new idea or way of doing something saves time.",
+      "flippedLogic": "This tradition saves time."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "This new idea or way of doing something saves time.",
+        "flippedLogic": "This tradition saves time."
+      },
+      {
+        "correct": "The award celebrates new ideas and ways of doing things.",
+        "flippedLogic": "The award celebrates imitation."
+      },
+      {
+        "correct": "We need more new ideas and ways of doing things in medicine.",
+        "flippedLogic": "We need more imitation in medicine."
+      }
+    ],
+    "decoys": [
+      "tradition",
+      "imitation"
+    ],
+    "hebrew": "חדשנות"
   },
   {
     "word": "album",
@@ -5924,17 +6140,43 @@
     "hebrew": "רופף"
   },
   {
-    "lemma": "extension",
-    "level": 4,
-    "allowed_level": 4,
-    "chillSentence": "The teacher gave our group a short extension on the project.",
-    "sharpSentence": "This modern browser extension enhances overall web security during online banking transactions.",
-    "l2Rephrase": "A making or becoming longer.",
-    "synonymDistractors": [
-      "sudden deletion",
-      "short summary"
+    "word": "extension",
+    "difficulty": 4,
+    "sentences": [
+      "They built an extension behind the house.",
+      "The extension contains a new kitchen.",
+      "Their home needs an extension."
     ],
-    "l1Hebrew": "הארכה"
+    "plainMeaning": "an extra part that is added to a building",
+    "everyday": "extra part added to a building",
+    "everydays": [
+      "extra part of the building",
+      "extra part added to the building",
+      "extra part added to the building"
+    ],
+    "trueMeaningPair": {
+      "correct": "They built an extra part of the building behind the house.",
+      "flippedLogic": "They built a fence behind the house."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They built an extra part of the building behind the house.",
+        "flippedLogic": "They built a fence behind the house."
+      },
+      {
+        "correct": "The extra part added to the building contains a new kitchen.",
+        "flippedLogic": "The garden contains a new kitchen."
+      },
+      {
+        "correct": "Their home needs an extra part added to the building.",
+        "flippedLogic": "Their home needs a garden."
+      }
+    ],
+    "decoys": [
+      "fence",
+      "garden"
+    ],
+    "hebrew": "הרחבה"
   },
   {
     "word": "wealth",
@@ -6244,16 +6486,43 @@
     "hebrew": "הזמנה"
   },
   {
-    "lemma": "transition",
-    "level": 4,
-    "chillSentence": "The smooth transition from autumn to winter always feels quite sudden.",
-    "sharpSentence": "This software facilitates a seamless transition between legacy databases and modern cloud storage systems.",
-    "l2Rephrase": "moving from one state to another",
-    "synonymDistractors": [
-      "a sudden stop",
-      "a permanent copy"
+    "word": "transition",
+    "difficulty": 4,
+    "sentences": [
+      "The transition from school to work was hard.",
+      "We want a smooth transition to the new system.",
+      "The country is going through a transition."
     ],
-    "l1Hebrew": "מעבר"
+    "plainMeaning": "a change from one state, situation or activity to another",
+    "everyday": "change from one state to another",
+    "everydays": [
+      "change",
+      "change",
+      "change from one state to another"
+    ],
+    "trueMeaningPair": {
+      "correct": "The change from school to work was hard.",
+      "flippedLogic": "The delay from school to work was hard."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The change from school to work was hard.",
+        "flippedLogic": "The delay from school to work was hard."
+      },
+      {
+        "correct": "We want a smooth change to the new system.",
+        "flippedLogic": "We want a smooth repetition to the new system."
+      },
+      {
+        "correct": "The country is going through a change from one state to another.",
+        "flippedLogic": "The country is going through a repetition."
+      }
+    ],
+    "decoys": [
+      "delay",
+      "repetition"
+    ],
+    "hebrew": "מעבר"
   },
   {
     "word": "frighten",
@@ -8142,16 +8411,43 @@
     "hebrew": "ז'קט"
   },
   {
-    "lemma": "efficiency",
-    "level": 4,
-    "chillSentence": "Improving our daily office efficiency saves us precious time.",
-    "sharpSentence": "Engineers optimized the algorithm to maximize computational efficiency across distributed server nodes.",
-    "l2Rephrase": "doing things well without wasting time",
-    "synonymDistractors": [
-      "random speed",
-      "heavy weight"
+    "word": "efficiency",
+    "difficulty": 4,
+    "sentences": [
+      "The new machine improves efficiency.",
+      "We measured the efficiency of the engine.",
+      "Her efficiency impressed the manager."
     ],
-    "l1Hebrew": "יְעִילוּת"
+    "plainMeaning": "the ability to do something well without wasting time, money or energy",
+    "everyday": "ability to work well without wasting time or energy",
+    "everydays": [
+      "the ability to work well without wasting energy",
+      "ability to work well without wasting energy",
+      "ability to work well without wasting time"
+    ],
+    "trueMeaningPair": {
+      "correct": "The new machine improves the ability to work well without wasting energy.",
+      "flippedLogic": "The new machine improves size."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The new machine improves the ability to work well without wasting energy.",
+        "flippedLogic": "The new machine improves size."
+      },
+      {
+        "correct": "We measured the ability to work well without wasting energy of the engine.",
+        "flippedLogic": "We measured the size of the engine."
+      },
+      {
+        "correct": "Her ability to work well without wasting time impressed the manager.",
+        "flippedLogic": "Her speed impressed the manager."
+      }
+    ],
+    "decoys": [
+      "speed",
+      "size"
+    ],
+    "hebrew": "יעילות"
   },
   {
     "word": "dirty",
@@ -8334,16 +8630,43 @@
     "l1Hebrew": "שִׁדּוּר"
   },
   {
-    "lemma": "membership",
-    "level": 4,
-    "chillSentence": "My gym membership gives me access to the swimming pool.",
-    "sharpSentence": "University library membership grants students full access to digital academic journals.",
-    "l2Rephrase": "being a member of a group",
-    "synonymDistractors": [
-      "single ticket",
-      "forced payment"
+    "word": "membership",
+    "difficulty": 4,
+    "sentences": [
+      "She applied for membership in the club.",
+      "His membership expires in June.",
+      "The fee includes membership for one year."
     ],
-    "l1Hebrew": "חַבְרוּת"
+    "plainMeaning": "the status of belonging to a club or organization",
+    "everyday": "status of being a member",
+    "everydays": [
+      "the right to be a member",
+      "right to be a member",
+      "the right to be a member"
+    ],
+    "trueMeaningPair": {
+      "correct": "She applied for the right to be a member in the club.",
+      "flippedLogic": "She applied for leadership in the club."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She applied for the right to be a member in the club.",
+        "flippedLogic": "She applied for leadership in the club."
+      },
+      {
+        "correct": "His right to be a member expires in June.",
+        "flippedLogic": "His ownership expires in June."
+      },
+      {
+        "correct": "The fee includes the right to be a member for one year.",
+        "flippedLogic": "The fee includes leadership for one year."
+      }
+    ],
+    "decoys": [
+      "leadership",
+      "ownership"
+    ],
+    "hebrew": "חברות"
   },
   {
     "word": "bread",
