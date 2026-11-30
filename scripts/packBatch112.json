@@ -1,0 +1,410 @@
+[
+ {
+  "word": "optimum",
+  "sentences": [
+   "This is the optimum temperature for growing tomatoes.",
+   "Plants need the optimum amount of light.",
+   "The coach chose the optimum moment to attack."
+  ],
+  "plainMeaning": "the best possible, or most suitable",
+  "everyday": "best possible",
+  "everydays": [
+   "best",
+   "best",
+   "best"
+  ],
+  "hebrew": "אופטימלי",
+  "decoys": [
+   "worst",
+   "average"
+  ],
+  "pairs": [
+   [
+    "This is the best temperature for growing tomatoes.",
+    "This is the worst temperature for growing tomatoes."
+   ],
+   [
+    "Plants need the best amount of light.",
+    "Plants need the average amount of light."
+   ],
+   [
+    "The coach chose the best moment to attack.",
+    "The coach chose the worst moment to attack."
+   ]
+  ]
+ },
+ {
+  "word": "null",
+  "sentences": [
+   "The court declared the contract null.",
+   "The vote was null because of a mistake.",
+   "The study found a null result."
+  ],
+  "plainMeaning": "having no value, force, or effect",
+  "everyday": "having no value",
+  "everydays": [
+   "invalid",
+   "invalid",
+   "zero"
+  ],
+  "hebrew": "ריק",
+  "decoys": [
+   "valid",
+   "full"
+  ],
+  "pairs": [
+   [
+    "The court declared the contract invalid.",
+    "The court declared the contract valid."
+   ],
+   [
+    "The vote was invalid because of a mistake.",
+    "The vote was valid because of a mistake."
+   ],
+   [
+    "The study found a zero result.",
+    "The study found a full result."
+   ]
+  ]
+ },
+ {
+  "word": "nominal",
+  "sentences": [
+   "The museum charges a nominal fee.",
+   "He is the nominal leader, but others decide.",
+   "The engine ran at nominal speed."
+  ],
+  "plainMeaning": "small, or existing only in name",
+  "everyday": "in name only",
+  "everydays": [
+   "tiny",
+   "in-name-only",
+   "normal"
+  ],
+  "hebrew": "סמלי",
+  "decoys": [
+   "huge",
+   "real"
+  ],
+  "pairs": [
+   [
+    "The museum charges a tiny fee.",
+    "The museum charges a huge fee."
+   ],
+   [
+    "He is the in-name-only leader, but others decide.",
+    "He is the real leader, but others decide."
+   ],
+   [
+    "The engine ran at normal speed.",
+    "The engine ran at huge speed."
+   ]
+  ]
+ },
+ {
+  "word": "peripheral",
+  "sentences": [
+   "She saw a shape in her peripheral vision.",
+   "We skipped the peripheral issues.",
+   "The printer is a peripheral device for the computer."
+  ],
+  "plainMeaning": "at the edge of something, or not very important",
+  "everyday": "at the edge",
+  "everydays": [
+   "side",
+   "minor",
+   "side"
+  ],
+  "hebrew": "היקפי",
+  "decoys": [
+   "central",
+   "vital"
+  ],
+  "pairs": [
+   [
+    "She saw a shape in her side vision.",
+    "She saw a shape in her central vision."
+   ],
+   [
+    "We skipped the minor issues.",
+    "We skipped the vital issues."
+   ],
+   [
+    "The printer is a side device for the computer.",
+    "The printer is a central device for the computer."
+   ]
+  ]
+ },
+ {
+  "word": "parental",
+  "sentences": [
+   "The film needs parental guidance.",
+   "They asked for parental permission.",
+   "She took parental leave after the birth."
+  ],
+  "plainMeaning": "relating to a mother or father",
+  "everyday": "of parents",
+  "everydays": [
+   "parent",
+   "parent",
+   "parent"
+  ],
+  "hebrew": "הורי",
+  "decoys": [
+   "childish",
+   "public"
+  ],
+  "pairs": [
+   [
+    "The film needs parent guidance.",
+    "The film needs childish guidance."
+   ],
+   [
+    "They asked for parent permission.",
+    "They asked for public permission."
+   ],
+   [
+    "She took parent leave after the birth.",
+    "She took public leave after the birth."
+   ]
+  ]
+ },
+ {
+  "word": "meaningful",
+  "sentences": [
+   "She wanted a meaningful job.",
+   "He gave her a meaningful look.",
+   "It was a meaningful talk about the future."
+  ],
+  "plainMeaning": "having a clear purpose or an important meaning",
+  "everyday": "full of meaning",
+  "everydays": [
+   "worthwhile",
+   "telling",
+   "serious"
+  ],
+  "hebrew": "משמעותי",
+  "decoys": [
+   "empty",
+   "pointless"
+  ],
+  "pairs": [
+   [
+    "She wanted a worthwhile job.",
+    "She wanted an empty job."
+   ],
+   [
+    "He gave her a telling look.",
+    "He gave her an empty look."
+   ],
+   [
+    "It was a serious talk about the future.",
+    "It was a pointless talk about the future."
+   ]
+  ]
+ },
+ {
+  "word": "psychiatric",
+  "sentences": [
+   "She works in a psychiatric hospital.",
+   "He needs psychiatric care.",
+   "The doctor wrote a psychiatric report."
+  ],
+  "plainMeaning": "relating to the study and treatment of mental illness",
+  "everyday": "of mental illness",
+  "everydays": [
+   "mental-health",
+   "mental-health",
+   "mental-health"
+  ],
+  "hebrew": "פסיכיאטרי",
+  "decoys": [
+   "dental",
+   "surgical"
+  ],
+  "pairs": [
+   [
+    "She works in a mental-health hospital.",
+    "She works in a dental hospital."
+   ],
+   [
+    "He needs mental-health care.",
+    "He needs surgical care."
+   ],
+   [
+    "The doctor wrote a mental-health report.",
+    "The doctor wrote a dental report."
+   ]
+  ]
+ },
+ {
+  "word": "postgraduate",
+  "sentences": [
+   "She is a postgraduate student in physics.",
+   "He applied for a postgraduate course.",
+   "The postgraduate students share an office."
+  ],
+  "plainMeaning": "relating to study done after a first university degree",
+  "everyday": "after a first degree",
+  "everydays": [
+   "graduate",
+   "graduate",
+   "graduate"
+  ],
+  "hebrew": "לימודי המשך",
+  "decoys": [
+   "beginner",
+   "school"
+  ],
+  "pairs": [
+   [
+    "She is a graduate student in physics.",
+    "She is a school student in physics."
+   ],
+   [
+    "He applied for a graduate course.",
+    "He applied for a beginner course."
+   ],
+   [
+    "The graduate students share an office.",
+    "The beginner students share an office."
+   ]
+  ]
+ },
+ {
+  "word": "oscillation",
+  "sentences": [
+   "The oscillation of the pendulum slowed down.",
+   "The oscillation of the bridge worried engineers.",
+   "Each oscillation takes one second."
+  ],
+  "plainMeaning": "a regular movement back and forth",
+  "everyday": "back-and-forth movement",
+  "everydays": [
+   "swinging",
+   "swaying",
+   "swing"
+  ],
+  "hebrew": "תנודה",
+  "decoys": [
+   "stillness",
+   "fall"
+  ],
+  "pairs": [
+   [
+    "The swinging of the pendulum slowed down.",
+    "The stillness of the pendulum slowed down."
+   ],
+   [
+    "The swaying of the bridge worried engineers.",
+    "The fall of the bridge worried engineers."
+   ],
+   [
+    "Each swing takes one second.",
+    "Each fall takes one second."
+   ]
+  ]
+ },
+ {
+  "word": "paradigm",
+  "sentences": [
+   "The discovery caused a paradigm shift in science.",
+   "This is a paradigm of good design.",
+   "The old paradigm no longer explains the data."
+  ],
+  "plainMeaning": "a typical example or model that others follow",
+  "everyday": "model or pattern",
+  "everydays": [
+   "model",
+   "perfect example",
+   "model"
+  ],
+  "hebrew": "פרדיגמה",
+  "decoys": [
+   "exception",
+   "accident"
+  ],
+  "pairs": [
+   [
+    "The discovery caused a model shift in science.",
+    "The discovery caused an exception shift in science."
+   ],
+   [
+    "This is a perfect example of good design.",
+    "This is an accident of good design."
+   ],
+   [
+    "The old model no longer explains the data.",
+    "The old accident no longer explains the data."
+   ]
+  ]
+ },
+ {
+  "word": "pardon",
+  "sentences": [
+   "The president will pardon the prisoner.",
+   "The king chose to pardon the thief.",
+   "Please pardon my late reply."
+  ],
+  "plainMeaning": "to forgive someone and free them from punishment",
+  "everyday": "forgive officially",
+  "everydays": [
+   "forgive",
+   "forgive",
+   "forgive"
+  ],
+  "hebrew": "לחון",
+  "decoys": [
+   "punish",
+   "arrest"
+  ],
+  "pairs": [
+   [
+    "The president will forgive the prisoner.",
+    "The president will punish the prisoner."
+   ],
+   [
+    "The king chose to forgive the thief.",
+    "The king chose to arrest the thief."
+   ],
+   [
+    "Please forgive my late reply.",
+    "Please punish my late reply."
+   ]
+  ]
+ },
+ {
+  "word": "oxidize",
+  "sentences": [
+   "Iron will oxidize in damp air.",
+   "Cut apples oxidize and turn brown.",
+   "Silver can oxidize and look dark."
+  ],
+  "plainMeaning": "to combine with oxygen, as iron does when it rusts",
+  "everyday": "react with oxygen",
+  "everydays": [
+   "rust",
+   "rust",
+   "tarnish"
+  ],
+  "hebrew": "להתחמצן",
+  "decoys": [
+   "shine",
+   "freeze"
+  ],
+  "pairs": [
+   [
+    "Iron will rust in damp air.",
+    "Iron will shine in damp air."
+   ],
+   [
+    "Cut apples rust and turn brown.",
+    "Cut apples freeze and turn brown."
+   ],
+   [
+    "Silver can tarnish and look dark.",
+    "Silver can shine and look dark."
+   ]
+  ]
+ }
+]

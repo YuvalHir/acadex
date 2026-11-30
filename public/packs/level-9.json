@@ -661,16 +661,43 @@
     "hebrew": "פוסטר"
   },
   {
-    "lemma": "postgraduate",
-    "level": 9,
-    "chillSentence": "My older sister is now a postgraduate student.",
-    "sharpSentence": "Postgraduate researchers often specialize in narrow interdisciplinary academic fields.",
-    "l2Rephrase": "studying after earning a degree",
-    "synonymDistractors": [
-      "early high school",
-      "dropped out"
+    "word": "postgraduate",
+    "difficulty": 9,
+    "sentences": [
+      "She is a postgraduate student in physics.",
+      "He applied for a postgraduate course.",
+      "The postgraduate students share an office."
     ],
-    "l1Hebrew": "סטודנט לתארים מתקדמים"
+    "plainMeaning": "relating to study done after a first university degree",
+    "everyday": "after a first degree",
+    "everydays": [
+      "graduate",
+      "graduate",
+      "graduate"
+    ],
+    "trueMeaningPair": {
+      "correct": "She is a graduate student in physics.",
+      "flippedLogic": "She is a school student in physics."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is a graduate student in physics.",
+        "flippedLogic": "She is a school student in physics."
+      },
+      {
+        "correct": "He applied for a graduate course.",
+        "flippedLogic": "He applied for a beginner course."
+      },
+      {
+        "correct": "The graduate students share an office.",
+        "flippedLogic": "The beginner students share an office."
+      }
+    ],
+    "decoys": [
+      "beginner",
+      "school"
+    ],
+    "hebrew": "לימודי המשך"
   },
   {
     "lemma": "potassium",
@@ -1768,17 +1795,43 @@
     "hebrew": "פרוטון"
   },
   {
-    "lemma": "psychiatric",
-    "level": 9,
-    "style": "neutral",
-    "chillSentence": "She decided to seek professional psychiatric help for her anxiety.",
-    "sharpSentence": "The patient was admitted to the psychiatric ward for comprehensive evaluation.",
-    "l2Rephrase": "relating to mental health treatment",
-    "synonymDistractors": [
-      "pertaining to bones",
-      "related to general surgery"
+    "word": "psychiatric",
+    "difficulty": 9,
+    "sentences": [
+      "She works in a psychiatric hospital.",
+      "He needs psychiatric care.",
+      "The doctor wrote a psychiatric report."
     ],
-    "l1Hebrew": "פסיכיאטרי"
+    "plainMeaning": "relating to the study and treatment of mental illness",
+    "everyday": "of mental illness",
+    "everydays": [
+      "mental-health",
+      "mental-health",
+      "mental-health"
+    ],
+    "trueMeaningPair": {
+      "correct": "She works in a mental-health hospital.",
+      "flippedLogic": "She works in a dental hospital."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She works in a mental-health hospital.",
+        "flippedLogic": "She works in a dental hospital."
+      },
+      {
+        "correct": "He needs mental-health care.",
+        "flippedLogic": "He needs surgical care."
+      },
+      {
+        "correct": "The doctor wrote a mental-health report.",
+        "flippedLogic": "The doctor wrote a dental report."
+      }
+    ],
+    "decoys": [
+      "dental",
+      "surgical"
+    ],
+    "hebrew": "פסיכיאטרי"
   },
   {
     "word": "psychologist",

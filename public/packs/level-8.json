@@ -1531,16 +1531,43 @@
     "hebrew": "למקסם"
   },
   {
-    "lemma": "meaningful",
-    "level": 8,
-    "chillSentence": "We had a very meaningful conversation about our future plans.",
-    "sharpSentence": "The clinical trial failed to produce statistically meaningful results regarding drug efficacy.",
-    "l2Rephrase": "having serious purpose or value",
-    "synonymDistractors": [
-      "masterful",
-      "merciful"
+    "word": "meaningful",
+    "difficulty": 8,
+    "sentences": [
+      "She wanted a meaningful job.",
+      "He gave her a meaningful look.",
+      "It was a meaningful talk about the future."
     ],
-    "l1Hebrew": "בעל משמעות"
+    "plainMeaning": "having a clear purpose or an important meaning",
+    "everyday": "full of meaning",
+    "everydays": [
+      "worthwhile",
+      "telling",
+      "serious"
+    ],
+    "trueMeaningPair": {
+      "correct": "She wanted a worthwhile job.",
+      "flippedLogic": "She wanted an empty job."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She wanted a worthwhile job.",
+        "flippedLogic": "She wanted an empty job."
+      },
+      {
+        "correct": "He gave her a telling look.",
+        "flippedLogic": "He gave her an empty look."
+      },
+      {
+        "correct": "It was a serious talk about the future.",
+        "flippedLogic": "It was a pointless talk about the future."
+      }
+    ],
+    "decoys": [
+      "empty",
+      "pointless"
+    ],
+    "hebrew": "משמעותי"
   },
   {
     "word": "mechanic",
@@ -3481,16 +3508,43 @@
     "hebrew": "רועש"
   },
   {
-    "lemma": "nominal",
-    "level": 8,
-    "chillSentence": "We paid a nominal fee to enter the community art gallery.",
-    "sharpSentence": "System diagnostics confirmed that all flight parameters remained nominal during launch.",
-    "l2Rephrase": "Very small amount or functioning normally.",
-    "synonymDistractors": [
-      "extremely expensive",
-      "critically flawed"
+    "word": "nominal",
+    "difficulty": 8,
+    "sentences": [
+      "The museum charges a nominal fee.",
+      "He is the nominal leader, but others decide.",
+      "The engine ran at nominal speed."
     ],
-    "l1Hebrew": "שמי, סמלי"
+    "plainMeaning": "small, or existing only in name",
+    "everyday": "in name only",
+    "everydays": [
+      "tiny",
+      "in-name-only",
+      "normal"
+    ],
+    "trueMeaningPair": {
+      "correct": "The museum charges a tiny fee.",
+      "flippedLogic": "The museum charges a huge fee."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The museum charges a tiny fee.",
+        "flippedLogic": "The museum charges a huge fee."
+      },
+      {
+        "correct": "He is the in-name-only leader, but others decide.",
+        "flippedLogic": "He is the real leader, but others decide."
+      },
+      {
+        "correct": "The engine ran at normal speed.",
+        "flippedLogic": "The engine ran at huge speed."
+      }
+    ],
+    "decoys": [
+      "huge",
+      "real"
+    ],
+    "hebrew": "סמלי"
   },
   {
     "lemma": "non",
@@ -3686,17 +3740,43 @@
     "hebrew": "גרעין"
   },
   {
-    "lemma": "null",
-    "level": 8,
-    "levelInt": 8,
-    "chillSentence": "The ticket became completely null after the concert was cancelled.",
-    "sharpSentence": "The experiment yielded a null result, showing no correlation between the variables.",
-    "l2Rephrase": "Having no legal force or value.",
-    "synonymDistractors": [
-      "Highly positive",
-      "Extremely complex"
+    "word": "null",
+    "difficulty": 8,
+    "sentences": [
+      "The court declared the contract null.",
+      "The vote was null because of a mistake.",
+      "The study found a null result."
     ],
-    "l1Hebrew": "בטל / אפסי"
+    "plainMeaning": "having no value, force, or effect",
+    "everyday": "having no value",
+    "everydays": [
+      "invalid",
+      "invalid",
+      "zero"
+    ],
+    "trueMeaningPair": {
+      "correct": "The court declared the contract invalid.",
+      "flippedLogic": "The court declared the contract valid."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The court declared the contract invalid.",
+        "flippedLogic": "The court declared the contract valid."
+      },
+      {
+        "correct": "The vote was invalid because of a mistake.",
+        "flippedLogic": "The vote was valid because of a mistake."
+      },
+      {
+        "correct": "The study found a zero result.",
+        "flippedLogic": "The study found a full result."
+      }
+    ],
+    "decoys": [
+      "valid",
+      "full"
+    ],
+    "hebrew": "ריק"
   },
   {
     "word": "numerical",
@@ -4165,17 +4245,43 @@
     "hebrew": "אופטימלי"
   },
   {
-    "lemma": "optimum",
-    "level": 8,
-    "lemmaLanguage": "en",
-    "chillSentence": "Finding the optimum balance between study and rest keeps stress away.",
-    "sharpSentence": "Greenhouse temperatures must be maintained at an optimum level for rapid plant growth.",
-    "l2Rephrase": "The best possible condition or amount.",
-    "synonymDistractors": [
-      "maximum limit",
-      "minimum requirement"
+    "word": "optimum",
+    "difficulty": 8,
+    "sentences": [
+      "This is the optimum temperature for growing tomatoes.",
+      "Plants need the optimum amount of light.",
+      "The coach chose the optimum moment to attack."
     ],
-    "l1Hebrew": "מֵיטָב"
+    "plainMeaning": "the best possible, or most suitable",
+    "everyday": "best possible",
+    "everydays": [
+      "best",
+      "best",
+      "best"
+    ],
+    "trueMeaningPair": {
+      "correct": "This is the best temperature for growing tomatoes.",
+      "flippedLogic": "This is the worst temperature for growing tomatoes."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "This is the best temperature for growing tomatoes.",
+        "flippedLogic": "This is the worst temperature for growing tomatoes."
+      },
+      {
+        "correct": "Plants need the best amount of light.",
+        "flippedLogic": "Plants need the average amount of light."
+      },
+      {
+        "correct": "The coach chose the best moment to attack.",
+        "flippedLogic": "The coach chose the worst moment to attack."
+      }
+    ],
+    "decoys": [
+      "worst",
+      "average"
+    ],
+    "hebrew": "אופטימלי"
   },
   {
     "lemma": "oral",
@@ -4293,16 +4399,43 @@
     "l1Hebrew": "אוֹרִיֶנְטַצְיָה"
   },
   {
-    "lemma": "oscillation",
-    "level": 8,
-    "chillSentence": "The fan showed a slow oscillation from left to right.",
-    "sharpSentence": "The frequency of voltage oscillation directly affects the overall stability of the circuit.",
-    "l2Rephrase": "regular back and forth movement",
-    "synonymDistractors": [
-      "constant standstill",
-      "linear progression"
+    "word": "oscillation",
+    "difficulty": 8,
+    "sentences": [
+      "The oscillation of the pendulum slowed down.",
+      "The oscillation of the bridge worried engineers.",
+      "Each oscillation takes one second."
     ],
-    "l1Hebrew": "תְּנוּדָה"
+    "plainMeaning": "a regular movement back and forth",
+    "everyday": "back-and-forth movement",
+    "everydays": [
+      "swinging",
+      "swaying",
+      "swing"
+    ],
+    "trueMeaningPair": {
+      "correct": "The swinging of the pendulum slowed down.",
+      "flippedLogic": "The stillness of the pendulum slowed down."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The swinging of the pendulum slowed down.",
+        "flippedLogic": "The stillness of the pendulum slowed down."
+      },
+      {
+        "correct": "The swaying of the bridge worried engineers.",
+        "flippedLogic": "The fall of the bridge worried engineers."
+      },
+      {
+        "correct": "Each swing takes one second.",
+        "flippedLogic": "Each fall takes one second."
+      }
+    ],
+    "decoys": [
+      "stillness",
+      "fall"
+    ],
+    "hebrew": "תנודה"
   },
   {
     "word": "outer",
@@ -4495,16 +4628,43 @@
     "hebrew": "סקירה"
   },
   {
-    "lemma": "oxidize",
-    "level": 8,
-    "chillSentence": "Cut apples will quickly oxidize and turn brown in air.",
-    "sharpSentence": "Metals tend to oxidize rapidly when exposed to moisture and oxygen over time.",
-    "l2Rephrase": "to combine with oxygen",
-    "synonymDistractors": [
-      "to freeze solid",
-      "to dissolve cleanly"
+    "word": "oxidize",
+    "difficulty": 8,
+    "sentences": [
+      "Iron will oxidize in damp air.",
+      "Cut apples oxidize and turn brown.",
+      "Silver can oxidize and look dark."
     ],
-    "l1Hebrew": "לְחַמְצֵן"
+    "plainMeaning": "to combine with oxygen, as iron does when it rusts",
+    "everyday": "react with oxygen",
+    "everydays": [
+      "rust",
+      "rust",
+      "tarnish"
+    ],
+    "trueMeaningPair": {
+      "correct": "Iron will rust in damp air.",
+      "flippedLogic": "Iron will shine in damp air."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Iron will rust in damp air.",
+        "flippedLogic": "Iron will shine in damp air."
+      },
+      {
+        "correct": "Cut apples rust and turn brown.",
+        "flippedLogic": "Cut apples freeze and turn brown."
+      },
+      {
+        "correct": "Silver can tarnish and look dark.",
+        "flippedLogic": "Silver can shine and look dark."
+      }
+    ],
+    "decoys": [
+      "shine",
+      "freeze"
+    ],
+    "hebrew": "להתחמצן"
   },
   {
     "word": "oxygen",
@@ -4598,17 +4758,43 @@
     "l1Hebrew": "רמה ממוצעת"
   },
   {
-    "lemma": "paradigm",
-    "level": 8,
-    "levelInteger": 8,
-    "chillSentence": "Smartphones created a total paradigm shift in modern communication.",
-    "sharpSentence": "Quantum computing represents a fundamental paradigm shift in theoretical computer science.",
-    "l2Rephrase": "A standard model or pattern.",
-    "synonymDistractors": [
-      "Paradox",
-      "Parallel"
+    "word": "paradigm",
+    "difficulty": 8,
+    "sentences": [
+      "The discovery caused a paradigm shift in science.",
+      "This is a paradigm of good design.",
+      "The old paradigm no longer explains the data."
     ],
-    "l1Hebrew": "פרדיגמה"
+    "plainMeaning": "a typical example or model that others follow",
+    "everyday": "model or pattern",
+    "everydays": [
+      "model",
+      "perfect example",
+      "model"
+    ],
+    "trueMeaningPair": {
+      "correct": "The discovery caused a model shift in science.",
+      "flippedLogic": "The discovery caused an exception shift in science."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The discovery caused a model shift in science.",
+        "flippedLogic": "The discovery caused an exception shift in science."
+      },
+      {
+        "correct": "This is a perfect example of good design.",
+        "flippedLogic": "This is an accident of good design."
+      },
+      {
+        "correct": "The old model no longer explains the data.",
+        "flippedLogic": "The old accident no longer explains the data."
+      }
+    ],
+    "decoys": [
+      "exception",
+      "accident"
+    ],
+    "hebrew": "פרדיגמה"
   },
   {
     "word": "paradox",
@@ -4728,30 +4914,82 @@
     "hebrew": "חבילה"
   },
   {
-    "lemma": "pardon",
-    "level": 8,
-    "levelInteger": 8,
-    "chillSentence": "Pardon me, could you please repeat that question again?",
-    "sharpSentence": "The governor granted an official pardon to the wrongfully convicted inmate.",
-    "l2Rephrase": "Forgiveness for an offense.",
-    "synonymDistractors": [
-      "Punishment",
-      "Parole"
+    "word": "pardon",
+    "difficulty": 8,
+    "sentences": [
+      "The president will pardon the prisoner.",
+      "The king chose to pardon the thief.",
+      "Please pardon my late reply."
     ],
-    "l1Hebrew": "חנינה"
+    "plainMeaning": "to forgive someone and free them from punishment",
+    "everyday": "forgive officially",
+    "everydays": [
+      "forgive",
+      "forgive",
+      "forgive"
+    ],
+    "trueMeaningPair": {
+      "correct": "The president will forgive the prisoner.",
+      "flippedLogic": "The president will punish the prisoner."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The president will forgive the prisoner.",
+        "flippedLogic": "The president will punish the prisoner."
+      },
+      {
+        "correct": "The king chose to forgive the thief.",
+        "flippedLogic": "The king chose to arrest the thief."
+      },
+      {
+        "correct": "Please forgive my late reply.",
+        "flippedLogic": "Please punish my late reply."
+      }
+    ],
+    "decoys": [
+      "punish",
+      "arrest"
+    ],
+    "hebrew": "לחון"
   },
   {
-    "lemma": "parental",
-    "level": 8,
-    "levelInteger": 8,
-    "chillSentence": "Teenagers often seek independence away from strict parental control.",
-    "sharpSentence": "Early childhood development heavily relies on responsive parental guidance and support.",
-    "l2Rephrase": "Relating to parents.",
-    "synonymDistractors": [
-      "Fraternal",
-      "Patternal"
+    "word": "parental",
+    "difficulty": 8,
+    "sentences": [
+      "The film needs parental guidance.",
+      "They asked for parental permission.",
+      "She took parental leave after the birth."
     ],
-    "l1Hebrew": "הורי"
+    "plainMeaning": "relating to a mother or father",
+    "everyday": "of parents",
+    "everydays": [
+      "parent",
+      "parent",
+      "parent"
+    ],
+    "trueMeaningPair": {
+      "correct": "The film needs parent guidance.",
+      "flippedLogic": "The film needs childish guidance."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The film needs parent guidance.",
+        "flippedLogic": "The film needs childish guidance."
+      },
+      {
+        "correct": "They asked for parent permission.",
+        "flippedLogic": "They asked for public permission."
+      },
+      {
+        "correct": "She took parent leave after the birth.",
+        "flippedLogic": "She took public leave after the birth."
+      }
+    ],
+    "decoys": [
+      "childish",
+      "public"
+    ],
+    "hebrew": "הורי"
   },
   {
     "lemma": "parenthesis",
@@ -5035,17 +5273,43 @@
     "hebrew": "תקופתי"
   },
   {
-    "lemma": "peripheral",
-    "level": 8,
-    "partOfSpeech": "adjective",
-    "chillSentence": "I saw a flash of light in my peripheral vision.",
-    "sharpSentence": "The printer is classified as a peripheral device connected to the workstation.",
-    "l2Rephrase": "on the outer edge or minor",
-    "synonymDistractors": [
-      "central core",
-      "main focus"
+    "word": "peripheral",
+    "difficulty": 8,
+    "sentences": [
+      "She saw a shape in her peripheral vision.",
+      "We skipped the peripheral issues.",
+      "The printer is a peripheral device for the computer."
     ],
-    "l1Hebrew": "היקפי"
+    "plainMeaning": "at the edge of something, or not very important",
+    "everyday": "at the edge",
+    "everydays": [
+      "side",
+      "minor",
+      "side"
+    ],
+    "trueMeaningPair": {
+      "correct": "She saw a shape in her side vision.",
+      "flippedLogic": "She saw a shape in her central vision."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She saw a shape in her side vision.",
+        "flippedLogic": "She saw a shape in her central vision."
+      },
+      {
+        "correct": "We skipped the minor issues.",
+        "flippedLogic": "We skipped the vital issues."
+      },
+      {
+        "correct": "The printer is a side device for the computer.",
+        "flippedLogic": "The printer is a central device for the computer."
+      }
+    ],
+    "decoys": [
+      "central",
+      "vital"
+    ],
+    "hebrew": "היקפי"
   },
   {
     "word": "pest",
