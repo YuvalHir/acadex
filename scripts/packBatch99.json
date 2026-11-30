@@ -1,0 +1,410 @@
+[
+ {
+  "word": "incidence",
+  "sentences": [
+   "The incidence of flu rises in winter.",
+   "The study measured the incidence of crime.",
+   "A high incidence of disease worried doctors."
+  ],
+  "plainMeaning": "the rate at which something happens",
+  "everyday": "how often something happens",
+  "everydays": [
+   "rate",
+   "rate",
+   "rate"
+  ],
+  "hebrew": "שכיחות",
+  "decoys": [
+   "absence",
+   "cure"
+  ],
+  "pairs": [
+   [
+    "The rate of flu rises in winter.",
+    "The absence of flu rises in winter."
+   ],
+   [
+    "The study measured the rate of crime.",
+    "The study measured the cure of crime."
+   ],
+   [
+    "A high rate of disease worried doctors.",
+    "A high cure of disease worried doctors."
+   ]
+  ]
+ },
+ {
+  "word": "inclusion",
+  "sentences": [
+   "The school promotes inclusion of all children.",
+   "Her inclusion in the team surprised her.",
+   "Social inclusion improves health."
+  ],
+  "plainMeaning": "the act of making someone part of a group",
+  "everyday": "including someone in a group",
+  "everydays": [
+   "making everyone part",
+   "being part",
+   "making everyone part"
+  ],
+  "hebrew": "הכללה",
+  "decoys": [
+   "exclusion",
+   "rejection"
+  ],
+  "pairs": [
+   [
+    "The school promotes making everyone part of all children.",
+    "The school promotes exclusion of all children."
+   ],
+   [
+    "Her being part in the team surprised her.",
+    "Her rejection in the team surprised her."
+   ],
+   [
+    "Social making everyone part improves health.",
+    "Social exclusion improves health."
+   ]
+  ]
+ },
+ {
+  "word": "induction",
+  "sentences": [
+   "New staff attend the induction.",
+   "The induction lasted two days.",
+   "She enjoyed her induction week."
+  ],
+  "plainMeaning": "a formal welcome and introduction when starting a new job or role",
+  "everyday": "formal introduction to a job",
+  "everydays": [
+   "welcome course",
+   "welcome course",
+   "welcome"
+  ],
+  "hebrew": "הכשרה",
+  "decoys": [
+   "dismissal",
+   "promotion"
+  ],
+  "pairs": [
+   [
+    "New staff attend the welcome course.",
+    "New staff attend the dismissal."
+   ],
+   [
+    "The welcome course lasted two days.",
+    "The dismissal lasted two days."
+   ],
+   [
+    "She enjoyed her welcome week.",
+    "She enjoyed her promotion week."
+   ]
+  ]
+ },
+ {
+  "word": "interval",
+  "sentences": [
+   "There was a long interval between the acts.",
+   "Take the pills at a fixed interval.",
+   "The interval between buses is ten minutes."
+  ],
+  "plainMeaning": "a period of time between two events",
+  "everyday": "gap of time between events",
+  "everydays": [
+   "gap",
+   "gap",
+   "gap"
+  ],
+  "hebrew": "מרווח",
+  "decoys": [
+   "moment",
+   "duration"
+  ],
+  "pairs": [
+   [
+    "There was a long gap between the acts.",
+    "There was a long moment between the acts."
+   ],
+   [
+    "Take the pills at a fixed gap.",
+    "Take the pills at a fixed moment."
+   ],
+   [
+    "The gap between buses is ten minutes.",
+    "The moment between buses is ten minutes."
+   ]
+  ]
+ },
+ {
+  "word": "junior",
+  "sentences": [
+   "She is a junior doctor.",
+   "He holds a junior position at the firm.",
+   "The junior staff work long hours."
+  ],
+  "plainMeaning": "lower in rank or position than others",
+  "everyday": "lower in rank or age",
+  "everydays": [
+   "lower-ranking",
+   "lower-ranking",
+   "lower-ranking"
+  ],
+  "hebrew": "זוטר",
+  "decoys": [
+   "senior",
+   "retired"
+  ],
+  "pairs": [
+   [
+    "She is a lower-ranking doctor.",
+    "She is a senior doctor."
+   ],
+   [
+    "He holds a lower-ranking position at the firm.",
+    "He holds a senior position at the firm."
+   ],
+   [
+    "The lower-ranking staff work long hours.",
+    "The senior staff work long hours."
+   ]
+  ]
+ },
+ {
+  "word": "lifestyle",
+  "sentences": [
+   "A healthy lifestyle prevents illness.",
+   "They chose a quiet lifestyle in the country.",
+   "His lifestyle is expensive."
+  ],
+  "plainMeaning": "the way in which a person or group lives",
+  "everyday": "way a person lives",
+  "everydays": [
+   "way of living",
+   "way of living",
+   "way of living"
+  ],
+  "hebrew": "אורח חיים",
+  "decoys": [
+   "income",
+   "hobby"
+  ],
+  "pairs": [
+   [
+    "A healthy way of living prevents illness.",
+    "A healthy income prevents illness."
+   ],
+   [
+    "They chose a quiet way of living in the country.",
+    "They chose a quiet income in the country."
+   ],
+   [
+    "His way of living is expensive.",
+    "His hobby is expensive."
+   ]
+  ]
+ },
+ {
+  "word": "lifetime",
+  "sentences": [
+   "She saw great change in her lifetime.",
+   "It was the chance of a lifetime.",
+   "He gave a lifetime of service."
+  ],
+  "plainMeaning": "the whole time that a person is alive",
+  "everyday": "length of someone's life",
+  "everydays": [
+   "whole life",
+   "whole life",
+   "whole life"
+  ],
+  "hebrew": "חיים",
+  "decoys": [
+   "moment",
+   "season"
+  ],
+  "pairs": [
+   [
+    "She saw great change in her whole life.",
+    "She saw great change in her moment."
+   ],
+   [
+    "It was the chance of a whole life.",
+    "It was the chance of a season."
+   ],
+   [
+    "He gave a whole life of service.",
+    "He gave a season of service."
+   ]
+  ]
+ },
+ {
+  "word": "likelihood",
+  "sentences": [
+   "There is a strong likelihood of rain.",
+   "The likelihood of success is low.",
+   "The test shows the likelihood of error."
+  ],
+  "plainMeaning": "the chance that something will happen",
+  "everyday": "chance that something will happen",
+  "everydays": [
+   "chance",
+   "chance",
+   "chance"
+  ],
+  "hebrew": "סבירות",
+  "decoys": [
+   "certainty",
+   "impossibility"
+  ],
+  "pairs": [
+   [
+    "There is a strong chance of rain.",
+    "There is a strong certainty of rain."
+   ],
+   [
+    "The chance of success is low.",
+    "The impossibility of success is low."
+   ],
+   [
+    "The test shows the chance of error.",
+    "The test shows the certainty of error."
+   ]
+  ]
+ },
+ {
+  "word": "linguistics",
+  "sentences": [
+   "She teaches linguistics at university.",
+   "linguistics explains how languages change.",
+   "His degree is in linguistics."
+  ],
+  "plainMeaning": "the scientific study of language and its structure",
+  "everyday": "scientific study of language",
+  "everydays": [
+   "study of language",
+   "The study of language",
+   "study of language"
+  ],
+  "hebrew": "בלשנות",
+  "decoys": [
+   "geology",
+   "medicine"
+  ],
+  "pairs": [
+   [
+    "She teaches study of language at university.",
+    "She teaches geology at university."
+   ],
+   [
+    "The study of language explains how languages change.",
+    "Geology explains how languages change."
+   ],
+   [
+    "His degree is in study of language.",
+    "His degree is in medicine."
+   ]
+  ]
+ },
+ {
+  "word": "machinery",
+  "sentences": [
+   "The factory bought new machinery.",
+   "Heavy machinery blocked the road.",
+   "The machinery needs oil."
+  ],
+  "plainMeaning": "machines or the moving parts of a machine",
+  "everyday": "machines as a group",
+  "everydays": [
+   "machines",
+   "machines",
+   "machines"
+  ],
+  "hebrew": "מכונות",
+  "decoys": [
+   "furniture",
+   "clothing"
+  ],
+  "pairs": [
+   [
+    "The factory bought new machines.",
+    "The factory bought new furniture."
+   ],
+   [
+    "Heavy machines blocked the road.",
+    "Heavy furniture blocked the road."
+   ],
+   [
+    "The machines needs oil.",
+    "The clothing needs oil."
+   ]
+  ]
+ },
+ {
+  "word": "magnitude",
+  "sentences": [
+   "The magnitude of the disaster shocked everyone.",
+   "The earthquake had a high magnitude.",
+   "They did not grasp the magnitude of the task."
+  ],
+  "plainMeaning": "the great size or importance of something",
+  "everyday": "great size or importance",
+  "everydays": [
+   "great size",
+   "strength",
+   "great size"
+  ],
+  "hebrew": "עוצמה",
+  "decoys": [
+   "smallness",
+   "color"
+  ],
+  "pairs": [
+   [
+    "The great size of the disaster shocked everyone.",
+    "The smallness of the disaster shocked everyone."
+   ],
+   [
+    "The earthquake had a high strength.",
+    "The earthquake had a high color."
+   ],
+   [
+    "They did not grasp the great size of the task.",
+    "They did not grasp the smallness of the task."
+   ]
+  ]
+ },
+ {
+  "word": "manipulation",
+  "sentences": [
+   "The ad was a clear manipulation of the public.",
+   "She hated his emotional manipulation.",
+   "Data manipulation led to false results."
+  ],
+  "plainMeaning": "the act of controlling someone or something in a clever, unfair way",
+  "everyday": "controlling someone or something cleverly",
+  "everydays": [
+   "unfair control",
+   "unfair control",
+   "unfair changing"
+  ],
+  "hebrew": "מניפולציה",
+  "decoys": [
+   "honesty",
+   "respect"
+  ],
+  "pairs": [
+   [
+    "The ad was a clear unfair control of the public.",
+    "The ad was a clear honesty of the public."
+   ],
+   [
+    "She hated his emotional unfair control.",
+    "She hated his emotional respect."
+   ],
+   [
+    "Data unfair changing led to false results.",
+    "Data honesty led to false results."
+   ]
+  ]
+ }
+]

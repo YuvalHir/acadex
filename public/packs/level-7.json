@@ -3254,17 +3254,43 @@
     "hebrew": "דחף"
   },
   {
-    "lemma": "incidence",
-    "level": 7,
-    "span": "incidence",
-    "chillSentence": "The town noted a higher incidence of flu cases this winter.",
-    "sharpSentence": "Epidemiologists tracked a rising incidence of antibiotic-resistant bacterial infections.",
-    "l2Rephrase": "the frequency of occurrence",
-    "synonymDistractors": [
-      "accident",
-      "residence"
+    "word": "incidence",
+    "difficulty": 7,
+    "sentences": [
+      "The incidence of flu rises in winter.",
+      "The study measured the incidence of crime.",
+      "A high incidence of disease worried doctors."
     ],
-    "l1Hebrew": "שכיחות"
+    "plainMeaning": "the rate at which something happens",
+    "everyday": "how often something happens",
+    "everydays": [
+      "rate",
+      "rate",
+      "rate"
+    ],
+    "trueMeaningPair": {
+      "correct": "The rate of flu rises in winter.",
+      "flippedLogic": "The absence of flu rises in winter."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The rate of flu rises in winter.",
+        "flippedLogic": "The absence of flu rises in winter."
+      },
+      {
+        "correct": "The study measured the rate of crime.",
+        "flippedLogic": "The study measured the cure of crime."
+      },
+      {
+        "correct": "A high rate of disease worried doctors.",
+        "flippedLogic": "A high cure of disease worried doctors."
+      }
+    ],
+    "decoys": [
+      "absence",
+      "cure"
+    ],
+    "hebrew": "שכיחות"
   },
   {
     "lemma": "incline",
@@ -3280,16 +3306,43 @@
     "l1Hebrew": "מדרון"
   },
   {
-    "lemma": "inclusion",
-    "level": 7,
-    "chillSentence": "Their strong focus on inclusion makes everyone feel very welcome.",
-    "sharpSentence": "The new policy ensures the inclusion of diverse perspectives within all research panels.",
-    "l2Rephrase": "making sure everyone is included",
-    "synonymDistractors": [
-      "physical restriction",
-      "sudden exit"
+    "word": "inclusion",
+    "difficulty": 7,
+    "sentences": [
+      "The school promotes inclusion of all children.",
+      "Her inclusion in the team surprised her.",
+      "Social inclusion improves health."
     ],
-    "l1Hebrew": "הכלה"
+    "plainMeaning": "the act of making someone part of a group",
+    "everyday": "including someone in a group",
+    "everydays": [
+      "making everyone part",
+      "being part",
+      "making everyone part"
+    ],
+    "trueMeaningPair": {
+      "correct": "The school promotes making everyone part of all children.",
+      "flippedLogic": "The school promotes exclusion of all children."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The school promotes making everyone part of all children.",
+        "flippedLogic": "The school promotes exclusion of all children."
+      },
+      {
+        "correct": "Her being part in the team surprised her.",
+        "flippedLogic": "Her rejection in the team surprised her."
+      },
+      {
+        "correct": "Social making everyone part improves health.",
+        "flippedLogic": "Social exclusion improves health."
+      }
+    ],
+    "decoys": [
+      "exclusion",
+      "rejection"
+    ],
+    "hebrew": "הכללה"
   },
   {
     "word": "incredible",
@@ -3613,16 +3666,43 @@
     "hebrew": "לגרום / לעורר"
   },
   {
-    "lemma": "induction",
-    "level": 7,
-    "chillSentence": "Her induction into the club happened on a rainy Tuesday.",
-    "sharpSentence": "Electromagnetic induction generates an electrical current through a changing magnetic field.",
-    "l2Rephrase": "the process of being formally introduced",
-    "synonymDistractors": [
-      "immediate exit",
-      "complete rejection"
+    "word": "induction",
+    "difficulty": 7,
+    "sentences": [
+      "New staff attend the induction.",
+      "The induction lasted two days.",
+      "She enjoyed her induction week."
     ],
-    "l1Hebrew": "הששרה, קבלה לתפקיד"
+    "plainMeaning": "a formal welcome and introduction when starting a new job or role",
+    "everyday": "formal introduction to a job",
+    "everydays": [
+      "welcome course",
+      "welcome course",
+      "welcome"
+    ],
+    "trueMeaningPair": {
+      "correct": "New staff attend the welcome course.",
+      "flippedLogic": "New staff attend the dismissal."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "New staff attend the welcome course.",
+        "flippedLogic": "New staff attend the dismissal."
+      },
+      {
+        "correct": "The welcome course lasted two days.",
+        "flippedLogic": "The dismissal lasted two days."
+      },
+      {
+        "correct": "She enjoyed her welcome week.",
+        "flippedLogic": "She enjoyed her promotion week."
+      }
+    ],
+    "decoys": [
+      "dismissal",
+      "promotion"
+    ],
+    "hebrew": "הכשרה"
   },
   {
     "lemma": "industrialization",
@@ -4607,16 +4687,43 @@
     "hebrew": "להפריע"
   },
   {
-    "lemma": "interval",
-    "level": 7,
-    "chillSentence": "There is a short fifteen-minute interval during the theatre play.",
-    "sharpSentence": "Measurements were recorded at a fixed time interval of ten seconds.",
-    "l2Rephrase": "A space between events.",
-    "synonymDistractors": [
-      "Duration",
-      "Moment"
+    "word": "interval",
+    "difficulty": 7,
+    "sentences": [
+      "There was a long interval between the acts.",
+      "Take the pills at a fixed interval.",
+      "The interval between buses is ten minutes."
     ],
-    "l1Hebrew": "מרווח"
+    "plainMeaning": "a period of time between two events",
+    "everyday": "gap of time between events",
+    "everydays": [
+      "gap",
+      "gap",
+      "gap"
+    ],
+    "trueMeaningPair": {
+      "correct": "There was a long gap between the acts.",
+      "flippedLogic": "There was a long moment between the acts."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There was a long gap between the acts.",
+        "flippedLogic": "There was a long moment between the acts."
+      },
+      {
+        "correct": "Take the pills at a fixed gap.",
+        "flippedLogic": "Take the pills at a fixed moment."
+      },
+      {
+        "correct": "The gap between buses is ten minutes.",
+        "flippedLogic": "The moment between buses is ten minutes."
+      }
+    ],
+    "decoys": [
+      "moment",
+      "duration"
+    ],
+    "hebrew": "מרווח"
   },
   {
     "word": "intervene",
@@ -4945,16 +5052,43 @@
     "hebrew": "ג'אז"
   },
   {
-    "lemma": "junior",
-    "level": 7,
-    "chillSentence": "My younger brother is a junior player on the team.",
-    "sharpSentence": "She joined the corporate firm as a junior analyst specializing in marketing.",
-    "l2Rephrase": "Lower in rank or younger age.",
-    "synonymDistractors": [
-      "Senior executive",
-      "Independent expert"
+    "word": "junior",
+    "difficulty": 7,
+    "sentences": [
+      "She is a junior doctor.",
+      "He holds a junior position at the firm.",
+      "The junior staff work long hours."
     ],
-    "l1Hebrew": "זُעיר / זוטר"
+    "plainMeaning": "lower in rank or position than others",
+    "everyday": "lower in rank or age",
+    "everydays": [
+      "lower-ranking",
+      "lower-ranking",
+      "lower-ranking"
+    ],
+    "trueMeaningPair": {
+      "correct": "She is a lower-ranking doctor.",
+      "flippedLogic": "She is a senior doctor."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is a lower-ranking doctor.",
+        "flippedLogic": "She is a senior doctor."
+      },
+      {
+        "correct": "He holds a lower-ranking position at the firm.",
+        "flippedLogic": "He holds a senior position at the firm."
+      },
+      {
+        "correct": "The lower-ranking staff work long hours.",
+        "flippedLogic": "The senior staff work long hours."
+      }
+    ],
+    "decoys": [
+      "senior",
+      "retired"
+    ],
+    "hebrew": "זוטר"
   },
   {
     "word": "justification",

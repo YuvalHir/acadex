@@ -365,43 +365,121 @@
     "hebrew": "אחראי / חייב על פי חוק"
   },
   {
-    "lemma": "lifestyle",
-    "level": 8,
-    "currentLevel": 8,
-    "chillSentence": "A healthy lifestyle includes regular exercise and a balanced diet daily.",
-    "sharpSentence": "Epidemiological studies often correlate a sedentary lifestyle with increased cardiovascular mortality rates.",
-    "l2Rephrase": "the way a person lives",
-    "synonymDistractors": [
-      "life expectancy",
-      "living space"
+    "word": "lifestyle",
+    "difficulty": 8,
+    "sentences": [
+      "A healthy lifestyle prevents illness.",
+      "They chose a quiet lifestyle in the country.",
+      "His lifestyle is expensive."
     ],
-    "l1Hebrew": "אורח חיים"
+    "plainMeaning": "the way in which a person or group lives",
+    "everyday": "way a person lives",
+    "everydays": [
+      "way of living",
+      "way of living",
+      "way of living"
+    ],
+    "trueMeaningPair": {
+      "correct": "A healthy way of living prevents illness.",
+      "flippedLogic": "A healthy income prevents illness."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A healthy way of living prevents illness.",
+        "flippedLogic": "A healthy income prevents illness."
+      },
+      {
+        "correct": "They chose a quiet way of living in the country.",
+        "flippedLogic": "They chose a quiet income in the country."
+      },
+      {
+        "correct": "His way of living is expensive.",
+        "flippedLogic": "His hobby is expensive."
+      }
+    ],
+    "decoys": [
+      "income",
+      "hobby"
+    ],
+    "hebrew": "אורח חיים"
   },
   {
-    "lemma": "lifetime",
-    "level": 8,
-    "currentLevel": 8,
-    "chillSentence": "Visiting Japan has been my biggest dream for a lifetime.",
-    "sharpSentence": "Carbon fiber composites maintain their structural integrity throughout the operational lifetime of the aircraft.",
-    "l2Rephrase": "the duration of a life",
-    "synonymDistractors": [
-      "living standard",
-      "late period"
+    "word": "lifetime",
+    "difficulty": 8,
+    "sentences": [
+      "She saw great change in her lifetime.",
+      "It was the chance of a lifetime.",
+      "He gave a lifetime of service."
     ],
-    "l1Hebrew": "משך חיים"
+    "plainMeaning": "the whole time that a person is alive",
+    "everyday": "length of someone's life",
+    "everydays": [
+      "whole life",
+      "whole life",
+      "whole life"
+    ],
+    "trueMeaningPair": {
+      "correct": "She saw great change in her whole life.",
+      "flippedLogic": "She saw great change in her moment."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She saw great change in her whole life.",
+        "flippedLogic": "She saw great change in her moment."
+      },
+      {
+        "correct": "It was the chance of a whole life.",
+        "flippedLogic": "It was the chance of a season."
+      },
+      {
+        "correct": "He gave a whole life of service.",
+        "flippedLogic": "He gave a season of service."
+      }
+    ],
+    "decoys": [
+      "moment",
+      "season"
+    ],
+    "hebrew": "חיים"
   },
   {
-    "lemma": "likelihood",
-    "level": 8,
-    "currentLevel": 8,
-    "chillSentence": "There is a high likelihood of rain later this afternoon.",
-    "sharpSentence": "Statistical models calculate the likelihood of system failure under extreme temperature fluctuations.",
-    "l2Rephrase": "the chance of something happening",
-    "synonymDistractors": [
-      "lack of proof",
-      "light intensity"
+    "word": "likelihood",
+    "difficulty": 8,
+    "sentences": [
+      "There is a strong likelihood of rain.",
+      "The likelihood of success is low.",
+      "The test shows the likelihood of error."
     ],
-    "l1Hebrew": "הסתברות"
+    "plainMeaning": "the chance that something will happen",
+    "everyday": "chance that something will happen",
+    "everydays": [
+      "chance",
+      "chance",
+      "chance"
+    ],
+    "trueMeaningPair": {
+      "correct": "There is a strong chance of rain.",
+      "flippedLogic": "There is a strong certainty of rain."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There is a strong chance of rain.",
+        "flippedLogic": "There is a strong certainty of rain."
+      },
+      {
+        "correct": "The chance of success is low.",
+        "flippedLogic": "The impossibility of success is low."
+      },
+      {
+        "correct": "The test shows the chance of error.",
+        "flippedLogic": "The test shows the certainty of error."
+      }
+    ],
+    "decoys": [
+      "certainty",
+      "impossibility"
+    ],
+    "hebrew": "סבירות"
   },
   {
     "word": "likewise",
@@ -503,17 +581,43 @@
     "l1Hebrew": "בלשני"
   },
   {
-    "lemma": "linguistics",
-    "level": 8,
-    "currentLevel": 8,
-    "chillSentence": "My sister studies modern linguistics at the local university campus.",
-    "sharpSentence": "Modern linguistics incorporates computational methods to analyze large corpora of spoken text.",
-    "l2Rephrase": "the scientific study of language",
-    "synonymDistractors": [
-      "foreign travel",
-      "speech therapy"
+    "word": "linguistics",
+    "difficulty": 8,
+    "sentences": [
+      "She teaches linguistics at university.",
+      "linguistics explains how languages change.",
+      "His degree is in linguistics."
     ],
-    "l1Hebrew": "בלשנות"
+    "plainMeaning": "the scientific study of language and its structure",
+    "everyday": "scientific study of language",
+    "everydays": [
+      "study of language",
+      "The study of language",
+      "study of language"
+    ],
+    "trueMeaningPair": {
+      "correct": "She teaches study of language at university.",
+      "flippedLogic": "She teaches geology at university."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She teaches study of language at university.",
+        "flippedLogic": "She teaches geology at university."
+      },
+      {
+        "correct": "The study of language explains how languages change.",
+        "flippedLogic": "Geology explains how languages change."
+      },
+      {
+        "correct": "His degree is in study of language.",
+        "flippedLogic": "His degree is in medicine."
+      }
+    ],
+    "decoys": [
+      "geology",
+      "medicine"
+    ],
+    "hebrew": "בלשנות"
   },
   {
     "lemma": "liter",
@@ -733,16 +837,43 @@
     "hebrew": "ריאה"
   },
   {
-    "lemma": "machinery",
-    "level": 8,
-    "chillSentence": "Heavy farm machinery rumbled across the valley during the harvest.",
-    "sharpSentence": "Cellular machinery translates messenger RNA into functional proteins essential for organism survival.",
-    "l2Rephrase": "Complex machines working together",
-    "synonymDistractors": [
-      "Simple tool",
-      "Handicraft item"
+    "word": "machinery",
+    "difficulty": 8,
+    "sentences": [
+      "The factory bought new machinery.",
+      "Heavy machinery blocked the road.",
+      "The machinery needs oil."
     ],
-    "l1Hebrew": "מכונות"
+    "plainMeaning": "machines or the moving parts of a machine",
+    "everyday": "machines as a group",
+    "everydays": [
+      "machines",
+      "machines",
+      "machines"
+    ],
+    "trueMeaningPair": {
+      "correct": "The factory bought new machines.",
+      "flippedLogic": "The factory bought new furniture."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The factory bought new machines.",
+        "flippedLogic": "The factory bought new furniture."
+      },
+      {
+        "correct": "Heavy machines blocked the road.",
+        "flippedLogic": "Heavy furniture blocked the road."
+      },
+      {
+        "correct": "The machines needs oil.",
+        "flippedLogic": "The clothing needs oil."
+      }
+    ],
+    "decoys": [
+      "furniture",
+      "clothing"
+    ],
+    "hebrew": "מכונות"
   },
   {
     "lemma": "magnetic",
@@ -757,17 +888,43 @@
     "l1Hebrew": "מגנטי"
   },
   {
-    "lemma": "magnitude",
-    "level": 8,
-    "current_level": 8,
-    "chillSentence": "The earthquake had a massive magnitude that shook the entire town.",
-    "sharpSentence": "Scientists measured the magnitude of the stellar explosion using advanced telescopes and sensors.",
-    "l2Rephrase": "great size or importance",
-    "synonymDistractors": [
-      "sudden movement",
-      "bright color"
+    "word": "magnitude",
+    "difficulty": 8,
+    "sentences": [
+      "The magnitude of the disaster shocked everyone.",
+      "The earthquake had a high magnitude.",
+      "They did not grasp the magnitude of the task."
     ],
-    "l1Hebrew": "גּוֹדֶל, חֲשִׁיבוּת"
+    "plainMeaning": "the great size or importance of something",
+    "everyday": "great size or importance",
+    "everydays": [
+      "great size",
+      "strength",
+      "great size"
+    ],
+    "trueMeaningPair": {
+      "correct": "The great size of the disaster shocked everyone.",
+      "flippedLogic": "The smallness of the disaster shocked everyone."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The great size of the disaster shocked everyone.",
+        "flippedLogic": "The smallness of the disaster shocked everyone."
+      },
+      {
+        "correct": "The earthquake had a high strength.",
+        "flippedLogic": "The earthquake had a high color."
+      },
+      {
+        "correct": "They did not grasp the great size of the task.",
+        "flippedLogic": "They did not grasp the smallness of the task."
+      }
+    ],
+    "decoys": [
+      "smallness",
+      "color"
+    ],
+    "hebrew": "עוצמה"
   },
   {
     "word": "mall",
@@ -843,17 +1000,43 @@
     "hebrew": "לתמרן / להשפיע בערמומיות"
   },
   {
-    "lemma": "manipulation",
-    "level": 8,
-    "current_level": 8,
-    "chillSentence": "Her subtle emotional manipulation made everyone feel sorry for her.",
-    "sharpSentence": "Gene manipulation allows researchers to study hereditary diseases with unprecedented precision.",
-    "l2Rephrase": "clever control or handling",
-    "synonymDistractors": [
-      "random accident",
-      "honest agreement"
+    "word": "manipulation",
+    "difficulty": 8,
+    "sentences": [
+      "The ad was a clear manipulation of the public.",
+      "She hated his emotional manipulation.",
+      "Data manipulation led to false results."
     ],
-    "l1Hebrew": "מְנִיפּוּלַצְיָה, תִּפְעוּל"
+    "plainMeaning": "the act of controlling someone or something in a clever, unfair way",
+    "everyday": "controlling someone or something cleverly",
+    "everydays": [
+      "unfair control",
+      "unfair control",
+      "unfair changing"
+    ],
+    "trueMeaningPair": {
+      "correct": "The ad was a clear unfair control of the public.",
+      "flippedLogic": "The ad was a clear honesty of the public."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The ad was a clear unfair control of the public.",
+        "flippedLogic": "The ad was a clear honesty of the public."
+      },
+      {
+        "correct": "She hated his emotional unfair control.",
+        "flippedLogic": "She hated his emotional respect."
+      },
+      {
+        "correct": "Data unfair changing led to false results.",
+        "flippedLogic": "Data honesty led to false results."
+      }
+    ],
+    "decoys": [
+      "honesty",
+      "respect"
+    ],
+    "hebrew": "מניפולציה"
   },
   {
     "lemma": "manual",
