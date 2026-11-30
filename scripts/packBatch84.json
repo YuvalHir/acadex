@@ -1,0 +1,410 @@
+[
+ {
+  "word": "proof",
+  "sentences": [
+   "The police found proof of his guilt.",
+   "She asked for proof that the claim was true.",
+   "The test gave proof that the drug works."
+  ],
+  "plainMeaning": "facts or evidence showing that something is true",
+  "everyday": "evidence that something is true",
+  "everydays": [
+   "evidence",
+   "evidence",
+   "clear evidence"
+  ],
+  "hebrew": "הוכחה",
+  "decoys": [
+   "rumor",
+   "guess"
+  ],
+  "pairs": [
+   [
+    "The police found evidence of his guilt.",
+    "The police found a rumor of his guilt."
+   ],
+   [
+    "She asked for evidence that the claim was true.",
+    "She asked for a guess that the claim was true."
+   ],
+   [
+    "The test gave clear evidence that the drug works.",
+    "The test gave a rumor that the drug works."
+   ]
+  ]
+ },
+ {
+  "word": "perception",
+  "sentences": [
+   "Our perception of risk changes with age.",
+   "Her perception of the problem was clear.",
+   "Advertising can change public perception."
+  ],
+  "plainMeaning": "the way you notice or understand something",
+  "everyday": "way of seeing or understanding",
+  "everydays": [
+   "view",
+   "understanding",
+   "understanding"
+  ],
+  "hebrew": "תפיסה",
+  "decoys": [
+   "memory",
+   "mistake"
+  ],
+  "pairs": [
+   [
+    "Our view of risk changes with age.",
+    "Our memory of risk changes with age."
+   ],
+   [
+    "Her understanding of the problem was clear.",
+    "Her mistake of the problem was clear."
+   ],
+   [
+    "Advertising can change public understanding.",
+    "Advertising can change public memory."
+   ]
+  ]
+ },
+ {
+  "word": "disorder",
+  "sentences": [
+   "He suffers from a serious disorder.",
+   "The disorder affects the nervous system.",
+   "Doctors treated the rare disorder."
+  ],
+  "plainMeaning": "an illness that stops part of the body or mind from working normally",
+  "everyday": "medical condition that disturbs normal function",
+  "everydays": [
+   "medical problem",
+   "medical condition",
+   "medical condition"
+  ],
+  "hebrew": "הפרעה",
+  "decoys": [
+   "cure",
+   "habit"
+  ],
+  "pairs": [
+   [
+    "He suffers from a serious medical problem.",
+    "He suffers from a serious habit."
+   ],
+   [
+    "The medical condition affects the nervous system.",
+    "The habit affects the nervous system."
+   ],
+   [
+    "Doctors treated the rare medical condition.",
+    "Doctors treated the rare habit."
+   ]
+  ]
+ },
+ {
+  "word": "demonstration",
+  "sentences": [
+   "The teacher gave a demonstration of the experiment.",
+   "We watched a demonstration of baking.",
+   "The demonstration made the idea easy to understand."
+  ],
+  "plainMeaning": "an act of showing clearly how something works or is done",
+  "everyday": "showing how something works",
+  "everydays": [
+   "clear showing",
+   "clear showing",
+   "clear showing"
+  ],
+  "hebrew": "הדגמה",
+  "decoys": [
+   "rumor",
+   "lecture"
+  ],
+  "pairs": [
+   [
+    "The teacher gave a clear showing of the experiment.",
+    "The teacher gave a rumor of the experiment."
+   ],
+   [
+    "We watched a clear showing of baking.",
+    "We watched a lecture on baking."
+   ],
+   [
+    "The clear showing made the idea easy to understand.",
+    "The lecture made the idea easy to understand."
+   ]
+  ]
+ },
+ {
+  "word": "substance",
+  "sentences": [
+   "The substance is poisonous.",
+   "Water is a common substance.",
+   "Scientists tested the unknown substance."
+  ],
+  "plainMeaning": "a particular type of matter with fixed qualities",
+  "everyday": "type of material",
+  "everydays": [
+   "material",
+   "type of material",
+   "material"
+  ],
+  "hebrew": "חומר",
+  "decoys": [
+   "shape",
+   "color"
+  ],
+  "pairs": [
+   [
+    "The material is poisonous.",
+    "The shape is poisonous."
+   ],
+   [
+    "Water is a common type of material.",
+    "Water is a common color."
+   ],
+   [
+    "Scientists tested the unknown material.",
+    "Scientists tested the unknown shape."
+   ]
+  ]
+ },
+ {
+  "word": "harm",
+  "sentences": [
+   "The chemicals can cause harm to fish.",
+   "He meant no harm.",
+   "Smoking does great harm to the lungs."
+  ],
+  "plainMeaning": "damage or injury caused to a person or thing",
+  "everyday": "damage or injury",
+  "everydays": [
+   "damage",
+   "damage",
+   "damage"
+  ],
+  "hebrew": "נזק",
+  "decoys": [
+   "benefit",
+   "help"
+  ],
+  "pairs": [
+   [
+    "The chemicals can cause damage to fish.",
+    "The chemicals can cause benefit to fish."
+   ],
+   [
+    "He meant no damage.",
+    "He meant no help."
+   ],
+   [
+    "Smoking does great damage to the lungs.",
+    "Smoking does great benefit to the lungs."
+   ]
+  ]
+ },
+ {
+  "word": "exposure",
+  "sentences": [
+   "Long exposure to the sun is dangerous.",
+   "Early exposure helps children learn.",
+   "Constant exposure damages hearing."
+  ],
+  "plainMeaning": "the state of being in contact with something, often something harmful",
+  "everyday": "being in contact with something harmful or new",
+  "everydays": [
+   "contact",
+   "contact with languages",
+   "contact with loud noise"
+  ],
+  "hebrew": "חשיפה",
+  "decoys": [
+   "protection",
+   "absence"
+  ],
+  "pairs": [
+   [
+    "Long contact to the sun is dangerous.",
+    "Long protection to the sun is dangerous."
+   ],
+   [
+    "Early contact with languages helps children learn.",
+    "Early absence helps children learn."
+   ],
+   [
+    "Constant contact with loud noise damages hearing.",
+    "Constant protection damages hearing."
+   ]
+  ]
+ },
+ {
+  "word": "formation",
+  "sentences": [
+   "The formation of the canyon took millions of years.",
+   "Scientists study the formation of stars.",
+   "The formation of habits takes time."
+  ],
+  "plainMeaning": "the process by which something takes shape",
+  "everyday": "process of coming into being",
+  "everydays": [
+   "process of taking shape",
+   "process of taking shape",
+   "forming"
+  ],
+  "hebrew": "היווצרות",
+  "decoys": [
+   "collapse",
+   "removal"
+  ],
+  "pairs": [
+   [
+    "The process of taking shape of the canyon took millions of years.",
+    "The collapse of the canyon took millions of years."
+   ],
+   [
+    "Scientists study the process of taking shape of stars.",
+    "Scientists study the removal of stars."
+   ],
+   [
+    "The forming of habits takes time.",
+    "The collapse of habits takes time."
+   ]
+  ]
+ },
+ {
+  "word": "establishment",
+  "sentences": [
+   "The establishment of the school was in 1950.",
+   "The establishment of the company took two years.",
+   "They celebrated the establishment of the town."
+  ],
+  "plainMeaning": "the act of starting or creating something that will last",
+  "everyday": "act of setting up",
+  "everydays": [
+   "setting up",
+   "starting",
+   "founding"
+  ],
+  "hebrew": "הקמה",
+  "decoys": [
+   "closure",
+   "delay"
+  ],
+  "pairs": [
+   [
+    "The setting up of the school was in 1950.",
+    "The closure of the school was in 1950."
+   ],
+   [
+    "The starting of the company took two years.",
+    "The delay of the company took two years."
+   ],
+   [
+    "They celebrated the founding of the town.",
+    "They celebrated the closure of the town."
+   ]
+  ]
+ },
+ {
+  "word": "tendency",
+  "sentences": [
+   "His tendency is to arrive late.",
+   "The tendency is to forget names.",
+   "Her tendency is to worry too much."
+  ],
+  "plainMeaning": "a likely behavior or direction that happens often",
+  "everyday": "habit of tending to do something",
+  "everydays": [
+   "usual habit",
+   "usual habit",
+   "usual habit"
+  ],
+  "hebrew": "נטייה",
+  "decoys": [
+   "exception",
+   "decision"
+  ],
+  "pairs": [
+   [
+    "His usual habit is to arrive late.",
+    "His decision is to arrive late."
+   ],
+   [
+    "The usual habit is to forget names.",
+    "The exception is to forget names."
+   ],
+   [
+    "Her usual habit is to worry too much.",
+    "Her decision is to worry too much."
+   ]
+  ]
+ },
+ {
+  "word": "penalty",
+  "sentences": [
+   "The penalty for speeding is a fine.",
+   "The team received a heavy penalty.",
+   "Late payment carries a penalty."
+  ],
+  "plainMeaning": "a punishment given for breaking a law or rule",
+  "everyday": "punishment for breaking a rule",
+  "everydays": [
+   "punishment",
+   "punishment",
+   "punishment"
+  ],
+  "hebrew": "עונש",
+  "decoys": [
+   "reward",
+   "warning"
+  ],
+  "pairs": [
+   [
+    "The punishment for speeding is a fine.",
+    "The reward for speeding is a fine."
+   ],
+   [
+    "The team received a heavy punishment.",
+    "The team received a heavy reward."
+   ],
+   [
+    "Late payment carries a punishment.",
+    "Late payment carries a warning."
+   ]
+  ]
+ },
+ {
+  "word": "counsel",
+  "sentences": [
+   "She sought counsel from a friend.",
+   "He gave wise counsel to the young.",
+   "The leader asked for counsel before deciding."
+  ],
+  "plainMeaning": "advice or guidance given to someone",
+  "everyday": "advice",
+  "everydays": [
+   "advice",
+   "advice",
+   "advice"
+  ],
+  "hebrew": "ייעוץ",
+  "decoys": [
+   "order",
+   "silence"
+  ],
+  "pairs": [
+   [
+    "She sought advice from a friend.",
+    "She sought silence from a friend."
+   ],
+   [
+    "He gave wise advice to the young.",
+    "He gave wise order to the young."
+   ],
+   [
+    "The leader asked for advice before deciding.",
+    "The leader asked for silence before deciding."
+   ]
+  ]
+ }
+]

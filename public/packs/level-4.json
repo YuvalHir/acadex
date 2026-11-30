@@ -1022,16 +1022,43 @@
     "hebrew": "בסופו של דבר"
   },
   {
-    "lemma": "proof",
-    "level": 4,
-    "chillSentence": "She needed proof of purchase to return the damaged sweater.",
-    "sharpSentence": "The research team published empirical proof supporting the quantum entanglement hypothesis.",
-    "l2Rephrase": "evidence showing something is true",
-    "synonymDistractors": [
-      "wild guess",
-      "false rumor"
+    "word": "proof",
+    "difficulty": 4,
+    "sentences": [
+      "The police found proof of his guilt.",
+      "She asked for proof that the claim was true.",
+      "The test gave proof that the drug works."
     ],
-    "l1Hebrew": "הוכחה"
+    "plainMeaning": "facts or evidence showing that something is true",
+    "everyday": "evidence that something is true",
+    "everydays": [
+      "evidence",
+      "evidence",
+      "clear evidence"
+    ],
+    "trueMeaningPair": {
+      "correct": "The police found evidence of his guilt.",
+      "flippedLogic": "The police found a rumor of his guilt."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The police found evidence of his guilt.",
+        "flippedLogic": "The police found a rumor of his guilt."
+      },
+      {
+        "correct": "She asked for evidence that the claim was true.",
+        "flippedLogic": "She asked for a guess that the claim was true."
+      },
+      {
+        "correct": "The test gave clear evidence that the drug works.",
+        "flippedLogic": "The test gave a rumor that the drug works."
+      }
+    ],
+    "decoys": [
+      "rumor",
+      "guess"
+    ],
+    "hebrew": "הוכחה"
   },
   {
     "word": "soil",
@@ -5113,16 +5140,43 @@
     "hebrew": "פאב"
   },
   {
-    "lemma": "perception",
-    "level": 4,
-    "chillSentence": "My perception of the city changed after living there for years.",
-    "sharpSentence": "Visual perception relies on complex neural processing within the occipital lobe of the brain.",
-    "l2Rephrase": "how you understand or notice things",
-    "synonymDistractors": [
-      "physical blindness",
-      "silent movement"
+    "word": "perception",
+    "difficulty": 4,
+    "sentences": [
+      "Our perception of risk changes with age.",
+      "Her perception of the problem was clear.",
+      "Advertising can change public perception."
     ],
-    "l1Hebrew": "תפיسה"
+    "plainMeaning": "the way you notice or understand something",
+    "everyday": "way of seeing or understanding",
+    "everydays": [
+      "view",
+      "understanding",
+      "understanding"
+    ],
+    "trueMeaningPair": {
+      "correct": "Our view of risk changes with age.",
+      "flippedLogic": "Our memory of risk changes with age."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Our view of risk changes with age.",
+        "flippedLogic": "Our memory of risk changes with age."
+      },
+      {
+        "correct": "Her understanding of the problem was clear.",
+        "flippedLogic": "Her mistake of the problem was clear."
+      },
+      {
+        "correct": "Advertising can change public understanding.",
+        "flippedLogic": "Advertising can change public memory."
+      }
+    ],
+    "decoys": [
+      "memory",
+      "mistake"
+    ],
+    "hebrew": "תפיסה"
   },
   {
     "word": "naturally",
@@ -5914,16 +5968,43 @@
     "hebrew": "זיהום"
   },
   {
-    "lemma": "disorder",
-    "level": 4,
-    "chillSentence": "His messy bedroom was in complete disorder all week long.",
-    "sharpSentence": "Genetic testing helps researchers diagnose this rare neurological disorder at an early stage.",
-    "l2Rephrase": "lack of order or health",
-    "synonymDistractors": [
-      "distant border",
-      "formal structure"
+    "word": "disorder",
+    "difficulty": 4,
+    "sentences": [
+      "He suffers from a serious disorder.",
+      "The disorder affects the nervous system.",
+      "Doctors treated the rare disorder."
     ],
-    "l1Hebrew": "הפרעה / אי-סדר"
+    "plainMeaning": "an illness that stops part of the body or mind from working normally",
+    "everyday": "medical condition that disturbs normal function",
+    "everydays": [
+      "medical problem",
+      "medical condition",
+      "medical condition"
+    ],
+    "trueMeaningPair": {
+      "correct": "He suffers from a serious medical problem.",
+      "flippedLogic": "He suffers from a serious habit."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He suffers from a serious medical problem.",
+        "flippedLogic": "He suffers from a serious habit."
+      },
+      {
+        "correct": "The medical condition affects the nervous system.",
+        "flippedLogic": "The habit affects the nervous system."
+      },
+      {
+        "correct": "Doctors treated the rare medical condition.",
+        "flippedLogic": "Doctors treated the rare habit."
+      }
+    ],
+    "decoys": [
+      "cure",
+      "habit"
+    ],
+    "hebrew": "הפרעה"
   },
   {
     "word": "furniture",
@@ -6043,16 +6124,43 @@
     "hebrew": "דירה"
   },
   {
-    "lemma": "demonstration",
-    "level": 4,
-    "chillSentence": "The chef gave a live demonstration of making fresh pasta.",
-    "sharpSentence": "The empirical demonstration of this hypothesis required extensive laboratory experimentation and data analysis.",
-    "l2Rephrase": "showing how something works",
-    "synonymDistractors": [
-      "angry protest",
-      "written document"
+    "word": "demonstration",
+    "difficulty": 4,
+    "sentences": [
+      "The teacher gave a demonstration of the experiment.",
+      "We watched a demonstration of baking.",
+      "The demonstration made the idea easy to understand."
     ],
-    "l1Hebrew": "הדגמה / הפגנה"
+    "plainMeaning": "an act of showing clearly how something works or is done",
+    "everyday": "showing how something works",
+    "everydays": [
+      "clear showing",
+      "clear showing",
+      "clear showing"
+    ],
+    "trueMeaningPair": {
+      "correct": "The teacher gave a clear showing of the experiment.",
+      "flippedLogic": "The teacher gave a rumor of the experiment."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The teacher gave a clear showing of the experiment.",
+        "flippedLogic": "The teacher gave a rumor of the experiment."
+      },
+      {
+        "correct": "We watched a clear showing of baking.",
+        "flippedLogic": "We watched a lecture on baking."
+      },
+      {
+        "correct": "The clear showing made the idea easy to understand.",
+        "flippedLogic": "The lecture made the idea easy to understand."
+      }
+    ],
+    "decoys": [
+      "rumor",
+      "lecture"
+    ],
+    "hebrew": "הדגמה"
   },
   {
     "word": "analyst",
@@ -8203,16 +8311,43 @@
     "hebrew": "מנה"
   },
   {
-    "lemma": "substance",
-    "level": 4,
-    "chillSentence": "Water is a clear substance that all living creatures need.",
-    "sharpSentence": "The chemical substance reacted violently when exposed to extreme heat.",
-    "l2Rephrase": "Particular kind of matter.",
-    "synonymDistractors": [
-      "empty air",
-      "pure energy"
+    "word": "substance",
+    "difficulty": 4,
+    "sentences": [
+      "The substance is poisonous.",
+      "Water is a common substance.",
+      "Scientists tested the unknown substance."
     ],
-    "l1Hebrew": "חומר"
+    "plainMeaning": "a particular type of matter with fixed qualities",
+    "everyday": "type of material",
+    "everydays": [
+      "material",
+      "type of material",
+      "material"
+    ],
+    "trueMeaningPair": {
+      "correct": "The material is poisonous.",
+      "flippedLogic": "The shape is poisonous."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The material is poisonous.",
+        "flippedLogic": "The shape is poisonous."
+      },
+      {
+        "correct": "Water is a common type of material.",
+        "flippedLogic": "Water is a common color."
+      },
+      {
+        "correct": "Scientists tested the unknown material.",
+        "flippedLogic": "Scientists tested the unknown shape."
+      }
+    ],
+    "decoys": [
+      "shape",
+      "color"
+    ],
+    "hebrew": "חומר"
   },
   {
     "word": "extensive",
@@ -8400,17 +8535,43 @@
     "hebrew": "פנימי"
   },
   {
-    "lemma": "harm",
-    "level": 4,
-    "levelInteger": 4,
-    "chillSentence": "Be careful with that knife so you do not harm yourself.",
-    "sharpSentence": "Pollution can cause irreversible harm to delicate marine ecosystems over time.",
-    "l2Rephrase": "physical or mental damage",
-    "synonymDistractors": [
-      "helpful aid",
-      "gentle touch"
+    "word": "harm",
+    "difficulty": 4,
+    "sentences": [
+      "The chemicals can cause harm to fish.",
+      "He meant no harm.",
+      "Smoking does great harm to the lungs."
     ],
-    "l1Hebrew": "פגיעה"
+    "plainMeaning": "damage or injury caused to a person or thing",
+    "everyday": "damage or injury",
+    "everydays": [
+      "damage",
+      "damage",
+      "damage"
+    ],
+    "trueMeaningPair": {
+      "correct": "The chemicals can cause damage to fish.",
+      "flippedLogic": "The chemicals can cause benefit to fish."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The chemicals can cause damage to fish.",
+        "flippedLogic": "The chemicals can cause benefit to fish."
+      },
+      {
+        "correct": "He meant no damage.",
+        "flippedLogic": "He meant no help."
+      },
+      {
+        "correct": "Smoking does great damage to the lungs.",
+        "flippedLogic": "Smoking does great benefit to the lungs."
+      }
+    ],
+    "decoys": [
+      "benefit",
+      "help"
+    ],
+    "hebrew": "נזק"
   },
   {
     "word": "consult",
@@ -10861,16 +11022,43 @@
     "hebrew": "מעורבות"
   },
   {
-    "lemma": "exposure",
-    "level": 4,
-    "chillSentence": "Too much exposure to the hot sun can cause sunburn.",
-    "sharpSentence": "Prolonged exposure to ultraviolet radiation significantly increases the risk of cellular skin damage.",
-    "l2Rephrase": "being in contact with something",
-    "synonymDistractors": [
-      "complete protection",
-      "hidden status"
+    "word": "exposure",
+    "difficulty": 4,
+    "sentences": [
+      "Long exposure to the sun is dangerous.",
+      "Early exposure helps children learn.",
+      "Constant exposure damages hearing."
     ],
-    "l1Hebrew": "חשיפה"
+    "plainMeaning": "the state of being in contact with something, often something harmful",
+    "everyday": "being in contact with something harmful or new",
+    "everydays": [
+      "contact",
+      "contact with languages",
+      "contact with loud noise"
+    ],
+    "trueMeaningPair": {
+      "correct": "Long contact to the sun is dangerous.",
+      "flippedLogic": "Long protection to the sun is dangerous."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Long contact to the sun is dangerous.",
+        "flippedLogic": "Long protection to the sun is dangerous."
+      },
+      {
+        "correct": "Early contact with languages helps children learn.",
+        "flippedLogic": "Early absence helps children learn."
+      },
+      {
+        "correct": "Constant contact with loud noise damages hearing.",
+        "flippedLogic": "Constant protection damages hearing."
+      }
+    ],
+    "decoys": [
+      "protection",
+      "absence"
+    ],
+    "hebrew": "חשיפה"
   },
   {
     "lemma": "conventional",
@@ -11002,16 +11190,43 @@
     "hebrew": "לערוך"
   },
   {
-    "lemma": "formation",
-    "level": 4,
-    "chillSentence": "The formation of ice on the lake takes all night.",
-    "sharpSentence": "The formation of sedimentary rock layers occurs over millions of years through intense pressure.",
-    "l2Rephrase": "the creation of something",
-    "synonymDistractors": [
-      "total destruction",
-      "sudden movement"
+    "word": "formation",
+    "difficulty": 4,
+    "sentences": [
+      "The formation of the canyon took millions of years.",
+      "Scientists study the formation of stars.",
+      "The formation of habits takes time."
     ],
-    "l1Hebrew": "היווצרות"
+    "plainMeaning": "the process by which something takes shape",
+    "everyday": "process of coming into being",
+    "everydays": [
+      "process of taking shape",
+      "process of taking shape",
+      "forming"
+    ],
+    "trueMeaningPair": {
+      "correct": "The process of taking shape of the canyon took millions of years.",
+      "flippedLogic": "The collapse of the canyon took millions of years."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The process of taking shape of the canyon took millions of years.",
+        "flippedLogic": "The collapse of the canyon took millions of years."
+      },
+      {
+        "correct": "Scientists study the process of taking shape of stars.",
+        "flippedLogic": "Scientists study the removal of stars."
+      },
+      {
+        "correct": "The forming of habits takes time.",
+        "flippedLogic": "The collapse of habits takes time."
+      }
+    ],
+    "decoys": [
+      "collapse",
+      "removal"
+    ],
+    "hebrew": "היווצרות"
   },
   {
     "word": "deposit",
@@ -11099,16 +11314,43 @@
     "l1Hebrew": "מעבר לים"
   },
   {
-    "lemma": "establishment",
-    "level": 4,
-    "chillSentence": "That small local bakery is my favorite food establishment in town.",
-    "sharpSentence": "The establishment of rigorous experimental controls ensures the reproducibility of the scientific data.",
-    "l2Rephrase": "The founding of an organization or place.",
-    "synonymDistractors": [
-      "Quick demolition",
-      "Random movement"
+    "word": "establishment",
+    "difficulty": 4,
+    "sentences": [
+      "The establishment of the school was in 1950.",
+      "The establishment of the company took two years.",
+      "They celebrated the establishment of the town."
     ],
-    "l1Hebrew": "הקמה / מוסד"
+    "plainMeaning": "the act of starting or creating something that will last",
+    "everyday": "act of setting up",
+    "everydays": [
+      "setting up",
+      "starting",
+      "founding"
+    ],
+    "trueMeaningPair": {
+      "correct": "The setting up of the school was in 1950.",
+      "flippedLogic": "The closure of the school was in 1950."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The setting up of the school was in 1950.",
+        "flippedLogic": "The closure of the school was in 1950."
+      },
+      {
+        "correct": "The starting of the company took two years.",
+        "flippedLogic": "The delay of the company took two years."
+      },
+      {
+        "correct": "They celebrated the founding of the town.",
+        "flippedLogic": "They celebrated the closure of the town."
+      }
+    ],
+    "decoys": [
+      "closure",
+      "delay"
+    ],
+    "hebrew": "הקמה"
   },
   {
     "word": "summary",
@@ -14170,28 +14412,82 @@
     "hebrew": "לקבור"
   },
   {
-    "lemma": "counsel",
-    "level": 4,
-    "chillSentence": "She went to her teacher to get some helpful counsel.",
-    "sharpSentence": "The legal counsel advised the research team regarding intellectual property rights and patent filings.",
-    "l2Rephrase": "professional advice or guidance",
-    "synonymDistractors": [
-      "a loud argument",
-      "a school classroom"
+    "word": "counsel",
+    "difficulty": 4,
+    "sentences": [
+      "She sought counsel from a friend.",
+      "He gave wise counsel to the young.",
+      "The leader asked for counsel before deciding."
     ],
-    "l1Hebrew": "ייעוץ"
+    "plainMeaning": "advice or guidance given to someone",
+    "everyday": "advice",
+    "everydays": [
+      "advice",
+      "advice",
+      "advice"
+    ],
+    "trueMeaningPair": {
+      "correct": "She sought advice from a friend.",
+      "flippedLogic": "She sought silence from a friend."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She sought advice from a friend.",
+        "flippedLogic": "She sought silence from a friend."
+      },
+      {
+        "correct": "He gave wise advice to the young.",
+        "flippedLogic": "He gave wise order to the young."
+      },
+      {
+        "correct": "The leader asked for advice before deciding.",
+        "flippedLogic": "The leader asked for silence before deciding."
+      }
+    ],
+    "decoys": [
+      "order",
+      "silence"
+    ],
+    "hebrew": "ייעוץ"
   },
   {
-    "lemma": "tendency",
-    "level": 4,
-    "chillSentence": "He has a tendency to sleep late on weekends.",
-    "sharpSentence": "Data analysis reveals a strong tendency for temperatures to fluctuate during seasonal transitions.",
-    "l2Rephrase": "a natural inclination to behave in a certain way",
-    "synonymDistractors": [
-      "a sudden accident",
-      "a fixed schedule"
+    "word": "tendency",
+    "difficulty": 4,
+    "sentences": [
+      "His tendency is to arrive late.",
+      "The tendency is to forget names.",
+      "Her tendency is to worry too much."
     ],
-    "l1Hebrew": "נטייה"
+    "plainMeaning": "a likely behavior or direction that happens often",
+    "everyday": "habit of tending to do something",
+    "everydays": [
+      "usual habit",
+      "usual habit",
+      "usual habit"
+    ],
+    "trueMeaningPair": {
+      "correct": "His usual habit is to arrive late.",
+      "flippedLogic": "His decision is to arrive late."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "His usual habit is to arrive late.",
+        "flippedLogic": "His decision is to arrive late."
+      },
+      {
+        "correct": "The usual habit is to forget names.",
+        "flippedLogic": "The exception is to forget names."
+      },
+      {
+        "correct": "Her usual habit is to worry too much.",
+        "flippedLogic": "Her decision is to worry too much."
+      }
+    ],
+    "decoys": [
+      "exception",
+      "decision"
+    ],
+    "hebrew": "נטייה"
   },
   {
     "word": "frequent",
@@ -17726,16 +18022,43 @@
     "l1Hebrew": "סְעִיף"
   },
   {
-    "lemma": "penalty",
-    "level": 4,
-    "chillSentence": "The soccer player received a severe penalty for a bad tackle.",
-    "sharpSentence": "Violating network security protocols incurs a heavy financial penalty under current regulations.",
-    "l2Rephrase": "A punishment imposed for breaking a rule.",
-    "synonymDistractors": [
-      "random bonus",
-      "formal award"
+    "word": "penalty",
+    "difficulty": 4,
+    "sentences": [
+      "The penalty for speeding is a fine.",
+      "The team received a heavy penalty.",
+      "Late payment carries a penalty."
     ],
-    "l1Hebrew": "עוֹנֶשׁ"
+    "plainMeaning": "a punishment given for breaking a law or rule",
+    "everyday": "punishment for breaking a rule",
+    "everydays": [
+      "punishment",
+      "punishment",
+      "punishment"
+    ],
+    "trueMeaningPair": {
+      "correct": "The punishment for speeding is a fine.",
+      "flippedLogic": "The reward for speeding is a fine."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The punishment for speeding is a fine.",
+        "flippedLogic": "The reward for speeding is a fine."
+      },
+      {
+        "correct": "The team received a heavy punishment.",
+        "flippedLogic": "The team received a heavy reward."
+      },
+      {
+        "correct": "Late payment carries a punishment.",
+        "flippedLogic": "Late payment carries a warning."
+      }
+    ],
+    "decoys": [
+      "reward",
+      "warning"
+    ],
+    "hebrew": "עונש"
   },
   {
     "word": "chamber",
