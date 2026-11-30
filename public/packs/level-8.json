@@ -2532,17 +2532,43 @@
     "hebrew": "להתרבות"
   },
   {
-    "lemma": "mutation",
-    "level": 8,
-    "qecStatus": "ready",
-    "chillSentence": "A sudden genetic mutation caused the plant to grow unusual purple leaves.",
-    "sharpSentence": "Viral mutation rates complicate the rapid development of effective annual vaccines.",
-    "l2Rephrase": "A change in genetic structure",
-    "synonymDistractors": [
-      "Cell division",
-      "Stable structure"
+    "word": "mutation",
+    "difficulty": 8,
+    "sentences": [
+      "The virus developed a new mutation.",
+      "This mutation makes the plant resist insects.",
+      "Scientists found a rare mutation."
     ],
-    "l1Hebrew": "מוטציה"
+    "plainMeaning": "a change in the genes of a living thing",
+    "everyday": "change in genes",
+    "everydays": [
+      "change in its genes",
+      "change in genes",
+      "change in genes"
+    ],
+    "trueMeaningPair": {
+      "correct": "The virus developed a new change in its genes.",
+      "flippedLogic": "The virus developed a new copy."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The virus developed a new change in its genes.",
+        "flippedLogic": "The virus developed a new copy."
+      },
+      {
+        "correct": "This change in genes makes the plant resist insects.",
+        "flippedLogic": "This disease makes the plant resist insects."
+      },
+      {
+        "correct": "Scientists found a rare change in genes.",
+        "flippedLogic": "Scientists found a rare copy."
+      }
+    ],
+    "decoys": [
+      "copy",
+      "disease"
+    ],
+    "hebrew": "מוטציה"
   },
   {
     "word": "myth",
@@ -2701,16 +2727,43 @@
     "hebrew": "מגעיל"
   },
   {
-    "lemma": "nationalism",
-    "level": 8,
-    "chillSentence": "Rising nationalism often changes political alliances across the continent.",
-    "sharpSentence": "Extreme nationalism can destabilize regional diplomacy and hinder international economic cooperation.",
-    "l2Rephrase": "Strong pride in one's country.",
-    "synonymDistractors": [
-      "globalism",
-      "patronage"
+    "word": "nationalism",
+    "difficulty": 8,
+    "sentences": [
+      "Strong nationalism grew after the war.",
+      "Rising nationalism worried neighbors.",
+      "The speech was full of nationalism."
     ],
-    "l1Hebrew": "לאומנות"
+    "plainMeaning": "strong loyalty to one's own country",
+    "everyday": "strong pride in one's nation",
+    "everydays": [
+      "pride in the nation",
+      "pride in the nation",
+      "pride in the nation"
+    ],
+    "trueMeaningPair": {
+      "correct": "Strong pride in the nation grew after the war.",
+      "flippedLogic": "Strong trade grew after the war."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Strong pride in the nation grew after the war.",
+        "flippedLogic": "Strong trade grew after the war."
+      },
+      {
+        "correct": "Rising pride in the nation worried neighbors.",
+        "flippedLogic": "Rising trade worried neighbors."
+      },
+      {
+        "correct": "The speech was full of pride in the nation.",
+        "flippedLogic": "The speech was full of tolerance."
+      }
+    ],
+    "decoys": [
+      "tolerance",
+      "trade"
+    ],
+    "hebrew": "לאומיות"
   },
   {
     "word": "neat",
@@ -2752,16 +2805,43 @@
     "hebrew": "מסודר"
   },
   {
-    "lemma": "necessity",
-    "level": 8,
-    "chillSentence": "Warm clothing is an absolute necessity during the winter months.",
-    "sharpSentence": "Water is a biological necessity for all known forms of cellular life.",
-    "l2Rephrase": "Something that is required.",
-    "synonymDistractors": [
-      "luxury",
-      "option"
+    "word": "necessity",
+    "difficulty": 8,
+    "sentences": [
+      "Water is a basic necessity.",
+      "A car is a necessity in the countryside.",
+      "She bought food out of necessity."
     ],
-    "l1Hebrew": "הכרх"
+    "plainMeaning": "something that is needed and cannot be avoided",
+    "everyday": "something you must have",
+    "everydays": [
+      "must-have",
+      "must-have",
+      "need"
+    ],
+    "trueMeaningPair": {
+      "correct": "Water is a basic must-have.",
+      "flippedLogic": "Water is a basic luxury."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Water is a basic must-have.",
+        "flippedLogic": "Water is a basic luxury."
+      },
+      {
+        "correct": "A car is a must-have in the countryside.",
+        "flippedLogic": "A car is a luxury in the countryside."
+      },
+      {
+        "correct": "She bought food out of need.",
+        "flippedLogic": "She bought food out of luxury."
+      }
+    ],
+    "decoys": [
+      "luxury",
+      "choice"
+    ],
+    "hebrew": "הכרח"
   },
   {
     "lemma": "neo",
@@ -2939,16 +3019,43 @@
     "hebrew": "יפה"
   },
   {
-    "lemma": "niche",
-    "level": 8,
-    "chillSentence": "She finally found a cozy niche for her antique books.",
-    "sharpSentence": "Each organism occupies a specific ecological niche within its local habitat structure.",
-    "l2Rephrase": "A specialized segment or comfortable position.",
-    "synonymDistractors": [
-      "wide open space",
-      "crowded market"
+    "word": "niche",
+    "difficulty": 8,
+    "sentences": [
+      "The company found a profitable niche.",
+      "She works in a niche market.",
+      "The animal fills a unique niche."
     ],
-    "l1Hebrew": "נישה"
+    "plainMeaning": "a small, special area of the market or of life",
+    "everyday": "small specialized area",
+    "everydays": [
+      "small special area",
+      "small special",
+      "special role"
+    ],
+    "trueMeaningPair": {
+      "correct": "The company found a profitable small special area.",
+      "flippedLogic": "The company found a profitable crowd."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The company found a profitable small special area.",
+        "flippedLogic": "The company found a profitable crowd."
+      },
+      {
+        "correct": "She works in a small special market.",
+        "flippedLogic": "She works in a crowd market."
+      },
+      {
+        "correct": "The animal fills a unique special role.",
+        "flippedLogic": "The animal fills a unique center."
+      }
+    ],
+    "decoys": [
+      "crowd",
+      "center"
+    ],
+    "hebrew": "נישה"
   },
   {
     "word": "nitrogen",
@@ -3182,16 +3289,43 @@
     "l1Hebrew": "לא לינארי"
   },
   {
-    "lemma": "norm",
-    "level": 8,
-    "chillSentence": "Working from home has become the new norm for office employees.",
-    "sharpSentence": "Researchers compare individual survey responses against the established cultural norm.",
-    "l2Rephrase": "A standard pattern or expected behavior.",
-    "synonymDistractors": [
-      "rare anomaly",
-      "radical departure"
+    "word": "norm",
+    "difficulty": 8,
+    "sentences": [
+      "Long hours are the norm here.",
+      "Social norm shapes how we behave.",
+      "Remote work has become the norm."
     ],
-    "l1Hebrew": "נורמה"
+    "plainMeaning": "a standard that is usual or expected",
+    "everyday": "usual standard",
+    "everydays": [
+      "usual standard",
+      "usual standard",
+      "usual standard"
+    ],
+    "trueMeaningPair": {
+      "correct": "Long hours are the usual standard here.",
+      "flippedLogic": "Long hours are the exception here."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Long hours are the usual standard here.",
+        "flippedLogic": "Long hours are the exception here."
+      },
+      {
+        "correct": "Social usual standard shapes how we behave.",
+        "flippedLogic": "Social rarity shapes how we behave."
+      },
+      {
+        "correct": "Remote work has become the usual standard.",
+        "flippedLogic": "Remote work has become the rarity."
+      }
+    ],
+    "decoys": [
+      "exception",
+      "rarity"
+    ],
+    "hebrew": "נורמה"
   },
   {
     "lemma": "notation",
@@ -3350,17 +3484,43 @@
     "hebrew": "חומר מזין"
   },
   {
-    "lemma": "objection",
-    "level": 8,
-    "levelInt": 8,
-    "chillSentence": "He raised no objection when we suggested ordering extra pizza.",
-    "sharpSentence": "The defense attorney immediately raised an objection regarding the admissibility of the evidence.",
-    "l2Rephrase": "An expression or feeling of disapproval.",
-    "synonymDistractors": [
-      "A warm agreement",
-      "A quiet confession"
+    "word": "objection",
+    "difficulty": 8,
+    "sentences": [
+      "She raised one strong objection.",
+      "The judge accepted the objection.",
+      "His main objection was the cost."
     ],
-    "l1Hebrew": "התנגדות"
+    "plainMeaning": "a statement that you disagree with or dislike something",
+    "everyday": "reason for disagreeing",
+    "everydays": [
+      "statement of disagreement",
+      "statement of disagreement",
+      "reason for disagreeing"
+    ],
+    "trueMeaningPair": {
+      "correct": "She raised one strong statement of disagreement.",
+      "flippedLogic": "She raised one strong approval."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She raised one strong statement of disagreement.",
+        "flippedLogic": "She raised one strong approval."
+      },
+      {
+        "correct": "The judge accepted the statement of disagreement.",
+        "flippedLogic": "The judge accepted the approval."
+      },
+      {
+        "correct": "His main reason for disagreeing was the cost.",
+        "flippedLogic": "His main praise was the cost."
+      }
+    ],
+    "decoys": [
+      "approval",
+      "praise"
+    ],
+    "hebrew": "התנגדות"
   },
   {
     "word": "obscure",
@@ -3397,17 +3557,43 @@
     "hebrew": "סתום / לא ידוע"
   },
   {
-    "lemma": "observer",
-    "level": 8,
-    "levelInt": 8,
-    "chillSentence": "A casual observer would never notice the tiny scratch there.",
-    "sharpSentence": "The impartial observer monitored the election process to ensure complete democratic fairness.",
-    "l2Rephrase": "Someone who watches or notices something.",
-    "synonymDistractors": [
-      "An active participant",
-      "A loud critic"
+    "word": "observer",
+    "difficulty": 8,
+    "sentences": [
+      "The observer took notes on the meeting.",
+      "A neutral observer joined the talks.",
+      "The careful observer noticed small changes."
     ],
-    "l1Hebrew": "צופה / משקיף"
+    "plainMeaning": "a person who watches or notices what happens",
+    "everyday": "person who watches",
+    "everydays": [
+      "watcher",
+      "watcher",
+      "watcher"
+    ],
+    "trueMeaningPair": {
+      "correct": "The watcher took notes on the meeting.",
+      "flippedLogic": "The participant took notes on the meeting."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The watcher took notes on the meeting.",
+        "flippedLogic": "The participant took notes on the meeting."
+      },
+      {
+        "correct": "A neutral watcher joined the talks.",
+        "flippedLogic": "A neutral actor joined the talks."
+      },
+      {
+        "correct": "The careful watcher noticed small changes.",
+        "flippedLogic": "The careful actor noticed small changes."
+      }
+    ],
+    "decoys": [
+      "participant",
+      "actor"
+    ],
+    "hebrew": "צופה"
   },
   {
     "word": "obtain",
@@ -3444,30 +3630,82 @@
     "hebrew": "להשיג"
   },
   {
-    "lemma": "occupation",
-    "level": 8,
-    "lemmaLanguage": "en",
-    "chillSentence": "My favorite occupation on weekends is painting landscapes in the park.",
-    "sharpSentence": "Choosing a satisfying career occupation requires careful self-reflection and professional guidance.",
-    "l2Rephrase": "A person's job or profession.",
-    "synonymDistractors": [
-      "free time hobby",
-      "temporary living space"
+    "word": "occupation",
+    "difficulty": 8,
+    "sentences": [
+      "Please write your occupation on the form.",
+      "Teaching is a respected occupation.",
+      "His occupation requires long travel."
     ],
-    "l1Hebrew": "מִקְצוֹעַ"
+    "plainMeaning": "the work that a person does to earn money",
+    "everyday": "job",
+    "everydays": [
+      "job",
+      "job",
+      "job"
+    ],
+    "trueMeaningPair": {
+      "correct": "Please write your job on the form.",
+      "flippedLogic": "Please write your hobby on the form."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Please write your job on the form.",
+        "flippedLogic": "Please write your hobby on the form."
+      },
+      {
+        "correct": "Teaching is a respected job.",
+        "flippedLogic": "Teaching is a respected hobby."
+      },
+      {
+        "correct": "His job requires long travel.",
+        "flippedLogic": "His hobby requires long travel."
+      }
+    ],
+    "decoys": [
+      "hobby",
+      "holiday"
+    ],
+    "hebrew": "משלח יד"
   },
   {
-    "lemma": "occurrence",
-    "level": 8,
-    "lemmaLanguage": "en",
-    "chillSentence": "Rainstorms in this dry desert valley are a rare occurrence.",
-    "sharpSentence": "The sudden seismic occurrence triggered widespread alarms throughout the coastal research station.",
-    "l2Rephrase": "An event that happens.",
-    "synonymDistractors": [
-      "hidden danger",
-      "future plan"
+    "word": "occurrence",
+    "difficulty": 8,
+    "sentences": [
+      "Floods are a common occurrence here.",
+      "The occurrence of errors is rare.",
+      "Such storms are a rare occurrence."
     ],
-    "l1Hebrew": "הִתְרַחֲשׁוּת"
+    "plainMeaning": "the fact of something happening, or an event",
+    "everyday": "event that happens",
+    "everydays": [
+      "event",
+      "happening",
+      "event"
+    ],
+    "trueMeaningPair": {
+      "correct": "Floods are a common event here.",
+      "flippedLogic": "Floods are a common absence here."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Floods are a common event here.",
+        "flippedLogic": "Floods are a common absence here."
+      },
+      {
+        "correct": "The happening of errors is rare.",
+        "flippedLogic": "The absence of errors is rare."
+      },
+      {
+        "correct": "Such storms are a rare event.",
+        "flippedLogic": "Such storms are a rare cure."
+      }
+    ],
+    "decoys": [
+      "absence",
+      "cure"
+    ],
+    "hebrew": "אירוע"
   },
   {
     "word": "offspring",
@@ -3509,17 +3747,43 @@
     "hebrew": "צאצא"
   },
   {
-    "lemma": "onset",
-    "level": 8,
-    "lemmaLanguage": "en",
-    "chillSentence": "We packed our picnic baskets quickly at the onset of rain.",
-    "sharpSentence": "Early diagnosis is crucial for slowing the rapid onset of neurodegenerative diseases.",
-    "l2Rephrase": "The beginning of something.",
-    "synonymDistractors": [
-      "final conclusion",
-      "middle phase"
+    "word": "onset",
+    "difficulty": 8,
+    "sentences": [
+      "The onset of winter brought snow.",
+      "Doctors noted the early onset of symptoms.",
+      "The onset of the disease was sudden."
     ],
-    "l1Hebrew": "הַתְחָלָה"
+    "plainMeaning": "the start of something, usually something unpleasant",
+    "everyday": "beginning of something unpleasant",
+    "everydays": [
+      "start",
+      "start",
+      "start"
+    ],
+    "trueMeaningPair": {
+      "correct": "The start of winter brought snow.",
+      "flippedLogic": "The end of winter brought snow."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The start of winter brought snow.",
+        "flippedLogic": "The end of winter brought snow."
+      },
+      {
+        "correct": "Doctors noted the early start of symptoms.",
+        "flippedLogic": "Doctors noted the early recovery of symptoms."
+      },
+      {
+        "correct": "The start of the disease was sudden.",
+        "flippedLogic": "The recovery of the disease was sudden."
+      }
+    ],
+    "decoys": [
+      "end",
+      "recovery"
+    ],
+    "hebrew": "התחלה"
   },
   {
     "lemma": "onwards",
@@ -3873,16 +4137,43 @@
     "hebrew": "לחפוף"
   },
   {
-    "lemma": "overview",
-    "level": 8,
-    "chillSentence": "The teacher gave a quick overview of the upcoming project.",
-    "sharpSentence": "This literature review provides a comprehensive overview of recent advances in renewable energy.",
-    "l2Rephrase": "a general summary of something",
-    "synonymDistractors": [
-      "detailed proof",
-      "hidden secret"
+    "word": "overview",
+    "difficulty": 8,
+    "sentences": [
+      "The book gives a clear overview of history.",
+      "She wrote a short overview of the plan.",
+      "The first chapter is a broad overview."
     ],
-    "l1Hebrew": "סְקִירָה כְּלָלִית"
+    "plainMeaning": "a short description of the main points of something",
+    "everyday": "general summary",
+    "everydays": [
+      "general summary",
+      "general summary",
+      "general summary"
+    ],
+    "trueMeaningPair": {
+      "correct": "The book gives a clear general summary of history.",
+      "flippedLogic": "The book gives a clear detail of history."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The book gives a clear general summary of history.",
+        "flippedLogic": "The book gives a clear detail of history."
+      },
+      {
+        "correct": "She wrote a short general summary of the plan.",
+        "flippedLogic": "She wrote a short detail of the plan."
+      },
+      {
+        "correct": "The first chapter is a broad general summary.",
+        "flippedLogic": "The first chapter is a broad detail."
+      }
+    ],
+    "decoys": [
+      "detail",
+      "conclusion"
+    ],
+    "hebrew": "סקירה"
   },
   {
     "lemma": "oxidize",
@@ -4001,17 +4292,43 @@
     "l1Hebrew": "פרדיגמה"
   },
   {
-    "lemma": "paradox",
-    "level": 8,
-    "levelInteger": 8,
-    "chillSentence": "Spending money to save money feels like a strange paradox.",
-    "sharpSentence": "The grandfather paradox complicates theories regarding the physics of time travel.",
-    "l2Rephrase": "A self-contradictory statement or situation.",
-    "synonymDistractors": [
-      "Parallel",
-      "Paragraph"
+    "word": "paradox",
+    "difficulty": 8,
+    "sentences": [
+      "It is a real paradox that the richest town has the poorest roads.",
+      "The paradox puzzled the students.",
+      "Her success was a strange paradox."
     ],
-    "l1Hebrew": "פרדוקס"
+    "plainMeaning": "a situation or statement that seems impossible but may be true",
+    "everyday": "statement that seems to contradict itself",
+    "everydays": [
+      "contradiction",
+      "strange contradiction",
+      "contradiction"
+    ],
+    "trueMeaningPair": {
+      "correct": "It is a real contradiction that the richest town has the poorest roads.",
+      "flippedLogic": "It is a real rule that the richest town has the poorest roads."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It is a real contradiction that the richest town has the poorest roads.",
+        "flippedLogic": "It is a real rule that the richest town has the poorest roads."
+      },
+      {
+        "correct": "The strange contradiction puzzled the students.",
+        "flippedLogic": "The rule puzzled the students."
+      },
+      {
+        "correct": "Her success was a strange contradiction.",
+        "flippedLogic": "Her success was a strange rule."
+      }
+    ],
+    "decoys": [
+      "fact",
+      "rule"
+    ],
+    "hebrew": "פרדוקס"
   },
   {
     "lemma": "parameter",

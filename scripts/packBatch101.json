@@ -1,0 +1,410 @@
+[
+ {
+  "word": "mutation",
+  "sentences": [
+   "The virus developed a new mutation.",
+   "This mutation makes the plant resist insects.",
+   "Scientists found a rare mutation."
+  ],
+  "plainMeaning": "a change in the genes of a living thing",
+  "everyday": "change in genes",
+  "everydays": [
+   "change in its genes",
+   "change in genes",
+   "change in genes"
+  ],
+  "hebrew": "מוטציה",
+  "decoys": [
+   "copy",
+   "disease"
+  ],
+  "pairs": [
+   [
+    "The virus developed a new change in its genes.",
+    "The virus developed a new copy."
+   ],
+   [
+    "This change in genes makes the plant resist insects.",
+    "This disease makes the plant resist insects."
+   ],
+   [
+    "Scientists found a rare change in genes.",
+    "Scientists found a rare copy."
+   ]
+  ]
+ },
+ {
+  "word": "nationalism",
+  "sentences": [
+   "Strong nationalism grew after the war.",
+   "Rising nationalism worried neighbors.",
+   "The speech was full of nationalism."
+  ],
+  "plainMeaning": "strong loyalty to one's own country",
+  "everyday": "strong pride in one's nation",
+  "everydays": [
+   "pride in the nation",
+   "pride in the nation",
+   "pride in the nation"
+  ],
+  "hebrew": "לאומיות",
+  "decoys": [
+   "tolerance",
+   "trade"
+  ],
+  "pairs": [
+   [
+    "Strong pride in the nation grew after the war.",
+    "Strong trade grew after the war."
+   ],
+   [
+    "Rising pride in the nation worried neighbors.",
+    "Rising trade worried neighbors."
+   ],
+   [
+    "The speech was full of pride in the nation.",
+    "The speech was full of tolerance."
+   ]
+  ]
+ },
+ {
+  "word": "necessity",
+  "sentences": [
+   "Water is a basic necessity.",
+   "A car is a necessity in the countryside.",
+   "She bought food out of necessity."
+  ],
+  "plainMeaning": "something that is needed and cannot be avoided",
+  "everyday": "something you must have",
+  "everydays": [
+   "must-have",
+   "must-have",
+   "need"
+  ],
+  "hebrew": "הכרח",
+  "decoys": [
+   "luxury",
+   "choice"
+  ],
+  "pairs": [
+   [
+    "Water is a basic must-have.",
+    "Water is a basic luxury."
+   ],
+   [
+    "A car is a must-have in the countryside.",
+    "A car is a luxury in the countryside."
+   ],
+   [
+    "She bought food out of need.",
+    "She bought food out of luxury."
+   ]
+  ]
+ },
+ {
+  "word": "niche",
+  "sentences": [
+   "The company found a profitable niche.",
+   "She works in a niche market.",
+   "The animal fills a unique niche."
+  ],
+  "plainMeaning": "a small, special area of the market or of life",
+  "everyday": "small specialized area",
+  "everydays": [
+   "small special area",
+   "small special",
+   "special role"
+  ],
+  "hebrew": "נישה",
+  "decoys": [
+   "crowd",
+   "center"
+  ],
+  "pairs": [
+   [
+    "The company found a profitable small special area.",
+    "The company found a profitable crowd."
+   ],
+   [
+    "She works in a small special market.",
+    "She works in a crowd market."
+   ],
+   [
+    "The animal fills a unique special role.",
+    "The animal fills a unique center."
+   ]
+  ]
+ },
+ {
+  "word": "norm",
+  "sentences": [
+   "Long hours are the norm here.",
+   "Social norm shapes how we behave.",
+   "Remote work has become the norm."
+  ],
+  "plainMeaning": "a standard that is usual or expected",
+  "everyday": "usual standard",
+  "everydays": [
+   "usual standard",
+   "usual standard",
+   "usual standard"
+  ],
+  "hebrew": "נורמה",
+  "decoys": [
+   "exception",
+   "rarity"
+  ],
+  "pairs": [
+   [
+    "Long hours are the usual standard here.",
+    "Long hours are the exception here."
+   ],
+   [
+    "Social usual standard shapes how we behave.",
+    "Social rarity shapes how we behave."
+   ],
+   [
+    "Remote work has become the usual standard.",
+    "Remote work has become the rarity."
+   ]
+  ]
+ },
+ {
+  "word": "objection",
+  "sentences": [
+   "She raised one strong objection.",
+   "The judge accepted the objection.",
+   "His main objection was the cost."
+  ],
+  "plainMeaning": "a statement that you disagree with or dislike something",
+  "everyday": "reason for disagreeing",
+  "everydays": [
+   "statement of disagreement",
+   "statement of disagreement",
+   "reason for disagreeing"
+  ],
+  "hebrew": "התנגדות",
+  "decoys": [
+   "approval",
+   "praise"
+  ],
+  "pairs": [
+   [
+    "She raised one strong statement of disagreement.",
+    "She raised one strong approval."
+   ],
+   [
+    "The judge accepted the statement of disagreement.",
+    "The judge accepted the approval."
+   ],
+   [
+    "His main reason for disagreeing was the cost.",
+    "His main praise was the cost."
+   ]
+  ]
+ },
+ {
+  "word": "observer",
+  "sentences": [
+   "The observer took notes on the meeting.",
+   "A neutral observer joined the talks.",
+   "The careful observer noticed small changes."
+  ],
+  "plainMeaning": "a person who watches or notices what happens",
+  "everyday": "person who watches",
+  "everydays": [
+   "watcher",
+   "watcher",
+   "watcher"
+  ],
+  "hebrew": "צופה",
+  "decoys": [
+   "participant",
+   "actor"
+  ],
+  "pairs": [
+   [
+    "The watcher took notes on the meeting.",
+    "The participant took notes on the meeting."
+   ],
+   [
+    "A neutral watcher joined the talks.",
+    "A neutral actor joined the talks."
+   ],
+   [
+    "The careful watcher noticed small changes.",
+    "The careful actor noticed small changes."
+   ]
+  ]
+ },
+ {
+  "word": "occupation",
+  "sentences": [
+   "Please write your occupation on the form.",
+   "Teaching is a respected occupation.",
+   "His occupation requires long travel."
+  ],
+  "plainMeaning": "the work that a person does to earn money",
+  "everyday": "job",
+  "everydays": [
+   "job",
+   "job",
+   "job"
+  ],
+  "hebrew": "משלח יד",
+  "decoys": [
+   "hobby",
+   "holiday"
+  ],
+  "pairs": [
+   [
+    "Please write your job on the form.",
+    "Please write your hobby on the form."
+   ],
+   [
+    "Teaching is a respected job.",
+    "Teaching is a respected hobby."
+   ],
+   [
+    "His job requires long travel.",
+    "His hobby requires long travel."
+   ]
+  ]
+ },
+ {
+  "word": "occurrence",
+  "sentences": [
+   "Floods are a common occurrence here.",
+   "The occurrence of errors is rare.",
+   "Such storms are a rare occurrence."
+  ],
+  "plainMeaning": "the fact of something happening, or an event",
+  "everyday": "event that happens",
+  "everydays": [
+   "event",
+   "happening",
+   "event"
+  ],
+  "hebrew": "אירוע",
+  "decoys": [
+   "absence",
+   "cure"
+  ],
+  "pairs": [
+   [
+    "Floods are a common event here.",
+    "Floods are a common absence here."
+   ],
+   [
+    "The happening of errors is rare.",
+    "The absence of errors is rare."
+   ],
+   [
+    "Such storms are a rare event.",
+    "Such storms are a rare cure."
+   ]
+  ]
+ },
+ {
+  "word": "onset",
+  "sentences": [
+   "The onset of winter brought snow.",
+   "Doctors noted the early onset of symptoms.",
+   "The onset of the disease was sudden."
+  ],
+  "plainMeaning": "the start of something, usually something unpleasant",
+  "everyday": "beginning of something unpleasant",
+  "everydays": [
+   "start",
+   "start",
+   "start"
+  ],
+  "hebrew": "התחלה",
+  "decoys": [
+   "end",
+   "recovery"
+  ],
+  "pairs": [
+   [
+    "The start of winter brought snow.",
+    "The end of winter brought snow."
+   ],
+   [
+    "Doctors noted the early start of symptoms.",
+    "Doctors noted the early recovery of symptoms."
+   ],
+   [
+    "The start of the disease was sudden.",
+    "The recovery of the disease was sudden."
+   ]
+  ]
+ },
+ {
+  "word": "overview",
+  "sentences": [
+   "The book gives a clear overview of history.",
+   "She wrote a short overview of the plan.",
+   "The first chapter is a broad overview."
+  ],
+  "plainMeaning": "a short description of the main points of something",
+  "everyday": "general summary",
+  "everydays": [
+   "general summary",
+   "general summary",
+   "general summary"
+  ],
+  "hebrew": "סקירה",
+  "decoys": [
+   "detail",
+   "conclusion"
+  ],
+  "pairs": [
+   [
+    "The book gives a clear general summary of history.",
+    "The book gives a clear detail of history."
+   ],
+   [
+    "She wrote a short general summary of the plan.",
+    "She wrote a short detail of the plan."
+   ],
+   [
+    "The first chapter is a broad general summary.",
+    "The first chapter is a broad detail."
+   ]
+  ]
+ },
+ {
+  "word": "paradox",
+  "sentences": [
+   "It is a real paradox that the richest town has the poorest roads.",
+   "The paradox puzzled the students.",
+   "Her success was a strange paradox."
+  ],
+  "plainMeaning": "a situation or statement that seems impossible but may be true",
+  "everyday": "statement that seems to contradict itself",
+  "everydays": [
+   "contradiction",
+   "strange contradiction",
+   "contradiction"
+  ],
+  "hebrew": "פרדוקס",
+  "decoys": [
+   "fact",
+   "rule"
+  ],
+  "pairs": [
+   [
+    "It is a real contradiction that the richest town has the poorest roads.",
+    "It is a real rule that the richest town has the poorest roads."
+   ],
+   [
+    "The strange contradiction puzzled the students.",
+    "The rule puzzled the students."
+   ],
+   [
+    "Her success was a strange contradiction.",
+    "Her success was a strange rule."
+   ]
+  ]
+ }
+]
