@@ -1,0 +1,410 @@
+[
+ {
+  "word": "solar",
+  "sentences": [
+   "The roof has solar panels.",
+   "A solar eclipse darkened the sky.",
+   "The house runs on solar energy."
+  ],
+  "plainMeaning": "coming from or powered by the sun",
+  "everyday": "from the sun",
+  "everydays": [
+   "sun",
+   "sun",
+   "sun"
+  ],
+  "hebrew": "סולארי",
+  "decoys": [
+   "lunar",
+   "nuclear"
+  ],
+  "pairs": [
+   [
+    "The roof has sun panels.",
+    "The roof has lunar panels."
+   ],
+   [
+    "A sun eclipse darkened the sky.",
+    "A lunar eclipse darkened the sky."
+   ],
+   [
+    "The house runs on sun energy.",
+    "The house runs on nuclear energy."
+   ]
+  ]
+ },
+ {
+  "word": "soluble",
+  "sentences": [
+   "Sugar is soluble in water.",
+   "This powder is soluble in hot tea.",
+   "Salt is soluble, but sand is not."
+  ],
+  "plainMeaning": "able to be dissolved in a liquid",
+  "everyday": "able to dissolve",
+  "everydays": [
+   "able to dissolve",
+   "able to dissolve",
+   "able to dissolve"
+  ],
+  "hebrew": "מסיס",
+  "decoys": [
+   "solid",
+   "harmful"
+  ],
+  "pairs": [
+   [
+    "Sugar is able to dissolve in water.",
+    "Sugar is solid in water."
+   ],
+   [
+    "This powder is able to dissolve in hot tea.",
+    "This powder is harmful in hot tea."
+   ],
+   [
+    "Salt is able to dissolve, but sand is not.",
+    "Salt is solid, but sand is not."
+   ]
+  ]
+ },
+ {
+  "word": "stabilize",
+  "sentences": [
+   "The doctors worked to stabilize the patient.",
+   "A good plan will stabilize the economy.",
+   "We need to stabilize the shelf first."
+  ],
+  "plainMeaning": "to make something steady and not likely to change or fall",
+  "everyday": "make steady",
+  "everydays": [
+   "make steady",
+   "make steady",
+   "make steady"
+  ],
+  "hebrew": "לייצב",
+  "decoys": [
+   "shake",
+   "destroy"
+  ],
+  "pairs": [
+   [
+    "The doctors worked to make steady the patient.",
+    "The doctors worked to shake the patient."
+   ],
+   [
+    "A good plan will make steady the economy.",
+    "A good plan will destroy the economy."
+   ],
+   [
+    "We need to make steady the shelf first.",
+    "We need to shake the shelf first."
+   ]
+  ]
+ },
+ {
+  "word": "standardize",
+  "sentences": [
+   "The school wants to standardize its tests.",
+   "They plan to standardize the size of the boxes.",
+   "It is hard to standardize every process."
+  ],
+  "plainMeaning": "to make things the same so that they follow one set of rules",
+  "everyday": "make all the same",
+  "everydays": [
+   "make all the same",
+   "make all the same",
+   "make all the same"
+  ],
+  "hebrew": "לתקנן",
+  "decoys": [
+   "divide",
+   "decorate"
+  ],
+  "pairs": [
+   [
+    "The school wants to make all the same its tests.",
+    "The school wants to divide its tests."
+   ],
+   [
+    "They plan to make all the same the size of the boxes.",
+    "They plan to decorate the size of the boxes."
+   ],
+   [
+    "It is hard to make all the same every process.",
+    "It is hard to divide every process."
+   ]
+  ]
+ },
+ {
+  "word": "statistical",
+  "sentences": [
+   "The report includes statistical data.",
+   "She ran a statistical test on the results.",
+   "There is a statistical link between the two."
+  ],
+  "plainMeaning": "using numbers collected about many people or things",
+  "everyday": "using numbers about many cases",
+  "everydays": [
+   "number",
+   "number",
+   "number"
+  ],
+  "hebrew": "סטטיסטי",
+  "decoys": [
+   "personal",
+   "magical"
+  ],
+  "pairs": [
+   [
+    "The report includes number data.",
+    "The report includes personal data."
+   ],
+   [
+    "She ran a number test on the results.",
+    "She ran a magical test on the results."
+   ],
+   [
+    "There is a number link between the two.",
+    "There is a magical link between the two."
+   ]
+  ]
+ },
+ {
+  "word": "subjective",
+  "sentences": [
+   "Taste in music is subjective.",
+   "That was a subjective judgment.",
+   "Beauty is often subjective."
+  ],
+  "plainMeaning": "based on personal feelings or opinions, not on facts",
+  "everyday": "based on feelings",
+  "everydays": [
+   "based on feelings",
+   "based on feelings",
+   "based on feelings"
+  ],
+  "hebrew": "סובייקטיבי",
+  "decoys": [
+   "factual",
+   "measured"
+  ],
+  "pairs": [
+   [
+    "Taste in music is based on feelings.",
+    "Taste in music is factual."
+   ],
+   [
+    "That was a based on feelings judgment.",
+    "That was a measured judgment."
+   ],
+   [
+    "Beauty is often based on feelings.",
+    "Beauty is often factual."
+   ]
+  ]
+ },
+ {
+  "word": "superior",
+  "sentences": [
+   "This phone is superior to the old one.",
+   "He was promoted to a superior position.",
+   "She felt superior to her classmates."
+  ],
+  "plainMeaning": "better or higher in quality or rank",
+  "everyday": "better",
+  "everydays": [
+   "better",
+   "higher",
+   "better"
+  ],
+  "hebrew": "עליון",
+  "decoys": [
+   "inferior",
+   "equal"
+  ],
+  "pairs": [
+   [
+    "This phone is better to the old one.",
+    "This phone is inferior to the old one."
+   ],
+   [
+    "He was promoted to a higher position.",
+    "He was promoted to an equal position."
+   ],
+   [
+    "She felt better to her classmates.",
+    "She felt inferior to her classmates."
+   ]
+  ]
+ },
+ {
+  "word": "surgical",
+  "sentences": [
+   "The nurse wore a surgical mask.",
+   "He needs surgical treatment for his knee.",
+   "The team prepared the surgical tools."
+  ],
+  "plainMeaning": "relating to surgery, or done very carefully and exactly",
+  "everyday": "of an operation on the body",
+  "everydays": [
+   "hospital",
+   "hospital",
+   "hospital"
+  ],
+  "hebrew": "ניתוחי",
+  "decoys": [
+   "medical",
+   "simple"
+  ],
+  "pairs": [
+   [
+    "The nurse wore a hospital mask.",
+    "The nurse wore a medical mask."
+   ],
+   [
+    "He needs hospital treatment for his knee.",
+    "He needs simple treatment for his knee."
+   ],
+   [
+    "The team prepared the hospital tools.",
+    "The team prepared the simple tools."
+   ]
+  ]
+ },
+ {
+  "word": "sustainable",
+  "sentences": [
+   "The town wants sustainable farming.",
+   "This pace is not sustainable.",
+   "They build sustainable homes from wood."
+  ],
+  "plainMeaning": "able to continue for a long time without harming the environment",
+  "everyday": "able to continue",
+  "everydays": [
+   "able to continue",
+   "able to continue",
+   "able to continue"
+  ],
+  "hebrew": "בר קיימא",
+  "decoys": [
+   "harmful",
+   "temporary"
+  ],
+  "pairs": [
+   [
+    "The town wants able to continue farming.",
+    "The town wants harmful farming."
+   ],
+   [
+    "This pace is not able to continue.",
+    "This pace is not temporary."
+   ],
+   [
+    "They build able to continue homes from wood.",
+    "They build temporary homes from wood."
+   ]
+  ]
+ },
+ {
+  "word": "synthetic",
+  "sentences": [
+   "The jacket is made of synthetic fabric.",
+   "Nylon is a synthetic material.",
+   "The drink has synthetic flavors."
+  ],
+  "plainMeaning": "made by people from chemicals, not found in nature",
+  "everyday": "made by people, not natural",
+  "everydays": [
+   "man-made",
+   "man-made",
+   "man-made"
+  ],
+  "hebrew": "סינתטי",
+  "decoys": [
+   "natural",
+   "ancient"
+  ],
+  "pairs": [
+   [
+    "The jacket is made of man-made fabric.",
+    "The jacket is made of natural fabric."
+   ],
+   [
+    "Nylon is a man-made material.",
+    "Nylon is a natural material."
+   ],
+   [
+    "The drink has man-made flavors.",
+    "The drink has ancient flavors."
+   ]
+  ]
+ },
+ {
+  "word": "systematic",
+  "sentences": [
+   "She made a systematic search of the room.",
+   "The police did a systematic check of every house.",
+   "We need a systematic approach to the problem."
+  ],
+  "plainMeaning": "done carefully, step by step, following a clear plan",
+  "everyday": "done in an orderly way",
+  "everydays": [
+   "step-by-step",
+   "step-by-step",
+   "step-by-step"
+  ],
+  "hebrew": "שיטתי",
+  "decoys": [
+   "random",
+   "careless"
+  ],
+  "pairs": [
+   [
+    "She made a step-by-step search of the room.",
+    "She made a random search of the room."
+   ],
+   [
+    "The police did a step-by-step check of every house.",
+    "The police did a careless check of every house."
+   ],
+   [
+    "We need a step-by-step approach to the problem.",
+    "We need a random approach to the problem."
+   ]
+  ]
+ },
+ {
+  "word": "temporal",
+  "sentences": [
+   "The book explains the temporal order of events.",
+   "There is a temporal gap between the two events.",
+   "The study looks at temporal changes."
+  ],
+  "plainMeaning": "relating to time",
+  "everyday": "of time",
+  "everydays": [
+   "time-related",
+   "time-related",
+   "time-related"
+  ],
+  "hebrew": "זמני",
+  "decoys": [
+   "spatial",
+   "eternal"
+  ],
+  "pairs": [
+   [
+    "The book explains the time-related order of events.",
+    "The book explains the spatial order of events."
+   ],
+   [
+    "There is a time-related gap between the two events.",
+    "There is a spatial gap between the two events."
+   ],
+   [
+    "The study looks at time-related changes.",
+    "The study looks at eternal changes."
+   ]
+  ]
+ }
+]

@@ -114,28 +114,82 @@
     "hebrew": "נתרן"
   },
   {
-    "lemma": "solar",
-    "level": 10,
-    "chillSentence": "Our new solar panels help reduce our monthly electricity bills significantly.",
-    "sharpSentence": "Solar radiation drives atmospheric circulation patterns and influences global climate dynamics significantly.",
-    "l2Rephrase": "Coming from the sun",
-    "synonymDistractors": [
-      "wind powered",
-      "lunar based"
+    "word": "solar",
+    "difficulty": 10,
+    "sentences": [
+      "The roof has solar panels.",
+      "A solar eclipse darkened the sky.",
+      "The house runs on solar energy."
     ],
-    "l1Hebrew": "סולארי"
+    "plainMeaning": "coming from or powered by the sun",
+    "everyday": "from the sun",
+    "everydays": [
+      "sun",
+      "sun",
+      "sun"
+    ],
+    "trueMeaningPair": {
+      "correct": "The roof has sun panels.",
+      "flippedLogic": "The roof has lunar panels."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The roof has sun panels.",
+        "flippedLogic": "The roof has lunar panels."
+      },
+      {
+        "correct": "A sun eclipse darkened the sky.",
+        "flippedLogic": "A lunar eclipse darkened the sky."
+      },
+      {
+        "correct": "The house runs on sun energy.",
+        "flippedLogic": "The house runs on nuclear energy."
+      }
+    ],
+    "decoys": [
+      "lunar",
+      "nuclear"
+    ],
+    "hebrew": "סולארי"
   },
   {
-    "lemma": "soluble",
-    "level": 10,
-    "chillSentence": "Sugar is a soluble substance that dissolves quickly in hot tea.",
-    "sharpSentence": "Certain vitamins are water-soluble, meaning excess amounts are readily excreted by the human body.",
-    "l2Rephrase": "Able to dissolve in liquid",
-    "synonymDistractors": [
-      "melted solid",
-      "frozen liquid"
+    "word": "soluble",
+    "difficulty": 10,
+    "sentences": [
+      "Sugar is soluble in water.",
+      "This powder is soluble in hot tea.",
+      "Salt is soluble, but sand is not."
     ],
-    "l1Hebrew": "מסיס"
+    "plainMeaning": "able to be dissolved in a liquid",
+    "everyday": "able to dissolve",
+    "everydays": [
+      "able to dissolve",
+      "able to dissolve",
+      "able to dissolve"
+    ],
+    "trueMeaningPair": {
+      "correct": "Sugar is able to dissolve in water.",
+      "flippedLogic": "Sugar is solid in water."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Sugar is able to dissolve in water.",
+        "flippedLogic": "Sugar is solid in water."
+      },
+      {
+        "correct": "This powder is able to dissolve in hot tea.",
+        "flippedLogic": "This powder is harmful in hot tea."
+      },
+      {
+        "correct": "Salt is able to dissolve, but sand is not.",
+        "flippedLogic": "Salt is solid, but sand is not."
+      }
+    ],
+    "decoys": [
+      "solid",
+      "harmful"
+    ],
+    "hebrew": "מסיס"
   },
   {
     "lemma": "solute",
@@ -325,16 +379,43 @@
     "hebrew": "לרסס"
   },
   {
-    "lemma": "stabilize",
-    "level": 10,
-    "chillSentence": "Paramedics worked quickly to stabilize the patient before moving him.",
-    "sharpSentence": "Engineers added counterweights to stabilize the suspension bridge during high winds.",
-    "l2Rephrase": "make steady and stop changing",
-    "synonymDistractors": [
-      "make unbalanced",
-      "accelerate growth"
+    "word": "stabilize",
+    "difficulty": 10,
+    "sentences": [
+      "The doctors worked to stabilize the patient.",
+      "A good plan will stabilize the economy.",
+      "We need to stabilize the shelf first."
     ],
-    "l1Hebrew": "להציב, לייצב"
+    "plainMeaning": "to make something steady and not likely to change or fall",
+    "everyday": "make steady",
+    "everydays": [
+      "make steady",
+      "make steady",
+      "make steady"
+    ],
+    "trueMeaningPair": {
+      "correct": "The doctors worked to make steady the patient.",
+      "flippedLogic": "The doctors worked to shake the patient."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The doctors worked to make steady the patient.",
+        "flippedLogic": "The doctors worked to shake the patient."
+      },
+      {
+        "correct": "A good plan will make steady the economy.",
+        "flippedLogic": "A good plan will destroy the economy."
+      },
+      {
+        "correct": "We need to make steady the shelf first.",
+        "flippedLogic": "We need to shake the shelf first."
+      }
+    ],
+    "decoys": [
+      "shake",
+      "destroy"
+    ],
+    "hebrew": "לייצב"
   },
   {
     "word": "stack",
@@ -454,16 +535,43 @@
     "hebrew": "עמדה"
   },
   {
-    "lemma": "standardize",
-    "level": 10,
-    "chillSentence": "The school decided to standardize testing procedures for all grades.",
-    "sharpSentence": "Manufacturers must standardize components to ensure global compatibility and safety.",
-    "l2Rephrase": "make consistent to a single rule",
-    "synonymDistractors": [
-      "diversify options",
-      "complicate design"
+    "word": "standardize",
+    "difficulty": 10,
+    "sentences": [
+      "The school wants to standardize its tests.",
+      "They plan to standardize the size of the boxes.",
+      "It is hard to standardize every process."
     ],
-    "l1Hebrew": "לתקנן"
+    "plainMeaning": "to make things the same so that they follow one set of rules",
+    "everyday": "make all the same",
+    "everydays": [
+      "make all the same",
+      "make all the same",
+      "make all the same"
+    ],
+    "trueMeaningPair": {
+      "correct": "The school wants to make all the same its tests.",
+      "flippedLogic": "The school wants to divide its tests."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The school wants to make all the same its tests.",
+        "flippedLogic": "The school wants to divide its tests."
+      },
+      {
+        "correct": "They plan to make all the same the size of the boxes.",
+        "flippedLogic": "They plan to decorate the size of the boxes."
+      },
+      {
+        "correct": "It is hard to make all the same every process.",
+        "flippedLogic": "It is hard to divide every process."
+      }
+    ],
+    "decoys": [
+      "divide",
+      "decorate"
+    ],
+    "hebrew": "לתקנן"
   },
   {
     "lemma": "static",
@@ -478,17 +586,43 @@
     "l1Hebrew": "סטטי, רעש רקע"
   },
   {
-    "lemma": "statistical",
-    "level": 10,
-    "elliptical": false,
-    "chillSentence": "The weather report showed statistical proof of an unusually warm winter.",
-    "sharpSentence": "Researchers performed statistical analyses to determine the significance of the clinical trial results.",
-    "l2Rephrase": "relating to numerical data analysis",
-    "synonymDistractors": [
-      "linguistic analysis",
-      "visual diagram"
+    "word": "statistical",
+    "difficulty": 10,
+    "sentences": [
+      "The report includes statistical data.",
+      "She ran a statistical test on the results.",
+      "There is a statistical link between the two."
     ],
-    "l1Hebrew": "סטטיסטי"
+    "plainMeaning": "using numbers collected about many people or things",
+    "everyday": "using numbers about many cases",
+    "everydays": [
+      "number",
+      "number",
+      "number"
+    ],
+    "trueMeaningPair": {
+      "correct": "The report includes number data.",
+      "flippedLogic": "The report includes personal data."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The report includes number data.",
+        "flippedLogic": "The report includes personal data."
+      },
+      {
+        "correct": "She ran a number test on the results.",
+        "flippedLogic": "She ran a magical test on the results."
+      },
+      {
+        "correct": "There is a number link between the two.",
+        "flippedLogic": "There is a magical link between the two."
+      }
+    ],
+    "decoys": [
+      "personal",
+      "magical"
+    ],
+    "hebrew": "סטטיסטי"
   },
   {
     "lemma": "statistically",
@@ -745,16 +879,43 @@
     "l1Hebrew": "מחליף / צוללת"
   },
   {
-    "lemma": "subjective",
-    "level": 10,
-    "chillSentence": "Art appreciation is entirely subjective because everyone has different personal tastes.",
-    "sharpSentence": "Qualitative research often relies on subjective participant interviews rather than objective numerical metrics.",
-    "l2Rephrase": "Based on personal feelings or opinions.",
-    "synonymDistractors": [
-      "objectively verified",
-      "mathematically precise"
+    "word": "subjective",
+    "difficulty": 10,
+    "sentences": [
+      "Taste in music is subjective.",
+      "That was a subjective judgment.",
+      "Beauty is often subjective."
     ],
-    "l1Hebrew": "סובייקטיבי"
+    "plainMeaning": "based on personal feelings or opinions, not on facts",
+    "everyday": "based on feelings",
+    "everydays": [
+      "based on feelings",
+      "based on feelings",
+      "based on feelings"
+    ],
+    "trueMeaningPair": {
+      "correct": "Taste in music is based on feelings.",
+      "flippedLogic": "Taste in music is factual."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Taste in music is based on feelings.",
+        "flippedLogic": "Taste in music is factual."
+      },
+      {
+        "correct": "That was a based on feelings judgment.",
+        "flippedLogic": "That was a measured judgment."
+      },
+      {
+        "correct": "Beauty is often based on feelings.",
+        "flippedLogic": "Beauty is often factual."
+      }
+    ],
+    "decoys": [
+      "factual",
+      "measured"
+    ],
+    "hebrew": "סובייקטיבי"
   },
   {
     "word": "subset",
@@ -956,17 +1117,43 @@
     "l1Hebrew": "סופר / מצוין"
   },
   {
-    "lemma": "superior",
-    "level": 10,
-    "selectedMeaning": "Higher in rank, status, or quality.",
-    "chillSentence": "Her new smartphone has a much superior camera than my old model.",
-    "sharpSentence": "Experimental data demonstrated that the newly developed alloy possesses superior tensile strength compared to standard steel.",
-    "l2Rephrase": "better in quality or higher rank",
-    "synonymDistractors": [
-      "inferior",
-      "average"
+    "word": "superior",
+    "difficulty": 10,
+    "sentences": [
+      "This phone is superior to the old one.",
+      "He was promoted to a superior position.",
+      "She felt superior to her classmates."
     ],
-    "l1Hebrew": "עליון"
+    "plainMeaning": "better or higher in quality or rank",
+    "everyday": "better",
+    "everydays": [
+      "better",
+      "higher",
+      "better"
+    ],
+    "trueMeaningPair": {
+      "correct": "This phone is better to the old one.",
+      "flippedLogic": "This phone is inferior to the old one."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "This phone is better to the old one.",
+        "flippedLogic": "This phone is inferior to the old one."
+      },
+      {
+        "correct": "He was promoted to a higher position.",
+        "flippedLogic": "He was promoted to an equal position."
+      },
+      {
+        "correct": "She felt better to her classmates.",
+        "flippedLogic": "She felt inferior to her classmates."
+      }
+    ],
+    "decoys": [
+      "inferior",
+      "equal"
+    ],
+    "hebrew": "עליון"
   },
   {
     "lemma": "supposedly",
@@ -1021,17 +1208,43 @@
     "hebrew": "מנתח"
   },
   {
-    "lemma": "surgical",
-    "level": 10,
-    "selectedMeaning": "Relating to or used in surgery.",
-    "chillSentence": "The nurse handed the sterile surgical instruments to the doctor quickly.",
-    "sharpSentence": "Precision engineering allows manufacturers to produce microscopic surgical tools with unprecedented accuracy and durability.",
-    "l2Rephrase": "related to medical operations",
-    "synonymDistractors": [
-      "pediatric",
-      "dental"
+    "word": "surgical",
+    "difficulty": 10,
+    "sentences": [
+      "The nurse wore a surgical mask.",
+      "He needs surgical treatment for his knee.",
+      "The team prepared the surgical tools."
     ],
-    "l1Hebrew": "כירורגי"
+    "plainMeaning": "relating to surgery, or done very carefully and exactly",
+    "everyday": "of an operation on the body",
+    "everydays": [
+      "hospital",
+      "hospital",
+      "hospital"
+    ],
+    "trueMeaningPair": {
+      "correct": "The nurse wore a hospital mask.",
+      "flippedLogic": "The nurse wore a medical mask."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The nurse wore a hospital mask.",
+        "flippedLogic": "The nurse wore a medical mask."
+      },
+      {
+        "correct": "He needs hospital treatment for his knee.",
+        "flippedLogic": "He needs simple treatment for his knee."
+      },
+      {
+        "correct": "The team prepared the hospital tools.",
+        "flippedLogic": "The team prepared the simple tools."
+      }
+    ],
+    "decoys": [
+      "medical",
+      "simple"
+    ],
+    "hebrew": "ניתוחי"
   },
   {
     "word": "surplus",
@@ -1107,17 +1320,43 @@
     "hebrew": "רגיש / פגיע"
   },
   {
-    "lemma": "sustainable",
-    "level": 10,
-    "selectedMeaning": "Able to be maintained at a certain rate or level without depletion.",
-    "chillSentence": "Our family tries to buy sustainable seafood from local grocery stores.",
-    "sharpSentence": "Urban planners must develop sustainable transportation networks to reduce greenhouse gas emissions over decades.",
-    "l2Rephrase": "able to continue long-term",
-    "synonymDistractors": [
-      "temporary",
-      "wasteful"
+    "word": "sustainable",
+    "difficulty": 10,
+    "sentences": [
+      "The town wants sustainable farming.",
+      "This pace is not sustainable.",
+      "They build sustainable homes from wood."
     ],
-    "l1Hebrew": "בר-קיימא"
+    "plainMeaning": "able to continue for a long time without harming the environment",
+    "everyday": "able to continue",
+    "everydays": [
+      "able to continue",
+      "able to continue",
+      "able to continue"
+    ],
+    "trueMeaningPair": {
+      "correct": "The town wants able to continue farming.",
+      "flippedLogic": "The town wants harmful farming."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The town wants able to continue farming.",
+        "flippedLogic": "The town wants harmful farming."
+      },
+      {
+        "correct": "This pace is not able to continue.",
+        "flippedLogic": "This pace is not temporary."
+      },
+      {
+        "correct": "They build able to continue homes from wood.",
+        "flippedLogic": "They build temporary homes from wood."
+      }
+    ],
+    "decoys": [
+      "harmful",
+      "temporary"
+    ],
+    "hebrew": "בר קיימא"
   },
   {
     "word": "swap",
@@ -1439,28 +1678,82 @@
     "hebrew": "סינתזה"
   },
   {
-    "lemma": "synthetic",
-    "level": 10,
-    "chillSentence": "This warm winter jacket is made from soft synthetic fibers.",
-    "sharpSentence": "Synthetic polymers are widely used in manufacturing because of their durability and flexibility.",
-    "l2Rephrase": "Made artificially by humans",
-    "synonymDistractors": [
-      "Found in nature",
-      "Extracted from plants"
+    "word": "synthetic",
+    "difficulty": 10,
+    "sentences": [
+      "The jacket is made of synthetic fabric.",
+      "Nylon is a synthetic material.",
+      "The drink has synthetic flavors."
     ],
-    "l1Hebrew": "סינתטי"
+    "plainMeaning": "made by people from chemicals, not found in nature",
+    "everyday": "made by people, not natural",
+    "everydays": [
+      "man-made",
+      "man-made",
+      "man-made"
+    ],
+    "trueMeaningPair": {
+      "correct": "The jacket is made of man-made fabric.",
+      "flippedLogic": "The jacket is made of natural fabric."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The jacket is made of man-made fabric.",
+        "flippedLogic": "The jacket is made of natural fabric."
+      },
+      {
+        "correct": "Nylon is a man-made material.",
+        "flippedLogic": "Nylon is a natural material."
+      },
+      {
+        "correct": "The drink has man-made flavors.",
+        "flippedLogic": "The drink has ancient flavors."
+      }
+    ],
+    "decoys": [
+      "natural",
+      "ancient"
+    ],
+    "hebrew": "סינתטי"
   },
   {
-    "lemma": "systematic",
-    "level": 10,
-    "chillSentence": "She organized her messy bedroom in a very systematic way.",
-    "sharpSentence": "Researchers applied a systematic approach to gather and analyze empirical data for the study.",
-    "l2Rephrase": "Done according to a plan",
-    "synonymDistractors": [
-      "Done by pure luck",
-      "Completely random"
+    "word": "systematic",
+    "difficulty": 10,
+    "sentences": [
+      "She made a systematic search of the room.",
+      "The police did a systematic check of every house.",
+      "We need a systematic approach to the problem."
     ],
-    "l1Hebrew": "שיטתי"
+    "plainMeaning": "done carefully, step by step, following a clear plan",
+    "everyday": "done in an orderly way",
+    "everydays": [
+      "step-by-step",
+      "step-by-step",
+      "step-by-step"
+    ],
+    "trueMeaningPair": {
+      "correct": "She made a step-by-step search of the room.",
+      "flippedLogic": "She made a random search of the room."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She made a step-by-step search of the room.",
+        "flippedLogic": "She made a random search of the room."
+      },
+      {
+        "correct": "The police did a step-by-step check of every house.",
+        "flippedLogic": "The police did a careless check of every house."
+      },
+      {
+        "correct": "We need a step-by-step approach to the problem.",
+        "flippedLogic": "We need a random approach to the problem."
+      }
+    ],
+    "decoys": [
+      "random",
+      "careless"
+    ],
+    "hebrew": "שיטתי"
   },
   {
     "lemma": "tech",
@@ -1487,16 +1780,43 @@
     "l1Hebrew": "בشكل טכני"
   },
   {
-    "lemma": "temporal",
-    "level": 10,
-    "chillSentence": "Our temporal pattern changed when we moved to night shifts.",
-    "sharpSentence": "General relativity integrates spatial dimensions with a fourth temporal coordinate.",
-    "l2Rephrase": "Relating to time.",
-    "synonymDistractors": [
-      "temporary",
-      "spatial"
+    "word": "temporal",
+    "difficulty": 10,
+    "sentences": [
+      "The book explains the temporal order of events.",
+      "There is a temporal gap between the two events.",
+      "The study looks at temporal changes."
     ],
-    "l1Hebrew": "זמני"
+    "plainMeaning": "relating to time",
+    "everyday": "of time",
+    "everydays": [
+      "time-related",
+      "time-related",
+      "time-related"
+    ],
+    "trueMeaningPair": {
+      "correct": "The book explains the time-related order of events.",
+      "flippedLogic": "The book explains the spatial order of events."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The book explains the time-related order of events.",
+        "flippedLogic": "The book explains the spatial order of events."
+      },
+      {
+        "correct": "There is a time-related gap between the two events.",
+        "flippedLogic": "There is a spatial gap between the two events."
+      },
+      {
+        "correct": "The study looks at time-related changes.",
+        "flippedLogic": "The study looks at eternal changes."
+      }
+    ],
+    "decoys": [
+      "spatial",
+      "eternal"
+    ],
+    "hebrew": "זמני"
   },
   {
     "word": "tempt",
