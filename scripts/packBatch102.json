@@ -1,0 +1,410 @@
+[
+ {
+  "word": "parameter",
+  "sentences": [
+   "Set each parameter before the test.",
+   "The project has strict parameter for cost.",
+   "Temperature is the key parameter here."
+  ],
+  "plainMeaning": "a fixed limit or factor that defines how something works",
+  "everyday": "fixed limit or factor",
+  "everydays": [
+   "limiting factor",
+   "limit",
+   "limiting factor"
+  ],
+  "hebrew": "פרמטר",
+  "decoys": [
+   "result",
+   "guess"
+  ],
+  "pairs": [
+   [
+    "Set each limiting factor before the test.",
+    "Set each result before the test."
+   ],
+   [
+    "The project has strict limit for cost.",
+    "The project has strict guess for cost."
+   ],
+   [
+    "Temperature is the key limiting factor here.",
+    "Temperature is the key guess here."
+   ]
+  ]
+ },
+ {
+  "word": "particle",
+  "sentences": [
+   "A dust particle floated in the light.",
+   "Scientists study each particle closely.",
+   "The smallest particle cannot be seen."
+  ],
+  "plainMeaning": "a very small piece of matter",
+  "everyday": "tiny piece of matter",
+  "everydays": [
+   "tiny piece",
+   "tiny piece",
+   "tiny piece"
+  ],
+  "hebrew": "חלקיק",
+  "decoys": [
+   "planet",
+   "wave"
+  ],
+  "pairs": [
+   [
+    "A dust tiny piece floated in the light.",
+    "A dust planet floated in the light."
+   ],
+   [
+    "Scientists study each tiny piece closely.",
+    "Scientists study each planet closely."
+   ],
+   [
+    "The smallest tiny piece cannot be seen.",
+    "The smallest wave cannot be seen."
+   ]
+  ]
+ },
+ {
+  "word": "partition",
+  "sentences": [
+   "A glass partition separates the offices.",
+   "The partition of the country caused conflict.",
+   "They built a partition in the room."
+  ],
+  "plainMeaning": "a wall or barrier that divides a space, or the act of dividing",
+  "everyday": "division into parts",
+  "everydays": [
+   "dividing wall",
+   "splitting",
+   "dividing wall"
+  ],
+  "hebrew": "מחיצה",
+  "decoys": [
+   "union",
+   "window"
+  ],
+  "pairs": [
+   [
+    "A glass dividing wall separates the offices.",
+    "A glass union separates the offices."
+   ],
+   [
+    "The splitting of the country caused conflict.",
+    "The union of the country caused conflict."
+   ],
+   [
+    "They built a dividing wall in the room.",
+    "They built a union in the room."
+   ]
+  ]
+ },
+ {
+  "word": "physics",
+  "sentences": [
+   "She teaches physics at school.",
+   "He won a prize in physics.",
+   "Basic physics explains why objects fall."
+  ],
+  "plainMeaning": "the science of matter, energy, force and motion",
+  "everyday": "science of matter and energy",
+  "everydays": [
+   "science of matter and energy",
+   "science of matter and energy",
+   "science of matter and energy"
+  ],
+  "hebrew": "פיזיקה",
+  "decoys": [
+   "biology",
+   "history"
+  ],
+  "pairs": [
+   [
+    "She teaches science of matter and energy at school.",
+    "She teaches history at school."
+   ],
+   [
+    "He won a prize in science of matter and energy.",
+    "He won a prize in biology."
+   ],
+   [
+    "Basic science of matter and energy explains why objects fall.",
+    "Basic history explains why objects fall."
+   ]
+  ]
+ },
+ {
+  "word": "planner",
+  "sentences": [
+   "The city planner designed new parks.",
+   "She wrote it in her daily planner.",
+   "The wedding planner booked the hall."
+  ],
+  "plainMeaning": "a person or tool that organizes what is to be done",
+  "everyday": "person or tool that organizes plans",
+  "everydays": [
+   "organizer",
+   "organizing book",
+   "organizer"
+  ],
+  "hebrew": "מתכנן",
+  "decoys": [
+   "critic",
+   "builder"
+  ],
+  "pairs": [
+   [
+    "The city organizer designed new parks.",
+    "The city critic designed new parks."
+   ],
+   [
+    "She wrote it in her daily organizing book.",
+    "She wrote it in her daily critic."
+   ],
+   [
+    "The wedding organizer booked the hall.",
+    "The wedding builder booked the hall."
+   ]
+  ]
+ },
+ {
+  "word": "portrayal",
+  "sentences": [
+   "The actor's portrayal was widely praised.",
+   "The book gives a fair portrayal of rural life.",
+   "Critics disliked the portrayal of women."
+  ],
+  "plainMeaning": "the way a person or thing is shown in a film, book or picture",
+  "everyday": "way someone is shown",
+  "everydays": [
+   "performance",
+   "picture",
+   "picture"
+  ],
+  "hebrew": "תיאור",
+  "decoys": [
+   "opposite",
+   "rumor"
+  ],
+  "pairs": [
+   [
+    "The actor's performance was widely praised.",
+    "The actor's rumor was widely praised."
+   ],
+   [
+    "The book gives a fair picture of rural life.",
+    "The book gives a fair rumor of rural life."
+   ],
+   [
+    "Critics disliked the picture of women.",
+    "Critics disliked the rumor of women."
+   ]
+  ]
+ },
+ {
+  "word": "practitioner",
+  "sentences": [
+   "The medical practitioner examined her.",
+   "He is a skilled practitioner of law.",
+   "Each practitioner must have a license."
+  ],
+  "plainMeaning": "a person who works in a profession such as medicine or law",
+  "everyday": "person who works in a field",
+  "everydays": [
+   "working professional",
+   "working professional",
+   "working professional"
+  ],
+  "hebrew": "מתרגל",
+  "decoys": [
+   "patient",
+   "student"
+  ],
+  "pairs": [
+   [
+    "The medical working professional examined her.",
+    "The medical patient examined her."
+   ],
+   [
+    "He is a skilled working professional of law.",
+    "He is a skilled student of law."
+   ],
+   [
+    "Each working professional must have a license.",
+    "Each student must have a license."
+   ]
+  ]
+ },
+ {
+  "word": "prediction",
+  "sentences": [
+   "Her prediction came true.",
+   "The scientists made a bold prediction.",
+   "No one believed his prediction."
+  ],
+  "plainMeaning": "a statement about what you think will happen in the future",
+  "everyday": "statement about what will happen",
+  "everydays": [
+   "forecast",
+   "forecast",
+   "forecast"
+  ],
+  "hebrew": "תחזית",
+  "decoys": [
+   "memory",
+   "report"
+  ],
+  "pairs": [
+   [
+    "Her forecast came true.",
+    "Her memory came true."
+   ],
+   [
+    "The scientists made a bold forecast.",
+    "The scientists made a bold report."
+   ],
+   [
+    "No one believed his forecast.",
+    "No one believed his memory."
+   ]
+  ]
+ },
+ {
+  "word": "prejudice",
+  "sentences": [
+   "He faced prejudice because of his accent.",
+   "Education can reduce prejudice.",
+   "The jury showed no prejudice."
+  ],
+  "plainMeaning": "an unfair opinion formed without enough knowledge",
+  "everyday": "unfair opinion without knowledge",
+  "everydays": [
+   "unfair opinion",
+   "unfair opinion",
+   "unfair opinion"
+  ],
+  "hebrew": "דעה קדומה",
+  "decoys": [
+   "respect",
+   "knowledge"
+  ],
+  "pairs": [
+   [
+    "He faced unfair opinion because of his accent.",
+    "He faced respect because of his accent."
+   ],
+   [
+    "Education can reduce unfair opinion.",
+    "Education can reduce knowledge."
+   ],
+   [
+    "The jury showed no unfair opinion.",
+    "The jury showed no respect."
+   ]
+  ]
+ },
+ {
+  "word": "prevalence",
+  "sentences": [
+   "The prevalence of the disease is rising.",
+   "Doctors studied the prevalence of obesity.",
+   "The prevalence of phones surprised her."
+  ],
+  "plainMeaning": "the fact of being common or widespread",
+  "everyday": "how common something is",
+  "everydays": [
+   "commonness",
+   "commonness",
+   "commonness"
+  ],
+  "hebrew": "שכיחות",
+  "decoys": [
+   "rarity",
+   "absence"
+  ],
+  "pairs": [
+   [
+    "The commonness of the disease is rising.",
+    "The rarity of the disease is rising."
+   ],
+   [
+    "Doctors studied the commonness of obesity.",
+    "Doctors studied the absence of obesity."
+   ],
+   [
+    "The commonness of phones surprised her.",
+    "The rarity of phones surprised her."
+   ]
+  ]
+ },
+ {
+  "word": "productivity",
+  "sentences": [
+   "The new tools improved productivity.",
+   "Workers' productivity rose last year.",
+   "Good sleep boosts productivity."
+  ],
+  "plainMeaning": "the rate at which work is done or goods are made",
+  "everyday": "amount produced for the work done",
+  "everydays": [
+   "output per worker",
+   "output",
+   "output per worker"
+  ],
+  "hebrew": "פריון",
+  "decoys": [
+   "laziness",
+   "waste"
+  ],
+  "pairs": [
+   [
+    "The new tools improved output per worker.",
+    "The new tools improved laziness."
+   ],
+   [
+    "Workers' output rose last year.",
+    "Workers' waste rose last year."
+   ],
+   [
+    "Good sleep boosts output per worker.",
+    "Good sleep boosts laziness."
+   ]
+  ]
+ },
+ {
+  "word": "projection",
+  "sentences": [
+   "The sales projection looks good.",
+   "The government released a new projection.",
+   "Her projection was too hopeful."
+  ],
+  "plainMeaning": "an estimate of what will happen based on current facts",
+  "everyday": "estimate of future amounts",
+  "everydays": [
+   "estimate of the future",
+   "estimate of the future",
+   "estimate of the future"
+  ],
+  "hebrew": "תחזית",
+  "decoys": [
+   "memory",
+   "result"
+  ],
+  "pairs": [
+   [
+    "The sales estimate of the future looks good.",
+    "The sales memory looks good."
+   ],
+   [
+    "The government released a new estimate of the future.",
+    "The government released a new memory."
+   ],
+   [
+    "Her estimate of the future was too hopeful.",
+    "Her result was too hopeful."
+   ]
+  ]
+ }
+]

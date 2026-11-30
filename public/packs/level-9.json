@@ -150,16 +150,43 @@
     "hebrew": "רופא"
   },
   {
-    "lemma": "physics",
-    "level": 9,
-    "chillSentence": "He loves reading books about modern physics and space exploration.",
-    "sharpSentence": "Quantum physics explains the behavior of matter at atomic scales.",
-    "l2Rephrase": "Science of matter and energy.",
-    "synonymDistractors": [
-      "Study of life",
-      "Earth geology"
+    "word": "physics",
+    "difficulty": 9,
+    "sentences": [
+      "She teaches physics at school.",
+      "He won a prize in physics.",
+      "Basic physics explains why objects fall."
     ],
-    "l1Hebrew": "פיזיקה"
+    "plainMeaning": "the science of matter, energy, force and motion",
+    "everyday": "science of matter and energy",
+    "everydays": [
+      "science of matter and energy",
+      "science of matter and energy",
+      "science of matter and energy"
+    ],
+    "trueMeaningPair": {
+      "correct": "She teaches science of matter and energy at school.",
+      "flippedLogic": "She teaches history at school."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She teaches science of matter and energy at school.",
+        "flippedLogic": "She teaches history at school."
+      },
+      {
+        "correct": "He won a prize in science of matter and energy.",
+        "flippedLogic": "He won a prize in biology."
+      },
+      {
+        "correct": "Basic science of matter and energy explains why objects fall.",
+        "flippedLogic": "Basic history explains why objects fall."
+      }
+    ],
+    "decoys": [
+      "biology",
+      "history"
+    ],
+    "hebrew": "פיזיקה"
   },
   {
     "lemma": "physiological",
@@ -186,16 +213,43 @@
     "l1Hebrew": "פאי"
   },
   {
-    "lemma": "planner",
-    "level": 9,
-    "chillSentence": "My wedding planner helped us organize the seating arrangements perfectly.",
-    "sharpSentence": "An urban planner designs municipal infrastructure to optimize transportation and sustainable land use.",
-    "l2Rephrase": "person who organizes schedules or events",
-    "synonymDistractors": [
-      "financial investor",
-      "construction builder"
+    "word": "planner",
+    "difficulty": 9,
+    "sentences": [
+      "The city planner designed new parks.",
+      "She wrote it in her daily planner.",
+      "The wedding planner booked the hall."
     ],
-    "l1Hebrew": "מתכנן"
+    "plainMeaning": "a person or tool that organizes what is to be done",
+    "everyday": "person or tool that organizes plans",
+    "everydays": [
+      "organizer",
+      "organizing book",
+      "organizer"
+    ],
+    "trueMeaningPair": {
+      "correct": "The city organizer designed new parks.",
+      "flippedLogic": "The city critic designed new parks."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The city organizer designed new parks.",
+        "flippedLogic": "The city critic designed new parks."
+      },
+      {
+        "correct": "She wrote it in her daily organizing book.",
+        "flippedLogic": "She wrote it in her daily critic."
+      },
+      {
+        "correct": "The wedding organizer booked the hall.",
+        "flippedLogic": "The wedding builder booked the hall."
+      }
+    ],
+    "decoys": [
+      "critic",
+      "builder"
+    ],
+    "hebrew": "מתכנן"
   },
   {
     "word": "plantation",
@@ -490,16 +544,43 @@
     "hebrew": "לתאר / להציג"
   },
   {
-    "lemma": "portrayal",
-    "level": 9,
-    "chillSentence": "Her portrayal of the queen was very impressive.",
-    "sharpSentence": "The historical portrayal of the scientific revolution requires careful textual analysis.",
-    "l2Rephrase": "how someone or something is shown",
-    "synonymDistractors": [
-      "a sudden failure",
-      "a quiet exit"
+    "word": "portrayal",
+    "difficulty": 9,
+    "sentences": [
+      "The actor's portrayal was widely praised.",
+      "The book gives a fair portrayal of rural life.",
+      "Critics disliked the portrayal of women."
     ],
-    "l1Hebrew": "תיאור"
+    "plainMeaning": "the way a person or thing is shown in a film, book or picture",
+    "everyday": "way someone is shown",
+    "everydays": [
+      "performance",
+      "picture",
+      "picture"
+    ],
+    "trueMeaningPair": {
+      "correct": "The actor's performance was widely praised.",
+      "flippedLogic": "The actor's rumor was widely praised."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The actor's performance was widely praised.",
+        "flippedLogic": "The actor's rumor was widely praised."
+      },
+      {
+        "correct": "The book gives a fair picture of rural life.",
+        "flippedLogic": "The book gives a fair rumor of rural life."
+      },
+      {
+        "correct": "Critics disliked the picture of women.",
+        "flippedLogic": "Critics disliked the rumor of women."
+      }
+    ],
+    "decoys": [
+      "opposite",
+      "rumor"
+    ],
+    "hebrew": "תיאור"
   },
   {
     "lemma": "positively",
@@ -616,16 +697,43 @@
     "hebrew": "אבקה"
   },
   {
-    "lemma": "practitioner",
-    "level": 9,
-    "chillSentence": "The friendly medical practitioner checked my sore throat.",
-    "sharpSentence": "Experienced clinical practitioners must adhere to strict ethical and safety guidelines.",
-    "l2Rephrase": "someone who works in a profession",
-    "synonymDistractors": [
-      "a casual observer",
-      "a lazy student"
+    "word": "practitioner",
+    "difficulty": 9,
+    "sentences": [
+      "The medical practitioner examined her.",
+      "He is a skilled practitioner of law.",
+      "Each practitioner must have a license."
     ],
-    "l1Hebrew": "מתרגל / עוסק במקצוע"
+    "plainMeaning": "a person who works in a profession such as medicine or law",
+    "everyday": "person who works in a field",
+    "everydays": [
+      "working professional",
+      "working professional",
+      "working professional"
+    ],
+    "trueMeaningPair": {
+      "correct": "The medical working professional examined her.",
+      "flippedLogic": "The medical patient examined her."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The medical working professional examined her.",
+        "flippedLogic": "The medical patient examined her."
+      },
+      {
+        "correct": "He is a skilled working professional of law.",
+        "flippedLogic": "He is a skilled student of law."
+      },
+      {
+        "correct": "Each working professional must have a license.",
+        "flippedLogic": "Each student must have a license."
+      }
+    ],
+    "decoys": [
+      "patient",
+      "student"
+    ],
+    "hebrew": "מתרגל"
   },
   {
     "word": "pragmatic",
@@ -771,16 +879,43 @@
     "hebrew": "טורף"
   },
   {
-    "lemma": "prediction",
-    "level": 9,
-    "chillSentence": "Her prediction about the winning football team was correct.",
-    "sharpSentence": "Machine learning models improve prediction accuracy using historical weather data.",
-    "l2Rephrase": "guess about what will happen",
-    "synonymDistractors": [
-      "historical record",
-      "random observation"
+    "word": "prediction",
+    "difficulty": 9,
+    "sentences": [
+      "Her prediction came true.",
+      "The scientists made a bold prediction.",
+      "No one believed his prediction."
     ],
-    "l1Hebrew": "חיזוי"
+    "plainMeaning": "a statement about what you think will happen in the future",
+    "everyday": "statement about what will happen",
+    "everydays": [
+      "forecast",
+      "forecast",
+      "forecast"
+    ],
+    "trueMeaningPair": {
+      "correct": "Her forecast came true.",
+      "flippedLogic": "Her memory came true."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Her forecast came true.",
+        "flippedLogic": "Her memory came true."
+      },
+      {
+        "correct": "The scientists made a bold forecast.",
+        "flippedLogic": "The scientists made a bold report."
+      },
+      {
+        "correct": "No one believed his forecast.",
+        "flippedLogic": "No one believed his memory."
+      }
+    ],
+    "decoys": [
+      "memory",
+      "report"
+    ],
+    "hebrew": "תחזית"
   },
   {
     "word": "predominantly",
@@ -817,16 +952,43 @@
     "hebrew": "בעיקר / ברובו"
   },
   {
-    "lemma": "prejudice",
-    "level": 9,
-    "chillSentence": "Education helps people overcome cultural prejudice and social division.",
-    "sharpSentence": "Researchers study implicit bias to understand how racial prejudice affects hiring.",
-    "l2Rephrase": "unfair opinion not based on fact",
-    "synonymDistractors": [
-      "objective analysis",
-      "informed judgment"
+    "word": "prejudice",
+    "difficulty": 9,
+    "sentences": [
+      "He faced prejudice because of his accent.",
+      "Education can reduce prejudice.",
+      "The jury showed no prejudice."
     ],
-    "l1Hebrew": "דעה קדומה"
+    "plainMeaning": "an unfair opinion formed without enough knowledge",
+    "everyday": "unfair opinion without knowledge",
+    "everydays": [
+      "unfair opinion",
+      "unfair opinion",
+      "unfair opinion"
+    ],
+    "trueMeaningPair": {
+      "correct": "He faced unfair opinion because of his accent.",
+      "flippedLogic": "He faced respect because of his accent."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He faced unfair opinion because of his accent.",
+        "flippedLogic": "He faced respect because of his accent."
+      },
+      {
+        "correct": "Education can reduce unfair opinion.",
+        "flippedLogic": "Education can reduce knowledge."
+      },
+      {
+        "correct": "The jury showed no unfair opinion.",
+        "flippedLogic": "The jury showed no respect."
+      }
+    ],
+    "decoys": [
+      "respect",
+      "knowledge"
+    ],
+    "hebrew": "דעה קדומה"
   },
   {
     "word": "preliminary",
@@ -897,16 +1059,43 @@
     "hebrew": "להניח"
   },
   {
-    "lemma": "prevalence",
-    "level": 9,
-    "chillSentence": "The high prevalence of smartphones changed how teenagers communicate daily.",
-    "sharpSentence": "Public health officials monitor the increasing prevalence of antibiotic-resistant bacteria strains.",
-    "l2Rephrase": "how common something is",
-    "synonymDistractors": [
-      "scarce occurrence",
-      "complete absence"
+    "word": "prevalence",
+    "difficulty": 9,
+    "sentences": [
+      "The prevalence of the disease is rising.",
+      "Doctors studied the prevalence of obesity.",
+      "The prevalence of phones surprised her."
     ],
-    "l1Hebrew": "שכיחות"
+    "plainMeaning": "the fact of being common or widespread",
+    "everyday": "how common something is",
+    "everydays": [
+      "commonness",
+      "commonness",
+      "commonness"
+    ],
+    "trueMeaningPair": {
+      "correct": "The commonness of the disease is rising.",
+      "flippedLogic": "The rarity of the disease is rising."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The commonness of the disease is rising.",
+        "flippedLogic": "The rarity of the disease is rising."
+      },
+      {
+        "correct": "Doctors studied the commonness of obesity.",
+        "flippedLogic": "Doctors studied the absence of obesity."
+      },
+      {
+        "correct": "The commonness of phones surprised her.",
+        "flippedLogic": "The rarity of phones surprised her."
+      }
+    ],
+    "decoys": [
+      "rarity",
+      "absence"
+    ],
+    "hebrew": "שכיחות"
   },
   {
     "word": "prey",
@@ -1113,16 +1302,43 @@
     "hebrew": "פורה / יעיל"
   },
   {
-    "lemma": "productivity",
-    "level": 9,
-    "chillSentence": "Taking short breaks can actually improve your daily productivity levels.",
-    "sharpSentence": "Economists analyze how technological innovations directly impact national labor productivity and growth.",
-    "l2Rephrase": "the rate of efficient output",
-    "synonymDistractors": [
-      "total exhaustion",
-      "financial debt"
+    "word": "productivity",
+    "difficulty": 9,
+    "sentences": [
+      "The new tools improved productivity.",
+      "Workers' productivity rose last year.",
+      "Good sleep boosts productivity."
     ],
-    "l1Hebrew": "פּוֹרִיוּת / יְעִילוּת"
+    "plainMeaning": "the rate at which work is done or goods are made",
+    "everyday": "amount produced for the work done",
+    "everydays": [
+      "output per worker",
+      "output",
+      "output per worker"
+    ],
+    "trueMeaningPair": {
+      "correct": "The new tools improved output per worker.",
+      "flippedLogic": "The new tools improved laziness."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The new tools improved output per worker.",
+        "flippedLogic": "The new tools improved laziness."
+      },
+      {
+        "correct": "Workers' output rose last year.",
+        "flippedLogic": "Workers' waste rose last year."
+      },
+      {
+        "correct": "Good sleep boosts output per worker.",
+        "flippedLogic": "Good sleep boosts laziness."
+      }
+    ],
+    "decoys": [
+      "laziness",
+      "waste"
+    ],
+    "hebrew": "פריון"
   },
   {
     "lemma": "profound",
@@ -1162,17 +1378,43 @@
     "l1Hebrew": "פרוגרסיבי"
   },
   {
-    "lemma": "projection",
-    "level": 9,
-    "style": "neutral",
-    "chillSentence": "The company created a projection of sales for next year.",
-    "sharpSentence": "Climate models rely on accurate carbon emission projection to forecast future global temperatures.",
-    "l2Rephrase": "an estimate of future situations",
-    "synonymDistractors": [
-      "historical record",
-      "physical barrier"
+    "word": "projection",
+    "difficulty": 9,
+    "sentences": [
+      "The sales projection looks good.",
+      "The government released a new projection.",
+      "Her projection was too hopeful."
     ],
-    "l1Hebrew": "תחזית"
+    "plainMeaning": "an estimate of what will happen based on current facts",
+    "everyday": "estimate of future amounts",
+    "everydays": [
+      "estimate of the future",
+      "estimate of the future",
+      "estimate of the future"
+    ],
+    "trueMeaningPair": {
+      "correct": "The sales estimate of the future looks good.",
+      "flippedLogic": "The sales memory looks good."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The sales estimate of the future looks good.",
+        "flippedLogic": "The sales memory looks good."
+      },
+      {
+        "correct": "The government released a new estimate of the future.",
+        "flippedLogic": "The government released a new memory."
+      },
+      {
+        "correct": "Her estimate of the future was too hopeful.",
+        "flippedLogic": "Her result was too hopeful."
+      }
+    ],
+    "decoys": [
+      "memory",
+      "result"
+    ],
+    "hebrew": "תחזית"
   },
   {
     "word": "prominent",

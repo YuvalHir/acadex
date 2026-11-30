@@ -4331,17 +4331,43 @@
     "hebrew": "פרדוקס"
   },
   {
-    "lemma": "parameter",
-    "level": 8,
-    "levelInteger": 8,
-    "chillSentence": "We must stay within the budget parameter for this project.",
-    "sharpSentence": "The algorithm adjusts its output based on each specific input parameter.",
-    "l2Rephrase": "A defining boundary or limit.",
-    "synonymDistractors": [
-      "Perimeter",
-      "Promoter"
+    "word": "parameter",
+    "difficulty": 8,
+    "sentences": [
+      "Set each parameter before the test.",
+      "The project has strict parameter for cost.",
+      "Temperature is the key parameter here."
     ],
-    "l1Hebrew": "פרמטר"
+    "plainMeaning": "a fixed limit or factor that defines how something works",
+    "everyday": "fixed limit or factor",
+    "everydays": [
+      "limiting factor",
+      "limit",
+      "limiting factor"
+    ],
+    "trueMeaningPair": {
+      "correct": "Set each limiting factor before the test.",
+      "flippedLogic": "Set each result before the test."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Set each limiting factor before the test.",
+        "flippedLogic": "Set each result before the test."
+      },
+      {
+        "correct": "The project has strict limit for cost.",
+        "flippedLogic": "The project has strict guess for cost."
+      },
+      {
+        "correct": "Temperature is the key limiting factor here.",
+        "flippedLogic": "Temperature is the key guess here."
+      }
+    ],
+    "decoys": [
+      "result",
+      "guess"
+    ],
+    "hebrew": "פרמטר"
   },
   {
     "word": "parcel",
@@ -4495,30 +4521,82 @@
     "hebrew": "חלקית"
   },
   {
-    "lemma": "particle",
-    "level": 8,
-    "partOfSpeech": "noun",
-    "chillSentence": "A tiny dust particle landed directly on my phone screen.",
-    "sharpSentence": "Physicists accelerated a subatomic particle to near the speed of light.",
-    "l2Rephrase": "an extremely small piece of matter",
-    "synonymDistractors": [
-      "huge wave",
-      "solid block"
+    "word": "particle",
+    "difficulty": 8,
+    "sentences": [
+      "A dust particle floated in the light.",
+      "Scientists study each particle closely.",
+      "The smallest particle cannot be seen."
     ],
-    "l1Hebrew": "חלקיק"
+    "plainMeaning": "a very small piece of matter",
+    "everyday": "tiny piece of matter",
+    "everydays": [
+      "tiny piece",
+      "tiny piece",
+      "tiny piece"
+    ],
+    "trueMeaningPair": {
+      "correct": "A dust tiny piece floated in the light.",
+      "flippedLogic": "A dust planet floated in the light."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A dust tiny piece floated in the light.",
+        "flippedLogic": "A dust planet floated in the light."
+      },
+      {
+        "correct": "Scientists study each tiny piece closely.",
+        "flippedLogic": "Scientists study each planet closely."
+      },
+      {
+        "correct": "The smallest tiny piece cannot be seen.",
+        "flippedLogic": "The smallest wave cannot be seen."
+      }
+    ],
+    "decoys": [
+      "planet",
+      "wave"
+    ],
+    "hebrew": "חלקיק"
   },
   {
-    "lemma": "partition",
-    "level": 8,
-    "partOfSpeech": "noun",
-    "chillSentence": "They built a wooden partition to separate the shared office.",
-    "sharpSentence": "The hard drive was divided into a logical partition for backup storage.",
-    "l2Rephrase": "a wall dividing a space into sections",
-    "synonymDistractors": [
-      "wide open field",
-      "empty hallway"
+    "word": "partition",
+    "difficulty": 8,
+    "sentences": [
+      "A glass partition separates the offices.",
+      "The partition of the country caused conflict.",
+      "They built a partition in the room."
     ],
-    "l1Hebrew": "מחיצה"
+    "plainMeaning": "a wall or barrier that divides a space, or the act of dividing",
+    "everyday": "division into parts",
+    "everydays": [
+      "dividing wall",
+      "splitting",
+      "dividing wall"
+    ],
+    "trueMeaningPair": {
+      "correct": "A glass dividing wall separates the offices.",
+      "flippedLogic": "A glass union separates the offices."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A glass dividing wall separates the offices.",
+        "flippedLogic": "A glass union separates the offices."
+      },
+      {
+        "correct": "The splitting of the country caused conflict.",
+        "flippedLogic": "The union of the country caused conflict."
+      },
+      {
+        "correct": "They built a dividing wall in the room.",
+        "flippedLogic": "They built a union in the room."
+      }
+    ],
+    "decoys": [
+      "union",
+      "window"
+    ],
+    "hebrew": "מחיצה"
   },
   {
     "word": "pathway",
