@@ -1,0 +1,410 @@
+[
+ {
+  "word": "complement",
+  "sentences": [
+   "Red wine is the perfect complement to the meal.",
+   "Her skills are a good complement to his.",
+   "The scarf is a nice complement to the coat."
+  ],
+  "plainMeaning": "something that goes well with another thing and makes it complete",
+  "everyday": "something that completes another thing",
+  "everydays": [
+   "finishing touch",
+   "perfect match",
+   "finishing touch"
+  ],
+  "hebrew": "משלים",
+  "decoys": [
+   "rival",
+   "copy"
+  ],
+  "pairs": [
+   [
+    "Red wine is the perfect finishing touch to the meal.",
+    "Red wine is the perfect rival to the meal."
+   ],
+   [
+    "Her skills are a good perfect match to his.",
+    "Her skills are a good rival to his."
+   ],
+   [
+    "The scarf is a nice finishing touch to the coat.",
+    "The scarf is a nice copy to the coat."
+   ]
+  ]
+ },
+ {
+  "word": "conception",
+  "sentences": [
+   "Her conception of justice is clear.",
+   "The conception of the project took a year.",
+   "His conception of success has changed."
+  ],
+  "plainMeaning": "the forming of an idea in your mind, or the start of life",
+  "everyday": "forming of an idea or beginning of life",
+  "everydays": [
+   "idea",
+   "forming",
+   "idea"
+  ],
+  "hebrew": "תפיסה",
+  "decoys": [
+   "death",
+   "memory"
+  ],
+  "pairs": [
+   [
+    "Her idea of justice is clear.",
+    "Her death of justice is clear."
+   ],
+   [
+    "The forming of the project took a year.",
+    "The memory of the project took a year."
+   ],
+   [
+    "His idea of success has changed.",
+    "His memory of success has changed."
+   ]
+  ]
+ },
+ {
+  "word": "consonant",
+  "sentences": [
+   "The letter B is a consonant.",
+   "Each word begins with a consonant.",
+   "The child could not say the consonant."
+  ],
+  "plainMeaning": "a speech sound made by blocking air, such as b or t",
+  "everyday": "speech sound that is not a vowel",
+  "everydays": [
+   "speech sound that is not a vowel",
+   "sound that is not a vowel",
+   "sound that is not a vowel"
+  ],
+  "hebrew": "עיצור",
+  "decoys": [
+   "vowel",
+   "sentence"
+  ],
+  "pairs": [
+   [
+    "The letter B is a speech sound that is not a vowel.",
+    "The letter B is a vowel."
+   ],
+   [
+    "Each word begins with a sound that is not a vowel.",
+    "Each word begins with a sentence."
+   ],
+   [
+    "The child could not say the sound that is not a vowel.",
+    "The child could not say the sentence."
+   ]
+  ]
+ },
+ {
+  "word": "convergence",
+  "sentences": [
+   "The convergence of the two rivers formed a lake.",
+   "The convergence of technologies changed media.",
+   "We saw a convergence of ideas."
+  ],
+  "plainMeaning": "the act of coming together from different directions",
+  "everyday": "coming together at one point",
+  "everydays": [
+   "coming together",
+   "coming together",
+   "coming together"
+  ],
+  "hebrew": "התכנסות",
+  "decoys": [
+   "separation",
+   "collapse"
+  ],
+  "pairs": [
+   [
+    "The coming together of the two rivers formed a lake.",
+    "The separation of the two rivers formed a lake."
+   ],
+   [
+    "The coming together of technologies changed media.",
+    "The collapse of technologies changed media."
+   ],
+   [
+    "We saw a coming together of ideas.",
+    "We saw a separation of ideas."
+   ]
+  ]
+ },
+ {
+  "word": "disability",
+  "sentences": [
+   "He lives with a disability.",
+   "The law protects people with a disability.",
+   "Her disability did not stop her from working."
+  ],
+  "plainMeaning": "a condition that limits what a person can do",
+  "everyday": "physical or mental condition that limits activity",
+  "everydays": [
+   "lasting condition",
+   "lasting condition",
+   "lasting condition"
+  ],
+  "hebrew": "מוגבלות",
+  "decoys": [
+   "talent",
+   "illness"
+  ],
+  "pairs": [
+   [
+    "He lives with a lasting condition.",
+    "He lives with a talent."
+   ],
+   [
+    "The law protects people with a lasting condition.",
+    "The law protects people with a talent."
+   ],
+   [
+    "Her lasting condition did not stop her from working.",
+    "Her talent did not stop her from working."
+   ]
+  ]
+ },
+ {
+  "word": "discourse",
+  "sentences": [
+   "Public discourse has become angry.",
+   "The professor wrote a long discourse on ethics.",
+   "Political discourse shapes opinion."
+  ],
+  "plainMeaning": "serious spoken or written discussion of a subject",
+  "everyday": "long formal talk or writing",
+  "everydays": [
+   "serious discussion",
+   "serious talk",
+   "serious discussion"
+  ],
+  "hebrew": "שיח",
+  "decoys": [
+   "silence",
+   "joke"
+  ],
+  "pairs": [
+   [
+    "Public serious discussion has become angry.",
+    "Public silence has become angry."
+   ],
+   [
+    "The professor wrote a long serious talk on ethics.",
+    "The professor wrote a long joke on ethics."
+   ],
+   [
+    "Political serious discussion shapes opinion.",
+    "Political silence shapes opinion."
+   ]
+  ]
+ },
+ {
+  "word": "disturbance",
+  "sentences": [
+   "The police were called to a disturbance.",
+   "The disturbance woke the whole street.",
+   "There was a small disturbance outside."
+  ],
+  "plainMeaning": "something that interrupts the normal calm of a situation",
+  "everyday": "something that interrupts calm",
+  "everydays": [
+   "noisy interruption",
+   "noisy interruption",
+   "interruption"
+  ],
+  "hebrew": "הפרעה",
+  "decoys": [
+   "calm",
+   "celebration"
+  ],
+  "pairs": [
+   [
+    "The police were called to a noisy interruption.",
+    "The police were called to a calm."
+   ],
+   [
+    "The noisy interruption woke the whole street.",
+    "The celebration woke the whole street."
+   ],
+   [
+    "There was a small interruption outside.",
+    "There was a small celebration outside."
+   ]
+  ]
+ },
+ {
+  "word": "domain",
+  "sentences": [
+   "Law is her domain.",
+   "This question is outside my domain.",
+   "The Internet is now a public domain."
+  ],
+  "plainMeaning": "a particular area of knowledge or activity",
+  "everyday": "area of activity or knowledge",
+  "everydays": [
+   "field",
+   "field",
+   "area"
+  ],
+  "hebrew": "תחום",
+  "decoys": [
+   "rule",
+   "tool"
+  ],
+  "pairs": [
+   [
+    "Law is her field.",
+    "Law is her rule."
+   ],
+   [
+    "This question is outside my field.",
+    "This question is outside my tool."
+   ],
+   [
+    "The Internet is now a public area.",
+    "The Internet is now a public tool."
+   ]
+  ]
+ },
+ {
+  "word": "duration",
+  "sentences": [
+   "The duration of the film is two hours.",
+   "Check the duration of the course.",
+   "The pain was short in duration."
+  ],
+  "plainMeaning": "the length of time that something lasts",
+  "everyday": "length of time",
+  "everydays": [
+   "length of time",
+   "length of time",
+   "length of time"
+  ],
+  "hebrew": "משך",
+  "decoys": [
+   "start",
+   "result"
+  ],
+  "pairs": [
+   [
+    "The length of time of the film is two hours.",
+    "The start of the film is two hours."
+   ],
+   [
+    "Check the length of time of the course.",
+    "Check the result of the course."
+   ],
+   [
+    "The pain was short in length of time.",
+    "The pain was short in result."
+   ]
+  ]
+ },
+ {
+  "word": "ecology",
+  "sentences": [
+   "She studies marine ecology.",
+   "Basic ecology shows how species depend on each other.",
+   "His degree is in ecology."
+  ],
+  "plainMeaning": "the study of how living things relate to their surroundings",
+  "everyday": "study of living things and their environment",
+  "everydays": [
+   "science of nature systems",
+   "science of nature systems",
+   "science of nature systems"
+  ],
+  "hebrew": "אקולוגיה",
+  "decoys": [
+   "economics",
+   "astronomy"
+  ],
+  "pairs": [
+   [
+    "She studies marine science of nature systems.",
+    "She studies marine economics."
+   ],
+   [
+    "Basic science of nature systems shows how species depend on each other.",
+    "Basic economics shows how species depend on each other."
+   ],
+   [
+    "His degree is in science of nature systems.",
+    "His degree is in astronomy."
+   ]
+  ]
+ },
+ {
+  "word": "economist",
+  "sentences": [
+   "The economist predicted slower growth.",
+   "A famous economist gave the lecture.",
+   "The economist studied inflation."
+  ],
+  "plainMeaning": "an expert who studies how money, trade and industry work",
+  "everyday": "expert on money and trade",
+  "everydays": [
+   "expert on money",
+   "expert on money",
+   "expert on money"
+  ],
+  "hebrew": "כלכלן",
+  "decoys": [
+   "doctor",
+   "farmer"
+  ],
+  "pairs": [
+   [
+    "The expert on money predicted slower growth.",
+    "The doctor predicted slower growth."
+   ],
+   [
+    "A famous expert on money gave the lecture.",
+    "A famous doctor gave the lecture."
+   ],
+   [
+    "The expert on money studied inflation.",
+    "The farmer studied inflation."
+   ]
+  ]
+ },
+ {
+  "word": "elite",
+  "sentences": [
+   "The country is ruled by a small elite.",
+   "The elite controls most of the wealth.",
+   "Only the elite can join this club."
+  ],
+  "plainMeaning": "the best or most powerful people in a group",
+  "everyday": "most powerful or best group",
+  "everydays": [
+   "powerful group",
+   "powerful group",
+   "top group"
+  ],
+  "hebrew": "אליטה",
+  "decoys": [
+   "majority",
+   "beginners"
+  ],
+  "pairs": [
+   [
+    "The country is ruled by a small powerful group.",
+    "The country is ruled by a small majority."
+   ],
+   [
+    "The powerful group controls most of the wealth.",
+    "The majority controls most of the wealth."
+   ],
+   [
+    "Only the top group can join this club.",
+    "Only the beginners can join this club."
+   ]
+  ]
+ }
+]

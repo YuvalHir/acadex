@@ -78,16 +78,43 @@
     "hebrew": "מוכשר"
   },
   {
-    "lemma": "complement",
-    "level": 6,
-    "chillSentence": "That red scarf is a great complement to your black coat.",
-    "sharpSentence": "The new software update serves as a perfect complement to our existing security infrastructure.",
-    "l2Rephrase": "something that completes or enhances",
-    "synonymDistractors": [
-      "a direct contrast",
-      "a polite praise"
+    "word": "complement",
+    "difficulty": 6,
+    "sentences": [
+      "Red wine is the perfect complement to the meal.",
+      "Her skills are a good complement to his.",
+      "The scarf is a nice complement to the coat."
     ],
-    "l1Hebrew": "להשלים, תוספת משלימה"
+    "plainMeaning": "something that goes well with another thing and makes it complete",
+    "everyday": "something that completes another thing",
+    "everydays": [
+      "finishing touch",
+      "perfect match",
+      "finishing touch"
+    ],
+    "trueMeaningPair": {
+      "correct": "Red wine is the perfect finishing touch to the meal.",
+      "flippedLogic": "Red wine is the perfect rival to the meal."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Red wine is the perfect finishing touch to the meal.",
+        "flippedLogic": "Red wine is the perfect rival to the meal."
+      },
+      {
+        "correct": "Her skills are a good perfect match to his.",
+        "flippedLogic": "Her skills are a good rival to his."
+      },
+      {
+        "correct": "The scarf is a nice finishing touch to the coat.",
+        "flippedLogic": "The scarf is a nice copy to the coat."
+      }
+    ],
+    "decoys": [
+      "rival",
+      "copy"
+    ],
+    "hebrew": "משלים"
   },
   {
     "word": "complication",
@@ -304,16 +331,43 @@
     "l1Hebrew": "להרהר, להעלות על הדעת"
   },
   {
-    "lemma": "conception",
-    "level": 6,
-    "chillSentence": "My initial conception of the project changed completely after discussion.",
-    "sharpSentence": "The initial conception of the experiment relied on flawed assumptions about cellular growth.",
-    "l2Rephrase": "an idea or initial understanding",
-    "synonymDistractors": [
-      "a physical barrier",
-      "a final result"
+    "word": "conception",
+    "difficulty": 6,
+    "sentences": [
+      "Her conception of justice is clear.",
+      "The conception of the project took a year.",
+      "His conception of success has changed."
     ],
-    "l1Hebrew": "תפיסה, מושג"
+    "plainMeaning": "the forming of an idea in your mind, or the start of life",
+    "everyday": "forming of an idea or beginning of life",
+    "everydays": [
+      "idea",
+      "forming",
+      "idea"
+    ],
+    "trueMeaningPair": {
+      "correct": "Her idea of justice is clear.",
+      "flippedLogic": "Her death of justice is clear."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Her idea of justice is clear.",
+        "flippedLogic": "Her death of justice is clear."
+      },
+      {
+        "correct": "The forming of the project took a year.",
+        "flippedLogic": "The memory of the project took a year."
+      },
+      {
+        "correct": "His idea of success has changed.",
+        "flippedLogic": "His memory of success has changed."
+      }
+    ],
+    "decoys": [
+      "death",
+      "memory"
+    ],
+    "hebrew": "תפיסה"
   },
   {
     "lemma": "conceptual",
@@ -785,16 +839,43 @@
     "hebrew": "לשמר"
   },
   {
-    "lemma": "consonant",
-    "level": 6,
-    "chillSentence": "The letter 'b' is a common consonant in English words.",
-    "sharpSentence": "Phonetic analysis categorizes sounds into vowels and consonant phonemes based on vocal tract obstruction.",
-    "l2Rephrase": "speech sound made by blocking air",
-    "synonymDistractors": [
-      "vowel sound",
-      "silent letter"
+    "word": "consonant",
+    "difficulty": 6,
+    "sentences": [
+      "The letter B is a consonant.",
+      "Each word begins with a consonant.",
+      "The child could not say the consonant."
     ],
-    "l1Hebrew": "עיצור"
+    "plainMeaning": "a speech sound made by blocking air, such as b or t",
+    "everyday": "speech sound that is not a vowel",
+    "everydays": [
+      "speech sound that is not a vowel",
+      "sound that is not a vowel",
+      "sound that is not a vowel"
+    ],
+    "trueMeaningPair": {
+      "correct": "The letter B is a speech sound that is not a vowel.",
+      "flippedLogic": "The letter B is a vowel."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The letter B is a speech sound that is not a vowel.",
+        "flippedLogic": "The letter B is a vowel."
+      },
+      {
+        "correct": "Each word begins with a sound that is not a vowel.",
+        "flippedLogic": "Each word begins with a sentence."
+      },
+      {
+        "correct": "The child could not say the sound that is not a vowel.",
+        "flippedLogic": "The child could not say the sentence."
+      }
+    ],
+    "decoys": [
+      "vowel",
+      "sentence"
+    ],
+    "hebrew": "עיצור"
   },
   {
     "word": "constitution",
@@ -1260,16 +1341,43 @@
     "hebrew": "מחלוקת"
   },
   {
-    "lemma": "convergence",
-    "level": 6,
-    "chillSentence": "We watched the convergence of two rivers during our hike.",
-    "sharpSentence": "The rapid convergence of telecommunications and computing transformed modern digital infrastructure.",
-    "l2Rephrase": "Coming together at the same point.",
-    "synonymDistractors": [
-      "Separation",
-      "Expansion"
+    "word": "convergence",
+    "difficulty": 6,
+    "sentences": [
+      "The convergence of the two rivers formed a lake.",
+      "The convergence of technologies changed media.",
+      "We saw a convergence of ideas."
     ],
-    "l1Hebrew": "התכנסות"
+    "plainMeaning": "the act of coming together from different directions",
+    "everyday": "coming together at one point",
+    "everydays": [
+      "coming together",
+      "coming together",
+      "coming together"
+    ],
+    "trueMeaningPair": {
+      "correct": "The coming together of the two rivers formed a lake.",
+      "flippedLogic": "The separation of the two rivers formed a lake."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The coming together of the two rivers formed a lake.",
+        "flippedLogic": "The separation of the two rivers formed a lake."
+      },
+      {
+        "correct": "The coming together of technologies changed media.",
+        "flippedLogic": "The collapse of technologies changed media."
+      },
+      {
+        "correct": "We saw a coming together of ideas.",
+        "flippedLogic": "We saw a separation of ideas."
+      }
+    ],
+    "decoys": [
+      "separation",
+      "collapse"
+    ],
+    "hebrew": "התכנסות"
   },
   {
     "lemma": "coordinate",
@@ -3207,16 +3315,43 @@
     "l1Hebrew": "הנחיה"
   },
   {
-    "lemma": "disability",
-    "level": 6,
-    "chillSentence": "Our local library has good access for people with any disability.",
-    "sharpSentence": "The Americans with Disabilities Act protects individuals with a physical or cognitive disability.",
-    "l2Rephrase": "A physical or mental impairment",
-    "synonymDistractors": [
-      "athletic talent",
-      "temporary illness"
+    "word": "disability",
+    "difficulty": 6,
+    "sentences": [
+      "He lives with a disability.",
+      "The law protects people with a disability.",
+      "Her disability did not stop her from working."
     ],
-    "l1Hebrew": "מוגבלות"
+    "plainMeaning": "a condition that limits what a person can do",
+    "everyday": "physical or mental condition that limits activity",
+    "everydays": [
+      "lasting condition",
+      "lasting condition",
+      "lasting condition"
+    ],
+    "trueMeaningPair": {
+      "correct": "He lives with a lasting condition.",
+      "flippedLogic": "He lives with a talent."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He lives with a lasting condition.",
+        "flippedLogic": "He lives with a talent."
+      },
+      {
+        "correct": "The law protects people with a lasting condition.",
+        "flippedLogic": "The law protects people with a talent."
+      },
+      {
+        "correct": "Her lasting condition did not stop her from working.",
+        "flippedLogic": "Her talent did not stop her from working."
+      }
+    ],
+    "decoys": [
+      "talent",
+      "illness"
+    ],
+    "hebrew": "מוגבלות"
   },
   {
     "word": "disadvantage",
@@ -3271,17 +3406,43 @@
     "l1Hebrew": "שחרור, פריקה"
   },
   {
-    "lemma": "discourse",
-    "level": 6,
-    "levelInteger": 6,
-    "chillSentence": "They had a polite discourse about the best way to cook pasta.",
-    "sharpSentence": "Academic discourse often involves rigorous debate surrounding newly published theoretical frameworks.",
-    "l2Rephrase": "written or spoken communication",
-    "synonymDistractors": [
-      "silent observation",
-      "physical exercise"
+    "word": "discourse",
+    "difficulty": 6,
+    "sentences": [
+      "Public discourse has become angry.",
+      "The professor wrote a long discourse on ethics.",
+      "Political discourse shapes opinion."
     ],
-    "l1Hebrew": "שיח, דיון"
+    "plainMeaning": "serious spoken or written discussion of a subject",
+    "everyday": "long formal talk or writing",
+    "everydays": [
+      "serious discussion",
+      "serious talk",
+      "serious discussion"
+    ],
+    "trueMeaningPair": {
+      "correct": "Public serious discussion has become angry.",
+      "flippedLogic": "Public silence has become angry."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Public serious discussion has become angry.",
+        "flippedLogic": "Public silence has become angry."
+      },
+      {
+        "correct": "The professor wrote a long serious talk on ethics.",
+        "flippedLogic": "The professor wrote a long joke on ethics."
+      },
+      {
+        "correct": "Political serious discussion shapes opinion.",
+        "flippedLogic": "Political silence shapes opinion."
+      }
+    ],
+    "decoys": [
+      "silence",
+      "joke"
+    ],
+    "hebrew": "שיח"
   },
   {
     "lemma": "discrete",
@@ -3479,17 +3640,43 @@
     "hebrew": "חלוקה"
   },
   {
-    "lemma": "disturbance",
-    "level": 6,
-    "levelInteger": 6,
-    "chillSentence": "A loud noise outside caused a brief disturbance during our dinner.",
-    "sharpSentence": "Atmospheric disturbance can disrupt satellite communication signals during solar storms.",
-    "l2Rephrase": "something that interrupts peace",
-    "synonymDistractors": [
-      "complete silence",
-      "helpful assistance"
+    "word": "disturbance",
+    "difficulty": 6,
+    "sentences": [
+      "The police were called to a disturbance.",
+      "The disturbance woke the whole street.",
+      "There was a small disturbance outside."
     ],
-    "l1Hebrew": "הפרעה, מטרד"
+    "plainMeaning": "something that interrupts the normal calm of a situation",
+    "everyday": "something that interrupts calm",
+    "everydays": [
+      "noisy interruption",
+      "noisy interruption",
+      "interruption"
+    ],
+    "trueMeaningPair": {
+      "correct": "The police were called to a noisy interruption.",
+      "flippedLogic": "The police were called to a calm."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The police were called to a noisy interruption.",
+        "flippedLogic": "The police were called to a calm."
+      },
+      {
+        "correct": "The noisy interruption woke the whole street.",
+        "flippedLogic": "The celebration woke the whole street."
+      },
+      {
+        "correct": "There was a small interruption outside.",
+        "flippedLogic": "There was a small celebration outside."
+      }
+    ],
+    "decoys": [
+      "calm",
+      "celebration"
+    ],
+    "hebrew": "הפרעה"
   },
   {
     "word": "diverse",
@@ -3526,16 +3713,43 @@
     "hebrew": "מגוון"
   },
   {
-    "lemma": "domain",
-    "level": 6,
-    "chillSentence": "Cooking is not really my main domain of expertise.",
-    "sharpSentence": "Artificial intelligence has become a major research domain within modern computer science.",
-    "l2Rephrase": "an area of knowledge or control",
-    "synonymDistractors": [
-      "a physical boundary line",
-      "a temporary storage folder"
+    "word": "domain",
+    "difficulty": 6,
+    "sentences": [
+      "Law is her domain.",
+      "This question is outside my domain.",
+      "The Internet is now a public domain."
     ],
-    "l1Hebrew": "תחום"
+    "plainMeaning": "a particular area of knowledge or activity",
+    "everyday": "area of activity or knowledge",
+    "everydays": [
+      "field",
+      "field",
+      "area"
+    ],
+    "trueMeaningPair": {
+      "correct": "Law is her field.",
+      "flippedLogic": "Law is her rule."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Law is her field.",
+        "flippedLogic": "Law is her rule."
+      },
+      {
+        "correct": "This question is outside my field.",
+        "flippedLogic": "This question is outside my tool."
+      },
+      {
+        "correct": "The Internet is now a public area.",
+        "flippedLogic": "The Internet is now a public tool."
+      }
+    ],
+    "decoys": [
+      "rule",
+      "tool"
+    ],
+    "hebrew": "תחום"
   },
   {
     "lemma": "dominance",
@@ -3747,16 +3961,43 @@
     "hebrew": "להיסחף"
   },
   {
-    "lemma": "duration",
-    "level": 6,
-    "chillSentence": "Please remain seated for the entire duration of the movie.",
-    "sharpSentence": "The battery life depends heavily on the duration of continuous screen usage.",
-    "l2Rephrase": "the length of time something lasts",
-    "synonymDistractors": [
-      "the exact starting moment",
-      "the physical measurement size"
+    "word": "duration",
+    "difficulty": 6,
+    "sentences": [
+      "The duration of the film is two hours.",
+      "Check the duration of the course.",
+      "The pain was short in duration."
     ],
-    "l1Hebrew": "משך זמן"
+    "plainMeaning": "the length of time that something lasts",
+    "everyday": "length of time",
+    "everydays": [
+      "length of time",
+      "length of time",
+      "length of time"
+    ],
+    "trueMeaningPair": {
+      "correct": "The length of time of the film is two hours.",
+      "flippedLogic": "The start of the film is two hours."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The length of time of the film is two hours.",
+        "flippedLogic": "The start of the film is two hours."
+      },
+      {
+        "correct": "Check the length of time of the course.",
+        "flippedLogic": "Check the result of the course."
+      },
+      {
+        "correct": "The pain was short in length of time.",
+        "flippedLogic": "The pain was short in result."
+      }
+    ],
+    "decoys": [
+      "start",
+      "result"
+    ],
+    "hebrew": "משך"
   },
   {
     "word": "dye",
@@ -3849,16 +4090,43 @@
     "l1Hebrew": "אקולוגי"
   },
   {
-    "lemma": "ecology",
-    "level": 6,
-    "chillSentence": "He studies ecology to understand how animals interact with nature.",
-    "sharpSentence": "Modern forest ecology focuses heavily on the impact of global climate change.",
-    "l2Rephrase": "Study of nature and living environments.",
-    "synonymDistractors": [
-      "economy study",
-      "geology science"
+    "word": "ecology",
+    "difficulty": 6,
+    "sentences": [
+      "She studies marine ecology.",
+      "Basic ecology shows how species depend on each other.",
+      "His degree is in ecology."
     ],
-    "l1Hebrew": "אקולוגיה"
+    "plainMeaning": "the study of how living things relate to their surroundings",
+    "everyday": "study of living things and their environment",
+    "everydays": [
+      "science of nature systems",
+      "science of nature systems",
+      "science of nature systems"
+    ],
+    "trueMeaningPair": {
+      "correct": "She studies marine science of nature systems.",
+      "flippedLogic": "She studies marine economics."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She studies marine science of nature systems.",
+        "flippedLogic": "She studies marine economics."
+      },
+      {
+        "correct": "Basic science of nature systems shows how species depend on each other.",
+        "flippedLogic": "Basic economics shows how species depend on each other."
+      },
+      {
+        "correct": "His degree is in science of nature systems.",
+        "flippedLogic": "His degree is in astronomy."
+      }
+    ],
+    "decoys": [
+      "economics",
+      "astronomy"
+    ],
+    "hebrew": "אקולוגיה"
   },
   {
     "lemma": "economically",
@@ -3873,16 +4141,43 @@
     "l1Hebrew": "בחינה כלכלית"
   },
   {
-    "lemma": "economist",
-    "level": 6,
-    "chillSentence": "The economist explained why the price of coffee went up.",
-    "sharpSentence": "A leading economist presented a new forecast regarding global inflation rates.",
-    "l2Rephrase": "An expert in financial systems.",
-    "synonymDistractors": [
-      "ecologist",
-      "engineer"
+    "word": "economist",
+    "difficulty": 6,
+    "sentences": [
+      "The economist predicted slower growth.",
+      "A famous economist gave the lecture.",
+      "The economist studied inflation."
     ],
-    "l1Hebrew": "כלכלן"
+    "plainMeaning": "an expert who studies how money, trade and industry work",
+    "everyday": "expert on money and trade",
+    "everydays": [
+      "expert on money",
+      "expert on money",
+      "expert on money"
+    ],
+    "trueMeaningPair": {
+      "correct": "The expert on money predicted slower growth.",
+      "flippedLogic": "The doctor predicted slower growth."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The expert on money predicted slower growth.",
+        "flippedLogic": "The doctor predicted slower growth."
+      },
+      {
+        "correct": "A famous expert on money gave the lecture.",
+        "flippedLogic": "A famous doctor gave the lecture."
+      },
+      {
+        "correct": "The expert on money studied inflation.",
+        "flippedLogic": "The farmer studied inflation."
+      }
+    ],
+    "decoys": [
+      "doctor",
+      "farmer"
+    ],
+    "hebrew": "כלכלן"
   },
   {
     "lemma": "effectiveness",
@@ -4096,16 +4391,43 @@
     "l1Hebrew": "חיסול"
   },
   {
-    "lemma": "elite",
-    "level": 6,
-    "chillSentence": "Only elite athletes qualify to compete in the global games.",
-    "sharpSentence": "An elite group of scientists developed the revolutionary quantum computing algorithm.",
-    "l2Rephrase": "best and most skilled group",
-    "synonymDistractors": [
-      "average crowd",
-      "beginners club"
+    "word": "elite",
+    "difficulty": 6,
+    "sentences": [
+      "The country is ruled by a small elite.",
+      "The elite controls most of the wealth.",
+      "Only the elite can join this club."
     ],
-    "l1Hebrew": "עילית"
+    "plainMeaning": "the best or most powerful people in a group",
+    "everyday": "most powerful or best group",
+    "everydays": [
+      "powerful group",
+      "powerful group",
+      "top group"
+    ],
+    "trueMeaningPair": {
+      "correct": "The country is ruled by a small powerful group.",
+      "flippedLogic": "The country is ruled by a small majority."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The country is ruled by a small powerful group.",
+        "flippedLogic": "The country is ruled by a small majority."
+      },
+      {
+        "correct": "The powerful group controls most of the wealth.",
+        "flippedLogic": "The majority controls most of the wealth."
+      },
+      {
+        "correct": "Only the top group can join this club.",
+        "flippedLogic": "Only the beginners can join this club."
+      }
+    ],
+    "decoys": [
+      "majority",
+      "beginners"
+    ],
+    "hebrew": "אליטה"
   },
   {
     "word": "embed",
