@@ -2824,16 +2824,43 @@
     "l1Hebrew": "אלסטיות"
   },
   {
-    "lemma": "electron",
-    "level": 6,
-    "chillSentence": "Every single electron carries a tiny negative electrical charge.",
-    "sharpSentence": "An electron orbits the atomic nucleus with a specific quantum energy state.",
-    "l2Rephrase": "tiny negatively charged atomic particle",
-    "synonymDistractors": [
-      "heavy atomic center",
-      "neutral energy wave"
+    "word": "electron",
+    "difficulty": 6,
+    "sentences": [
+      "The electron moves around the nucleus.",
+      "Scientists found the electron in 1897.",
+      "The electron is much smaller than the atom."
     ],
-    "l1Hebrew": "אלקטרון"
+    "plainMeaning": "a tiny particle with a negative charge that moves around the center of an atom",
+    "everyday": "tiny particle with a negative charge",
+    "everydays": [
+      "tiny particle with a negative charge",
+      "tiny particle with a negative charge",
+      "tiny particle with a negative charge"
+    ],
+    "trueMeaningPair": {
+      "correct": "The tiny particle with a negative charge moves around the nucleus.",
+      "flippedLogic": "The star moves around the nucleus."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The tiny particle with a negative charge moves around the nucleus.",
+        "flippedLogic": "The star moves around the nucleus."
+      },
+      {
+        "correct": "Scientists found the tiny particle with a negative charge in 1897.",
+        "flippedLogic": "Scientists found the magnet in 1897."
+      },
+      {
+        "correct": "The tiny particle with a negative charge is much smaller than the atom.",
+        "flippedLogic": "The star is much smaller than the atom."
+      }
+    ],
+    "decoys": [
+      "star",
+      "magnet"
+    ],
+    "hebrew": "אלקטרון"
   },
   {
     "word": "elementary",
@@ -3207,16 +3234,43 @@
     "l1Hebrew": "משתתף חדש"
   },
   {
-    "lemma": "enzyme",
-    "level": 6,
-    "chillSentence": "Our bodies use a special enzyme to digest dairy products.",
-    "sharpSentence": "An enzyme acts as a biological catalyst to accelerate specific chemical reactions.",
-    "l2Rephrase": "protein catalyst in living things",
-    "synonymDistractors": [
-      "hormone signal",
-      "energy molecule"
+    "word": "enzyme",
+    "difficulty": 6,
+    "sentences": [
+      "The enzyme in saliva breaks down food.",
+      "Each enzyme has a special job.",
+      "This enzyme helps the body digest milk."
     ],
-    "l1Hebrew": "אנזים"
+    "plainMeaning": "a protein made by the body that speeds up changes such as digestion",
+    "everyday": "protein that speeds up changes in the body",
+    "everydays": [
+      "protein that speeds up changes in the body",
+      "protein that speeds up changes in the body",
+      "protein that speeds up changes in the body"
+    ],
+    "trueMeaningPair": {
+      "correct": "The protein that speeds up changes in the body in saliva breaks down food.",
+      "flippedLogic": "The mineral in saliva breaks down food."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The protein that speeds up changes in the body in saliva breaks down food.",
+        "flippedLogic": "The mineral in saliva breaks down food."
+      },
+      {
+        "correct": "Each protein that speeds up changes in the body has a special job.",
+        "flippedLogic": "Each germ has a special job."
+      },
+      {
+        "correct": "This protein that speeds up changes in the body helps the body digest milk.",
+        "flippedLogic": "This germ helps the body digest milk."
+      }
+    ],
+    "decoys": [
+      "mineral",
+      "germ"
+    ],
+    "hebrew": "אנזים"
   },
   {
     "word": "epidemic",

@@ -1,0 +1,308 @@
+[
+ {
+  "word": "molecule",
+  "sentences": [
+   "Each molecule is too small to see.",
+   "The molecule contains carbon.",
+   "Scientists drew the molecule on the board."
+  ],
+  "plainMeaning": "a tiny group of atoms joined together, the smallest part of a substance",
+  "everyday": "tiny group of atoms joined together",
+  "everydays": [
+   "tiny group of atoms joined together",
+   "tiny group of atoms joined together",
+   "tiny group of atoms joined together"
+  ],
+  "hebrew": "מולקולה",
+  "decoys": [
+   "planet",
+   "cell"
+  ],
+  "pairs": [
+   [
+    "Each tiny group of atoms joined together is too small to see.",
+    "Each planet is too small to see."
+   ],
+   [
+    "The tiny group of atoms joined together contains carbon.",
+    "The planet contains carbon."
+   ],
+   [
+    "Scientists drew the tiny group of atoms joined together on the board.",
+    "Scientists drew the cell on the board."
+   ]
+  ]
+ },
+ {
+  "word": "membrane",
+  "sentences": [
+   "A membrane surrounds the cell.",
+   "The membrane lets water pass through.",
+   "The doctor examined the membrane."
+  ],
+  "plainMeaning": "a thin layer of tissue that covers or separates parts of a living thing",
+  "everyday": "thin layer that covers or separates parts",
+  "everydays": [
+   "thin layer that covers or separates parts",
+   "thin layer that covers or separates parts",
+   "thin layer that covers or separates parts"
+  ],
+  "hebrew": "קרום",
+  "decoys": [
+   "wall",
+   "bone"
+  ],
+  "pairs": [
+   [
+    "A thin layer that covers or separates parts surrounds the cell.",
+    "A wall surrounds the cell."
+   ],
+   [
+    "The thin layer that covers or separates parts lets water pass through.",
+    "The bone lets water pass through."
+   ],
+   [
+    "The doctor examined the thin layer that covers or separates parts.",
+    "The doctor examined the bone."
+   ]
+  ]
+ },
+ {
+  "word": "enzyme",
+  "sentences": [
+   "The enzyme in saliva breaks down food.",
+   "Each enzyme has a special job.",
+   "This enzyme helps the body digest milk."
+  ],
+  "plainMeaning": "a protein made by the body that speeds up changes such as digestion",
+  "everyday": "protein that speeds up changes in the body",
+  "everydays": [
+   "protein that speeds up changes in the body",
+   "protein that speeds up changes in the body",
+   "protein that speeds up changes in the body"
+  ],
+  "hebrew": "אנזים",
+  "decoys": [
+   "mineral",
+   "germ"
+  ],
+  "pairs": [
+   [
+    "The protein that speeds up changes in the body in saliva breaks down food.",
+    "The mineral in saliva breaks down food."
+   ],
+   [
+    "Each protein that speeds up changes in the body has a special job.",
+    "Each germ has a special job."
+   ],
+   [
+    "This protein that speeds up changes in the body helps the body digest milk.",
+    "This germ helps the body digest milk."
+   ]
+  ]
+ },
+ {
+  "word": "electron",
+  "sentences": [
+   "The electron moves around the nucleus.",
+   "Scientists found the electron in 1897.",
+   "The electron is much smaller than the atom."
+  ],
+  "plainMeaning": "a tiny particle with a negative charge that moves around the center of an atom",
+  "everyday": "tiny particle with a negative charge",
+  "everydays": [
+   "tiny particle with a negative charge",
+   "tiny particle with a negative charge",
+   "tiny particle with a negative charge"
+  ],
+  "hebrew": "אלקטרון",
+  "decoys": [
+   "star",
+   "magnet"
+  ],
+  "pairs": [
+   [
+    "The tiny particle with a negative charge moves around the nucleus.",
+    "The star moves around the nucleus."
+   ],
+   [
+    "Scientists found the tiny particle with a negative charge in 1897.",
+    "Scientists found the magnet in 1897."
+   ],
+   [
+    "The tiny particle with a negative charge is much smaller than the atom.",
+    "The star is much smaller than the atom."
+   ]
+  ]
+ },
+ {
+  "word": "proton",
+  "sentences": [
+   "The proton stays in the nucleus.",
+   "Scientists measured the proton.",
+   "The proton is heavier than the electron."
+  ],
+  "plainMeaning": "a tiny particle with a positive charge in the center of an atom",
+  "everyday": "tiny particle with a positive charge",
+  "everydays": [
+   "tiny particle with a positive charge",
+   "tiny particle with a positive charge",
+   "tiny particle with a positive charge"
+  ],
+  "hebrew": "פרוטון",
+  "decoys": [
+   "planet",
+   "cell"
+  ],
+  "pairs": [
+   [
+    "The tiny particle with a positive charge stays in the nucleus.",
+    "The planet stays in the nucleus."
+   ],
+   [
+    "Scientists measured the tiny particle with a positive charge.",
+    "Scientists measured the cell."
+   ],
+   [
+    "The tiny particle with a positive charge is heavier than the electron.",
+    "The cell is heavier than the electron."
+   ]
+  ]
+ },
+ {
+  "word": "sediment",
+  "sentences": [
+   "The river left sediment on the bank.",
+   "The sediment settled at the bottom of the lake.",
+   "Scientists studied the sediment from the sea."
+  ],
+  "plainMeaning": "small pieces of sand and mud that sink to the bottom of water",
+  "everyday": "small pieces of sand and mud at the bottom of water",
+  "everydays": [
+   "small pieces of sand and mud at the bottom of water",
+   "small pieces of sand and mud at the bottom of water",
+   "small pieces of sand and mud at the bottom of water"
+  ],
+  "hebrew": "משקע",
+  "decoys": [
+   "foam",
+   "wave"
+  ],
+  "pairs": [
+   [
+    "The river left small pieces of sand and mud at the bottom of water on the bank.",
+    "The river left foam on the bank."
+   ],
+   [
+    "The small pieces of sand and mud at the bottom of water settled at the bottom of the lake.",
+    "The wave settled at the bottom of the lake."
+   ],
+   [
+    "Scientists studied the small pieces of sand and mud at the bottom of water from the sea.",
+    "Scientists studied the foam from the sea."
+   ]
+  ]
+ },
+ {
+  "word": "scholarship",
+  "sentences": [
+   "He needs a scholarship to go to university.",
+   "The scholarship pays for his books.",
+   "The scholarship was given to the best student."
+  ],
+  "plainMeaning": "money that is given to a student to pay for school",
+  "everyday": "gift of money for study",
+  "everydays": [
+   "gift of money for study",
+   "gift of money for study",
+   "gift of money for study"
+  ],
+  "hebrew": "מלגה",
+  "decoys": [
+   "ticket",
+   "fine"
+  ],
+  "pairs": [
+   [
+    "He needs a gift of money for study to go to university.",
+    "He needs a ticket to go to university."
+   ],
+   [
+    "The gift of money for study pays for his books.",
+    "The fine pays for his books."
+   ],
+   [
+    "The gift of money for study was given to the best student.",
+    "The ticket was given to the best student."
+   ]
+  ]
+ },
+ {
+  "word": "plantation",
+  "sentences": [
+   "The workers picked cotton on the plantation.",
+   "They own a plantation in Brazil.",
+   "The plantation grows coffee."
+  ],
+  "plainMeaning": "a very large farm where one crop, such as tea or cotton, is grown",
+  "everyday": "large farm that grows one crop",
+  "everydays": [
+   "large farm that grows one crop",
+   "large farm that grows one crop",
+   "large farm that grows one crop"
+  ],
+  "hebrew": "מטע",
+  "decoys": [
+   "village",
+   "harbor"
+  ],
+  "pairs": [
+   [
+    "The workers picked cotton on the large farm that grows one crop.",
+    "The workers picked cotton on the village."
+   ],
+   [
+    "They own a large farm that grows one crop in Brazil.",
+    "They own a harbor in Brazil."
+   ],
+   [
+    "The large farm that grows one crop grows coffee.",
+    "The village grows coffee."
+   ]
+  ]
+ },
+ {
+  "word": "sodium",
+  "sentences": [
+   "Salt contains sodium and chlorine.",
+   "Too much sodium is bad for the heart.",
+   "The label shows how much sodium is in the soup."
+  ],
+  "plainMeaning": "a soft silver metal that is found in salt",
+  "everyday": "soft metal found in salt",
+  "everydays": [
+   "soft metal found in salt",
+   "soft metal found in salt",
+   "soft metal found in salt"
+  ],
+  "hebrew": "נתרן",
+  "decoys": [
+   "sugar",
+   "milk"
+  ],
+  "pairs": [
+   [
+    "Salt contains soft metal found in salt and chlorine.",
+    "Salt contains sugar and chlorine."
+   ],
+   [
+    "Too much soft metal found in salt is bad for the heart.",
+    "Too much sugar is bad for the heart."
+   ],
+   [
+    "The label shows how much soft metal found in salt is in the soup.",
+    "The label shows how much milk is in the soup."
+   ]
+  ]
+ }
+]

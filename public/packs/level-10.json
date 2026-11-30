@@ -48,16 +48,43 @@
     "l1Hebrew": "במישור חברתי"
   },
   {
-    "lemma": "sodium",
-    "level": 10,
-    "chillSentence": "Processed foods often contain far too much hidden sodium for health.",
-    "sharpSentence": "Pure sodium is a highly reactive alkali metal that reacts violently upon contact with water.",
-    "l2Rephrase": "Chemical element found in salt",
-    "synonymDistractors": [
-      "sugar crystal",
-      "heavy metal"
+    "word": "sodium",
+    "difficulty": 10,
+    "sentences": [
+      "Salt contains sodium and chlorine.",
+      "Too much sodium is bad for the heart.",
+      "The label shows how much sodium is in the soup."
     ],
-    "l1Hebrew": "נתרן"
+    "plainMeaning": "a soft silver metal that is found in salt",
+    "everyday": "soft metal found in salt",
+    "everydays": [
+      "soft metal found in salt",
+      "soft metal found in salt",
+      "soft metal found in salt"
+    ],
+    "trueMeaningPair": {
+      "correct": "Salt contains soft metal found in salt and chlorine.",
+      "flippedLogic": "Salt contains sugar and chlorine."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Salt contains soft metal found in salt and chlorine.",
+        "flippedLogic": "Salt contains sugar and chlorine."
+      },
+      {
+        "correct": "Too much soft metal found in salt is bad for the heart.",
+        "flippedLogic": "Too much sugar is bad for the heart."
+      },
+      {
+        "correct": "The label shows how much soft metal found in salt is in the soup.",
+        "flippedLogic": "The label shows how much milk is in the soup."
+      }
+    ],
+    "decoys": [
+      "sugar",
+      "milk"
+    ],
+    "hebrew": "נתרן"
   },
   {
     "lemma": "solar",

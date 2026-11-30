@@ -1061,16 +1061,43 @@
     "l1Hebrew": "תווך"
   },
   {
-    "lemma": "membrane",
-    "level": 8,
-    "chillSentence": "A thin rubber membrane kept the water out of the watch.",
-    "sharpSentence": "The semipermeable plasma membrane regulates the selective transport of ions into the cell.",
-    "l2Rephrase": "a thin pliable sheet of tissue",
-    "synonymDistractors": [
-      "member",
-      "memory"
+    "word": "membrane",
+    "difficulty": 8,
+    "sentences": [
+      "A membrane surrounds the cell.",
+      "The membrane lets water pass through.",
+      "The doctor examined the membrane."
     ],
-    "l1Hebrew": "ממברנה"
+    "plainMeaning": "a thin layer of tissue that covers or separates parts of a living thing",
+    "everyday": "thin layer that covers or separates parts",
+    "everydays": [
+      "thin layer that covers or separates parts",
+      "thin layer that covers or separates parts",
+      "thin layer that covers or separates parts"
+    ],
+    "trueMeaningPair": {
+      "correct": "A thin layer that covers or separates parts surrounds the cell.",
+      "flippedLogic": "A wall surrounds the cell."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A thin layer that covers or separates parts surrounds the cell.",
+        "flippedLogic": "A wall surrounds the cell."
+      },
+      {
+        "correct": "The thin layer that covers or separates parts lets water pass through.",
+        "flippedLogic": "The bone lets water pass through."
+      },
+      {
+        "correct": "The doctor examined the thin layer that covers or separates parts.",
+        "flippedLogic": "The doctor examined the bone."
+      }
+    ],
+    "decoys": [
+      "wall",
+      "bone"
+    ],
+    "hebrew": "קרום"
   },
   {
     "word": "memorize",
@@ -1561,17 +1588,43 @@
     "l1Hebrew": "מולקולרי"
   },
   {
-    "lemma": "molecule",
-    "level": 8,
-    "chill": null,
-    "chillSentence": "A single water molecule consists of two hydrogen atoms and oxygen.",
-    "sharpSentence": "Every water molecule is formed through covalent bonding between hydrogen and oxygen atoms.",
-    "l2Rephrase": "smallest unit of a chemical compound",
-    "synonymDistractors": [
-      "subatomic particle",
-      "ionic charge"
+    "word": "molecule",
+    "difficulty": 8,
+    "sentences": [
+      "Each molecule is too small to see.",
+      "The molecule contains carbon.",
+      "Scientists drew the molecule on the board."
     ],
-    "l1Hebrew": "מולקולה"
+    "plainMeaning": "a tiny group of atoms joined together, the smallest part of a substance",
+    "everyday": "tiny group of atoms joined together",
+    "everydays": [
+      "tiny group of atoms joined together",
+      "tiny group of atoms joined together",
+      "tiny group of atoms joined together"
+    ],
+    "trueMeaningPair": {
+      "correct": "Each tiny group of atoms joined together is too small to see.",
+      "flippedLogic": "Each planet is too small to see."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Each tiny group of atoms joined together is too small to see.",
+        "flippedLogic": "Each planet is too small to see."
+      },
+      {
+        "correct": "The tiny group of atoms joined together contains carbon.",
+        "flippedLogic": "The planet contains carbon."
+      },
+      {
+        "correct": "Scientists drew the tiny group of atoms joined together on the board.",
+        "flippedLogic": "Scientists drew the cell on the board."
+      }
+    ],
+    "decoys": [
+      "planet",
+      "cell"
+    ],
+    "hebrew": "מולקולה"
   },
   {
     "lemma": "momentum",

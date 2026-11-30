@@ -144,16 +144,43 @@
     "l1Hebrew": "מתכנן"
   },
   {
-    "lemma": "plantation",
-    "level": 9,
-    "chillSentence": "They visited a historic tea plantation during their tropical holiday.",
-    "sharpSentence": "Historical economic studies often analyze the agricultural impact of large-scale colonial plantation systems.",
-    "l2Rephrase": "large farm growing commercial crops",
-    "synonymDistractors": [
-      "botanical garden",
-      "nature reserve"
+    "word": "plantation",
+    "difficulty": 9,
+    "sentences": [
+      "The workers picked cotton on the plantation.",
+      "They own a plantation in Brazil.",
+      "The plantation grows coffee."
     ],
-    "l1Hebrew": "מטע"
+    "plainMeaning": "a very large farm where one crop, such as tea or cotton, is grown",
+    "everyday": "large farm that grows one crop",
+    "everydays": [
+      "large farm that grows one crop",
+      "large farm that grows one crop",
+      "large farm that grows one crop"
+    ],
+    "trueMeaningPair": {
+      "correct": "The workers picked cotton on the large farm that grows one crop.",
+      "flippedLogic": "The workers picked cotton on the village."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The workers picked cotton on the large farm that grows one crop.",
+        "flippedLogic": "The workers picked cotton on the village."
+      },
+      {
+        "correct": "They own a large farm that grows one crop in Brazil.",
+        "flippedLogic": "They own a harbor in Brazil."
+      },
+      {
+        "correct": "The large farm that grows one crop grows coffee.",
+        "flippedLogic": "The village grows coffee."
+      }
+    ],
+    "decoys": [
+      "village",
+      "harbor"
+    ],
+    "hebrew": "מטע"
   },
   {
     "word": "plausible",
@@ -1139,17 +1166,43 @@
     "l1Hebrew": "פרוטוקול"
   },
   {
-    "lemma": "proton",
-    "level": 9,
-    "style": "neutral",
-    "chillSentence": "Every single atom contains at least one tiny proton.",
-    "sharpSentence": "High-energy proton beams are utilized in advanced cancer radiation therapy.",
-    "l2Rephrase": "a positively charged atomic particle",
-    "synonymDistractors": [
-      "neutral energy wave",
-      "negative electrical charge"
+    "word": "proton",
+    "difficulty": 9,
+    "sentences": [
+      "The proton stays in the nucleus.",
+      "Scientists measured the proton.",
+      "The proton is heavier than the electron."
     ],
-    "l1Hebrew": "פרוטון"
+    "plainMeaning": "a tiny particle with a positive charge in the center of an atom",
+    "everyday": "tiny particle with a positive charge",
+    "everydays": [
+      "tiny particle with a positive charge",
+      "tiny particle with a positive charge",
+      "tiny particle with a positive charge"
+    ],
+    "trueMeaningPair": {
+      "correct": "The tiny particle with a positive charge stays in the nucleus.",
+      "flippedLogic": "The planet stays in the nucleus."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The tiny particle with a positive charge stays in the nucleus.",
+        "flippedLogic": "The planet stays in the nucleus."
+      },
+      {
+        "correct": "Scientists measured the tiny particle with a positive charge.",
+        "flippedLogic": "Scientists measured the cell."
+      },
+      {
+        "correct": "The tiny particle with a positive charge is heavier than the electron.",
+        "flippedLogic": "The cell is heavier than the electron."
+      }
+    ],
+    "decoys": [
+      "planet",
+      "cell"
+    ],
+    "hebrew": "פרוטון"
   },
   {
     "lemma": "psychiatric",
@@ -2830,16 +2883,43 @@
     "l1Hebrew": "תַּרְחִישׁ"
   },
   {
-    "lemma": "scholarship",
-    "level": 9,
-    "chillSentence": "She won a generous scholarship to help pay for college.",
-    "sharpSentence": "Rigorous historical scholarship requires analyzing original primary sources rather than modern summaries.",
-    "l2Rephrase": "Academic grant or deep study",
-    "synonymDistractors": [
-      "tuition debt",
-      "school building"
+    "word": "scholarship",
+    "difficulty": 9,
+    "sentences": [
+      "He needs a scholarship to go to university.",
+      "The scholarship pays for his books.",
+      "The scholarship was given to the best student."
     ],
-    "l1Hebrew": "מִלְגָּה / מֶחְקָר מַדְעִי"
+    "plainMeaning": "money that is given to a student to pay for school",
+    "everyday": "gift of money for study",
+    "everydays": [
+      "gift of money for study",
+      "gift of money for study",
+      "gift of money for study"
+    ],
+    "trueMeaningPair": {
+      "correct": "He needs a gift of money for study to go to university.",
+      "flippedLogic": "He needs a ticket to go to university."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He needs a gift of money for study to go to university.",
+        "flippedLogic": "He needs a ticket to go to university."
+      },
+      {
+        "correct": "The gift of money for study pays for his books.",
+        "flippedLogic": "The fine pays for his books."
+      },
+      {
+        "correct": "The gift of money for study was given to the best student.",
+        "flippedLogic": "The ticket was given to the best student."
+      }
+    ],
+    "decoys": [
+      "ticket",
+      "fine"
+    ],
+    "hebrew": "מלגה"
   },
   {
     "lemma": "scripture",
@@ -2905,16 +2985,43 @@
     "l1Hebrew": "להפריש"
   },
   {
-    "lemma": "sediment",
-    "level": 9,
-    "chillSentence": "Dark sediment settled at the bottom of the old glass.",
-    "sharpSentence": "Geologists analyzed the marine sediment layers to reconstruct past global climate change patterns.",
-    "l2Rephrase": "particles settling at the bottom",
-    "synonymDistractors": [
-      "dissolved minerals",
-      "floating debris"
+    "word": "sediment",
+    "difficulty": 9,
+    "sentences": [
+      "The river left sediment on the bank.",
+      "The sediment settled at the bottom of the lake.",
+      "Scientists studied the sediment from the sea."
     ],
-    "l1Hebrew": "משקע"
+    "plainMeaning": "small pieces of sand and mud that sink to the bottom of water",
+    "everyday": "small pieces of sand and mud at the bottom of water",
+    "everydays": [
+      "small pieces of sand and mud at the bottom of water",
+      "small pieces of sand and mud at the bottom of water",
+      "small pieces of sand and mud at the bottom of water"
+    ],
+    "trueMeaningPair": {
+      "correct": "The river left small pieces of sand and mud at the bottom of water on the bank.",
+      "flippedLogic": "The river left foam on the bank."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The river left small pieces of sand and mud at the bottom of water on the bank.",
+        "flippedLogic": "The river left foam on the bank."
+      },
+      {
+        "correct": "The small pieces of sand and mud at the bottom of water settled at the bottom of the lake.",
+        "flippedLogic": "The wave settled at the bottom of the lake."
+      },
+      {
+        "correct": "Scientists studied the small pieces of sand and mud at the bottom of water from the sea.",
+        "flippedLogic": "Scientists studied the foam from the sea."
+      }
+    ],
+    "decoys": [
+      "foam",
+      "wave"
+    ],
+    "hebrew": "משקע"
   },
   {
     "word": "selective",
