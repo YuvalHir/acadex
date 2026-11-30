@@ -309,16 +309,43 @@
     "l1Hebrew": "מבחינה פוליטית"
   },
   {
-    "lemma": "portfolio",
-    "level": 9,
-    "chillSentence": "The graphic designer brought a colorful portfolio to the job interview.",
-    "sharpSentence": "A diversified investment portfolio helps mitigate risk during periods of stock market volatility.",
-    "l2Rephrase": "collection of works or financial assets",
-    "synonymDistractors": [
-      "briefcase storage",
-      "bank account"
+    "word": "portfolio",
+    "difficulty": 9,
+    "sentences": [
+      "She applied to the school with a portfolio.",
+      "The designer showed us the portfolio.",
+      "The portfolio had twenty drawings."
     ],
-    "l1Hebrew": "תיק עבודות / תיק השקעות"
+    "plainMeaning": "a folder of a person's best work that they show to others",
+    "everyday": "folder of a person's best work",
+    "everydays": [
+      "folder of a person's best work",
+      "folder of a person's best work",
+      "folder of a person's best work"
+    ],
+    "trueMeaningPair": {
+      "correct": "She applied to the school with a folder of a person's best work.",
+      "flippedLogic": "She applied to the school with a wallet."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She applied to the school with a folder of a person's best work.",
+        "flippedLogic": "She applied to the school with a wallet."
+      },
+      {
+        "correct": "The designer showed us the folder of a person's best work.",
+        "flippedLogic": "The designer showed us the menu."
+      },
+      {
+        "correct": "The folder of a person's best work had twenty drawings.",
+        "flippedLogic": "The menu had twenty drawings."
+      }
+    ],
+    "decoys": [
+      "wallet",
+      "menu"
+    ],
+    "hebrew": "תיק עבודות"
   },
   {
     "word": "portray",
@@ -2511,16 +2538,43 @@
     "hebrew": "מגוחך"
   },
   {
-    "lemma": "ritual",
-    "level": 9,
-    "chillSentence": "Drinking hot tea every morning is my favorite daily ritual.",
-    "sharpSentence": "Anthropologists study ancient burial ritual practices to understand past cultures.",
-    "l2Rephrase": "fixed series of ceremonial actions",
-    "synonymDistractors": [
-      "random event",
-      "accidental habit"
+    "word": "ritual",
+    "difficulty": 9,
+    "sentences": [
+      "Drinking tea is a ritual in our family.",
+      "The priest performed the ritual.",
+      "The ritual takes place every spring."
     ],
-    "l1Hebrew": "טקס"
+    "plainMeaning": "a set of actions that people do in the same way each time",
+    "everyday": "set of actions done the same way each time",
+    "everydays": [
+      "set of actions done the same way each time",
+      "set of actions done the same way each time",
+      "set of actions done the same way each time"
+    ],
+    "trueMeaningPair": {
+      "correct": "Drinking tea is a set of actions done the same way each time in our family.",
+      "flippedLogic": "Drinking tea is an accident in our family."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Drinking tea is a set of actions done the same way each time in our family.",
+        "flippedLogic": "Drinking tea is an accident in our family."
+      },
+      {
+        "correct": "The priest performed the set of actions done the same way each time.",
+        "flippedLogic": "The priest performed the mistake."
+      },
+      {
+        "correct": "The set of actions done the same way each time takes place every spring.",
+        "flippedLogic": "The accident takes place every spring."
+      }
+    ],
+    "decoys": [
+      "accident",
+      "mistake"
+    ],
+    "hebrew": "טקס"
   },
   {
     "word": "robot",

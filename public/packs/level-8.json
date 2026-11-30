@@ -1,15 +1,42 @@
 [
   {
-    "lemma": "lab",
-    "level": 8,
-    "chillSentence": "The science students spent all afternoon conducting experiments inside the dark lab.",
-    "sharpSentence": "Researchers in the molecular biology lab successfully sequenced the novel viral genome yesterday.",
-    "l2Rephrase": "A room for scientific research",
-    "synonymDistractors": [
-      "factory floor",
-      "storage warehouse"
+    "word": "lab",
+    "difficulty": 8,
+    "sentences": [
+      "The students worked in the lab.",
+      "The lab is full of microscopes.",
+      "She spent all day in the lab."
     ],
-    "l1Hebrew": "מעבדה"
+    "plainMeaning": "a room where scientists do experiments",
+    "everyday": "room for science experiments",
+    "everydays": [
+      "room for science experiments",
+      "room for science experiments",
+      "room for science experiments"
+    ],
+    "trueMeaningPair": {
+      "correct": "The students worked in the room for science experiments.",
+      "flippedLogic": "The students worked in the library."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The students worked in the room for science experiments.",
+        "flippedLogic": "The students worked in the library."
+      },
+      {
+        "correct": "The room for science experiments is full of microscopes.",
+        "flippedLogic": "The gym is full of microscopes."
+      },
+      {
+        "correct": "She spent all day in the room for science experiments.",
+        "flippedLogic": "She spent all day in the gym."
+      }
+    ],
+    "decoys": [
+      "library",
+      "gym"
+    ],
+    "hebrew": "מעבדה"
   },
   {
     "lemma": "lateral",
@@ -761,17 +788,43 @@
     "l1Hebrew": "יָדָנִי, מִדְרִיךְ"
   },
   {
-    "lemma": "manuscript",
-    "level": 8,
-    "current_level": 8,
-    "chillSentence": "She kept the old handwritten manuscript hidden inside her wooden desk drawer.",
-    "sharpSentence": "Historians analyzed the ancient medieval manuscript to understand early scientific discoveries.",
-    "l2Rephrase": "original unpublished written document",
-    "synonymDistractors": [
-      "printed novel",
-      "official stamp"
+    "word": "manuscript",
+    "difficulty": 8,
+    "sentences": [
+      "The author sent the manuscript to the publisher.",
+      "The manuscript was written by hand.",
+      "They found an old manuscript in the library."
     ],
-    "l1Hebrew": "כְּתַב-יָד"
+    "plainMeaning": "the written or typed text of a book before it is printed",
+    "everyday": "text of a book before it is printed",
+    "everydays": [
+      "text of a book before it is printed",
+      "text of a book before it is printed",
+      "text of a book before it is printed"
+    ],
+    "trueMeaningPair": {
+      "correct": "The author sent the text of a book before it is printed to the publisher.",
+      "flippedLogic": "The author sent the printer to the publisher."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The author sent the text of a book before it is printed to the publisher.",
+        "flippedLogic": "The author sent the printer to the publisher."
+      },
+      {
+        "correct": "The text of a book before it is printed was written by hand.",
+        "flippedLogic": "The cover was written by hand."
+      },
+      {
+        "correct": "They found an old text of a book before it is printed in the library.",
+        "flippedLogic": "They found an old printer in the library."
+      }
+    ],
+    "decoys": [
+      "printer",
+      "cover"
+    ],
+    "hebrew": "כתב יד"
   },
   {
     "word": "marble",
@@ -1059,16 +1112,43 @@
     "hebrew": "לשנן"
   },
   {
-    "lemma": "mentor",
-    "level": 8,
-    "chillSentence": "My older sister agreed to mentor me through my final exams.",
-    "sharpSentence": "Senior engineers mentor junior developers to foster best practices within the software team.",
-    "l2Rephrase": "guide someone professionally",
-    "synonymDistractors": [
-      "criticize harshly",
-      "employ someone"
+    "word": "mentor",
+    "difficulty": 8,
+    "sentences": [
+      "She is my mentor at work.",
+      "He thanked his mentor.",
+      "My mentor taught me everything."
     ],
-    "l1Hebrew": "חונך"
+    "plainMeaning": "an experienced person who gives advice and help to someone younger",
+    "everyday": "experienced person who gives advice",
+    "everydays": [
+      "experienced person who gives advice",
+      "experienced person who gives advice",
+      "experienced person who gives advice"
+    ],
+    "trueMeaningPair": {
+      "correct": "She is my experienced person who gives advice at work.",
+      "flippedLogic": "She is my rival at work."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is my experienced person who gives advice at work.",
+        "flippedLogic": "She is my rival at work."
+      },
+      {
+        "correct": "He thanked his experienced person who gives advice.",
+        "flippedLogic": "He thanked his stranger."
+      },
+      {
+        "correct": "My experienced person who gives advice taught me everything.",
+        "flippedLogic": "My stranger taught me everything."
+      }
+    ],
+    "decoys": [
+      "rival",
+      "stranger"
+    ],
+    "hebrew": "מנטור"
   },
   {
     "word": "mercury",
@@ -2330,17 +2410,43 @@
     "l1Hebrew": "מספרי"
   },
   {
-    "lemma": "nutrient",
-    "level": 8,
-    "levelInt": 8,
-    "chillSentence": "Fresh vegetables provide every essential nutrient your body needs daily.",
-    "sharpSentence": "Phytoplankton absorb dissolved carbon dioxide and every vital nutrient from ocean currents.",
-    "l2Rephrase": "A substance that provides nourishment.",
-    "synonymDistractors": [
-      "A toxic chemical",
-      "An artificial flavor"
+    "word": "nutrient",
+    "difficulty": 8,
+    "sentences": [
+      "Vitamin C is a nutrient.",
+      "The soil lacks an important nutrient.",
+      "Plants take each nutrient from the soil."
     ],
-    "l1Hebrew": "רכיב תזונתי / חומר מזון"
+    "plainMeaning": "a substance that plants, animals and people need to live and grow",
+    "everyday": "substance that living things need to grow",
+    "everydays": [
+      "substance that living things need to grow",
+      "substance that living things need to grow",
+      "substance that living things need to grow"
+    ],
+    "trueMeaningPair": {
+      "correct": "Vitamin C is a substance that living things need to grow.",
+      "flippedLogic": "Vitamin C is a poison."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Vitamin C is a substance that living things need to grow.",
+        "flippedLogic": "Vitamin C is a poison."
+      },
+      {
+        "correct": "The soil lacks an important substance that living things need to grow.",
+        "flippedLogic": "The soil lacks an important toy."
+      },
+      {
+        "correct": "Plants take each substance that living things need to grow from the soil.",
+        "flippedLogic": "Plants take each poison from the soil."
+      }
+    ],
+    "decoys": [
+      "poison",
+      "toy"
+    ],
+    "hebrew": "חומר מזין"
   },
   {
     "lemma": "objection",
@@ -2463,17 +2569,43 @@
     "l1Hebrew": "הִתְרַחֲשׁוּת"
   },
   {
-    "lemma": "offspring",
-    "level": 8,
-    "lemmaLanguage": "en",
-    "chillSentence": "The mother bear protected her tiny offspring from the curious wolves.",
-    "sharpSentence": "Genetic traits are successfully transmitted from parent organisms to their developing offspring.",
-    "l2Rephrase": "Children or young animals.",
-    "synonymDistractors": [
-      "distant ancestors",
-      "older relatives"
+    "word": "offspring",
+    "difficulty": 8,
+    "sentences": [
+      "The lion fed its offspring.",
+      "Each offspring looks like its mother.",
+      "The bird protects its offspring."
     ],
-    "l1Hebrew": "צֶאֱצָאִים"
+    "plainMeaning": "the young animal or animals born to a parent",
+    "everyday": "young born to an animal",
+    "everydays": [
+      "young born to an animal",
+      "young born to an animal",
+      "young born to an animal"
+    ],
+    "trueMeaningPair": {
+      "correct": "The lion fed its young born to an animal.",
+      "flippedLogic": "The lion fed its ancestor."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The lion fed its young born to an animal.",
+        "flippedLogic": "The lion fed its ancestor."
+      },
+      {
+        "correct": "Each young born to an animal looks like its mother.",
+        "flippedLogic": "Each ancestor looks like its mother."
+      },
+      {
+        "correct": "The bird protects its young born to an animal.",
+        "flippedLogic": "The bird protects its parent."
+      }
+    ],
+    "decoys": [
+      "ancestor",
+      "parent"
+    ],
+    "hebrew": "צאצא"
   },
   {
     "lemma": "onset",
@@ -2614,16 +2746,43 @@
     "hebrew": "איבר"
   },
   {
-    "lemma": "organism",
-    "level": 8,
-    "chillSentence": "Every living organism needs water and food to survive daily.",
-    "sharpSentence": "Each single-celled organism adapts rapidly to extreme environmental changes in the lab.",
-    "l2Rephrase": "an individual living biological entity",
-    "synonymDistractors": [
-      "chemical structure",
-      "rock formation"
+    "word": "organism",
+    "difficulty": 8,
+    "sentences": [
+      "A tiny organism lives in the water.",
+      "Every organism needs food.",
+      "The scientist studied the organism under a microscope."
     ],
-    "l1Hebrew": "אוֹרְגַּנִיזְם"
+    "plainMeaning": "any living thing, such as a plant, an animal or a tiny germ",
+    "everyday": "living thing",
+    "everydays": [
+      "living thing",
+      "living thing",
+      "living thing"
+    ],
+    "trueMeaningPair": {
+      "correct": "A tiny living thing lives in the water.",
+      "flippedLogic": "A tiny machine lives in the water."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A tiny living thing lives in the water.",
+        "flippedLogic": "A tiny machine lives in the water."
+      },
+      {
+        "correct": "Every living thing needs food.",
+        "flippedLogic": "Every rock needs food."
+      },
+      {
+        "correct": "The scientist studied the living thing under a microscope.",
+        "flippedLogic": "The scientist studied the rock under a microscope."
+      }
+    ],
+    "decoys": [
+      "machine",
+      "rock"
+    ],
+    "hebrew": "אורגניזם"
   },
   {
     "lemma": "orient",
@@ -2701,16 +2860,43 @@
     "hebrew": "חיצוני"
   },
   {
-    "lemma": "outlet",
-    "level": 8,
-    "chillSentence": "Plug your phone charger into the wall outlet near you.",
-    "sharpSentence": "The drainage outlet prevents excess water accumulation during heavy rainfall events.",
-    "l2Rephrase": "a vent or electrical socket",
-    "synonymDistractors": [
-      "storage vault",
-      "closed barrier"
+    "word": "outlet",
+    "difficulty": 8,
+    "sentences": [
+      "Plug it into the outlet.",
+      "The outlet does not work.",
+      "I need to find the outlet."
     ],
-    "l1Hebrew": "שֶׁקַע"
+    "plainMeaning": "a place in a wall where you plug in a machine to get electricity",
+    "everyday": "place in a wall where you plug in a machine",
+    "everydays": [
+      "place in a wall where you plug in a machine",
+      "place in a wall where you plug in a machine",
+      "place in a wall where you plug in a machine"
+    ],
+    "trueMeaningPair": {
+      "correct": "Plug it into the place in a wall where you plug in a machine.",
+      "flippedLogic": "Plug it into the window."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Plug it into the place in a wall where you plug in a machine.",
+        "flippedLogic": "Plug it into the window."
+      },
+      {
+        "correct": "The place in a wall where you plug in a machine does not work.",
+        "flippedLogic": "The ceiling does not work."
+      },
+      {
+        "correct": "I need to find the place in a wall where you plug in a machine.",
+        "flippedLogic": "I need to find the window."
+      }
+    ],
+    "decoys": [
+      "window",
+      "ceiling"
+    ],
+    "hebrew": "שקע"
   },
   {
     "word": "overhead",

@@ -1,0 +1,342 @@
+[
+ {
+  "word": "lab",
+  "sentences": [
+   "The students worked in the lab.",
+   "The lab is full of microscopes.",
+   "She spent all day in the lab."
+  ],
+  "plainMeaning": "a room where scientists do experiments",
+  "everyday": "room for science experiments",
+  "everydays": [
+   "room for science experiments",
+   "room for science experiments",
+   "room for science experiments"
+  ],
+  "hebrew": "מעבדה",
+  "decoys": [
+   "library",
+   "gym"
+  ],
+  "pairs": [
+   [
+    "The students worked in the room for science experiments.",
+    "The students worked in the library."
+   ],
+   [
+    "The room for science experiments is full of microscopes.",
+    "The gym is full of microscopes."
+   ],
+   [
+    "She spent all day in the room for science experiments.",
+    "She spent all day in the gym."
+   ]
+  ]
+ },
+ {
+  "word": "manuscript",
+  "sentences": [
+   "The author sent the manuscript to the publisher.",
+   "The manuscript was written by hand.",
+   "They found an old manuscript in the library."
+  ],
+  "plainMeaning": "the written or typed text of a book before it is printed",
+  "everyday": "text of a book before it is printed",
+  "everydays": [
+   "text of a book before it is printed",
+   "text of a book before it is printed",
+   "text of a book before it is printed"
+  ],
+  "hebrew": "כתב יד",
+  "decoys": [
+   "printer",
+   "cover"
+  ],
+  "pairs": [
+   [
+    "The author sent the text of a book before it is printed to the publisher.",
+    "The author sent the printer to the publisher."
+   ],
+   [
+    "The text of a book before it is printed was written by hand.",
+    "The cover was written by hand."
+   ],
+   [
+    "They found an old text of a book before it is printed in the library.",
+    "They found an old printer in the library."
+   ]
+  ]
+ },
+ {
+  "word": "mentor",
+  "sentences": [
+   "She is my mentor at work.",
+   "He thanked his mentor.",
+   "My mentor taught me everything."
+  ],
+  "plainMeaning": "an experienced person who gives advice and help to someone younger",
+  "everyday": "experienced person who gives advice",
+  "everydays": [
+   "experienced person who gives advice",
+   "experienced person who gives advice",
+   "experienced person who gives advice"
+  ],
+  "hebrew": "מנטור",
+  "decoys": [
+   "rival",
+   "stranger"
+  ],
+  "pairs": [
+   [
+    "She is my experienced person who gives advice at work.",
+    "She is my rival at work."
+   ],
+   [
+    "He thanked his experienced person who gives advice.",
+    "He thanked his stranger."
+   ],
+   [
+    "My experienced person who gives advice taught me everything.",
+    "My stranger taught me everything."
+   ]
+  ]
+ },
+ {
+  "word": "nutrient",
+  "sentences": [
+   "Vitamin C is a nutrient.",
+   "The soil lacks an important nutrient.",
+   "Plants take each nutrient from the soil."
+  ],
+  "plainMeaning": "a substance that plants, animals and people need to live and grow",
+  "everyday": "substance that living things need to grow",
+  "everydays": [
+   "substance that living things need to grow",
+   "substance that living things need to grow",
+   "substance that living things need to grow"
+  ],
+  "hebrew": "חומר מזין",
+  "decoys": [
+   "poison",
+   "toy"
+  ],
+  "pairs": [
+   [
+    "Vitamin C is a substance that living things need to grow.",
+    "Vitamin C is a poison."
+   ],
+   [
+    "The soil lacks an important substance that living things need to grow.",
+    "The soil lacks an important toy."
+   ],
+   [
+    "Plants take each substance that living things need to grow from the soil.",
+    "Plants take each poison from the soil."
+   ]
+  ]
+ },
+ {
+  "word": "offspring",
+  "sentences": [
+   "The lion fed its offspring.",
+   "Each offspring looks like its mother.",
+   "The bird protects its offspring."
+  ],
+  "plainMeaning": "the young animal or animals born to a parent",
+  "everyday": "young born to an animal",
+  "everydays": [
+   "young born to an animal",
+   "young born to an animal",
+   "young born to an animal"
+  ],
+  "hebrew": "צאצא",
+  "decoys": [
+   "ancestor",
+   "parent"
+  ],
+  "pairs": [
+   [
+    "The lion fed its young born to an animal.",
+    "The lion fed its ancestor."
+   ],
+   [
+    "Each young born to an animal looks like its mother.",
+    "Each ancestor looks like its mother."
+   ],
+   [
+    "The bird protects its young born to an animal.",
+    "The bird protects its parent."
+   ]
+  ]
+ },
+ {
+  "word": "organism",
+  "sentences": [
+   "A tiny organism lives in the water.",
+   "Every organism needs food.",
+   "The scientist studied the organism under a microscope."
+  ],
+  "plainMeaning": "any living thing, such as a plant, an animal or a tiny germ",
+  "everyday": "living thing",
+  "everydays": [
+   "living thing",
+   "living thing",
+   "living thing"
+  ],
+  "hebrew": "אורגניזם",
+  "decoys": [
+   "machine",
+   "rock"
+  ],
+  "pairs": [
+   [
+    "A tiny living thing lives in the water.",
+    "A tiny machine lives in the water."
+   ],
+   [
+    "Every living thing needs food.",
+    "Every rock needs food."
+   ],
+   [
+    "The scientist studied the living thing under a microscope.",
+    "The scientist studied the rock under a microscope."
+   ]
+  ]
+ },
+ {
+  "word": "outlet",
+  "sentences": [
+   "Plug it into the outlet.",
+   "The outlet does not work.",
+   "I need to find the outlet."
+  ],
+  "plainMeaning": "a place in a wall where you plug in a machine to get electricity",
+  "everyday": "place in a wall where you plug in a machine",
+  "everydays": [
+   "place in a wall where you plug in a machine",
+   "place in a wall where you plug in a machine",
+   "place in a wall where you plug in a machine"
+  ],
+  "hebrew": "שקע",
+  "decoys": [
+   "window",
+   "ceiling"
+  ],
+  "pairs": [
+   [
+    "Plug it into the place in a wall where you plug in a machine.",
+    "Plug it into the window."
+   ],
+   [
+    "The place in a wall where you plug in a machine does not work.",
+    "The ceiling does not work."
+   ],
+   [
+    "I need to find the place in a wall where you plug in a machine.",
+    "I need to find the window."
+   ]
+  ]
+ },
+ {
+  "word": "portfolio",
+  "sentences": [
+   "She applied to the school with a portfolio.",
+   "The designer showed us the portfolio.",
+   "The portfolio had twenty drawings."
+  ],
+  "plainMeaning": "a folder of a person's best work that they show to others",
+  "everyday": "folder of a person's best work",
+  "everydays": [
+   "folder of a person's best work",
+   "folder of a person's best work",
+   "folder of a person's best work"
+  ],
+  "hebrew": "תיק עבודות",
+  "decoys": [
+   "wallet",
+   "menu"
+  ],
+  "pairs": [
+   [
+    "She applied to the school with a folder of a person's best work.",
+    "She applied to the school with a wallet."
+   ],
+   [
+    "The designer showed us the folder of a person's best work.",
+    "The designer showed us the menu."
+   ],
+   [
+    "The folder of a person's best work had twenty drawings.",
+    "The menu had twenty drawings."
+   ]
+  ]
+ },
+ {
+  "word": "syllabus",
+  "sentences": [
+   "The teacher gave us the syllabus.",
+   "Check the syllabus for the dates.",
+   "The syllabus includes three books."
+  ],
+  "plainMeaning": "a plan that lists what a course will teach",
+  "everyday": "plan of what a course will teach",
+  "everydays": [
+   "plan of what a course will teach",
+   "plan of what a course will teach",
+   "plan of what a course will teach"
+  ],
+  "hebrew": "סילבוס",
+  "decoys": [
+   "exam",
+   "uniform"
+  ],
+  "pairs": [
+   [
+    "The teacher gave us the plan of what a course will teach.",
+    "The teacher gave us the exam."
+   ],
+   [
+    "Check the plan of what a course will teach for the dates.",
+    "Check the uniform for the dates."
+   ],
+   [
+    "The plan of what a course will teach includes three books.",
+    "The exam includes three books."
+   ]
+  ]
+ },
+ {
+  "word": "ritual",
+  "sentences": [
+   "Drinking tea is a ritual in our family.",
+   "The priest performed the ritual.",
+   "The ritual takes place every spring."
+  ],
+  "plainMeaning": "a set of actions that people do in the same way each time",
+  "everyday": "set of actions done the same way each time",
+  "everydays": [
+   "set of actions done the same way each time",
+   "set of actions done the same way each time",
+   "set of actions done the same way each time"
+  ],
+  "hebrew": "טקס",
+  "decoys": [
+   "accident",
+   "mistake"
+  ],
+  "pairs": [
+   [
+    "Drinking tea is a set of actions done the same way each time in our family.",
+    "Drinking tea is an accident in our family."
+   ],
+   [
+    "The priest performed the set of actions done the same way each time.",
+    "The priest performed the mistake."
+   ],
+   [
+    "The set of actions done the same way each time takes place every spring.",
+    "The accident takes place every spring."
+   ]
+  ]
+ }
+]

@@ -1004,16 +1004,43 @@
     "hebrew": "הברה"
   },
   {
-    "lemma": "syllabus",
-    "level": 10,
-    "chillSentence": "The professor handed out the detailed syllabus on day one.",
-    "sharpSentence": "Students must review the course syllabus carefully to track upcoming assignment deadlines.",
-    "l2Rephrase": "An outline of course topics",
-    "synonymDistractors": [
-      "A textbook chapter",
-      "A lecture room"
+    "word": "syllabus",
+    "difficulty": 10,
+    "sentences": [
+      "The teacher gave us the syllabus.",
+      "Check the syllabus for the dates.",
+      "The syllabus includes three books."
     ],
-    "l1Hebrew": "סילבוס"
+    "plainMeaning": "a plan that lists what a course will teach",
+    "everyday": "plan of what a course will teach",
+    "everydays": [
+      "plan of what a course will teach",
+      "plan of what a course will teach",
+      "plan of what a course will teach"
+    ],
+    "trueMeaningPair": {
+      "correct": "The teacher gave us the plan of what a course will teach.",
+      "flippedLogic": "The teacher gave us the exam."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The teacher gave us the plan of what a course will teach.",
+        "flippedLogic": "The teacher gave us the exam."
+      },
+      {
+        "correct": "Check the plan of what a course will teach for the dates.",
+        "flippedLogic": "Check the uniform for the dates."
+      },
+      {
+        "correct": "The plan of what a course will teach includes three books.",
+        "flippedLogic": "The exam includes three books."
+      }
+    ],
+    "decoys": [
+      "exam",
+      "uniform"
+    ],
+    "hebrew": "סילבוס"
   },
   {
     "lemma": "syndrome",
