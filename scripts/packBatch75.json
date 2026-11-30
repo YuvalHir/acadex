@@ -1,0 +1,342 @@
+[
+ {
+  "word": "radiation",
+  "sentences": [
+   "Too much radiation can cause cancer.",
+   "The doctor protected him from the radiation.",
+   "The radiation came from the sun."
+  ],
+  "plainMeaning": "invisible energy that comes from the sun, atoms or machines and can harm living things",
+  "everyday": "invisible energy that can harm",
+  "everydays": [
+   "invisible energy that can harm",
+   "invisible energy that can harm",
+   "invisible energy that can harm"
+  ],
+  "hebrew": "קרינה",
+  "decoys": [
+   "smell",
+   "noise"
+  ],
+  "pairs": [
+   [
+    "Too much invisible energy that can harm can cause cancer.",
+    "Too much smell can cause cancer."
+   ],
+   [
+    "The doctor protected him from the invisible energy that can harm.",
+    "The doctor protected him from the noise."
+   ],
+   [
+    "The invisible energy that can harm came from the sun.",
+    "The smell came from the sun."
+   ]
+  ]
+ },
+ {
+  "word": "solvent",
+  "sentences": [
+   "Water is a common solvent.",
+   "The paint was cleaned with a solvent.",
+   "The solvent removed the stain."
+  ],
+  "plainMeaning": "a liquid that can dissolve other substances",
+  "everyday": "liquid that dissolves other things",
+  "everydays": [
+   "liquid that dissolves other things",
+   "liquid that dissolves other things",
+   "liquid that dissolves other things"
+  ],
+  "hebrew": "ממס",
+  "decoys": [
+   "fabric",
+   "brick"
+  ],
+  "pairs": [
+   [
+    "Water is a common liquid that dissolves other things.",
+    "Water is a common fabric."
+   ],
+   [
+    "The paint was cleaned with a liquid that dissolves other things.",
+    "The paint was cleaned with a brick."
+   ],
+   [
+    "The liquid that dissolves other things removed the stain.",
+    "The fabric removed the stain."
+   ]
+  ]
+ },
+ {
+  "word": "hierarchy",
+  "sentences": [
+   "The army has a strict hierarchy.",
+   "The hierarchy puts the manager above the workers.",
+   "He climbed the hierarchy quickly."
+  ],
+  "plainMeaning": "a system in which people are ranked from the highest to the lowest",
+  "everyday": "system with people ranked from high to low",
+  "everydays": [
+   "system with people ranked from high to low",
+   "system with people ranked from high to low",
+   "system with people ranked from high to low"
+  ],
+  "hebrew": "היררכיה",
+  "decoys": [
+   "circle",
+   "picnic"
+  ],
+  "pairs": [
+   [
+    "The army has a strict system with people ranked from high to low.",
+    "The army has a strict picnic."
+   ],
+   [
+    "The system with people ranked from high to low puts the manager above the workers.",
+    "The circle puts the manager above the workers."
+   ],
+   [
+    "He climbed the system with people ranked from high to low quickly.",
+    "He climbed the picnic quickly."
+   ]
+  ]
+ },
+ {
+  "word": "plural",
+  "sentences": [
+   "The plural of child is children.",
+   "Add s to make the plural.",
+   "Is this word in the plural?"
+  ],
+  "plainMeaning": "the form of a word that means more than one",
+  "everyday": "form of a word meaning more than one",
+  "everydays": [
+   "form of a word meaning more than one",
+   "form of a word meaning more than one",
+   "form of a word meaning more than one"
+  ],
+  "hebrew": "רבים",
+  "decoys": [
+   "capital",
+   "comma"
+  ],
+  "pairs": [
+   [
+    "The form of a word meaning more than one of child is children.",
+    "The capital of child is children."
+   ],
+   [
+    "Add s to make the form of a word meaning more than one.",
+    "Add s to make the comma."
+   ],
+   [
+    "Is this word in the form of a word meaning more than one?",
+    "Is this word in the capital?"
+   ]
+  ]
+ },
+ {
+  "word": "syntax",
+  "sentences": [
+   "She studies the syntax of Hebrew.",
+   "The syntax of this sentence is wrong.",
+   "The programmer made an error in the syntax."
+  ],
+  "plainMeaning": "the rules for putting words in order to make sentences",
+  "everyday": "rules for putting words in order",
+  "everydays": [
+   "rules for putting words in order",
+   "rules for putting words in order",
+   "rules for putting words in order"
+  ],
+  "hebrew": "תחביר",
+  "decoys": [
+   "ink",
+   "paper"
+  ],
+  "pairs": [
+   [
+    "She studies the rules for putting words in order of Hebrew.",
+    "She studies the ink of Hebrew."
+   ],
+   [
+    "The rules for putting words in order of this sentence is wrong.",
+    "The paper of this sentence is wrong."
+   ],
+   [
+    "The programmer made an error in the rules for putting words in order.",
+    "The programmer made an error in the ink."
+   ]
+  ]
+ },
+ {
+  "word": "motif",
+  "sentences": [
+   "The same motif appears in every painting.",
+   "The artist used a motif on the curtains.",
+   "The motif returns at the end."
+  ],
+  "plainMeaning": "a pattern or idea that is repeated in a work of art or music",
+  "everyday": "pattern or idea that repeats",
+  "everydays": [
+   "pattern or idea that repeats",
+   "pattern or idea that repeats",
+   "pattern or idea that repeats"
+  ],
+  "hebrew": "מוטיב",
+  "decoys": [
+   "engine",
+   "lunch"
+  ],
+  "pairs": [
+   [
+    "The same pattern or idea that repeats appears in every painting.",
+    "The same engine appears in every painting."
+   ],
+   [
+    "The artist used a pattern or idea that repeats on the curtains.",
+    "The artist used a lunch on the curtains."
+   ],
+   [
+    "The pattern or idea that repeats returns at the end.",
+    "The engine returns at the end."
+   ]
+  ]
+ },
+ {
+  "word": "cortex",
+  "sentences": [
+   "The cortex controls thinking.",
+   "Doctors scanned the cortex.",
+   "The cortex is folded."
+  ],
+  "plainMeaning": "the outer layer of the brain, which controls thinking",
+  "everyday": "outer layer of the brain",
+  "everydays": [
+   "outer layer of the brain",
+   "outer layer of the brain",
+   "outer layer of the brain"
+  ],
+  "hebrew": "קליפת המוח",
+  "decoys": [
+   "heart",
+   "wing"
+  ],
+  "pairs": [
+   [
+    "The outer layer of the brain controls thinking.",
+    "The heart controls thinking."
+   ],
+   [
+    "Doctors scanned the outer layer of the brain.",
+    "Doctors scanned the wing."
+   ],
+   [
+    "The outer layer of the brain is folded.",
+    "The wing is folded."
+   ]
+  ]
+ },
+ {
+  "word": "protocol",
+  "sentences": [
+   "Doctors follow the protocol.",
+   "The protocol says to wash your hands.",
+   "The new protocol was tested."
+  ],
+  "plainMeaning": "an official set of rules or steps that people must follow",
+  "everyday": "official set of steps to follow",
+  "everydays": [
+   "official set of steps to follow",
+   "official set of steps to follow",
+   "official set of steps to follow"
+  ],
+  "hebrew": "פרוטוקול",
+  "decoys": [
+   "bridge",
+   "shoe"
+  ],
+  "pairs": [
+   [
+    "Doctors follow the official set of steps to follow.",
+    "Doctors follow the bridge."
+   ],
+   [
+    "The official set of steps to follow says to wash your hands.",
+    "The shoe says to wash your hands."
+   ],
+   [
+    "The new official set of steps to follow was tested.",
+    "The new bridge was tested."
+   ]
+  ]
+ },
+ {
+  "word": "stimulus",
+  "sentences": [
+   "A loud noise is a stimulus.",
+   "The animal reacted to the stimulus.",
+   "The stimulus was too weak."
+  ],
+  "plainMeaning": "something that causes a person or animal to react",
+  "everyday": "thing that makes you react",
+  "everydays": [
+   "thing that makes you react",
+   "thing that makes you react",
+   "thing that makes you react"
+  ],
+  "hebrew": "גירוי",
+  "decoys": [
+   "trophy",
+   "blanket"
+  ],
+  "pairs": [
+   [
+    "A loud noise is a thing that makes you react.",
+    "A loud noise is a trophy."
+   ],
+   [
+    "The animal reacted to the thing that makes you react.",
+    "The animal reacted to the blanket."
+   ],
+   [
+    "The thing that makes you react was too weak.",
+    "The blanket was too weak."
+   ]
+  ]
+ },
+ {
+  "word": "sin",
+  "sentences": [
+   "Lying is a sin.",
+   "He asked forgiveness for his sin.",
+   "The priest spoke about the sin."
+  ],
+  "plainMeaning": "an act that is wrong according to religion",
+  "everyday": "wrong act against religion",
+  "everydays": [
+   "wrong act against religion",
+   "wrong act against religion",
+   "wrong act against religion"
+  ],
+  "hebrew": "חטא",
+  "decoys": [
+   "gift",
+   "trophy"
+  ],
+  "pairs": [
+   [
+    "Lying is a wrong act against religion.",
+    "Lying is a gift."
+   ],
+   [
+    "He asked forgiveness for his wrong act against religion.",
+    "He asked forgiveness for his gift."
+   ],
+   [
+    "The priest spoke about the wrong act against religion.",
+    "The priest spoke about the trophy."
+   ]
+  ]
+ }
+]

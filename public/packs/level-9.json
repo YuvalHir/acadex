@@ -315,16 +315,43 @@
     "hebrew": "תקע"
   },
   {
-    "lemma": "plural",
-    "level": 9,
-    "chillSentence": "The teacher reminded us to use the plural form of nouns.",
-    "sharpSentence": "Linguistic typology categorizes languages based on how they mark singular and plural grammatical numbers.",
-    "l2Rephrase": "grammar form meaning more than one",
-    "synonymDistractors": [
-      "double meaning",
-      "diverse group"
+    "word": "plural",
+    "difficulty": 9,
+    "sentences": [
+      "The plural of child is children.",
+      "Add s to make the plural.",
+      "Is this word in the plural?"
     ],
-    "l1Hebrew": "רבים"
+    "plainMeaning": "the form of a word that means more than one",
+    "everyday": "form of a word meaning more than one",
+    "everydays": [
+      "form of a word meaning more than one",
+      "form of a word meaning more than one",
+      "form of a word meaning more than one"
+    ],
+    "trueMeaningPair": {
+      "correct": "The form of a word meaning more than one of child is children.",
+      "flippedLogic": "The capital of child is children."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The form of a word meaning more than one of child is children.",
+        "flippedLogic": "The capital of child is children."
+      },
+      {
+        "correct": "Add s to make the form of a word meaning more than one.",
+        "flippedLogic": "Add s to make the comma."
+      },
+      {
+        "correct": "Is this word in the form of a word meaning more than one?",
+        "flippedLogic": "Is this word in the capital?"
+      }
+    ],
+    "decoys": [
+      "capital",
+      "comma"
+    ],
+    "hebrew": "רבים"
   },
   {
     "lemma": "polar",
@@ -1234,17 +1261,43 @@
     "l1Hebrew": "הצעה"
   },
   {
-    "lemma": "protocol",
-    "level": 9,
-    "style": "neutral",
-    "chillSentence": "The security protocol requires all visitors to show valid ID.",
-    "sharpSentence": "Network engineers implemented a new communication protocol to secure data transfer.",
-    "l2Rephrase": "a set of official rules",
-    "synonymDistractors": [
-      "casual suggestion",
-      "broken machine"
+    "word": "protocol",
+    "difficulty": 9,
+    "sentences": [
+      "Doctors follow the protocol.",
+      "The protocol says to wash your hands.",
+      "The new protocol was tested."
     ],
-    "l1Hebrew": "פרוטוקול"
+    "plainMeaning": "an official set of rules or steps that people must follow",
+    "everyday": "official set of steps to follow",
+    "everydays": [
+      "official set of steps to follow",
+      "official set of steps to follow",
+      "official set of steps to follow"
+    ],
+    "trueMeaningPair": {
+      "correct": "Doctors follow the official set of steps to follow.",
+      "flippedLogic": "Doctors follow the bridge."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Doctors follow the official set of steps to follow.",
+        "flippedLogic": "Doctors follow the bridge."
+      },
+      {
+        "correct": "The official set of steps to follow says to wash your hands.",
+        "flippedLogic": "The shoe says to wash your hands."
+      },
+      {
+        "correct": "The new official set of steps to follow was tested.",
+        "flippedLogic": "The new bridge was tested."
+      }
+    ],
+    "decoys": [
+      "bridge",
+      "shoe"
+    ],
+    "hebrew": "פרוטוקול"
   },
   {
     "word": "proton",
@@ -1855,16 +1908,43 @@
     "hebrew": "מכ\"ם"
   },
   {
-    "lemma": "radiation",
-    "level": 9,
-    "chillSentence": "Sunscreen protects our skin from the harmful radiation of sunlight.",
-    "sharpSentence": "Medical professionals utilize controlled ionizing radiation to target and destroy malignant tumors.",
-    "l2Rephrase": "Energy emitted in wave form.",
-    "synonymDistractors": [
-      "magnetic gravity pull",
-      "chemical bonding force"
+    "word": "radiation",
+    "difficulty": 9,
+    "sentences": [
+      "Too much radiation can cause cancer.",
+      "The doctor protected him from the radiation.",
+      "The radiation came from the sun."
     ],
-    "l1Hebrew": "קרינה"
+    "plainMeaning": "invisible energy that comes from the sun, atoms or machines and can harm living things",
+    "everyday": "invisible energy that can harm",
+    "everydays": [
+      "invisible energy that can harm",
+      "invisible energy that can harm",
+      "invisible energy that can harm"
+    ],
+    "trueMeaningPair": {
+      "correct": "Too much invisible energy that can harm can cause cancer.",
+      "flippedLogic": "Too much smell can cause cancer."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Too much invisible energy that can harm can cause cancer.",
+        "flippedLogic": "Too much smell can cause cancer."
+      },
+      {
+        "correct": "The doctor protected him from the invisible energy that can harm.",
+        "flippedLogic": "The doctor protected him from the noise."
+      },
+      {
+        "correct": "The invisible energy that can harm came from the sun.",
+        "flippedLogic": "The smell came from the sun."
+      }
+    ],
+    "decoys": [
+      "smell",
+      "noise"
+    ],
+    "hebrew": "קרינה"
   },
   {
     "word": "radius",
@@ -3872,16 +3952,43 @@
     "hebrew": "בו זמנית"
   },
   {
-    "lemma": "sin",
-    "level": 9,
-    "chillSentence": "He felt a bit guilty after committing such a minor sin.",
-    "sharpSentence": "In theological discourse, a moral transgression is often analyzed as a deliberate sin against divine law.",
-    "l2Rephrase": "a serious moral or religious wrong",
-    "synonymDistractors": [
-      "legal fine",
-      "minor mistake"
+    "word": "sin",
+    "difficulty": 9,
+    "sentences": [
+      "Lying is a sin.",
+      "He asked forgiveness for his sin.",
+      "The priest spoke about the sin."
     ],
-    "l1Hebrew": "חטא"
+    "plainMeaning": "an act that is wrong according to religion",
+    "everyday": "wrong act against religion",
+    "everydays": [
+      "wrong act against religion",
+      "wrong act against religion",
+      "wrong act against religion"
+    ],
+    "trueMeaningPair": {
+      "correct": "Lying is a wrong act against religion.",
+      "flippedLogic": "Lying is a gift."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Lying is a wrong act against religion.",
+        "flippedLogic": "Lying is a gift."
+      },
+      {
+        "correct": "He asked forgiveness for his wrong act against religion.",
+        "flippedLogic": "He asked forgiveness for his gift."
+      },
+      {
+        "correct": "The priest spoke about the wrong act against religion.",
+        "flippedLogic": "The priest spoke about the trophy."
+      }
+    ],
+    "decoys": [
+      "gift",
+      "trophy"
+    ],
+    "hebrew": "חטא"
   },
   {
     "lemma": "singular",

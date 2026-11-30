@@ -150,16 +150,43 @@
     "l1Hebrew": "מומס"
   },
   {
-    "lemma": "solvent",
-    "level": 10,
-    "chillSentence": "Water is a natural solvent used for many everyday cleaning tasks.",
-    "sharpSentence": "Organic solvents are frequently utilized in industrial chemistry to extract specific compounds from plant material.",
-    "l2Rephrase": "Liquid that dissolves other substances",
-    "synonymDistractors": [
-      "solid barrier",
-      "dense powder"
+    "word": "solvent",
+    "difficulty": 10,
+    "sentences": [
+      "Water is a common solvent.",
+      "The paint was cleaned with a solvent.",
+      "The solvent removed the stain."
     ],
-    "l1Hebrew": "ממס"
+    "plainMeaning": "a liquid that can dissolve other substances",
+    "everyday": "liquid that dissolves other things",
+    "everydays": [
+      "liquid that dissolves other things",
+      "liquid that dissolves other things",
+      "liquid that dissolves other things"
+    ],
+    "trueMeaningPair": {
+      "correct": "Water is a common liquid that dissolves other things.",
+      "flippedLogic": "Water is a common fabric."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Water is a common liquid that dissolves other things.",
+        "flippedLogic": "Water is a common fabric."
+      },
+      {
+        "correct": "The paint was cleaned with a liquid that dissolves other things.",
+        "flippedLogic": "The paint was cleaned with a brick."
+      },
+      {
+        "correct": "The liquid that dissolves other things removed the stain.",
+        "flippedLogic": "The fabric removed the stain."
+      }
+    ],
+    "decoys": [
+      "fabric",
+      "brick"
+    ],
+    "hebrew": "ממס"
   },
   {
     "lemma": "sometime",
@@ -449,17 +476,43 @@
     "l1Hebrew": "סטראוטיפ"
   },
   {
-    "lemma": "stimulus",
-    "level": 10,
-    "elliptical": false,
-    "chillSentence": "A sudden bright light served as a stimulus for the puppy.",
-    "sharpSentence": "Neuroscientists measured how a sensory stimulus triggers electrical activity in the visual cortex.",
-    "l2Rephrase": "something that causes a reaction",
-    "synonymDistractors": [
-      "calm silence",
-      "steady barrier"
+    "word": "stimulus",
+    "difficulty": 10,
+    "sentences": [
+      "A loud noise is a stimulus.",
+      "The animal reacted to the stimulus.",
+      "The stimulus was too weak."
     ],
-    "l1Hebrew": "גירוי"
+    "plainMeaning": "something that causes a person or animal to react",
+    "everyday": "thing that makes you react",
+    "everydays": [
+      "thing that makes you react",
+      "thing that makes you react",
+      "thing that makes you react"
+    ],
+    "trueMeaningPair": {
+      "correct": "A loud noise is a thing that makes you react.",
+      "flippedLogic": "A loud noise is a trophy."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A loud noise is a thing that makes you react.",
+        "flippedLogic": "A loud noise is a trophy."
+      },
+      {
+        "correct": "The animal reacted to the thing that makes you react.",
+        "flippedLogic": "The animal reacted to the blanket."
+      },
+      {
+        "correct": "The thing that makes you react was too weak.",
+        "flippedLogic": "The blanket was too weak."
+      }
+    ],
+    "decoys": [
+      "trophy",
+      "blanket"
+    ],
+    "hebrew": "גירוי"
   },
   {
     "word": "straightforward",
@@ -1147,16 +1200,43 @@
     "l1Hebrew": "תחבירי"
   },
   {
-    "lemma": "syntax",
-    "level": 10,
-    "chillSentence": "Learning the basic syntax of Python took me only hours.",
-    "sharpSentence": "Computer programming languages require precise syntax to execute instructions without compiler errors.",
-    "l2Rephrase": "Rules for arranging words or symbols",
-    "synonymDistractors": [
-      "Programming speed",
-      "Software design"
+    "word": "syntax",
+    "difficulty": 10,
+    "sentences": [
+      "She studies the syntax of Hebrew.",
+      "The syntax of this sentence is wrong.",
+      "The programmer made an error in the syntax."
     ],
-    "l1Hebrew": "תחביר"
+    "plainMeaning": "the rules for putting words in order to make sentences",
+    "everyday": "rules for putting words in order",
+    "everydays": [
+      "rules for putting words in order",
+      "rules for putting words in order",
+      "rules for putting words in order"
+    ],
+    "trueMeaningPair": {
+      "correct": "She studies the rules for putting words in order of Hebrew.",
+      "flippedLogic": "She studies the ink of Hebrew."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She studies the rules for putting words in order of Hebrew.",
+        "flippedLogic": "She studies the ink of Hebrew."
+      },
+      {
+        "correct": "The rules for putting words in order of this sentence is wrong.",
+        "flippedLogic": "The paper of this sentence is wrong."
+      },
+      {
+        "correct": "The programmer made an error in the rules for putting words in order.",
+        "flippedLogic": "The programmer made an error in the ink."
+      }
+    ],
+    "decoys": [
+      "ink",
+      "paper"
+    ],
+    "hebrew": "תחביר"
   },
   {
     "lemma": "synthesis",

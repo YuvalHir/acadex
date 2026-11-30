@@ -1917,17 +1917,43 @@
     "l1Hebrew": "תמותה"
   },
   {
-    "lemma": "motif",
-    "level": 8,
-    "qecStatus": "ready",
-    "chillSentence": "The living room rug featured a repeating geometric motif in blue.",
-    "sharpSentence": "Literary critics often trace the recurring water motif through the author's early novels.",
-    "l2Rephrase": "A recurring theme or design pattern",
-    "synonymDistractors": [
-      "Physical movement",
-      "Hidden motive"
+    "word": "motif",
+    "difficulty": 8,
+    "sentences": [
+      "The same motif appears in every painting.",
+      "The artist used a motif on the curtains.",
+      "The motif returns at the end."
     ],
-    "l1Hebrew": "מוטיב"
+    "plainMeaning": "a pattern or idea that is repeated in a work of art or music",
+    "everyday": "pattern or idea that repeats",
+    "everydays": [
+      "pattern or idea that repeats",
+      "pattern or idea that repeats",
+      "pattern or idea that repeats"
+    ],
+    "trueMeaningPair": {
+      "correct": "The same pattern or idea that repeats appears in every painting.",
+      "flippedLogic": "The same engine appears in every painting."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The same pattern or idea that repeats appears in every painting.",
+        "flippedLogic": "The same engine appears in every painting."
+      },
+      {
+        "correct": "The artist used a pattern or idea that repeats on the curtains.",
+        "flippedLogic": "The artist used a lunch on the curtains."
+      },
+      {
+        "correct": "The pattern or idea that repeats returns at the end.",
+        "flippedLogic": "The engine returns at the end."
+      }
+    ],
+    "decoys": [
+      "engine",
+      "lunch"
+    ],
+    "hebrew": "מוטיב"
   },
   {
     "lemma": "motive",

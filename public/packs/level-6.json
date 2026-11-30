@@ -1021,16 +1021,43 @@
     "l1Hebrew": "שחיתות / פגימה"
   },
   {
-    "lemma": "cortex",
-    "level": 6,
-    "chillSentence": "The outer layer of a tree branch is called the cortex.",
-    "sharpSentence": "The human cerebral cortex handles complex cognitive processing and sensory perception.",
-    "l2Rephrase": "the outer layer of an organ",
-    "synonymDistractors": [
-      "deep core",
-      "inner fluid"
+    "word": "cortex",
+    "difficulty": 6,
+    "sentences": [
+      "The cortex controls thinking.",
+      "Doctors scanned the cortex.",
+      "The cortex is folded."
     ],
-    "l1Hebrew": "קליפה / קורטקס"
+    "plainMeaning": "the outer layer of the brain, which controls thinking",
+    "everyday": "outer layer of the brain",
+    "everydays": [
+      "outer layer of the brain",
+      "outer layer of the brain",
+      "outer layer of the brain"
+    ],
+    "trueMeaningPair": {
+      "correct": "The outer layer of the brain controls thinking.",
+      "flippedLogic": "The heart controls thinking."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The outer layer of the brain controls thinking.",
+        "flippedLogic": "The heart controls thinking."
+      },
+      {
+        "correct": "Doctors scanned the outer layer of the brain.",
+        "flippedLogic": "Doctors scanned the wing."
+      },
+      {
+        "correct": "The outer layer of the brain is folded.",
+        "flippedLogic": "The wing is folded."
+      }
+    ],
+    "decoys": [
+      "heart",
+      "wing"
+    ],
+    "hebrew": "קליפת המוח"
   },
   {
     "lemma": "credibility",

@@ -2087,16 +2087,43 @@
     "l1Hebrew": "קוטל עשבים"
   },
   {
-    "lemma": "hierarchy",
-    "level": 7,
-    "chillSentence": "The company has a clear hierarchy for reporting any workplace issues.",
-    "sharpSentence": "Sociologists analyze how dominance hierarchy structures influence resource distribution and cooperation in primate groups.",
-    "l2Rephrase": "System of ranking by status",
-    "synonymDistractors": [
-      "Random network",
-      "Equal partnership"
+    "word": "hierarchy",
+    "difficulty": 7,
+    "sentences": [
+      "The army has a strict hierarchy.",
+      "The hierarchy puts the manager above the workers.",
+      "He climbed the hierarchy quickly."
     ],
-    "l1Hebrew": "היררכיה"
+    "plainMeaning": "a system in which people are ranked from the highest to the lowest",
+    "everyday": "system with people ranked from high to low",
+    "everydays": [
+      "system with people ranked from high to low",
+      "system with people ranked from high to low",
+      "system with people ranked from high to low"
+    ],
+    "trueMeaningPair": {
+      "correct": "The army has a strict system with people ranked from high to low.",
+      "flippedLogic": "The army has a strict picnic."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The army has a strict system with people ranked from high to low.",
+        "flippedLogic": "The army has a strict picnic."
+      },
+      {
+        "correct": "The system with people ranked from high to low puts the manager above the workers.",
+        "flippedLogic": "The circle puts the manager above the workers."
+      },
+      {
+        "correct": "He climbed the system with people ranked from high to low quickly.",
+        "flippedLogic": "He climbed the picnic quickly."
+      }
+    ],
+    "decoys": [
+      "circle",
+      "picnic"
+    ],
+    "hebrew": "היררכיה"
   },
   {
     "word": "hip",
