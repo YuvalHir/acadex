@@ -1,0 +1,410 @@
+[
+ {
+  "word": "consciousness",
+  "sentences": [
+   "The patient lost consciousness after the fall.",
+   "She slowly regained consciousness.",
+   "Scientists study human consciousness."
+  ],
+  "plainMeaning": "the state of being awake and aware of what is around you",
+  "everyday": "state of being awake and aware",
+  "everydays": [
+   "awareness",
+   "awareness",
+   "awareness"
+  ],
+  "hebrew": "תודעה",
+  "decoys": [
+   "sleep",
+   "ignorance"
+  ],
+  "pairs": [
+   [
+    "The patient lost awareness after the fall.",
+    "The patient lost sleep after the fall."
+   ],
+   [
+    "She slowly regained awareness.",
+    "She slowly regained sleep."
+   ],
+   [
+    "Scientists study human awareness.",
+    "Scientists study human ignorance."
+   ]
+  ]
+ },
+ {
+  "word": "constitution",
+  "sentences": [
+   "The constitution protects free speech.",
+   "The country adopted a new constitution.",
+   "Judges must follow the constitution."
+  ],
+  "plainMeaning": "the basic written laws that say how a country is governed",
+  "everyday": "basic law of a country",
+  "everydays": [
+   "basic law",
+   "basic law",
+   "basic law"
+  ],
+  "hebrew": "חוקה",
+  "decoys": [
+   "tradition",
+   "election"
+  ],
+  "pairs": [
+   [
+    "The basic law protects free speech.",
+    "The tradition protects free speech."
+   ],
+   [
+    "The country adopted a new basic law.",
+    "The country adopted a new election."
+   ],
+   [
+    "Judges must follow the basic law.",
+    "Judges must follow the election."
+   ]
+  ]
+ },
+ {
+  "word": "consultation",
+  "sentences": [
+   "The doctor held a short consultation.",
+   "The plan was changed after wide consultation.",
+   "She booked a consultation with a lawyer."
+  ],
+  "plainMeaning": "a meeting to get advice or discuss something",
+  "everyday": "meeting to get advice",
+  "everydays": [
+   "meeting for advice",
+   "asking for advice",
+   "meeting for advice"
+  ],
+  "hebrew": "התייעצות",
+  "decoys": [
+   "argument",
+   "vacation"
+  ],
+  "pairs": [
+   [
+    "The doctor held a short meeting for advice.",
+    "The doctor held a short argument."
+   ],
+   [
+    "The plan was changed after wide asking for advice.",
+    "The plan was changed after wide argument."
+   ],
+   [
+    "She booked a meeting for advice with a lawyer.",
+    "She booked a vacation with a lawyer."
+   ]
+  ]
+ },
+ {
+  "word": "continuity",
+  "sentences": [
+   "The school values continuity in teaching.",
+   "The film has a problem with continuity.",
+   "There is continuity between the two eras."
+  ],
+  "plainMeaning": "the state of continuing without a break",
+  "everyday": "unbroken connection over time",
+  "everydays": [
+   "steady connection",
+   "steady connection",
+   "unbroken link"
+  ],
+  "hebrew": "המשכיות",
+  "decoys": [
+   "interruption",
+   "change"
+  ],
+  "pairs": [
+   [
+    "The school values steady connection in teaching.",
+    "The school values interruption in teaching."
+   ],
+   [
+    "The film has a problem with steady connection.",
+    "The film has a problem with interruption."
+   ],
+   [
+    "There is unbroken link between the two eras.",
+    "There is change between the two eras."
+   ]
+  ]
+ },
+ {
+  "word": "correction",
+  "sentences": [
+   "The teacher made one correction.",
+   "The newspaper printed a correction.",
+   "Her correction improved the essay."
+  ],
+  "plainMeaning": "a change that makes something right",
+  "everyday": "change that fixes a mistake",
+  "everydays": [
+   "fix",
+   "fix",
+   "fix"
+  ],
+  "hebrew": "תיקון",
+  "decoys": [
+   "mistake",
+   "insult"
+  ],
+  "pairs": [
+   [
+    "The teacher made one fix.",
+    "The teacher made one mistake."
+   ],
+   [
+    "The newspaper printed a fix.",
+    "The newspaper printed a mistake."
+   ],
+   [
+    "Her fix improved the essay.",
+    "Her insult improved the essay."
+   ]
+  ]
+ },
+ {
+  "word": "correlation",
+  "sentences": [
+   "The study found a strong correlation.",
+   "There is a correlation between sleep and mood.",
+   "The correlation was not proof of a cause."
+  ],
+  "plainMeaning": "a connection in which two things change together",
+  "everyday": "link between two things",
+  "everydays": [
+   "link",
+   "link",
+   "link"
+  ],
+  "hebrew": "מתאם",
+  "decoys": [
+   "difference",
+   "accident"
+  ],
+  "pairs": [
+   [
+    "The study found a strong link.",
+    "The study found a strong difference."
+   ],
+   [
+    "There is a link between sleep and mood.",
+    "There is a difference between sleep and mood."
+   ],
+   [
+    "The link was not proof of a cause.",
+    "The accident was not proof of a cause."
+   ]
+  ]
+ },
+ {
+  "word": "credibility",
+  "sentences": [
+   "The lie damaged his credibility.",
+   "The witness lost her credibility.",
+   "The study has high credibility."
+  ],
+  "plainMeaning": "the quality of being trusted and believed",
+  "everyday": "quality of being believable",
+  "everydays": [
+   "trustworthiness",
+   "trustworthiness",
+   "trustworthiness"
+  ],
+  "hebrew": "אמינות",
+  "decoys": [
+   "doubt",
+   "fame"
+  ],
+  "pairs": [
+   [
+    "The lie damaged his trustworthiness.",
+    "The lie damaged his doubt."
+   ],
+   [
+    "The witness lost her trustworthiness.",
+    "The witness lost her fame."
+   ],
+   [
+    "The study has high trustworthiness.",
+    "The study has high doubt."
+   ]
+  ]
+ },
+ {
+  "word": "critique",
+  "sentences": [
+   "She wrote a sharp critique of the book.",
+   "The teacher gave a fair critique.",
+   "His critique of the policy was detailed."
+  ],
+  "plainMeaning": "a detailed written judgment of the good and bad points of something",
+  "everyday": "careful written judgment",
+  "everydays": [
+   "careful judgment",
+   "careful judgment",
+   "careful judgment"
+  ],
+  "hebrew": "ביקורת",
+  "decoys": [
+   "praise",
+   "summary"
+  ],
+  "pairs": [
+   [
+    "She wrote a sharp careful judgment of the book.",
+    "She wrote a sharp praise of the book."
+   ],
+   [
+    "The teacher gave a fair careful judgment.",
+    "The teacher gave a fair summary."
+   ],
+   [
+    "His careful judgment of the policy was detailed.",
+    "His summary of the policy was detailed."
+   ]
+  ]
+ },
+ {
+  "word": "deficiency",
+  "sentences": [
+   "Iron deficiency can cause tiredness.",
+   "The test found a vitamin deficiency.",
+   "The report listed one major deficiency."
+  ],
+  "plainMeaning": "a lack of something that is needed",
+  "everyday": "shortage of something needed",
+  "everydays": [
+   "shortage",
+   "shortage",
+   "shortage"
+  ],
+  "hebrew": "חוסר",
+  "decoys": [
+   "surplus",
+   "excess"
+  ],
+  "pairs": [
+   [
+    "Iron shortage can cause tiredness.",
+    "Iron surplus can cause tiredness."
+   ],
+   [
+    "The test found a vitamin shortage.",
+    "The test found a vitamin surplus."
+   ],
+   [
+    "The report listed one major shortage.",
+    "The report listed one major excess."
+   ]
+  ]
+ },
+ {
+  "word": "destination",
+  "sentences": [
+   "We reached our destination at noon.",
+   "Paris is a popular tourist destination.",
+   "The train arrived at its final destination."
+  ],
+  "plainMeaning": "the place to which someone or something is going",
+  "everyday": "place where someone is going",
+  "everydays": [
+   "place we were going",
+   "place to visit",
+   "end point"
+  ],
+  "hebrew": "יעד",
+  "decoys": [
+   "origin",
+   "route"
+  ],
+  "pairs": [
+   [
+    "We reached our place we were going at noon.",
+    "We reached our origin at noon."
+   ],
+   [
+    "Paris is a popular tourist place to visit.",
+    "Paris is a popular tourist origin."
+   ],
+   [
+    "The train arrived at its final end point.",
+    "The train arrived at its final origin."
+   ]
+  ]
+ },
+ {
+  "word": "detection",
+  "sentences": [
+   "Early detection saves lives.",
+   "The alarm helps with fire detection.",
+   "The detection of the signal surprised them."
+  ],
+  "plainMeaning": "the act of finding or noticing something hidden",
+  "everyday": "finding something hidden",
+  "everydays": [
+   "finding",
+   "finding",
+   "finding"
+  ],
+  "hebrew": "איתור",
+  "decoys": [
+   "loss",
+   "creation"
+  ],
+  "pairs": [
+   [
+    "Early finding saves lives.",
+    "Early loss saves lives."
+   ],
+   [
+    "The alarm helps with fire finding.",
+    "The alarm helps with fire creation."
+   ],
+   [
+    "The finding of the signal surprised them.",
+    "The creation of the signal surprised them."
+   ]
+  ]
+ },
+ {
+  "word": "diagnosis",
+  "sentences": [
+   "The doctor gave a clear diagnosis.",
+   "Early diagnosis improves recovery.",
+   "Her diagnosis came as a shock."
+  ],
+  "plainMeaning": "the identification of an illness by examining the signs",
+  "everyday": "identifying an illness",
+  "everydays": [
+   "identification of the illness",
+   "identification of the illness",
+   "identification of her illness"
+  ],
+  "hebrew": "אבחון",
+  "decoys": [
+   "cure",
+   "symptom"
+  ],
+  "pairs": [
+   [
+    "The doctor gave a clear identification of the illness.",
+    "The doctor gave a clear cure."
+   ],
+   [
+    "Early identification of the illness improves recovery.",
+    "Early cure improves recovery."
+   ],
+   [
+    "Her identification of her illness came as a shock.",
+    "Her cure came as a shock."
+   ]
+  ]
+ }
+]

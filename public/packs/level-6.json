@@ -536,16 +536,43 @@
     "hebrew": "מודע"
   },
   {
-    "lemma": "consciousness",
-    "level": 6,
-    "chillSentence": "The patient slowly regained consciousness after the brief surgical procedure.",
-    "sharpSentence": "Neuroscientists study human consciousness to understand how subjective experience arises from neural activity.",
-    "l2Rephrase": "state of being awake and aware",
-    "synonymDistractors": [
-      "physical reflex",
-      "memory loss"
+    "word": "consciousness",
+    "difficulty": 6,
+    "sentences": [
+      "The patient lost consciousness after the fall.",
+      "She slowly regained consciousness.",
+      "Scientists study human consciousness."
     ],
-    "l1Hebrew": "תודעה, הכרה"
+    "plainMeaning": "the state of being awake and aware of what is around you",
+    "everyday": "state of being awake and aware",
+    "everydays": [
+      "awareness",
+      "awareness",
+      "awareness"
+    ],
+    "trueMeaningPair": {
+      "correct": "The patient lost awareness after the fall.",
+      "flippedLogic": "The patient lost sleep after the fall."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The patient lost awareness after the fall.",
+        "flippedLogic": "The patient lost sleep after the fall."
+      },
+      {
+        "correct": "She slowly regained awareness.",
+        "flippedLogic": "She slowly regained sleep."
+      },
+      {
+        "correct": "Scientists study human awareness.",
+        "flippedLogic": "Scientists study human ignorance."
+      }
+    ],
+    "decoys": [
+      "sleep",
+      "ignorance"
+    ],
+    "hebrew": "תודעה"
   },
   {
     "word": "consensus",
@@ -716,28 +743,82 @@
     "l1Hebrew": "עיצור"
   },
   {
-    "lemma": "constitution",
-    "level": 6,
-    "chillSentence": "The country adopted a new constitution to protect human rights.",
-    "sharpSentence": "Constitutional law scholars analyze how the constitution distributes federal and state powers.",
-    "l2Rephrase": "Fundamental system of laws and principles.",
-    "synonymDistractors": [
-      "physical fitness",
-      "dietary habit"
+    "word": "constitution",
+    "difficulty": 6,
+    "sentences": [
+      "The constitution protects free speech.",
+      "The country adopted a new constitution.",
+      "Judges must follow the constitution."
     ],
-    "l1Hebrew": "חוקה"
+    "plainMeaning": "the basic written laws that say how a country is governed",
+    "everyday": "basic law of a country",
+    "everydays": [
+      "basic law",
+      "basic law",
+      "basic law"
+    ],
+    "trueMeaningPair": {
+      "correct": "The basic law protects free speech.",
+      "flippedLogic": "The tradition protects free speech."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The basic law protects free speech.",
+        "flippedLogic": "The tradition protects free speech."
+      },
+      {
+        "correct": "The country adopted a new basic law.",
+        "flippedLogic": "The country adopted a new election."
+      },
+      {
+        "correct": "Judges must follow the basic law.",
+        "flippedLogic": "Judges must follow the election."
+      }
+    ],
+    "decoys": [
+      "tradition",
+      "election"
+    ],
+    "hebrew": "חוקה"
   },
   {
-    "lemma": "consultation",
-    "level": 6,
-    "chillSentence": "She scheduled a consultation with her doctor for next Tuesday.",
-    "sharpSentence": "Clinical consultation requires detailed patient history before prescribing any targeted medical intervention.",
-    "l2Rephrase": "Meeting for professional advice or discussion.",
-    "synonymDistractors": [
-      "abrupt dismissal",
-      "public lecture"
+    "word": "consultation",
+    "difficulty": 6,
+    "sentences": [
+      "The doctor held a short consultation.",
+      "The plan was changed after wide consultation.",
+      "She booked a consultation with a lawyer."
     ],
-    "l1Hebrew": "התייעצות"
+    "plainMeaning": "a meeting to get advice or discuss something",
+    "everyday": "meeting to get advice",
+    "everydays": [
+      "meeting for advice",
+      "asking for advice",
+      "meeting for advice"
+    ],
+    "trueMeaningPair": {
+      "correct": "The doctor held a short meeting for advice.",
+      "flippedLogic": "The doctor held a short argument."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The doctor held a short meeting for advice.",
+        "flippedLogic": "The doctor held a short argument."
+      },
+      {
+        "correct": "The plan was changed after wide asking for advice.",
+        "flippedLogic": "The plan was changed after wide argument."
+      },
+      {
+        "correct": "She booked a meeting for advice with a lawyer.",
+        "flippedLogic": "She booked a vacation with a lawyer."
+      }
+    ],
+    "decoys": [
+      "argument",
+      "vacation"
+    ],
+    "hebrew": "התייעצות"
   },
   {
     "word": "consumption",
@@ -857,16 +938,43 @@
     "hebrew": "יבשת"
   },
   {
-    "lemma": "continuity",
-    "level": 6,
-    "chillSentence": "The new manager wants to maintain continuity in daily office operations.",
-    "sharpSentence": "Mathematical continuity ensures that functions have no abrupt jumps or unexpected gaps.",
-    "l2Rephrase": "Unbroken and consistent existence or operation.",
-    "synonymDistractors": [
-      "sudden interruption",
-      "random fluctuation"
+    "word": "continuity",
+    "difficulty": 6,
+    "sentences": [
+      "The school values continuity in teaching.",
+      "The film has a problem with continuity.",
+      "There is continuity between the two eras."
     ],
-    "l1Hebrew": "רציפות"
+    "plainMeaning": "the state of continuing without a break",
+    "everyday": "unbroken connection over time",
+    "everydays": [
+      "steady connection",
+      "steady connection",
+      "unbroken link"
+    ],
+    "trueMeaningPair": {
+      "correct": "The school values steady connection in teaching.",
+      "flippedLogic": "The school values interruption in teaching."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The school values steady connection in teaching.",
+        "flippedLogic": "The school values interruption in teaching."
+      },
+      {
+        "correct": "The film has a problem with steady connection.",
+        "flippedLogic": "The film has a problem with interruption."
+      },
+      {
+        "correct": "There is unbroken link between the two eras.",
+        "flippedLogic": "There is change between the two eras."
+      }
+    ],
+    "decoys": [
+      "interruption",
+      "change"
+    ],
+    "hebrew": "המשכיות"
   },
   {
     "lemma": "contour",
@@ -1143,16 +1251,43 @@
     "l1Hebrew": "קורפוס"
   },
   {
-    "lemma": "correction",
-    "level": 6,
-    "chillSentence": "The teacher made a small correction in my spelling.",
-    "sharpSentence": "An automated atmospheric correction algorithm was applied to improve satellite imagery resolution.",
-    "l2Rephrase": "A change to make something right.",
-    "synonymDistractors": [
-      "Mistake",
-      "Extension"
+    "word": "correction",
+    "difficulty": 6,
+    "sentences": [
+      "The teacher made one correction.",
+      "The newspaper printed a correction.",
+      "Her correction improved the essay."
     ],
-    "l1Hebrew": "תיקון"
+    "plainMeaning": "a change that makes something right",
+    "everyday": "change that fixes a mistake",
+    "everydays": [
+      "fix",
+      "fix",
+      "fix"
+    ],
+    "trueMeaningPair": {
+      "correct": "The teacher made one fix.",
+      "flippedLogic": "The teacher made one mistake."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The teacher made one fix.",
+        "flippedLogic": "The teacher made one mistake."
+      },
+      {
+        "correct": "The newspaper printed a fix.",
+        "flippedLogic": "The newspaper printed a mistake."
+      },
+      {
+        "correct": "Her fix improved the essay.",
+        "flippedLogic": "Her insult improved the essay."
+      }
+    ],
+    "decoys": [
+      "mistake",
+      "insult"
+    ],
+    "hebrew": "תיקון"
   },
   {
     "word": "correctly",
@@ -1228,16 +1363,43 @@
     "hebrew": "להיות מתואם"
   },
   {
-    "lemma": "correlation",
-    "level": 6,
-    "chillSentence": "There is a strong correlation between lack of sleep and fatigue.",
-    "sharpSentence": "Statistical analysis revealed a significant positive correlation between temperature and pressure.",
-    "l2Rephrase": "a mutual relationship",
-    "synonymDistractors": [
-      "exact causation",
-      "total separation"
+    "word": "correlation",
+    "difficulty": 6,
+    "sentences": [
+      "The study found a strong correlation.",
+      "There is a correlation between sleep and mood.",
+      "The correlation was not proof of a cause."
     ],
-    "l1Hebrew": "מתאם / קורלציה"
+    "plainMeaning": "a connection in which two things change together",
+    "everyday": "link between two things",
+    "everydays": [
+      "link",
+      "link",
+      "link"
+    ],
+    "trueMeaningPair": {
+      "correct": "The study found a strong link.",
+      "flippedLogic": "The study found a strong difference."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The study found a strong link.",
+        "flippedLogic": "The study found a strong difference."
+      },
+      {
+        "correct": "There is a link between sleep and mood.",
+        "flippedLogic": "There is a difference between sleep and mood."
+      },
+      {
+        "correct": "The link was not proof of a cause.",
+        "flippedLogic": "The accident was not proof of a cause."
+      }
+    ],
+    "decoys": [
+      "difference",
+      "accident"
+    ],
+    "hebrew": "מתאם"
   },
   {
     "lemma": "correspondence",
@@ -1330,16 +1492,43 @@
     "hebrew": "קליפת המוח"
   },
   {
-    "lemma": "credibility",
-    "level": 6,
-    "chillSentence": "The politician lost all credibility after lying to the public repeatedly.",
-    "sharpSentence": "The scientist restored her academic credibility by publishing reproducible experimental results.",
-    "l2Rephrase": "the quality of being believable",
-    "synonymDistractors": [
-      "total secrecy",
-      "obvious falsehood"
+    "word": "credibility",
+    "difficulty": 6,
+    "sentences": [
+      "The lie damaged his credibility.",
+      "The witness lost her credibility.",
+      "The study has high credibility."
     ],
-    "l1Hebrew": "אמינות"
+    "plainMeaning": "the quality of being trusted and believed",
+    "everyday": "quality of being believable",
+    "everydays": [
+      "trustworthiness",
+      "trustworthiness",
+      "trustworthiness"
+    ],
+    "trueMeaningPair": {
+      "correct": "The lie damaged his trustworthiness.",
+      "flippedLogic": "The lie damaged his doubt."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The lie damaged his trustworthiness.",
+        "flippedLogic": "The lie damaged his doubt."
+      },
+      {
+        "correct": "The witness lost her trustworthiness.",
+        "flippedLogic": "The witness lost her fame."
+      },
+      {
+        "correct": "The study has high trustworthiness.",
+        "flippedLogic": "The study has high doubt."
+      }
+    ],
+    "decoys": [
+      "doubt",
+      "fame"
+    ],
+    "hebrew": "אמינות"
   },
   {
     "lemma": "criteria",
@@ -1393,16 +1582,43 @@
     "hebrew": "באופן ביקורתי"
   },
   {
-    "lemma": "critique",
-    "level": 6,
-    "chillSentence": "The art teacher gave a gentle critique of my painting.",
-    "sharpSentence": "The academic journal published a detailed critique of the new psychological study.",
-    "l2Rephrase": "a detailed analytical evaluation",
-    "synonymDistractors": [
-      "blind praise",
-      "silent rejection"
+    "word": "critique",
+    "difficulty": 6,
+    "sentences": [
+      "She wrote a sharp critique of the book.",
+      "The teacher gave a fair critique.",
+      "His critique of the policy was detailed."
     ],
-    "l1Hebrew": "ביקורת / ניתוח מעמיק"
+    "plainMeaning": "a detailed written judgment of the good and bad points of something",
+    "everyday": "careful written judgment",
+    "everydays": [
+      "careful judgment",
+      "careful judgment",
+      "careful judgment"
+    ],
+    "trueMeaningPair": {
+      "correct": "She wrote a sharp careful judgment of the book.",
+      "flippedLogic": "She wrote a sharp praise of the book."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She wrote a sharp careful judgment of the book.",
+        "flippedLogic": "She wrote a sharp praise of the book."
+      },
+      {
+        "correct": "The teacher gave a fair careful judgment.",
+        "flippedLogic": "The teacher gave a fair summary."
+      },
+      {
+        "correct": "His careful judgment of the policy was detailed.",
+        "flippedLogic": "His summary of the policy was detailed."
+      }
+    ],
+    "decoys": [
+      "praise",
+      "summary"
+    ],
+    "hebrew": "ביקורת"
   },
   {
     "word": "crude",
@@ -1804,16 +2020,43 @@
     "hebrew": "פגם"
   },
   {
-    "lemma": "deficiency",
-    "level": 6,
-    "chillSentence": "His low energy levels pointed to an iron deficiency.",
-    "sharpSentence": "Dietary studies often link chronic fatigue to a severe vitamin deficiency.",
-    "l2Rephrase": "A lack of something needed.",
-    "synonymDistractors": [
-      "excess supply",
-      "stable balance"
+    "word": "deficiency",
+    "difficulty": 6,
+    "sentences": [
+      "Iron deficiency can cause tiredness.",
+      "The test found a vitamin deficiency.",
+      "The report listed one major deficiency."
     ],
-    "l1Hebrew": "חוסר"
+    "plainMeaning": "a lack of something that is needed",
+    "everyday": "shortage of something needed",
+    "everydays": [
+      "shortage",
+      "shortage",
+      "shortage"
+    ],
+    "trueMeaningPair": {
+      "correct": "Iron shortage can cause tiredness.",
+      "flippedLogic": "Iron surplus can cause tiredness."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Iron shortage can cause tiredness.",
+        "flippedLogic": "Iron surplus can cause tiredness."
+      },
+      {
+        "correct": "The test found a vitamin shortage.",
+        "flippedLogic": "The test found a vitamin surplus."
+      },
+      {
+        "correct": "The report listed one major shortage.",
+        "flippedLogic": "The report listed one major excess."
+      }
+    ],
+    "decoys": [
+      "surplus",
+      "excess"
+    ],
+    "hebrew": "חוסר"
   },
   {
     "word": "definite",
@@ -2148,28 +2391,82 @@
     "l1Hebrew": "מְתָאֵר / תוֹאֵר"
   },
   {
-    "lemma": "destination",
-    "level": 6,
-    "chillSentence": "We finally reached our vacation hotel after driving all day.",
-    "sharpSentence": "Logistics software optimizes the transport route from the warehouse to the final destination.",
-    "l2Rephrase": "the place someone is going to",
-    "synonymDistractors": [
-      "starting point",
-      "intermediate stop"
+    "word": "destination",
+    "difficulty": 6,
+    "sentences": [
+      "We reached our destination at noon.",
+      "Paris is a popular tourist destination.",
+      "The train arrived at its final destination."
     ],
-    "l1Hebrew": "יַעַד"
+    "plainMeaning": "the place to which someone or something is going",
+    "everyday": "place where someone is going",
+    "everydays": [
+      "place we were going",
+      "place to visit",
+      "end point"
+    ],
+    "trueMeaningPair": {
+      "correct": "We reached our place we were going at noon.",
+      "flippedLogic": "We reached our origin at noon."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We reached our place we were going at noon.",
+        "flippedLogic": "We reached our origin at noon."
+      },
+      {
+        "correct": "Paris is a popular tourist place to visit.",
+        "flippedLogic": "Paris is a popular tourist origin."
+      },
+      {
+        "correct": "The train arrived at its final end point.",
+        "flippedLogic": "The train arrived at its final origin."
+      }
+    ],
+    "decoys": [
+      "origin",
+      "route"
+    ],
+    "hebrew": "יעד"
   },
   {
-    "lemma": "detection",
-    "level": 6,
-    "chillSentence": "The loud smoke alarm gave a quick warning of fire.",
-    "sharpSentence": "Early detection of cellular anomalies significantly improves cancer treatment success rates.",
-    "l2Rephrase": "discovering or noticing something hidden",
-    "synonymDistractors": [
-      "complete disappearance",
-      "careless omission"
+    "word": "detection",
+    "difficulty": 6,
+    "sentences": [
+      "Early detection saves lives.",
+      "The alarm helps with fire detection.",
+      "The detection of the signal surprised them."
     ],
-    "l1Hebrew": "גִּלּוּי / אִתּוּר"
+    "plainMeaning": "the act of finding or noticing something hidden",
+    "everyday": "finding something hidden",
+    "everydays": [
+      "finding",
+      "finding",
+      "finding"
+    ],
+    "trueMeaningPair": {
+      "correct": "Early finding saves lives.",
+      "flippedLogic": "Early loss saves lives."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Early finding saves lives.",
+        "flippedLogic": "Early loss saves lives."
+      },
+      {
+        "correct": "The alarm helps with fire finding.",
+        "flippedLogic": "The alarm helps with fire creation."
+      },
+      {
+        "correct": "The finding of the signal surprised them.",
+        "flippedLogic": "The creation of the signal surprised them."
+      }
+    ],
+    "decoys": [
+      "loss",
+      "creation"
+    ],
+    "hebrew": "איתור"
   },
   {
     "lemma": "developmental",
@@ -2230,16 +2527,43 @@
     "hebrew": "לאבחן"
   },
   {
-    "lemma": "diagnosis",
-    "level": 6,
-    "chillSentence": "Her diagnosis from the doctor came as a huge relief.",
-    "sharpSentence": "An early diagnosis is crucial for the successful treatment of many diseases.",
-    "l2Rephrase": "identification of a disease or issue",
-    "synonymDistractors": [
-      "a medical prescription",
-      "a surgical procedure"
+    "word": "diagnosis",
+    "difficulty": 6,
+    "sentences": [
+      "The doctor gave a clear diagnosis.",
+      "Early diagnosis improves recovery.",
+      "Her diagnosis came as a shock."
     ],
-    "l1Hebrew": "אבחנה"
+    "plainMeaning": "the identification of an illness by examining the signs",
+    "everyday": "identifying an illness",
+    "everydays": [
+      "identification of the illness",
+      "identification of the illness",
+      "identification of her illness"
+    ],
+    "trueMeaningPair": {
+      "correct": "The doctor gave a clear identification of the illness.",
+      "flippedLogic": "The doctor gave a clear cure."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The doctor gave a clear identification of the illness.",
+        "flippedLogic": "The doctor gave a clear cure."
+      },
+      {
+        "correct": "Early identification of the illness improves recovery.",
+        "flippedLogic": "Early cure improves recovery."
+      },
+      {
+        "correct": "Her identification of her illness came as a shock.",
+        "flippedLogic": "Her cure came as a shock."
+      }
+    ],
+    "decoys": [
+      "cure",
+      "symptom"
+    ],
+    "hebrew": "אבחון"
   },
   {
     "lemma": "diagnostic",
