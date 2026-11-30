@@ -1,0 +1,410 @@
+[
+ {
+  "word": "aggregate",
+  "sentences": [
+   "The team won on the aggregate score.",
+   "The aggregate cost was ten thousand dollars.",
+   "They looked at the aggregate data from all schools."
+  ],
+  "plainMeaning": "formed by adding many parts together into a total",
+  "everyday": "total of all parts",
+  "everydays": [
+   "combined",
+   "total",
+   "combined"
+  ],
+  "hebrew": "כולל",
+  "decoys": [
+   "single",
+   "partial"
+  ],
+  "pairs": [
+   [
+    "The team won on the combined score.",
+    "The team won on the single score."
+   ],
+   [
+    "The total cost was ten thousand dollars.",
+    "The partial cost was ten thousand dollars."
+   ],
+   [
+    "They looked at the combined data from all schools.",
+    "They looked at the partial data from all schools."
+   ]
+  ]
+ },
+ {
+  "word": "adaptive",
+  "sentences": [
+   "The adaptive species survived the cold.",
+   "The school uses adaptive software for learning.",
+   "Humans are very adaptive creatures."
+  ],
+  "plainMeaning": "able to change to fit new conditions",
+  "everyday": "able to adjust",
+  "everydays": [
+   "flexible",
+   "flexible",
+   "flexible"
+  ],
+  "hebrew": "מסתגל",
+  "decoys": [
+   "fixed",
+   "fragile"
+  ],
+  "pairs": [
+   [
+    "The flexible species survived the cold.",
+    "The fixed species survived the cold."
+   ],
+   [
+    "The school uses flexible software for learning.",
+    "The school uses fixed software for learning."
+   ],
+   [
+    "Humans are very flexible creatures.",
+    "Humans are very fragile creatures."
+   ]
+  ]
+ },
+ {
+  "word": "aesthetic",
+  "sentences": [
+   "The aesthetic value of the painting is high.",
+   "She has a fine aesthetic sense.",
+   "The design is both practical and aesthetic."
+  ],
+  "plainMeaning": "relating to beauty and how things look",
+  "everyday": "about beauty",
+  "everydays": [
+   "beauty",
+   "beauty",
+   "beautiful"
+  ],
+  "hebrew": "אסתטי",
+  "decoys": [
+   "useful",
+   "cheap"
+  ],
+  "pairs": [
+   [
+    "The beauty value of the painting is high.",
+    "The useful value of the painting is high."
+   ],
+   [
+    "She has a fine beauty sense.",
+    "She has a fine cheap sense."
+   ],
+   [
+    "The design is both practical and beautiful.",
+    "The design is both practical and cheap."
+   ]
+  ]
+ },
+ {
+  "word": "amplitude",
+  "sentences": [
+   "The amplitude of the sound wave was small.",
+   "A bigger amplitude makes a louder sound.",
+   "The amplitude of the swing decreased."
+  ],
+  "plainMeaning": "the greatest distance a wave moves from its middle",
+  "everyday": "height of a wave",
+  "everydays": [
+   "height",
+   "height",
+   "size"
+  ],
+  "hebrew": "משרעת",
+  "decoys": [
+   "length",
+   "speed"
+  ],
+  "pairs": [
+   [
+    "The height of the sound wave was small.",
+    "The length of the sound wave was small."
+   ],
+   [
+    "A bigger height makes a louder sound.",
+    "A bigger speed makes a louder sound."
+   ],
+   [
+    "The size of the swing decreased.",
+    "The speed of the swing decreased."
+   ]
+  ]
+ },
+ {
+  "word": "approximation",
+  "sentences": [
+   "This number is only an approximation.",
+   "The approximation was close enough for our needs.",
+   "Pi is often used as an approximation of the circle ratio."
+  ],
+  "plainMeaning": "a result that is close to the exact one but not exact",
+  "everyday": "rough guess",
+  "everydays": [
+   "estimate",
+   "rough guess",
+   "estimate"
+  ],
+  "hebrew": "קירוב",
+  "decoys": [
+   "proof",
+   "fact"
+  ],
+  "pairs": [
+   [
+    "This number is only an estimate.",
+    "This number is only a proof."
+   ],
+   [
+    "The rough guess was close enough for our needs.",
+    "The fact was close enough for our needs."
+   ],
+   [
+    "Pi is often used as an estimate of the circle ratio.",
+    "Pi is often used as a proof of the circle ratio."
+   ]
+  ]
+ },
+ {
+  "word": "array",
+  "sentences": [
+   "The shop sells a wide array of cheeses.",
+   "An array of lights covered the stage.",
+   "The menu offers a huge array of dishes."
+  ],
+  "plainMeaning": "a large and well-ordered group of things",
+  "everyday": "large neat group",
+  "everydays": [
+   "range",
+   "arrangement",
+   "range"
+  ],
+  "hebrew": "מערך",
+  "decoys": [
+   "gap",
+   "single"
+  ],
+  "pairs": [
+   [
+    "The shop sells a wide range of cheeses.",
+    "The shop sells a wide gap of cheeses."
+   ],
+   [
+    "An arrangement of lights covered the stage.",
+    "A gap of lights covered the stage."
+   ],
+   [
+    "The menu offers a huge range of dishes.",
+    "The menu offers a huge gap of dishes."
+   ]
+  ]
+ },
+ {
+  "word": "articulate",
+  "sentences": [
+   "She is very articulate in meetings.",
+   "The articulate speaker won the debate.",
+   "He was too nervous to be articulate."
+  ],
+  "plainMeaning": "able to put thoughts into clear words",
+  "everyday": "good at saying things clearly",
+  "everydays": [
+   "clear in speech",
+   "clear",
+   "clear"
+  ],
+  "hebrew": "רהוט",
+  "decoys": [
+   "mumbling",
+   "silent"
+  ],
+  "pairs": [
+   [
+    "She is very clear in speech in meetings.",
+    "She is very silent in meetings."
+   ],
+   [
+    "The clear speaker won the debate.",
+    "The mumbling speaker won the debate."
+   ],
+   [
+    "He was too nervous to be clear.",
+    "He was too nervous to be silent."
+   ]
+  ]
+ },
+ {
+  "word": "audio",
+  "sentences": [
+   "The audio quality of the call was poor.",
+   "She listens to audio books on the bus.",
+   "The audio file is five minutes long."
+  ],
+  "plainMeaning": "relating to recorded or broadcast sound",
+  "everyday": "of sound",
+  "everydays": [
+   "sound",
+   "sound",
+   "sound"
+  ],
+  "hebrew": "שמע",
+  "decoys": [
+   "visual",
+   "silent"
+  ],
+  "pairs": [
+   [
+    "The sound quality of the call was poor.",
+    "The visual quality of the call was poor."
+   ],
+   [
+    "She listens to sound books on the bus.",
+    "She listens to visual books on the bus."
+   ],
+   [
+    "The sound file is five minutes long.",
+    "The silent file is five minutes long."
+   ]
+  ]
+ },
+ {
+  "word": "axiom",
+  "sentences": [
+   "It is an axiom that a line has no width.",
+   "The whole proof rests on one axiom.",
+   "Doctors follow the axiom that patients come first."
+  ],
+  "plainMeaning": "a statement accepted as true without proof",
+  "everyday": "basic rule everyone accepts",
+  "everydays": [
+   "accepted rule",
+   "basic rule",
+   "basic rule"
+  ],
+  "hebrew": "אקסיומה",
+  "decoys": [
+   "theory",
+   "guess"
+  ],
+  "pairs": [
+   [
+    "It is an accepted rule that a line has no width.",
+    "It is a theory that a line has no width."
+   ],
+   [
+    "The whole proof rests on one basic rule.",
+    "The whole proof rests on one guess."
+   ],
+   [
+    "Doctors follow the basic rule that patients come first.",
+    "Doctors follow the guess that patients come first."
+   ]
+  ]
+ },
+ {
+  "word": "bacterial",
+  "sentences": [
+   "He has a bacterial infection in his throat.",
+   "Doctors gave her a bacterial test.",
+   "The cheese contains bacterial cultures."
+  ],
+  "plainMeaning": "relating to or caused by tiny living things called bacteria",
+  "everyday": "caused by germs",
+  "everydays": [
+   "germ",
+   "germ",
+   "germ"
+  ],
+  "hebrew": "חיידקי",
+  "decoys": [
+   "viral",
+   "chemical"
+  ],
+  "pairs": [
+   [
+    "He has a germ infection in his throat.",
+    "He has a viral infection in his throat."
+   ],
+   [
+    "Doctors gave her a germ test.",
+    "Doctors gave her a chemical test."
+   ],
+   [
+    "The cheese contains germ cultures.",
+    "The cheese contains chemical cultures."
+   ]
+  ]
+ },
+ {
+  "word": "behavioral",
+  "sentences": [
+   "The child has a behavioral problem at school.",
+   "She studies behavioral science.",
+   "The dog needs behavioral training."
+  ],
+  "plainMeaning": "relating to the way a person or animal acts",
+  "everyday": "about how someone acts",
+  "everydays": [
+   "conduct",
+   "conduct",
+   "conduct"
+  ],
+  "hebrew": "התנהגותי",
+  "decoys": [
+   "physical",
+   "legal"
+  ],
+  "pairs": [
+   [
+    "The child has a conduct problem at school.",
+    "The child has a physical problem at school."
+   ],
+   [
+    "She studies conduct science.",
+    "She studies legal science."
+   ],
+   [
+    "The dog needs conduct training.",
+    "The dog needs physical training."
+   ]
+  ]
+ },
+ {
+  "word": "breakdown",
+  "sentences": [
+   "The breakdown of the talks upset everyone.",
+   "A breakdown on the highway caused a long delay.",
+   "The breakdown of costs shows where the money goes."
+  ],
+  "plainMeaning": "the failure of a machine, a plan, or a system",
+  "everyday": "failure of something working",
+  "everydays": [
+   "failure",
+   "failure",
+   "list"
+  ],
+  "hebrew": "התמוטטות",
+  "decoys": [
+   "repair",
+   "success"
+  ],
+  "pairs": [
+   [
+    "The failure of the talks upset everyone.",
+    "The success of the talks upset everyone."
+   ],
+   [
+    "A failure on the highway caused a long delay.",
+    "A repair on the highway caused a long delay."
+   ],
+   [
+    "The list of costs shows where the money goes.",
+    "The repair of costs shows where the money goes."
+   ]
+  ]
+ }
+]

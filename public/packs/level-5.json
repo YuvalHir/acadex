@@ -136,16 +136,43 @@
     "hebrew": "שלילי / מזיק"
   },
   {
-    "lemma": "aggregate",
-    "level": 5,
-    "chillSentence": "Weather apps aggregate forecasts from several regional radar stations.",
-    "sharpSentence": "The dashboard tracks aggregate throughput across forty distributed worker nodes.",
-    "l2Rephrase": "combine into a single total",
-    "synonymDistractors": [
-      "delete randomly",
-      "scatter widely"
+    "word": "aggregate",
+    "difficulty": 5,
+    "sentences": [
+      "The team won on the aggregate score.",
+      "The aggregate cost was ten thousand dollars.",
+      "They looked at the aggregate data from all schools."
     ],
-    "l1Hebrew": "לצרף / מצרפי (כולל)"
+    "plainMeaning": "formed by adding many parts together into a total",
+    "everyday": "total of all parts",
+    "everydays": [
+      "combined",
+      "total",
+      "combined"
+    ],
+    "trueMeaningPair": {
+      "correct": "The team won on the combined score.",
+      "flippedLogic": "The team won on the single score."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The team won on the combined score.",
+        "flippedLogic": "The team won on the single score."
+      },
+      {
+        "correct": "The total cost was ten thousand dollars.",
+        "flippedLogic": "The partial cost was ten thousand dollars."
+      },
+      {
+        "correct": "They looked at the combined data from all schools.",
+        "flippedLogic": "They looked at the partial data from all schools."
+      }
+    ],
+    "decoys": [
+      "single",
+      "partial"
+    ],
+    "hebrew": "כולל"
   },
   {
     "word": "amplify",
@@ -915,16 +942,43 @@
     "hebrew": "הסתגלות"
   },
   {
-    "lemma": "adaptive",
-    "level": 5,
-    "chillSentence": "Our team uses adaptive planning to handle sudden project changes.",
-    "sharpSentence": "Adaptive algorithms automatically modify their parameters based on incoming real-time data streams.",
-    "l2Rephrase": "able to change and fit",
-    "synonymDistractors": [
-      "rigid and fixed",
-      "slow and heavy"
+    "word": "adaptive",
+    "difficulty": 5,
+    "sentences": [
+      "The adaptive species survived the cold.",
+      "The school uses adaptive software for learning.",
+      "Humans are very adaptive creatures."
     ],
-    "l1Hebrew": "אדפטיבי"
+    "plainMeaning": "able to change to fit new conditions",
+    "everyday": "able to adjust",
+    "everydays": [
+      "flexible",
+      "flexible",
+      "flexible"
+    ],
+    "trueMeaningPair": {
+      "correct": "The flexible species survived the cold.",
+      "flippedLogic": "The fixed species survived the cold."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The flexible species survived the cold.",
+        "flippedLogic": "The fixed species survived the cold."
+      },
+      {
+        "correct": "The school uses flexible software for learning.",
+        "flippedLogic": "The school uses fixed software for learning."
+      },
+      {
+        "correct": "Humans are very flexible creatures.",
+        "flippedLogic": "Humans are very fragile creatures."
+      }
+    ],
+    "decoys": [
+      "fixed",
+      "fragile"
+    ],
+    "hebrew": "מסתגל"
   },
   {
     "word": "admission",
@@ -1017,16 +1071,43 @@
     "l1Hebrew": "תרסס"
   },
   {
-    "lemma": "aesthetic",
-    "level": 5,
-    "chillSentence": "The modern cafe has a very clean and cozy aesthetic.",
-    "sharpSentence": "The architect focused heavily on aesthetic principles that harmonize the building with surrounding nature.",
-    "l2Rephrase": "related to beauty and art",
-    "synonymDistractors": [
-      "purely practical",
-      "financially costly"
+    "word": "aesthetic",
+    "difficulty": 5,
+    "sentences": [
+      "The aesthetic value of the painting is high.",
+      "She has a fine aesthetic sense.",
+      "The design is both practical and aesthetic."
     ],
-    "l1Hebrew": "אסתטי"
+    "plainMeaning": "relating to beauty and how things look",
+    "everyday": "about beauty",
+    "everydays": [
+      "beauty",
+      "beauty",
+      "beautiful"
+    ],
+    "trueMeaningPair": {
+      "correct": "The beauty value of the painting is high.",
+      "flippedLogic": "The useful value of the painting is high."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The beauty value of the painting is high.",
+        "flippedLogic": "The useful value of the painting is high."
+      },
+      {
+        "correct": "She has a fine beauty sense.",
+        "flippedLogic": "She has a fine cheap sense."
+      },
+      {
+        "correct": "The design is both practical and beautiful.",
+        "flippedLogic": "The design is both practical and cheap."
+      }
+    ],
+    "decoys": [
+      "useful",
+      "cheap"
+    ],
+    "hebrew": "אסתטי"
   },
   {
     "word": "affirm",
@@ -1521,16 +1602,43 @@
     "l1Hebrew": "בין"
   },
   {
-    "lemma": "amplitude",
-    "level": 5,
-    "chillSentence": "The sound wave had a really high amplitude this morning.",
-    "sharpSentence": "Physicists measured the maximum amplitude of the seismic waves following the earthquake.",
-    "l2Rephrase": "the maximum extent of a vibration",
-    "synonymDistractors": [
-      "wave frequency",
-      "sound duration"
+    "word": "amplitude",
+    "difficulty": 5,
+    "sentences": [
+      "The amplitude of the sound wave was small.",
+      "A bigger amplitude makes a louder sound.",
+      "The amplitude of the swing decreased."
     ],
-    "l1Hebrew": "משרעת"
+    "plainMeaning": "the greatest distance a wave moves from its middle",
+    "everyday": "height of a wave",
+    "everydays": [
+      "height",
+      "height",
+      "size"
+    ],
+    "trueMeaningPair": {
+      "correct": "The height of the sound wave was small.",
+      "flippedLogic": "The length of the sound wave was small."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The height of the sound wave was small.",
+        "flippedLogic": "The length of the sound wave was small."
+      },
+      {
+        "correct": "A bigger height makes a louder sound.",
+        "flippedLogic": "A bigger speed makes a louder sound."
+      },
+      {
+        "correct": "The size of the swing decreased.",
+        "flippedLogic": "The speed of the swing decreased."
+      }
+    ],
+    "decoys": [
+      "length",
+      "speed"
+    ],
+    "hebrew": "משרעת"
   },
   {
     "word": "ancestor",
@@ -1864,16 +1972,43 @@
     "hebrew": "משוער"
   },
   {
-    "lemma": "approximation",
-    "level": 5,
-    "chillSentence": "My drawing is only a rough approximation of the actual house.",
-    "sharpSentence": "Linear approximation is a fundamental technique used in calculus to estimate function values locally.",
-    "l2Rephrase": "A close estimation or guess",
-    "synonymDistractors": [
-      "exact measurement",
-      "total failure"
+    "word": "approximation",
+    "difficulty": 5,
+    "sentences": [
+      "This number is only an approximation.",
+      "The approximation was close enough for our needs.",
+      "Pi is often used as an approximation of the circle ratio."
     ],
-    "l1Hebrew": "קֵרוּב"
+    "plainMeaning": "a result that is close to the exact one but not exact",
+    "everyday": "rough guess",
+    "everydays": [
+      "estimate",
+      "rough guess",
+      "estimate"
+    ],
+    "trueMeaningPair": {
+      "correct": "This number is only an estimate.",
+      "flippedLogic": "This number is only a proof."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "This number is only an estimate.",
+        "flippedLogic": "This number is only a proof."
+      },
+      {
+        "correct": "The rough guess was close enough for our needs.",
+        "flippedLogic": "The fact was close enough for our needs."
+      },
+      {
+        "correct": "Pi is often used as an estimate of the circle ratio.",
+        "flippedLogic": "Pi is often used as a proof of the circle ratio."
+      }
+    ],
+    "decoys": [
+      "proof",
+      "fact"
+    ],
+    "hebrew": "קירוב"
   },
   {
     "word": "arbitrary",
@@ -1993,16 +2128,43 @@
     "hebrew": "אדריכל"
   },
   {
-    "lemma": "array",
-    "level": 5,
-    "chillSentence": "The store displayed a colorful array of fresh summer fruits.",
-    "sharpSentence": "Data scientists stored the multidimensional numerical dataset in a continuous memory array.",
-    "l2Rephrase": "An orderly collection or arrangement",
-    "synonymDistractors": [
-      "single item",
-      "messy pile"
+    "word": "array",
+    "difficulty": 5,
+    "sentences": [
+      "The shop sells a wide array of cheeses.",
+      "An array of lights covered the stage.",
+      "The menu offers a huge array of dishes."
     ],
-    "l1Hebrew": "מַעֲרָךְ"
+    "plainMeaning": "a large and well-ordered group of things",
+    "everyday": "large neat group",
+    "everydays": [
+      "range",
+      "arrangement",
+      "range"
+    ],
+    "trueMeaningPair": {
+      "correct": "The shop sells a wide range of cheeses.",
+      "flippedLogic": "The shop sells a wide gap of cheeses."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The shop sells a wide range of cheeses.",
+        "flippedLogic": "The shop sells a wide gap of cheeses."
+      },
+      {
+        "correct": "An arrangement of lights covered the stage.",
+        "flippedLogic": "A gap of lights covered the stage."
+      },
+      {
+        "correct": "The menu offers a huge range of dishes.",
+        "flippedLogic": "The menu offers a huge gap of dishes."
+      }
+    ],
+    "decoys": [
+      "gap",
+      "single"
+    ],
+    "hebrew": "מערך"
   },
   {
     "word": "arrow",
@@ -2044,16 +2206,43 @@
     "hebrew": "חץ"
   },
   {
-    "lemma": "articulate",
-    "level": 5,
-    "chillSentence": "The young student gave an articulate speech about environmental protection.",
-    "sharpSentence": "Advanced speech recognition systems must accurately articulate phonetic sounds to transcribe human language.",
-    "l2Rephrase": "Expressing thoughts clearly",
-    "synonymDistractors": [
-      "speaking poorly",
-      "remaining silent"
+    "word": "articulate",
+    "difficulty": 5,
+    "sentences": [
+      "She is very articulate in meetings.",
+      "The articulate speaker won the debate.",
+      "He was too nervous to be articulate."
     ],
-    "l1Hebrew": "לְבַטֵּא בְּבֵרוּר"
+    "plainMeaning": "able to put thoughts into clear words",
+    "everyday": "good at saying things clearly",
+    "everydays": [
+      "clear in speech",
+      "clear",
+      "clear"
+    ],
+    "trueMeaningPair": {
+      "correct": "She is very clear in speech in meetings.",
+      "flippedLogic": "She is very silent in meetings."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is very clear in speech in meetings.",
+        "flippedLogic": "She is very silent in meetings."
+      },
+      {
+        "correct": "The clear speaker won the debate.",
+        "flippedLogic": "The mumbling speaker won the debate."
+      },
+      {
+        "correct": "He was too nervous to be clear.",
+        "flippedLogic": "He was too nervous to be silent."
+      }
+    ],
+    "decoys": [
+      "mumbling",
+      "silent"
+    ],
+    "hebrew": "רהוט"
   },
   {
     "word": "artifact",
@@ -2485,16 +2674,43 @@
     "hebrew": "מכירה פומבית"
   },
   {
-    "lemma": "audio",
-    "level": 5,
-    "chillSentence": "Please check the audio settings before playing this movie.",
-    "sharpSentence": "The digital audio workstation captured high-resolution sound samples during the complex recording session.",
-    "l2Rephrase": "Sound that you can hear.",
-    "synonymDistractors": [
-      "Visual display",
-      "Text document"
+    "word": "audio",
+    "difficulty": 5,
+    "sentences": [
+      "The audio quality of the call was poor.",
+      "She listens to audio books on the bus.",
+      "The audio file is five minutes long."
     ],
-    "l1Hebrew": "אודיו"
+    "plainMeaning": "relating to recorded or broadcast sound",
+    "everyday": "of sound",
+    "everydays": [
+      "sound",
+      "sound",
+      "sound"
+    ],
+    "trueMeaningPair": {
+      "correct": "The sound quality of the call was poor.",
+      "flippedLogic": "The visual quality of the call was poor."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The sound quality of the call was poor.",
+        "flippedLogic": "The visual quality of the call was poor."
+      },
+      {
+        "correct": "She listens to sound books on the bus.",
+        "flippedLogic": "She listens to visual books on the bus."
+      },
+      {
+        "correct": "The sound file is five minutes long.",
+        "flippedLogic": "The silent file is five minutes long."
+      }
+    ],
+    "decoys": [
+      "visual",
+      "silent"
+    ],
+    "hebrew": "שמע"
   },
   {
     "word": "audit",
@@ -2653,16 +2869,43 @@
     "hebrew": "זמינות"
   },
   {
-    "lemma": "axiom",
-    "level": 5,
-    "chillSentence": "Treating others nicely is a basic axiom of good friendship.",
-    "sharpSentence": "Euclidean geometry builds complex mathematical proofs upon a foundational set of five axiom statements.",
-    "l2Rephrase": "A statement accepted as universally true.",
-    "synonymDistractors": [
-      "False rumor",
-      "Complex puzzle"
+    "word": "axiom",
+    "difficulty": 5,
+    "sentences": [
+      "It is an axiom that a line has no width.",
+      "The whole proof rests on one axiom.",
+      "Doctors follow the axiom that patients come first."
     ],
-    "l1Hebrew": "אקסיומה"
+    "plainMeaning": "a statement accepted as true without proof",
+    "everyday": "basic rule everyone accepts",
+    "everydays": [
+      "accepted rule",
+      "basic rule",
+      "basic rule"
+    ],
+    "trueMeaningPair": {
+      "correct": "It is an accepted rule that a line has no width.",
+      "flippedLogic": "It is a theory that a line has no width."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It is an accepted rule that a line has no width.",
+        "flippedLogic": "It is a theory that a line has no width."
+      },
+      {
+        "correct": "The whole proof rests on one basic rule.",
+        "flippedLogic": "The whole proof rests on one guess."
+      },
+      {
+        "correct": "Doctors follow the basic rule that patients come first.",
+        "flippedLogic": "Doctors follow the guess that patients come first."
+      }
+    ],
+    "decoys": [
+      "theory",
+      "guess"
+    ],
+    "hebrew": "אקסיומה"
   },
   {
     "word": "axis",
@@ -2782,16 +3025,43 @@
     "hebrew": "חיידקים"
   },
   {
-    "lemma": "bacterial",
-    "level": 5,
-    "chillSentence": "The doctor prescribed specific pills for a bacterial throat infection.",
-    "sharpSentence": "Microbiologists analyzed the bacterial culture samples using advanced polymerase chain reaction techniques.",
-    "l2Rephrase": "Relating to microscopic single-celled organisms.",
-    "synonymDistractors": [
-      "Viral origin",
-      "Chemical compound"
+    "word": "bacterial",
+    "difficulty": 5,
+    "sentences": [
+      "He has a bacterial infection in his throat.",
+      "Doctors gave her a bacterial test.",
+      "The cheese contains bacterial cultures."
     ],
-    "l1Hebrew": "חיידקי"
+    "plainMeaning": "relating to or caused by tiny living things called bacteria",
+    "everyday": "caused by germs",
+    "everydays": [
+      "germ",
+      "germ",
+      "germ"
+    ],
+    "trueMeaningPair": {
+      "correct": "He has a germ infection in his throat.",
+      "flippedLogic": "He has a viral infection in his throat."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He has a germ infection in his throat.",
+        "flippedLogic": "He has a viral infection in his throat."
+      },
+      {
+        "correct": "Doctors gave her a germ test.",
+        "flippedLogic": "Doctors gave her a chemical test."
+      },
+      {
+        "correct": "The cheese contains germ cultures.",
+        "flippedLogic": "The cheese contains chemical cultures."
+      }
+    ],
+    "decoys": [
+      "viral",
+      "chemical"
+    ],
+    "hebrew": "חיידקי"
   },
   {
     "lemma": "bang",
@@ -3001,16 +3271,43 @@
     "hebrew": "קורה"
   },
   {
-    "lemma": "behavioral",
-    "level": 5,
-    "chillSentence": "They noticed a distinct behavioral change in their pet cat.",
-    "sharpSentence": "Psychologists conducted behavioral experiments to understand human decision-making processes.",
-    "l2Rephrase": "Relating to how people or animals act.",
-    "synonymDistractors": [
-      "purely physical",
-      "strictly genetic"
+    "word": "behavioral",
+    "difficulty": 5,
+    "sentences": [
+      "The child has a behavioral problem at school.",
+      "She studies behavioral science.",
+      "The dog needs behavioral training."
     ],
-    "l1Hebrew": "התנהגותי"
+    "plainMeaning": "relating to the way a person or animal acts",
+    "everyday": "about how someone acts",
+    "everydays": [
+      "conduct",
+      "conduct",
+      "conduct"
+    ],
+    "trueMeaningPair": {
+      "correct": "The child has a conduct problem at school.",
+      "flippedLogic": "The child has a physical problem at school."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The child has a conduct problem at school.",
+        "flippedLogic": "The child has a physical problem at school."
+      },
+      {
+        "correct": "She studies conduct science.",
+        "flippedLogic": "She studies legal science."
+      },
+      {
+        "correct": "The dog needs conduct training.",
+        "flippedLogic": "The dog needs physical training."
+      }
+    ],
+    "decoys": [
+      "physical",
+      "legal"
+    ],
+    "hebrew": "התנהגותי"
   },
   {
     "word": "bilingual",
@@ -3422,16 +3719,43 @@
     "hebrew": "תושבת"
   },
   {
-    "lemma": "breakdown",
-    "level": 5,
-    "chillSentence": "We had a car breakdown on the way to vacation.",
-    "sharpSentence": "Enzymatic breakdown of complex carbohydrates releases glucose for cellular energy production.",
-    "l2Rephrase": "failure or detailed analysis",
-    "synonymDistractors": [
-      "strong build",
-      "quick setup"
+    "word": "breakdown",
+    "difficulty": 5,
+    "sentences": [
+      "The breakdown of the talks upset everyone.",
+      "A breakdown on the highway caused a long delay.",
+      "The breakdown of costs shows where the money goes."
     ],
-    "l1Hebrew": "תקלה / פירוט"
+    "plainMeaning": "the failure of a machine, a plan, or a system",
+    "everyday": "failure of something working",
+    "everydays": [
+      "failure",
+      "failure",
+      "list"
+    ],
+    "trueMeaningPair": {
+      "correct": "The failure of the talks upset everyone.",
+      "flippedLogic": "The success of the talks upset everyone."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The failure of the talks upset everyone.",
+        "flippedLogic": "The success of the talks upset everyone."
+      },
+      {
+        "correct": "A failure on the highway caused a long delay.",
+        "flippedLogic": "A repair on the highway caused a long delay."
+      },
+      {
+        "correct": "The list of costs shows where the money goes.",
+        "flippedLogic": "The repair of costs shows where the money goes."
+      }
+    ],
+    "decoys": [
+      "repair",
+      "success"
+    ],
+    "hebrew": "התמוטטות"
   },
   {
     "word": "broadly",
