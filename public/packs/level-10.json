@@ -2026,16 +2026,43 @@
     "hebrew": "מתוח"
   },
   {
-    "lemma": "terminal",
-    "level": 10,
-    "chillSentence": "Passengers waited patiently at the airport terminal for boarding.",
-    "sharpSentence": "The Linux terminal provides direct command-line access to the operating system.",
-    "l2Rephrase": "A station end or fatal.",
-    "synonymDistractors": [
-      "internal",
-      "optional"
+    "word": "terminal",
+    "difficulty": 10,
+    "sentences": [
+      "The train reached the terminal at noon.",
+      "We waited for our flight at the airport terminal.",
+      "The terminal was crowded with travelers."
     ],
-    "l1Hebrew": "מסוף / סופני"
+    "plainMeaning": "a building where trips by train, bus, or plane begin or end",
+    "everyday": "end station",
+    "everydays": [
+      "station",
+      "building",
+      "station"
+    ],
+    "trueMeaningPair": {
+      "correct": "The train reached the station at noon.",
+      "flippedLogic": "The train reached the entrance at noon."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The train reached the station at noon.",
+        "flippedLogic": "The train reached the entrance at noon."
+      },
+      {
+        "correct": "We waited for our flight at the airport building.",
+        "flippedLogic": "We waited for our flight at the airport ticket."
+      },
+      {
+        "correct": "The station was crowded with travelers.",
+        "flippedLogic": "The ticket was crowded with travelers."
+      }
+    ],
+    "decoys": [
+      "entrance",
+      "ticket"
+    ],
+    "hebrew": "מסוף"
   },
   {
     "word": "terminology",
@@ -2518,16 +2545,43 @@
     "hebrew": "סובלנות"
   },
   {
-    "lemma": "ton",
-    "level": 10,
-    "chillSentence": "There was a ton of traffic on the highway this morning.",
-    "sharpSentence": "The freight elevator is rated to safely transport up to one metric ton.",
-    "l2Rephrase": "A very heavy weight or amount",
-    "synonymDistractors": [
-      "gallon",
-      "pound"
+    "word": "ton",
+    "difficulty": 10,
+    "sentences": [
+      "The truck carries one ton of sand.",
+      "The box weighs more than a ton.",
+      "One ton is a lot of weight."
     ],
-    "l1Hebrew": "טוֹן"
+    "plainMeaning": "a unit of weight equal to one thousand kilograms",
+    "everyday": "thousand kilos",
+    "everydays": [
+      "thousand kilos",
+      "thousand kilos",
+      "thousand kilos"
+    ],
+    "trueMeaningPair": {
+      "correct": "The truck carries one thousand kilos of sand.",
+      "flippedLogic": "The truck carries one gram of sand."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The truck carries one thousand kilos of sand.",
+        "flippedLogic": "The truck carries one gram of sand."
+      },
+      {
+        "correct": "The box weighs more than a thousand kilos.",
+        "flippedLogic": "The box weighs more than a meter."
+      },
+      {
+        "correct": "One thousand kilos is a lot of weight.",
+        "flippedLogic": "One gram is a lot of weight."
+      }
+    ],
+    "decoys": [
+      "gram",
+      "meter"
+    ],
+    "hebrew": "טון"
   },
   {
     "word": "toxic",

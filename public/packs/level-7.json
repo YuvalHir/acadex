@@ -1163,16 +1163,43 @@
     "hebrew": "גמישות"
   },
   {
-    "lemma": "flip",
-    "level": 7,
-    "chillSentence": "Please flip the heavy pancake over so the other side cooks evenly.",
-    "sharpSentence": "An internal accelerometer detects whenever users flip their mobile devices to silence incoming calls.",
-    "l2Rephrase": "turn upside down quickly",
-    "synonymDistractors": [
-      "slide sideways slowly",
-      "rotate continuously clockwise"
+    "word": "flip",
+    "difficulty": 7,
+    "sentences": [
+      "Please flip the pancake now.",
+      "He will flip the card.",
+      "Do not flip the boat in the rapids."
     ],
-    "l1Hebrew": "להפוך"
+    "plainMeaning": "to turn something over quickly so the other side shows",
+    "everyday": "turn over quickly",
+    "everydays": [
+      "turn over",
+      "turn over",
+      "tip over"
+    ],
+    "trueMeaningPair": {
+      "correct": "Please turn over the pancake now.",
+      "flippedLogic": "Please freeze the pancake now."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Please turn over the pancake now.",
+        "flippedLogic": "Please freeze the pancake now."
+      },
+      {
+        "correct": "He will turn over the card.",
+        "flippedLogic": "He will hold the card."
+      },
+      {
+        "correct": "Do not tip over the boat in the rapids.",
+        "flippedLogic": "Do not freeze the boat in the rapids."
+      }
+    ],
+    "decoys": [
+      "freeze",
+      "hold"
+    ],
+    "hebrew": "להפוך"
   },
   {
     "word": "fluid",
@@ -2329,17 +2356,43 @@
     "hebrew": "מגעיל"
   },
   {
-    "lemma": "gut",
-    "level": 7,
-    "levelInt": 7,
-    "chillSentence": "Eating too much spicy food always upsets my sensitive gut.",
-    "sharpSentence": "Researchers discovered a strong biochemical link between the human gut microbiome and brain function.",
-    "l2Rephrase": "the stomach or digestive tract",
-    "synonymDistractors": [
-      "brave intuition",
-      "outer surface"
+    "word": "gut",
+    "difficulty": 7,
+    "sentences": [
+      "He felt a sharp pain in his gut.",
+      "The punch hit him in the gut.",
+      "Too much spicy food hurt my gut."
     ],
-    "l1Hebrew": "מערכת עיכול / מעי"
+    "plainMeaning": "the stomach and the area of the body around it",
+    "everyday": "belly area",
+    "everydays": [
+      "belly",
+      "belly",
+      "stomach"
+    ],
+    "trueMeaningPair": {
+      "correct": "He felt a sharp pain in his belly.",
+      "flippedLogic": "He felt a sharp pain in his ear."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He felt a sharp pain in his belly.",
+        "flippedLogic": "He felt a sharp pain in his ear."
+      },
+      {
+        "correct": "The punch hit him in the belly.",
+        "flippedLogic": "The punch hit him in the knee."
+      },
+      {
+        "correct": "Too much spicy food hurt my stomach.",
+        "flippedLogic": "Too much spicy food hurt my ear."
+      }
+    ],
+    "decoys": [
+      "ear",
+      "knee"
+    ],
+    "hebrew": "בטן"
   },
   {
     "word": "habitat",

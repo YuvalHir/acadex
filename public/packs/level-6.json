@@ -319,16 +319,43 @@
     "hebrew": "חישוב"
   },
   {
-    "lemma": "conceive",
-    "level": 6,
-    "chillSentence": "It is hard to conceive how fast time flies sometimes.",
-    "sharpSentence": "Researchers tried to conceive a new theoretical framework for quantum computing efficiency.",
-    "l2Rephrase": "to form an idea or plan",
-    "synonymDistractors": [
-      "to destroy completely",
-      "to hide secrets"
+    "word": "conceive",
+    "difficulty": 6,
+    "sentences": [
+      "She could not conceive such a cruel act.",
+      "The architect will conceive a new design.",
+      "It is hard to conceive how big space is."
     ],
-    "l1Hebrew": "להרהר, להעלות על הדעת"
+    "plainMeaning": "to form an idea or plan in your mind",
+    "everyday": "form an idea in the mind",
+    "everydays": [
+      "imagine",
+      "invent",
+      "picture"
+    ],
+    "trueMeaningPair": {
+      "correct": "She could not imagine such a cruel act.",
+      "flippedLogic": "She could not forget such a cruel act."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She could not imagine such a cruel act.",
+        "flippedLogic": "She could not forget such a cruel act."
+      },
+      {
+        "correct": "The architect will invent a new design.",
+        "flippedLogic": "The architect will destroy a new design."
+      },
+      {
+        "correct": "It is hard to picture how big space is.",
+        "flippedLogic": "It is hard to forget how big space is."
+      }
+    ],
+    "decoys": [
+      "forget",
+      "destroy"
+    ],
+    "hebrew": "לדמיין"
   },
   {
     "word": "conception",
@@ -3166,16 +3193,43 @@
     "hebrew": "יומן"
   },
   {
-    "lemma": "dictate",
-    "level": 6,
-    "chillSentence": "Bosses sometimes dictate letters to their personal assistants.",
-    "sharpSentence": "Environmental factors often dictate the behavioral patterns of migratory bird species.",
-    "l2Rephrase": "to control or say aloud for recording",
-    "synonymDistractors": [
-      "to listen quietly",
-      "to follow blindly"
+    "word": "dictate",
+    "difficulty": 6,
+    "sentences": [
+      "The boss will dictate the letter to his assistant.",
+      "He likes to dictate notes while walking.",
+      "Please dictate the address slowly."
     ],
-    "l1Hebrew": "להכתיב"
+    "plainMeaning": "to speak words aloud so that another person can write them down",
+    "everyday": "say words for someone to write",
+    "everydays": [
+      "speak",
+      "speak",
+      "read out"
+    ],
+    "trueMeaningPair": {
+      "correct": "The boss will speak the letter to his assistant.",
+      "flippedLogic": "The boss will ignore the letter to his assistant."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The boss will speak the letter to his assistant.",
+        "flippedLogic": "The boss will ignore the letter to his assistant."
+      },
+      {
+        "correct": "He likes to speak notes while walking.",
+        "flippedLogic": "He likes to erase notes while walking."
+      },
+      {
+        "correct": "Please read out the address slowly.",
+        "flippedLogic": "Please ignore the address slowly."
+      }
+    ],
+    "decoys": [
+      "ignore",
+      "erase"
+    ],
+    "hebrew": "להכתיב"
   },
   {
     "word": "dictionary",

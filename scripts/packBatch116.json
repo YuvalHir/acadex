@@ -1,0 +1,308 @@
+[
+ {
+  "word": "conceive",
+  "sentences": [
+   "She could not conceive such a cruel act.",
+   "The architect will conceive a new design.",
+   "It is hard to conceive how big space is."
+  ],
+  "plainMeaning": "to form an idea or plan in your mind",
+  "everyday": "form an idea in the mind",
+  "everydays": [
+   "imagine",
+   "invent",
+   "picture"
+  ],
+  "hebrew": "לדמיין",
+  "decoys": [
+   "forget",
+   "destroy"
+  ],
+  "pairs": [
+   [
+    "She could not imagine such a cruel act.",
+    "She could not forget such a cruel act."
+   ],
+   [
+    "The architect will invent a new design.",
+    "The architect will destroy a new design."
+   ],
+   [
+    "It is hard to picture how big space is.",
+    "It is hard to forget how big space is."
+   ]
+  ]
+ },
+ {
+  "word": "dictate",
+  "sentences": [
+   "The boss will dictate the letter to his assistant.",
+   "He likes to dictate notes while walking.",
+   "Please dictate the address slowly."
+  ],
+  "plainMeaning": "to speak words aloud so that another person can write them down",
+  "everyday": "say words for someone to write",
+  "everydays": [
+   "speak",
+   "speak",
+   "read out"
+  ],
+  "hebrew": "להכתיב",
+  "decoys": [
+   "ignore",
+   "erase"
+  ],
+  "pairs": [
+   [
+    "The boss will speak the letter to his assistant.",
+    "The boss will ignore the letter to his assistant."
+   ],
+   [
+    "He likes to speak notes while walking.",
+    "He likes to erase notes while walking."
+   ],
+   [
+    "Please read out the address slowly.",
+    "Please ignore the address slowly."
+   ]
+  ]
+ },
+ {
+  "word": "flip",
+  "sentences": [
+   "Please flip the pancake now.",
+   "He will flip the card.",
+   "Do not flip the boat in the rapids."
+  ],
+  "plainMeaning": "to turn something over quickly so the other side shows",
+  "everyday": "turn over quickly",
+  "everydays": [
+   "turn over",
+   "turn over",
+   "tip over"
+  ],
+  "hebrew": "להפוך",
+  "decoys": [
+   "freeze",
+   "hold"
+  ],
+  "pairs": [
+   [
+    "Please turn over the pancake now.",
+    "Please freeze the pancake now."
+   ],
+   [
+    "He will turn over the card.",
+    "He will hold the card."
+   ],
+   [
+    "Do not tip over the boat in the rapids.",
+    "Do not freeze the boat in the rapids."
+   ]
+  ]
+ },
+ {
+  "word": "gut",
+  "sentences": [
+   "He felt a sharp pain in his gut.",
+   "The punch hit him in the gut.",
+   "Too much spicy food hurt my gut."
+  ],
+  "plainMeaning": "the stomach and the area of the body around it",
+  "everyday": "belly area",
+  "everydays": [
+   "belly",
+   "belly",
+   "stomach"
+  ],
+  "hebrew": "בטן",
+  "decoys": [
+   "ear",
+   "knee"
+  ],
+  "pairs": [
+   [
+    "He felt a sharp pain in his belly.",
+    "He felt a sharp pain in his ear."
+   ],
+   [
+    "The punch hit him in the belly.",
+    "The punch hit him in the knee."
+   ],
+   [
+    "Too much spicy food hurt my stomach.",
+    "Too much spicy food hurt my ear."
+   ]
+  ]
+ },
+ {
+  "word": "terminal",
+  "sentences": [
+   "The train reached the terminal at noon.",
+   "We waited for our flight at the airport terminal.",
+   "The terminal was crowded with travelers."
+  ],
+  "plainMeaning": "a building where trips by train, bus, or plane begin or end",
+  "everyday": "end station",
+  "everydays": [
+   "station",
+   "building",
+   "station"
+  ],
+  "hebrew": "מסוף",
+  "decoys": [
+   "entrance",
+   "ticket"
+  ],
+  "pairs": [
+   [
+    "The train reached the station at noon.",
+    "The train reached the entrance at noon."
+   ],
+   [
+    "We waited for our flight at the airport building.",
+    "We waited for our flight at the airport ticket."
+   ],
+   [
+    "The station was crowded with travelers.",
+    "The ticket was crowded with travelers."
+   ]
+  ]
+ },
+ {
+  "word": "rewrite",
+  "sentences": [
+   "She had to rewrite the essay.",
+   "The author will rewrite the last chapter.",
+   "Please rewrite your answer more clearly."
+  ],
+  "plainMeaning": "to write something again to make it better",
+  "everyday": "write again",
+  "everydays": [
+   "write again",
+   "redo",
+   "redo"
+  ],
+  "hebrew": "לכתוב מחדש",
+  "decoys": [
+   "burn",
+   "ignore"
+  ],
+  "pairs": [
+   [
+    "She had to write again the essay.",
+    "She had to burn the essay."
+   ],
+   [
+    "The author will redo the last chapter.",
+    "The author will ignore the last chapter."
+   ],
+   [
+    "Please redo your answer more clearly.",
+    "Please burn your answer more clearly."
+   ]
+  ]
+ },
+ {
+  "word": "replacement",
+  "sentences": [
+   "The replacement for the broken window arrived today.",
+   "She is the replacement for the sick teacher.",
+   "The replacement of old pipes took a week."
+  ],
+  "plainMeaning": "a person or thing that takes the place of another",
+  "everyday": "thing that takes a place",
+  "everydays": [
+   "substitute",
+   "substitute",
+   "swapping"
+  ],
+  "hebrew": "תחליף",
+  "decoys": [
+   "owner",
+   "tool"
+  ],
+  "pairs": [
+   [
+    "The substitute for the broken window arrived today.",
+    "The owner for the broken window arrived today."
+   ],
+   [
+    "She is the substitute for the sick teacher.",
+    "She is the tool for the sick teacher."
+   ],
+   [
+    "The swapping of old pipes took a week.",
+    "The owner of old pipes took a week."
+   ]
+  ]
+ },
+ {
+  "word": "reconstruct",
+  "sentences": [
+   "Workers will reconstruct the bridge after the flood.",
+   "Police tried to reconstruct the accident.",
+   "Scientists reconstruct the face from the skull."
+  ],
+  "plainMeaning": "to build or create something again after it was lost or broken",
+  "everyday": "build again",
+  "everydays": [
+   "rebuild",
+   "piece together",
+   "rebuild"
+  ],
+  "hebrew": "לשחזר",
+  "decoys": [
+   "destroy",
+   "ignore"
+  ],
+  "pairs": [
+   [
+    "Workers will rebuild the bridge after the flood.",
+    "Workers will destroy the bridge after the flood."
+   ],
+   [
+    "Police tried to piece together the accident.",
+    "Police tried to ignore the accident."
+   ],
+   [
+    "Scientists rebuild the face from the skull.",
+    "Scientists destroy the face from the skull."
+   ]
+  ]
+ },
+ {
+  "word": "ton",
+  "sentences": [
+   "The truck carries one ton of sand.",
+   "The box weighs more than a ton.",
+   "One ton is a lot of weight."
+  ],
+  "plainMeaning": "a unit of weight equal to one thousand kilograms",
+  "everyday": "thousand kilos",
+  "everydays": [
+   "thousand kilos",
+   "thousand kilos",
+   "thousand kilos"
+  ],
+  "hebrew": "טון",
+  "decoys": [
+   "gram",
+   "meter"
+  ],
+  "pairs": [
+   [
+    "The truck carries one thousand kilos of sand.",
+    "The truck carries one gram of sand."
+   ],
+   [
+    "The box weighs more than a thousand kilos.",
+    "The box weighs more than a meter."
+   ],
+   [
+    "One thousand kilos is a lot of weight.",
+    "One gram is a lot of weight."
+   ]
+  ]
+ }
+]

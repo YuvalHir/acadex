@@ -3144,16 +3144,43 @@
     "hebrew": "מתכון"
   },
   {
-    "lemma": "reconstruct",
-    "level": 9,
-    "chillSentence": "Detectives tried to reconstruct the events leading up to the accident.",
-    "sharpSentence": "Scientists used DNA evidence to reconstruct the evolutionary history of ancient hominids.",
-    "l2Rephrase": "Build or form something again",
-    "synonymDistractors": [
-      "destroy completely",
-      "design initially"
+    "word": "reconstruct",
+    "difficulty": 9,
+    "sentences": [
+      "Workers will reconstruct the bridge after the flood.",
+      "Police tried to reconstruct the accident.",
+      "Scientists reconstruct the face from the skull."
     ],
-    "l1Hebrew": "לשחזר"
+    "plainMeaning": "to build or create something again after it was lost or broken",
+    "everyday": "build again",
+    "everydays": [
+      "rebuild",
+      "piece together",
+      "rebuild"
+    ],
+    "trueMeaningPair": {
+      "correct": "Workers will rebuild the bridge after the flood.",
+      "flippedLogic": "Workers will destroy the bridge after the flood."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Workers will rebuild the bridge after the flood.",
+        "flippedLogic": "Workers will destroy the bridge after the flood."
+      },
+      {
+        "correct": "Police tried to piece together the accident.",
+        "flippedLogic": "Police tried to ignore the accident."
+      },
+      {
+        "correct": "Scientists rebuild the face from the skull.",
+        "flippedLogic": "Scientists destroy the face from the skull."
+      }
+    ],
+    "decoys": [
+      "destroy",
+      "ignore"
+    ],
+    "hebrew": "לשחזר"
   },
   {
     "word": "regime",
@@ -3463,16 +3490,43 @@
     "hebrew": "רפרטואר"
   },
   {
-    "lemma": "replacement",
-    "level": 9,
-    "chillSentence": "We need to find a good replacement for this broken chair.",
-    "sharpSentence": "The knee replacement surgery required careful alignment of the artificial joint components.",
-    "l2Rephrase": "A substitute or new part",
-    "synonymDistractors": [
-      "original design",
-      "temporary repair"
+    "word": "replacement",
+    "difficulty": 9,
+    "sentences": [
+      "The replacement for the broken window arrived today.",
+      "She is the replacement for the sick teacher.",
+      "The replacement of old pipes took a week."
     ],
-    "l1Hebrew": "החלפה"
+    "plainMeaning": "a person or thing that takes the place of another",
+    "everyday": "thing that takes a place",
+    "everydays": [
+      "substitute",
+      "substitute",
+      "swapping"
+    ],
+    "trueMeaningPair": {
+      "correct": "The substitute for the broken window arrived today.",
+      "flippedLogic": "The owner for the broken window arrived today."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The substitute for the broken window arrived today.",
+        "flippedLogic": "The owner for the broken window arrived today."
+      },
+      {
+        "correct": "She is the substitute for the sick teacher.",
+        "flippedLogic": "She is the tool for the sick teacher."
+      },
+      {
+        "correct": "The swapping of old pipes took a week.",
+        "flippedLogic": "The owner of old pipes took a week."
+      }
+    ],
+    "decoys": [
+      "owner",
+      "tool"
+    ],
+    "hebrew": "תחליף"
   },
   {
     "word": "replicate",
@@ -3940,16 +3994,43 @@
     "hebrew": "מהפכני"
   },
   {
-    "lemma": "rewrite",
-    "level": 9,
-    "chillSentence": "The teacher told me to completely rewrite this messy essay.",
-    "sharpSentence": "Authors often rewrite entire chapters to improve narrative flow and pacing.",
-    "l2Rephrase": "write something again differently",
-    "synonymDistractors": [
-      "read aloud",
-      "delete forever"
+    "word": "rewrite",
+    "difficulty": 9,
+    "sentences": [
+      "She had to rewrite the essay.",
+      "The author will rewrite the last chapter.",
+      "Please rewrite your answer more clearly."
     ],
-    "l1Hebrew": "לכתוב מחדש"
+    "plainMeaning": "to write something again to make it better",
+    "everyday": "write again",
+    "everydays": [
+      "write again",
+      "redo",
+      "redo"
+    ],
+    "trueMeaningPair": {
+      "correct": "She had to write again the essay.",
+      "flippedLogic": "She had to burn the essay."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She had to write again the essay.",
+        "flippedLogic": "She had to burn the essay."
+      },
+      {
+        "correct": "The author will redo the last chapter.",
+        "flippedLogic": "The author will ignore the last chapter."
+      },
+      {
+        "correct": "Please redo your answer more clearly.",
+        "flippedLogic": "Please burn your answer more clearly."
+      }
+    ],
+    "decoys": [
+      "burn",
+      "ignore"
+    ],
+    "hebrew": "לכתוב מחדש"
   },
   {
     "word": "rhetoric",
