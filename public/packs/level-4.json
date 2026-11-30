@@ -10352,16 +10352,43 @@
     "hebrew": "תגלית"
   },
   {
-    "lemma": "resistance",
-    "level": 4,
-    "chillSentence": "Regular exercise helps build your body's natural resistance to illness.",
-    "sharpSentence": "Copper wire offers low electrical resistance compared to other conductive materials.",
-    "l2Rephrase": "opposition or ability to withstand",
-    "synonymDistractors": [
-      "easy acceptance",
-      "quick growth"
+    "word": "resistance",
+    "difficulty": 4,
+    "sentences": [
+      "The plan met strong resistance.",
+      "There was little resistance to the change.",
+      "Their resistance delayed the project."
     ],
-    "l1Hebrew": "התנגדות"
+    "plainMeaning": "refusal to accept or support a change or idea",
+    "everyday": "refusal to accept something",
+    "everydays": [
+      "opposition",
+      "opposition",
+      "refusal to accept the plan"
+    ],
+    "trueMeaningPair": {
+      "correct": "The plan met strong opposition.",
+      "flippedLogic": "The plan met strong support."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The plan met strong opposition.",
+        "flippedLogic": "The plan met strong support."
+      },
+      {
+        "correct": "There was little opposition to the change.",
+        "flippedLogic": "There was little interest to the change."
+      },
+      {
+        "correct": "Their refusal to accept the plan delayed the project.",
+        "flippedLogic": "Their support delayed the project."
+      }
+    ],
+    "decoys": [
+      "support",
+      "interest"
+    ],
+    "hebrew": "התנגדות"
   },
   {
     "word": "bath",
@@ -10666,16 +10693,43 @@
     "hebrew": "להתנצל"
   },
   {
-    "lemma": "approval",
-    "level": 4,
-    "chillSentence": "We need the manager's approval before booking the flights.",
-    "sharpSentence": "The ethics committee granted formal approval for the clinical trial procedures.",
-    "l2Rephrase": "official permission or agreement",
-    "synonymDistractors": [
-      "strict denial",
-      "silent ignore"
+    "word": "approval",
+    "difficulty": 4,
+    "sentences": [
+      "We need your approval before we begin.",
+      "The plan received official approval.",
+      "She nodded in approval."
     ],
-    "l1Hebrew": "אישור"
+    "plainMeaning": "agreement that something is acceptable or may go ahead",
+    "everyday": "agreement that something is acceptable",
+    "everydays": [
+      "agreement",
+      "permission to go ahead",
+      "agreement"
+    ],
+    "trueMeaningPair": {
+      "correct": "We need your agreement before we begin.",
+      "flippedLogic": "We need your rejection before we begin."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We need your agreement before we begin.",
+        "flippedLogic": "We need your rejection before we begin."
+      },
+      {
+        "correct": "The plan received official permission to go ahead.",
+        "flippedLogic": "The plan received official criticism."
+      },
+      {
+        "correct": "She nodded in agreement.",
+        "flippedLogic": "She nodded in rejection."
+      }
+    ],
+    "decoys": [
+      "rejection",
+      "criticism"
+    ],
+    "hebrew": "אישור"
   },
   {
     "word": "grab",
@@ -10768,16 +10822,43 @@
     "hebrew": "להשאיל"
   },
   {
-    "lemma": "involvement",
-    "level": 4,
-    "chillSentence": "Her active involvement in the club made it very successful.",
-    "sharpSentence": "Community involvement is essential for the successful implementation of urban renewal and planning projects.",
-    "l2Rephrase": "taking part in an activity",
-    "synonymDistractors": [
-      "complete isolation",
-      "formal agreement"
+    "word": "involvement",
+    "difficulty": 4,
+    "sentences": [
+      "His involvement in the project helped us.",
+      "We encourage parent involvement at school.",
+      "She denied any involvement in the crime."
     ],
-    "l1Hebrew": "מעורבות"
+    "plainMeaning": "the act of taking part in something",
+    "everyday": "participation",
+    "everydays": [
+      "participation",
+      "participation",
+      "participation"
+    ],
+    "trueMeaningPair": {
+      "correct": "His participation in the project helped us.",
+      "flippedLogic": "His absence in the project helped us."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "His participation in the project helped us.",
+        "flippedLogic": "His absence in the project helped us."
+      },
+      {
+        "correct": "We encourage parent participation at school.",
+        "flippedLogic": "We encourage parent absence at school."
+      },
+      {
+        "correct": "She denied any participation in the crime.",
+        "flippedLogic": "She denied any leadership in the crime."
+      }
+    ],
+    "decoys": [
+      "absence",
+      "leadership"
+    ],
+    "hebrew": "מעורבות"
   },
   {
     "lemma": "exposure",
@@ -11147,16 +11228,43 @@
     "hebrew": "עט"
   },
   {
-    "lemma": "recovery",
-    "level": 4,
-    "chillSentence": "His recovery from the flu took about three days of rest.",
-    "sharpSentence": "Data recovery protocols must be executed immediately following a catastrophic server hardware failure.",
-    "l2Rephrase": "A return to a normal state.",
-    "synonymDistractors": [
-      "Total destruction",
-      "Sudden decline"
+    "word": "recovery",
+    "difficulty": 4,
+    "sentences": [
+      "Her recovery took several months.",
+      "We wish him a full recovery.",
+      "Sleep is important during recovery."
     ],
-    "l1Hebrew": "התאוששות / התאמה"
+    "plainMeaning": "the process of becoming healthy again after an illness or injury",
+    "everyday": "return to health",
+    "everydays": [
+      "return to health",
+      "return to health",
+      "the return to health"
+    ],
+    "trueMeaningPair": {
+      "correct": "Her return to health took several months.",
+      "flippedLogic": "Her treatment took several months."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Her return to health took several months.",
+        "flippedLogic": "Her treatment took several months."
+      },
+      {
+        "correct": "We wish him a full return to health.",
+        "flippedLogic": "We wish him a full relapse."
+      },
+      {
+        "correct": "Sleep is important during the return to health.",
+        "flippedLogic": "Sleep is important during treatment."
+      }
+    ],
+    "decoys": [
+      "relapse",
+      "treatment"
+    ],
+    "hebrew": "החלמה"
   },
   {
     "word": "seal",
@@ -11422,16 +11530,43 @@
     "hebrew": "להסתובב"
   },
   {
-    "lemma": "operator",
-    "level": 4,
-    "chillSentence": "The machine operator checked all the safety switches before starting.",
-    "sharpSentence": "In linear algebra, a differential operator maps functions to other functions.",
-    "l2Rephrase": "person or mathematical symbol that acts",
-    "synonymDistractors": [
-      "passive observer",
-      "broken device"
+    "word": "operator",
+    "difficulty": 4,
+    "sentences": [
+      "The crane operator lifted the beam.",
+      "Ask the operator to stop the machine.",
+      "Each operator must complete safety training."
     ],
-    "l1Hebrew": "מפעיל"
+    "plainMeaning": "a person whose job is to control a machine or piece of equipment",
+    "everyday": "person who runs a machine",
+    "everydays": [
+      "controller",
+      "person who runs the machine",
+      "person who runs a machine"
+    ],
+    "trueMeaningPair": {
+      "correct": "The crane controller lifted the beam.",
+      "flippedLogic": "The crane designer lifted the beam."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The crane controller lifted the beam.",
+        "flippedLogic": "The crane designer lifted the beam."
+      },
+      {
+        "correct": "Ask the person who runs the machine to stop the machine.",
+        "flippedLogic": "Ask the owner to stop the machine."
+      },
+      {
+        "correct": "Each person who runs a machine must complete safety training.",
+        "flippedLogic": "Each designer must complete safety training."
+      }
+    ],
+    "decoys": [
+      "designer",
+      "owner"
+    ],
+    "hebrew": "מפעיל"
   },
   {
     "word": "infant",
@@ -12128,16 +12263,43 @@
     "hebrew": "נגן"
   },
   {
-    "lemma": "significance",
-    "level": 4,
-    "chillSentence": "She finally realized the true significance of saving money early.",
-    "sharpSentence": "Statisticians calculate the statistical significance of experimental data before publishing final research conclusions.",
-    "l2Rephrase": "The quality of being important or meaningful.",
-    "synonymDistractors": [
-      "complete irrelevance",
-      "visual appeal"
+    "word": "significance",
+    "difficulty": 4,
+    "sentences": [
+      "She explained the significance of the discovery.",
+      "The event has historical significance.",
+      "I did not understand its significance."
     ],
-    "l1Hebrew": "חשיבות"
+    "plainMeaning": "the importance or meaning of something",
+    "everyday": "importance",
+    "everydays": [
+      "importance",
+      "importance",
+      "importance"
+    ],
+    "trueMeaningPair": {
+      "correct": "She explained the importance of the discovery.",
+      "flippedLogic": "She explained the size of the discovery."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She explained the importance of the discovery.",
+        "flippedLogic": "She explained the size of the discovery."
+      },
+      {
+        "correct": "The event has historical importance.",
+        "flippedLogic": "The event has historical accuracy."
+      },
+      {
+        "correct": "I did not understand its importance.",
+        "flippedLogic": "I did not understand its size."
+      }
+    ],
+    "decoys": [
+      "size",
+      "accuracy"
+    ],
+    "hebrew": "חשיבות"
   },
   {
     "word": "shower",
@@ -12386,16 +12548,43 @@
     "hebrew": "מספק"
   },
   {
-    "lemma": "consultant",
-    "level": 4,
-    "chillSentence": "The company hired an outside consultant to improve office workflow.",
-    "sharpSentence": "The software architecture consultant recommended migrating legacy databases to a cloud infrastructure.",
-    "l2Rephrase": "An expert advisor hired for help.",
-    "synonymDistractors": [
-      "permanent employee",
-      "legal defendant"
+    "word": "consultant",
+    "difficulty": 4,
+    "sentences": [
+      "They hired a consultant to improve sales.",
+      "The consultant recommended a new system.",
+      "She works as a business consultant."
     ],
-    "l1Hebrew": "יועץ"
+    "plainMeaning": "a person paid to give expert advice on a particular subject",
+    "everyday": "person paid to give expert advice",
+    "everydays": [
+      "person who gives expert advice",
+      "person paid to give expert advice",
+      "adviser"
+    ],
+    "trueMeaningPair": {
+      "correct": "They hired a person who gives expert advice to improve sales.",
+      "flippedLogic": "They hired a trainee to improve sales."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They hired a person who gives expert advice to improve sales.",
+        "flippedLogic": "They hired a trainee to improve sales."
+      },
+      {
+        "correct": "The person paid to give expert advice recommended a new system.",
+        "flippedLogic": "The customer recommended a new system."
+      },
+      {
+        "correct": "She works as a business adviser.",
+        "flippedLogic": "She works as a business trainee."
+      }
+    ],
+    "decoys": [
+      "customer",
+      "trainee"
+    ],
+    "hebrew": "יועץ"
   },
   {
     "word": "historian",
@@ -12761,16 +12950,43 @@
     "hebrew": "תחזית"
   },
   {
-    "lemma": "segment",
-    "level": 4,
-    "chillSentence": "I watched the final segment of the documentary last night.",
-    "sharpSentence": "Each distinct market segment requires a tailored strategy to effectively reach target consumer demographics.",
-    "l2Rephrase": "a separate part of something larger",
-    "synonymDistractors": [
-      "an entire collection",
-      "a hidden layer"
+    "word": "segment",
+    "difficulty": 4,
+    "sentences": [
+      "Each segment of the film lasts ten minutes.",
+      "We examined one segment of the market.",
+      "Cut the orange into pieces and take one segment."
     ],
-    "l1Hebrew": "קֶטַע"
+    "plainMeaning": "one part of something that is divided into sections",
+    "everyday": "part",
+    "everydays": [
+      "part",
+      "part",
+      "part"
+    ],
+    "trueMeaningPair": {
+      "correct": "Each part of the film lasts ten minutes.",
+      "flippedLogic": "Each center of the film lasts ten minutes."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Each part of the film lasts ten minutes.",
+        "flippedLogic": "Each center of the film lasts ten minutes."
+      },
+      {
+        "correct": "We examined one part of the market.",
+        "flippedLogic": "We examined one whole of the market."
+      },
+      {
+        "correct": "Cut the orange into pieces and take one part.",
+        "flippedLogic": "Cut the orange into pieces and take one center."
+      }
+    ],
+    "decoys": [
+      "whole",
+      "center"
+    ],
+    "hebrew": "פלח"
   },
   {
     "word": "custom",
@@ -13163,17 +13379,43 @@
     "hebrew": "בלגן"
   },
   {
-    "lemma": "preference",
-    "level": 4,
-    "style": "neutral",
-    "chillSentence": "My personal preference is drinking coffee rather than hot tea.",
-    "sharpSentence": "Consumer preference data guides algorithms in optimizing personalized product recommendations.",
-    "l2Rephrase": "a greater liking for one thing",
-    "synonymDistractors": [
-      "random choice",
-      "strict obligation"
+    "word": "preference",
+    "difficulty": 4,
+    "sentences": [
+      "She has a preference for tea over coffee.",
+      "Do you have a preference?",
+      "His preference was clear."
     ],
-    "l1Hebrew": "הַעֲדָפָה"
+    "plainMeaning": "a feeling of liking one thing more than another",
+    "everyday": "greater liking for one thing than another",
+    "everydays": [
+      "greater liking",
+      "stronger liking for one option",
+      "greater liking for one option"
+    ],
+    "trueMeaningPair": {
+      "correct": "She has a greater liking for tea over coffee.",
+      "flippedLogic": "She has a need for tea over coffee."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She has a greater liking for tea over coffee.",
+        "flippedLogic": "She has a need for tea over coffee."
+      },
+      {
+        "correct": "Do you have a stronger liking for one option?",
+        "flippedLogic": "Do you have a dislike?"
+      },
+      {
+        "correct": "His greater liking for one option was clear.",
+        "flippedLogic": "His need was clear."
+      }
+    ],
+    "decoys": [
+      "dislike",
+      "need"
+    ],
+    "hebrew": "העדפה"
   },
   {
     "word": "comprehensive",
@@ -13215,17 +13457,43 @@
     "hebrew": "מקיף"
   },
   {
-    "lemma": "incentive",
-    "level": 4,
-    "style": "neutral",
-    "chillSentence": "The company offered a cash bonus as an incentive for extra work.",
-    "sharpSentence": "Tax credits serve as an economic incentive for corporations adopting renewable energy.",
-    "l2Rephrase": "a thing that motivates someone to work",
-    "synonymDistractors": [
-      "financial penalty",
-      "forced mandate"
+    "word": "incentive",
+    "difficulty": 4,
+    "sentences": [
+      "The bonus is an incentive to work harder.",
+      "They offered a financial incentive.",
+      "There is little incentive to change."
     ],
-    "l1Hebrew": "תִּמְרֵץ"
+    "plainMeaning": "something that encourages someone to do something",
+    "everyday": "reason to do something",
+    "everydays": [
+      "extra reason",
+      "reward to encourage action",
+      "reason"
+    ],
+    "trueMeaningPair": {
+      "correct": "The bonus is an extra reason to work harder.",
+      "flippedLogic": "The bonus is a warning to work harder."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The bonus is an extra reason to work harder.",
+        "flippedLogic": "The bonus is a warning to work harder."
+      },
+      {
+        "correct": "They offered a financial reward to encourage action.",
+        "flippedLogic": "They offered a financial barrier."
+      },
+      {
+        "correct": "There is little reason to change.",
+        "flippedLogic": "There is little barrier to change."
+      }
+    ],
+    "decoys": [
+      "warning",
+      "barrier"
+    ],
+    "hebrew": "תמריץ"
   },
   {
     "word": "league",
@@ -13625,16 +13893,43 @@
     "hebrew": "להתנגד"
   },
   {
-    "lemma": "capability",
-    "level": 4,
-    "chillSentence": "My older phone lacks the capability to run this game.",
-    "sharpSentence": "The updated neural network demonstrates advanced capability in natural language processing tasks.",
-    "l2Rephrase": "the power or ability to do something",
-    "synonymDistractors": [
-      "a physical limitation",
-      "a past failure"
+    "word": "capability",
+    "difficulty": 4,
+    "sentences": [
+      "The team has the capability to win.",
+      "We tested the machine's capability.",
+      "This task is beyond his capability."
     ],
-    "l1Hebrew": "יכולת"
+    "plainMeaning": "the ability to do something",
+    "everyday": "ability",
+    "everydays": [
+      "ability",
+      "ability",
+      "ability"
+    ],
+    "trueMeaningPair": {
+      "correct": "The team has the ability to win.",
+      "flippedLogic": "The team has the permission to win."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The team has the ability to win.",
+        "flippedLogic": "The team has the permission to win."
+      },
+      {
+        "correct": "We tested the machine's ability.",
+        "flippedLogic": "We tested the machine's wish."
+      },
+      {
+        "correct": "This task is beyond his ability.",
+        "flippedLogic": "This task is beyond his permission."
+      }
+    ],
+    "decoys": [
+      "wish",
+      "permission"
+    ],
+    "hebrew": "יכולת"
   },
   {
     "word": "absolute",
@@ -14337,16 +14632,43 @@
     "l1Hebrew": "אבולוציה"
   },
   {
-    "lemma": "awareness",
-    "level": 4,
-    "chillSentence": "The local campaign raised awareness about recycling plastic waste properly.",
-    "sharpSentence": "Public health awareness regarding nutritional science has increased significantly in recent decades.",
-    "l2Rephrase": "knowledge or perception of something",
-    "synonymDistractors": [
-      "complete ignorance",
-      "physical exhaustion"
+    "word": "awareness",
+    "difficulty": 4,
+    "sentences": [
+      "The campaign raised awareness of the disease.",
+      "Her awareness of the risks saved her.",
+      "We need greater awareness of this problem."
     ],
-    "l1Hebrew": "מודעות"
+    "plainMeaning": "knowledge or understanding of a situation or fact",
+    "everyday": "knowledge that something exists",
+    "everydays": [
+      "public knowledge",
+      "knowledge",
+      "knowledge"
+    ],
+    "trueMeaningPair": {
+      "correct": "The campaign raised public knowledge of the disease.",
+      "flippedLogic": "The campaign raised fear of the disease."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The campaign raised public knowledge of the disease.",
+        "flippedLogic": "The campaign raised fear of the disease."
+      },
+      {
+        "correct": "Her knowledge of the risks saved her.",
+        "flippedLogic": "Her avoidance of the risks saved her."
+      },
+      {
+        "correct": "We need greater knowledge of this problem.",
+        "flippedLogic": "We need greater fear of this problem."
+      }
+    ],
+    "decoys": [
+      "fear",
+      "avoidance"
+    ],
+    "hebrew": "מודעות"
   },
   {
     "word": "violent",

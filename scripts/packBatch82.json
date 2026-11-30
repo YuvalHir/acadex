@@ -1,0 +1,410 @@
+[
+ {
+  "word": "resistance",
+  "sentences": [
+   "The plan met strong resistance.",
+   "There was little resistance to the change.",
+   "Their resistance delayed the project."
+  ],
+  "plainMeaning": "refusal to accept or support a change or idea",
+  "everyday": "refusal to accept something",
+  "everydays": [
+   "opposition",
+   "opposition",
+   "refusal to accept the plan"
+  ],
+  "hebrew": "התנגדות",
+  "decoys": [
+   "support",
+   "interest"
+  ],
+  "pairs": [
+   [
+    "The plan met strong opposition.",
+    "The plan met strong support."
+   ],
+   [
+    "There was little opposition to the change.",
+    "There was little interest to the change."
+   ],
+   [
+    "Their refusal to accept the plan delayed the project.",
+    "Their support delayed the project."
+   ]
+  ]
+ },
+ {
+  "word": "approval",
+  "sentences": [
+   "We need your approval before we begin.",
+   "The plan received official approval.",
+   "She nodded in approval."
+  ],
+  "plainMeaning": "agreement that something is acceptable or may go ahead",
+  "everyday": "agreement that something is acceptable",
+  "everydays": [
+   "agreement",
+   "permission to go ahead",
+   "agreement"
+  ],
+  "hebrew": "אישור",
+  "decoys": [
+   "rejection",
+   "criticism"
+  ],
+  "pairs": [
+   [
+    "We need your agreement before we begin.",
+    "We need your rejection before we begin."
+   ],
+   [
+    "The plan received official permission to go ahead.",
+    "The plan received official criticism."
+   ],
+   [
+    "She nodded in agreement.",
+    "She nodded in rejection."
+   ]
+  ]
+ },
+ {
+  "word": "involvement",
+  "sentences": [
+   "His involvement in the project helped us.",
+   "We encourage parent involvement at school.",
+   "She denied any involvement in the crime."
+  ],
+  "plainMeaning": "the act of taking part in something",
+  "everyday": "participation",
+  "everydays": [
+   "participation",
+   "participation",
+   "participation"
+  ],
+  "hebrew": "מעורבות",
+  "decoys": [
+   "absence",
+   "leadership"
+  ],
+  "pairs": [
+   [
+    "His participation in the project helped us.",
+    "His absence in the project helped us."
+   ],
+   [
+    "We encourage parent participation at school.",
+    "We encourage parent absence at school."
+   ],
+   [
+    "She denied any participation in the crime.",
+    "She denied any leadership in the crime."
+   ]
+  ]
+ },
+ {
+  "word": "recovery",
+  "sentences": [
+   "Her recovery took several months.",
+   "We wish him a full recovery.",
+   "Sleep is important during recovery."
+  ],
+  "plainMeaning": "the process of becoming healthy again after an illness or injury",
+  "everyday": "return to health",
+  "everydays": [
+   "return to health",
+   "return to health",
+   "the return to health"
+  ],
+  "hebrew": "החלמה",
+  "decoys": [
+   "relapse",
+   "treatment"
+  ],
+  "pairs": [
+   [
+    "Her return to health took several months.",
+    "Her treatment took several months."
+   ],
+   [
+    "We wish him a full return to health.",
+    "We wish him a full relapse."
+   ],
+   [
+    "Sleep is important during the return to health.",
+    "Sleep is important during treatment."
+   ]
+  ]
+ },
+ {
+  "word": "operator",
+  "sentences": [
+   "The crane operator lifted the beam.",
+   "Ask the operator to stop the machine.",
+   "Each operator must complete safety training."
+  ],
+  "plainMeaning": "a person whose job is to control a machine or piece of equipment",
+  "everyday": "person who runs a machine",
+  "everydays": [
+   "controller",
+   "person who runs the machine",
+   "person who runs a machine"
+  ],
+  "hebrew": "מפעיל",
+  "decoys": [
+   "designer",
+   "owner"
+  ],
+  "pairs": [
+   [
+    "The crane controller lifted the beam.",
+    "The crane designer lifted the beam."
+   ],
+   [
+    "Ask the person who runs the machine to stop the machine.",
+    "Ask the owner to stop the machine."
+   ],
+   [
+    "Each person who runs a machine must complete safety training.",
+    "Each designer must complete safety training."
+   ]
+  ]
+ },
+ {
+  "word": "significance",
+  "sentences": [
+   "She explained the significance of the discovery.",
+   "The event has historical significance.",
+   "I did not understand its significance."
+  ],
+  "plainMeaning": "the importance or meaning of something",
+  "everyday": "importance",
+  "everydays": [
+   "importance",
+   "importance",
+   "importance"
+  ],
+  "hebrew": "חשיבות",
+  "decoys": [
+   "size",
+   "accuracy"
+  ],
+  "pairs": [
+   [
+    "She explained the importance of the discovery.",
+    "She explained the size of the discovery."
+   ],
+   [
+    "The event has historical importance.",
+    "The event has historical accuracy."
+   ],
+   [
+    "I did not understand its importance.",
+    "I did not understand its size."
+   ]
+  ]
+ },
+ {
+  "word": "consultant",
+  "sentences": [
+   "They hired a consultant to improve sales.",
+   "The consultant recommended a new system.",
+   "She works as a business consultant."
+  ],
+  "plainMeaning": "a person paid to give expert advice on a particular subject",
+  "everyday": "person paid to give expert advice",
+  "everydays": [
+   "person who gives expert advice",
+   "person paid to give expert advice",
+   "adviser"
+  ],
+  "hebrew": "יועץ",
+  "decoys": [
+   "customer",
+   "trainee"
+  ],
+  "pairs": [
+   [
+    "They hired a person who gives expert advice to improve sales.",
+    "They hired a trainee to improve sales."
+   ],
+   [
+    "The person paid to give expert advice recommended a new system.",
+    "The customer recommended a new system."
+   ],
+   [
+    "She works as a business adviser.",
+    "She works as a business trainee."
+   ]
+  ]
+ },
+ {
+  "word": "segment",
+  "sentences": [
+   "Each segment of the film lasts ten minutes.",
+   "We examined one segment of the market.",
+   "Cut the orange into pieces and take one segment."
+  ],
+  "plainMeaning": "one part of something that is divided into sections",
+  "everyday": "part",
+  "everydays": [
+   "part",
+   "part",
+   "part"
+  ],
+  "hebrew": "פלח",
+  "decoys": [
+   "whole",
+   "center"
+  ],
+  "pairs": [
+   [
+    "Each part of the film lasts ten minutes.",
+    "Each center of the film lasts ten minutes."
+   ],
+   [
+    "We examined one part of the market.",
+    "We examined one whole of the market."
+   ],
+   [
+    "Cut the orange into pieces and take one part.",
+    "Cut the orange into pieces and take one center."
+   ]
+  ]
+ },
+ {
+  "word": "preference",
+  "sentences": [
+   "She has a preference for tea over coffee.",
+   "Do you have a preference?",
+   "His preference was clear."
+  ],
+  "plainMeaning": "a feeling of liking one thing more than another",
+  "everyday": "greater liking for one thing than another",
+  "everydays": [
+   "greater liking",
+   "stronger liking for one option",
+   "greater liking for one option"
+  ],
+  "hebrew": "העדפה",
+  "decoys": [
+   "dislike",
+   "need"
+  ],
+  "pairs": [
+   [
+    "She has a greater liking for tea over coffee.",
+    "She has a need for tea over coffee."
+   ],
+   [
+    "Do you have a stronger liking for one option?",
+    "Do you have a dislike?"
+   ],
+   [
+    "His greater liking for one option was clear.",
+    "His need was clear."
+   ]
+  ]
+ },
+ {
+  "word": "incentive",
+  "sentences": [
+   "The bonus is an incentive to work harder.",
+   "They offered a financial incentive.",
+   "There is little incentive to change."
+  ],
+  "plainMeaning": "something that encourages someone to do something",
+  "everyday": "reason to do something",
+  "everydays": [
+   "extra reason",
+   "reward to encourage action",
+   "reason"
+  ],
+  "hebrew": "תמריץ",
+  "decoys": [
+   "warning",
+   "barrier"
+  ],
+  "pairs": [
+   [
+    "The bonus is an extra reason to work harder.",
+    "The bonus is a warning to work harder."
+   ],
+   [
+    "They offered a financial reward to encourage action.",
+    "They offered a financial barrier."
+   ],
+   [
+    "There is little reason to change.",
+    "There is little barrier to change."
+   ]
+  ]
+ },
+ {
+  "word": "capability",
+  "sentences": [
+   "The team has the capability to win.",
+   "We tested the machine's capability.",
+   "This task is beyond his capability."
+  ],
+  "plainMeaning": "the ability to do something",
+  "everyday": "ability",
+  "everydays": [
+   "ability",
+   "ability",
+   "ability"
+  ],
+  "hebrew": "יכולת",
+  "decoys": [
+   "wish",
+   "permission"
+  ],
+  "pairs": [
+   [
+    "The team has the ability to win.",
+    "The team has the permission to win."
+   ],
+   [
+    "We tested the machine's ability.",
+    "We tested the machine's wish."
+   ],
+   [
+    "This task is beyond his ability.",
+    "This task is beyond his permission."
+   ]
+  ]
+ },
+ {
+  "word": "awareness",
+  "sentences": [
+   "The campaign raised awareness of the disease.",
+   "Her awareness of the risks saved her.",
+   "We need greater awareness of this problem."
+  ],
+  "plainMeaning": "knowledge or understanding of a situation or fact",
+  "everyday": "knowledge that something exists",
+  "everydays": [
+   "public knowledge",
+   "knowledge",
+   "knowledge"
+  ],
+  "hebrew": "מודעות",
+  "decoys": [
+   "fear",
+   "avoidance"
+  ],
+  "pairs": [
+   [
+    "The campaign raised public knowledge of the disease.",
+    "The campaign raised fear of the disease."
+   ],
+   [
+    "Her knowledge of the risks saved her.",
+    "Her avoidance of the risks saved her."
+   ],
+   [
+    "We need greater knowledge of this problem.",
+    "We need greater fear of this problem."
+   ]
+  ]
+ }
+]
