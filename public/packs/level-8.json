@@ -2562,17 +2562,43 @@
     "l1Hebrew": "חפרפרת / מול"
   },
   {
-    "lemma": "molecular",
-    "level": 8,
-    "chill": null,
-    "chillSentence": "The science teacher explained the molecular structure using plastic ball models.",
-    "sharpSentence": "Advanced molecular imaging techniques allow researchers to visualize cellular processes in real time.",
-    "l2Rephrase": "relating to molecules or tiny structures",
-    "synonymDistractors": [
-      "atomic weight",
-      "cellular energy"
+    "word": "molecular",
+    "difficulty": 8,
+    "sentences": [
+      "She works in molecular biology.",
+      "The test shows the molecular structure.",
+      "He studies molecular change in water."
     ],
-    "l1Hebrew": "מולקולרי"
+    "plainMeaning": "related to molecules, the very small groups of atoms that make up matter",
+    "everyday": "of tiny particles",
+    "everydays": [
+      "particle-level",
+      "particle",
+      "particle-level"
+    ],
+    "trueMeaningPair": {
+      "correct": "She works in particle-level biology.",
+      "flippedLogic": "She works in global biology."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She works in particle-level biology.",
+        "flippedLogic": "She works in global biology."
+      },
+      {
+        "correct": "The test shows the particle structure.",
+        "flippedLogic": "The test shows the visible structure."
+      },
+      {
+        "correct": "He studies particle-level change in water.",
+        "flippedLogic": "He studies visible change in water."
+      }
+    ],
+    "decoys": [
+      "global",
+      "visible"
+    ],
+    "hebrew": "מולקולרי"
   },
   {
     "word": "molecule",
@@ -2809,17 +2835,43 @@
     "hebrew": "מוסריות"
   },
   {
-    "lemma": "morphological",
-    "level": 8,
-    "chill": null,
-    "chillSentence": "The teacher pointed out the morphological differences between the two plant leaves.",
-    "sharpSentence": "Biologists analyzed the morphological adaptations of desert beetles to understand their water retention mechanisms.",
-    "l2Rephrase": "relating to form and structure",
-    "synonymDistractors": [
-      "genetic code",
-      "behavioral pattern"
+    "word": "morphological",
+    "difficulty": 8,
+    "sentences": [
+      "The class covers morphological rules.",
+      "There is one morphological difference between the species.",
+      "Her paper is on morphological change."
     ],
-    "l1Hebrew": "מורפולוגי / מבני"
+    "plainMeaning": "related to the form or structure of words or living things",
+    "everyday": "of word or body shape",
+    "everydays": [
+      "word-form",
+      "body-shape",
+      "form"
+    ],
+    "trueMeaningPair": {
+      "correct": "The class covers word-form rules.",
+      "flippedLogic": "The class covers sound rules."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The class covers word-form rules.",
+        "flippedLogic": "The class covers sound rules."
+      },
+      {
+        "correct": "There is one body-shape difference between the species.",
+        "flippedLogic": "There is one color difference between the species."
+      },
+      {
+        "correct": "Her paper is on form change.",
+        "flippedLogic": "Her paper is on color change."
+      }
+    ],
+    "decoys": [
+      "sound",
+      "color"
+    ],
+    "hebrew": "מורפולוגי"
   },
   {
     "lemma": "morphology",
@@ -2965,17 +3017,43 @@
     "l1Hebrew": "רב"
   },
   {
-    "lemma": "multinational",
-    "level": 8,
-    "qecStatus": "ready",
-    "chillSentence": "He secured a job working as an analyst for a large multinational.",
-    "sharpSentence": "The multinational corporation faced complex regulatory challenges across different international tax jurisdictions.",
-    "l2Rephrase": "Operating in multiple countries",
-    "synonymDistractors": [
-      "National park",
-      "Local business"
+    "word": "multinational",
+    "difficulty": 8,
+    "sentences": [
+      "She works for one multinational company.",
+      "The multinational team spoke five languages.",
+      "A multinational force kept the peace."
     ],
-    "l1Hebrew": "רב-לאומי"
+    "plainMeaning": "working or involving people in many countries",
+    "everyday": "in many countries",
+    "everydays": [
+      "worldwide",
+      "worldwide",
+      "worldwide"
+    ],
+    "trueMeaningPair": {
+      "correct": "She works for one worldwide company.",
+      "flippedLogic": "She works for one local company."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She works for one worldwide company.",
+        "flippedLogic": "She works for one local company."
+      },
+      {
+        "correct": "The worldwide team spoke five languages.",
+        "flippedLogic": "The family team spoke five languages."
+      },
+      {
+        "correct": "A worldwide force kept the peace.",
+        "flippedLogic": "A local force kept the peace."
+      }
+    ],
+    "decoys": [
+      "local",
+      "family"
+    ],
+    "hebrew": "רב לאומי"
   },
   {
     "word": "multiply",
@@ -3811,16 +3889,43 @@
     "hebrew": "בכל זאת"
   },
   {
-    "lemma": "nonlinear",
-    "level": 8,
-    "chillSentence": "Video games often feature nonlinear storylines where choices really matter.",
-    "sharpSentence": "Complex climate models rely heavily on nonlinear differential equations to simulate warming.",
-    "l2Rephrase": "Not developing in a straight line.",
-    "synonymDistractors": [
-      "strictly linear",
-      "completely stagnant"
+    "word": "nonlinear",
+    "difficulty": 8,
+    "sentences": [
+      "The graph shows nonlinear growth.",
+      "The story has a nonlinear plot.",
+      "They solved the nonlinear equation."
     ],
-    "l1Hebrew": "לא לינארי"
+    "plainMeaning": "not following a straight line or a simple order",
+    "everyday": "not in a straight line",
+    "everydays": [
+      "curved",
+      "jumbled",
+      "curved"
+    ],
+    "trueMeaningPair": {
+      "correct": "The graph shows curved growth.",
+      "flippedLogic": "The graph shows straight growth."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The graph shows curved growth.",
+        "flippedLogic": "The graph shows straight growth."
+      },
+      {
+        "correct": "The story has a jumbled plot.",
+        "flippedLogic": "The story has a simple plot."
+      },
+      {
+        "correct": "They solved the curved equation.",
+        "flippedLogic": "They solved the simple equation."
+      }
+    ],
+    "decoys": [
+      "straight",
+      "simple"
+    ],
+    "hebrew": "לא ליניארי"
   },
   {
     "word": "norm",

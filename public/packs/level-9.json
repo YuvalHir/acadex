@@ -1,15 +1,42 @@
 [
   {
-    "lemma": "phenomenal",
-    "level": 9,
-    "chillSentence": "She showed phenomenal talent during the final piano performance tonight.",
-    "sharpSentence": "The researchers observed phenomenal growth rates in the modified bacterial culture.",
-    "l2Rephrase": "Extremely impressive or remarkably exceptional.",
-    "synonymDistractors": [
-      "Average quality",
-      "Barely noticeable"
+    "word": "phenomenal",
+    "difficulty": 9,
+    "sentences": [
+      "She gave one phenomenal performance.",
+      "The team had phenomenal success.",
+      "He has phenomenal talent."
     ],
-    "l1Hebrew": "פנומנלי"
+    "plainMeaning": "so good or large that it is hard to believe",
+    "everyday": "amazing",
+    "everydays": [
+      "amazing",
+      "amazing",
+      "great"
+    ],
+    "trueMeaningPair": {
+      "correct": "She gave one amazing performance.",
+      "flippedLogic": "She gave one weak performance."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She gave one amazing performance.",
+        "flippedLogic": "She gave one weak performance."
+      },
+      {
+        "correct": "The team had amazing success.",
+        "flippedLogic": "The team had average success."
+      },
+      {
+        "correct": "He has great talent.",
+        "flippedLogic": "He has average talent."
+      }
+    ],
+    "decoys": [
+      "weak",
+      "average"
+    ],
+    "hebrew": "יוצא דופן"
   },
   {
     "word": "philosopher",
@@ -90,16 +117,43 @@
     "hebrew": "פילוסופי"
   },
   {
-    "lemma": "phonological",
-    "level": 9,
-    "chillSentence": "Children develop phonological awareness before they learn to read fluently.",
-    "sharpSentence": "The linguistic study analyzed phonological variations across different regional dialects.",
-    "l2Rephrase": "Relating to speech sound patterns.",
-    "synonymDistractors": [
-      "Grammatical structure",
-      "Visual spelling"
+    "word": "phonological",
+    "difficulty": 9,
+    "sentences": [
+      "She studies phonological rules.",
+      "The child has one phonological problem.",
+      "We took a phonological test."
     ],
-    "l1Hebrew": "פונולוגי"
+    "plainMeaning": "related to the system of sounds in a language",
+    "everyday": "of speech sounds",
+    "everydays": [
+      "sound",
+      "speech-sound",
+      "sound"
+    ],
+    "trueMeaningPair": {
+      "correct": "She studies sound rules.",
+      "flippedLogic": "She studies written rules."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She studies sound rules.",
+        "flippedLogic": "She studies written rules."
+      },
+      {
+        "correct": "The child has one speech-sound problem.",
+        "flippedLogic": "The child has one visual problem."
+      },
+      {
+        "correct": "We took a sound test.",
+        "flippedLogic": "We took a visual test."
+      }
+    ],
+    "decoys": [
+      "written",
+      "visual"
+    ],
+    "hebrew": "פונולוגי"
   },
   {
     "word": "phosphate",

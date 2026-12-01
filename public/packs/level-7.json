@@ -3577,17 +3577,43 @@
     "hebrew": "משתמע"
   },
   {
-    "lemma": "importantly",
-    "level": 7,
-    "span": "importantly",
-    "chillSentence": "We need food, water, and, most importantly, a safe shelter.",
-    "sharpSentence": "More importantly, the experimental controls ruled out potential confounding variables.",
-    "l2Rephrase": "in a significant manner",
-    "synonymDistractors": [
-      "randomly",
-      "briefly"
+    "word": "importantly",
+    "difficulty": 7,
+    "sentences": [
+      "He spoke importantly about the plan.",
+      "She spoke importantly about the test.",
+      "Wear a hat and, importantly, drink water."
     ],
-    "l1Hebrew": "באופן חשוב"
+    "plainMeaning": "in a way that shows what matters most",
+    "everyday": "what matters most",
+    "everydays": [
+      "seriously",
+      "seriously",
+      "most of all"
+    ],
+    "trueMeaningPair": {
+      "correct": "He spoke seriously about the plan.",
+      "flippedLogic": "He spoke slowly about the plan."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He spoke seriously about the plan.",
+        "flippedLogic": "He spoke slowly about the plan."
+      },
+      {
+        "correct": "She spoke seriously about the test.",
+        "flippedLogic": "She spoke slowly about the test."
+      },
+      {
+        "correct": "Wear a hat and, most of all, drink water.",
+        "flippedLogic": "Wear a hat and, rarely, drink water."
+      }
+    ],
+    "decoys": [
+      "rarely",
+      "slowly"
+    ],
+    "hebrew": "חשוב מכך"
   },
   {
     "word": "impulse",
@@ -4173,16 +4199,43 @@
     "hebrew": "תיעוש"
   },
   {
-    "lemma": "industrialize",
-    "level": 7,
-    "chillSentence": "The small nation plans to industrialize its farming sector soon.",
-    "sharpSentence": "Developing nations often struggle to industrialize without damaging local ecosystems.",
-    "l2Rephrase": "to develop large-scale manufacturing",
-    "synonymDistractors": [
-      "return to farming",
-      "close all factories"
+    "word": "industrialize",
+    "difficulty": 7,
+    "sentences": [
+      "The country wants to industrialize fast.",
+      "Towns began to industrialize in 1800.",
+      "Poor lands can industrialize with help."
     ],
-    "l1Hebrew": "לתעש"
+    "plainMeaning": "to build many factories and make a country more developed",
+    "everyday": "build factories",
+    "everydays": [
+      "build factories",
+      "build factories",
+      "build factories"
+    ],
+    "trueMeaningPair": {
+      "correct": "The country wants to build factories fast.",
+      "flippedLogic": "The country wants to shrink fast."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The country wants to build factories fast.",
+        "flippedLogic": "The country wants to shrink fast."
+      },
+      {
+        "correct": "Towns began to build factories in 1800.",
+        "flippedLogic": "Towns began to farm in 1800."
+      },
+      {
+        "correct": "Poor lands can build factories with help.",
+        "flippedLogic": "Poor lands can farm with help."
+      }
+    ],
+    "decoys": [
+      "farm",
+      "shrink"
+    ],
+    "hebrew": "להתיעש"
   },
   {
     "word": "inequality",

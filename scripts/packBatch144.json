@@ -1,0 +1,274 @@
+[
+ {
+  "word": "molecular",
+  "sentences": [
+   "She works in molecular biology.",
+   "The test shows the molecular structure.",
+   "He studies molecular change in water."
+  ],
+  "plainMeaning": "related to molecules, the very small groups of atoms that make up matter",
+  "everyday": "of tiny particles",
+  "everydays": [
+   "particle-level",
+   "particle",
+   "particle-level"
+  ],
+  "hebrew": "מולקולרי",
+  "decoys": [
+   "global",
+   "visible"
+  ],
+  "pairs": [
+   [
+    "She works in particle-level biology.",
+    "She works in global biology."
+   ],
+   [
+    "The test shows the particle structure.",
+    "The test shows the visible structure."
+   ],
+   [
+    "He studies particle-level change in water.",
+    "He studies visible change in water."
+   ]
+  ]
+ },
+ {
+  "word": "morphological",
+  "sentences": [
+   "The class covers morphological rules.",
+   "There is one morphological difference between the species.",
+   "Her paper is on morphological change."
+  ],
+  "plainMeaning": "related to the form or structure of words or living things",
+  "everyday": "of word or body shape",
+  "everydays": [
+   "word-form",
+   "body-shape",
+   "form"
+  ],
+  "hebrew": "מורפולוגי",
+  "decoys": [
+   "sound",
+   "color"
+  ],
+  "pairs": [
+   [
+    "The class covers word-form rules.",
+    "The class covers sound rules."
+   ],
+   [
+    "There is one body-shape difference between the species.",
+    "There is one color difference between the species."
+   ],
+   [
+    "Her paper is on form change.",
+    "Her paper is on color change."
+   ]
+  ]
+ },
+ {
+  "word": "multinational",
+  "sentences": [
+   "She works for one multinational company.",
+   "The multinational team spoke five languages.",
+   "A multinational force kept the peace."
+  ],
+  "plainMeaning": "working or involving people in many countries",
+  "everyday": "in many countries",
+  "everydays": [
+   "worldwide",
+   "worldwide",
+   "worldwide"
+  ],
+  "hebrew": "רב לאומי",
+  "decoys": [
+   "local",
+   "family"
+  ],
+  "pairs": [
+   [
+    "She works for one worldwide company.",
+    "She works for one local company."
+   ],
+   [
+    "The worldwide team spoke five languages.",
+    "The family team spoke five languages."
+   ],
+   [
+    "A worldwide force kept the peace.",
+    "A local force kept the peace."
+   ]
+  ]
+ },
+ {
+  "word": "nonlinear",
+  "sentences": [
+   "The graph shows nonlinear growth.",
+   "The story has a nonlinear plot.",
+   "They solved the nonlinear equation."
+  ],
+  "plainMeaning": "not following a straight line or a simple order",
+  "everyday": "not in a straight line",
+  "everydays": [
+   "curved",
+   "jumbled",
+   "curved"
+  ],
+  "hebrew": "לא ליניארי",
+  "decoys": [
+   "straight",
+   "simple"
+  ],
+  "pairs": [
+   [
+    "The graph shows curved growth.",
+    "The graph shows straight growth."
+   ],
+   [
+    "The story has a jumbled plot.",
+    "The story has a simple plot."
+   ],
+   [
+    "They solved the curved equation.",
+    "They solved the simple equation."
+   ]
+  ]
+ },
+ {
+  "word": "phenomenal",
+  "sentences": [
+   "She gave one phenomenal performance.",
+   "The team had phenomenal success.",
+   "He has phenomenal talent."
+  ],
+  "plainMeaning": "so good or large that it is hard to believe",
+  "everyday": "amazing",
+  "everydays": [
+   "amazing",
+   "amazing",
+   "great"
+  ],
+  "hebrew": "יוצא דופן",
+  "decoys": [
+   "weak",
+   "average"
+  ],
+  "pairs": [
+   [
+    "She gave one amazing performance.",
+    "She gave one weak performance."
+   ],
+   [
+    "The team had amazing success.",
+    "The team had average success."
+   ],
+   [
+    "He has great talent.",
+    "He has average talent."
+   ]
+  ]
+ },
+ {
+  "word": "phonological",
+  "sentences": [
+   "She studies phonological rules.",
+   "The child has one phonological problem.",
+   "We took a phonological test."
+  ],
+  "plainMeaning": "related to the system of sounds in a language",
+  "everyday": "of speech sounds",
+  "everydays": [
+   "sound",
+   "speech-sound",
+   "sound"
+  ],
+  "hebrew": "פונולוגי",
+  "decoys": [
+   "written",
+   "visual"
+  ],
+  "pairs": [
+   [
+    "She studies sound rules.",
+    "She studies written rules."
+   ],
+   [
+    "The child has one speech-sound problem.",
+    "The child has one visual problem."
+   ],
+   [
+    "We took a sound test.",
+    "We took a visual test."
+   ]
+  ]
+ },
+ {
+  "word": "importantly",
+  "sentences": [
+   "He spoke importantly about the plan.",
+   "She spoke importantly about the test.",
+   "Wear a hat and, importantly, drink water."
+  ],
+  "plainMeaning": "in a way that shows what matters most",
+  "everyday": "what matters most",
+  "everydays": [
+   "seriously",
+   "seriously",
+   "most of all"
+  ],
+  "hebrew": "חשוב מכך",
+  "decoys": [
+   "rarely",
+   "slowly"
+  ],
+  "pairs": [
+   [
+    "He spoke seriously about the plan.",
+    "He spoke slowly about the plan."
+   ],
+   [
+    "She spoke seriously about the test.",
+    "She spoke slowly about the test."
+   ],
+   [
+    "Wear a hat and, most of all, drink water.",
+    "Wear a hat and, rarely, drink water."
+   ]
+  ]
+ },
+ {
+  "word": "industrialize",
+  "sentences": [
+   "The country wants to industrialize fast.",
+   "Towns began to industrialize in 1800.",
+   "Poor lands can industrialize with help."
+  ],
+  "plainMeaning": "to build many factories and make a country more developed",
+  "everyday": "build factories",
+  "everydays": [
+   "build factories",
+   "build factories",
+   "build factories"
+  ],
+  "hebrew": "להתיעש",
+  "decoys": [
+   "farm",
+   "shrink"
+  ],
+  "pairs": [
+   [
+    "The country wants to build factories fast.",
+    "The country wants to shrink fast."
+   ],
+   [
+    "Towns began to build factories in 1800.",
+    "Towns began to farm in 1800."
+   ],
+   [
+    "Poor lands can build factories with help.",
+    "Poor lands can farm with help."
+   ]
+  ]
+ }
+]
