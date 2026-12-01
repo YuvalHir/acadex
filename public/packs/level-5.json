@@ -1632,16 +1632,43 @@
     "hebrew": "אלומיניום"
   },
   {
-    "lemma": "amino",
-    "level": 5,
-    "chillSentence": "Athletes often take amino supplements after working out hard.",
-    "sharpSentence": "Every single protein molecule consists of long chains of bonded amino acids.",
-    "l2Rephrase": "Relating to organic building blocks of proteins",
-    "synonymDistractors": [
-      "simple sugar types",
-      "complex fat cells"
+    "word": "amino",
+    "difficulty": 5,
+    "sentences": [
+      "Proteins are made of amino acids.",
+      "The label lists nine amino acids.",
+      "Your body needs amino acids to build muscle."
     ],
-    "l1Hebrew": "אמינו"
+    "plainMeaning": "used for a group of acids that join to make proteins",
+    "everyday": "protein-building",
+    "everydays": [
+      "protein-building",
+      "protein-building",
+      "protein-building"
+    ],
+    "trueMeaningPair": {
+      "correct": "Proteins are made of protein-building acids.",
+      "flippedLogic": "Proteins are made of fatty acids."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Proteins are made of protein-building acids.",
+        "flippedLogic": "Proteins are made of fatty acids."
+      },
+      {
+        "correct": "The label lists nine protein-building acids.",
+        "flippedLogic": "The label lists nine sugar acids."
+      },
+      {
+        "correct": "Your body needs protein-building acids to build muscle.",
+        "flippedLogic": "Your body needs fatty acids to build muscle."
+      }
+    ],
+    "decoys": [
+      "fatty",
+      "sugar"
+    ],
+    "hebrew": "חומצת אמינו"
   },
   {
     "word": "amongst",
@@ -1800,16 +1827,43 @@
     "hebrew": "אנתרופולוגיה"
   },
   {
-    "lemma": "anti",
-    "level": 5,
-    "chillSentence": "Most of the neighbors were strongly anti the new road.",
-    "sharpSentence": "The research team developed an anti-inflammatory compound to treat chronic joint pain.",
-    "l2Rephrase": "opposed to or against something",
-    "synonymDistractors": [
-      "in favor of",
-      "neutral toward"
+    "word": "anti",
+    "difficulty": 5,
+    "sentences": [
+      "He is anti war.",
+      "She is anti smoking.",
+      "Many people are anti the new plan."
     ],
-    "l1Hebrew": "נגד"
+    "plainMeaning": "against something",
+    "everyday": "against",
+    "everydays": [
+      "against",
+      "against",
+      "against"
+    ],
+    "trueMeaningPair": {
+      "correct": "He is against war.",
+      "flippedLogic": "He is for war."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He is against war.",
+        "flippedLogic": "He is for war."
+      },
+      {
+        "correct": "She is against smoking.",
+        "flippedLogic": "She is with smoking."
+      },
+      {
+        "correct": "Many people are against the new plan.",
+        "flippedLogic": "Many people are for the new plan."
+      }
+    ],
+    "decoys": [
+      "for",
+      "with"
+    ],
+    "hebrew": "נגד"
   },
   {
     "word": "antibiotic",
@@ -3830,16 +3884,43 @@
     "hebrew": "בונוס"
   },
   {
-    "lemma": "bound",
-    "level": 5,
-    "chillSentence": "The happy dog was finally bound for home.",
-    "sharpSentence": "Gravitational forces keep the planets bound to our solar system's star.",
-    "l2Rephrase": "headed somewhere or tied together",
-    "synonymDistractors": [
-      "totally free",
-      "moving backward"
+    "word": "bound",
+    "difficulty": 5,
+    "sentences": [
+      "The train is bound for Rome.",
+      "The ship was bound for Haifa.",
+      "A flight bound for Paris was late."
     ],
-    "l1Hebrew": "קשור / בדרך ל"
+    "plainMeaning": "traveling toward a place",
+    "everyday": "headed",
+    "everydays": [
+      "headed",
+      "headed",
+      "headed"
+    ],
+    "trueMeaningPair": {
+      "correct": "The train is headed for Rome.",
+      "flippedLogic": "The train is coming for Rome."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The train is headed for Rome.",
+        "flippedLogic": "The train is coming for Rome."
+      },
+      {
+        "correct": "The ship was headed for Haifa.",
+        "flippedLogic": "The ship was known for Haifa."
+      },
+      {
+        "correct": "A flight headed for Paris was late.",
+        "flippedLogic": "A flight coming for Paris was late."
+      }
+    ],
+    "decoys": [
+      "coming",
+      "known"
+    ],
+    "hebrew": "בדרך ל"
   },
   {
     "word": "bracket",

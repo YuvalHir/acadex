@@ -1623,16 +1623,43 @@
     "hebrew": "התכנסות"
   },
   {
-    "lemma": "coordinate",
-    "level": 6,
-    "chillSentence": "Please coordinate your schedule with the rest of the team.",
-    "sharpSentence": "Researchers must coordinate data collection across multiple international laboratories to ensure statistical validity.",
-    "l2Rephrase": "Organize work or actions together efficiently.",
-    "synonymDistractors": [
-      "Isolate",
-      "Ignore"
+    "word": "coordinate",
+    "difficulty": 6,
+    "sentences": [
+      "We must coordinate our plans.",
+      "She will coordinate the trip.",
+      "Teachers coordinate the lessons."
     ],
-    "l1Hebrew": "תאם"
+    "plainMeaning": "to make different people or parts work well together",
+    "everyday": "organize together",
+    "everydays": [
+      "organize",
+      "organize",
+      "organize"
+    ],
+    "trueMeaningPair": {
+      "correct": "We must organize our plans.",
+      "flippedLogic": "We must cancel our plans."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We must organize our plans.",
+        "flippedLogic": "We must cancel our plans."
+      },
+      {
+        "correct": "She will organize the trip.",
+        "flippedLogic": "She will forget the trip."
+      },
+      {
+        "correct": "Teachers organize the lessons.",
+        "flippedLogic": "Teachers cancel the lessons."
+      }
+    ],
+    "decoys": [
+      "cancel",
+      "forget"
+    ],
+    "hebrew": "לתאם"
   },
   {
     "word": "coordination",
@@ -3730,16 +3757,43 @@
     "hebrew": "מילון"
   },
   {
-    "lemma": "differential",
-    "level": 6,
-    "chillSentence": "There is a clear price differential between the two stores.",
-    "sharpSentence": "Calculus focuses heavily on the study of differential equations and rates of change.",
-    "l2Rephrase": "a difference between things",
-    "synonymDistractors": [
-      "an exact similarity",
-      "a fixed total"
+    "word": "differential",
+    "difficulty": 6,
+    "sentences": [
+      "There is a large pay differential between them.",
+      "The price differential is small.",
+      "A wage differential remains."
     ],
-    "l1Hebrew": "הפרשי"
+    "plainMeaning": "a difference between two amounts or rates",
+    "everyday": "difference",
+    "everydays": [
+      "gap",
+      "gap",
+      "gap"
+    ],
+    "trueMeaningPair": {
+      "correct": "There is a large pay gap between them.",
+      "flippedLogic": "There is a large pay bonus between them."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There is a large pay gap between them.",
+        "flippedLogic": "There is a large pay bonus between them."
+      },
+      {
+        "correct": "The price gap is small.",
+        "flippedLogic": "The price rule is small."
+      },
+      {
+        "correct": "A wage gap remains.",
+        "flippedLogic": "A wage rule remains."
+      }
+    ],
+    "decoys": [
+      "rule",
+      "bonus"
+    ],
+    "hebrew": "פער"
   },
   {
     "word": "differentiate",

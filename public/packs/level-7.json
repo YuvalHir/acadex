@@ -458,16 +458,43 @@
     "hebrew": "אבולוציוני"
   },
   {
-    "lemma": "ex",
-    "level": 7,
-    "chillSentence": "My ex still comes over to help feed the cat.",
-    "sharpSentence": "During the panel discussion, the ex director shared insights regarding institutional restructuring and governance.",
-    "l2Rephrase": "A former romantic partner or past title",
-    "synonymDistractors": [
-      "a current spouse",
-      "an unknown stranger"
+    "word": "ex",
+    "difficulty": 7,
+    "sentences": [
+      "She met her ex at the cafe.",
+      "He still talks to his ex.",
+      "My ex called me last night."
     ],
-    "l1Hebrew": "אקס (בן/בת זוג לשעבר)"
+    "plainMeaning": "a person you used to be in a relationship with",
+    "everyday": "former partner",
+    "everydays": [
+      "old partner",
+      "old partner",
+      "old partner"
+    ],
+    "trueMeaningPair": {
+      "correct": "She met her old partner at the cafe.",
+      "flippedLogic": "She met her boss at the cafe."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She met her old partner at the cafe.",
+        "flippedLogic": "She met her boss at the cafe."
+      },
+      {
+        "correct": "He still talks to his old partner.",
+        "flippedLogic": "He still talks to his boss."
+      },
+      {
+        "correct": "My old partner called me last night.",
+        "flippedLogic": "My friend called me last night."
+      }
+    ],
+    "decoys": [
+      "boss",
+      "friend"
+    ],
+    "hebrew": "לשעבר"
   },
   {
     "word": "execute",
@@ -1664,16 +1691,43 @@
     "hebrew": "מאובן"
   },
   {
-    "lemma": "founds",
-    "level": 7,
-    "chillSentence": "She builds and founds successful startups every few years.",
-    "sharpSentence": "The wealthy philanthropist securely founds a new research center for renewable energy.",
-    "l2Rephrase": "Establishes or starts an organization.",
-    "synonymDistractors": [
-      "Loses money",
-      "Destroys cities"
+    "word": "founds",
+    "difficulty": 7,
+    "sentences": [
+      "She founds a new company every year.",
+      "He founds schools in poor towns.",
+      "The group founds a village each spring."
     ],
-    "l1Hebrew": "מקים / מייסד"
+    "plainMeaning": "starts an organization or a town",
+    "everyday": "sets up",
+    "everydays": [
+      "sets up",
+      "sets up",
+      "sets up"
+    ],
+    "trueMeaningPair": {
+      "correct": "She sets up a new company every year.",
+      "flippedLogic": "She closes a new company every year."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She sets up a new company every year.",
+        "flippedLogic": "She closes a new company every year."
+      },
+      {
+        "correct": "He sets up schools in poor towns.",
+        "flippedLogic": "He sells schools in poor towns."
+      },
+      {
+        "correct": "The group sets up a village each spring.",
+        "flippedLogic": "The group closes a village each spring."
+      }
+    ],
+    "decoys": [
+      "closes",
+      "sells"
+    ],
+    "hebrew": "מקים"
   },
   {
     "word": "fraction",

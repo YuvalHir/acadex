@@ -1,0 +1,274 @@
+[
+ {
+  "word": "amino",
+  "sentences": [
+   "Proteins are made of amino acids.",
+   "The label lists nine amino acids.",
+   "Your body needs amino acids to build muscle."
+  ],
+  "plainMeaning": "used for a group of acids that join to make proteins",
+  "everyday": "protein-building",
+  "everydays": [
+   "protein-building",
+   "protein-building",
+   "protein-building"
+  ],
+  "hebrew": "חומצת אמינו",
+  "decoys": [
+   "fatty",
+   "sugar"
+  ],
+  "pairs": [
+   [
+    "Proteins are made of protein-building acids.",
+    "Proteins are made of fatty acids."
+   ],
+   [
+    "The label lists nine protein-building acids.",
+    "The label lists nine sugar acids."
+   ],
+   [
+    "Your body needs protein-building acids to build muscle.",
+    "Your body needs fatty acids to build muscle."
+   ]
+  ]
+ },
+ {
+  "word": "anti",
+  "sentences": [
+   "He is anti war.",
+   "She is anti smoking.",
+   "Many people are anti the new plan."
+  ],
+  "plainMeaning": "against something",
+  "everyday": "against",
+  "everydays": [
+   "against",
+   "against",
+   "against"
+  ],
+  "hebrew": "נגד",
+  "decoys": [
+   "for",
+   "with"
+  ],
+  "pairs": [
+   [
+    "He is against war.",
+    "He is for war."
+   ],
+   [
+    "She is against smoking.",
+    "She is with smoking."
+   ],
+   [
+    "Many people are against the new plan.",
+    "Many people are for the new plan."
+   ]
+  ]
+ },
+ {
+  "word": "bound",
+  "sentences": [
+   "The train is bound for Rome.",
+   "The ship was bound for Haifa.",
+   "A flight bound for Paris was late."
+  ],
+  "plainMeaning": "traveling toward a place",
+  "everyday": "headed",
+  "everydays": [
+   "headed",
+   "headed",
+   "headed"
+  ],
+  "hebrew": "בדרך ל",
+  "decoys": [
+   "coming",
+   "known"
+  ],
+  "pairs": [
+   [
+    "The train is headed for Rome.",
+    "The train is coming for Rome."
+   ],
+   [
+    "The ship was headed for Haifa.",
+    "The ship was known for Haifa."
+   ],
+   [
+    "A flight headed for Paris was late.",
+    "A flight coming for Paris was late."
+   ]
+  ]
+ },
+ {
+  "word": "coordinate",
+  "sentences": [
+   "We must coordinate our plans.",
+   "She will coordinate the trip.",
+   "Teachers coordinate the lessons."
+  ],
+  "plainMeaning": "to make different people or parts work well together",
+  "everyday": "organize together",
+  "everydays": [
+   "organize",
+   "organize",
+   "organize"
+  ],
+  "hebrew": "לתאם",
+  "decoys": [
+   "cancel",
+   "forget"
+  ],
+  "pairs": [
+   [
+    "We must organize our plans.",
+    "We must cancel our plans."
+   ],
+   [
+    "She will organize the trip.",
+    "She will forget the trip."
+   ],
+   [
+    "Teachers organize the lessons.",
+    "Teachers cancel the lessons."
+   ]
+  ]
+ },
+ {
+  "word": "differential",
+  "sentences": [
+   "There is a large pay differential between them.",
+   "The price differential is small.",
+   "A wage differential remains."
+  ],
+  "plainMeaning": "a difference between two amounts or rates",
+  "everyday": "difference",
+  "everydays": [
+   "gap",
+   "gap",
+   "gap"
+  ],
+  "hebrew": "פער",
+  "decoys": [
+   "rule",
+   "bonus"
+  ],
+  "pairs": [
+   [
+    "There is a large pay gap between them.",
+    "There is a large pay bonus between them."
+   ],
+   [
+    "The price gap is small.",
+    "The price rule is small."
+   ],
+   [
+    "A wage gap remains.",
+    "A wage rule remains."
+   ]
+  ]
+ },
+ {
+  "word": "ex",
+  "sentences": [
+   "She met her ex at the cafe.",
+   "He still talks to his ex.",
+   "My ex called me last night."
+  ],
+  "plainMeaning": "a person you used to be in a relationship with",
+  "everyday": "former partner",
+  "everydays": [
+   "old partner",
+   "old partner",
+   "old partner"
+  ],
+  "hebrew": "לשעבר",
+  "decoys": [
+   "boss",
+   "friend"
+  ],
+  "pairs": [
+   [
+    "She met her old partner at the cafe.",
+    "She met her boss at the cafe."
+   ],
+   [
+    "He still talks to his old partner.",
+    "He still talks to his boss."
+   ],
+   [
+    "My old partner called me last night.",
+    "My friend called me last night."
+   ]
+  ]
+ },
+ {
+  "word": "founds",
+  "sentences": [
+   "She founds a new company every year.",
+   "He founds schools in poor towns.",
+   "The group founds a village each spring."
+  ],
+  "plainMeaning": "starts an organization or a town",
+  "everyday": "sets up",
+  "everydays": [
+   "sets up",
+   "sets up",
+   "sets up"
+  ],
+  "hebrew": "מקים",
+  "decoys": [
+   "closes",
+   "sells"
+  ],
+  "pairs": [
+   [
+    "She sets up a new company every year.",
+    "She closes a new company every year."
+   ],
+   [
+    "He sets up schools in poor towns.",
+    "He sells schools in poor towns."
+   ],
+   [
+    "The group sets up a village each spring.",
+    "The group closes a village each spring."
+   ]
+  ]
+ },
+ {
+  "word": "locus",
+  "sentences": [
+   "The locus of the problem is the kitchen.",
+   "The town is the locus of trade.",
+   "The locus of the fire was the roof."
+  ],
+  "plainMeaning": "the exact place or point where something is centered",
+  "everyday": "center point",
+  "everydays": [
+   "center",
+   "center",
+   "center"
+  ],
+  "hebrew": "מוקד",
+  "decoys": [
+   "edge",
+   "end"
+  ],
+  "pairs": [
+   [
+    "The center of the problem is the kitchen.",
+    "The edge of the problem is the kitchen."
+   ],
+   [
+    "The town is the center of trade.",
+    "The town is the end of trade."
+   ],
+   [
+    "The center of the fire was the roof.",
+    "The edge of the fire was the roof."
+   ]
+  ]
+ }
+]

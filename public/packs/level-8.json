@@ -843,16 +843,43 @@
     "hebrew": "מקומית"
   },
   {
-    "lemma": "locus",
-    "level": 8,
-    "chillSentence": "This old theater became the locus of community protests last night.",
-    "sharpSentence": "Researchers identified the specific chromosomal locus associated with the genetic mutation.",
-    "l2Rephrase": "A particular place or central point",
-    "synonymDistractors": [
-      "Temporary boundary",
-      "Random scatter point"
+    "word": "locus",
+    "difficulty": 8,
+    "sentences": [
+      "The locus of the problem is the kitchen.",
+      "The town is the locus of trade.",
+      "The locus of the fire was the roof."
     ],
-    "l1Hebrew": "מוקד"
+    "plainMeaning": "the exact place or point where something is centered",
+    "everyday": "center point",
+    "everydays": [
+      "center",
+      "center",
+      "center"
+    ],
+    "trueMeaningPair": {
+      "correct": "The center of the problem is the kitchen.",
+      "flippedLogic": "The edge of the problem is the kitchen."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The center of the problem is the kitchen.",
+        "flippedLogic": "The edge of the problem is the kitchen."
+      },
+      {
+        "correct": "The town is the center of trade.",
+        "flippedLogic": "The town is the end of trade."
+      },
+      {
+        "correct": "The center of the fire was the roof.",
+        "flippedLogic": "The edge of the fire was the roof."
+      }
+    ],
+    "decoys": [
+      "edge",
+      "end"
+    ],
+    "hebrew": "מוקד"
   },
   {
     "word": "logical",
