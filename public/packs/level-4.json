@@ -68,16 +68,43 @@
     "hebrew": "לתמוך ב"
   },
   {
-    "lemma": "agile",
-    "level": 4,
-    "chillSentence": "Small startup teams stay agile by shipping weekly improvements.",
-    "sharpSentence": "An agile control algorithm adapts rapidly when payload mass shifts.",
-    "l2Rephrase": "able to move or adapt quickly",
-    "synonymDistractors": [
-      "heavy and rigid",
-      "slow to respond"
+    "word": "agile",
+    "difficulty": 4,
+    "sentences": [
+      "The cat is very agile.",
+      "The agile dancer jumped across the stage.",
+      "Young goats are agile climbers."
     ],
-    "l1Hebrew": "זריז / גמיש"
+    "plainMeaning": "able to move quickly and easily",
+    "everyday": "quick and light",
+    "everydays": [
+      "nimble",
+      "nimble",
+      "nimble"
+    ],
+    "trueMeaningPair": {
+      "correct": "The cat is very nimble.",
+      "flippedLogic": "The cat is very clumsy."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The cat is very nimble.",
+        "flippedLogic": "The cat is very clumsy."
+      },
+      {
+        "correct": "The nimble dancer jumped across the stage.",
+        "flippedLogic": "The clumsy dancer jumped across the stage."
+      },
+      {
+        "correct": "Young goats are nimble climbers.",
+        "flippedLogic": "Young goats are clumsy climbers."
+      }
+    ],
+    "decoys": [
+      "clumsy",
+      "slow"
+    ],
+    "hebrew": "זריז"
   },
   {
     "word": "assert",
@@ -1100,16 +1127,43 @@
     "hebrew": "אדמה"
   },
   {
-    "lemma": "smart",
-    "level": 4,
-    "chillSentence": "Wearing a jacket on this chilly morning was a smart choice.",
-    "sharpSentence": "Smart thermostats optimize home energy consumption through automated machine learning algorithms.",
-    "l2Rephrase": "showing quick intelligence or cleverness",
-    "synonymDistractors": [
-      "heavy weight",
-      "slow motion"
+    "word": "smart",
+    "difficulty": 4,
+    "sentences": [
+      "She is a smart student.",
+      "That was a smart idea.",
+      "He made a smart choice."
     ],
-    "l1Hebrew": "חכם"
+    "plainMeaning": "having a quick and good mind",
+    "everyday": "clever",
+    "everydays": [
+      "clever",
+      "clever",
+      "wise"
+    ],
+    "trueMeaningPair": {
+      "correct": "She is a clever student.",
+      "flippedLogic": "She is a foolish student."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is a clever student.",
+        "flippedLogic": "She is a foolish student."
+      },
+      {
+        "correct": "That was a clever idea.",
+        "flippedLogic": "That was a foolish idea."
+      },
+      {
+        "correct": "He made a wise choice.",
+        "flippedLogic": "He made a lazy choice."
+      }
+    ],
+    "decoys": [
+      "foolish",
+      "lazy"
+    ],
+    "hebrew": "חכם"
   },
   {
     "word": "layer",
@@ -1151,17 +1205,43 @@
     "hebrew": "שכבה"
   },
   {
-    "lemma": "upset",
-    "level": 4,
-    "chillSentence": "The sudden cancellation of our trip made everyone quite upset.",
-    "sharpSentence": "Unexpected environmental changes can deeply upset the delicate balance of the ecosystem.",
-    "l2Refrease": null,
-    "l2Rephrase": "unhappy, worried, or disturbed",
-    "synonymDistractors": [
-      "physically strong",
-      "completely finished"
+    "word": "upset",
+    "difficulty": 4,
+    "sentences": [
+      "He was upset about the news.",
+      "She looked very upset after the test.",
+      "The upset child cried loudly."
     ],
-    "l1Hebrew": "מְעֻצְבָּן"
+    "plainMeaning": "unhappy or worried because something bad happened",
+    "everyday": "sad and unhappy",
+    "everydays": [
+      "sad",
+      "sad",
+      "sad"
+    ],
+    "trueMeaningPair": {
+      "correct": "He was sad about the news.",
+      "flippedLogic": "He was happy about the news."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He was sad about the news.",
+        "flippedLogic": "He was happy about the news."
+      },
+      {
+        "correct": "She looked very sad after the test.",
+        "flippedLogic": "She looked very happy after the test."
+      },
+      {
+        "correct": "The sad child cried loudly.",
+        "flippedLogic": "The calm child cried loudly."
+      }
+    ],
+    "decoys": [
+      "happy",
+      "calm"
+    ],
+    "hebrew": "נסער"
   },
   {
     "word": "tooth",
@@ -16510,16 +16590,43 @@
     "hebrew": "מחוז"
   },
   {
-    "lemma": "march",
-    "level": 4,
-    "chillSentence": "The musicians will march down the main street during the festival.",
-    "sharpSentence": "Cell division and cellular migration march forward in a strictly regulated sequence.",
-    "l2Rephrase": "to walk in a steady rhythm",
-    "synonymDistractors": [
-      "to run quickly",
-      "to sit quietly"
+    "word": "march",
+    "difficulty": 4,
+    "sentences": [
+      "The soldiers march through the town.",
+      "Thousands will march to the capital.",
+      "Students march in the parade."
     ],
-    "l1Hebrew": "צעדה, לצעוד"
+    "plainMeaning": "to walk with regular steps, often in a group",
+    "everyday": "walk in step",
+    "everydays": [
+      "walk in step",
+      "walk",
+      "walk in step"
+    ],
+    "trueMeaningPair": {
+      "correct": "The soldiers walk in step through the town.",
+      "flippedLogic": "The soldiers float through the town."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The soldiers walk in step through the town.",
+        "flippedLogic": "The soldiers float through the town."
+      },
+      {
+        "correct": "Thousands will walk to the capital.",
+        "flippedLogic": "Thousands will float to the capital."
+      },
+      {
+        "correct": "Students walk in step in the parade.",
+        "flippedLogic": "Students sit in the parade."
+      }
+    ],
+    "decoys": [
+      "sit",
+      "float"
+    ],
+    "hebrew": "לצעוד"
   },
   {
     "word": "evaluation",
@@ -17488,16 +17595,43 @@
     "hebrew": "לשנות"
   },
   {
-    "lemma": "flash",
-    "level": 4,
-    "chillSentence": "I saw a bright flash of lightning in the sky.",
-    "sharpSentence": "Solid-state flash memory utilizes electronic charges to retain data without continuous power.",
-    "l2Rephrase": "sudden bright burst of light",
-    "synonymDistractors": [
-      "steady burning flame",
-      "dark shadow shape"
+    "word": "flash",
+    "difficulty": 4,
+    "sentences": [
+      "We saw a flash in the sky.",
+      "A bright flash came before the thunder.",
+      "The flash lit up the room."
     ],
-    "l1Hebrew": "הבחה"
+    "plainMeaning": "a sudden bright light that lasts a very short time",
+    "everyday": "quick light",
+    "everydays": [
+      "quick light",
+      "light",
+      "quick light"
+    ],
+    "trueMeaningPair": {
+      "correct": "We saw a quick light in the sky.",
+      "flippedLogic": "We saw a shadow in the sky."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We saw a quick light in the sky.",
+        "flippedLogic": "We saw a shadow in the sky."
+      },
+      {
+        "correct": "A bright light came before the thunder.",
+        "flippedLogic": "A bright shadow came before the thunder."
+      },
+      {
+        "correct": "The quick light lit up the room.",
+        "flippedLogic": "The shadow lit up the room."
+      }
+    ],
+    "decoys": [
+      "shadow",
+      "sound"
+    ],
+    "hebrew": "הבזק"
   },
   {
     "word": "friendship",
@@ -21187,16 +21321,43 @@
     "l1Hebrew": "בכל מקרה"
   },
   {
-    "lemma": "scan",
-    "level": 4,
-    "chillSentence": "Please scan this document and email it to my boss.",
-    "sharpSentence": "Medical professionals use advanced MRI machines to scan internal human brain tissues.",
-    "l2Rephrase": "Look over quickly or examine digitally.",
-    "synonymDistractors": [
-      "Slowly rewrite",
-      "Tear apart"
+    "word": "scan",
+    "difficulty": 4,
+    "sentences": [
+      "Please scan the list for your name.",
+      "He will scan the crowd for his friend.",
+      "She likes to scan headlines."
     ],
-    "l1Hebrew": "לסרוק"
+    "plainMeaning": "to look quickly over something to find what you need",
+    "everyday": "look over quickly",
+    "everydays": [
+      "skim",
+      "search",
+      "skim"
+    ],
+    "trueMeaningPair": {
+      "correct": "Please skim the list for your name.",
+      "flippedLogic": "Please ignore the list for your name."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Please skim the list for your name.",
+        "flippedLogic": "Please ignore the list for your name."
+      },
+      {
+        "correct": "He will search the crowd for his friend.",
+        "flippedLogic": "He will ignore the crowd for his friend."
+      },
+      {
+        "correct": "She likes to skim headlines.",
+        "flippedLogic": "She likes to ignore headlines."
+      }
+    ],
+    "decoys": [
+      "ignore",
+      "buy"
+    ],
+    "hebrew": "לסרוק"
   },
   {
     "lemma": "bunch",
@@ -22128,16 +22289,43 @@
     "hebrew": "באופן מפתיע"
   },
   {
-    "lemma": "extract",
-    "level": 4,
-    "chillSentence": "I need to extract the juice from these fresh oranges.",
-    "sharpSentence": "Researchers must carefully extract relevant data from the massive experimental archive.",
-    "l2Rephrase": "to remove or take out something",
-    "synonymDistractors": [
-      "to push inside",
-      "to ignore completely"
+    "word": "extract",
+    "difficulty": 4,
+    "sentences": [
+      "The dentist will extract the tooth.",
+      "Scientists extract oil from seeds.",
+      "We can extract juice from the fruit."
     ],
-    "l1Hebrew": "להפיק"
+    "plainMeaning": "to take something out of a place, often with effort",
+    "everyday": "pull out",
+    "everydays": [
+      "pull out",
+      "obtain",
+      "squeeze"
+    ],
+    "trueMeaningPair": {
+      "correct": "The dentist will pull out the tooth.",
+      "flippedLogic": "The dentist will insert the tooth."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The dentist will pull out the tooth.",
+        "flippedLogic": "The dentist will insert the tooth."
+      },
+      {
+        "correct": "Scientists obtain oil from seeds.",
+        "flippedLogic": "Scientists hide oil from seeds."
+      },
+      {
+        "correct": "We can squeeze juice from the fruit.",
+        "flippedLogic": "We can hide juice from the fruit."
+      }
+    ],
+    "decoys": [
+      "insert",
+      "hide"
+    ],
+    "hebrew": "לחלץ"
   },
   {
     "lemma": "implementation",

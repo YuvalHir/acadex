@@ -20,6 +20,7 @@ REWRITE={
 'cap':(29,'hat',['hat']*3),
 'sand':(29,'beach dust',['beach dust','dust','dust']),
 'tube':(29,'pipe',['pipe']*3),
+'admission':(88,'entry',['entry','entry','acceptance']),
 'profile':(79,'sketch',['sketch', 'sketch', 'sketch']),
 'coverage':(79,'reporting',['reporting', 'reporting', 'reporting']),
 'tension':(79,'unease',['unease', 'unease', 'unease']),

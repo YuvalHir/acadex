@@ -1,0 +1,240 @@
+[
+ {
+  "word": "agile",
+  "sentences": [
+   "The cat is very agile.",
+   "The agile dancer jumped across the stage.",
+   "Young goats are agile climbers."
+  ],
+  "plainMeaning": "able to move quickly and easily",
+  "everyday": "quick and light",
+  "everydays": [
+   "nimble",
+   "nimble",
+   "nimble"
+  ],
+  "hebrew": "זריז",
+  "decoys": [
+   "clumsy",
+   "slow"
+  ],
+  "pairs": [
+   [
+    "The cat is very nimble.",
+    "The cat is very clumsy."
+   ],
+   [
+    "The nimble dancer jumped across the stage.",
+    "The clumsy dancer jumped across the stage."
+   ],
+   [
+    "Young goats are nimble climbers.",
+    "Young goats are clumsy climbers."
+   ]
+  ]
+ },
+ {
+  "word": "smart",
+  "sentences": [
+   "She is a smart student.",
+   "That was a smart idea.",
+   "He made a smart choice."
+  ],
+  "plainMeaning": "having a quick and good mind",
+  "everyday": "clever",
+  "everydays": [
+   "clever",
+   "clever",
+   "wise"
+  ],
+  "hebrew": "חכם",
+  "decoys": [
+   "foolish",
+   "lazy"
+  ],
+  "pairs": [
+   [
+    "She is a clever student.",
+    "She is a foolish student."
+   ],
+   [
+    "That was a clever idea.",
+    "That was a foolish idea."
+   ],
+   [
+    "He made a wise choice.",
+    "He made a lazy choice."
+   ]
+  ]
+ },
+ {
+  "word": "upset",
+  "sentences": [
+   "He was upset about the news.",
+   "She looked very upset after the test.",
+   "The upset child cried loudly."
+  ],
+  "plainMeaning": "unhappy or worried because something bad happened",
+  "everyday": "sad and unhappy",
+  "everydays": [
+   "sad",
+   "sad",
+   "sad"
+  ],
+  "hebrew": "נסער",
+  "decoys": [
+   "happy",
+   "calm"
+  ],
+  "pairs": [
+   [
+    "He was sad about the news.",
+    "He was happy about the news."
+   ],
+   [
+    "She looked very sad after the test.",
+    "She looked very happy after the test."
+   ],
+   [
+    "The sad child cried loudly.",
+    "The calm child cried loudly."
+   ]
+  ]
+ },
+ {
+  "word": "march",
+  "sentences": [
+   "The soldiers march through the town.",
+   "Thousands will march to the capital.",
+   "Students march in the parade."
+  ],
+  "plainMeaning": "to walk with regular steps, often in a group",
+  "everyday": "walk in step",
+  "everydays": [
+   "walk in step",
+   "walk",
+   "walk in step"
+  ],
+  "hebrew": "לצעוד",
+  "decoys": [
+   "sit",
+   "float"
+  ],
+  "pairs": [
+   [
+    "The soldiers walk in step through the town.",
+    "The soldiers float through the town."
+   ],
+   [
+    "Thousands will walk to the capital.",
+    "Thousands will float to the capital."
+   ],
+   [
+    "Students walk in step in the parade.",
+    "Students sit in the parade."
+   ]
+  ]
+ },
+ {
+  "word": "flash",
+  "sentences": [
+   "We saw a flash in the sky.",
+   "A bright flash came before the thunder.",
+   "The flash lit up the room."
+  ],
+  "plainMeaning": "a sudden bright light that lasts a very short time",
+  "everyday": "quick light",
+  "everydays": [
+   "quick light",
+   "light",
+   "quick light"
+  ],
+  "hebrew": "הבזק",
+  "decoys": [
+   "shadow",
+   "sound"
+  ],
+  "pairs": [
+   [
+    "We saw a quick light in the sky.",
+    "We saw a shadow in the sky."
+   ],
+   [
+    "A bright light came before the thunder.",
+    "A bright shadow came before the thunder."
+   ],
+   [
+    "The quick light lit up the room.",
+    "The shadow lit up the room."
+   ]
+  ]
+ },
+ {
+  "word": "scan",
+  "sentences": [
+   "Please scan the list for your name.",
+   "He will scan the crowd for his friend.",
+   "She likes to scan headlines."
+  ],
+  "plainMeaning": "to look quickly over something to find what you need",
+  "everyday": "look over quickly",
+  "everydays": [
+   "skim",
+   "search",
+   "skim"
+  ],
+  "hebrew": "לסרוק",
+  "decoys": [
+   "ignore",
+   "buy"
+  ],
+  "pairs": [
+   [
+    "Please skim the list for your name.",
+    "Please ignore the list for your name."
+   ],
+   [
+    "He will search the crowd for his friend.",
+    "He will ignore the crowd for his friend."
+   ],
+   [
+    "She likes to skim headlines.",
+    "She likes to ignore headlines."
+   ]
+  ]
+ },
+ {
+  "word": "extract",
+  "sentences": [
+   "The dentist will extract the tooth.",
+   "Scientists extract oil from seeds.",
+   "We can extract juice from the fruit."
+  ],
+  "plainMeaning": "to take something out of a place, often with effort",
+  "everyday": "pull out",
+  "everydays": [
+   "pull out",
+   "obtain",
+   "squeeze"
+  ],
+  "hebrew": "לחלץ",
+  "decoys": [
+   "insert",
+   "hide"
+  ],
+  "pairs": [
+   [
+    "The dentist will pull out the tooth.",
+    "The dentist will insert the tooth."
+   ],
+   [
+    "Scientists obtain oil from seeds.",
+    "Scientists hide oil from seeds."
+   ],
+   [
+    "We can squeeze juice from the fruit.",
+    "We can hide juice from the fruit."
+   ]
+  ]
+ }
+]
