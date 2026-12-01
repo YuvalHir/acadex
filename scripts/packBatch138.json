@@ -1,0 +1,274 @@
+[
+ {
+  "word": "gram",
+  "sentences": [
+   "Add fifty gram of sugar.",
+   "The letter weighs ten gram.",
+   "Each coin is only one gram."
+  ],
+  "plainMeaning": "a small unit of weight, one thousandth of a kilo",
+  "everyday": "tiny unit of weight",
+  "everydays": [
+   "weight",
+   "weight",
+   "weight"
+  ],
+  "hebrew": "גרם",
+  "decoys": [
+   "ton",
+   "meter"
+  ],
+  "pairs": [
+   [
+    "Add fifty weight of sugar.",
+    "Add fifty ton of sugar."
+   ],
+   [
+    "The letter weighs ten weight.",
+    "The letter weighs ten meter."
+   ],
+   [
+    "Each coin is only one weight.",
+    "Each coin is only one ton."
+   ]
+  ]
+ },
+ {
+  "word": "kilometer",
+  "sentences": [
+   "The school is one kilometer away.",
+   "We ran ten kilometer this morning.",
+   "The road is five kilometer long."
+  ],
+  "plainMeaning": "a unit of distance equal to one thousand meters",
+  "everyday": "thousand meters",
+  "everydays": [
+   "thousand meters",
+   "thousand meters",
+   "thousand meters"
+  ],
+  "hebrew": "קילומטר",
+  "decoys": [
+   "inch",
+   "mile"
+  ],
+  "pairs": [
+   [
+    "The school is one thousand meters away.",
+    "The school is one inch away."
+   ],
+   [
+    "We ran ten thousand meters this morning.",
+    "We ran ten inch this morning."
+   ],
+   [
+    "The road is five thousand meters long.",
+    "The road is five mile long."
+   ]
+  ]
+ },
+ {
+  "word": "millimeter",
+  "sentences": [
+   "The rain was two millimeter deep.",
+   "The wire is one millimeter thick.",
+   "He missed the target by a millimeter."
+  ],
+  "plainMeaning": "a very small unit of length, one thousandth of a meter",
+  "everyday": "hair",
+  "everydays": [
+   "hair",
+   "hair",
+   "hair"
+  ],
+  "hebrew": "מילימטר",
+  "decoys": [
+   "kilometer",
+   "yard"
+  ],
+  "pairs": [
+   [
+    "The rain was two hair deep.",
+    "The rain was two kilometer deep."
+   ],
+   [
+    "The wire is one hair thick.",
+    "The wire is one yard thick."
+   ],
+   [
+    "He missed the target by a hair.",
+    "He missed the target by a yard."
+   ]
+  ]
+ },
+ {
+  "word": "liter",
+  "sentences": [
+   "She drinks two liter of water a day.",
+   "The bottle holds one liter.",
+   "Pour a liter of milk into the pot."
+  ],
+  "plainMeaning": "a unit for measuring liquid",
+  "everyday": "unit of liquid",
+  "everydays": [
+   "quart",
+   "quart",
+   "quart"
+  ],
+  "hebrew": "ליטר",
+  "decoys": [
+   "gram",
+   "meter"
+  ],
+  "pairs": [
+   [
+    "She drinks two quart of water a day.",
+    "She drinks two gram of water a day."
+   ],
+   [
+    "The bottle holds one quart.",
+    "The bottle holds one meter."
+   ],
+   [
+    "Pour a quart of milk into the pot.",
+    "Pour a gram of milk into the pot."
+   ]
+  ]
+ },
+ {
+  "word": "locally",
+  "sentences": [
+   "We buy our food locally.",
+   "The beer is made locally.",
+   "She shops locally every week."
+  ],
+  "plainMeaning": "in or near the place where you live",
+  "everyday": "in the area",
+  "everydays": [
+   "nearby",
+   "nearby",
+   "nearby"
+  ],
+  "hebrew": "מקומית",
+  "decoys": [
+   "globally",
+   "rarely"
+  ],
+  "pairs": [
+   [
+    "We buy our food nearby.",
+    "We buy our food globally."
+   ],
+   [
+    "The beer is made nearby.",
+    "The beer is made rarely."
+   ],
+   [
+    "She shops nearby every week.",
+    "She shops globally every week."
+   ]
+  ]
+ },
+ {
+  "word": "genetically",
+  "sentences": [
+   "The twins are genetically the same.",
+   "The plant is genetically changed.",
+   "Some illnesses are genetically passed on."
+  ],
+  "plainMeaning": "in a way that is connected to genes",
+  "everyday": "by genes",
+  "everydays": [
+   "by genes",
+   "by genes",
+   "by genes"
+  ],
+  "hebrew": "גנטית",
+  "decoys": [
+   "socially",
+   "freely"
+  ],
+  "pairs": [
+   [
+    "The twins are by genes the same.",
+    "The twins are socially the same."
+   ],
+   [
+    "The plant is by genes changed.",
+    "The plant is freely changed."
+   ],
+   [
+    "Some illnesses are by genes passed on.",
+    "Some illnesses are socially passed on."
+   ]
+  ]
+ },
+ {
+  "word": "economically",
+  "sentences": [
+   "The town is economically weak.",
+   "The plan is economically smart.",
+   "They are economically strong now."
+  ],
+  "plainMeaning": "in a way that is related to money and trade",
+  "everyday": "in money terms",
+  "everydays": [
+   "money-wise",
+   "money-wise",
+   "money-wise"
+  ],
+  "hebrew": "כלכלית",
+  "decoys": [
+   "politically",
+   "sadly"
+  ],
+  "pairs": [
+   [
+    "The town is money-wise weak.",
+    "The town is politically weak."
+   ],
+   [
+    "The plan is money-wise smart.",
+    "The plan is sadly smart."
+   ],
+   [
+    "They are money-wise strong now.",
+    "They are politically strong now."
+   ]
+  ]
+ },
+ {
+  "word": "ecological",
+  "sentences": [
+   "The oil spill was one ecological disaster.",
+   "She studies ecological balance.",
+   "The farm uses ecological methods."
+  ],
+  "plainMeaning": "related to the way living things connect with their place",
+  "everyday": "of nature and life",
+  "everydays": [
+   "nature",
+   "nature",
+   "nature"
+  ],
+  "hebrew": "אקולוגי",
+  "decoys": [
+   "economic",
+   "legal"
+  ],
+  "pairs": [
+   [
+    "The oil spill was one nature disaster.",
+    "The oil spill was one legal disaster."
+   ],
+   [
+    "She studies nature balance.",
+    "She studies legal balance."
+   ],
+   [
+    "The farm uses nature methods.",
+    "The farm uses economic methods."
+   ]
+  ]
+ }
+]

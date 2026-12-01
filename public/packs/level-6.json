@@ -4696,16 +4696,43 @@
     "hebrew": "דינמי"
   },
   {
-    "lemma": "ecological",
-    "level": 6,
-    "chillSentence": "We must protect the ecological balance of our local park.",
-    "sharpSentence": "Industrial pollution poses a severe ecological threat to coastal marine habitats.",
-    "l2Rephrase": "Relating to living things and nature.",
-    "synonymDistractors": [
-      "economic policy",
-      "digital network"
+    "word": "ecological",
+    "difficulty": 6,
+    "sentences": [
+      "The oil spill was one ecological disaster.",
+      "She studies ecological balance.",
+      "The farm uses ecological methods."
     ],
-    "l1Hebrew": "אקולוגי"
+    "plainMeaning": "related to the way living things connect with their place",
+    "everyday": "of nature and life",
+    "everydays": [
+      "nature",
+      "nature",
+      "nature"
+    ],
+    "trueMeaningPair": {
+      "correct": "The oil spill was one nature disaster.",
+      "flippedLogic": "The oil spill was one legal disaster."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The oil spill was one nature disaster.",
+        "flippedLogic": "The oil spill was one legal disaster."
+      },
+      {
+        "correct": "She studies nature balance.",
+        "flippedLogic": "She studies legal balance."
+      },
+      {
+        "correct": "The farm uses nature methods.",
+        "flippedLogic": "The farm uses economic methods."
+      }
+    ],
+    "decoys": [
+      "economic",
+      "legal"
+    ],
+    "hebrew": "אקולוגי"
   },
   {
     "word": "ecology",
@@ -4747,16 +4774,43 @@
     "hebrew": "אקולוגיה"
   },
   {
-    "lemma": "economically",
-    "level": 6,
-    "chillSentence": "This small car is economically smart for daily city driving.",
-    "sharpSentence": "The region developed rapidly after becoming economically independent from foreign aid.",
-    "l2Rephrase": "In a way that saves money.",
-    "synonymDistractors": [
-      "physically strong",
-      "politically active"
+    "word": "economically",
+    "difficulty": 6,
+    "sentences": [
+      "The town is economically weak.",
+      "The plan is economically smart.",
+      "They are economically strong now."
     ],
-    "l1Hebrew": "בחינה כלכלית"
+    "plainMeaning": "in a way that is related to money and trade",
+    "everyday": "in money terms",
+    "everydays": [
+      "money-wise",
+      "money-wise",
+      "money-wise"
+    ],
+    "trueMeaningPair": {
+      "correct": "The town is money-wise weak.",
+      "flippedLogic": "The town is politically weak."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The town is money-wise weak.",
+        "flippedLogic": "The town is politically weak."
+      },
+      {
+        "correct": "The plan is money-wise smart.",
+        "flippedLogic": "The plan is sadly smart."
+      },
+      {
+        "correct": "They are money-wise strong now.",
+        "flippedLogic": "They are politically strong now."
+      }
+    ],
+    "decoys": [
+      "politically",
+      "sadly"
+    ],
+    "hebrew": "כלכלית"
   },
   {
     "word": "economist",

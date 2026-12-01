@@ -673,17 +673,43 @@
     "hebrew": "בלשנות"
   },
   {
-    "lemma": "liter",
-    "level": 8,
-    "currentLevel": 8,
-    "chillSentence": "Please buy one liter of cold milk from the store.",
-    "sharpSentence": "The chemical reaction produced exactly two and a half liters of pure oxygen gas.",
-    "l2Rephrase": "a metric unit of volume",
-    "synonymDistractors": [
-      "measuring scale",
-      "literary work"
+    "word": "liter",
+    "difficulty": 8,
+    "sentences": [
+      "She drinks two liter of water a day.",
+      "The bottle holds one liter.",
+      "Pour a liter of milk into the pot."
     ],
-    "l1Hebrew": "ליטר"
+    "plainMeaning": "a unit for measuring liquid",
+    "everyday": "unit of liquid",
+    "everydays": [
+      "quart",
+      "quart",
+      "quart"
+    ],
+    "trueMeaningPair": {
+      "correct": "She drinks two quart of water a day.",
+      "flippedLogic": "She drinks two gram of water a day."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She drinks two quart of water a day.",
+        "flippedLogic": "She drinks two gram of water a day."
+      },
+      {
+        "correct": "The bottle holds one quart.",
+        "flippedLogic": "The bottle holds one meter."
+      },
+      {
+        "correct": "Pour a quart of milk into the pot.",
+        "flippedLogic": "Pour a gram of milk into the pot."
+      }
+    ],
+    "decoys": [
+      "gram",
+      "meter"
+    ],
+    "hebrew": "ליטר"
   },
   {
     "word": "liver",
@@ -725,16 +751,43 @@
     "hebrew": "כבד"
   },
   {
-    "lemma": "locally",
-    "level": 8,
-    "chillSentence": "We buy fresh vegetables locally from farmers every single weekend.",
-    "sharpSentence": "The software is designed to run locally on user devices without requiring cloud connectivity.",
-    "l2Rephrase": "In the immediate area",
-    "synonymDistractors": [
-      "Globally distributed",
-      "Remotely accessed"
+    "word": "locally",
+    "difficulty": 8,
+    "sentences": [
+      "We buy our food locally.",
+      "The beer is made locally.",
+      "She shops locally every week."
     ],
-    "l1Hebrew": "בشורה מקומית"
+    "plainMeaning": "in or near the place where you live",
+    "everyday": "in the area",
+    "everydays": [
+      "nearby",
+      "nearby",
+      "nearby"
+    ],
+    "trueMeaningPair": {
+      "correct": "We buy our food nearby.",
+      "flippedLogic": "We buy our food globally."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We buy our food nearby.",
+        "flippedLogic": "We buy our food globally."
+      },
+      {
+        "correct": "The beer is made nearby.",
+        "flippedLogic": "The beer is made rarely."
+      },
+      {
+        "correct": "She shops nearby every week.",
+        "flippedLogic": "She shops globally every week."
+      }
+    ],
+    "decoys": [
+      "globally",
+      "rarely"
+    ],
+    "hebrew": "מקומית"
   },
   {
     "lemma": "locus",
@@ -2169,16 +2222,43 @@
     "hebrew": "הגירה"
   },
   {
-    "lemma": "millimeter",
-    "level": 8,
-    "chillSentence": "The carpenter measured every piece down to the last millimeter.",
-    "sharpSentence": "Precision engineering requires tolerances of less than a single millimeter.",
-    "l2Rephrase": "one thousandth of a meter",
-    "synonymDistractors": [
-      "a heavy metal",
-      "a tiny sound"
+    "word": "millimeter",
+    "difficulty": 8,
+    "sentences": [
+      "The rain was two millimeter deep.",
+      "The wire is one millimeter thick.",
+      "He missed the target by a millimeter."
     ],
-    "l1Hebrew": "מילימטר"
+    "plainMeaning": "a very small unit of length, one thousandth of a meter",
+    "everyday": "hair",
+    "everydays": [
+      "hair",
+      "hair",
+      "hair"
+    ],
+    "trueMeaningPair": {
+      "correct": "The rain was two hair deep.",
+      "flippedLogic": "The rain was two kilometer deep."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The rain was two hair deep.",
+        "flippedLogic": "The rain was two kilometer deep."
+      },
+      {
+        "correct": "The wire is one hair thick.",
+        "flippedLogic": "The wire is one yard thick."
+      },
+      {
+        "correct": "He missed the target by a hair.",
+        "flippedLogic": "He missed the target by a yard."
+      }
+    ],
+    "decoys": [
+      "kilometer",
+      "yard"
+    ],
+    "hebrew": "מילימטר"
   },
   {
     "word": "mineral",

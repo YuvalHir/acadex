@@ -1933,16 +1933,43 @@
     "hebrew": "להכליל"
   },
   {
-    "lemma": "genetically",
-    "level": 7,
-    "chillSentence": "Identical twins are genetically very similar, but they have different personalities.",
-    "sharpSentence": "Scientists modified the crops genetically to resist severe droughts and destructive pests.",
-    "l2Rephrase": "Relating to genes and heredity",
-    "synonymDistractors": [
-      "environmentally",
-      "physically trained"
+    "word": "genetically",
+    "difficulty": 7,
+    "sentences": [
+      "The twins are genetically the same.",
+      "The plant is genetically changed.",
+      "Some illnesses are genetically passed on."
     ],
-    "l1Hebrew": "גנטית"
+    "plainMeaning": "in a way that is connected to genes",
+    "everyday": "by genes",
+    "everydays": [
+      "by genes",
+      "by genes",
+      "by genes"
+    ],
+    "trueMeaningPair": {
+      "correct": "The twins are by genes the same.",
+      "flippedLogic": "The twins are socially the same."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The twins are by genes the same.",
+        "flippedLogic": "The twins are socially the same."
+      },
+      {
+        "correct": "The plant is by genes changed.",
+        "flippedLogic": "The plant is freely changed."
+      },
+      {
+        "correct": "Some illnesses are by genes passed on.",
+        "flippedLogic": "Some illnesses are socially passed on."
+      }
+    ],
+    "decoys": [
+      "socially",
+      "freely"
+    ],
+    "hebrew": "גנטית"
   },
   {
     "word": "genetics",
@@ -2191,16 +2218,43 @@
     "hebrew": "שיפוע"
   },
   {
-    "lemma": "gram",
-    "level": 7,
-    "chillSentence": "Add just one single gram of salt to the boiling water.",
-    "sharpSentence": "Each serving contains precisely five hundred milligrams, which equals half a gram.",
-    "l2Rephrase": "metric unit of weight",
-    "synonymDistractors": [
-      "long sentence",
-      "family elder"
+    "word": "gram",
+    "difficulty": 7,
+    "sentences": [
+      "Add fifty gram of sugar.",
+      "The letter weighs ten gram.",
+      "Each coin is only one gram."
     ],
-    "l1Hebrew": "גרם"
+    "plainMeaning": "a small unit of weight, one thousandth of a kilo",
+    "everyday": "tiny unit of weight",
+    "everydays": [
+      "weight",
+      "weight",
+      "weight"
+    ],
+    "trueMeaningPair": {
+      "correct": "Add fifty weight of sugar.",
+      "flippedLogic": "Add fifty ton of sugar."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Add fifty weight of sugar.",
+        "flippedLogic": "Add fifty ton of sugar."
+      },
+      {
+        "correct": "The letter weighs ten weight.",
+        "flippedLogic": "The letter weighs ten meter."
+      },
+      {
+        "correct": "Each coin is only one weight.",
+        "flippedLogic": "Each coin is only one ton."
+      }
+    ],
+    "decoys": [
+      "ton",
+      "meter"
+    ],
+    "hebrew": "גרם"
   },
   {
     "word": "grammatical",
@@ -5410,15 +5464,42 @@
     "hebrew": "כליה"
   },
   {
-    "lemma": "kilometer",
-    "level": 7,
-    "chillSentence": "We walked one extra kilometer to find an open cafe.",
-    "sharpSentence": "The marathon route spans exactly forty-two point one nine five kilometer distances.",
-    "l2Rephrase": "A unit of one thousand meters.",
-    "synonymDistractors": [
-      "Square meter",
-      "Metric ton"
+    "word": "kilometer",
+    "difficulty": 7,
+    "sentences": [
+      "The school is one kilometer away.",
+      "We ran ten kilometer this morning.",
+      "The road is five kilometer long."
     ],
-    "l1Hebrew": "קילומטר"
+    "plainMeaning": "a unit of distance equal to one thousand meters",
+    "everyday": "thousand meters",
+    "everydays": [
+      "thousand meters",
+      "thousand meters",
+      "thousand meters"
+    ],
+    "trueMeaningPair": {
+      "correct": "The school is one thousand meters away.",
+      "flippedLogic": "The school is one inch away."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The school is one thousand meters away.",
+        "flippedLogic": "The school is one inch away."
+      },
+      {
+        "correct": "We ran ten thousand meters this morning.",
+        "flippedLogic": "We ran ten inch this morning."
+      },
+      {
+        "correct": "The road is five thousand meters long.",
+        "flippedLogic": "The road is five mile long."
+      }
+    ],
+    "decoys": [
+      "inch",
+      "mile"
+    ],
+    "hebrew": "קילומטר"
   }
 ]
