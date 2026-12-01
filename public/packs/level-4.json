@@ -23600,16 +23600,43 @@
     "hebrew": "בול"
   },
   {
-    "lemma": "guideline",
-    "level": 4,
-    "chillSentence": "Follow every safety guideline to ensure nothing goes wrong today.",
-    "sharpSentence": "The committee established a strict ethical guideline for conducting clinical research trials.",
-    "l2Rephrase": "an official rule or recommendation",
-    "synonymDistractors": [
-      "random guess",
-      "hidden secret"
+    "word": "guideline",
+    "difficulty": 4,
+    "sentences": [
+      "The school follows a safety guideline.",
+      "Use this guideline when you write.",
+      "The new guideline says to wash hands."
     ],
-    "l1Hebrew": "הנחיה"
+    "plainMeaning": "a rule or piece of advice that tells you how to do something",
+    "everyday": "rule that guides you",
+    "everydays": [
+      "rule",
+      "tip",
+      "rule"
+    ],
+    "trueMeaningPair": {
+      "correct": "The school follows a safety rule.",
+      "flippedLogic": "The school follows a safety secret."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The school follows a safety rule.",
+        "flippedLogic": "The school follows a safety secret."
+      },
+      {
+        "correct": "Use this tip when you write.",
+        "flippedLogic": "Use this ban when you write."
+      },
+      {
+        "correct": "The new rule says to wash hands.",
+        "flippedLogic": "The new secret says to wash hands."
+      }
+    ],
+    "decoys": [
+      "ban",
+      "secret"
+    ],
+    "hebrew": "הנחיה"
   },
   {
     "word": "envelope",
@@ -23714,16 +23741,43 @@
     "l1Hebrew": "לצרוך"
   },
   {
-    "lemma": "luxury",
-    "level": 4,
-    "chillSentence": "Staying at a five-star hotel feels like a true luxury.",
-    "sharpSentence": "High-speed internet access transitioned from a luxury into an essential utility.",
-    "l2Rephrase": "Something expensive and exceptionally comfortable.",
-    "synonymDistractors": [
-      "A daily chore",
-      "Basic survival need"
+    "word": "luxury",
+    "difficulty": 4,
+    "sentences": [
+      "She lives in luxury in a big villa.",
+      "A holiday abroad is a luxury for us.",
+      "The hotel offers luxury and a spa."
     ],
-    "l1Hebrew": "מותרות"
+    "plainMeaning": "great comfort or something expensive that you do not need",
+    "everyday": "great comfort",
+    "everydays": [
+      "comfort",
+      "treat",
+      "comfort"
+    ],
+    "trueMeaningPair": {
+      "correct": "She lives in comfort in a big villa.",
+      "flippedLogic": "She lives in hardship in a big villa."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She lives in comfort in a big villa.",
+        "flippedLogic": "She lives in hardship in a big villa."
+      },
+      {
+        "correct": "A holiday abroad is a treat for us.",
+        "flippedLogic": "A holiday abroad is a need for us."
+      },
+      {
+        "correct": "The hotel offers comfort and a spa.",
+        "flippedLogic": "The hotel offers hardship and a spa."
+      }
+    ],
+    "decoys": [
+      "hardship",
+      "need"
+    ],
+    "hebrew": "יוקרה"
   },
   {
     "word": "weekly",
@@ -23906,16 +23960,43 @@
     "hebrew": "חרד"
   },
   {
-    "lemma": "adventure",
-    "level": 4,
-    "chillSentence": "Our family trip to the mountains felt like a real adventure.",
-    "sharpSentence": "The historical research expedition transformed from a routine study into an unexpected adventure.",
-    "l2Rephrase": "an exciting or dangerous journey",
-    "synonymDistractors": [
-      "a boring chore",
-      "a daily routine"
+    "word": "adventure",
+    "difficulty": 4,
+    "sentences": [
+      "The trip was a great adventure.",
+      "He loves adventure and danger.",
+      "Their summer adventure began in Peru."
     ],
-    "l1Hebrew": "הרפתקה"
+    "plainMeaning": "an exciting experience, often with some danger",
+    "everyday": "exciting journey",
+    "everydays": [
+      "journey",
+      "excitement",
+      "journey"
+    ],
+    "trueMeaningPair": {
+      "correct": "The trip was a great journey.",
+      "flippedLogic": "The trip was a great chore."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The trip was a great journey.",
+        "flippedLogic": "The trip was a great chore."
+      },
+      {
+        "correct": "He loves excitement and danger.",
+        "flippedLogic": "He loves rest and danger."
+      },
+      {
+        "correct": "Their summer journey began in Peru.",
+        "flippedLogic": "Their summer chore began in Peru."
+      }
+    ],
+    "decoys": [
+      "chore",
+      "rest"
+    ],
+    "hebrew": "הרפתקה"
   },
   {
     "word": "fence",
@@ -23969,16 +24050,43 @@
     "l1Hebrew": "להתיש / פליטה"
   },
   {
-    "lemma": "attraction",
-    "level": 4,
-    "chillSentence": "The new science museum is a major tourist attraction this summer.",
-    "sharpSentence": "Gravitational attraction dictates the orbital mechanics of planets within our solar system.",
-    "l2Rephrase": "something that draws interest",
-    "synonymDistractors": [
-      "a total repulsion",
-      "a neutral space"
+    "word": "attraction",
+    "difficulty": 4,
+    "sentences": [
+      "The tower is the main attraction of the city.",
+      "Tourists visit every attraction in Rome.",
+      "There was a strong attraction between them."
     ],
-    "l1Hebrew": "אטרקציה / משיכה"
+    "plainMeaning": "a place or thing that people like to visit or see",
+    "everyday": "place people visit",
+    "everydays": [
+      "sight",
+      "sight",
+      "pull"
+    ],
+    "trueMeaningPair": {
+      "correct": "The tower is the main sight of the city.",
+      "flippedLogic": "The tower is the main shop of the city."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The tower is the main sight of the city.",
+        "flippedLogic": "The tower is the main shop of the city."
+      },
+      {
+        "correct": "Tourists visit every sight in Rome.",
+        "flippedLogic": "Tourists visit every shop in Rome."
+      },
+      {
+        "correct": "There was a strong pull between them.",
+        "flippedLogic": "There was a strong danger between them."
+      }
+    ],
+    "decoys": [
+      "shop",
+      "danger"
+    ],
+    "hebrew": "אטרקציה"
   },
   {
     "word": "ocean",
@@ -24098,28 +24206,82 @@
     "hebrew": "טירה"
   },
   {
-    "lemma": "veteran",
-    "level": 4,
-    "chillSentence": "The helpful store clerk is a veteran worker with ten years' experience.",
-    "sharpSentence": "A seasoned political veteran often navigates legislative gridlock with strategic foresight.",
-    "l2Rephrase": "an experienced person or former soldier",
-    "synonymDistractors": [
-      "a complete beginner",
-      "a young child"
+    "word": "veteran",
+    "difficulty": 4,
+    "sentences": [
+      "The veteran told us about the war.",
+      "He is a veteran of three wars.",
+      "Every veteran received a medal."
     ],
-    "l1Hebrew": "וותיק"
+    "plainMeaning": "a person with long experience, especially a former soldier",
+    "everyday": "person with long experience",
+    "everydays": [
+      "old soldier",
+      "fighter",
+      "soldier"
+    ],
+    "trueMeaningPair": {
+      "correct": "The old soldier told us about the war.",
+      "flippedLogic": "The recruit told us about the war."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The old soldier told us about the war.",
+        "flippedLogic": "The recruit told us about the war."
+      },
+      {
+        "correct": "He is a fighter of three wars.",
+        "flippedLogic": "He is a child of three wars."
+      },
+      {
+        "correct": "Every soldier received a medal.",
+        "flippedLogic": "Every recruit received a medal."
+      }
+    ],
+    "decoys": [
+      "recruit",
+      "child"
+    ],
+    "hebrew": "ותיק"
   },
   {
-    "lemma": "reflection",
-    "level": 4,
-    "chillSentence": "I looked at my reflection in the mirror before leaving home.",
-    "sharpSentence": "Specular reflection occurs when light bounces off a smooth, polished surface.",
-    "l2Rephrase": "an image in a mirror or careful thought",
-    "synonymDistractors": [
-      "an original object",
-      "a sudden disappearance"
+    "word": "reflection",
+    "difficulty": 4,
+    "sentences": [
+      "She saw her reflection in the window.",
+      "The reflection in the lake was perfect.",
+      "Quiet reflection helped him decide."
     ],
-    "l1Hebrew": "השתקפות / הרהור"
+    "plainMeaning": "an image that you see in a mirror, glass, or water",
+    "everyday": "image in a mirror",
+    "everydays": [
+      "mirror image",
+      "mirror image",
+      "thought"
+    ],
+    "trueMeaningPair": {
+      "correct": "She saw her mirror image in the window.",
+      "flippedLogic": "She saw her sound in the window."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She saw her mirror image in the window.",
+        "flippedLogic": "She saw her sound in the window."
+      },
+      {
+        "correct": "The mirror image in the lake was perfect.",
+        "flippedLogic": "The smell in the lake was perfect."
+      },
+      {
+        "correct": "Quiet thought helped him decide.",
+        "flippedLogic": "Quiet smell helped him decide."
+      }
+    ],
+    "decoys": [
+      "sound",
+      "smell"
+    ],
+    "hebrew": "השתקפות"
   },
   {
     "word": "nerve",
@@ -24275,16 +24437,43 @@
     "l1Hebrew": "אשכול"
   },
   {
-    "lemma": "confusion",
-    "level": 4,
-    "chillSentence": "There was some confusion about the meeting time today.",
-    "sharpSentence": "Data corruption can cause significant confusion within the automated routing system.",
-    "l2Rephrase": "lack of clarity or understanding",
-    "synonymDistractors": [
-      "clear order",
-      "total agreement"
+    "word": "confusion",
+    "difficulty": 4,
+    "sentences": [
+      "There was confusion about the time.",
+      "The crowd ran in confusion.",
+      "The map only added to my confusion."
     ],
-    "l1Hebrew": "בלבול"
+    "plainMeaning": "a state of not understanding or not being clear",
+    "everyday": "mix-up",
+    "everydays": [
+      "mix-up",
+      "panic",
+      "mix-up"
+    ],
+    "trueMeaningPair": {
+      "correct": "There was mix-up about the time.",
+      "flippedLogic": "There was clarity about the time."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There was mix-up about the time.",
+        "flippedLogic": "There was clarity about the time."
+      },
+      {
+        "correct": "The crowd ran in panic.",
+        "flippedLogic": "The crowd ran in order."
+      },
+      {
+        "correct": "The map only added to my mix-up.",
+        "flippedLogic": "The map only added to my clarity."
+      }
+    ],
+    "decoys": [
+      "clarity",
+      "order"
+    ],
+    "hebrew": "בלבול"
   },
   {
     "word": "hurry",
@@ -24671,16 +24860,43 @@
     "hebrew": "מדרון"
   },
   {
-    "lemma": "happiness",
-    "level": 4,
-    "chillSentence": "Finding true happiness often comes from appreciating the little things.",
-    "sharpSentence": "Researchers measure human happiness using various psychological metrics and daily mood surveys.",
-    "l2Rephrase": "The state of feeling very happy.",
-    "synonymDistractors": [
-      "temporary excitement",
-      "financial success"
+    "word": "happiness",
+    "difficulty": 4,
+    "sentences": [
+      "She cried with happiness.",
+      "Money cannot buy happiness.",
+      "His happiness was easy to see."
     ],
-    "l1Hebrew": "אושר"
+    "plainMeaning": "the feeling of being happy",
+    "everyday": "joy",
+    "everydays": [
+      "joy",
+      "joy",
+      "joy"
+    ],
+    "trueMeaningPair": {
+      "correct": "She cried with joy.",
+      "flippedLogic": "She cried with sadness."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She cried with joy.",
+        "flippedLogic": "She cried with sadness."
+      },
+      {
+        "correct": "Money cannot buy joy.",
+        "flippedLogic": "Money cannot buy sadness."
+      },
+      {
+        "correct": "His joy was easy to see.",
+        "flippedLogic": "His anger was easy to see."
+      }
+    ],
+    "decoys": [
+      "sadness",
+      "anger"
+    ],
+    "hebrew": "אושר"
   },
   {
     "word": "genuine",

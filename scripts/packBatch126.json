@@ -1,0 +1,274 @@
+[
+ {
+  "word": "guideline",
+  "sentences": [
+   "The school follows a safety guideline.",
+   "Use this guideline when you write.",
+   "The new guideline says to wash hands."
+  ],
+  "plainMeaning": "a rule or piece of advice that tells you how to do something",
+  "everyday": "rule that guides you",
+  "everydays": [
+   "rule",
+   "tip",
+   "rule"
+  ],
+  "hebrew": "הנחיה",
+  "decoys": [
+   "ban",
+   "secret"
+  ],
+  "pairs": [
+   [
+    "The school follows a safety rule.",
+    "The school follows a safety secret."
+   ],
+   [
+    "Use this tip when you write.",
+    "Use this ban when you write."
+   ],
+   [
+    "The new rule says to wash hands.",
+    "The new secret says to wash hands."
+   ]
+  ]
+ },
+ {
+  "word": "luxury",
+  "sentences": [
+   "She lives in luxury in a big villa.",
+   "A holiday abroad is a luxury for us.",
+   "The hotel offers luxury and a spa."
+  ],
+  "plainMeaning": "great comfort or something expensive that you do not need",
+  "everyday": "great comfort",
+  "everydays": [
+   "comfort",
+   "treat",
+   "comfort"
+  ],
+  "hebrew": "יוקרה",
+  "decoys": [
+   "hardship",
+   "need"
+  ],
+  "pairs": [
+   [
+    "She lives in comfort in a big villa.",
+    "She lives in hardship in a big villa."
+   ],
+   [
+    "A holiday abroad is a treat for us.",
+    "A holiday abroad is a need for us."
+   ],
+   [
+    "The hotel offers comfort and a spa.",
+    "The hotel offers hardship and a spa."
+   ]
+  ]
+ },
+ {
+  "word": "adventure",
+  "sentences": [
+   "The trip was a great adventure.",
+   "He loves adventure and danger.",
+   "Their summer adventure began in Peru."
+  ],
+  "plainMeaning": "an exciting experience, often with some danger",
+  "everyday": "exciting journey",
+  "everydays": [
+   "journey",
+   "excitement",
+   "journey"
+  ],
+  "hebrew": "הרפתקה",
+  "decoys": [
+   "chore",
+   "rest"
+  ],
+  "pairs": [
+   [
+    "The trip was a great journey.",
+    "The trip was a great chore."
+   ],
+   [
+    "He loves excitement and danger.",
+    "He loves rest and danger."
+   ],
+   [
+    "Their summer journey began in Peru.",
+    "Their summer chore began in Peru."
+   ]
+  ]
+ },
+ {
+  "word": "attraction",
+  "sentences": [
+   "The tower is the main attraction of the city.",
+   "Tourists visit every attraction in Rome.",
+   "There was a strong attraction between them."
+  ],
+  "plainMeaning": "a place or thing that people like to visit or see",
+  "everyday": "place people visit",
+  "everydays": [
+   "sight",
+   "sight",
+   "pull"
+  ],
+  "hebrew": "אטרקציה",
+  "decoys": [
+   "shop",
+   "danger"
+  ],
+  "pairs": [
+   [
+    "The tower is the main sight of the city.",
+    "The tower is the main shop of the city."
+   ],
+   [
+    "Tourists visit every sight in Rome.",
+    "Tourists visit every shop in Rome."
+   ],
+   [
+    "There was a strong pull between them.",
+    "There was a strong danger between them."
+   ]
+  ]
+ },
+ {
+  "word": "veteran",
+  "sentences": [
+   "The veteran told us about the war.",
+   "He is a veteran of three wars.",
+   "Every veteran received a medal."
+  ],
+  "plainMeaning": "a person with long experience, especially a former soldier",
+  "everyday": "person with long experience",
+  "everydays": [
+   "old soldier",
+   "fighter",
+   "soldier"
+  ],
+  "hebrew": "ותיק",
+  "decoys": [
+   "recruit",
+   "child"
+  ],
+  "pairs": [
+   [
+    "The old soldier told us about the war.",
+    "The recruit told us about the war."
+   ],
+   [
+    "He is a fighter of three wars.",
+    "He is a child of three wars."
+   ],
+   [
+    "Every soldier received a medal.",
+    "Every recruit received a medal."
+   ]
+  ]
+ },
+ {
+  "word": "reflection",
+  "sentences": [
+   "She saw her reflection in the window.",
+   "The reflection in the lake was perfect.",
+   "Quiet reflection helped him decide."
+  ],
+  "plainMeaning": "an image that you see in a mirror, glass, or water",
+  "everyday": "image in a mirror",
+  "everydays": [
+   "mirror image",
+   "mirror image",
+   "thought"
+  ],
+  "hebrew": "השתקפות",
+  "decoys": [
+   "sound",
+   "smell"
+  ],
+  "pairs": [
+   [
+    "She saw her mirror image in the window.",
+    "She saw her sound in the window."
+   ],
+   [
+    "The mirror image in the lake was perfect.",
+    "The smell in the lake was perfect."
+   ],
+   [
+    "Quiet thought helped him decide.",
+    "Quiet smell helped him decide."
+   ]
+  ]
+ },
+ {
+  "word": "confusion",
+  "sentences": [
+   "There was confusion about the time.",
+   "The crowd ran in confusion.",
+   "The map only added to my confusion."
+  ],
+  "plainMeaning": "a state of not understanding or not being clear",
+  "everyday": "mix-up",
+  "everydays": [
+   "mix-up",
+   "panic",
+   "mix-up"
+  ],
+  "hebrew": "בלבול",
+  "decoys": [
+   "clarity",
+   "order"
+  ],
+  "pairs": [
+   [
+    "There was mix-up about the time.",
+    "There was clarity about the time."
+   ],
+   [
+    "The crowd ran in panic.",
+    "The crowd ran in order."
+   ],
+   [
+    "The map only added to my mix-up.",
+    "The map only added to my clarity."
+   ]
+  ]
+ },
+ {
+  "word": "happiness",
+  "sentences": [
+   "She cried with happiness.",
+   "Money cannot buy happiness.",
+   "His happiness was easy to see."
+  ],
+  "plainMeaning": "the feeling of being happy",
+  "everyday": "joy",
+  "everydays": [
+   "joy",
+   "joy",
+   "joy"
+  ],
+  "hebrew": "אושר",
+  "decoys": [
+   "sadness",
+   "anger"
+  ],
+  "pairs": [
+   [
+    "She cried with joy.",
+    "She cried with sadness."
+   ],
+   [
+    "Money cannot buy joy.",
+    "Money cannot buy sadness."
+   ],
+   [
+    "His joy was easy to see.",
+    "His anger was easy to see."
+   ]
+  ]
+ }
+]
