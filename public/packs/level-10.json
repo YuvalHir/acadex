@@ -117,16 +117,43 @@
     "hebrew": "להתחבר חברתית"
   },
   {
-    "lemma": "socially",
-    "level": 10,
-    "chillSentence": "He feels a bit awkward socially when meeting new people.",
-    "sharpSentence": "The organization works to support families who are economically disadvantaged and socially marginalized.",
-    "l2Rephrase": "In terms of human society",
-    "synonymDistractors": [
-      "politically active",
-      "physically strong"
+    "word": "socially",
+    "difficulty": 10,
+    "sentences": [
+      "He is socially shy.",
+      "The rule is unfair socially.",
+      "They met socially after work."
     ],
-    "l1Hebrew": "במישור חברתי"
+    "plainMeaning": "in a way that relates to people and how they meet",
+    "everyday": "in society",
+    "everydays": [
+      "publicly",
+      "in society",
+      "for fun"
+    ],
+    "trueMeaningPair": {
+      "correct": "He is publicly shy.",
+      "flippedLogic": "He is privately shy."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He is publicly shy.",
+        "flippedLogic": "He is privately shy."
+      },
+      {
+        "correct": "The rule is unfair in society.",
+        "flippedLogic": "The rule is unfair rarely."
+      },
+      {
+        "correct": "They met for fun after work.",
+        "flippedLogic": "They met privately after work."
+      }
+    ],
+    "decoys": [
+      "privately",
+      "rarely"
+    ],
+    "hebrew": "חברתית"
   },
   {
     "word": "sodium",
@@ -733,17 +760,43 @@
     "hebrew": "סטטיסטי"
   },
   {
-    "lemma": "statistically",
-    "level": 10,
-    "elliptical": false,
-    "chillSentence": "It is statistically rare to win the national lottery jackpot twice.",
-    "sharpSentence": "The experimental outcomes differed statistically from the control group by a wide margin.",
-    "l2Rephrase": "in a way proven by numbers",
-    "synonymDistractors": [
-      "visually impaired",
-      "chronologically ordered"
+    "word": "statistically",
+    "difficulty": 10,
+    "sentences": [
+      "The change is statistically important.",
+      "She is statistically likely to win.",
+      "The two groups differ statistically."
     ],
-    "l1Hebrew": "באופן סטטיסטי"
+    "plainMeaning": "in a way that uses numbers collected from many cases",
+    "everyday": "by the numbers",
+    "everydays": [
+      "by the numbers",
+      "by the numbers",
+      "by the numbers"
+    ],
+    "trueMeaningPair": {
+      "correct": "The change is by the numbers important.",
+      "flippedLogic": "The change is randomly important."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The change is by the numbers important.",
+        "flippedLogic": "The change is randomly important."
+      },
+      {
+        "correct": "She is by the numbers likely to win.",
+        "flippedLogic": "She is randomly likely to win."
+      },
+      {
+        "correct": "The two groups differ by the numbers.",
+        "flippedLogic": "The two groups differ randomly."
+      }
+    ],
+    "decoys": [
+      "randomly",
+      "never"
+    ],
+    "hebrew": "סטטיסטית"
   },
   {
     "word": "statistics",
@@ -975,17 +1028,43 @@
     "hebrew": "אסטרטגי"
   },
   {
-    "lemma": "strictly",
-    "level": 10,
-    "elliptical": false,
-    "chillSentence": "Pets are strictly prohibited inside the community grocery store.",
-    "sharpSentence": "The laboratory operates under strictly controlled atmospheric conditions to protect the samples.",
-    "l2Rephrase": "in a very limited way",
-    "synonymDistractors": [
-      "rather loosely",
-      "somewhat casually"
+    "word": "strictly",
+    "difficulty": 10,
+    "sentences": [
+      "Smoking is strictly forbidden here.",
+      "The teacher strictly follows the rules.",
+      "This room is strictly for staff."
     ],
-    "l1Hebrew": "באופן קפדני / בהחלט"
+    "plainMeaning": "in a very firm way that allows no exceptions",
+    "everyday": "in a firm way",
+    "everydays": [
+      "absolutely",
+      "firmly",
+      "only"
+    ],
+    "trueMeaningPair": {
+      "correct": "Smoking is absolutely forbidden here.",
+      "flippedLogic": "Smoking is loosely forbidden here."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Smoking is absolutely forbidden here.",
+        "flippedLogic": "Smoking is loosely forbidden here."
+      },
+      {
+        "correct": "The teacher firmly follows the rules.",
+        "flippedLogic": "The teacher kindly follows the rules."
+      },
+      {
+        "correct": "This room is only for staff.",
+        "flippedLogic": "This room is loosely for staff."
+      }
+    ],
+    "decoys": [
+      "loosely",
+      "kindly"
+    ],
+    "hebrew": "בקפדנות"
   },
   {
     "word": "stripe",
@@ -1241,16 +1320,43 @@
     "hebrew": "לחסר"
   },
   {
-    "lemma": "sufficiently",
-    "level": 10,
-    "chillSentence": "Make sure the chicken is cooked sufficiently before serving it.",
-    "sharpSentence": "The concrete foundation must cure sufficiently before heavy construction equipment is applied.",
-    "l2Rephrase": "In a way that is enough.",
-    "synonymDistractors": [
-      "inadequately short",
-      "excessively long"
+    "word": "sufficiently",
+    "difficulty": 10,
+    "sentences": [
+      "He did not sleep sufficiently.",
+      "She studied sufficiently for the test.",
+      "The room is sufficiently warm."
     ],
-    "l1Hebrew": "באופן מספיק"
+    "plainMeaning": "to the amount that is needed",
+    "everyday": "enough",
+    "everydays": [
+      "enough",
+      "enough",
+      "plenty"
+    ],
+    "trueMeaningPair": {
+      "correct": "He did not sleep enough.",
+      "flippedLogic": "He did not sleep barely."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He did not sleep enough.",
+        "flippedLogic": "He did not sleep barely."
+      },
+      {
+        "correct": "She studied enough for the test.",
+        "flippedLogic": "She studied overly for the test."
+      },
+      {
+        "correct": "The room is plenty warm.",
+        "flippedLogic": "The room is barely warm."
+      }
+    ],
+    "decoys": [
+      "barely",
+      "overly"
+    ],
+    "hebrew": "במידה מספקת"
   },
   {
     "lemma": "suicide",
@@ -1316,17 +1422,43 @@
     "hebrew": "עליון"
   },
   {
-    "lemma": "supposedly",
-    "level": 10,
-    "selectedMeaning": "According to what is generally believed or reported.",
-    "chillSentence": "The new restaurant is supposedly the best place for vegan burgers.",
-    "sharpSentence": "The ancient manuscript was supposedly authored by a monk during the twelfth century.",
-    "l2Rephrase": "said to be true",
-    "synonymDistractors": [
-      "definitely",
-      "proven"
+    "word": "supposedly",
+    "difficulty": 10,
+    "sentences": [
+      "He is supposedly the best player.",
+      "The house is supposedly haunted.",
+      "She supposedly left early."
     ],
-    "l1Hebrew": "לכאורה"
+    "plainMeaning": "according to what people believe, often without proof",
+    "everyday": "as people say",
+    "everydays": [
+      "reportedly",
+      "reportedly",
+      "reportedly"
+    ],
+    "trueMeaningPair": {
+      "correct": "He is reportedly the best player.",
+      "flippedLogic": "He is surely the best player."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He is reportedly the best player.",
+        "flippedLogic": "He is surely the best player."
+      },
+      {
+        "correct": "The house is reportedly haunted.",
+        "flippedLogic": "The house is surely haunted."
+      },
+      {
+        "correct": "She reportedly left early.",
+        "flippedLogic": "She proudly left early."
+      }
+    ],
+    "decoys": [
+      "surely",
+      "proudly"
+    ],
+    "hebrew": "כביכול"
   },
   {
     "word": "surgeon",
@@ -1748,16 +1880,43 @@
     "hebrew": "תסמונת"
   },
   {
-    "lemma": "syntactic",
-    "level": 10,
-    "chillSentence": "Checking the syntactic structure of my essay prevents silly mistakes.",
-    "sharpSentence": "Compilers perform syntactic analysis on source code to ensure compliance with grammar rules.",
-    "l2Rephrase": "Related to grammatical structure",
-    "synonymDistractors": [
-      "Related to word meaning",
-      "Related to spelling"
+    "word": "syntactic",
+    "difficulty": 10,
+    "sentences": [
+      "That is one syntactic mistake.",
+      "We studied syntactic patterns.",
+      "There is a syntactic problem here."
     ],
-    "l1Hebrew": "תחבירי"
+    "plainMeaning": "related to the way words are put in order in a sentence",
+    "everyday": "of sentence order",
+    "everydays": [
+      "word-order",
+      "word-order",
+      "word-order"
+    ],
+    "trueMeaningPair": {
+      "correct": "That is one word-order mistake.",
+      "flippedLogic": "That is one musical mistake."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "That is one word-order mistake.",
+        "flippedLogic": "That is one musical mistake."
+      },
+      {
+        "correct": "We studied word-order patterns.",
+        "flippedLogic": "We studied visual patterns."
+      },
+      {
+        "correct": "There is a word-order problem here.",
+        "flippedLogic": "There is a visual problem here."
+      }
+    ],
+    "decoys": [
+      "musical",
+      "visual"
+    ],
+    "hebrew": "תחבירי"
   },
   {
     "word": "syntax",
@@ -1928,16 +2087,43 @@
     "l1Hebrew": "טק / טכנולוגיה"
   },
   {
-    "lemma": "technically",
-    "level": 10,
-    "chillSentence": "Technically, we are allowed to leave early today.",
-    "sharpSentence": "Technically speaking, the quantum state collapses upon direct measurement.",
-    "l2Rephrase": "According to strict facts or rules.",
-    "synonymDistractors": [
-      "basically",
-      "hopefully"
+    "word": "technically",
+    "difficulty": 10,
+    "sentences": [
+      "The shop is technically closed.",
+      "He is technically still a student.",
+      "The story is technically correct."
     ],
-    "l1Hebrew": "בشكل טכני"
+    "plainMeaning": "in a way that follows the exact rules or facts",
+    "everyday": "in a strict sense",
+    "everydays": [
+      "strictly",
+      "strictly speaking",
+      "strictly speaking"
+    ],
+    "trueMeaningPair": {
+      "correct": "The shop is strictly closed.",
+      "flippedLogic": "The shop is loosely closed."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The shop is strictly closed.",
+        "flippedLogic": "The shop is loosely closed."
+      },
+      {
+        "correct": "He is strictly speaking still a student.",
+        "flippedLogic": "He is loosely still a student."
+      },
+      {
+        "correct": "The story is strictly speaking correct.",
+        "flippedLogic": "The story is loosely correct."
+      }
+    ],
+    "decoys": [
+      "loosely",
+      "happily"
+    ],
+    "hebrew": "טכנית"
   },
   {
     "word": "temporal",
@@ -3816,16 +4002,43 @@
     "hebrew": "לאחד"
   },
   {
-    "lemma": "unintelligible",
-    "level": 10,
-    "chillSentence": "His tired mumbling made the message completely unintelligible to everyone.",
-    "sharpSentence": "The ancient manuscript was rendered largely unintelligible due to severe water and fire damage.",
-    "l2Rephrase": "Impossible to understand or comprehend clearly.",
-    "synonymDistractors": [
-      "Extremely loud",
-      "Very obvious"
+    "word": "unintelligible",
+    "difficulty": 10,
+    "sentences": [
+      "His speech was unintelligible.",
+      "The note was unintelligible.",
+      "The radio sounded unintelligible."
     ],
-    "l1Hebrew": "בלתי מובן"
+    "plainMeaning": "impossible to understand because it is not clear",
+    "everyday": "impossible to understand",
+    "everydays": [
+      "unclear",
+      "unclear",
+      "unclear"
+    ],
+    "trueMeaningPair": {
+      "correct": "His speech was unclear.",
+      "flippedLogic": "His speech was clear."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "His speech was unclear.",
+        "flippedLogic": "His speech was clear."
+      },
+      {
+        "correct": "The note was unclear.",
+        "flippedLogic": "The note was loud."
+      },
+      {
+        "correct": "The radio sounded unclear.",
+        "flippedLogic": "The radio sounded clear."
+      }
+    ],
+    "decoys": [
+      "clear",
+      "loud"
+    ],
+    "hebrew": "בלתי מובן"
   },
   {
     "word": "unity",

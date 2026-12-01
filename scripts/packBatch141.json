@@ -1,0 +1,274 @@
+[
+ {
+  "word": "socially",
+  "sentences": [
+   "He is socially shy.",
+   "The rule is unfair socially.",
+   "They met socially after work."
+  ],
+  "plainMeaning": "in a way that relates to people and how they meet",
+  "everyday": "in society",
+  "everydays": [
+   "publicly",
+   "in society",
+   "for fun"
+  ],
+  "hebrew": "חברתית",
+  "decoys": [
+   "privately",
+   "rarely"
+  ],
+  "pairs": [
+   [
+    "He is publicly shy.",
+    "He is privately shy."
+   ],
+   [
+    "The rule is unfair in society.",
+    "The rule is unfair rarely."
+   ],
+   [
+    "They met for fun after work.",
+    "They met privately after work."
+   ]
+  ]
+ },
+ {
+  "word": "statistically",
+  "sentences": [
+   "The change is statistically important.",
+   "She is statistically likely to win.",
+   "The two groups differ statistically."
+  ],
+  "plainMeaning": "in a way that uses numbers collected from many cases",
+  "everyday": "by the numbers",
+  "everydays": [
+   "by the numbers",
+   "by the numbers",
+   "by the numbers"
+  ],
+  "hebrew": "סטטיסטית",
+  "decoys": [
+   "randomly",
+   "never"
+  ],
+  "pairs": [
+   [
+    "The change is by the numbers important.",
+    "The change is randomly important."
+   ],
+   [
+    "She is by the numbers likely to win.",
+    "She is randomly likely to win."
+   ],
+   [
+    "The two groups differ by the numbers.",
+    "The two groups differ randomly."
+   ]
+  ]
+ },
+ {
+  "word": "strictly",
+  "sentences": [
+   "Smoking is strictly forbidden here.",
+   "The teacher strictly follows the rules.",
+   "This room is strictly for staff."
+  ],
+  "plainMeaning": "in a very firm way that allows no exceptions",
+  "everyday": "in a firm way",
+  "everydays": [
+   "absolutely",
+   "firmly",
+   "only"
+  ],
+  "hebrew": "בקפדנות",
+  "decoys": [
+   "loosely",
+   "kindly"
+  ],
+  "pairs": [
+   [
+    "Smoking is absolutely forbidden here.",
+    "Smoking is loosely forbidden here."
+   ],
+   [
+    "The teacher firmly follows the rules.",
+    "The teacher kindly follows the rules."
+   ],
+   [
+    "This room is only for staff.",
+    "This room is loosely for staff."
+   ]
+  ]
+ },
+ {
+  "word": "sufficiently",
+  "sentences": [
+   "He did not sleep sufficiently.",
+   "She studied sufficiently for the test.",
+   "The room is sufficiently warm."
+  ],
+  "plainMeaning": "to the amount that is needed",
+  "everyday": "enough",
+  "everydays": [
+   "enough",
+   "enough",
+   "plenty"
+  ],
+  "hebrew": "במידה מספקת",
+  "decoys": [
+   "barely",
+   "overly"
+  ],
+  "pairs": [
+   [
+    "He did not sleep enough.",
+    "He did not sleep barely."
+   ],
+   [
+    "She studied enough for the test.",
+    "She studied overly for the test."
+   ],
+   [
+    "The room is plenty warm.",
+    "The room is barely warm."
+   ]
+  ]
+ },
+ {
+  "word": "supposedly",
+  "sentences": [
+   "He is supposedly the best player.",
+   "The house is supposedly haunted.",
+   "She supposedly left early."
+  ],
+  "plainMeaning": "according to what people believe, often without proof",
+  "everyday": "as people say",
+  "everydays": [
+   "reportedly",
+   "reportedly",
+   "reportedly"
+  ],
+  "hebrew": "כביכול",
+  "decoys": [
+   "surely",
+   "proudly"
+  ],
+  "pairs": [
+   [
+    "He is reportedly the best player.",
+    "He is surely the best player."
+   ],
+   [
+    "The house is reportedly haunted.",
+    "The house is surely haunted."
+   ],
+   [
+    "She reportedly left early.",
+    "She proudly left early."
+   ]
+  ]
+ },
+ {
+  "word": "technically",
+  "sentences": [
+   "The shop is technically closed.",
+   "He is technically still a student.",
+   "The story is technically correct."
+  ],
+  "plainMeaning": "in a way that follows the exact rules or facts",
+  "everyday": "in a strict sense",
+  "everydays": [
+   "strictly",
+   "strictly speaking",
+   "strictly speaking"
+  ],
+  "hebrew": "טכנית",
+  "decoys": [
+   "loosely",
+   "happily"
+  ],
+  "pairs": [
+   [
+    "The shop is strictly closed.",
+    "The shop is loosely closed."
+   ],
+   [
+    "He is strictly speaking still a student.",
+    "He is loosely still a student."
+   ],
+   [
+    "The story is strictly speaking correct.",
+    "The story is loosely correct."
+   ]
+  ]
+ },
+ {
+  "word": "syntactic",
+  "sentences": [
+   "That is one syntactic mistake.",
+   "We studied syntactic patterns.",
+   "There is a syntactic problem here."
+  ],
+  "plainMeaning": "related to the way words are put in order in a sentence",
+  "everyday": "of sentence order",
+  "everydays": [
+   "word-order",
+   "word-order",
+   "word-order"
+  ],
+  "hebrew": "תחבירי",
+  "decoys": [
+   "musical",
+   "visual"
+  ],
+  "pairs": [
+   [
+    "That is one word-order mistake.",
+    "That is one musical mistake."
+   ],
+   [
+    "We studied word-order patterns.",
+    "We studied visual patterns."
+   ],
+   [
+    "There is a word-order problem here.",
+    "There is a visual problem here."
+   ]
+  ]
+ },
+ {
+  "word": "unintelligible",
+  "sentences": [
+   "His speech was unintelligible.",
+   "The note was unintelligible.",
+   "The radio sounded unintelligible."
+  ],
+  "plainMeaning": "impossible to understand because it is not clear",
+  "everyday": "impossible to understand",
+  "everydays": [
+   "unclear",
+   "unclear",
+   "unclear"
+  ],
+  "hebrew": "בלתי מובן",
+  "decoys": [
+   "clear",
+   "loud"
+  ],
+  "pairs": [
+   [
+    "His speech was unclear.",
+    "His speech was clear."
+   ],
+   [
+    "The note was unclear.",
+    "The note was loud."
+   ],
+   [
+    "The radio sounded unclear.",
+    "The radio sounded clear."
+   ]
+  ]
+ }
+]
