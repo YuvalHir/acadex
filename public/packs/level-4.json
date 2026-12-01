@@ -3819,16 +3819,43 @@
     "hebrew": "מפואר"
   },
   {
-    "lemma": "hence",
-    "level": 4,
-    "chillSentence": "She missed her bus, hence she arrived quite late today.",
-    "sharpSentence": "The algorithm was optimized; hence, computation times decreased significantly across all platforms.",
-    "l2Rephrase": "for this reason or therefore",
-    "synonymDistractors": [
-      "meanwhile",
-      "previously"
+    "word": "hence",
+    "difficulty": 4,
+    "sentences": [
+      "She was tired, hence she slept early.",
+      "He lost his keys, hence he waited outside.",
+      "The road was icy, hence we drove slowly."
     ],
-    "l1Hebrew": "לפיכך"
+    "plainMeaning": "for that reason, as a result",
+    "everyday": "for that reason",
+    "everydays": [
+      "so",
+      "so",
+      "so"
+    ],
+    "trueMeaningPair": {
+      "correct": "She was tired, so she slept early.",
+      "flippedLogic": "She was tired, however she slept early."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She was tired, so she slept early.",
+        "flippedLogic": "She was tired, however she slept early."
+      },
+      {
+        "correct": "He lost his keys, so he waited outside.",
+        "flippedLogic": "He lost his keys, still he waited outside."
+      },
+      {
+        "correct": "The road was icy, so we drove slowly.",
+        "flippedLogic": "The road was icy, however we drove slowly."
+      }
+    ],
+    "decoys": [
+      "however",
+      "still"
+    ],
+    "hebrew": "לכן"
   },
   {
     "word": "crew",
@@ -4284,16 +4311,43 @@
     "hebrew": "לבהות"
   },
   {
-    "lemma": "anymore",
-    "level": 4,
-    "chillSentence": "I do not live in that small town anymore.",
-    "sharpSentence": "The legacy software does not support modern security protocols anymore.",
-    "l2Rephrase": "No longer happening or true",
-    "synonymDistractors": [
-      "Right now",
-      "Very often"
+    "word": "anymore",
+    "difficulty": 4,
+    "sentences": [
+      "I do not live there anymore.",
+      "She does not call me anymore.",
+      "They do not sell that bread anymore."
     ],
-    "l1Hebrew": "יותר (במשפט שלילי)"
+    "plainMeaning": "not any longer, as it was in the past",
+    "everyday": "any longer",
+    "everydays": [
+      "any longer",
+      "any longer",
+      "any longer"
+    ],
+    "trueMeaningPair": {
+      "correct": "I do not live there any longer.",
+      "flippedLogic": "I do not live there often."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I do not live there any longer.",
+        "flippedLogic": "I do not live there often."
+      },
+      {
+        "correct": "She does not call me any longer.",
+        "flippedLogic": "She does not call me again."
+      },
+      {
+        "correct": "They do not sell that bread any longer.",
+        "flippedLogic": "They do not sell that bread often."
+      }
+    ],
+    "decoys": [
+      "often",
+      "again"
+    ],
+    "hebrew": "עוד"
   },
   {
     "word": "hero",
@@ -23500,16 +23554,43 @@
     "hebrew": "לברך"
   },
   {
-    "lemma": "hopefully",
-    "level": 4,
-    "chillSentence": "Hopefully, the sun will come out for our afternoon picnic.",
-    "sharpSentence": "Data will hopefully provide clearer insights into the complex climate trend.",
-    "l2Rephrase": "In a hopeful manner or wish.",
-    "synonymDistractors": [
-      "Doubtfully proven",
-      "Always negatively"
+    "word": "hopefully",
+    "difficulty": 4,
+    "sentences": [
+      "She waited hopefully by the phone.",
+      "He looked hopefully at the sky.",
+      "The boy smiled hopefully at his mother."
     ],
-    "l1Hebrew": "במידה ותתאפשר תקווה"
+    "plainMeaning": "in a hopeful way, or I hope that",
+    "everyday": "with hope",
+    "everydays": [
+      "with hope",
+      "with hope",
+      "with hope"
+    ],
+    "trueMeaningPair": {
+      "correct": "She waited with hope by the phone.",
+      "flippedLogic": "She waited sadly by the phone."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She waited with hope by the phone.",
+        "flippedLogic": "She waited sadly by the phone."
+      },
+      {
+        "correct": "He looked with hope at the sky.",
+        "flippedLogic": "He looked sadly at the sky."
+      },
+      {
+        "correct": "The boy smiled with hope at his mother.",
+        "flippedLogic": "The boy smiled sadly at his mother."
+      }
+    ],
+    "decoys": [
+      "sadly",
+      "rarely"
+    ],
+    "hebrew": "בתקווה"
   },
   {
     "lemma": "sanction",
@@ -25247,16 +25328,43 @@
     "hebrew": "שבועי"
   },
   {
-    "lemma": "wherever",
-    "level": 4,
-    "chillSentence": "You can sit wherever you want in the empty room.",
-    "sharpSentence": "Cloud storage allows users to access files securely wherever they happen to travel.",
-    "l2Rephrase": "In or to any place.",
-    "synonymDistractors": [
-      "At no time",
-      "In a specific room"
+    "word": "wherever",
+    "difficulty": 4,
+    "sentences": [
+      "Sit wherever you like.",
+      "He follows her wherever she goes.",
+      "Plant the seeds wherever there is sun."
     ],
-    "l1Hebrew": "בכל מקום בו"
+    "plainMeaning": "in any place or every place that",
+    "everyday": "in any place",
+    "everydays": [
+      "anywhere",
+      "anywhere",
+      "anywhere"
+    ],
+    "trueMeaningPair": {
+      "correct": "Sit anywhere you like.",
+      "flippedLogic": "Sit nowhere you like."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Sit anywhere you like.",
+        "flippedLogic": "Sit nowhere you like."
+      },
+      {
+        "correct": "He follows her anywhere she goes.",
+        "flippedLogic": "He follows her here she goes."
+      },
+      {
+        "correct": "Plant the seeds anywhere there is sun.",
+        "flippedLogic": "Plant the seeds nowhere there is sun."
+      }
+    ],
+    "decoys": [
+      "nowhere",
+      "here"
+    ],
+    "hebrew": "בכל מקום"
   },
   {
     "word": "bite",
@@ -25337,16 +25445,43 @@
     "hebrew": "מדפסת"
   },
   {
-    "lemma": "firstly",
-    "level": 4,
-    "chillSentence": "Firstly, we need to clean the kitchen before cooking.",
-    "sharpSentence": "Firstly, the methodology section outlines the experimental parameters and control groups.",
-    "l2Rephrase": "To begin with, in the first place.",
-    "synonymDistractors": [
-      "At the very end",
-      "On the other hand"
+    "word": "firstly",
+    "difficulty": 4,
+    "sentences": [
+      "I will firstly explain the rules.",
+      "We must firstly check the door.",
+      "She firstly washed the dishes."
     ],
-    "l1Hebrew": "בראש ובראשונה"
+    "plainMeaning": "as the first of several things",
+    "everyday": "as the first thing",
+    "everydays": [
+      "first",
+      "first",
+      "first"
+    ],
+    "trueMeaningPair": {
+      "correct": "I will first explain the rules.",
+      "flippedLogic": "I will finally explain the rules."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I will first explain the rules.",
+        "flippedLogic": "I will finally explain the rules."
+      },
+      {
+        "correct": "We must first check the door.",
+        "flippedLogic": "We must rarely check the door."
+      },
+      {
+        "correct": "She first washed the dishes.",
+        "flippedLogic": "She finally washed the dishes."
+      }
+    ],
+    "decoys": [
+      "finally",
+      "rarely"
+    ],
+    "hebrew": "ראשית"
   },
   {
     "word": "anxious",
@@ -25817,16 +25952,43 @@
     "hebrew": "נחישות"
   },
   {
-    "lemma": "altogether",
-    "level": 4,
-    "chillSentence": "I stopped eating sweets altogether for my health.",
-    "sharpSentence": "The outdated mainframe system was replaced altogether during the network upgrade.",
-    "l2Rephrase": "completely or in total",
-    "synonymDistractors": [
-      "partially fixed",
-      "sometimes delayed"
+    "word": "altogether",
+    "difficulty": 4,
+    "sentences": [
+      "The trip cost five hundred dollars altogether.",
+      "She stopped smoking altogether.",
+      "He gave up the idea altogether."
     ],
-    "l1Hebrew": "לחלוטין"
+    "plainMeaning": "in total, or completely",
+    "everyday": "in total",
+    "everydays": [
+      "in total",
+      "completely",
+      "completely"
+    ],
+    "trueMeaningPair": {
+      "correct": "The trip cost five hundred dollars in total.",
+      "flippedLogic": "The trip cost five hundred dollars partly."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The trip cost five hundred dollars in total.",
+        "flippedLogic": "The trip cost five hundred dollars partly."
+      },
+      {
+        "correct": "She stopped smoking completely.",
+        "flippedLogic": "She stopped smoking partly."
+      },
+      {
+        "correct": "He gave up the idea completely.",
+        "flippedLogic": "He gave up the idea partly."
+      }
+    ],
+    "decoys": [
+      "partly",
+      "never"
+    ],
+    "hebrew": "בסך הכל"
   },
   {
     "word": "fiction",
@@ -29997,16 +30159,43 @@
     "hebrew": "מודול"
   },
   {
-    "lemma": "faithfully",
-    "level": 4,
-    "chillSentence": "He has served the local community faithfully for over twenty years.",
-    "sharpSentence": "The computational model reproduces the experimental dataset faithfully across all tested parameters.",
-    "l2Rephrase": "in a loyal and accurate manner",
-    "synonymDistractors": [
-      "suddenly",
-      "carelessly"
+    "word": "faithfully",
+    "difficulty": 4,
+    "sentences": [
+      "She served the king faithfully.",
+      "The dog waited faithfully at the door.",
+      "He faithfully attends every game."
     ],
-    "l1Hebrew": "בנאמנות"
+    "plainMeaning": "in a loyal way that can be trusted",
+    "everyday": "loyally",
+    "everydays": [
+      "loyally",
+      "loyally",
+      "loyally"
+    ],
+    "trueMeaningPair": {
+      "correct": "She served the king loyally.",
+      "flippedLogic": "She served the king falsely."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She served the king loyally.",
+        "flippedLogic": "She served the king falsely."
+      },
+      {
+        "correct": "The dog waited loyally at the door.",
+        "flippedLogic": "The dog waited rarely at the door."
+      },
+      {
+        "correct": "He loyally attends every game.",
+        "flippedLogic": "He rarely attends every game."
+      }
+    ],
+    "decoys": [
+      "rarely",
+      "falsely"
+    ],
+    "hebrew": "בנאמנות"
   },
   {
     "word": "autumn",
@@ -30333,16 +30522,43 @@
     "hebrew": "עצלן"
   },
   {
-    "lemma": "hello",
-    "level": 4,
-    "chillSentence": "She waved her hand and said hello to the driver.",
-    "sharpSentence": "The software displays a standard hello message upon initializing the primary network connection protocol.",
-    "l2Rephrase": "A friendly greeting when meeting someone",
-    "synonymDistractors": [
-      "A goodbye gesture",
-      "An expression of doubt"
+    "word": "hello",
+    "difficulty": 4,
+    "sentences": [
+      "She said hello to the neighbor.",
+      "Wave and say hello to the guests.",
+      "He answered the phone with a cheerful hello."
     ],
-    "l1Hebrew": "שלום"
+    "plainMeaning": "a word you say when you meet someone",
+    "everyday": "greeting",
+    "everydays": [
+      "hi",
+      "hi",
+      "hi"
+    ],
+    "trueMeaningPair": {
+      "correct": "She said hi to the neighbor.",
+      "flippedLogic": "She said goodbye to the neighbor."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She said hi to the neighbor.",
+        "flippedLogic": "She said goodbye to the neighbor."
+      },
+      {
+        "correct": "Wave and say hi to the guests.",
+        "flippedLogic": "Wave and say sorry to the guests."
+      },
+      {
+        "correct": "He answered the phone with a cheerful hi.",
+        "flippedLogic": "He answered the phone with a cheerful goodbye."
+      }
+    ],
+    "decoys": [
+      "goodbye",
+      "sorry"
+    ],
+    "hebrew": "שלום"
   },
   {
     "word": "hunger",

@@ -1,0 +1,274 @@
+[
+ {
+  "word": "hence",
+  "sentences": [
+   "She was tired, hence she slept early.",
+   "He lost his keys, hence he waited outside.",
+   "The road was icy, hence we drove slowly."
+  ],
+  "plainMeaning": "for that reason, as a result",
+  "everyday": "for that reason",
+  "everydays": [
+   "so",
+   "so",
+   "so"
+  ],
+  "hebrew": "לכן",
+  "decoys": [
+   "however",
+   "still"
+  ],
+  "pairs": [
+   [
+    "She was tired, so she slept early.",
+    "She was tired, however she slept early."
+   ],
+   [
+    "He lost his keys, so he waited outside.",
+    "He lost his keys, still he waited outside."
+   ],
+   [
+    "The road was icy, so we drove slowly.",
+    "The road was icy, however we drove slowly."
+   ]
+  ]
+ },
+ {
+  "word": "anymore",
+  "sentences": [
+   "I do not live there anymore.",
+   "She does not call me anymore.",
+   "They do not sell that bread anymore."
+  ],
+  "plainMeaning": "not any longer, as it was in the past",
+  "everyday": "any longer",
+  "everydays": [
+   "any longer",
+   "any longer",
+   "any longer"
+  ],
+  "hebrew": "עוד",
+  "decoys": [
+   "often",
+   "again"
+  ],
+  "pairs": [
+   [
+    "I do not live there any longer.",
+    "I do not live there often."
+   ],
+   [
+    "She does not call me any longer.",
+    "She does not call me again."
+   ],
+   [
+    "They do not sell that bread any longer.",
+    "They do not sell that bread often."
+   ]
+  ]
+ },
+ {
+  "word": "firstly",
+  "sentences": [
+   "I will firstly explain the rules.",
+   "We must firstly check the door.",
+   "She firstly washed the dishes."
+  ],
+  "plainMeaning": "as the first of several things",
+  "everyday": "as the first thing",
+  "everydays": [
+   "first",
+   "first",
+   "first"
+  ],
+  "hebrew": "ראשית",
+  "decoys": [
+   "finally",
+   "rarely"
+  ],
+  "pairs": [
+   [
+    "I will first explain the rules.",
+    "I will finally explain the rules."
+   ],
+   [
+    "We must first check the door.",
+    "We must rarely check the door."
+   ],
+   [
+    "She first washed the dishes.",
+    "She finally washed the dishes."
+   ]
+  ]
+ },
+ {
+  "word": "wherever",
+  "sentences": [
+   "Sit wherever you like.",
+   "He follows her wherever she goes.",
+   "Plant the seeds wherever there is sun."
+  ],
+  "plainMeaning": "in any place or every place that",
+  "everyday": "in any place",
+  "everydays": [
+   "anywhere",
+   "anywhere",
+   "anywhere"
+  ],
+  "hebrew": "בכל מקום",
+  "decoys": [
+   "nowhere",
+   "here"
+  ],
+  "pairs": [
+   [
+    "Sit anywhere you like.",
+    "Sit nowhere you like."
+   ],
+   [
+    "He follows her anywhere she goes.",
+    "He follows her here she goes."
+   ],
+   [
+    "Plant the seeds anywhere there is sun.",
+    "Plant the seeds nowhere there is sun."
+   ]
+  ]
+ },
+ {
+  "word": "faithfully",
+  "sentences": [
+   "She served the king faithfully.",
+   "The dog waited faithfully at the door.",
+   "He faithfully attends every game."
+  ],
+  "plainMeaning": "in a loyal way that can be trusted",
+  "everyday": "loyally",
+  "everydays": [
+   "loyally",
+   "loyally",
+   "loyally"
+  ],
+  "hebrew": "בנאמנות",
+  "decoys": [
+   "rarely",
+   "falsely"
+  ],
+  "pairs": [
+   [
+    "She served the king loyally.",
+    "She served the king falsely."
+   ],
+   [
+    "The dog waited loyally at the door.",
+    "The dog waited rarely at the door."
+   ],
+   [
+    "He loyally attends every game.",
+    "He rarely attends every game."
+   ]
+  ]
+ },
+ {
+  "word": "hello",
+  "sentences": [
+   "She said hello to the neighbor.",
+   "Wave and say hello to the guests.",
+   "He answered the phone with a cheerful hello."
+  ],
+  "plainMeaning": "a word you say when you meet someone",
+  "everyday": "greeting",
+  "everydays": [
+   "hi",
+   "hi",
+   "hi"
+  ],
+  "hebrew": "שלום",
+  "decoys": [
+   "goodbye",
+   "sorry"
+  ],
+  "pairs": [
+   [
+    "She said hi to the neighbor.",
+    "She said goodbye to the neighbor."
+   ],
+   [
+    "Wave and say hi to the guests.",
+    "Wave and say sorry to the guests."
+   ],
+   [
+    "He answered the phone with a cheerful hi.",
+    "He answered the phone with a cheerful goodbye."
+   ]
+  ]
+ },
+ {
+  "word": "altogether",
+  "sentences": [
+   "The trip cost five hundred dollars altogether.",
+   "She stopped smoking altogether.",
+   "He gave up the idea altogether."
+  ],
+  "plainMeaning": "in total, or completely",
+  "everyday": "in total",
+  "everydays": [
+   "in total",
+   "completely",
+   "completely"
+  ],
+  "hebrew": "בסך הכל",
+  "decoys": [
+   "partly",
+   "never"
+  ],
+  "pairs": [
+   [
+    "The trip cost five hundred dollars in total.",
+    "The trip cost five hundred dollars partly."
+   ],
+   [
+    "She stopped smoking completely.",
+    "She stopped smoking partly."
+   ],
+   [
+    "He gave up the idea completely.",
+    "He gave up the idea partly."
+   ]
+  ]
+ },
+ {
+  "word": "hopefully",
+  "sentences": [
+   "She waited hopefully by the phone.",
+   "He looked hopefully at the sky.",
+   "The boy smiled hopefully at his mother."
+  ],
+  "plainMeaning": "in a hopeful way, or I hope that",
+  "everyday": "with hope",
+  "everydays": [
+   "with hope",
+   "with hope",
+   "with hope"
+  ],
+  "hebrew": "בתקווה",
+  "decoys": [
+   "sadly",
+   "rarely"
+  ],
+  "pairs": [
+   [
+    "She waited with hope by the phone.",
+    "She waited sadly by the phone."
+   ],
+   [
+    "He looked with hope at the sky.",
+    "He looked sadly at the sky."
+   ],
+   [
+    "The boy smiled with hope at his mother.",
+    "The boy smiled sadly at his mother."
+   ]
+  ]
+ }
+]
