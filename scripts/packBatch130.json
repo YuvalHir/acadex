@@ -1,0 +1,274 @@
+[
+ {
+  "word": "motivation",
+  "sentences": [
+   "She lost her motivation to study.",
+   "Money was his only motivation.",
+   "The coach gave the team new motivation."
+  ],
+  "plainMeaning": "the reason or drive that makes you want to do something",
+  "everyday": "reason to act",
+  "everydays": [
+   "drive",
+   "reason",
+   "drive"
+  ],
+  "hebrew": "מוטיבציה",
+  "decoys": [
+   "laziness",
+   "result"
+  ],
+  "pairs": [
+   [
+    "She lost her drive to study.",
+    "She lost her laziness to study."
+   ],
+   [
+    "Money was his only reason.",
+    "Money was his only result."
+   ],
+   [
+    "The coach gave the team new drive.",
+    "The coach gave the team new laziness."
+   ]
+  ]
+ },
+ {
+  "word": "biological",
+  "sentences": [
+   "She studies the biological processes of plants.",
+   "He met his biological father last year.",
+   "The lab tests for biological danger."
+  ],
+  "plainMeaning": "related to living things and how they live",
+  "everyday": "of living things",
+  "everydays": [
+   "life",
+   "birth",
+   "living"
+  ],
+  "hebrew": "ביולוגי",
+  "decoys": [
+   "chemical",
+   "legal"
+  ],
+  "pairs": [
+   [
+    "She studies the life processes of plants.",
+    "She studies the legal processes of plants."
+   ],
+   [
+    "He met his birth father last year.",
+    "He met his legal father last year."
+   ],
+   [
+    "The lab tests for living danger.",
+    "The lab tests for legal danger."
+   ]
+  ]
+ },
+ {
+  "word": "flexible",
+  "sentences": [
+   "This wire is very flexible.",
+   "My boss has flexible hours.",
+   "Gymnasts need to be very flexible."
+  ],
+  "plainMeaning": "able to bend easily or change when needed",
+  "everyday": "easy to bend or change",
+  "everydays": [
+   "bendy",
+   "changeable",
+   "bendy"
+  ],
+  "hebrew": "גמיש",
+  "decoys": [
+   "rigid",
+   "heavy"
+  ],
+  "pairs": [
+   [
+    "This wire is very bendy.",
+    "This wire is very rigid."
+   ],
+   [
+    "My boss has changeable hours.",
+    "My boss has rigid hours."
+   ],
+   [
+    "Gymnasts need to be very bendy.",
+    "Gymnasts need to be very heavy."
+   ]
+  ]
+ },
+ {
+  "word": "experimental",
+  "sentences": [
+   "The lab built one experimental plane.",
+   "It is still in the experimental stage.",
+   "She tried one experimental drug."
+  ],
+  "plainMeaning": "used to test new ideas or ways of doing things",
+  "everyday": "used to test",
+  "everydays": [
+   "test",
+   "testing",
+   "test"
+  ],
+  "hebrew": "ניסיוני",
+  "decoys": [
+   "proven",
+   "common"
+  ],
+  "pairs": [
+   [
+    "The lab built one test plane.",
+    "The lab built one proven plane."
+   ],
+   [
+    "It is still in the testing stage.",
+    "It is still in the proven stage."
+   ],
+   [
+    "She tried one test drug.",
+    "She tried one proven drug."
+   ]
+  ]
+ },
+ {
+  "word": "institutional",
+  "sentences": [
+   "The city faces institutional problems.",
+   "He lived in institutional care.",
+   "There is institutional support for artists."
+  ],
+  "plainMeaning": "of or about a big organization such as a school or bank",
+  "everyday": "of big organizations",
+  "everydays": [
+   "system",
+   "group",
+   "group"
+  ],
+  "hebrew": "מוסדי",
+  "decoys": [
+   "private",
+   "personal"
+  ],
+  "pairs": [
+   [
+    "The city faces system problems.",
+    "The city faces private problems."
+   ],
+   [
+    "He lived in group care.",
+    "He lived in personal care."
+   ],
+   [
+    "There is group support for artists.",
+    "There is personal support for artists."
+   ]
+  ]
+ },
+ {
+  "word": "functional",
+  "sentences": [
+   "The old machine is still functional.",
+   "The room is simple but functional.",
+   "Is the elevator functional today?"
+  ],
+  "plainMeaning": "working properly or made to be useful",
+  "everyday": "able to work",
+  "everydays": [
+   "working",
+   "practical",
+   "working"
+  ],
+  "hebrew": "פונקציונלי",
+  "decoys": [
+   "broken",
+   "pretty"
+  ],
+  "pairs": [
+   [
+    "The old machine is still working.",
+    "The old machine is still broken."
+   ],
+   [
+    "The room is simple but practical.",
+    "The room is simple but pretty."
+   ],
+   [
+    "Is the elevator working today?",
+    "Is the elevator broken today?"
+   ]
+  ]
+ },
+ {
+  "word": "structural",
+  "sentences": [
+   "The bridge has structural damage.",
+   "They found a structural problem.",
+   "We need structural changes to the plan."
+  ],
+  "plainMeaning": "related to the way something is built or put together",
+  "everyday": "of how it is built",
+  "everydays": [
+   "building",
+   "building",
+   "basic"
+  ],
+  "hebrew": "מבני",
+  "decoys": [
+   "cosmetic",
+   "tiny"
+  ],
+  "pairs": [
+   [
+    "The bridge has building damage.",
+    "The bridge has cosmetic damage."
+   ],
+   [
+    "They found a building problem.",
+    "They found a cosmetic problem."
+   ],
+   [
+    "We need basic changes to the plan.",
+    "We need cosmetic changes to the plan."
+   ]
+  ]
+ },
+ {
+  "word": "theoretical",
+  "sentences": [
+   "This is only theoretical talk.",
+   "She works in theoretical physics.",
+   "The risk is theoretical for now."
+  ],
+  "plainMeaning": "based on ideas and not on real experience",
+  "everyday": "based on ideas",
+  "everydays": [
+   "idea",
+   "idea",
+   "possible"
+  ],
+  "hebrew": "תיאורטי",
+  "decoys": [
+   "practical",
+   "real"
+  ],
+  "pairs": [
+   [
+    "This is only idea talk.",
+    "This is only practical talk."
+   ],
+   [
+    "She works in idea physics.",
+    "She works in practical physics."
+   ],
+   [
+    "The risk is possible for now.",
+    "The risk is real for now."
+   ]
+  ]
+ }
+]

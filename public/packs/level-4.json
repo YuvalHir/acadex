@@ -22904,16 +22904,43 @@
     "hebrew": "לזהור"
   },
   {
-    "lemma": "motivation",
-    "level": 4,
-    "chillSentence": "Her main motivation for running is staying healthy.",
-    "sharpSentence": "Intrinsic motivation correlates strongly with long-term academic persistence and higher cognitive engagement.",
-    "l2Rephrase": "reason for doing something",
-    "synonymDistractors": [
-      "physical exhaustion",
-      "random movement"
+    "word": "motivation",
+    "difficulty": 4,
+    "sentences": [
+      "She lost her motivation to study.",
+      "Money was his only motivation.",
+      "The coach gave the team new motivation."
     ],
-    "l1Hebrew": "מוטיבציה"
+    "plainMeaning": "the reason or drive that makes you want to do something",
+    "everyday": "reason to act",
+    "everydays": [
+      "drive",
+      "reason",
+      "drive"
+    ],
+    "trueMeaningPair": {
+      "correct": "She lost her drive to study.",
+      "flippedLogic": "She lost her laziness to study."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She lost her drive to study.",
+        "flippedLogic": "She lost her laziness to study."
+      },
+      {
+        "correct": "Money was his only reason.",
+        "flippedLogic": "Money was his only result."
+      },
+      {
+        "correct": "The coach gave the team new drive.",
+        "flippedLogic": "The coach gave the team new laziness."
+      }
+    ],
+    "decoys": [
+      "laziness",
+      "result"
+    ],
+    "hebrew": "מוטיבציה"
   },
   {
     "word": "romantic",
@@ -23825,16 +23852,43 @@
     "hebrew": "סכין"
   },
   {
-    "lemma": "biological",
-    "level": 4,
-    "chillSentence": "They studied biological processes during the high school science class.",
-    "sharpSentence": "The laboratory analyzed biological samples to detect any traces of the pathogen.",
-    "l2Rephrase": "Related to living things and organisms.",
-    "synonymDistractors": [
-      "Digital computer data",
-      "Synthetic chemical compound"
+    "word": "biological",
+    "difficulty": 4,
+    "sentences": [
+      "She studies the biological processes of plants.",
+      "He met his biological father last year.",
+      "The lab tests for biological danger."
     ],
-    "l1Hebrew": "ביולוגי"
+    "plainMeaning": "related to living things and how they live",
+    "everyday": "of living things",
+    "everydays": [
+      "life",
+      "birth",
+      "living"
+    ],
+    "trueMeaningPair": {
+      "correct": "She studies the life processes of plants.",
+      "flippedLogic": "She studies the legal processes of plants."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She studies the life processes of plants.",
+        "flippedLogic": "She studies the legal processes of plants."
+      },
+      {
+        "correct": "He met his birth father last year.",
+        "flippedLogic": "He met his legal father last year."
+      },
+      {
+        "correct": "The lab tests for living danger.",
+        "flippedLogic": "The lab tests for legal danger."
+      }
+    ],
+    "decoys": [
+      "chemical",
+      "legal"
+    ],
+    "hebrew": "ביולוגי"
   },
   {
     "lemma": "consume",
@@ -25946,17 +26000,43 @@
     "hebrew": "מסנן"
   },
   {
-    "lemma": "flexible",
-    "level": 4,
-    "currentLevel": 4,
-    "chillSentence": "My schedule is pretty flexible this week if you want to meet.",
-    "sharpSentence": "Polymers exhibit flexible molecular structures that adapt well under mechanical stress.",
-    "l2Rephrase": "Able to bend or change easily.",
-    "synonymDistractors": [
-      "completely rigid",
-      "fragile object"
+    "word": "flexible",
+    "difficulty": 4,
+    "sentences": [
+      "This wire is very flexible.",
+      "My boss has flexible hours.",
+      "Gymnasts need to be very flexible."
     ],
-    "l1Hebrew": "גמיש"
+    "plainMeaning": "able to bend easily or change when needed",
+    "everyday": "easy to bend or change",
+    "everydays": [
+      "bendy",
+      "changeable",
+      "bendy"
+    ],
+    "trueMeaningPair": {
+      "correct": "This wire is very bendy.",
+      "flippedLogic": "This wire is very rigid."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "This wire is very bendy.",
+        "flippedLogic": "This wire is very rigid."
+      },
+      {
+        "correct": "My boss has changeable hours.",
+        "flippedLogic": "My boss has rigid hours."
+      },
+      {
+        "correct": "Gymnasts need to be very bendy.",
+        "flippedLogic": "Gymnasts need to be very heavy."
+      }
+    ],
+    "decoys": [
+      "rigid",
+      "heavy"
+    ],
+    "hebrew": "גמיש"
   },
   {
     "word": "tent",
@@ -26719,28 +26799,82 @@
     "l1Hebrew": "הריון"
   },
   {
-    "lemma": "experimental",
-    "level": 4,
-    "chillSentence": "We tried an experimental new recipe for dinner last night.",
-    "sharpSentence": "The research team published experimental data confirming the validity of the quantum hypothesis.",
-    "l2Rephrase": "based on untested new methods",
-    "synonymDistractors": [
-      "proven traditional",
-      "completely obsolete"
+    "word": "experimental",
+    "difficulty": 4,
+    "sentences": [
+      "The lab built one experimental plane.",
+      "It is still in the experimental stage.",
+      "She tried one experimental drug."
     ],
-    "l1Hebrew": "ניסיוני"
+    "plainMeaning": "used to test new ideas or ways of doing things",
+    "everyday": "used to test",
+    "everydays": [
+      "test",
+      "testing",
+      "test"
+    ],
+    "trueMeaningPair": {
+      "correct": "The lab built one test plane.",
+      "flippedLogic": "The lab built one proven plane."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The lab built one test plane.",
+        "flippedLogic": "The lab built one proven plane."
+      },
+      {
+        "correct": "It is still in the testing stage.",
+        "flippedLogic": "It is still in the proven stage."
+      },
+      {
+        "correct": "She tried one test drug.",
+        "flippedLogic": "She tried one proven drug."
+      }
+    ],
+    "decoys": [
+      "proven",
+      "common"
+    ],
+    "hebrew": "ניסיוני"
   },
   {
-    "lemma": "institutional",
-    "level": 4,
-    "chillSentence": "The museum is an important institutional pillar in our city.",
-    "sharpSentence": "Sociologists study systemic inequality maintained by deep-rooted institutional policies and practices.",
-    "l2Rephrase": "relating to a large organization",
-    "synonymDistractors": [
-      "personal casual",
-      "domestic private"
+    "word": "institutional",
+    "difficulty": 4,
+    "sentences": [
+      "The city faces institutional problems.",
+      "He lived in institutional care.",
+      "There is institutional support for artists."
     ],
-    "l1Hebrew": "מוסדי"
+    "plainMeaning": "of or about a big organization such as a school or bank",
+    "everyday": "of big organizations",
+    "everydays": [
+      "system",
+      "group",
+      "group"
+    ],
+    "trueMeaningPair": {
+      "correct": "The city faces system problems.",
+      "flippedLogic": "The city faces private problems."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The city faces system problems.",
+        "flippedLogic": "The city faces private problems."
+      },
+      {
+        "correct": "He lived in group care.",
+        "flippedLogic": "He lived in personal care."
+      },
+      {
+        "correct": "There is group support for artists.",
+        "flippedLogic": "There is personal support for artists."
+      }
+    ],
+    "decoys": [
+      "private",
+      "personal"
+    ],
+    "hebrew": "מוסדי"
   },
   {
     "word": "slice",
@@ -26959,16 +27093,43 @@
     "l1Hebrew": "להשעות"
   },
   {
-    "lemma": "functional",
-    "level": 4,
-    "chillSentence": "The old radio is still functional after all these years.",
-    "sharpSentence": "Magnetic resonance imaging maps functional brain activity by detecting changes in local blood flow.",
-    "l2Rephrase": "working properly and serving a purpose",
-    "synonymDistractors": [
-      "purely decorative",
-      "completely broken"
+    "word": "functional",
+    "difficulty": 4,
+    "sentences": [
+      "The old machine is still functional.",
+      "The room is simple but functional.",
+      "Is the elevator functional today?"
     ],
-    "l1Hebrew": "תפקודי"
+    "plainMeaning": "working properly or made to be useful",
+    "everyday": "able to work",
+    "everydays": [
+      "working",
+      "practical",
+      "working"
+    ],
+    "trueMeaningPair": {
+      "correct": "The old machine is still working.",
+      "flippedLogic": "The old machine is still broken."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The old machine is still working.",
+        "flippedLogic": "The old machine is still broken."
+      },
+      {
+        "correct": "The room is simple but practical.",
+        "flippedLogic": "The room is simple but pretty."
+      },
+      {
+        "correct": "Is the elevator working today?",
+        "flippedLogic": "Is the elevator broken today?"
+      }
+    ],
+    "decoys": [
+      "broken",
+      "pretty"
+    ],
+    "hebrew": "פונקציונלי"
   },
   {
     "word": "voluntary",
@@ -27244,16 +27405,43 @@
     "hebrew": "שרת"
   },
   {
-    "lemma": "structural",
-    "level": 4,
-    "chillSentence": "The old house needed major structural repairs after the storm.",
-    "sharpSentence": "Engineers discovered significant structural flaws in the bridge's load-bearing concrete pillars during the inspection.",
-    "l2Rephrase": "Relating to the built framework.",
-    "synonymDistractors": [
-      "Superficial surface",
-      "Temporary decoration"
+    "word": "structural",
+    "difficulty": 4,
+    "sentences": [
+      "The bridge has structural damage.",
+      "They found a structural problem.",
+      "We need structural changes to the plan."
     ],
-    "l1Hebrew": "מבני"
+    "plainMeaning": "related to the way something is built or put together",
+    "everyday": "of how it is built",
+    "everydays": [
+      "building",
+      "building",
+      "basic"
+    ],
+    "trueMeaningPair": {
+      "correct": "The bridge has building damage.",
+      "flippedLogic": "The bridge has cosmetic damage."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The bridge has building damage.",
+        "flippedLogic": "The bridge has cosmetic damage."
+      },
+      {
+        "correct": "They found a building problem.",
+        "flippedLogic": "They found a cosmetic problem."
+      },
+      {
+        "correct": "We need basic changes to the plan.",
+        "flippedLogic": "We need cosmetic changes to the plan."
+      }
+    ],
+    "decoys": [
+      "cosmetic",
+      "tiny"
+    ],
+    "hebrew": "מבני"
   },
   {
     "word": "fool",
@@ -27616,16 +27804,43 @@
     "hebrew": "מלכותי"
   },
   {
-    "lemma": "theoretical",
-    "level": 4,
-    "chillSentence": "Learning how to ride a bike is different from the theoretical idea of riding.",
-    "sharpSentence": "Physicists rely heavily on advanced mathematical models to validate their theoretical calculations regarding quantum entanglement.",
-    "l2Rephrase": "based on ideas rather than practice",
-    "synonymDistractors": [
-      "practical",
-      "physical"
+    "word": "theoretical",
+    "difficulty": 4,
+    "sentences": [
+      "This is only theoretical talk.",
+      "She works in theoretical physics.",
+      "The risk is theoretical for now."
     ],
-    "l1Hebrew": "תיאורטי"
+    "plainMeaning": "based on ideas and not on real experience",
+    "everyday": "based on ideas",
+    "everydays": [
+      "idea",
+      "idea",
+      "possible"
+    ],
+    "trueMeaningPair": {
+      "correct": "This is only idea talk.",
+      "flippedLogic": "This is only practical talk."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "This is only idea talk.",
+        "flippedLogic": "This is only practical talk."
+      },
+      {
+        "correct": "She works in idea physics.",
+        "flippedLogic": "She works in practical physics."
+      },
+      {
+        "correct": "The risk is possible for now.",
+        "flippedLogic": "The risk is real for now."
+      }
+    ],
+    "decoys": [
+      "practical",
+      "real"
+    ],
+    "hebrew": "תיאורטי"
   },
   {
     "word": "curtain",
