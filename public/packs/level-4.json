@@ -20148,16 +20148,43 @@
     "hebrew": "עז"
   },
   {
-    "lemma": "inquiry",
-    "level": 4,
-    "chillSentence": "I sent an email inquiry about the delivery status.",
-    "sharpSentence": "The parliamentary inquiry focuses on systemic vulnerabilities in digital infrastructure security.",
-    "l2Rephrase": "an official investigation or question",
-    "synonymDistractors": [
-      "random guess",
-      "firm statement"
+    "word": "inquiry",
+    "difficulty": 4,
+    "sentences": [
+      "The police started the inquiry into the fire.",
+      "Her inquiry about the price got no reply.",
+      "The school held a public inquiry."
     ],
-    "l1Hebrew": "חקירה, בירור"
+    "plainMeaning": "a formal question or search for facts",
+    "everyday": "careful questioning",
+    "everydays": [
+      "investigation",
+      "question",
+      "review"
+    ],
+    "trueMeaningPair": {
+      "correct": "The police started the investigation into the fire.",
+      "flippedLogic": "The police started the answer into the fire."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The police started the investigation into the fire.",
+        "flippedLogic": "The police started the answer into the fire."
+      },
+      {
+        "correct": "Her question about the price got no reply.",
+        "flippedLogic": "Her order about the price got no reply."
+      },
+      {
+        "correct": "The school held a public review.",
+        "flippedLogic": "The school held a public order."
+      }
+    ],
+    "decoys": [
+      "answer",
+      "order"
+    ],
+    "hebrew": "בירור"
   },
   {
     "lemma": "resign",
@@ -20364,16 +20391,43 @@
     "hebrew": "הומור"
   },
   {
-    "lemma": "limitation",
-    "level": 4,
-    "chillSentence": "Every phone battery has a limitation on how long it lasts.",
-    "sharpSentence": "Bandwidth limitation remains a primary bottleneck for high-resolution video streaming across rural networks.",
-    "l2Rephrase": "A restriction or boundary.",
-    "synonymDistractors": [
-      "Endless power",
-      "Total freedom"
+    "word": "limitation",
+    "difficulty": 4,
+    "sentences": [
+      "The software has one big limitation.",
+      "There is no limitation on speech here.",
+      "His shyness was a limitation at work."
     ],
-    "l1Hebrew": "הגבלה"
+    "plainMeaning": "a rule, fact, or weakness that limits what can be done",
+    "everyday": "thing that limits",
+    "everydays": [
+      "weakness",
+      "limit",
+      "handicap"
+    ],
+    "trueMeaningPair": {
+      "correct": "The software has one big weakness.",
+      "flippedLogic": "The software has one big gift."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The software has one big weakness.",
+        "flippedLogic": "The software has one big gift."
+      },
+      {
+        "correct": "There is no limit on speech here.",
+        "flippedLogic": "There is no freedom on speech here."
+      },
+      {
+        "correct": "His shyness was a handicap at work.",
+        "flippedLogic": "His shyness was a gift at work."
+      }
+    ],
+    "decoys": [
+      "freedom",
+      "gift"
+    ],
+    "hebrew": "מגבלה"
   },
   {
     "lemma": "indication",
@@ -20646,16 +20700,43 @@
     "hebrew": "פחמן"
   },
   {
-    "lemma": "regulate",
-    "level": 4,
-    "chillSentence": "New rules will regulate traffic flow near the school.",
-    "sharpSentence": "Homeostasis mechanisms regulate internal body temperature under varying environmental conditions.",
-    "l2Rephrase": "control with rules",
-    "synonymDistractors": [
-      "ignore completely",
-      "break apart"
+    "word": "regulate",
+    "difficulty": 4,
+    "sentences": [
+      "The government will regulate the price of milk.",
+      "The heart helps regulate blood flow.",
+      "Thermostats regulate the heat in a room."
     ],
-    "l1Hebrew": "וִסֵּת, הִתְאִים"
+    "plainMeaning": "to control something by rules or by a system",
+    "everyday": "control by rules",
+    "everydays": [
+      "control",
+      "manage",
+      "adjust"
+    ],
+    "trueMeaningPair": {
+      "correct": "The government will control the price of milk.",
+      "flippedLogic": "The government will ignore the price of milk."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The government will control the price of milk.",
+        "flippedLogic": "The government will ignore the price of milk."
+      },
+      {
+        "correct": "The heart helps manage blood flow.",
+        "flippedLogic": "The heart helps break blood flow."
+      },
+      {
+        "correct": "Thermostats adjust the heat in a room.",
+        "flippedLogic": "Thermostats ignore the heat in a room."
+      }
+    ],
+    "decoys": [
+      "ignore",
+      "break"
+    ],
+    "hebrew": "להסדיר"
   },
   {
     "word": "cheese",
@@ -20697,16 +20778,43 @@
     "hebrew": "גבינה"
   },
   {
-    "lemma": "trigger",
-    "level": 4,
-    "chillSentence": "Loud noises always trigger our dog to bark loudly.",
-    "sharpSentence": "Certain proteins can trigger specific immune responses within the human body.",
-    "l2Rephrase": "cause something to happen",
-    "synonymDistractors": [
-      "stop entirely",
-      "hide away"
+    "word": "trigger",
+    "difficulty": 4,
+    "sentences": [
+      "Peanuts can trigger an allergy.",
+      "The smoke will trigger the alarm.",
+      "Stress may trigger headaches."
     ],
-    "l1Hebrew": "הִפְעִיל, הֵעִיר (הֶעֱלָה מֵהַהַתְחָלָה)"
+    "plainMeaning": "to cause something to start or happen",
+    "everyday": "set off",
+    "everydays": [
+      "set off",
+      "set off",
+      "cause"
+    ],
+    "trueMeaningPair": {
+      "correct": "Peanuts can set off an allergy.",
+      "flippedLogic": "Peanuts can stop an allergy."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Peanuts can set off an allergy.",
+        "flippedLogic": "Peanuts can stop an allergy."
+      },
+      {
+        "correct": "The smoke will set off the alarm.",
+        "flippedLogic": "The smoke will prevent the alarm."
+      },
+      {
+        "correct": "Stress may cause headaches.",
+        "flippedLogic": "Stress may prevent headaches."
+      }
+    ],
+    "decoys": [
+      "stop",
+      "prevent"
+    ],
+    "hebrew": "להפעיל"
   },
   {
     "word": "pipe",
@@ -21228,16 +21336,43 @@
     "hebrew": "ככל הנראה"
   },
   {
-    "lemma": "bless",
-    "level": 4,
-    "chillSentence": "Grandma always said God bless you when you sneezed.",
-    "sharpSentence": "Cultural traditions often require community elders to bless the harvest before distribution.",
-    "l1Hebrew": "לְבָרֵךְ",
-    "l2Rephrase": "Invoke divine favor or protection.",
-    "synonymDistractors": [
-      "curse someone",
-      "criticize loudly"
-    ]
+    "word": "bless",
+    "difficulty": 4,
+    "sentences": [
+      "The priest will bless the new house.",
+      "May God bless you and your family.",
+      "Grandma will bless the children before the trip."
+    ],
+    "plainMeaning": "to ask a god to protect or favor someone or something",
+    "everyday": "ask for holy protection",
+    "everydays": [
+      "make holy",
+      "protect",
+      "protect"
+    ],
+    "trueMeaningPair": {
+      "correct": "The priest will make holy the new house.",
+      "flippedLogic": "The priest will curse the new house."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The priest will make holy the new house.",
+        "flippedLogic": "The priest will curse the new house."
+      },
+      {
+        "correct": "May God protect you and your family.",
+        "flippedLogic": "May God curse you and your family."
+      },
+      {
+        "correct": "Grandma will protect the children before the trip.",
+        "flippedLogic": "Grandma will curse the children before the trip."
+      }
+    ],
+    "decoys": [
+      "curse",
+      "ignore"
+    ],
+    "hebrew": "לברך"
   },
   {
     "word": "airline",
@@ -21369,16 +21504,43 @@
     "hebrew": "חבר מושבעים"
   },
   {
-    "lemma": "cooperation",
-    "level": 4,
-    "chillSentence": "Thank you for your cooperation during this difficult project.",
-    "sharpSentence": "International cooperation is essential for addressing global climate change challenges effectively.",
-    "l1Hebrew": "שִׁתּוּף פְּעֻלָּה",
-    "l2Rephrase": "Working together toward common goals.",
-    "synonymDistractors": [
-      "fierce competition",
-      "isolated effort"
-    ]
+    "word": "cooperation",
+    "difficulty": 4,
+    "sentences": [
+      "Success needs cooperation.",
+      "Thank you for your cooperation.",
+      "The two countries work in cooperation."
+    ],
+    "plainMeaning": "the act of working together toward the same goal",
+    "everyday": "working together",
+    "everydays": [
+      "teamwork",
+      "help",
+      "partnership"
+    ],
+    "trueMeaningPair": {
+      "correct": "Success needs teamwork.",
+      "flippedLogic": "Success needs conflict."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Success needs teamwork.",
+        "flippedLogic": "Success needs conflict."
+      },
+      {
+        "correct": "Thank you for your help.",
+        "flippedLogic": "Thank you for your silence."
+      },
+      {
+        "correct": "The two countries work in partnership.",
+        "flippedLogic": "The two countries work in silence."
+      }
+    ],
+    "decoys": [
+      "conflict",
+      "silence"
+    ],
+    "hebrew": "שיתוף פעולה"
   },
   {
     "word": "civilian",
@@ -21851,16 +22013,43 @@
     "hebrew": "תפוח אדמה"
   },
   {
-    "lemma": "narrative",
-    "level": 4,
-    "chillSentence": "The author used a gripping narrative to keep us reading.",
-    "sharpSentence": "The historian examined how political propaganda shaped the dominant national narrative.",
-    "l2Rephrase": "A spoken or written account of events",
-    "synonymDistractors": [
-      "raw data",
-      "math formula"
+    "word": "narrative",
+    "difficulty": 4,
+    "sentences": [
+      "The writer used a simple narrative.",
+      "Her narrative kept us interested.",
+      "The book tells a sad narrative of war."
     ],
-    "l1Hebrew": "נָרָטִיב"
+    "plainMeaning": "a spoken or written account of connected events",
+    "everyday": "story that is told",
+    "everydays": [
+      "story",
+      "story",
+      "story"
+    ],
+    "trueMeaningPair": {
+      "correct": "The writer used a simple story.",
+      "flippedLogic": "The writer used a simple recipe."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The writer used a simple story.",
+        "flippedLogic": "The writer used a simple recipe."
+      },
+      {
+        "correct": "Her story kept us interested.",
+        "flippedLogic": "Her recipe kept us interested."
+      },
+      {
+        "correct": "The book tells a sad story of war.",
+        "flippedLogic": "The book tells a sad map of war."
+      }
+    ],
+    "decoys": [
+      "recipe",
+      "map"
+    ],
+    "hebrew": "סיפור"
   },
   {
     "word": "tissue",
@@ -22340,16 +22529,43 @@
     "hebrew": "להתפלל"
   },
   {
-    "lemma": "championship",
-    "level": 4,
-    "chillSentence": "Our school basketball team finally won the regional championship last night.",
-    "sharpSentence": "Winning the global robotics championship requires advanced coding and flawless mechanical engineering.",
-    "l2Rephrase": "A competition to find the best team.",
-    "synonymDistractors": [
-      "practice session",
-      "friendly match"
+    "word": "championship",
+    "difficulty": 4,
+    "sentences": [
+      "Our team won the championship.",
+      "The championship starts on Saturday.",
+      "She dreams of winning a championship."
     ],
-    "l1Hebrew": "אליפות"
+    "plainMeaning": "a contest to decide who is the best",
+    "everyday": "contest for the top title",
+    "everydays": [
+      "title",
+      "big contest",
+      "title"
+    ],
+    "trueMeaningPair": {
+      "correct": "Our team won the title.",
+      "flippedLogic": "Our team won the lesson."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Our team won the title.",
+        "flippedLogic": "Our team won the lesson."
+      },
+      {
+        "correct": "The big contest starts on Saturday.",
+        "flippedLogic": "The lesson starts on Saturday."
+      },
+      {
+        "correct": "She dreams of winning a title.",
+        "flippedLogic": "She dreams of winning a breakfast."
+      }
+    ],
+    "decoys": [
+      "breakfast",
+      "lesson"
+    ],
+    "hebrew": "אליפות"
   },
   {
     "word": "servant",

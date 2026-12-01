@@ -1,0 +1,274 @@
+[
+ {
+  "word": "narrative",
+  "sentences": [
+   "The writer used a simple narrative.",
+   "Her narrative kept us interested.",
+   "The book tells a sad narrative of war."
+  ],
+  "plainMeaning": "a spoken or written account of connected events",
+  "everyday": "story that is told",
+  "everydays": [
+   "story",
+   "story",
+   "story"
+  ],
+  "hebrew": "סיפור",
+  "decoys": [
+   "recipe",
+   "map"
+  ],
+  "pairs": [
+   [
+    "The writer used a simple story.",
+    "The writer used a simple recipe."
+   ],
+   [
+    "Her story kept us interested.",
+    "Her recipe kept us interested."
+   ],
+   [
+    "The book tells a sad story of war.",
+    "The book tells a sad map of war."
+   ]
+  ]
+ },
+ {
+  "word": "championship",
+  "sentences": [
+   "Our team won the championship.",
+   "The championship starts on Saturday.",
+   "She dreams of winning a championship."
+  ],
+  "plainMeaning": "a contest to decide who is the best",
+  "everyday": "contest for the top title",
+  "everydays": [
+   "title",
+   "big contest",
+   "title"
+  ],
+  "hebrew": "אליפות",
+  "decoys": [
+   "breakfast",
+   "lesson"
+  ],
+  "pairs": [
+   [
+    "Our team won the title.",
+    "Our team won the lesson."
+   ],
+   [
+    "The big contest starts on Saturday.",
+    "The lesson starts on Saturday."
+   ],
+   [
+    "She dreams of winning a title.",
+    "She dreams of winning a breakfast."
+   ]
+  ]
+ },
+ {
+  "word": "cooperation",
+  "sentences": [
+   "Success needs cooperation.",
+   "Thank you for your cooperation.",
+   "The two countries work in cooperation."
+  ],
+  "plainMeaning": "the act of working together toward the same goal",
+  "everyday": "working together",
+  "everydays": [
+   "teamwork",
+   "help",
+   "partnership"
+  ],
+  "hebrew": "שיתוף פעולה",
+  "decoys": [
+   "conflict",
+   "silence"
+  ],
+  "pairs": [
+   [
+    "Success needs teamwork.",
+    "Success needs conflict."
+   ],
+   [
+    "Thank you for your help.",
+    "Thank you for your silence."
+   ],
+   [
+    "The two countries work in partnership.",
+    "The two countries work in silence."
+   ]
+  ]
+ },
+ {
+  "word": "inquiry",
+  "sentences": [
+   "The police started the inquiry into the fire.",
+   "Her inquiry about the price got no reply.",
+   "The school held a public inquiry."
+  ],
+  "plainMeaning": "a formal question or search for facts",
+  "everyday": "careful questioning",
+  "everydays": [
+   "investigation",
+   "question",
+   "review"
+  ],
+  "hebrew": "בירור",
+  "decoys": [
+   "answer",
+   "order"
+  ],
+  "pairs": [
+   [
+    "The police started the investigation into the fire.",
+    "The police started the answer into the fire."
+   ],
+   [
+    "Her question about the price got no reply.",
+    "Her order about the price got no reply."
+   ],
+   [
+    "The school held a public review.",
+    "The school held a public order."
+   ]
+  ]
+ },
+ {
+  "word": "limitation",
+  "sentences": [
+   "The software has one big limitation.",
+   "There is no limitation on speech here.",
+   "His shyness was a limitation at work."
+  ],
+  "plainMeaning": "a rule, fact, or weakness that limits what can be done",
+  "everyday": "thing that limits",
+  "everydays": [
+   "weakness",
+   "limit",
+   "handicap"
+  ],
+  "hebrew": "מגבלה",
+  "decoys": [
+   "freedom",
+   "gift"
+  ],
+  "pairs": [
+   [
+    "The software has one big weakness.",
+    "The software has one big gift."
+   ],
+   [
+    "There is no limit on speech here.",
+    "There is no freedom on speech here."
+   ],
+   [
+    "His shyness was a handicap at work.",
+    "His shyness was a gift at work."
+   ]
+  ]
+ },
+ {
+  "word": "regulate",
+  "sentences": [
+   "The government will regulate the price of milk.",
+   "The heart helps regulate blood flow.",
+   "Thermostats regulate the heat in a room."
+  ],
+  "plainMeaning": "to control something by rules or by a system",
+  "everyday": "control by rules",
+  "everydays": [
+   "control",
+   "manage",
+   "adjust"
+  ],
+  "hebrew": "להסדיר",
+  "decoys": [
+   "ignore",
+   "break"
+  ],
+  "pairs": [
+   [
+    "The government will control the price of milk.",
+    "The government will ignore the price of milk."
+   ],
+   [
+    "The heart helps manage blood flow.",
+    "The heart helps break blood flow."
+   ],
+   [
+    "Thermostats adjust the heat in a room.",
+    "Thermostats ignore the heat in a room."
+   ]
+  ]
+ },
+ {
+  "word": "trigger",
+  "sentences": [
+   "Peanuts can trigger an allergy.",
+   "The smoke will trigger the alarm.",
+   "Stress may trigger headaches."
+  ],
+  "plainMeaning": "to cause something to start or happen",
+  "everyday": "set off",
+  "everydays": [
+   "set off",
+   "set off",
+   "cause"
+  ],
+  "hebrew": "להפעיל",
+  "decoys": [
+   "stop",
+   "prevent"
+  ],
+  "pairs": [
+   [
+    "Peanuts can set off an allergy.",
+    "Peanuts can stop an allergy."
+   ],
+   [
+    "The smoke will set off the alarm.",
+    "The smoke will prevent the alarm."
+   ],
+   [
+    "Stress may cause headaches.",
+    "Stress may prevent headaches."
+   ]
+  ]
+ },
+ {
+  "word": "bless",
+  "sentences": [
+   "The priest will bless the new house.",
+   "May God bless you and your family.",
+   "Grandma will bless the children before the trip."
+  ],
+  "plainMeaning": "to ask a god to protect or favor someone or something",
+  "everyday": "ask for holy protection",
+  "everydays": [
+   "make holy",
+   "protect",
+   "protect"
+  ],
+  "hebrew": "לברך",
+  "decoys": [
+   "curse",
+   "ignore"
+  ],
+  "pairs": [
+   [
+    "The priest will make holy the new house.",
+    "The priest will curse the new house."
+   ],
+   [
+    "May God protect you and your family.",
+    "May God curse you and your family."
+   ],
+   [
+    "Grandma will protect the children before the trip.",
+    "Grandma will curse the children before the trip."
+   ]
+  ]
+ }
+]
