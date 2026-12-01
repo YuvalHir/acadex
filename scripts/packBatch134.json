@@ -1,0 +1,274 @@
+[
+ {
+  "word": "pregnant",
+  "sentences": [
+   "She is six months pregnant.",
+   "The pregnant woman sat down.",
+   "My sister is pregnant again."
+  ],
+  "plainMeaning": "having a baby growing inside the body",
+  "everyday": "expecting a baby",
+  "everydays": [
+   "expecting",
+   "expecting",
+   "expecting"
+  ],
+  "hebrew": "בהריון",
+  "decoys": [
+   "sleepy",
+   "tall"
+  ],
+  "pairs": [
+   [
+    "She is six months expecting.",
+    "She is six months tall."
+   ],
+   [
+    "The expecting woman sat down.",
+    "The tall woman sat down."
+   ],
+   [
+    "My sister is expecting again.",
+    "My sister is sleepy again."
+   ]
+  ]
+ },
+ {
+  "word": "pregnancy",
+  "sentences": [
+   "Her pregnancy was easy.",
+   "She felt tired during her pregnancy.",
+   "The doctor checks every pregnancy closely."
+  ],
+  "plainMeaning": "the time when a baby is growing inside a woman",
+  "everyday": "time of expecting",
+  "everydays": [
+   "time expecting",
+   "time expecting",
+   "time of carrying a baby"
+  ],
+  "hebrew": "היריון",
+  "decoys": [
+   "birth",
+   "illness"
+  ],
+  "pairs": [
+   [
+    "Her time expecting was easy.",
+    "Her illness was easy."
+   ],
+   [
+    "She felt tired during her time expecting.",
+    "She felt tired during her birth."
+   ],
+   [
+    "The doctor checks every time of carrying a baby closely.",
+    "The doctor checks every illness closely."
+   ]
+  ]
+ },
+ {
+  "word": "boom",
+  "sentences": [
+   "The city had a building boom.",
+   "We heard a loud boom outside.",
+   "The tourist boom helped the hotels."
+  ],
+  "plainMeaning": "a sudden rise in business or activity, or a loud deep sound",
+  "everyday": "sudden growth",
+  "everydays": [
+   "rush",
+   "bang",
+   "rush"
+  ],
+  "hebrew": "בום",
+  "decoys": [
+   "crash",
+   "whisper"
+  ],
+  "pairs": [
+   [
+    "The city had a building rush.",
+    "The city had a building crash."
+   ],
+   [
+    "We heard a loud bang outside.",
+    "We heard a loud whisper outside."
+   ],
+   [
+    "The tourist rush helped the hotels.",
+    "The tourist crash helped the hotels."
+   ]
+  ]
+ },
+ {
+  "word": "twist",
+  "sentences": [
+   "Please twist the lid off the jar.",
+   "Do not twist your ankle.",
+   "He will twist the wire into a ring."
+  ],
+  "plainMeaning": "to turn or bend something by rotating it",
+  "everyday": "turn sharply",
+  "everydays": [
+   "turn",
+   "turn",
+   "bend"
+  ],
+  "hebrew": "לסובב",
+  "decoys": [
+   "straighten",
+   "drop"
+  ],
+  "pairs": [
+   [
+    "Please turn the lid off the jar.",
+    "Please straighten the lid off the jar."
+   ],
+   [
+    "Do not turn your ankle.",
+    "Do not drop your ankle."
+   ],
+   [
+    "He will bend the wire into a ring.",
+    "He will drop the wire into a ring."
+   ]
+  ]
+ },
+ {
+  "word": "embrace",
+  "sentences": [
+   "They embrace when they meet.",
+   "She ran to embrace her brother.",
+   "Parents embrace their children at the gate."
+  ],
+  "plainMeaning": "to hold someone close in your arms",
+  "everyday": "hold in your arms",
+  "everydays": [
+   "hug",
+   "hug",
+   "hug"
+  ],
+  "hebrew": "לחבק",
+  "decoys": [
+   "push",
+   "ignore"
+  ],
+  "pairs": [
+   [
+    "They hug when they meet.",
+    "They push when they meet."
+   ],
+   [
+    "She ran to hug her brother.",
+    "She ran to ignore her brother."
+   ],
+   [
+    "Parents hug their children at the gate.",
+    "Parents ignore their children at the gate."
+   ]
+  ]
+ },
+ {
+  "word": "resign",
+  "sentences": [
+   "The manager will resign on Friday.",
+   "He chose to resign after the mistake.",
+   "Two workers may resign this month."
+  ],
+  "plainMeaning": "to officially say that you are leaving your job",
+  "everyday": "leave a job",
+  "everydays": [
+   "quit",
+   "quit",
+   "quit"
+  ],
+  "hebrew": "להתפטר",
+  "decoys": [
+   "hire",
+   "promote"
+  ],
+  "pairs": [
+   [
+    "The manager will quit on Friday.",
+    "The manager will hire on Friday."
+   ],
+   [
+    "He chose to quit after the mistake.",
+    "He chose to promote after the mistake."
+   ],
+   [
+    "Two workers may quit this month.",
+    "Two workers may hire this month."
+   ]
+  ]
+ },
+ {
+  "word": "compose",
+  "sentences": [
+   "He likes to compose songs at night.",
+   "She will compose a letter to the mayor.",
+   "Mozart began to compose at age five."
+  ],
+  "plainMeaning": "to write a piece of music or a letter",
+  "everyday": "write music",
+  "everydays": [
+   "write",
+   "write",
+   "write music"
+  ],
+  "hebrew": "להלחין",
+  "decoys": [
+   "erase",
+   "sing"
+  ],
+  "pairs": [
+   [
+    "He likes to write songs at night.",
+    "He likes to erase songs at night."
+   ],
+   [
+    "She will write a letter to the mayor.",
+    "She will erase a letter to the mayor."
+   ],
+   [
+    "Mozart began to write music at age five.",
+    "Mozart began to sing at age five."
+   ]
+  ]
+ },
+ {
+  "word": "dominate",
+  "sentences": [
+   "One company will dominate the market.",
+   "Tall players dominate the game.",
+   "He tries to dominate every talk."
+  ],
+  "plainMeaning": "to have the most power or control over others",
+  "everyday": "control",
+  "everydays": [
+   "control",
+   "rule",
+   "rule"
+  ],
+  "hebrew": "לשלוט",
+  "decoys": [
+   "follow",
+   "share"
+  ],
+  "pairs": [
+   [
+    "One company will control the market.",
+    "One company will follow the market."
+   ],
+   [
+    "Tall players rule the game.",
+    "Tall players share the game."
+   ],
+   [
+    "He tries to rule every talk.",
+    "He tries to share every talk."
+   ]
+  ]
+ }
+]
