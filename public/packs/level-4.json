@@ -16203,16 +16203,43 @@
     "hebrew": "מסילה"
   },
   {
-    "lemma": "motivate",
-    "level": 4,
-    "chillSentence": "Good music always helps motivate me during morning workout routines.",
-    "sharpSentence": "Financial incentives often motivate employees to increase their overall productivity levels.",
-    "l2Rephrase": "to give someone a reason to act",
-    "synonymDistractors": [
-      "to cause exhaustion",
-      "to create confusion"
+    "word": "motivate",
+    "difficulty": 4,
+    "sentences": [
+      "A good coach can motivate the team.",
+      "Rewards motivate children to study.",
+      "Music helps motivate me to exercise."
     ],
-    "l1Hebrew": "להניע"
+    "plainMeaning": "to make someone want to do something",
+    "everyday": "inspire to act",
+    "everydays": [
+      "inspire",
+      "encourage",
+      "inspire"
+    ],
+    "trueMeaningPair": {
+      "correct": "A good coach can inspire the team.",
+      "flippedLogic": "A good coach can bore the team."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A good coach can inspire the team.",
+        "flippedLogic": "A good coach can bore the team."
+      },
+      {
+        "correct": "Rewards encourage children to study.",
+        "flippedLogic": "Rewards scare children to study."
+      },
+      {
+        "correct": "Music helps inspire me to exercise.",
+        "flippedLogic": "Music helps scare me to exercise."
+      }
+    ],
+    "decoys": [
+      "bore",
+      "scare"
+    ],
+    "hebrew": "להניע"
   },
   {
     "word": "laboratory",
@@ -16938,16 +16965,43 @@
     "hebrew": "מברשת"
   },
   {
-    "lemma": "embarrass",
-    "level": 4,
-    "chillSentence": "Do not let minor mistakes embarrass you in public.",
-    "sharpSentence": "Complex technical failures can sometimes embarrass engineers during live system demonstrations.",
-    "l2Rephrase": "To make someone feel awkward",
-    "synonymDistractors": [
-      "to make proud",
-      "to comfort deeply"
+    "word": "embarrass",
+    "difficulty": 4,
+    "sentences": [
+      "Do not embarrass your sister in public.",
+      "His mistake will embarrass him.",
+      "Loud singing can embarrass teenagers."
     ],
-    "l1Hebrew": "להביך"
+    "plainMeaning": "to make someone feel shy, silly, or ashamed in front of others",
+    "everyday": "make feel ashamed",
+    "everydays": [
+      "shame",
+      "shame",
+      "make shy"
+    ],
+    "trueMeaningPair": {
+      "correct": "Do not shame your sister in public.",
+      "flippedLogic": "Do not praise your sister in public."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Do not shame your sister in public.",
+        "flippedLogic": "Do not praise your sister in public."
+      },
+      {
+        "correct": "His mistake will shame him.",
+        "flippedLogic": "His mistake will praise him."
+      },
+      {
+        "correct": "Loud singing can make shy teenagers.",
+        "flippedLogic": "Loud singing can comfort teenagers."
+      }
+    ],
+    "decoys": [
+      "praise",
+      "comfort"
+    ],
+    "hebrew": "לבייש"
   },
   {
     "word": "gallery",
@@ -20334,16 +20388,43 @@
     "l1Hebrew": "אינדיקציה / סימן"
   },
   {
-    "lemma": "stability",
-    "level": 4,
-    "chillSentence": "Finding a steady job brings financial stability to your life.",
-    "sharpSentence": "Economic stability relies heavily on controlled inflation rates and consistent market growth.",
-    "l2Rephrase": "The state of being steady.",
-    "synonymDistractors": [
-      "Constant motion",
-      "Total chaos"
+    "word": "stability",
+    "difficulty": 4,
+    "sentences": [
+      "The country needs stability.",
+      "A wide base gives the table stability.",
+      "Jobs bring stability to families."
     ],
-    "l1Hebrew": "יציבות"
+    "plainMeaning": "the state of being steady and not likely to change",
+    "everyday": "steadiness",
+    "everydays": [
+      "calm",
+      "steadiness",
+      "security"
+    ],
+    "trueMeaningPair": {
+      "correct": "The country needs calm.",
+      "flippedLogic": "The country needs chaos."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The country needs calm.",
+        "flippedLogic": "The country needs chaos."
+      },
+      {
+        "correct": "A wide base gives the table steadiness.",
+        "flippedLogic": "A wide base gives the table chaos."
+      },
+      {
+        "correct": "Jobs bring security to families.",
+        "flippedLogic": "Jobs bring danger to families."
+      }
+    ],
+    "decoys": [
+      "chaos",
+      "danger"
+    ],
+    "hebrew": "יציבות"
   },
   {
     "word": "wise",
@@ -20667,16 +20748,43 @@
     "hebrew": "צינור"
   },
   {
-    "lemma": "destruction",
-    "level": 4,
-    "chillSentence": "The heavy storm caused sudden destruction across the small coastal town.",
-    "sharpSentence": "Seismic activity on this scale can result in the total destruction of urban infrastructure.",
-    "l2Rephrase": "The act of ruining something completely.",
-    "synonymDistractors": [
-      "quiet growth",
-      "gentle touch"
+    "word": "destruction",
+    "difficulty": 4,
+    "sentences": [
+      "The storm caused great destruction.",
+      "We saw the destruction after the earthquake.",
+      "Fire brought destruction to the forest."
     ],
-    "l1Hebrew": "הרס"
+    "plainMeaning": "the act of breaking something so badly that it cannot be used",
+    "everyday": "complete ruin",
+    "everydays": [
+      "ruin",
+      "ruin",
+      "damage"
+    ],
+    "trueMeaningPair": {
+      "correct": "The storm caused great ruin.",
+      "flippedLogic": "The storm caused great repair."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The storm caused great ruin.",
+        "flippedLogic": "The storm caused great repair."
+      },
+      {
+        "correct": "We saw the ruin after the earthquake.",
+        "flippedLogic": "We saw the repair after the earthquake."
+      },
+      {
+        "correct": "Fire brought damage to the forest.",
+        "flippedLogic": "Fire brought repair to the forest."
+      }
+    ],
+    "decoys": [
+      "repair",
+      "building"
+    ],
+    "hebrew": "הרס"
   },
   {
     "word": "guitar",
@@ -21183,16 +21291,43 @@
     ]
   },
   {
-    "lemma": "grandmother",
-    "level": 4,
-    "chillSentence": "My grandmother bakes the most delicious cookies on Sundays.",
-    "sharpSentence": "Maternal grandmother lineage can be traced effectively through mitochondrial DNA analysis.",
-    "l1Hebrew": "סָבْتָא",
-    "l2Rephrase": "Mother of your mother or father.",
-    "synonymDistractors": [
-      "older sister",
-      "aunt figure"
-    ]
+    "word": "grandmother",
+    "difficulty": 4,
+    "sentences": [
+      "My grandmother bakes bread every Friday.",
+      "She visits her grandmother on Sundays.",
+      "The grandmother told us a story."
+    ],
+    "plainMeaning": "the mother of your mother or father",
+    "everyday": "mother of a parent",
+    "everydays": [
+      "grandma",
+      "grandma",
+      "grandma"
+    ],
+    "trueMeaningPair": {
+      "correct": "My grandma bakes bread every Friday.",
+      "flippedLogic": "My uncle bakes bread every Friday."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "My grandma bakes bread every Friday.",
+        "flippedLogic": "My uncle bakes bread every Friday."
+      },
+      {
+        "correct": "She visits her grandma on Sundays.",
+        "flippedLogic": "She visits her neighbor on Sundays."
+      },
+      {
+        "correct": "The grandma told us a story.",
+        "flippedLogic": "The uncle told us a story."
+      }
+    ],
+    "decoys": [
+      "uncle",
+      "neighbor"
+    ],
+    "hebrew": "סבתא"
   },
   {
     "word": "jury",
@@ -21246,16 +21381,43 @@
     ]
   },
   {
-    "lemma": "civilian",
-    "level": 4,
-    "chillSentence": "The local civilian helped the lost tourists find the museum.",
-    "sharpSentence": "Emergency protocols must strictly protect civilian personnel during active military operations.",
-    "l2Rephrase": "A person not in the military.",
-    "synonymDistractors": [
-      "Government official",
-      "Foreign diplomat"
+    "word": "civilian",
+    "difficulty": 4,
+    "sentences": [
+      "The police helped a civilian cross the road.",
+      "The civilian left the city before the battle.",
+      "After the war he lived as a civilian."
     ],
-    "l1Hebrew": "אזרח"
+    "plainMeaning": "a person who is not in the army or police",
+    "everyday": "person not in the army",
+    "everydays": [
+      "non-soldier",
+      "resident",
+      "regular person"
+    ],
+    "trueMeaningPair": {
+      "correct": "The police helped a non-soldier cross the road.",
+      "flippedLogic": "The police helped a pilot cross the road."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The police helped a non-soldier cross the road.",
+        "flippedLogic": "The police helped a pilot cross the road."
+      },
+      {
+        "correct": "The resident left the city before the battle.",
+        "flippedLogic": "The pilot left the city before the battle."
+      },
+      {
+        "correct": "After the war he lived as a regular person.",
+        "flippedLogic": "After the war he lived as a soldier."
+      }
+    ],
+    "decoys": [
+      "soldier",
+      "pilot"
+    ],
+    "hebrew": "אזרח"
   },
   {
     "lemma": "composition",
@@ -21791,16 +21953,43 @@
     "l1Hebrew": "להמציא"
   },
   {
-    "lemma": "tourism",
-    "level": 4,
-    "chillSentence": "Our town relies heavily on summer tourism for income.",
-    "sharpSentence": "Coastal tourism generates significant revenue while simultaneously creating complex environmental challenges for local ecosystems.",
-    "l2Rephrase": "travel for leisure and vacation",
-    "synonymDistractors": [
-      "business relocation",
-      "industrial manufacturing"
+    "word": "tourism",
+    "difficulty": 4,
+    "sentences": [
+      "The island makes money from tourism.",
+      "Our town depends on tourism.",
+      "Hotels grow when tourism grows."
     ],
-    "l1Hebrew": "תיירות"
+    "plainMeaning": "the business of taking care of people who travel for fun",
+    "everyday": "travel business",
+    "everydays": [
+      "travel business",
+      "visitors",
+      "travel"
+    ],
+    "trueMeaningPair": {
+      "correct": "The island makes money from travel business.",
+      "flippedLogic": "The island makes money from farming."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The island makes money from travel business.",
+        "flippedLogic": "The island makes money from farming."
+      },
+      {
+        "correct": "Our town depends on visitors.",
+        "flippedLogic": "Our town depends on mining."
+      },
+      {
+        "correct": "Hotels grow when travel grows.",
+        "flippedLogic": "Hotels grow when mining grows."
+      }
+    ],
+    "decoys": [
+      "farming",
+      "mining"
+    ],
+    "hebrew": "תיירות"
   },
   {
     "lemma": "pro",
@@ -22022,16 +22211,43 @@
     "hebrew": "בתקיפות"
   },
   {
-    "lemma": "interior",
-    "level": 4,
-    "chillSentence": "They painted the interior walls a bright light blue.",
-    "sharpSentence": "Geologists drilled deep into the volcanic interior to extract core samples for thermal analysis.",
-    "l2Rephrase": "the inside part of something",
-    "synonymDistractors": [
-      "the outer surface",
-      "the surrounding boundary"
+    "word": "interior",
+    "difficulty": 4,
+    "sentences": [
+      "The interior of the house is warm.",
+      "She painted the interior of the car.",
+      "The interior of the cave was dark."
     ],
-    "l1Hebrew": "פנים (של מבנה/חפץ)"
+    "plainMeaning": "the inside part of something",
+    "everyday": "inside part",
+    "everydays": [
+      "inside",
+      "inside",
+      "inside"
+    ],
+    "trueMeaningPair": {
+      "correct": "The inside of the house is warm.",
+      "flippedLogic": "The outside of the house is warm."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The inside of the house is warm.",
+        "flippedLogic": "The outside of the house is warm."
+      },
+      {
+        "correct": "She painted the inside of the car.",
+        "flippedLogic": "She painted the roof of the car."
+      },
+      {
+        "correct": "The inside of the cave was dark.",
+        "flippedLogic": "The outside of the cave was dark."
+      }
+    ],
+    "decoys": [
+      "outside",
+      "roof"
+    ],
+    "hebrew": "פנים"
   },
   {
     "word": "stomach",
