@@ -104,7 +104,7 @@
  {
   "word": "consequently",
   "sentences": [
-   "She was late and, consequently, missed the bus.",
+   "She was late and consequently missed the bus.",
    "It rained all day and consequently we stayed in.",
    "He lost his key and consequently waited outside."
   ],
@@ -122,8 +122,8 @@
   ],
   "pairs": [
    [
-    "She was late and, so, missed the bus.",
-    "She was late and, luckily, missed the bus."
+    "She was late and so missed the bus.",
+    "She was late and luckily missed the bus."
    ],
    [
     "It rained all day and so we stayed in.",

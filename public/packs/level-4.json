@@ -21226,7 +21226,7 @@
     "word": "consequently",
     "difficulty": 4,
     "sentences": [
-      "She was late and, consequently, missed the bus.",
+      "She was late and consequently missed the bus.",
       "It rained all day and consequently we stayed in.",
       "He lost his key and consequently waited outside."
     ],
@@ -21238,13 +21238,13 @@
       "so"
     ],
     "trueMeaningPair": {
-      "correct": "She was late and, so, missed the bus.",
-      "flippedLogic": "She was late and, luckily, missed the bus."
+      "correct": "She was late and so missed the bus.",
+      "flippedLogic": "She was late and luckily missed the bus."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She was late and, so, missed the bus.",
-        "flippedLogic": "She was late and, luckily, missed the bus."
+        "correct": "She was late and so missed the bus.",
+        "flippedLogic": "She was late and luckily missed the bus."
       },
       {
         "correct": "It rained all day and so we stayed in.",

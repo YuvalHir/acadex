@@ -36,16 +36,16 @@
  {
   "word": "dimensional",
   "sentences": [
-   "She drew a three-dimensional map.",
-   "The robot has one dimensional sensor.",
-   "This is a two-dimensional shape."
+   "The dimensional data is in centimeters.",
+   "Check the dimensional limits of the box.",
+   "She studied dimensional analysis."
   ],
   "plainMeaning": "related to the size or space of something",
   "everyday": "of size or space",
   "everydays": [
-   "space",
+   "measurement",
    "size",
-   "space"
+   "measurement"
   ],
   "hebrew": "ממדי",
   "decoys": [
@@ -54,16 +54,16 @@
   ],
   "pairs": [
    [
-    "She drew a three-space map.",
-    "She drew a three-musical map."
+    "The measurement data is in centimeters.",
+    "The musical data is in centimeters."
    ],
    [
-    "The robot has one size sensor.",
-    "The robot has one musical sensor."
+    "Check the size limits of the box.",
+    "Check the musical limits of the box."
    ],
    [
-    "This is a two-space shape.",
-    "This is a two-emotional shape."
+    "She studied measurement analysis.",
+    "She studied emotional analysis."
    ]
   ]
  },
@@ -213,9 +213,9 @@
   "plainMeaning": "the act of seeing or showing how things are different",
   "everyday": "telling apart",
   "everydays": [
-   "telling apart",
+   "distinction",
    "contrast",
-   "growth"
+   "specialization"
   ],
   "hebrew": "הבחנה",
   "decoys": [
@@ -224,7 +224,7 @@
   ],
   "pairs": [
    [
-    "The test allows telling apart between the two.",
+    "The test allows distinction between the two.",
     "The test allows mixing between the two."
    ],
    [
@@ -232,7 +232,7 @@
     "Clear copy helps the brand."
    ],
    [
-    "Cells go through growth as they grow.",
+    "Cells go through specialization as they grow.",
     "Cells go through mixing as they grow."
    ]
   ]

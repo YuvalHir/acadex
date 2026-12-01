@@ -436,7 +436,7 @@
     "everydays": [
       "idea-based",
       "idea-based",
-      "idea"
+      "idea-based"
     ],
     "trueMeaningPair": {
       "correct": "The artist makes idea-based work.",
@@ -452,7 +452,7 @@
         "flippedLogic": "It was only one practical design."
       },
       {
-        "correct": "They discussed the idea side of the plan.",
+        "correct": "They discussed the idea-based side of the plan.",
         "flippedLogic": "They discussed the practical side of the plan."
       }
     ],
@@ -473,21 +473,21 @@
     "plainMeaning": "depending on something else happening first",
     "everyday": "depending on something",
     "everydays": [
-      "if-then",
-      "tied",
+      "provisional",
+      "dependent",
       "if-then"
     ],
     "trueMeaningPair": {
-      "correct": "She got one if-then offer from the school.",
+      "correct": "She got one provisional offer from the school.",
       "flippedLogic": "She got one final offer from the school."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She got one if-then offer from the school.",
+        "correct": "She got one provisional offer from the school.",
         "flippedLogic": "She got one final offer from the school."
       },
       {
-        "correct": "The deal is tied on a good test.",
+        "correct": "The deal is dependent on a good test.",
         "flippedLogic": "The deal is free on a good test."
       },
       {
@@ -3840,17 +3840,17 @@
     "plainMeaning": "the act of seeing or showing how things are different",
     "everyday": "telling apart",
     "everydays": [
-      "telling apart",
+      "distinction",
       "contrast",
-      "growth"
+      "specialization"
     ],
     "trueMeaningPair": {
-      "correct": "The test allows telling apart between the two.",
+      "correct": "The test allows distinction between the two.",
       "flippedLogic": "The test allows mixing between the two."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The test allows telling apart between the two.",
+        "correct": "The test allows distinction between the two.",
         "flippedLogic": "The test allows mixing between the two."
       },
       {
@@ -3858,7 +3858,7 @@
         "flippedLogic": "Clear copy helps the brand."
       },
       {
-        "correct": "Cells go through growth as they grow.",
+        "correct": "Cells go through specialization as they grow.",
         "flippedLogic": "Cells go through mixing as they grow."
       }
     ],
@@ -3984,33 +3984,33 @@
     "word": "dimensional",
     "difficulty": 6,
     "sentences": [
-      "She drew a three-dimensional map.",
-      "The robot has one dimensional sensor.",
-      "This is a two-dimensional shape."
+      "The dimensional data is in centimeters.",
+      "Check the dimensional limits of the box.",
+      "She studied dimensional analysis."
     ],
     "plainMeaning": "related to the size or space of something",
     "everyday": "of size or space",
     "everydays": [
-      "space",
+      "measurement",
       "size",
-      "space"
+      "measurement"
     ],
     "trueMeaningPair": {
-      "correct": "She drew a three-space map.",
-      "flippedLogic": "She drew a three-musical map."
+      "correct": "The measurement data is in centimeters.",
+      "flippedLogic": "The musical data is in centimeters."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She drew a three-space map.",
-        "flippedLogic": "She drew a three-musical map."
+        "correct": "The measurement data is in centimeters.",
+        "flippedLogic": "The musical data is in centimeters."
       },
       {
-        "correct": "The robot has one size sensor.",
-        "flippedLogic": "The robot has one musical sensor."
+        "correct": "Check the size limits of the box.",
+        "flippedLogic": "Check the musical limits of the box."
       },
       {
-        "correct": "This is a two-space shape.",
-        "flippedLogic": "This is a two-emotional shape."
+        "correct": "She studied measurement analysis.",
+        "flippedLogic": "She studied emotional analysis."
       }
     ],
     "decoys": [
@@ -4337,22 +4337,22 @@
     "sentences": [
       "War caused the displacement of many families.",
       "The displacement of the bone caused pain.",
-      "Rising seas may cause displacement of villages."
+      "Rising seas may cause the displacement of villages."
     ],
     "plainMeaning": "the act of moving something or someone from the usual place",
     "everyday": "moving from place",
     "everydays": [
-      "forced move",
+      "forced removal",
       "shift",
-      "forced move"
+      "forced removal"
     ],
     "trueMeaningPair": {
-      "correct": "War caused the forced move of many families.",
+      "correct": "War caused the forced removal of many families.",
       "flippedLogic": "War caused the return of many families."
     },
     "trueMeaningPairs": [
       {
-        "correct": "War caused the forced move of many families.",
+        "correct": "War caused the forced removal of many families.",
         "flippedLogic": "War caused the return of many families."
       },
       {
@@ -4360,8 +4360,8 @@
         "flippedLogic": "The arrival of the bone caused pain."
       },
       {
-        "correct": "Rising seas may cause forced move of villages.",
-        "flippedLogic": "Rising seas may cause return of villages."
+        "correct": "Rising seas may cause the forced removal of villages.",
+        "flippedLogic": "Rising seas may cause the return of villages."
       }
     ],
     "decoys": [

@@ -477,25 +477,25 @@
     "plainMeaning": "the process of taking in a liquid, gas or energy",
     "everyday": "soaking up",
     "everydays": [
-      "soaking",
-      "soaking up",
-      "soaking"
+      "uptake",
+      "uptake",
+      "uptake"
     ],
     "trueMeaningPair": {
-      "correct": "The towel is good at water soaking.",
+      "correct": "The towel is good at water uptake.",
       "flippedLogic": "The towel is good at water release."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The towel is good at water soaking.",
+        "correct": "The towel is good at water uptake.",
         "flippedLogic": "The towel is good at water release."
       },
       {
-        "correct": "Plants need the soaking up of light.",
+        "correct": "Plants need the uptake of light.",
         "flippedLogic": "Plants need the loss of light."
       },
       {
-        "correct": "Fast soaking makes the medicine work.",
+        "correct": "Fast uptake makes the medicine work.",
         "flippedLogic": "Fast loss makes the medicine work."
       }
     ],

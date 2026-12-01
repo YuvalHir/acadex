@@ -9,9 +9,9 @@
   "plainMeaning": "the process of taking in a liquid, gas or energy",
   "everyday": "soaking up",
   "everydays": [
-   "soaking",
-   "soaking up",
-   "soaking"
+   "uptake",
+   "uptake",
+   "uptake"
   ],
   "hebrew": "ספיגה",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The towel is good at water soaking.",
+    "The towel is good at water uptake.",
     "The towel is good at water release."
    ],
    [
-    "Plants need the soaking up of light.",
+    "Plants need the uptake of light.",
     "Plants need the loss of light."
    ],
    [
-    "Fast soaking makes the medicine work.",
+    "Fast uptake makes the medicine work.",
     "Fast loss makes the medicine work."
    ]
   ]
@@ -208,14 +208,14 @@
   "sentences": [
    "War caused the displacement of many families.",
    "The displacement of the bone caused pain.",
-   "Rising seas may cause displacement of villages."
+   "Rising seas may cause the displacement of villages."
   ],
   "plainMeaning": "the act of moving something or someone from the usual place",
   "everyday": "moving from place",
   "everydays": [
-   "forced move",
+   "forced removal",
    "shift",
-   "forced move"
+   "forced removal"
   ],
   "hebrew": "עקירה",
   "decoys": [
@@ -224,7 +224,7 @@
   ],
   "pairs": [
    [
-    "War caused the forced move of many families.",
+    "War caused the forced removal of many families.",
     "War caused the return of many families."
    ],
    [
@@ -232,8 +232,8 @@
     "The arrival of the bone caused pain."
    ],
    [
-    "Rising seas may cause forced move of villages.",
-    "Rising seas may cause return of villages."
+    "Rising seas may cause the forced removal of villages.",
+    "Rising seas may cause the return of villages."
    ]
   ]
  },

@@ -45,7 +45,7 @@
   "everydays": [
    "idea-based",
    "idea-based",
-   "idea"
+   "idea-based"
   ],
   "hebrew": "מושגי",
   "decoys": [
@@ -62,7 +62,7 @@
     "It was only one practical design."
    ],
    [
-    "They discussed the idea side of the plan.",
+    "They discussed the idea-based side of the plan.",
     "They discussed the practical side of the plan."
    ]
   ]
@@ -77,8 +77,8 @@
   "plainMeaning": "depending on something else happening first",
   "everyday": "depending on something",
   "everydays": [
-   "if-then",
-   "tied",
+   "provisional",
+   "dependent",
    "if-then"
   ],
   "hebrew": "מותנה",
@@ -88,11 +88,11 @@
   ],
   "pairs": [
    [
-    "She got one if-then offer from the school.",
+    "She got one provisional offer from the school.",
     "She got one final offer from the school."
    ],
    [
-    "The deal is tied on a good test.",
+    "The deal is dependent on a good test.",
     "The deal is free on a good test."
    ],
    [

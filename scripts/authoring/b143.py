@@ -6,12 +6,12 @@ W=[
  ('This is one {composite} picture of three photos.','combined','This is one single picture of three photos.'),
  ('The team built the {composite} wing.','mixed','The team built the pure wing.')]),
 ('conceptual','of ideas','מושגי','related to ideas rather than to real things',['physical','practical'],[
- ('The artist makes {conceptual} work.','idea-based','The artist makes physical work.'),
- ('It was only one {conceptual} design.','idea-based','It was only one practical design.'),
- ('They discussed the {conceptual} side of the plan.','idea','They discussed the practical side of the plan.')]),
+ ('The artist makes {conceptual} work.', 'idea-based', 'The artist makes physical work.'),
+ ('It was only one {conceptual} design.', 'idea-based', 'It was only one practical design.'),
+ ('They discussed the {conceptual} side of the plan.', 'idea-based', 'They discussed the practical side of the plan.')]),
 ('conditional','depending on something','מותנה','depending on something else happening first',['final','free'],[
- ('She got one {conditional} offer from the school.','if-then','She got one final offer from the school.'),
- ('The deal is {conditional} on a good test.','tied','The deal is free on a good test.'),
+ ('She got one {conditional} offer from the school.', 'provisional', 'She got one final offer from the school.'),
+ ('The deal is {conditional} on a good test.', 'dependent', 'The deal is free on a good test.'),
  ('We use the {conditional} form in English.','if-then','We use the final form in English.')]),
 ('evolutionary','of slow change','אבולוציוני','related to the slow change of living things over time',['sudden','fixed'],[
  ('Darwin explained the {evolutionary} process.','slow-change','Darwin explained the sudden process.'),

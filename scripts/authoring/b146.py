@@ -14,7 +14,7 @@ W=[
  ('The farm is {dependent} on rain.','reliant','The farm is free on rain.'),
  ('He is one {dependent} person.','needy','He is one free person.')]),
 ('consequently','as a result','כתוצאה מכך','as a result of what was just said',['luckily','however'],[
- ('She was late and, {consequently}, missed the bus.','so','She was late and, luckily, missed the bus.'),
+ ('She was late and {consequently} missed the bus.', 'so', 'She was late and luckily missed the bus.'),
  ('It rained all day and {consequently} we stayed in.','so','It rained all day and however we stayed in.'),
  ('He lost his key and {consequently} waited outside.','so','He lost his key and luckily waited outside.')]),
 ('regardless','without caring','בלי קשר','without being affected by something',['because','although'],[

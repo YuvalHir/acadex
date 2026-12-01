@@ -2,9 +2,9 @@ import sys;sys.path.insert(0,'scripts/authoring')
 from mk2 import build
 W=[
 ('absorption','soaking up','ספיגה','the process of taking in a liquid, gas or energy',['release','loss'],[
- ('The towel is good at water {absorption}.','soaking','The towel is good at water release.'),
- ('Plants need the {absorption} of light.','soaking up','Plants need the loss of light.'),
- ('Fast {absorption} makes the medicine work.','soaking','Fast loss makes the medicine work.')]),
+ ('The towel is good at water {absorption}.', 'uptake', 'The towel is good at water release.'),
+ ('Plants need the {absorption} of light.', 'uptake', 'Plants need the loss of light.'),
+ ('Fast {absorption} makes the medicine work.', 'uptake', 'Fast loss makes the medicine work.')]),
 ('hepatitis','liver disease','דלקת כבד','a serious illness of the liver',['flu','cold'],[
  ('He caught {hepatitis} on the trip.','liver illness','He caught flu on the trip.'),
  ('There is a vaccine against {hepatitis}.','liver illness','There is a vaccine against flu.'),
@@ -26,9 +26,9 @@ W=[
  ('There is one {inversion} of the roles.','reversal','There is one growth of the roles.'),
  ('The {inversion} of the cup spilled the milk.','flip','The growth of the cup spilled the milk.')]),
 ('displacement','moving from place','עקירה','the act of moving something or someone from the usual place',['return','arrival'],[
- ('War caused the {displacement} of many families.','forced move','War caused the return of many families.'),
+ ('War caused the {displacement} of many families.', 'forced removal', 'War caused the return of many families.'),
  ('The {displacement} of the bone caused pain.','shift','The arrival of the bone caused pain.'),
- ('Rising seas may cause {displacement} of villages.','forced move','Rising seas may cause return of villages.')]),
+ ('Rising seas may cause the {displacement} of villages.', 'forced removal', 'Rising seas may cause the return of villages.')]),
 ('equivalence','being equal','שקילות','the state of being equal in value or meaning',['difference','gap'],[
  ('There is no {equivalence} between the two words.','match','There is no difference between the two words.'),
  ('They proved the {equivalence} of the two ideas.','sameness','They proved the gap of the two ideas.'),
