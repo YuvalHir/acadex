@@ -1,0 +1,274 @@
+[
+ {
+  "word": "constitute",
+  "sentences": [
+   "Women constitute half of the class.",
+   "Ten players constitute a team.",
+   "Salt and water constitute the mixture."
+  ],
+  "plainMeaning": "to be or form the parts of something",
+  "everyday": "make up",
+  "everydays": [
+   "make up",
+   "form",
+   "make up"
+  ],
+  "hebrew": "להוות",
+  "decoys": [
+   "divide",
+   "leave"
+  ],
+  "pairs": [
+   [
+    "Women make up half of the class.",
+    "Women divide half of the class."
+   ],
+   [
+    "Ten players form a team.",
+    "Ten players leave a team."
+   ],
+   [
+    "Salt and water make up the mixture.",
+    "Salt and water leave the mixture."
+   ]
+  ]
+ },
+ {
+  "word": "correspond",
+  "sentences": [
+   "The two lists should correspond.",
+   "Her story does not correspond with the facts.",
+   "They correspond by letter every month."
+  ],
+  "plainMeaning": "to match something, or to write letters to someone",
+  "everyday": "match or write",
+  "everydays": [
+   "match",
+   "match",
+   "write"
+  ],
+  "hebrew": "להתכתב",
+  "decoys": [
+   "differ",
+   "argue"
+  ],
+  "pairs": [
+   [
+    "The two lists should match.",
+    "The two lists should differ."
+   ],
+   [
+    "Her story does not match with the facts.",
+    "Her story does not argue with the facts."
+   ],
+   [
+    "They write by letter every month.",
+    "They argue by letter every month."
+   ]
+  ]
+ },
+ {
+  "word": "reckon",
+  "sentences": [
+   "I reckon it will rain tonight.",
+   "She does not reckon he is lying.",
+   "What do you reckon we should do?"
+  ],
+  "plainMeaning": "to think or guess that something is true",
+  "everyday": "think",
+  "everydays": [
+   "think",
+   "think",
+   "think"
+  ],
+  "hebrew": "לחשוב",
+  "decoys": [
+   "doubt",
+   "know"
+  ],
+  "pairs": [
+   [
+    "I think it will rain tonight.",
+    "I doubt it will rain tonight."
+   ],
+   [
+    "She does not think he is lying.",
+    "She does not know he is lying."
+   ],
+   [
+    "What do you think we should do?",
+    "What do you doubt we should do?"
+   ]
+  ]
+ },
+ {
+  "word": "insure",
+  "sentences": [
+   "We must insure the car before the trip.",
+   "She will insure her house against fire.",
+   "Can you insure this ring for me?"
+  ],
+  "plainMeaning": "to pay money so that you get paid back if something is lost",
+  "everyday": "protect with a policy",
+  "everydays": [
+   "cover",
+   "cover",
+   "cover"
+  ],
+  "hebrew": "לבטח",
+  "decoys": [
+   "lose",
+   "sell"
+  ],
+  "pairs": [
+   [
+    "We must cover the car before the trip.",
+    "We must lose the car before the trip."
+   ],
+   [
+    "She will cover her house against fire.",
+    "She will sell her house against fire."
+   ],
+   [
+    "Can you cover this ring for me?",
+    "Can you sell this ring for me?"
+   ]
+  ]
+ },
+ {
+  "word": "exhaust",
+  "sentences": [
+   "The long walk will exhaust the children.",
+   "Do not exhaust your savings on a car.",
+   "The hard work can exhaust anyone."
+  ],
+  "plainMeaning": "to make someone very tired, or to use up all of something",
+  "everyday": "tire out",
+  "everydays": [
+   "tire out",
+   "use up",
+   "tire out"
+  ],
+  "hebrew": "לתשש",
+  "decoys": [
+   "refresh",
+   "save"
+  ],
+  "pairs": [
+   [
+    "The long walk will tire out the children.",
+    "The long walk will refresh the children."
+   ],
+   [
+    "Do not use up your savings on a car.",
+    "Do not save your savings on a car."
+   ],
+   [
+    "The hard work can tire out anyone.",
+    "The hard work can refresh anyone."
+   ]
+  ]
+ },
+ {
+  "word": "underlie",
+  "sentences": [
+   "Fear may underlie his anger.",
+   "Simple rules underlie the whole game.",
+   "What could underlie her sudden change?"
+  ],
+  "plainMeaning": "to be the hidden reason or base of something",
+  "everyday": "be the base of",
+  "everydays": [
+   "be behind",
+   "support",
+   "be behind"
+  ],
+  "hebrew": "לשמש בסיס",
+  "decoys": [
+   "cover",
+   "hide"
+  ],
+  "pairs": [
+   [
+    "Fear may be behind his anger.",
+    "Fear may cover his anger."
+   ],
+   [
+    "Simple rules support the whole game.",
+    "Simple rules hide the whole game."
+   ],
+   [
+    "What could be behind her sudden change?",
+    "What could cover her sudden change?"
+   ]
+  ]
+ },
+ {
+  "word": "rid",
+  "sentences": [
+   "We must rid the house of mice.",
+   "She wants to rid her life of stress.",
+   "Soap can rid your hands of germs."
+  ],
+  "plainMeaning": "to free yourself of something you do not want",
+  "everyday": "free from",
+  "everydays": [
+   "free",
+   "free",
+   "clear"
+  ],
+  "hebrew": "לפטור",
+  "decoys": [
+   "keep",
+   "gain"
+  ],
+  "pairs": [
+   [
+    "We must free the house of mice.",
+    "We must keep the house of mice."
+   ],
+   [
+    "She wants to free her life of stress.",
+    "She wants to gain her life of stress."
+   ],
+   [
+    "Soap can clear your hands of germs.",
+    "Soap can keep your hands of germs."
+   ]
+  ]
+ },
+ {
+  "word": "fold",
+  "sentences": [
+   "Please fold the shirt in half.",
+   "He will fold the paper twice.",
+   "She likes to fold the clothes neatly."
+  ],
+  "plainMeaning": "to bend something so that one part lies over another",
+  "everyday": "bend over",
+  "everydays": [
+   "bend",
+   "bend",
+   "bend"
+  ],
+  "hebrew": "לקפל",
+  "decoys": [
+   "open",
+   "tear"
+  ],
+  "pairs": [
+   [
+    "Please bend the shirt in half.",
+    "Please open the shirt in half."
+   ],
+   [
+    "He will bend the paper twice.",
+    "He will tear the paper twice."
+   ],
+   [
+    "She likes to bend the clothes neatly.",
+    "She likes to open the clothes neatly."
+   ]
+  ]
+ }
+]

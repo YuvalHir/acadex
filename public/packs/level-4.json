@@ -5129,16 +5129,43 @@
     "hebrew": "אשם"
   },
   {
-    "lemma": "underlie",
-    "level": 4,
-    "chillSentence": "Strong values underlie all the decisions our family makes.",
-    "sharpSentence": "Economic instabilities often underlie major political shifts in modern societies.",
-    "l2Rephrase": "to form the basis of",
-    "synonymDistractors": [
-      "to float above",
-      "to finish completely"
+    "word": "underlie",
+    "difficulty": 4,
+    "sentences": [
+      "Fear may underlie his anger.",
+      "Simple rules underlie the whole game.",
+      "What could underlie her sudden change?"
     ],
-    "l1Hebrew": "להוות בסיס ל־"
+    "plainMeaning": "to be the hidden reason or base of something",
+    "everyday": "be the base of",
+    "everydays": [
+      "be behind",
+      "support",
+      "be behind"
+    ],
+    "trueMeaningPair": {
+      "correct": "Fear may be behind his anger.",
+      "flippedLogic": "Fear may cover his anger."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Fear may be behind his anger.",
+        "flippedLogic": "Fear may cover his anger."
+      },
+      {
+        "correct": "Simple rules support the whole game.",
+        "flippedLogic": "Simple rules hide the whole game."
+      },
+      {
+        "correct": "What could be behind her sudden change?",
+        "flippedLogic": "What could cover her sudden change?"
+      }
+    ],
+    "decoys": [
+      "cover",
+      "hide"
+    ],
+    "hebrew": "לשמש בסיס"
   },
   {
     "word": "mom",
@@ -13481,16 +13508,43 @@
     "hebrew": "סיגריה"
   },
   {
-    "lemma": "constitute",
-    "level": 4,
-    "chillSentence": "These few basic ingredients constitute the entire recipe for success.",
-    "sharpSentence": "Carbon emissions constitute the primary driver of accelerated global climate change phenomena.",
-    "l1Hebrew": "להוות",
-    "l2Rephrase": "To make up or form something.",
-    "synonymDistractors": [
-      "destroy completely",
-      "divide evenly"
-    ]
+    "word": "constitute",
+    "difficulty": 4,
+    "sentences": [
+      "Women constitute half of the class.",
+      "Ten players constitute a team.",
+      "Salt and water constitute the mixture."
+    ],
+    "plainMeaning": "to be or form the parts of something",
+    "everyday": "make up",
+    "everydays": [
+      "make up",
+      "form",
+      "make up"
+    ],
+    "trueMeaningPair": {
+      "correct": "Women make up half of the class.",
+      "flippedLogic": "Women divide half of the class."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Women make up half of the class.",
+        "flippedLogic": "Women divide half of the class."
+      },
+      {
+        "correct": "Ten players form a team.",
+        "flippedLogic": "Ten players leave a team."
+      },
+      {
+        "correct": "Salt and water make up the mixture.",
+        "flippedLogic": "Salt and water leave the mixture."
+      }
+    ],
+    "decoys": [
+      "divide",
+      "leave"
+    ],
+    "hebrew": "להוות"
   },
   {
     "word": "adequate",
@@ -15082,16 +15136,43 @@
     "hebrew": "מוחלט"
   },
   {
-    "lemma": "correspond",
-    "level": 4,
-    "chillSentence": "Make sure your answers correspond with the correct question numbers.",
-    "sharpSentence": "These geological strata correspond to specific periods within the late Cretaceous epoch.",
-    "l2Rephrase": "to match or be similar to",
-    "synonymDistractors": [
-      "to completely differ",
-      "to cause friction"
+    "word": "correspond",
+    "difficulty": 4,
+    "sentences": [
+      "The two lists should correspond.",
+      "Her story does not correspond with the facts.",
+      "They correspond by letter every month."
     ],
-    "l1Hebrew": "להתאים"
+    "plainMeaning": "to match something, or to write letters to someone",
+    "everyday": "match or write",
+    "everydays": [
+      "match",
+      "match",
+      "write"
+    ],
+    "trueMeaningPair": {
+      "correct": "The two lists should match.",
+      "flippedLogic": "The two lists should differ."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The two lists should match.",
+        "flippedLogic": "The two lists should differ."
+      },
+      {
+        "correct": "Her story does not match with the facts.",
+        "flippedLogic": "Her story does not argue with the facts."
+      },
+      {
+        "correct": "They write by letter every month.",
+        "flippedLogic": "They argue by letter every month."
+      }
+    ],
+    "decoys": [
+      "differ",
+      "argue"
+    ],
+    "hebrew": "להתכתב"
   },
   {
     "word": "stroke",
@@ -15211,16 +15292,43 @@
     "hebrew": "מחסום"
   },
   {
-    "lemma": "rid",
-    "level": 4,
-    "chillSentence": "We need to get rid of all these old cardboard boxes.",
-    "sharpSentence": "Standard filtration systems cannot rid wastewater of certain persistent chemical pollutants.",
-    "l2Rephrase": "to make yourself free of something unwanted",
-    "synonymDistractors": [
-      "to keep forever",
-      "to collect more"
+    "word": "rid",
+    "difficulty": 4,
+    "sentences": [
+      "We must rid the house of mice.",
+      "She wants to rid her life of stress.",
+      "Soap can rid your hands of germs."
     ],
-    "l1Hebrew": "להיפטר מ-"
+    "plainMeaning": "to free yourself of something you do not want",
+    "everyday": "free from",
+    "everydays": [
+      "free",
+      "free",
+      "clear"
+    ],
+    "trueMeaningPair": {
+      "correct": "We must free the house of mice.",
+      "flippedLogic": "We must keep the house of mice."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We must free the house of mice.",
+        "flippedLogic": "We must keep the house of mice."
+      },
+      {
+        "correct": "She wants to free her life of stress.",
+        "flippedLogic": "She wants to gain her life of stress."
+      },
+      {
+        "correct": "Soap can clear your hands of germs.",
+        "flippedLogic": "Soap can keep your hands of germs."
+      }
+    ],
+    "decoys": [
+      "keep",
+      "gain"
+    ],
+    "hebrew": "לפטור"
   },
   {
     "word": "divorce",
@@ -20918,16 +21026,43 @@
     "hebrew": "אילוץ"
   },
   {
-    "lemma": "fold",
-    "level": 4,
-    "chillSentence": "Please fold your clean laundry before putting it in the drawer.",
-    "sharpSentence": "Protein folding determines the complex three-dimensional structure required for proper biological function.",
-    "l2Rephrase": "bend something over itself",
-    "synonymDistractors": [
-      "unfold",
+    "word": "fold",
+    "difficulty": 4,
+    "sentences": [
+      "Please fold the shirt in half.",
+      "He will fold the paper twice.",
+      "She likes to fold the clothes neatly."
+    ],
+    "plainMeaning": "to bend something so that one part lies over another",
+    "everyday": "bend over",
+    "everydays": [
+      "bend",
+      "bend",
+      "bend"
+    ],
+    "trueMeaningPair": {
+      "correct": "Please bend the shirt in half.",
+      "flippedLogic": "Please open the shirt in half."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Please bend the shirt in half.",
+        "flippedLogic": "Please open the shirt in half."
+      },
+      {
+        "correct": "He will bend the paper twice.",
+        "flippedLogic": "He will tear the paper twice."
+      },
+      {
+        "correct": "She likes to bend the clothes neatly.",
+        "flippedLogic": "She likes to open the clothes neatly."
+      }
+    ],
+    "decoys": [
+      "open",
       "tear"
     ],
-    "l1Hebrew": "לקפל"
+    "hebrew": "לקפל"
   },
   {
     "word": "bin",
@@ -25143,16 +25278,43 @@
     "hebrew": "גדר"
   },
   {
-    "lemma": "exhaust",
-    "level": 4,
-    "chillSentence": "Long hours at work usually exhaust my energy by evening.",
-    "sharpSentence": "High-performance engines often exhaust greenhouse gases into the atmosphere.",
-    "l2Rephrase": "to tire completely or emit gas",
-    "synonymDistractors": [
-      "to energize fully",
-      "to collect neatly"
+    "word": "exhaust",
+    "difficulty": 4,
+    "sentences": [
+      "The long walk will exhaust the children.",
+      "Do not exhaust your savings on a car.",
+      "The hard work can exhaust anyone."
     ],
-    "l1Hebrew": "להתיש / פליטה"
+    "plainMeaning": "to make someone very tired, or to use up all of something",
+    "everyday": "tire out",
+    "everydays": [
+      "tire out",
+      "use up",
+      "tire out"
+    ],
+    "trueMeaningPair": {
+      "correct": "The long walk will tire out the children.",
+      "flippedLogic": "The long walk will refresh the children."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The long walk will tire out the children.",
+        "flippedLogic": "The long walk will refresh the children."
+      },
+      {
+        "correct": "Do not use up your savings on a car.",
+        "flippedLogic": "Do not save your savings on a car."
+      },
+      {
+        "correct": "The hard work can tire out anyone.",
+        "flippedLogic": "The hard work can refresh anyone."
+      }
+    ],
+    "decoys": [
+      "refresh",
+      "save"
+    ],
+    "hebrew": "לתשש"
   },
   {
     "word": "attraction",
@@ -26337,16 +26499,43 @@
     "hebrew": "פועל"
   },
   {
-    "lemma": "reckon",
-    "level": 4,
-    "chillSentence": "I reckon we should leave early to avoid the traffic.",
-    "sharpSentence": "Analysts reckon market trends will shift significantly by the next fiscal quarter.",
-    "l2Rephrase": "To think or calculate something.",
-    "synonymDistractors": [
-      "forget completely",
-      "measure strictly"
+    "word": "reckon",
+    "difficulty": 4,
+    "sentences": [
+      "I reckon it will rain tonight.",
+      "She does not reckon he is lying.",
+      "What do you reckon we should do?"
     ],
-    "l1Hebrew": "לחשוב / להעריך"
+    "plainMeaning": "to think or guess that something is true",
+    "everyday": "think",
+    "everydays": [
+      "think",
+      "think",
+      "think"
+    ],
+    "trueMeaningPair": {
+      "correct": "I think it will rain tonight.",
+      "flippedLogic": "I doubt it will rain tonight."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I think it will rain tonight.",
+        "flippedLogic": "I doubt it will rain tonight."
+      },
+      {
+        "correct": "She does not think he is lying.",
+        "flippedLogic": "She does not know he is lying."
+      },
+      {
+        "correct": "What do you think we should do?",
+        "flippedLogic": "What do you doubt we should do?"
+      }
+    ],
+    "decoys": [
+      "doubt",
+      "know"
+    ],
+    "hebrew": "לחשוב"
   },
   {
     "word": "silly",
@@ -29953,16 +30142,43 @@
     "hebrew": "רעב"
   },
   {
-    "lemma": "insure",
-    "level": 4,
-    "chillSentence": "You need to insure your new car before driving home.",
-    "sharpSentence": "Financial institutions insure deposits against potential market losses using complex risk-management frameworks.",
-    "l2Rephrase": "Protect financially against future loss",
-    "synonymDistractors": [
-      "Ensure absolute certainty",
-      "Borrow money safely"
+    "word": "insure",
+    "difficulty": 4,
+    "sentences": [
+      "We must insure the car before the trip.",
+      "She will insure her house against fire.",
+      "Can you insure this ring for me?"
     ],
-    "l1Hebrew": "לבטח"
+    "plainMeaning": "to pay money so that you get paid back if something is lost",
+    "everyday": "protect with a policy",
+    "everydays": [
+      "cover",
+      "cover",
+      "cover"
+    ],
+    "trueMeaningPair": {
+      "correct": "We must cover the car before the trip.",
+      "flippedLogic": "We must lose the car before the trip."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We must cover the car before the trip.",
+        "flippedLogic": "We must lose the car before the trip."
+      },
+      {
+        "correct": "She will cover her house against fire.",
+        "flippedLogic": "She will sell her house against fire."
+      },
+      {
+        "correct": "Can you cover this ring for me?",
+        "flippedLogic": "Can you sell this ring for me?"
+      }
+    ],
+    "decoys": [
+      "lose",
+      "sell"
+    ],
+    "hebrew": "לבטח"
   },
   {
     "word": "ashamed",
