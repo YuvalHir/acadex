@@ -12701,16 +12701,43 @@
     "hebrew": "לצפות"
   },
   {
-    "lemma": "dependent",
-    "level": 4,
-    "chillSentence": "Our weekend picnic is completely dependent on the weather.",
-    "sharpSentence": "Cellular survival is heavily dependent on efficient mitochondrial energy production.",
-    "l2Rephrase": "relying on someone or something else",
-    "synonymDistractors": [
-      "completely independent",
-      "financially stable"
+    "word": "dependent",
+    "difficulty": 4,
+    "sentences": [
+      "The child is dependent on her parents.",
+      "The farm is dependent on rain.",
+      "He is one dependent person."
     ],
-    "l1Hebrew": "תלוי ב-"
+    "plainMeaning": "needing someone or something else for support",
+    "everyday": "relying on others",
+    "everydays": [
+      "reliant",
+      "reliant",
+      "needy"
+    ],
+    "trueMeaningPair": {
+      "correct": "The child is reliant on her parents.",
+      "flippedLogic": "The child is proud on her parents."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The child is reliant on her parents.",
+        "flippedLogic": "The child is proud on her parents."
+      },
+      {
+        "correct": "The farm is reliant on rain.",
+        "flippedLogic": "The farm is free on rain."
+      },
+      {
+        "correct": "He is one needy person.",
+        "flippedLogic": "He is one free person."
+      }
+    ],
+    "decoys": [
+      "free",
+      "proud"
+    ],
+    "hebrew": "תלוי"
   },
   {
     "word": "specialize",
@@ -14597,16 +14624,43 @@
     "hebrew": "ליגה"
   },
   {
-    "lemma": "dialog",
-    "level": 4,
-    "chillSentence": "The movie featured a very funny dialog between two friends.",
-    "sharpSentence": "Open dialog between developers and researchers accelerates the adoption of secure software protocols.",
-    "l2Rephrase": "A conversation between two or more people",
-    "synonymDistractors": [
-      "Graphical user menu",
-      "Written legal contract"
+    "word": "dialog",
+    "difficulty": 4,
+    "sentences": [
+      "The two sides opened a dialog.",
+      "The book has a lot of dialog.",
+      "A good dialog can fix the problem."
     ],
-    "l1Hebrew": "דו-שיח"
+    "plainMeaning": "a talk between two or more people, or a talk to solve a problem",
+    "everyday": "conversation",
+    "everydays": [
+      "talk",
+      "talk",
+      "talk"
+    ],
+    "trueMeaningPair": {
+      "correct": "The two sides opened a talk.",
+      "flippedLogic": "The two sides opened a silence."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The two sides opened a talk.",
+        "flippedLogic": "The two sides opened a silence."
+      },
+      {
+        "correct": "The book has a lot of talk.",
+        "flippedLogic": "The book has a lot of silence."
+      },
+      {
+        "correct": "A good talk can fix the problem.",
+        "flippedLogic": "A good silence can fix the problem."
+      }
+    ],
+    "decoys": [
+      "monologue",
+      "silence"
+    ],
+    "hebrew": "דיאלוג"
   },
   {
     "word": "cream",
@@ -18386,16 +18440,43 @@
     "hebrew": "מקצוע"
   },
   {
-    "lemma": "literally",
-    "level": 4,
-    "chillSentence": "I was so tired that I literally fell asleep on the floor.",
-    "sharpSentence": "The term should not be interpreted literally within this abstract mathematical framework.",
-    "l2Rephrase": "Actually or in exact factual terms.",
-    "synonymDistractors": [
-      "metaphorically or symbolically",
-      "roughly or approximately"
+    "word": "literally",
+    "difficulty": 4,
+    "sentences": [
+      "He literally jumped for joy.",
+      "She took the advice literally.",
+      "The pot was literally on fire."
     ],
-    "l1Hebrew": "בְּאֹפֶן מְלֻלִי / לְמַעֲשֶׂה"
+    "plainMeaning": "in the exact meaning of the words",
+    "everyday": "exactly as said",
+    "everydays": [
+      "truly",
+      "word for word",
+      "truly"
+    ],
+    "trueMeaningPair": {
+      "correct": "He truly jumped for joy.",
+      "flippedLogic": "He loosely jumped for joy."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He truly jumped for joy.",
+        "flippedLogic": "He loosely jumped for joy."
+      },
+      {
+        "correct": "She took the advice word for word.",
+        "flippedLogic": "She took the advice loosely."
+      },
+      {
+        "correct": "The pot was truly on fire.",
+        "flippedLogic": "The pot was rarely on fire."
+      }
+    ],
+    "decoys": [
+      "loosely",
+      "rarely"
+    ],
+    "hebrew": "פשוטו כמשמעו"
   },
   {
     "word": "equation",
@@ -18866,16 +18947,43 @@
     "hebrew": "לסובב"
   },
   {
-    "lemma": "personnel",
-    "level": 4,
-    "chillSentence": "All company personnel must attend the safety briefing on Friday afternoon.",
-    "sharpSentence": "Military personnel executed a complex logistical maneuver under strict operational security protocols.",
-    "l2Rephrase": "employees of an organization",
-    "synonymDistractors": [
-      "financial assets",
-      "equipment inventory"
+    "word": "personnel",
+    "difficulty": 4,
+    "sentences": [
+      "All hotel personnel wear a badge.",
+      "The base has ten thousand personnel.",
+      "Only authorized personnel may enter."
     ],
-    "l1Hebrew": "כוח אדם / צוות עובדים"
+    "plainMeaning": "the people who work for a company or army",
+    "everyday": "staff of a place",
+    "everydays": [
+      "staff",
+      "workers",
+      "staff"
+    ],
+    "trueMeaningPair": {
+      "correct": "All hotel staff wear a badge.",
+      "flippedLogic": "All hotel guests wear a badge."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "All hotel staff wear a badge.",
+        "flippedLogic": "All hotel guests wear a badge."
+      },
+      {
+        "correct": "The base has ten thousand workers.",
+        "flippedLogic": "The base has ten thousand guests."
+      },
+      {
+        "correct": "Only authorized staff may enter.",
+        "flippedLogic": "Only authorized guests may enter."
+      }
+    ],
+    "decoys": [
+      "guest",
+      "owner"
+    ],
+    "hebrew": "צוות"
   },
   {
     "word": "imagination",
@@ -20603,16 +20711,43 @@
     "hebrew": "תחזוקה"
   },
   {
-    "lemma": "consequently",
-    "level": 4,
-    "chillSentence": "It started raining heavily, and consequently we stayed indoors all afternoon.",
-    "sharpSentence": "The algorithm failed to process the corrupted input file; consequently, the entire system crashed.",
-    "l2Rephrase": "as a result of this",
-    "synonymDistractors": [
-      "meanwhile",
-      "nevertheless"
+    "word": "consequently",
+    "difficulty": 4,
+    "sentences": [
+      "She was late and, consequently, missed the bus.",
+      "It rained all day and consequently we stayed in.",
+      "He lost his key and consequently waited outside."
     ],
-    "l1Hebrew": "כתוצאה מכך"
+    "plainMeaning": "as a result of what was just said",
+    "everyday": "as a result",
+    "everydays": [
+      "so",
+      "so",
+      "so"
+    ],
+    "trueMeaningPair": {
+      "correct": "She was late and, so, missed the bus.",
+      "flippedLogic": "She was late and, luckily, missed the bus."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She was late and, so, missed the bus.",
+        "flippedLogic": "She was late and, luckily, missed the bus."
+      },
+      {
+        "correct": "It rained all day and so we stayed in.",
+        "flippedLogic": "It rained all day and however we stayed in."
+      },
+      {
+        "correct": "He lost his key and so waited outside.",
+        "flippedLogic": "He lost his key and luckily waited outside."
+      }
+    ],
+    "decoys": [
+      "luckily",
+      "however"
+    ],
+    "hebrew": "כתוצאה מכך"
   },
   {
     "word": "pot",
@@ -20873,16 +21008,43 @@
     "hebrew": "לעבור"
   },
   {
-    "lemma": "potentially",
-    "level": 4,
-    "chillSentence": "This new software update could potentially fix your crashing issue.",
-    "sharpSentence": "Unregulated carbon emissions are potentially disastrous for fragile marine ecosystems worldwide.",
-    "l2Rephrase": "possibly or with a chance",
-    "synonymDistractors": [
-      "definitely guaranteed",
-      "proven falsely"
+    "word": "potentially",
+    "difficulty": 4,
+    "sentences": [
+      "The storm is potentially dangerous.",
+      "This is potentially a big problem.",
+      "The test is potentially useful."
     ],
-    "l1Hebrew": "באופן פוטנציאלי, במידה רבה"
+    "plainMeaning": "in a way that could happen but has not yet",
+    "everyday": "possibly",
+    "everydays": [
+      "possibly",
+      "possibly",
+      "possibly"
+    ],
+    "trueMeaningPair": {
+      "correct": "The storm is possibly dangerous.",
+      "flippedLogic": "The storm is certainly dangerous."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The storm is possibly dangerous.",
+        "flippedLogic": "The storm is certainly dangerous."
+      },
+      {
+        "correct": "This is possibly a big problem.",
+        "flippedLogic": "This is certainly a big problem."
+      },
+      {
+        "correct": "The test is possibly useful.",
+        "flippedLogic": "The test is never useful."
+      }
+    ],
+    "decoys": [
+      "certainly",
+      "never"
+    ],
+    "hebrew": "פוטנציאלית"
   },
   {
     "word": "scope",
@@ -22820,16 +22982,43 @@
     "hebrew": "מטבע"
   },
   {
-    "lemma": "regardless",
-    "level": 4,
-    "chillSentence": "We will go to the beach tomorrow regardless of the weather.",
-    "sharpSentence": "Researchers must record all observations regardless of whether they support the hypothesis.",
-    "l2Rephrase": "Without being affected by something.",
-    "synonymDistractors": [
-      "Depending on",
-      "Carefully avoiding"
+    "word": "regardless",
+    "difficulty": 4,
+    "sentences": [
+      "We will go regardless of the weather.",
+      "He ran regardless of the pain.",
+      "Prices are the same regardless of size."
     ],
-    "l1Hebrew": "בכל מקרה"
+    "plainMeaning": "without being affected by something",
+    "everyday": "without caring",
+    "everydays": [
+      "in spite",
+      "in spite",
+      "in spite"
+    ],
+    "trueMeaningPair": {
+      "correct": "We will go in spite of the weather.",
+      "flippedLogic": "We will go because of the weather."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We will go in spite of the weather.",
+        "flippedLogic": "We will go because of the weather."
+      },
+      {
+        "correct": "He ran in spite of the pain.",
+        "flippedLogic": "He ran because of the pain."
+      },
+      {
+        "correct": "Prices are the same in spite of size.",
+        "flippedLogic": "Prices are the same because of size."
+      }
+    ],
+    "decoys": [
+      "because",
+      "although"
+    ],
+    "hebrew": "בלי קשר"
   },
   {
     "word": "scan",
@@ -27856,16 +28045,43 @@
     "hebrew": "אימפריה"
   },
   {
-    "lemma": "subsequently",
-    "level": 4,
-    "chillSentence": "We ate lunch and subsequently went to the park.",
-    "sharpSentence": "The software update failed and subsequently caused the entire server network to crash.",
-    "l2Rephrase": "happening after a particular event or time",
-    "synonymDistractors": [
-      "frequently occurring",
-      "previously before"
+    "word": "subsequently",
+    "difficulty": 4,
+    "sentences": [
+      "She was subsequently hired by the firm.",
+      "He left and subsequently wrote a book.",
+      "The bridge was subsequently closed."
     ],
-    "l1Hebrew": "לאחר מכן"
+    "plainMeaning": "at a later time than something else",
+    "everyday": "afterward",
+    "everydays": [
+      "later",
+      "afterward",
+      "later"
+    ],
+    "trueMeaningPair": {
+      "correct": "She was later hired by the firm.",
+      "flippedLogic": "She was previously hired by the firm."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She was later hired by the firm.",
+        "flippedLogic": "She was previously hired by the firm."
+      },
+      {
+        "correct": "He left and afterward wrote a book.",
+        "flippedLogic": "He left and previously wrote a book."
+      },
+      {
+        "correct": "The bridge was later closed.",
+        "flippedLogic": "The bridge was previously closed."
+      }
+    ],
+    "decoys": [
+      "previously",
+      "never"
+    ],
+    "hebrew": "לאחר מכן"
   },
   {
     "word": "gentle",

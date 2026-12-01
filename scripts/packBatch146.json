@@ -1,0 +1,274 @@
+[
+ {
+  "word": "personnel",
+  "sentences": [
+   "All hotel personnel wear a badge.",
+   "The base has ten thousand personnel.",
+   "Only authorized personnel may enter."
+  ],
+  "plainMeaning": "the people who work for a company or army",
+  "everyday": "staff of a place",
+  "everydays": [
+   "staff",
+   "workers",
+   "staff"
+  ],
+  "hebrew": "צוות",
+  "decoys": [
+   "guest",
+   "owner"
+  ],
+  "pairs": [
+   [
+    "All hotel staff wear a badge.",
+    "All hotel guests wear a badge."
+   ],
+   [
+    "The base has ten thousand workers.",
+    "The base has ten thousand guests."
+   ],
+   [
+    "Only authorized staff may enter.",
+    "Only authorized guests may enter."
+   ]
+  ]
+ },
+ {
+  "word": "dialog",
+  "sentences": [
+   "The two sides opened a dialog.",
+   "The book has a lot of dialog.",
+   "A good dialog can fix the problem."
+  ],
+  "plainMeaning": "a talk between two or more people, or a talk to solve a problem",
+  "everyday": "conversation",
+  "everydays": [
+   "talk",
+   "talk",
+   "talk"
+  ],
+  "hebrew": "דיאלוג",
+  "decoys": [
+   "monologue",
+   "silence"
+  ],
+  "pairs": [
+   [
+    "The two sides opened a talk.",
+    "The two sides opened a silence."
+   ],
+   [
+    "The book has a lot of talk.",
+    "The book has a lot of silence."
+   ],
+   [
+    "A good talk can fix the problem.",
+    "A good silence can fix the problem."
+   ]
+  ]
+ },
+ {
+  "word": "dependent",
+  "sentences": [
+   "The child is dependent on her parents.",
+   "The farm is dependent on rain.",
+   "He is one dependent person."
+  ],
+  "plainMeaning": "needing someone or something else for support",
+  "everyday": "relying on others",
+  "everydays": [
+   "reliant",
+   "reliant",
+   "needy"
+  ],
+  "hebrew": "תלוי",
+  "decoys": [
+   "free",
+   "proud"
+  ],
+  "pairs": [
+   [
+    "The child is reliant on her parents.",
+    "The child is proud on her parents."
+   ],
+   [
+    "The farm is reliant on rain.",
+    "The farm is free on rain."
+   ],
+   [
+    "He is one needy person.",
+    "He is one free person."
+   ]
+  ]
+ },
+ {
+  "word": "consequently",
+  "sentences": [
+   "She was late and, consequently, missed the bus.",
+   "It rained all day and consequently we stayed in.",
+   "He lost his key and consequently waited outside."
+  ],
+  "plainMeaning": "as a result of what was just said",
+  "everyday": "as a result",
+  "everydays": [
+   "so",
+   "so",
+   "so"
+  ],
+  "hebrew": "כתוצאה מכך",
+  "decoys": [
+   "luckily",
+   "however"
+  ],
+  "pairs": [
+   [
+    "She was late and, so, missed the bus.",
+    "She was late and, luckily, missed the bus."
+   ],
+   [
+    "It rained all day and so we stayed in.",
+    "It rained all day and however we stayed in."
+   ],
+   [
+    "He lost his key and so waited outside.",
+    "He lost his key and luckily waited outside."
+   ]
+  ]
+ },
+ {
+  "word": "regardless",
+  "sentences": [
+   "We will go regardless of the weather.",
+   "He ran regardless of the pain.",
+   "Prices are the same regardless of size."
+  ],
+  "plainMeaning": "without being affected by something",
+  "everyday": "without caring",
+  "everydays": [
+   "in spite",
+   "in spite",
+   "in spite"
+  ],
+  "hebrew": "בלי קשר",
+  "decoys": [
+   "because",
+   "although"
+  ],
+  "pairs": [
+   [
+    "We will go in spite of the weather.",
+    "We will go because of the weather."
+   ],
+   [
+    "He ran in spite of the pain.",
+    "He ran because of the pain."
+   ],
+   [
+    "Prices are the same in spite of size.",
+    "Prices are the same because of size."
+   ]
+  ]
+ },
+ {
+  "word": "subsequently",
+  "sentences": [
+   "She was subsequently hired by the firm.",
+   "He left and subsequently wrote a book.",
+   "The bridge was subsequently closed."
+  ],
+  "plainMeaning": "at a later time than something else",
+  "everyday": "afterward",
+  "everydays": [
+   "later",
+   "afterward",
+   "later"
+  ],
+  "hebrew": "לאחר מכן",
+  "decoys": [
+   "previously",
+   "never"
+  ],
+  "pairs": [
+   [
+    "She was later hired by the firm.",
+    "She was previously hired by the firm."
+   ],
+   [
+    "He left and afterward wrote a book.",
+    "He left and previously wrote a book."
+   ],
+   [
+    "The bridge was later closed.",
+    "The bridge was previously closed."
+   ]
+  ]
+ },
+ {
+  "word": "potentially",
+  "sentences": [
+   "The storm is potentially dangerous.",
+   "This is potentially a big problem.",
+   "The test is potentially useful."
+  ],
+  "plainMeaning": "in a way that could happen but has not yet",
+  "everyday": "possibly",
+  "everydays": [
+   "possibly",
+   "possibly",
+   "possibly"
+  ],
+  "hebrew": "פוטנציאלית",
+  "decoys": [
+   "certainly",
+   "never"
+  ],
+  "pairs": [
+   [
+    "The storm is possibly dangerous.",
+    "The storm is certainly dangerous."
+   ],
+   [
+    "This is possibly a big problem.",
+    "This is certainly a big problem."
+   ],
+   [
+    "The test is possibly useful.",
+    "The test is never useful."
+   ]
+  ]
+ },
+ {
+  "word": "literally",
+  "sentences": [
+   "He literally jumped for joy.",
+   "She took the advice literally.",
+   "The pot was literally on fire."
+  ],
+  "plainMeaning": "in the exact meaning of the words",
+  "everyday": "exactly as said",
+  "everydays": [
+   "truly",
+   "word for word",
+   "truly"
+  ],
+  "hebrew": "פשוטו כמשמעו",
+  "decoys": [
+   "loosely",
+   "rarely"
+  ],
+  "pairs": [
+   [
+    "He truly jumped for joy.",
+    "He loosely jumped for joy."
+   ],
+   [
+    "She took the advice word for word.",
+    "She took the advice loosely."
+   ],
+   [
+    "The pot was truly on fire.",
+    "The pot was rarely on fire."
+   ]
+  ]
+ }
+]
