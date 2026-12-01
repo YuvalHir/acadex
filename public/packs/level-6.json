@@ -229,16 +229,43 @@
     "hebrew": "מלחין"
   },
   {
-    "lemma": "composite",
-    "level": 6,
-    "chillSentence": "The detective drew a composite sketch of the suspect using witness details.",
-    "sharpSentence": "Modern aerospace engineers frequently utilize lightweight carbon fiber composite materials in aircraft manufacturing.",
-    "l2Rephrase": "made of various parts",
-    "synonymDistractors": [
-      "completely simple",
-      "composed calmly"
+    "word": "composite",
+    "difficulty": 6,
+    "sentences": [
+      "The boat is made of one composite material.",
+      "This is one composite picture of three photos.",
+      "The team built the composite wing."
     ],
-    "l1Hebrew": "מרוכב, מורכב מכמה חלקים"
+    "plainMeaning": "made of several different parts or materials",
+    "everyday": "made of parts",
+    "everydays": [
+      "mixed",
+      "combined",
+      "mixed"
+    ],
+    "trueMeaningPair": {
+      "correct": "The boat is made of one mixed material.",
+      "flippedLogic": "The boat is made of one pure material."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The boat is made of one mixed material.",
+        "flippedLogic": "The boat is made of one pure material."
+      },
+      {
+        "correct": "This is one combined picture of three photos.",
+        "flippedLogic": "This is one single picture of three photos."
+      },
+      {
+        "correct": "The team built the mixed wing.",
+        "flippedLogic": "The team built the pure wing."
+      }
+    ],
+    "decoys": [
+      "pure",
+      "single"
+    ],
+    "hebrew": "מורכב"
   },
   {
     "word": "comprehension",
@@ -397,28 +424,82 @@
     "hebrew": "תפיסה"
   },
   {
-    "lemma": "conceptual",
-    "level": 6,
-    "chillSentence": "We need to solve some basic conceptual problems before starting.",
-    "sharpSentence": "The architect presented several conceptual designs for the sustainable urban housing complex.",
-    "l2Rephrase": "relating to mental ideas",
-    "synonymDistractors": [
-      "physically heavy",
-      "financially costly"
+    "word": "conceptual",
+    "difficulty": 6,
+    "sentences": [
+      "The artist makes conceptual work.",
+      "It was only one conceptual design.",
+      "They discussed the conceptual side of the plan."
     ],
-    "l1Hebrew": "מושגי, קונספטואלי"
+    "plainMeaning": "related to ideas rather than to real things",
+    "everyday": "of ideas",
+    "everydays": [
+      "idea-based",
+      "idea-based",
+      "idea"
+    ],
+    "trueMeaningPair": {
+      "correct": "The artist makes idea-based work.",
+      "flippedLogic": "The artist makes physical work."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The artist makes idea-based work.",
+        "flippedLogic": "The artist makes physical work."
+      },
+      {
+        "correct": "It was only one idea-based design.",
+        "flippedLogic": "It was only one practical design."
+      },
+      {
+        "correct": "They discussed the idea side of the plan.",
+        "flippedLogic": "They discussed the practical side of the plan."
+      }
+    ],
+    "decoys": [
+      "physical",
+      "practical"
+    ],
+    "hebrew": "מושגי"
   },
   {
-    "lemma": "conditional",
-    "level": 6,
-    "chillSentence": "The offer to buy your old car is totally conditional.",
-    "sharpSentence": "The algorithm executes specific blocks of code based on strict conditional statements.",
-    "l2Rephrase": "depending on certain conditions",
-    "synonymDistractors": [
-      "completely permanent",
-      "entirely random"
+    "word": "conditional",
+    "difficulty": 6,
+    "sentences": [
+      "She got one conditional offer from the school.",
+      "The deal is conditional on a good test.",
+      "We use the conditional form in English."
     ],
-    "l1Hebrew": "מותנה"
+    "plainMeaning": "depending on something else happening first",
+    "everyday": "depending on something",
+    "everydays": [
+      "if-then",
+      "tied",
+      "if-then"
+    ],
+    "trueMeaningPair": {
+      "correct": "She got one if-then offer from the school.",
+      "flippedLogic": "She got one final offer from the school."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She got one if-then offer from the school.",
+        "flippedLogic": "She got one final offer from the school."
+      },
+      {
+        "correct": "The deal is tied on a good test.",
+        "flippedLogic": "The deal is free on a good test."
+      },
+      {
+        "correct": "We use the if-then form in English.",
+        "flippedLogic": "We use the final form in English."
+      }
+    ],
+    "decoys": [
+      "final",
+      "free"
+    ],
+    "hebrew": "מותנה"
   },
   {
     "word": "conduction",

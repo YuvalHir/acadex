@@ -1,0 +1,274 @@
+[
+ {
+  "word": "composite",
+  "sentences": [
+   "The boat is made of one composite material.",
+   "This is one composite picture of three photos.",
+   "The team built the composite wing."
+  ],
+  "plainMeaning": "made of several different parts or materials",
+  "everyday": "made of parts",
+  "everydays": [
+   "mixed",
+   "combined",
+   "mixed"
+  ],
+  "hebrew": "מורכב",
+  "decoys": [
+   "pure",
+   "single"
+  ],
+  "pairs": [
+   [
+    "The boat is made of one mixed material.",
+    "The boat is made of one pure material."
+   ],
+   [
+    "This is one combined picture of three photos.",
+    "This is one single picture of three photos."
+   ],
+   [
+    "The team built the mixed wing.",
+    "The team built the pure wing."
+   ]
+  ]
+ },
+ {
+  "word": "conceptual",
+  "sentences": [
+   "The artist makes conceptual work.",
+   "It was only one conceptual design.",
+   "They discussed the conceptual side of the plan."
+  ],
+  "plainMeaning": "related to ideas rather than to real things",
+  "everyday": "of ideas",
+  "everydays": [
+   "idea-based",
+   "idea-based",
+   "idea"
+  ],
+  "hebrew": "מושגי",
+  "decoys": [
+   "physical",
+   "practical"
+  ],
+  "pairs": [
+   [
+    "The artist makes idea-based work.",
+    "The artist makes physical work."
+   ],
+   [
+    "It was only one idea-based design.",
+    "It was only one practical design."
+   ],
+   [
+    "They discussed the idea side of the plan.",
+    "They discussed the practical side of the plan."
+   ]
+  ]
+ },
+ {
+  "word": "conditional",
+  "sentences": [
+   "She got one conditional offer from the school.",
+   "The deal is conditional on a good test.",
+   "We use the conditional form in English."
+  ],
+  "plainMeaning": "depending on something else happening first",
+  "everyday": "depending on something",
+  "everydays": [
+   "if-then",
+   "tied",
+   "if-then"
+  ],
+  "hebrew": "מותנה",
+  "decoys": [
+   "final",
+   "free"
+  ],
+  "pairs": [
+   [
+    "She got one if-then offer from the school.",
+    "She got one final offer from the school."
+   ],
+   [
+    "The deal is tied on a good test.",
+    "The deal is free on a good test."
+   ],
+   [
+    "We use the if-then form in English.",
+    "We use the final form in English."
+   ]
+  ]
+ },
+ {
+  "word": "evolutionary",
+  "sentences": [
+   "Darwin explained the evolutionary process.",
+   "She studies evolutionary biology.",
+   "There was one evolutionary advantage to being tall."
+  ],
+  "plainMeaning": "related to the slow change of living things over time",
+  "everyday": "of slow change",
+  "everydays": [
+   "slow-change",
+   "slow-change",
+   "slow-change"
+  ],
+  "hebrew": "אבולוציוני",
+  "decoys": [
+   "sudden",
+   "fixed"
+  ],
+  "pairs": [
+   [
+    "Darwin explained the slow-change process.",
+    "Darwin explained the sudden process."
+   ],
+   [
+    "She studies slow-change biology.",
+    "She studies fixed biology."
+   ],
+   [
+    "There was one slow-change advantage to being tall.",
+    "There was one fixed advantage to being tall."
+   ]
+  ]
+ },
+ {
+  "word": "exponential",
+  "sentences": [
+   "The virus showed exponential growth.",
+   "The graph has one exponential curve.",
+   "We saw exponential change in one year."
+  ],
+  "plainMeaning": "growing faster and faster as it gets bigger",
+  "everyday": "growing faster and faster",
+  "everydays": [
+   "runaway",
+   "steep",
+   "runaway"
+  ],
+  "hebrew": "אקספוננציאלי",
+  "decoys": [
+   "slow",
+   "steady"
+  ],
+  "pairs": [
+   [
+    "The virus showed runaway growth.",
+    "The virus showed slow growth."
+   ],
+   [
+    "The graph has one steep curve.",
+    "The graph has one steady curve."
+   ],
+   [
+    "We saw runaway change in one year.",
+    "We saw steady change in one year."
+   ]
+  ]
+ },
+ {
+  "word": "fetal",
+  "sentences": [
+   "The doctor checked the fetal heartbeat.",
+   "The baby was in the fetal position.",
+   "She read about fetal growth."
+  ],
+  "plainMeaning": "related to a baby that is still growing inside the mother",
+  "everyday": "of an unborn baby",
+  "everydays": [
+   "unborn",
+   "curled",
+   "unborn"
+  ],
+  "hebrew": "עוברי",
+  "decoys": [
+   "adult",
+   "newborn"
+  ],
+  "pairs": [
+   [
+    "The doctor checked the unborn heartbeat.",
+    "The doctor checked the adult heartbeat."
+   ],
+   [
+    "The baby was in the curled position.",
+    "The baby was in the newborn position."
+   ],
+   [
+    "She read about unborn growth.",
+    "She read about adult growth."
+   ]
+  ]
+ },
+ {
+  "word": "integral",
+  "sentences": [
+   "Music is integral to the festival.",
+   "She is one integral part of the team.",
+   "Trust is integral to friendship."
+  ],
+  "plainMeaning": "being an essential part of a whole",
+  "everyday": "needed as a part",
+  "everydays": [
+   "central",
+   "needed",
+   "central"
+  ],
+  "hebrew": "אינטגרלי",
+  "decoys": [
+   "extra",
+   "minor"
+  ],
+  "pairs": [
+   [
+    "Music is central to the festival.",
+    "Music is extra to the festival."
+   ],
+   [
+    "She is one needed part of the team.",
+    "She is one minor part of the team."
+   ],
+   [
+    "Trust is central to friendship.",
+    "Trust is minor to friendship."
+   ]
+  ]
+ },
+ {
+  "word": "incumbent",
+  "sentences": [
+   "The incumbent mayor wants to run again.",
+   "The incumbent senator won the election.",
+   "He is the incumbent champion."
+  ],
+  "plainMeaning": "holding an official job or position now",
+  "everyday": "currently holding office",
+  "everydays": [
+   "sitting",
+   "sitting",
+   "present"
+  ],
+  "hebrew": "מכהן",
+  "decoys": [
+   "former",
+   "future"
+  ],
+  "pairs": [
+   [
+    "The sitting mayor wants to run again.",
+    "The former mayor wants to run again."
+   ],
+   [
+    "The sitting senator won the election.",
+    "The former senator won the election."
+   ],
+   [
+    "He is the present champion.",
+    "He is the future champion."
+   ]
+  ]
+ }
+]

@@ -392,16 +392,43 @@
     "hebrew": "ברור / גלוי לעין"
   },
   {
-    "lemma": "evolutionary",
-    "level": 7,
-    "chillSentence": "Scientists study evolutionary changes in animals over millions of years.",
-    "sharpSentence": "The evolutionary framework helps biologists understand how complex adaptive traits emerge in diverse populations.",
-    "l2Rephrase": "Relating to gradual biological development over time",
-    "synonymDistractors": [
-      "sudden or revolutionary",
-      "static and unchanging"
+    "word": "evolutionary",
+    "difficulty": 7,
+    "sentences": [
+      "Darwin explained the evolutionary process.",
+      "She studies evolutionary biology.",
+      "There was one evolutionary advantage to being tall."
     ],
-    "l1Hebrew": "אבולוציוני"
+    "plainMeaning": "related to the slow change of living things over time",
+    "everyday": "of slow change",
+    "everydays": [
+      "slow-change",
+      "slow-change",
+      "slow-change"
+    ],
+    "trueMeaningPair": {
+      "correct": "Darwin explained the slow-change process.",
+      "flippedLogic": "Darwin explained the sudden process."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Darwin explained the slow-change process.",
+        "flippedLogic": "Darwin explained the sudden process."
+      },
+      {
+        "correct": "She studies slow-change biology.",
+        "flippedLogic": "She studies fixed biology."
+      },
+      {
+        "correct": "There was one slow-change advantage to being tall.",
+        "flippedLogic": "There was one fixed advantage to being tall."
+      }
+    ],
+    "decoys": [
+      "sudden",
+      "fixed"
+    ],
+    "hebrew": "אבולוציוני"
   },
   {
     "lemma": "ex",
@@ -679,16 +706,43 @@
     "hebrew": "לנצל"
   },
   {
-    "lemma": "exponential",
-    "level": 7,
-    "chillSentence": "My plant showed exponential growth after I started watering it.",
-    "sharpSentence": "The viral spread of information across social networks follows an exponential growth curve.",
-    "l2Rephrase": "Becoming faster and larger at a rapid rate",
-    "synonymDistractors": [
-      "linear and steady",
-      "slow and declining"
+    "word": "exponential",
+    "difficulty": 7,
+    "sentences": [
+      "The virus showed exponential growth.",
+      "The graph has one exponential curve.",
+      "We saw exponential change in one year."
     ],
-    "l1Hebrew": "אקספוננציאלי"
+    "plainMeaning": "growing faster and faster as it gets bigger",
+    "everyday": "growing faster and faster",
+    "everydays": [
+      "runaway",
+      "steep",
+      "runaway"
+    ],
+    "trueMeaningPair": {
+      "correct": "The virus showed runaway growth.",
+      "flippedLogic": "The virus showed slow growth."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The virus showed runaway growth.",
+        "flippedLogic": "The virus showed slow growth."
+      },
+      {
+        "correct": "The graph has one steep curve.",
+        "flippedLogic": "The graph has one steady curve."
+      },
+      {
+        "correct": "We saw runaway change in one year.",
+        "flippedLogic": "We saw steady change in one year."
+      }
+    ],
+    "decoys": [
+      "slow",
+      "steady"
+    ],
+    "hebrew": "אקספוננציאלי"
   },
   {
     "word": "fabric",
@@ -976,16 +1030,43 @@
     "hebrew": "פריון"
   },
   {
-    "lemma": "fetal",
-    "level": 7,
-    "chillSentence": "The doctor monitored the fetal heartbeat during the ultrasound.",
-    "sharpSentence": "Certain toxins can cross the placenta and disrupt normal fetal development.",
-    "l2Rephrase": "relating to an unborn baby",
-    "synonymDistractors": [
-      "fatal injury",
-      "final stage"
+    "word": "fetal",
+    "difficulty": 7,
+    "sentences": [
+      "The doctor checked the fetal heartbeat.",
+      "The baby was in the fetal position.",
+      "She read about fetal growth."
     ],
-    "l1Hebrew": "עֻבָּרִי"
+    "plainMeaning": "related to a baby that is still growing inside the mother",
+    "everyday": "of an unborn baby",
+    "everydays": [
+      "unborn",
+      "curled",
+      "unborn"
+    ],
+    "trueMeaningPair": {
+      "correct": "The doctor checked the unborn heartbeat.",
+      "flippedLogic": "The doctor checked the adult heartbeat."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The doctor checked the unborn heartbeat.",
+        "flippedLogic": "The doctor checked the adult heartbeat."
+      },
+      {
+        "correct": "The baby was in the curled position.",
+        "flippedLogic": "The baby was in the newborn position."
+      },
+      {
+        "correct": "She read about unborn growth.",
+        "flippedLogic": "She read about adult growth."
+      }
+    ],
+    "decoys": [
+      "adult",
+      "newborn"
+    ],
+    "hebrew": "עוברי"
   },
   {
     "word": "fever",
@@ -3712,16 +3793,43 @@
     "hebrew": "בצורה מדהימה"
   },
   {
-    "lemma": "incumbent",
-    "level": 7,
-    "chillSentence": "The incumbent mayor won the election after a very close race.",
-    "sharpSentence": "It is incumbent upon researchers to maintain high standards of data integrity.",
-    "l2Rephrase": "currently holding office or duty",
-    "synonymDistractors": [
-      "recently defeated",
-      "fictional character"
+    "word": "incumbent",
+    "difficulty": 7,
+    "sentences": [
+      "The incumbent mayor wants to run again.",
+      "The incumbent senator won the election.",
+      "He is the incumbent champion."
     ],
-    "l1Hebrew": "מכהן / מוטל על"
+    "plainMeaning": "holding an official job or position now",
+    "everyday": "currently holding office",
+    "everydays": [
+      "sitting",
+      "sitting",
+      "present"
+    ],
+    "trueMeaningPair": {
+      "correct": "The sitting mayor wants to run again.",
+      "flippedLogic": "The former mayor wants to run again."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The sitting mayor wants to run again.",
+        "flippedLogic": "The former mayor wants to run again."
+      },
+      {
+        "correct": "The sitting senator won the election.",
+        "flippedLogic": "The former senator won the election."
+      },
+      {
+        "correct": "He is the present champion.",
+        "flippedLogic": "He is the future champion."
+      }
+    ],
+    "decoys": [
+      "former",
+      "future"
+    ],
+    "hebrew": "מכהן"
   },
   {
     "word": "independently",
@@ -4871,16 +4979,43 @@
     "hebrew": "אינסטינקט"
   },
   {
-    "lemma": "integral",
-    "level": 7,
-    "chillSentence": "Good teamwork is an integral part of winning a game.",
-    "sharpSentence": "Mathematics is considered an integral component of modern engineering and computer science curricula.",
-    "l2Rephrase": "essential and completely necessary part",
-    "synonymDistractors": [
-      "optional extra",
-      "minor detail"
+    "word": "integral",
+    "difficulty": 7,
+    "sentences": [
+      "Music is integral to the festival.",
+      "She is one integral part of the team.",
+      "Trust is integral to friendship."
     ],
-    "l1Hebrew": "אינטגרלי"
+    "plainMeaning": "being an essential part of a whole",
+    "everyday": "needed as a part",
+    "everydays": [
+      "central",
+      "needed",
+      "central"
+    ],
+    "trueMeaningPair": {
+      "correct": "Music is central to the festival.",
+      "flippedLogic": "Music is extra to the festival."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Music is central to the festival.",
+        "flippedLogic": "Music is extra to the festival."
+      },
+      {
+        "correct": "She is one needed part of the team.",
+        "flippedLogic": "She is one minor part of the team."
+      },
+      {
+        "correct": "Trust is central to friendship.",
+        "flippedLogic": "Trust is minor to friendship."
+      }
+    ],
+    "decoys": [
+      "extra",
+      "minor"
+    ],
+    "hebrew": "אינטגרלי"
   },
   {
     "word": "integration",
