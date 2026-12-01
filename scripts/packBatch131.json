@@ -1,0 +1,274 @@
+[
+ {
+  "word": "ease",
+  "sentences": [
+   "She passed the test with ease.",
+   "He moved with ease on the stage.",
+   "The soft chair gave me ease after work."
+  ],
+  "plainMeaning": "the quality of being easy, or a feeling of comfort",
+  "everyday": "no difficulty",
+  "everydays": [
+   "no trouble",
+   "comfort",
+   "comfort"
+  ],
+  "hebrew": "קלות",
+  "decoys": [
+   "trouble",
+   "tension"
+  ],
+  "pairs": [
+   [
+    "She passed the test with no trouble.",
+    "She passed the test with tension."
+   ],
+   [
+    "He moved with comfort on the stage.",
+    "He moved with trouble on the stage."
+   ],
+   [
+    "The soft chair gave me comfort after work.",
+    "The soft chair gave me trouble after work."
+   ]
+  ]
+ },
+ {
+  "word": "craft",
+  "sentences": [
+   "Pottery is a traditional craft.",
+   "He learned the craft from his father.",
+   "The shop sells every kind of craft."
+  ],
+  "plainMeaning": "a skill of making things well by hand",
+  "everyday": "skill of making",
+  "everydays": [
+   "handwork",
+   "trade",
+   "handwork"
+  ],
+  "hebrew": "אומנות",
+  "decoys": [
+   "luck",
+   "noise"
+  ],
+  "pairs": [
+   [
+    "Pottery is a traditional handwork.",
+    "Pottery is a traditional noise."
+   ],
+   [
+    "He learned the trade from his father.",
+    "He learned the noise from his father."
+   ],
+   [
+    "The shop sells every kind of handwork.",
+    "The shop sells every kind of luck."
+   ]
+  ]
+ },
+ {
+  "word": "stake",
+  "sentences": [
+   "He drove a stake into the ground.",
+   "The tent is tied to a wooden stake.",
+   "They put a stake next to the young tree."
+  ],
+  "plainMeaning": "a strong pointed stick pushed into the ground",
+  "everyday": "sharp post",
+  "everydays": [
+   "post",
+   "post",
+   "post"
+  ],
+  "hebrew": "יתד",
+  "decoys": [
+   "rope",
+   "roof"
+  ],
+  "pairs": [
+   [
+    "He drove a post into the ground.",
+    "He drove a rope into the ground."
+   ],
+   [
+    "The tent is tied to a wooden post.",
+    "The tent is tied to a wooden rope."
+   ],
+   [
+    "They put a post next to the young tree.",
+    "They put a roof next to the young tree."
+   ]
+  ]
+ },
+ {
+  "word": "offense",
+  "sentences": [
+   "Stealing is a serious offense.",
+   "He took offense at her joke.",
+   "This offense may cost him his job."
+  ],
+  "plainMeaning": "an act that breaks a rule or law, or that hurts someone",
+  "everyday": "crime or insult",
+  "everydays": [
+   "crime",
+   "hurt feelings",
+   "crime"
+  ],
+  "hebrew": "עבירה",
+  "decoys": [
+   "reward",
+   "praise"
+  ],
+  "pairs": [
+   [
+    "Stealing is a serious crime.",
+    "Stealing is a serious reward."
+   ],
+   [
+    "He took hurt feelings at her joke.",
+    "He took praise at her joke."
+   ],
+   [
+    "This crime may cost him his job.",
+    "This reward may cost him his job."
+   ]
+  ]
+ },
+ {
+  "word": "bunch",
+  "sentences": [
+   "She bought a bunch of grapes.",
+   "He gave her a bunch of flowers.",
+   "A bunch of keys fell on the floor."
+  ],
+  "plainMeaning": "a number of things that are close together or tied together",
+  "everyday": "group of things",
+  "everydays": [
+   "group",
+   "group",
+   "group"
+  ],
+  "hebrew": "צרור",
+  "decoys": [
+   "piece",
+   "pair"
+  ],
+  "pairs": [
+   [
+    "She bought a group of grapes.",
+    "She bought a pair of grapes."
+   ],
+   [
+    "He gave her a group of flowers.",
+    "He gave her a pair of flowers."
+   ],
+   [
+    "A group of keys fell on the floor.",
+    "A piece of keys fell on the floor."
+   ]
+  ]
+ },
+ {
+  "word": "cluster",
+  "sentences": [
+   "A cluster of stars shone above us.",
+   "The houses stood in a tight cluster.",
+   "She found a cluster of berries."
+  ],
+  "plainMeaning": "a small group of similar things close together",
+  "everyday": "small group",
+  "everydays": [
+   "group",
+   "group",
+   "group"
+  ],
+  "hebrew": "אשכול",
+  "decoys": [
+   "line",
+   "single"
+  ],
+  "pairs": [
+   [
+    "A group of stars shone above us.",
+    "A line of stars shone above us."
+   ],
+   [
+    "The houses stood in a tight group.",
+    "The houses stood in a tight line."
+   ],
+   [
+    "She found a group of berries.",
+    "She found a line of berries."
+   ]
+  ]
+ },
+ {
+  "word": "fragment",
+  "sentences": [
+   "He picked up a fragment of glass.",
+   "The museum has a fragment of the vase.",
+   "I only heard a fragment of the song."
+  ],
+  "plainMeaning": "a small piece that has broken off something",
+  "everyday": "small broken piece",
+  "everydays": [
+   "piece",
+   "piece",
+   "piece"
+  ],
+  "hebrew": "שבר",
+  "decoys": [
+   "whole",
+   "copy"
+  ],
+  "pairs": [
+   [
+    "He picked up a piece of glass.",
+    "He picked up a copy of glass."
+   ],
+   [
+    "The museum has a piece of the vase.",
+    "The museum has a whole of the vase."
+   ],
+   [
+    "I only heard a piece of the song.",
+    "I only heard a whole of the song."
+   ]
+  ]
+ },
+ {
+  "word": "density",
+  "sentences": [
+   "The density of the city is high.",
+   "Lead has a high density.",
+   "We measured the density of the liquid."
+  ],
+  "plainMeaning": "how closely packed together the parts of something are",
+  "everyday": "how packed",
+  "everydays": [
+   "packing",
+   "heaviness",
+   "packing"
+  ],
+  "hebrew": "צפיפות",
+  "decoys": [
+   "height",
+   "speed"
+  ],
+  "pairs": [
+   [
+    "The packing of the city is high.",
+    "The speed of the city is high."
+   ],
+   [
+    "Lead has a high heaviness.",
+    "Lead has a high height."
+   ],
+   [
+    "We measured the packing of the liquid.",
+    "We measured the height of the liquid."
+   ]
+  ]
+ }
+]

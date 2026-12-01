@@ -2540,17 +2540,43 @@
     "hebrew": "שער"
   },
   {
-    "lemma": "ease",
-    "level": 4,
-    "current_level": 4,
-    "chillSentence": "Taking a long walk in the park helps to ease stress.",
-    "sharpSentence": "Advanced automation tools help to ease the complex data migration process for enterprises.",
-    "l2Rephrase": "To make less difficult or painful.",
-    "synonymDistractors": [
-      "quick stop",
-      "soft pillow"
+    "word": "ease",
+    "difficulty": 4,
+    "sentences": [
+      "She passed the test with ease.",
+      "He moved with ease on the stage.",
+      "The soft chair gave me ease after work."
     ],
-    "l1Hebrew": "הקל"
+    "plainMeaning": "the quality of being easy, or a feeling of comfort",
+    "everyday": "no difficulty",
+    "everydays": [
+      "no trouble",
+      "comfort",
+      "comfort"
+    ],
+    "trueMeaningPair": {
+      "correct": "She passed the test with no trouble.",
+      "flippedLogic": "She passed the test with tension."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She passed the test with no trouble.",
+        "flippedLogic": "She passed the test with tension."
+      },
+      {
+        "correct": "He moved with comfort on the stage.",
+        "flippedLogic": "He moved with trouble on the stage."
+      },
+      {
+        "correct": "The soft chair gave me comfort after work.",
+        "flippedLogic": "The soft chair gave me trouble after work."
+      }
+    ],
+    "decoys": [
+      "trouble",
+      "tension"
+    ],
+    "hebrew": "קלות"
   },
   {
     "word": "beer",
@@ -12771,16 +12797,43 @@
     "hebrew": "יריב"
   },
   {
-    "lemma": "offense",
-    "level": 4,
-    "chillSentence": "I meant no offense by making that simple joke.",
-    "sharpSentence": "Cybersecurity experts analyze common vectors of unauthorized network offense.",
-    "l2Rephrase": "a crime or cause of upset",
-    "synonymDistractors": [
-      "defensive shield",
-      "formal apology"
+    "word": "offense",
+    "difficulty": 4,
+    "sentences": [
+      "Stealing is a serious offense.",
+      "He took offense at her joke.",
+      "This offense may cost him his job."
     ],
-    "l1Hebrew": "עבירה / פגיעה"
+    "plainMeaning": "an act that breaks a rule or law, or that hurts someone",
+    "everyday": "crime or insult",
+    "everydays": [
+      "crime",
+      "hurt feelings",
+      "crime"
+    ],
+    "trueMeaningPair": {
+      "correct": "Stealing is a serious crime.",
+      "flippedLogic": "Stealing is a serious reward."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Stealing is a serious crime.",
+        "flippedLogic": "Stealing is a serious reward."
+      },
+      {
+        "correct": "He took hurt feelings at her joke.",
+        "flippedLogic": "He took praise at her joke."
+      },
+      {
+        "correct": "This crime may cost him his job.",
+        "flippedLogic": "This reward may cost him his job."
+      }
+    ],
+    "decoys": [
+      "reward",
+      "praise"
+    ],
+    "hebrew": "עבירה"
   },
   {
     "word": "teenager",
@@ -19322,16 +19375,43 @@
     "hebrew": "באופן דרמטי"
   },
   {
-    "lemma": "stake",
-    "level": 4,
-    "chillSentence": "He used a wooden stake to support the tall tomato plant.",
-    "sharpSentence": "Investors have a major financial stake in the success of the biotechnology startup.",
-    "l2Rephrase": "a share or a pointed post",
-    "synonymDistractors": [
-      "loose rope",
-      "free gift"
+    "word": "stake",
+    "difficulty": 4,
+    "sentences": [
+      "He drove a stake into the ground.",
+      "The tent is tied to a wooden stake.",
+      "They put a stake next to the young tree."
     ],
-    "l1Hebrew": "יתד / הימור"
+    "plainMeaning": "a strong pointed stick pushed into the ground",
+    "everyday": "sharp post",
+    "everydays": [
+      "post",
+      "post",
+      "post"
+    ],
+    "trueMeaningPair": {
+      "correct": "He drove a post into the ground.",
+      "flippedLogic": "He drove a rope into the ground."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He drove a post into the ground.",
+        "flippedLogic": "He drove a rope into the ground."
+      },
+      {
+        "correct": "The tent is tied to a wooden post.",
+        "flippedLogic": "The tent is tied to a wooden rope."
+      },
+      {
+        "correct": "They put a post next to the young tree.",
+        "flippedLogic": "They put a roof next to the young tree."
+      }
+    ],
+    "decoys": [
+      "rope",
+      "roof"
+    ],
+    "hebrew": "יתד"
   },
   {
     "word": "creature",
@@ -20685,16 +20765,43 @@
     "l1Hebrew": "להתפטר"
   },
   {
-    "lemma": "craft",
-    "level": 4,
-    "chillSentence": "She loves to learn a new craft every single weekend.",
-    "sharpSentence": "Traditional artisans carefully preserve ancient methods of craftsmanship to maintain cultural heritage across generations.",
-    "l2Rephrase": "A skilled trade or handmade art.",
-    "synonymDistractors": [
-      "Heavy vehicle",
-      "Fast speed"
+    "word": "craft",
+    "difficulty": 4,
+    "sentences": [
+      "Pottery is a traditional craft.",
+      "He learned the craft from his father.",
+      "The shop sells every kind of craft."
     ],
-    "l1Hebrew": "מלאכת יד"
+    "plainMeaning": "a skill of making things well by hand",
+    "everyday": "skill of making",
+    "everydays": [
+      "handwork",
+      "trade",
+      "handwork"
+    ],
+    "trueMeaningPair": {
+      "correct": "Pottery is a traditional handwork.",
+      "flippedLogic": "Pottery is a traditional noise."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Pottery is a traditional handwork.",
+        "flippedLogic": "Pottery is a traditional noise."
+      },
+      {
+        "correct": "He learned the trade from his father.",
+        "flippedLogic": "He learned the noise from his father."
+      },
+      {
+        "correct": "The shop sells every kind of handwork.",
+        "flippedLogic": "The shop sells every kind of luck."
+      }
+    ],
+    "decoys": [
+      "luck",
+      "noise"
+    ],
+    "hebrew": "אומנות"
   },
   {
     "word": "strict",
@@ -22278,16 +22385,43 @@
     "hebrew": "לסרוק"
   },
   {
-    "lemma": "bunch",
-    "level": 4,
-    "chillSentence": "She bought a sweet bunch of bananas at the market.",
-    "sharpSentence": "A dense bunch of stars forms a tight cluster within the galaxy.",
-    "l2Rephrase": "A group of things together.",
-    "synonymDistractors": [
-      "Single item",
-      "Empty space"
+    "word": "bunch",
+    "difficulty": 4,
+    "sentences": [
+      "She bought a bunch of grapes.",
+      "He gave her a bunch of flowers.",
+      "A bunch of keys fell on the floor."
     ],
-    "l1Hebrew": "צרור"
+    "plainMeaning": "a number of things that are close together or tied together",
+    "everyday": "group of things",
+    "everydays": [
+      "group",
+      "group",
+      "group"
+    ],
+    "trueMeaningPair": {
+      "correct": "She bought a group of grapes.",
+      "flippedLogic": "She bought a pair of grapes."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She bought a group of grapes.",
+        "flippedLogic": "She bought a pair of grapes."
+      },
+      {
+        "correct": "He gave her a group of flowers.",
+        "flippedLogic": "He gave her a pair of flowers."
+      },
+      {
+        "correct": "A group of keys fell on the floor.",
+        "flippedLogic": "A piece of keys fell on the floor."
+      }
+    ],
+    "decoys": [
+      "piece",
+      "pair"
+    ],
+    "hebrew": "צרור"
   },
   {
     "lemma": "racial",
@@ -24587,16 +24721,43 @@
     "hebrew": "שטיח"
   },
   {
-    "lemma": "cluster",
-    "level": 4,
-    "chillSentence": "A small cluster of stars shone brightly in the sky.",
-    "sharpSentence": "Researchers analyzed a server cluster to optimize distributed computing performance.",
-    "l2Rephrase": "group of similar things close together",
-    "synonymDistractors": [
-      "single item",
-      "straight line"
+    "word": "cluster",
+    "difficulty": 4,
+    "sentences": [
+      "A cluster of stars shone above us.",
+      "The houses stood in a tight cluster.",
+      "She found a cluster of berries."
     ],
-    "l1Hebrew": "אשכול"
+    "plainMeaning": "a small group of similar things close together",
+    "everyday": "small group",
+    "everydays": [
+      "group",
+      "group",
+      "group"
+    ],
+    "trueMeaningPair": {
+      "correct": "A group of stars shone above us.",
+      "flippedLogic": "A line of stars shone above us."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "A group of stars shone above us.",
+        "flippedLogic": "A line of stars shone above us."
+      },
+      {
+        "correct": "The houses stood in a tight group.",
+        "flippedLogic": "The houses stood in a tight line."
+      },
+      {
+        "correct": "She found a group of berries.",
+        "flippedLogic": "She found a line of berries."
+      }
+    ],
+    "decoys": [
+      "line",
+      "single"
+    ],
+    "hebrew": "אשכול"
   },
   {
     "word": "confusion",
@@ -28011,16 +28172,43 @@
     "l1Hebrew": "רישום"
   },
   {
-    "lemma": "fragment",
-    "level": 4,
-    "chillSentence": "She cut her finger on a tiny glass fragment.",
-    "sharpSentence": "A DNA fragment can be amplified efficiently using the polymerase chain reaction.",
-    "l2Rephrase": "small broken piece of something",
-    "synonymDistractors": [
-      "complete whole",
-      "solid block"
+    "word": "fragment",
+    "difficulty": 4,
+    "sentences": [
+      "He picked up a fragment of glass.",
+      "The museum has a fragment of the vase.",
+      "I only heard a fragment of the song."
     ],
-    "l1Hebrew": "שבר"
+    "plainMeaning": "a small piece that has broken off something",
+    "everyday": "small broken piece",
+    "everydays": [
+      "piece",
+      "piece",
+      "piece"
+    ],
+    "trueMeaningPair": {
+      "correct": "He picked up a piece of glass.",
+      "flippedLogic": "He picked up a copy of glass."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He picked up a piece of glass.",
+        "flippedLogic": "He picked up a copy of glass."
+      },
+      {
+        "correct": "The museum has a piece of the vase.",
+        "flippedLogic": "The museum has a whole of the vase."
+      },
+      {
+        "correct": "I only heard a piece of the song.",
+        "flippedLogic": "I only heard a whole of the song."
+      }
+    ],
+    "decoys": [
+      "whole",
+      "copy"
+    ],
+    "hebrew": "שבר"
   },
   {
     "lemma": "listener",
@@ -28074,16 +28262,43 @@
     "hebrew": "רך"
   },
   {
-    "lemma": "density",
-    "level": 4,
-    "chillSentence": "The thick fog had such a high density that visibility dropped.",
-    "sharpSentence": "Population density in urban centers correlates strongly with public transit usage.",
-    "l2Rephrase": "how compact or crowded something is",
-    "synonymDistractors": [
-      "total volume",
-      "light weight"
+    "word": "density",
+    "difficulty": 4,
+    "sentences": [
+      "The density of the city is high.",
+      "Lead has a high density.",
+      "We measured the density of the liquid."
     ],
-    "l1Hebrew": "צפיפות"
+    "plainMeaning": "how closely packed together the parts of something are",
+    "everyday": "how packed",
+    "everydays": [
+      "packing",
+      "heaviness",
+      "packing"
+    ],
+    "trueMeaningPair": {
+      "correct": "The packing of the city is high.",
+      "flippedLogic": "The speed of the city is high."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The packing of the city is high.",
+        "flippedLogic": "The speed of the city is high."
+      },
+      {
+        "correct": "Lead has a high heaviness.",
+        "flippedLogic": "Lead has a high height."
+      },
+      {
+        "correct": "We measured the packing of the liquid.",
+        "flippedLogic": "We measured the height of the liquid."
+      }
+    ],
+    "decoys": [
+      "height",
+      "speed"
+    ],
+    "hebrew": "צפיפות"
   },
   {
     "word": "ugly",
