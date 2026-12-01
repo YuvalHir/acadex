@@ -15957,16 +15957,43 @@
     "hebrew": "בהצלחה"
   },
   {
-    "lemma": "depress",
-    "level": 4,
-    "chillSentence": "Rainy gloomy days always tend to depress my usual mood.",
-    "sharpSentence": "Certain economic shocks can depress consumer spending across the entire retail sector.",
-    "l2Rephrase": "make sad or push down",
-    "synonymDistractors": [
-      "excite greatly",
-      "elevate quickly"
+    "word": "depress",
+    "difficulty": 4,
+    "sentences": [
+      "Bad news can depress anyone.",
+      "The long winter began to depress her.",
+      "Rainy weather may depress people."
     ],
-    "l1Hebrew": "לדכא"
+    "plainMeaning": "to make someone feel very sad",
+    "everyday": "make very sad",
+    "everydays": [
+      "sadden",
+      "sadden",
+      "sadden"
+    ],
+    "trueMeaningPair": {
+      "correct": "Bad news can sadden anyone.",
+      "flippedLogic": "Bad news can cheer anyone."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Bad news can sadden anyone.",
+        "flippedLogic": "Bad news can cheer anyone."
+      },
+      {
+        "correct": "The long winter began to sadden her.",
+        "flippedLogic": "The long winter began to cheer her."
+      },
+      {
+        "correct": "Rainy weather may sadden people.",
+        "flippedLogic": "Rainy weather may excite people."
+      }
+    ],
+    "decoys": [
+      "cheer",
+      "excite"
+    ],
+    "hebrew": "לדכא"
   },
   {
     "word": "illustration",
@@ -20178,16 +20205,43 @@
     "l1Hebrew": "בעוד ש"
   },
   {
-    "lemma": "constraint",
-    "level": 4,
-    "chillSentence": "Limited money was a major constraint when planning our family holiday.",
-    "sharpSentence": "Budgetary constraint often forces researchers to optimize their experimental design for maximum cost-efficiency.",
-    "l2Rephrase": "limitation or restriction",
-    "synonymDistractors": [
-      "freedom",
-      "abundance"
+    "word": "constraint",
+    "difficulty": 4,
+    "sentences": [
+      "Lack of money is a big constraint.",
+      "The budget places a constraint on the project.",
+      "Time was our main constraint."
     ],
-    "l1Hebrew": "אילוץ"
+    "plainMeaning": "something that limits what you can do",
+    "everyday": "limit",
+    "everydays": [
+      "limit",
+      "limit",
+      "limit"
+    ],
+    "trueMeaningPair": {
+      "correct": "Lack of money is a big limit.",
+      "flippedLogic": "Lack of money is a big freedom."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Lack of money is a big limit.",
+        "flippedLogic": "Lack of money is a big freedom."
+      },
+      {
+        "correct": "The budget places a limit on the project.",
+        "flippedLogic": "The budget places a freedom on the project."
+      },
+      {
+        "correct": "Time was our main limit.",
+        "flippedLogic": "Time was our main option."
+      }
+    ],
+    "decoys": [
+      "freedom",
+      "option"
+    ],
+    "hebrew": "אילוץ"
   },
   {
     "lemma": "fold",
@@ -20355,16 +20409,43 @@
     "l1Hebrew": "גיוון, מגוון"
   },
   {
-    "lemma": "allege",
-    "level": 4,
-    "chillSentence": "The local newspaper articles allege that the mayor broke city rules.",
-    "sharpSentence": "Prosecutors allege that the defendant accessed proprietary source code without authorization.",
-    "l2Rephrase": "claim something without proof yet",
-    "synonymDistractors": [
-      "prove scientifically",
-      "deny completely"
+    "word": "allege",
+    "difficulty": 4,
+    "sentences": [
+      "Police allege that he stole the car.",
+      "Some people allege the election was unfair.",
+      "They allege that the company lied."
     ],
-    "l1Hebrew": "לייחס, לטעון (ללא הוכחה)"
+    "plainMeaning": "to say that someone did something wrong, without proof",
+    "everyday": "claim without proof",
+    "everydays": [
+      "claim",
+      "claim",
+      "claim"
+    ],
+    "trueMeaningPair": {
+      "correct": "Police claim that he stole the car.",
+      "flippedLogic": "Police deny that he stole the car."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Police claim that he stole the car.",
+        "flippedLogic": "Police deny that he stole the car."
+      },
+      {
+        "correct": "Some people claim the election was unfair.",
+        "flippedLogic": "Some people prove the election was unfair."
+      },
+      {
+        "correct": "They claim that the company lied.",
+        "flippedLogic": "They deny that the company lied."
+      }
+    ],
+    "decoys": [
+      "prove",
+      "deny"
+    ],
+    "hebrew": "לטעון"
   },
   {
     "word": "pride",
@@ -21960,16 +22041,43 @@
     "hebrew": "אזרח"
   },
   {
-    "lemma": "composition",
-    "level": 4,
-    "chillSentence": "She wrote a lovely musical composition for the spring concert.",
-    "sharpSentence": "Chemical composition analysis reveals the exact proportion of each element present.",
-    "l2Rephrase": "How something is built or structured.",
-    "synonymDistractors": [
-      "Random collection",
-      "Broken fragment"
+    "word": "composition",
+    "difficulty": 4,
+    "sentences": [
+      "The pianist played her own composition.",
+      "The student wrote a short composition about summer.",
+      "Mozart's composition still sounds fresh."
     ],
-    "l1Hebrew": "הרכב"
+    "plainMeaning": "a piece of music or writing that someone has created",
+    "everyday": "piece of writing or music",
+    "everydays": [
+      "piece",
+      "essay",
+      "music"
+    ],
+    "trueMeaningPair": {
+      "correct": "The pianist played her own piece.",
+      "flippedLogic": "The pianist played her own recipe."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The pianist played her own piece.",
+        "flippedLogic": "The pianist played her own recipe."
+      },
+      {
+        "correct": "The student wrote a short essay about summer.",
+        "flippedLogic": "The student wrote a short recipe about summer."
+      },
+      {
+        "correct": "Mozart's music still sounds fresh.",
+        "flippedLogic": "Mozart's map still sounds fresh."
+      }
+    ],
+    "decoys": [
+      "recipe",
+      "map"
+    ],
+    "hebrew": "יצירה"
   },
   {
     "word": "coin",
@@ -23102,16 +23210,43 @@
     "hebrew": "מורכבות"
   },
   {
-    "lemma": "liability",
-    "level": 4,
-    "chillSentence": "Making careless mistakes on every task makes him a liability.",
-    "sharpSentence": "Corporate legal departments carefully assess financial liability before launching new industrial products.",
-    "l2Rephrase": "Legal responsibility for financial loss.",
-    "synonymDistractors": [
-      "guaranteed profit",
-      "valuable asset"
+    "word": "liability",
+    "difficulty": 4,
+    "sentences": [
+      "The company accepted liability for the accident.",
+      "A slow computer is a liability for a student.",
+      "The owner has no liability for stolen bags."
     ],
-    "l1Hebrew": "חבות / אחריות משפטית"
+    "plainMeaning": "legal responsibility for harm or debt, or a person or thing that causes trouble",
+    "everyday": "legal responsibility",
+    "everydays": [
+      "blame",
+      "burden",
+      "responsibility"
+    ],
+    "trueMeaningPair": {
+      "correct": "The company accepted blame for the accident.",
+      "flippedLogic": "The company accepted profit for the accident."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The company accepted blame for the accident.",
+        "flippedLogic": "The company accepted profit for the accident."
+      },
+      {
+        "correct": "A slow computer is a burden for a student.",
+        "flippedLogic": "A slow computer is a gift for a student."
+      },
+      {
+        "correct": "The owner has no responsibility for stolen bags.",
+        "flippedLogic": "The owner has no gift for stolen bags."
+      }
+    ],
+    "decoys": [
+      "profit",
+      "gift"
+    ],
+    "hebrew": "אחריות"
   },
   {
     "word": "surprisingly",
@@ -23192,28 +23327,82 @@
     "hebrew": "לחלץ"
   },
   {
-    "lemma": "implementation",
-    "level": 4,
-    "chillSentence": "The new rules required careful implementation across all local community groups.",
-    "sharpSentence": "Successful implementation of the algorithm requires significant computing power and memory optimization.",
-    "l2Rephrase": "putting a plan into action",
-    "synonymDistractors": [
-      "initial planning",
-      "random testing"
+    "word": "implementation",
+    "difficulty": 4,
+    "sentences": [
+      "The implementation of the new rules begins in May.",
+      "Slow implementation frustrated the managers.",
+      "Careful implementation of the plan saved money."
     ],
-    "l1Hebrew": "יישום"
+    "plainMeaning": "the act of putting a plan or idea into action",
+    "everyday": "putting into action",
+    "everydays": [
+      "launch",
+      "rollout",
+      "rollout"
+    ],
+    "trueMeaningPair": {
+      "correct": "The launch of the new rules begins in May.",
+      "flippedLogic": "The cancellation of the new rules begins in May."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The launch of the new rules begins in May.",
+        "flippedLogic": "The cancellation of the new rules begins in May."
+      },
+      {
+        "correct": "Slow rollout frustrated the managers.",
+        "flippedLogic": "Slow cancellation frustrated the managers."
+      },
+      {
+        "correct": "Careful rollout of the plan saved money.",
+        "flippedLogic": "Careful cancellation of the plan saved money."
+      }
+    ],
+    "decoys": [
+      "cancellation",
+      "planning"
+    ],
+    "hebrew": "יישום"
   },
   {
-    "lemma": "bias",
-    "level": 4,
-    "chillSentence": "We should try to avoid any personal bias when judging.",
-    "sharpSentence": "Machine learning models can inherit historical bias from poorly curated training datasets.",
-    "l2Rephrase": "unfair preference or leaning toward something",
-    "synonymDistractors": [
-      "complete neutrality",
-      "strict accuracy"
+    "word": "bias",
+    "difficulty": 4,
+    "sentences": [
+      "The judge showed no bias toward either side.",
+      "The test has a bias against younger students.",
+      "Reporters must avoid bias."
     ],
-    "l1Hebrew": "הטיה"
+    "plainMeaning": "an unfair liking for one side over another",
+    "everyday": "unfair leaning",
+    "everydays": [
+      "favoritism",
+      "slant",
+      "favoritism"
+    ],
+    "trueMeaningPair": {
+      "correct": "The judge showed no favoritism toward either side.",
+      "flippedLogic": "The judge showed no fairness toward either side."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The judge showed no favoritism toward either side.",
+        "flippedLogic": "The judge showed no fairness toward either side."
+      },
+      {
+        "correct": "The test has a slant against younger students.",
+        "flippedLogic": "The test has a fairness against younger students."
+      },
+      {
+        "correct": "Reporters must avoid favoritism.",
+        "flippedLogic": "Reporters must avoid fairness."
+      }
+    ],
+    "decoys": [
+      "fairness",
+      "honesty"
+    ],
+    "hebrew": "הטיה"
   },
   {
     "word": "differently",

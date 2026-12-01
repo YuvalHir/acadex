@@ -1,0 +1,274 @@
+[
+ {
+  "word": "constraint",
+  "sentences": [
+   "Lack of money is a big constraint.",
+   "The budget places a constraint on the project.",
+   "Time was our main constraint."
+  ],
+  "plainMeaning": "something that limits what you can do",
+  "everyday": "limit",
+  "everydays": [
+   "limit",
+   "limit",
+   "limit"
+  ],
+  "hebrew": "אילוץ",
+  "decoys": [
+   "freedom",
+   "option"
+  ],
+  "pairs": [
+   [
+    "Lack of money is a big limit.",
+    "Lack of money is a big freedom."
+   ],
+   [
+    "The budget places a limit on the project.",
+    "The budget places a freedom on the project."
+   ],
+   [
+    "Time was our main limit.",
+    "Time was our main option."
+   ]
+  ]
+ },
+ {
+  "word": "allege",
+  "sentences": [
+   "Police allege that he stole the car.",
+   "Some people allege the election was unfair.",
+   "They allege that the company lied."
+  ],
+  "plainMeaning": "to say that someone did something wrong, without proof",
+  "everyday": "claim without proof",
+  "everydays": [
+   "claim",
+   "claim",
+   "claim"
+  ],
+  "hebrew": "לטעון",
+  "decoys": [
+   "prove",
+   "deny"
+  ],
+  "pairs": [
+   [
+    "Police claim that he stole the car.",
+    "Police deny that he stole the car."
+   ],
+   [
+    "Some people claim the election was unfair.",
+    "Some people prove the election was unfair."
+   ],
+   [
+    "They claim that the company lied.",
+    "They deny that the company lied."
+   ]
+  ]
+ },
+ {
+  "word": "liability",
+  "sentences": [
+   "The company accepted liability for the accident.",
+   "A slow computer is a liability for a student.",
+   "The owner has no liability for stolen bags."
+  ],
+  "plainMeaning": "legal responsibility for harm or debt, or a person or thing that causes trouble",
+  "everyday": "legal responsibility",
+  "everydays": [
+   "blame",
+   "burden",
+   "responsibility"
+  ],
+  "hebrew": "אחריות",
+  "decoys": [
+   "profit",
+   "gift"
+  ],
+  "pairs": [
+   [
+    "The company accepted blame for the accident.",
+    "The company accepted profit for the accident."
+   ],
+   [
+    "A slow computer is a burden for a student.",
+    "A slow computer is a gift for a student."
+   ],
+   [
+    "The owner has no responsibility for stolen bags.",
+    "The owner has no gift for stolen bags."
+   ]
+  ]
+ },
+ {
+  "word": "implementation",
+  "sentences": [
+   "The implementation of the new rules begins in May.",
+   "Slow implementation frustrated the managers.",
+   "Careful implementation of the plan saved money."
+  ],
+  "plainMeaning": "the act of putting a plan or idea into action",
+  "everyday": "putting into action",
+  "everydays": [
+   "launch",
+   "rollout",
+   "rollout"
+  ],
+  "hebrew": "יישום",
+  "decoys": [
+   "cancellation",
+   "planning"
+  ],
+  "pairs": [
+   [
+    "The launch of the new rules begins in May.",
+    "The cancellation of the new rules begins in May."
+   ],
+   [
+    "Slow rollout frustrated the managers.",
+    "Slow cancellation frustrated the managers."
+   ],
+   [
+    "Careful rollout of the plan saved money.",
+    "Careful cancellation of the plan saved money."
+   ]
+  ]
+ },
+ {
+  "word": "composition",
+  "sentences": [
+   "The pianist played her own composition.",
+   "The student wrote a short composition about summer.",
+   "Mozart's composition still sounds fresh."
+  ],
+  "plainMeaning": "a piece of music or writing that someone has created",
+  "everyday": "piece of writing or music",
+  "everydays": [
+   "piece",
+   "essay",
+   "music"
+  ],
+  "hebrew": "יצירה",
+  "decoys": [
+   "recipe",
+   "map"
+  ],
+  "pairs": [
+   [
+    "The pianist played her own piece.",
+    "The pianist played her own recipe."
+   ],
+   [
+    "The student wrote a short essay about summer.",
+    "The student wrote a short recipe about summer."
+   ],
+   [
+    "Mozart's music still sounds fresh.",
+    "Mozart's map still sounds fresh."
+   ]
+  ]
+ },
+ {
+  "word": "connector",
+  "sentences": [
+   "Use a connector to join the two cables.",
+   "The connector between the buildings is a glass bridge.",
+   "The plug is a small connector."
+  ],
+  "plainMeaning": "a thing that joins two parts together",
+  "everyday": "thing that joins",
+  "everydays": [
+   "link",
+   "link",
+   "joiner"
+  ],
+  "hebrew": "מחבר",
+  "decoys": [
+   "gap",
+   "wall"
+  ],
+  "pairs": [
+   [
+    "Use a link to join the two cables.",
+    "Use a wall to join the two cables."
+   ],
+   [
+    "The link between the buildings is a glass bridge.",
+    "The wall between the buildings is a glass bridge."
+   ],
+   [
+    "The plug is a small joiner.",
+    "The plug is a small gap."
+   ]
+  ]
+ },
+ {
+  "word": "depress",
+  "sentences": [
+   "Bad news can depress anyone.",
+   "The long winter began to depress her.",
+   "Rainy weather may depress people."
+  ],
+  "plainMeaning": "to make someone feel very sad",
+  "everyday": "make very sad",
+  "everydays": [
+   "sadden",
+   "sadden",
+   "sadden"
+  ],
+  "hebrew": "לדכא",
+  "decoys": [
+   "cheer",
+   "excite"
+  ],
+  "pairs": [
+   [
+    "Bad news can sadden anyone.",
+    "Bad news can cheer anyone."
+   ],
+   [
+    "The long winter began to sadden her.",
+    "The long winter began to cheer her."
+   ],
+   [
+    "Rainy weather may sadden people.",
+    "Rainy weather may excite people."
+   ]
+  ]
+ },
+ {
+  "word": "bias",
+  "sentences": [
+   "The judge showed no bias toward either side.",
+   "The test has a bias against younger students.",
+   "Reporters must avoid bias."
+  ],
+  "plainMeaning": "an unfair liking for one side over another",
+  "everyday": "unfair leaning",
+  "everydays": [
+   "favoritism",
+   "slant",
+   "favoritism"
+  ],
+  "hebrew": "הטיה",
+  "decoys": [
+   "fairness",
+   "honesty"
+  ],
+  "pairs": [
+   [
+    "The judge showed no favoritism toward either side.",
+    "The judge showed no fairness toward either side."
+   ],
+   [
+    "The test has a slant against younger students.",
+    "The test has a fairness against younger students."
+   ],
+   [
+    "Reporters must avoid favoritism.",
+    "Reporters must avoid fairness."
+   ]
+  ]
+ }
+]

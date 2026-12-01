@@ -613,16 +613,43 @@
     "l1Hebrew": "חופף, תואם"
   },
   {
-    "lemma": "connector",
-    "level": 6,
-    "chillSentence": "I need a USB connector to attach my phone to the laptop.",
-    "sharpSentence": "The network connector ensures stable data transmission between the server and the local terminal.",
-    "l2Rephrase": "device that joins things together",
-    "synonymDistractors": [
-      "power source",
-      "isolation barrier"
+    "word": "connector",
+    "difficulty": 6,
+    "sentences": [
+      "Use a connector to join the two cables.",
+      "The connector between the buildings is a glass bridge.",
+      "The plug is a small connector."
     ],
-    "l1Hebrew": "מחבר, פלאג"
+    "plainMeaning": "a thing that joins two parts together",
+    "everyday": "thing that joins",
+    "everydays": [
+      "link",
+      "link",
+      "joiner"
+    ],
+    "trueMeaningPair": {
+      "correct": "Use a link to join the two cables.",
+      "flippedLogic": "Use a wall to join the two cables."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Use a link to join the two cables.",
+        "flippedLogic": "Use a wall to join the two cables."
+      },
+      {
+        "correct": "The link between the buildings is a glass bridge.",
+        "flippedLogic": "The wall between the buildings is a glass bridge."
+      },
+      {
+        "correct": "The plug is a small joiner.",
+        "flippedLogic": "The plug is a small gap."
+      }
+    ],
+    "decoys": [
+      "gap",
+      "wall"
+    ],
+    "hebrew": "מחבר"
   },
   {
     "word": "connotation",
