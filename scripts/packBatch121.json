@@ -1,0 +1,274 @@
+[
+ {
+  "word": "complexity",
+  "sentences": [
+   "Nobody understood the complexity of the problem.",
+   "The complexity of the rules confused us.",
+   "Life has a lot of complexity."
+  ],
+  "plainMeaning": "the state of having many parts that are hard to understand",
+  "everyday": "difficulty to understand",
+  "everydays": [
+   "difficulty",
+   "difficulty",
+   "trouble"
+  ],
+  "hebrew": "מורכבות",
+  "decoys": [
+   "simplicity",
+   "beauty"
+  ],
+  "pairs": [
+   [
+    "Nobody understood the difficulty of the problem.",
+    "Nobody understood the simplicity of the problem."
+   ],
+   [
+    "The difficulty of the rules confused us.",
+    "The simplicity of the rules confused us."
+   ],
+   [
+    "Life has a lot of trouble.",
+    "Life has a lot of simplicity."
+   ]
+  ]
+ },
+ {
+  "word": "amendment",
+  "sentences": [
+   "The senators voted on the amendment.",
+   "The amendment to the law passed easily.",
+   "She wrote a small amendment on the form."
+  ],
+  "plainMeaning": "a change made to a law or document",
+  "everyday": "change to a text",
+  "everydays": [
+   "change",
+   "change",
+   "fix"
+  ],
+  "hebrew": "תיקון",
+  "decoys": [
+   "copy",
+   "delay"
+  ],
+  "pairs": [
+   [
+    "The senators voted on the change.",
+    "The senators voted on the delay."
+   ],
+   [
+    "The change to the law passed easily.",
+    "The delay to the law passed easily."
+   ],
+   [
+    "She wrote a small fix on the form.",
+    "She wrote a small copy on the form."
+   ]
+  ]
+ },
+ {
+  "word": "indication",
+  "sentences": [
+   "There was no indication of danger.",
+   "Dark clouds give a clear indication of rain.",
+   "The test gave a strong indication of success."
+  ],
+  "plainMeaning": "a sign or hint that shows something is true",
+  "everyday": "sign that shows something",
+  "everydays": [
+   "sign",
+   "sign",
+   "hint"
+  ],
+  "hebrew": "סימן",
+  "decoys": [
+   "denial",
+   "secret"
+  ],
+  "pairs": [
+   [
+    "There was no sign of danger.",
+    "There was no denial of danger."
+   ],
+   [
+    "Dark clouds give a clear sign of rain.",
+    "Dark clouds give a clear denial of rain."
+   ],
+   [
+    "The test gave a strong hint of success.",
+    "The test gave a strong secret of success."
+   ]
+  ]
+ },
+ {
+  "word": "accomplish",
+  "sentences": [
+   "She hopes to accomplish her goals this year.",
+   "We can accomplish a lot in one day.",
+   "Hard work helps you accomplish great things."
+  ],
+  "plainMeaning": "to succeed in doing or finishing something",
+  "everyday": "achieve",
+  "everydays": [
+   "achieve",
+   "finish",
+   "achieve"
+  ],
+  "hebrew": "להשיג",
+  "decoys": [
+   "fail",
+   "forget"
+  ],
+  "pairs": [
+   [
+    "She hopes to achieve her goals this year.",
+    "She hopes to forget her goals this year."
+   ],
+   [
+    "We can finish a lot in one day.",
+    "We can forget a lot in one day."
+   ],
+   [
+    "Hard work helps you achieve great things.",
+    "Hard work helps you forget great things."
+   ]
+  ]
+ },
+ {
+  "word": "compromise",
+  "sentences": [
+   "Both sides must compromise to end the strike.",
+   "I will compromise and wait until Friday.",
+   "Couples often compromise on where to live."
+  ],
+  "plainMeaning": "to agree by each side giving up something",
+  "everyday": "meet halfway",
+  "everydays": [
+   "meet halfway",
+   "give in",
+   "meet halfway"
+  ],
+  "hebrew": "להתפשר",
+  "decoys": [
+   "win",
+   "fight"
+  ],
+  "pairs": [
+   [
+    "Both sides must meet halfway to end the strike.",
+    "Both sides must fight to end the strike."
+   ],
+   [
+    "I will give in and wait until Friday.",
+    "I will win and wait until Friday."
+   ],
+   [
+    "Couples often meet halfway on where to live.",
+    "Couples often fight on where to live."
+   ]
+  ]
+ },
+ {
+  "word": "strengthen",
+  "sentences": [
+   "Exercise will strengthen your muscles.",
+   "They plan to strengthen the old bridge.",
+   "Good friends strengthen us in hard times."
+  ],
+  "plainMeaning": "to make something stronger",
+  "everyday": "make stronger",
+  "everydays": [
+   "build up",
+   "reinforce",
+   "support"
+  ],
+  "hebrew": "לחזק",
+  "decoys": [
+   "weaken",
+   "cancel"
+  ],
+  "pairs": [
+   [
+    "Exercise will build up your muscles.",
+    "Exercise will weaken your muscles."
+   ],
+   [
+    "They plan to reinforce the old bridge.",
+    "They plan to weaken the old bridge."
+   ],
+   [
+    "Good friends support us in hard times.",
+    "Good friends weaken us in hard times."
+   ]
+  ]
+ },
+ {
+  "word": "disagree",
+  "sentences": [
+   "I disagree with your opinion.",
+   "Doctors sometimes disagree about treatment.",
+   "My brother and I often disagree."
+  ],
+  "plainMeaning": "to have a different opinion from someone",
+  "everyday": "not agree",
+  "everydays": [
+   "differ",
+   "argue",
+   "argue"
+  ],
+  "hebrew": "לא להסכים",
+  "decoys": [
+   "agree",
+   "nod"
+  ],
+  "pairs": [
+   [
+    "I differ with your opinion.",
+    "I agree with your opinion."
+   ],
+   [
+    "Doctors sometimes argue about treatment.",
+    "Doctors sometimes agree about treatment."
+   ],
+   [
+    "My brother and I often argue.",
+    "My brother and I often agree."
+   ]
+  ]
+ },
+ {
+  "word": "pride",
+  "sentences": [
+   "She felt great pride in her son.",
+   "He swallowed his pride and said sorry.",
+   "The town takes pride in its history."
+  ],
+  "plainMeaning": "a feeling of pleasure in your own work or in someone you love",
+  "everyday": "proud feeling",
+  "everydays": [
+   "joy",
+   "self-respect",
+   "joy"
+  ],
+  "hebrew": "גאווה",
+  "decoys": [
+   "shame",
+   "envy"
+  ],
+  "pairs": [
+   [
+    "She felt great joy in her son.",
+    "She felt great shame in her son."
+   ],
+   [
+    "He swallowed his self-respect and said sorry.",
+    "He swallowed his shame and said sorry."
+   ],
+   [
+    "The town takes joy in its history.",
+    "The town takes shame in its history."
+   ]
+  ]
+ }
+]

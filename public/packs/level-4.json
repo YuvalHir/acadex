@@ -16695,28 +16695,82 @@
     "hebrew": "הערכה"
   },
   {
-    "lemma": "compromise",
-    "level": 4,
-    "chillSentence": "Both friends reached a fair compromise on which movie to watch.",
-    "sharpSentence": "Using weak encryption keys can easily compromise the security of the entire network.",
-    "l2Rephrase": "an agreement reached by mutual concessions",
-    "synonymDistractors": [
-      "a total victory",
-      "a strict refusal"
+    "word": "compromise",
+    "difficulty": 4,
+    "sentences": [
+      "Both sides must compromise to end the strike.",
+      "I will compromise and wait until Friday.",
+      "Couples often compromise on where to live."
     ],
-    "l1Hebrew": "פשרה, לסכן"
+    "plainMeaning": "to agree by each side giving up something",
+    "everyday": "meet halfway",
+    "everydays": [
+      "meet halfway",
+      "give in",
+      "meet halfway"
+    ],
+    "trueMeaningPair": {
+      "correct": "Both sides must meet halfway to end the strike.",
+      "flippedLogic": "Both sides must fight to end the strike."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Both sides must meet halfway to end the strike.",
+        "flippedLogic": "Both sides must fight to end the strike."
+      },
+      {
+        "correct": "I will give in and wait until Friday.",
+        "flippedLogic": "I will win and wait until Friday."
+      },
+      {
+        "correct": "Couples often meet halfway on where to live.",
+        "flippedLogic": "Couples often fight on where to live."
+      }
+    ],
+    "decoys": [
+      "win",
+      "fight"
+    ],
+    "hebrew": "להתפשר"
   },
   {
-    "lemma": "accomplish",
-    "level": 4,
-    "chillSentence": "We can easily accomplish this simple task by tonight.",
-    "sharpSentence": "Researchers utilize advanced algorithms to accomplish complex data analysis within seconds.",
-    "l2Rephrase": "To succeed in doing something",
-    "synonymDistractors": [
-      "to delay progress",
-      "to abandon hope"
+    "word": "accomplish",
+    "difficulty": 4,
+    "sentences": [
+      "She hopes to accomplish her goals this year.",
+      "We can accomplish a lot in one day.",
+      "Hard work helps you accomplish great things."
     ],
-    "l1Hebrew": "להשלים, להשיג"
+    "plainMeaning": "to succeed in doing or finishing something",
+    "everyday": "achieve",
+    "everydays": [
+      "achieve",
+      "finish",
+      "achieve"
+    ],
+    "trueMeaningPair": {
+      "correct": "She hopes to achieve her goals this year.",
+      "flippedLogic": "She hopes to forget her goals this year."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She hopes to achieve her goals this year.",
+        "flippedLogic": "She hopes to forget her goals this year."
+      },
+      {
+        "correct": "We can finish a lot in one day.",
+        "flippedLogic": "We can forget a lot in one day."
+      },
+      {
+        "correct": "Hard work helps you achieve great things.",
+        "flippedLogic": "Hard work helps you forget great things."
+      }
+    ],
+    "decoys": [
+      "fail",
+      "forget"
+    ],
+    "hebrew": "להשיג"
   },
   {
     "word": "weakness",
@@ -18216,16 +18270,43 @@
     "hebrew": "דמיון"
   },
   {
-    "lemma": "disagree",
-    "level": 4,
-    "chillSentence": "My brother and I often disagree about which movie to watch.",
-    "sharpSentence": "Experts frequently disagree on the long-term economic impacts of rapid technological automation.",
-    "l2Rephrase": "to have a different opinion",
-    "synonymDistractors": [
-      "to agree completely",
-      "to discuss plans"
+    "word": "disagree",
+    "difficulty": 4,
+    "sentences": [
+      "I disagree with your opinion.",
+      "Doctors sometimes disagree about treatment.",
+      "My brother and I often disagree."
     ],
-    "l1Hebrew": "לא להסכים"
+    "plainMeaning": "to have a different opinion from someone",
+    "everyday": "not agree",
+    "everydays": [
+      "differ",
+      "argue",
+      "argue"
+    ],
+    "trueMeaningPair": {
+      "correct": "I differ with your opinion.",
+      "flippedLogic": "I agree with your opinion."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I differ with your opinion.",
+        "flippedLogic": "I agree with your opinion."
+      },
+      {
+        "correct": "Doctors sometimes argue about treatment.",
+        "flippedLogic": "Doctors sometimes agree about treatment."
+      },
+      {
+        "correct": "My brother and I often argue.",
+        "flippedLogic": "My brother and I often agree."
+      }
+    ],
+    "decoys": [
+      "agree",
+      "nod"
+    ],
+    "hebrew": "לא להסכים"
   },
   {
     "word": "throat",
@@ -19884,16 +19965,43 @@
     "hebrew": "פרה"
   },
   {
-    "lemma": "strengthen",
-    "level": 4,
-    "chillSentence": "Doing daily exercises can help strengthen your back and shoulders.",
-    "sharpSentence": "Engineers use steel reinforcement bars to strengthen concrete structures against seismic activity.",
-    "l2Rephrase": "make stronger or more effective",
-    "synonymDistractors": [
-      "weaken",
-      "soften"
+    "word": "strengthen",
+    "difficulty": 4,
+    "sentences": [
+      "Exercise will strengthen your muscles.",
+      "They plan to strengthen the old bridge.",
+      "Good friends strengthen us in hard times."
     ],
-    "l1Hebrew": "לחזק"
+    "plainMeaning": "to make something stronger",
+    "everyday": "make stronger",
+    "everydays": [
+      "build up",
+      "reinforce",
+      "support"
+    ],
+    "trueMeaningPair": {
+      "correct": "Exercise will build up your muscles.",
+      "flippedLogic": "Exercise will weaken your muscles."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Exercise will build up your muscles.",
+        "flippedLogic": "Exercise will weaken your muscles."
+      },
+      {
+        "correct": "They plan to reinforce the old bridge.",
+        "flippedLogic": "They plan to weaken the old bridge."
+      },
+      {
+        "correct": "Good friends support us in hard times.",
+        "flippedLogic": "Good friends weaken us in hard times."
+      }
+    ],
+    "decoys": [
+      "weaken",
+      "cancel"
+    ],
+    "hebrew": "לחזק"
   },
   {
     "lemma": "whilst",
@@ -20097,16 +20205,43 @@
     "l1Hebrew": "לייחס, לטעון (ללא הוכחה)"
   },
   {
-    "lemma": "pride",
-    "level": 4,
-    "chillSentence": "She felt a huge sense of pride after graduating college.",
-    "sharpSentence": "Engineers take immense pride in developing fault-tolerant aerospace control software.",
-    "l2Rephrase": "a deep feeling of satisfaction",
-    "synonymDistractors": [
-      "hidden shame",
-      "mild confusion"
+    "word": "pride",
+    "difficulty": 4,
+    "sentences": [
+      "She felt great pride in her son.",
+      "He swallowed his pride and said sorry.",
+      "The town takes pride in its history."
     ],
-    "l1Hebrew": "גאווה"
+    "plainMeaning": "a feeling of pleasure in your own work or in someone you love",
+    "everyday": "proud feeling",
+    "everydays": [
+      "joy",
+      "self-respect",
+      "joy"
+    ],
+    "trueMeaningPair": {
+      "correct": "She felt great joy in her son.",
+      "flippedLogic": "She felt great shame in her son."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She felt great joy in her son.",
+        "flippedLogic": "She felt great shame in her son."
+      },
+      {
+        "correct": "He swallowed his self-respect and said sorry.",
+        "flippedLogic": "He swallowed his shame and said sorry."
+      },
+      {
+        "correct": "The town takes joy in its history.",
+        "flippedLogic": "The town takes shame in its history."
+      }
+    ],
+    "decoys": [
+      "shame",
+      "envy"
+    ],
+    "hebrew": "גאווה"
   },
   {
     "word": "intense",
@@ -20430,16 +20565,43 @@
     "hebrew": "מגבלה"
   },
   {
-    "lemma": "indication",
-    "level": 4,
-    "chillSentence": "Dark clouds in the sky are a clear indication of rain.",
-    "sharpSentence": "Abnormal enzyme levels serve as an early indication of potential liver dysfunction.",
-    "l2Rephrase": "A sign pointing to something.",
-    "synonymDistractors": [
-      "Final answer",
-      "Random guess"
+    "word": "indication",
+    "difficulty": 4,
+    "sentences": [
+      "There was no indication of danger.",
+      "Dark clouds give a clear indication of rain.",
+      "The test gave a strong indication of success."
     ],
-    "l1Hebrew": "אינדיקציה / סימן"
+    "plainMeaning": "a sign or hint that shows something is true",
+    "everyday": "sign that shows something",
+    "everydays": [
+      "sign",
+      "sign",
+      "hint"
+    ],
+    "trueMeaningPair": {
+      "correct": "There was no sign of danger.",
+      "flippedLogic": "There was no denial of danger."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There was no sign of danger.",
+        "flippedLogic": "There was no denial of danger."
+      },
+      {
+        "correct": "Dark clouds give a clear sign of rain.",
+        "flippedLogic": "Dark clouds give a clear denial of rain."
+      },
+      {
+        "correct": "The test gave a strong hint of success.",
+        "flippedLogic": "The test gave a strong secret of success."
+      }
+    ],
+    "decoys": [
+      "denial",
+      "secret"
+    ],
+    "hebrew": "סימן"
   },
   {
     "word": "stability",
@@ -21414,16 +21576,43 @@
     "hebrew": "חברת תעופה"
   },
   {
-    "lemma": "amendment",
-    "level": 4,
-    "chillSentence": "They voted to approve the amendment to our club rules.",
-    "sharpSentence": "Constitutional amendment procedures require a supermajority vote in both legislative chambers.",
-    "l1Hebrew": "תִּקּוּן",
-    "l2Rephrase": "A minor change or addition.",
-    "synonymDistractors": [
-      "complete deletion",
-      "original draft"
-    ]
+    "word": "amendment",
+    "difficulty": 4,
+    "sentences": [
+      "The senators voted on the amendment.",
+      "The amendment to the law passed easily.",
+      "She wrote a small amendment on the form."
+    ],
+    "plainMeaning": "a change made to a law or document",
+    "everyday": "change to a text",
+    "everydays": [
+      "change",
+      "change",
+      "fix"
+    ],
+    "trueMeaningPair": {
+      "correct": "The senators voted on the change.",
+      "flippedLogic": "The senators voted on the delay."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The senators voted on the change.",
+        "flippedLogic": "The senators voted on the delay."
+      },
+      {
+        "correct": "The change to the law passed easily.",
+        "flippedLogic": "The delay to the law passed easily."
+      },
+      {
+        "correct": "She wrote a small fix on the form.",
+        "flippedLogic": "She wrote a small copy on the form."
+      }
+    ],
+    "decoys": [
+      "copy",
+      "delay"
+    ],
+    "hebrew": "תיקון"
   },
   {
     "word": "grandmother",
@@ -22658,16 +22847,43 @@
     "l1Hebrew": "עודף"
   },
   {
-    "lemma": "complexity",
-    "level": 4,
-    "chillSentence": "I was surprised by the sheer complexity of this puzzle.",
-    "sharpSentence": "Software engineers must manage the growing complexity of modern distributed cloud systems.",
-    "l2Rephrase": "The state of being hard to understand.",
-    "synonymDistractors": [
-      "simple design",
-      "obvious clarity"
+    "word": "complexity",
+    "difficulty": 4,
+    "sentences": [
+      "Nobody understood the complexity of the problem.",
+      "The complexity of the rules confused us.",
+      "Life has a lot of complexity."
     ],
-    "l1Hebrew": "מורכבות"
+    "plainMeaning": "the state of having many parts that are hard to understand",
+    "everyday": "difficulty to understand",
+    "everydays": [
+      "difficulty",
+      "difficulty",
+      "trouble"
+    ],
+    "trueMeaningPair": {
+      "correct": "Nobody understood the difficulty of the problem.",
+      "flippedLogic": "Nobody understood the simplicity of the problem."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Nobody understood the difficulty of the problem.",
+        "flippedLogic": "Nobody understood the simplicity of the problem."
+      },
+      {
+        "correct": "The difficulty of the rules confused us.",
+        "flippedLogic": "The simplicity of the rules confused us."
+      },
+      {
+        "correct": "Life has a lot of trouble.",
+        "flippedLogic": "Life has a lot of simplicity."
+      }
+    ],
+    "decoys": [
+      "simplicity",
+      "beauty"
+    ],
+    "hebrew": "מורכבות"
   },
   {
     "lemma": "liability",
