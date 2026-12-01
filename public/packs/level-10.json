@@ -824,25 +824,25 @@
     "plainMeaning": "in a way that uses numbers collected from many cases",
     "everyday": "by the numbers",
     "everydays": [
-      "by the numbers",
-      "by the numbers",
-      "by the numbers"
+      "data-wise",
+      "data-wise",
+      "data-wise"
     ],
     "trueMeaningPair": {
-      "correct": "The change is by the numbers important.",
+      "correct": "The change is data-wise important.",
       "flippedLogic": "The change is randomly important."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The change is by the numbers important.",
+        "correct": "The change is data-wise important.",
         "flippedLogic": "The change is randomly important."
       },
       {
-        "correct": "She is by the numbers likely to win.",
+        "correct": "She is data-wise likely to win.",
         "flippedLogic": "She is randomly likely to win."
       },
       {
-        "correct": "The two groups differ by the numbers.",
+        "correct": "The two groups differ data-wise.",
         "flippedLogic": "The two groups differ randomly."
       }
     ],
@@ -3100,25 +3100,25 @@
     "plainMeaning": "in the way that has been done for a long time",
     "everyday": "by old custom",
     "everydays": [
-      "by custom",
-      "by custom",
-      "by custom"
+      "customarily",
+      "customarily",
+      "customarily"
     ],
     "trueMeaningPair": {
-      "correct": "Bread is by custom baked on Friday.",
+      "correct": "Bread is customarily baked on Friday.",
       "flippedLogic": "Bread is newly baked on Friday."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Bread is by custom baked on Friday.",
+        "correct": "Bread is customarily baked on Friday.",
         "flippedLogic": "Bread is newly baked on Friday."
       },
       {
-        "correct": "The dish is by custom served cold.",
+        "correct": "The dish is customarily served cold.",
         "flippedLogic": "The dish is newly served cold."
       },
       {
-        "correct": "Women by custom wore white dresses.",
+        "correct": "Women customarily wore white dresses.",
         "flippedLogic": "Women newly wore white dresses."
       }
     ],

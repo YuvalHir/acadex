@@ -512,21 +512,21 @@
     "plainMeaning": "the passing of heat or electricity through a material",
     "everyday": "passing of heat",
     "everydays": [
-      "passing",
-      "passing",
+      "transfer",
+      "transfer",
       "direct contact"
     ],
     "trueMeaningPair": {
-      "correct": "Metal is good at heat passing.",
+      "correct": "Metal is good at heat transfer.",
       "flippedLogic": "Metal is good at heat storage."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Metal is good at heat passing.",
+        "correct": "Metal is good at heat transfer.",
         "flippedLogic": "Metal is good at heat storage."
       },
       {
-        "correct": "The passing of electricity needs a wire.",
+        "correct": "The transfer of electricity needs a wire.",
         "flippedLogic": "The source of electricity needs a wire."
       },
       {
@@ -4375,31 +4375,31 @@
     "difficulty": 6,
     "sentences": [
       "The class watched the frog dissection.",
-      "A dissection showed how the heart works.",
+      "One dissection showed how the heart works.",
       "She was nervous before the dissection."
     ],
     "plainMeaning": "the careful cutting apart of a body or plant to study it",
     "everyday": "cutting apart to study",
     "everydays": [
-      "cutting",
-      "careful cutting",
-      "cutting"
+      "autopsy",
+      "autopsy",
+      "autopsy"
     ],
     "trueMeaningPair": {
-      "correct": "The class watched the frog cutting.",
+      "correct": "The class watched the frog autopsy.",
       "flippedLogic": "The class watched the frog repair."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The class watched the frog cutting.",
+        "correct": "The class watched the frog autopsy.",
         "flippedLogic": "The class watched the frog repair."
       },
       {
-        "correct": "A careful cutting showed how the heart works.",
-        "flippedLogic": "A repair showed how the heart works."
+        "correct": "One autopsy showed how the heart works.",
+        "flippedLogic": "One repair showed how the heart works."
       },
       {
-        "correct": "She was nervous before the cutting.",
+        "correct": "She was nervous before the autopsy.",
         "flippedLogic": "She was nervous before the growth."
       }
     ],
@@ -5029,25 +5029,25 @@
     "plainMeaning": "related to the way living things connect with their place",
     "everyday": "of nature and life",
     "everydays": [
-      "nature",
-      "nature",
-      "nature"
+      "environmental",
+      "environmental",
+      "environmental"
     ],
     "trueMeaningPair": {
-      "correct": "The oil spill was one nature disaster.",
+      "correct": "The oil spill was one environmental disaster.",
       "flippedLogic": "The oil spill was one legal disaster."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The oil spill was one nature disaster.",
+        "correct": "The oil spill was one environmental disaster.",
         "flippedLogic": "The oil spill was one legal disaster."
       },
       {
-        "correct": "She studies nature balance.",
+        "correct": "She studies environmental balance.",
         "flippedLogic": "She studies legal balance."
       },
       {
-        "correct": "The farm uses nature methods.",
+        "correct": "The farm uses environmental methods.",
         "flippedLogic": "The farm uses economic methods."
       }
     ],

@@ -9,7 +9,7 @@
   "plainMeaning": "to stop something for a short time, or to hang it from above",
   "everyday": "stop for a time",
   "everydays": [
-   "send home",
+   "dismiss",
    "pause",
    "hang"
   ],
@@ -20,7 +20,7 @@
   ],
   "pairs": [
    [
-    "The school will send home the student.",
+    "The school will dismiss the student.",
     "The school will start the student."
    ],
    [
@@ -140,7 +140,7 @@
   "sentences": [
    "She walked at a fast pace.",
    "The work moves at a slow pace.",
-   "He could not keep pace with the group."
+   "He could not match the pace of the group."
   ],
   "plainMeaning": "the speed at which you walk, run or do something",
   "everyday": "speed of moving",
@@ -164,8 +164,8 @@
     "The work moves at a slow stop."
    ],
    [
-    "He could not keep speed with the group.",
-    "He could not keep rest with the group."
+    "He could not match the speed of the group.",
+    "He could not match the rest of the group."
    ]
   ]
  },

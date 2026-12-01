@@ -18,9 +18,9 @@ W=[
  ('Cars give off carbon {dioxide}.','two-oxygen gas','Cars give off carbon metal.'),
  ('The lab measured the carbon {dioxide} level.','two-oxygen gas','The lab measured the carbon metal level.')]),
 ('dissection','cutting apart to study','ניתוח','the careful cutting apart of a body or plant to study it',['repair','growth'],[
- ('The class watched the frog {dissection}.','cutting','The class watched the frog repair.'),
- ('A {dissection} showed how the heart works.','careful cutting','A repair showed how the heart works.'),
- ('She was nervous before the {dissection}.','cutting','She was nervous before the growth.')]),
+ ('The class watched the frog {dissection}.', 'autopsy', 'The class watched the frog repair.'),
+ ('One {dissection} showed how the heart works.', 'autopsy', 'One repair showed how the heart works.'),
+ ('She was nervous before the {dissection}.', 'autopsy', 'She was nervous before the growth.')]),
 ('deflection','change of direction','סטייה','a change in the direction of something that hits or passes something',['impact','speed'],[
  ('The {deflection} of the ball surprised the goalkeeper.','bounce','The impact of the ball surprised the goalkeeper.'),
  ('Light shows a small {deflection} near a star.','bending','Light shows a small speed near a star.'),
@@ -30,8 +30,8 @@ W=[
  ('Oxygen moves by {diffusion}.','slow spreading','Oxygen moves by loss.'),
  ('The {diffusion} of new ideas is quick.','spread','The loss of new ideas is quick.')]),
 ('conduction','passing of heat','הולכה','the passing of heat or electricity through a material',['storage','source'],[
- ('Metal is good at heat {conduction}.','passing','Metal is good at heat storage.'),
- ('The {conduction} of electricity needs a wire.','passing','The source of electricity needs a wire.'),
+ ('Metal is good at heat {conduction}.', 'transfer', 'Metal is good at heat storage.'),
+ ('The {conduction} of electricity needs a wire.', 'transfer', 'The source of electricity needs a wire.'),
  ('The pan warms by {conduction}.','direct contact','The pan warms by storage.')]),
 ]
 build(W,'scripts/packBatch137.json')

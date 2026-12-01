@@ -2,7 +2,7 @@ import sys;sys.path.insert(0,'scripts/authoring')
 from mk2 import build
 W=[
 ('suspend','stop for a time','להשעות','to stop something for a short time, or to hang it from above',['start','allow'],[
- ('The school will {suspend} the student.','send home','The school will start the student.'),
+ ('The school will {suspend} the student.', 'dismiss', 'The school will start the student.'),
  ('They had to {suspend} the game because of rain.','pause','They had to start the game because of rain.'),
  ('We can {suspend} the lamp from the ceiling.','hang','We can allow the lamp from the ceiling.')]),
 ('entitle','give the right','לזכות','to give someone the right to have or do something',['forbid','charge'],[
@@ -20,7 +20,7 @@ W=[
 ('pace','speed of moving','קצב','the speed at which you walk, run or do something',['stop','rest'],[
  ('She walked at a fast {pace}.','speed','She walked at a fast rest.'),
  ('The work moves at a slow {pace}.','speed','The work moves at a slow stop.'),
- ('He could not keep {pace} with the group.','speed','He could not keep rest with the group.')]),
+ ('He could not match the {pace} of the group.', 'speed', 'He could not match the rest of the group.')]),
 ('western','of the west','מערבי','in or from the west part of a place',['eastern','northern'],[
  ('She lives in the {western} part of town.','west','She lives in the eastern part of town.'),
  ('The {western} wind brought rain.','west','The northern wind brought rain.'),

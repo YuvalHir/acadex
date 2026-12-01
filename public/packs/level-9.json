@@ -244,25 +244,25 @@
     "plainMeaning": "in a way that relates to the body",
     "everyday": "in body",
     "everydays": [
-      "bodily",
-      "bodily",
-      "bodily"
+      "body-wise",
+      "body-wise",
+      "body-wise"
     ],
     "trueMeaningPair": {
-      "correct": "She is bodily very strong.",
+      "correct": "She is body-wise very strong.",
       "flippedLogic": "She is mentally very strong."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She is bodily very strong.",
+        "correct": "She is body-wise very strong.",
         "flippedLogic": "She is mentally very strong."
       },
       {
-        "correct": "He was bodily sick after the trip.",
+        "correct": "He was body-wise sick after the trip.",
         "flippedLogic": "He was never sick after the trip."
       },
       {
-        "correct": "It is bodily impossible to lift.",
+        "correct": "It is body-wise impossible to lift.",
         "flippedLogic": "It is mentally impossible to lift."
       }
     ],
@@ -864,7 +864,7 @@
     "everyday": "in a good way",
     "everydays": [
       "well",
-      "happily",
+      "in a good way",
       "well"
     ],
     "trueMeaningPair": {
@@ -877,7 +877,7 @@
         "flippedLogic": "She responded badly to the news."
       },
       {
-        "correct": "The test came back happily.",
+        "correct": "The test came back in a good way.",
         "flippedLogic": "The test came back badly."
       },
       {

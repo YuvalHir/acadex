@@ -729,7 +729,7 @@
     "word": "liter",
     "difficulty": 8,
     "sentences": [
-      "She drinks two liter of water a day.",
+      "She drinks one liter of water a day.",
       "The bottle holds one liter.",
       "Pour a liter of milk into the pot."
     ],
@@ -741,13 +741,13 @@
       "quart"
     ],
     "trueMeaningPair": {
-      "correct": "She drinks two quart of water a day.",
-      "flippedLogic": "She drinks two gram of water a day."
+      "correct": "She drinks one quart of water a day.",
+      "flippedLogic": "She drinks one gram of water a day."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She drinks two quart of water a day.",
-        "flippedLogic": "She drinks two gram of water a day."
+        "correct": "She drinks one quart of water a day.",
+        "flippedLogic": "She drinks one gram of water a day."
       },
       {
         "correct": "The bottle holds one quart.",

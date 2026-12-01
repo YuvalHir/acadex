@@ -2,9 +2,9 @@ import sys;sys.path.insert(0,'scripts/authoring')
 from mk2 import build
 W=[
 ('infectious','easy to catch','מדבק','able to spread from one person to another',['harmless','rare'],[
- ('The flu is very {infectious}.','catching','The flu is very harmless.'),
- ('Stay home if you are {infectious}.','catching','Stay home if you are harmless.'),
- ('He has one {infectious} laugh.','spreading','He has one harmless laugh.')]),
+ ('The flu is very {infectious}.', 'contagious', 'The flu is very harmless.'),
+ ('Stay home if you are {infectious}.', 'contagious', 'Stay home if you are harmless.'),
+ ('He has one {infectious} laugh.', 'contagious', 'He has one harmless laugh.')]),
 ('infinite','without end','אינסופי','having no end or limit',['small','brief'],[
  ('The night sky seems {infinite}.','endless','The night sky seems small.'),
  ('She has {infinite} patience.','endless','She has brief patience.'),
@@ -15,7 +15,7 @@ W=[
  ('The book was highly {influential}.','powerful','The book was highly useless.')]),
 ('intensive','very strong and focused','אינטנסיבי','involving a lot of effort or work in a short time',['relaxed','weak'],[
  ('He took one {intensive} course in French.','tough','He took one relaxed course in French.'),
- ('The patient is in {intensive} care.','strict','The patient is in weak care.'),
+ ('The patient is in {intensive} care.', 'critical', 'The patient is in weak care.'),
  ('They did {intensive} training for weeks.','tough','They did relaxed training for weeks.')]),
 ('intermediate','in the middle','ביניים','at a level between beginner and advanced',['beginner','final'],[
  ('She joined the {intermediate} class.','middle','She joined the final class.'),

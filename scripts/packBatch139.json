@@ -9,9 +9,9 @@
   "plainMeaning": "able to spread from one person to another",
   "everyday": "easy to catch",
   "everydays": [
-   "catching",
-   "catching",
-   "spreading"
+   "contagious",
+   "contagious",
+   "contagious"
   ],
   "hebrew": "מדבק",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The flu is very catching.",
+    "The flu is very contagious.",
     "The flu is very harmless."
    ],
    [
-    "Stay home if you are catching.",
+    "Stay home if you are contagious.",
     "Stay home if you are harmless."
    ],
    [
-    "He has one spreading laugh.",
+    "He has one contagious laugh.",
     "He has one harmless laugh."
    ]
   ]
@@ -112,7 +112,7 @@
   "everyday": "very strong and focused",
   "everydays": [
    "tough",
-   "strict",
+   "critical",
    "tough"
   ],
   "hebrew": "אינטנסיבי",
@@ -126,7 +126,7 @@
     "He took one relaxed course in French."
    ],
    [
-    "The patient is in strict care.",
+    "The patient is in critical care.",
     "The patient is in weak care."
    ],
    [

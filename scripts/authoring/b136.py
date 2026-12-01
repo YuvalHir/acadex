@@ -19,7 +19,7 @@ W=[
  ('He parked at the {rear} of the building.','back','He parked at the front of the building.')]),
 ('nowhere','not any place','בשום מקום','not in or to any place',['somewhere','everywhere'],[
  ('I have {nowhere} to go tonight.','no place','I have somewhere to go tonight.'),
- ('The lost dog was {nowhere} to be seen.','no place','The lost dog was everywhere to be seen.'),
+ ('The lost dog was {nowhere} to be found.', 'not anywhere', 'The lost dog was everywhere to be found.'),
  ('There is {nowhere} to sit in this room.','no place','There is somewhere to sit in this room.')]),
 ('beside','next to','ליד','at the side of someone or something',['behind','above'],[
  ('She sat {beside} her mother.','next to','She sat behind her mother.'),

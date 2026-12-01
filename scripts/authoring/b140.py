@@ -14,9 +14,9 @@ W=[
  ('She bought some {photographic} paper.','photo','She bought some written paper.'),
  ('The shop sells {photographic} equipment.','photo','The shop sells musical equipment.')]),
 ('physically','in body','פיזית','in a way that relates to the body',['mentally','never'],[
- ('She is {physically} very strong.','bodily','She is mentally very strong.'),
- ('He was {physically} sick after the trip.','bodily','He was never sick after the trip.'),
- ('It is {physically} impossible to lift.','bodily','It is mentally impossible to lift.')]),
+ ('She is {physically} very strong.', 'body-wise', 'She is mentally very strong.'),
+ ('He was {physically} sick after the trip.', 'body-wise', 'He was never sick after the trip.'),
+ ('It is {physically} impossible to lift.', 'body-wise', 'It is mentally impossible to lift.')]),
 ('physiological','of body functions','פיזיולוגי','related to how living bodies work',['emotional','social'],[
  ('Sleep is a basic {physiological} need.','body','Sleep is a basic emotional need.'),
  ('The test shows {physiological} changes.','body','The test shows social changes.'),
@@ -27,11 +27,11 @@ W=[
  ('He is {politically} careful.','government-wise','He is socially careful.')]),
 ('positively','in a good way','בחיוב','in a good, helpful or hopeful way',['badly','rarely'],[
  ('She responded {positively} to the news.','well','She responded badly to the news.'),
- ('The test came back {positively}.','happily','The test came back badly.'),
+ ('The test came back {positively}.', 'in a good way', 'The test came back badly.'),
  ('Think {positively} about the future.','well','Think badly about the future.')]),
 ('traditionally','by old custom','באופן מסורתי','in the way that has been done for a long time',['newly','rarely'],[
- ('Bread is {traditionally} baked on Friday.','by custom','Bread is newly baked on Friday.'),
- ('The dish is {traditionally} served cold.','by custom','The dish is newly served cold.'),
- ('Women {traditionally} wore white dresses.','by custom','Women newly wore white dresses.')]),
+ ('Bread is {traditionally} baked on Friday.', 'customarily', 'Bread is newly baked on Friday.'),
+ ('The dish is {traditionally} served cold.', 'customarily', 'The dish is newly served cold.'),
+ ('Women {traditionally} wore white dresses.', 'customarily', 'Women newly wore white dresses.')]),
 ]
 build(W,'scripts/packBatch140.json')

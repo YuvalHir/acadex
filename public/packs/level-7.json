@@ -2159,25 +2159,25 @@
     "plainMeaning": "in a way that is connected to genes",
     "everyday": "by genes",
     "everydays": [
-      "by genes",
-      "by genes",
-      "by genes"
+      "gene-wise",
+      "gene-wise",
+      "gene-wise"
     ],
     "trueMeaningPair": {
-      "correct": "The twins are by genes the same.",
+      "correct": "The twins are gene-wise the same.",
       "flippedLogic": "The twins are socially the same."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The twins are by genes the same.",
+        "correct": "The twins are gene-wise the same.",
         "flippedLogic": "The twins are socially the same."
       },
       {
-        "correct": "The plant is by genes changed.",
+        "correct": "The plant is gene-wise changed.",
         "flippedLogic": "The plant is freely changed."
       },
       {
-        "correct": "Some illnesses are by genes passed on.",
+        "correct": "Some illnesses are gene-wise passed on.",
         "flippedLogic": "Some illnesses are socially passed on."
       }
     ],
@@ -2464,32 +2464,32 @@
     "word": "gram",
     "difficulty": 7,
     "sentences": [
-      "Add fifty gram of sugar.",
-      "The letter weighs ten gram.",
+      "Add one gram of sugar.",
+      "The letter weighs one gram.",
       "Each coin is only one gram."
     ],
     "plainMeaning": "a small unit of weight, one thousandth of a kilo",
     "everyday": "tiny unit of weight",
     "everydays": [
-      "weight",
-      "weight",
-      "weight"
+      "weight unit",
+      "weight unit",
+      "weight unit"
     ],
     "trueMeaningPair": {
-      "correct": "Add fifty weight of sugar.",
-      "flippedLogic": "Add fifty ton of sugar."
+      "correct": "Add one weight unit of sugar.",
+      "flippedLogic": "Add one ton of sugar."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Add fifty weight of sugar.",
-        "flippedLogic": "Add fifty ton of sugar."
+        "correct": "Add one weight unit of sugar.",
+        "flippedLogic": "Add one ton of sugar."
       },
       {
-        "correct": "The letter weighs ten weight.",
-        "flippedLogic": "The letter weighs ten meter."
+        "correct": "The letter weighs one weight unit.",
+        "flippedLogic": "The letter weighs one meter."
       },
       {
-        "correct": "Each coin is only one weight.",
+        "correct": "Each coin is only one weight unit.",
         "flippedLogic": "Each coin is only one ton."
       }
     ],
@@ -4552,25 +4552,25 @@
     "plainMeaning": "able to spread from one person to another",
     "everyday": "easy to catch",
     "everydays": [
-      "catching",
-      "catching",
-      "spreading"
+      "contagious",
+      "contagious",
+      "contagious"
     ],
     "trueMeaningPair": {
-      "correct": "The flu is very catching.",
+      "correct": "The flu is very contagious.",
       "flippedLogic": "The flu is very harmless."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The flu is very catching.",
+        "correct": "The flu is very contagious.",
         "flippedLogic": "The flu is very harmless."
       },
       {
-        "correct": "Stay home if you are catching.",
+        "correct": "Stay home if you are contagious.",
         "flippedLogic": "Stay home if you are harmless."
       },
       {
-        "correct": "He has one spreading laugh.",
+        "correct": "He has one contagious laugh.",
         "flippedLogic": "He has one harmless laugh."
       }
     ],
@@ -5347,7 +5347,7 @@
     "everyday": "very strong and focused",
     "everydays": [
       "tough",
-      "strict",
+      "critical",
       "tough"
     ],
     "trueMeaningPair": {
@@ -5360,7 +5360,7 @@
         "flippedLogic": "He took one relaxed course in French."
       },
       {
-        "correct": "The patient is in strict care.",
+        "correct": "The patient is in critical care.",
         "flippedLogic": "The patient is in weak care."
       },
       {

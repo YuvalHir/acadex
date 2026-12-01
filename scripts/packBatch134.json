@@ -38,14 +38,14 @@
   "sentences": [
    "Her pregnancy was easy.",
    "She felt tired during her pregnancy.",
-   "The doctor checks every pregnancy closely."
+   "Rest is key during pregnancy."
   ],
   "plainMeaning": "the time when a baby is growing inside a woman",
   "everyday": "time of expecting",
   "everydays": [
-   "time expecting",
-   "time expecting",
-   "time of carrying a baby"
+   "baby-carrying time",
+   "baby-carrying time",
+   "baby-carrying time"
   ],
   "hebrew": "היריון",
   "decoys": [
@@ -54,16 +54,16 @@
   ],
   "pairs": [
    [
-    "Her time expecting was easy.",
+    "Her baby-carrying time was easy.",
     "Her illness was easy."
    ],
    [
-    "She felt tired during her time expecting.",
+    "She felt tired during her baby-carrying time.",
     "She felt tired during her birth."
    ],
    [
-    "The doctor checks every time of carrying a baby closely.",
-    "The doctor checks every illness closely."
+    "Rest is key during baby-carrying time.",
+    "Rest is key during illness."
    ]
   ]
  },

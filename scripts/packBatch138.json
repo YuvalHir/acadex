@@ -2,16 +2,16 @@
  {
   "word": "gram",
   "sentences": [
-   "Add fifty gram of sugar.",
-   "The letter weighs ten gram.",
+   "Add one gram of sugar.",
+   "The letter weighs one gram.",
    "Each coin is only one gram."
   ],
   "plainMeaning": "a small unit of weight, one thousandth of a kilo",
   "everyday": "tiny unit of weight",
   "everydays": [
-   "weight",
-   "weight",
-   "weight"
+   "weight unit",
+   "weight unit",
+   "weight unit"
   ],
   "hebrew": "גרם",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "Add fifty weight of sugar.",
-    "Add fifty ton of sugar."
+    "Add one weight unit of sugar.",
+    "Add one ton of sugar."
    ],
    [
-    "The letter weighs ten weight.",
-    "The letter weighs ten meter."
+    "The letter weighs one weight unit.",
+    "The letter weighs one meter."
    ],
    [
-    "Each coin is only one weight.",
+    "Each coin is only one weight unit.",
     "Each coin is only one ton."
    ]
   ]
@@ -104,7 +104,7 @@
  {
   "word": "liter",
   "sentences": [
-   "She drinks two liter of water a day.",
+   "She drinks one liter of water a day.",
    "The bottle holds one liter.",
    "Pour a liter of milk into the pot."
   ],
@@ -122,8 +122,8 @@
   ],
   "pairs": [
    [
-    "She drinks two quart of water a day.",
-    "She drinks two gram of water a day."
+    "She drinks one quart of water a day.",
+    "She drinks one gram of water a day."
    ],
    [
     "The bottle holds one quart.",
@@ -179,9 +179,9 @@
   "plainMeaning": "in a way that is connected to genes",
   "everyday": "by genes",
   "everydays": [
-   "by genes",
-   "by genes",
-   "by genes"
+   "gene-wise",
+   "gene-wise",
+   "gene-wise"
   ],
   "hebrew": "גנטית",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "The twins are by genes the same.",
+    "The twins are gene-wise the same.",
     "The twins are socially the same."
    ],
    [
-    "The plant is by genes changed.",
+    "The plant is gene-wise changed.",
     "The plant is freely changed."
    ],
    [
-    "Some illnesses are by genes passed on.",
+    "Some illnesses are gene-wise passed on.",
     "Some illnesses are socially passed on."
    ]
   ]
@@ -247,9 +247,9 @@
   "plainMeaning": "related to the way living things connect with their place",
   "everyday": "of nature and life",
   "everydays": [
-   "nature",
-   "nature",
-   "nature"
+   "environmental",
+   "environmental",
+   "environmental"
   ],
   "hebrew": "אקולוגי",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "The oil spill was one nature disaster.",
+    "The oil spill was one environmental disaster.",
     "The oil spill was one legal disaster."
    ],
    [
-    "She studies nature balance.",
+    "She studies environmental balance.",
     "She studies legal balance."
    ],
    [
-    "The farm uses nature methods.",
+    "The farm uses environmental methods.",
     "The farm uses economic methods."
    ]
   ]

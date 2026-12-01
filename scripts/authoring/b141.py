@@ -6,9 +6,9 @@ W=[
  ('The rule is unfair {socially}.','in society','The rule is unfair rarely.'),
  ('They met {socially} after work.','for fun','They met privately after work.')]),
 ('statistically','by the numbers','סטטיסטית','in a way that uses numbers collected from many cases',['randomly','never'],[
- ('The change is {statistically} important.','by the numbers','The change is randomly important.'),
- ('She is {statistically} likely to win.','by the numbers','She is randomly likely to win.'),
- ('The two groups differ {statistically}.','by the numbers','The two groups differ randomly.')]),
+ ('The change is {statistically} important.', 'data-wise', 'The change is randomly important.'),
+ ('She is {statistically} likely to win.', 'data-wise', 'She is randomly likely to win.'),
+ ('The two groups differ {statistically}.', 'data-wise', 'The two groups differ randomly.')]),
 ('strictly','in a firm way','בקפדנות','in a very firm way that allows no exceptions',['loosely','kindly'],[
  ('Smoking is {strictly} forbidden here.','absolutely','Smoking is loosely forbidden here.'),
  ('The teacher {strictly} follows the rules.','firmly','The teacher kindly follows the rules.'),

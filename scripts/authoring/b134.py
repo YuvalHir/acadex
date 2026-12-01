@@ -6,9 +6,9 @@ W=[
  ('The {pregnant} woman sat down.','expecting','The tall woman sat down.'),
  ('My sister is {pregnant} again.','expecting','My sister is sleepy again.')]),
 ('pregnancy','time of expecting','היריון','the time when a baby is growing inside a woman',['birth','illness'],[
- ('Her {pregnancy} was easy.','time expecting','Her illness was easy.'),
- ('She felt tired during her {pregnancy}.','time expecting','She felt tired during her birth.'),
- ('The doctor checks every {pregnancy} closely.','time of carrying a baby','The doctor checks every illness closely.')]),
+ ('Her {pregnancy} was easy.', 'baby-carrying time', 'Her illness was easy.'),
+ ('She felt tired during her {pregnancy}.', 'baby-carrying time', 'She felt tired during her birth.'),
+ ('Rest is key during {pregnancy}.', 'baby-carrying time', 'Rest is key during illness.')]),
 ('boom','sudden growth','בום','a sudden rise in business or activity, or a loud deep sound',['crash','whisper'],[
  ('The city had a building {boom}.','rush','The city had a building crash.'),
  ('We heard a loud {boom} outside.','bang','We heard a loud whisper outside.'),

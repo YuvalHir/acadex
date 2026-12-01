@@ -111,9 +111,9 @@
   "plainMeaning": "in a way that relates to the body",
   "everyday": "in body",
   "everydays": [
-   "bodily",
-   "bodily",
-   "bodily"
+   "body-wise",
+   "body-wise",
+   "body-wise"
   ],
   "hebrew": "פיזית",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "She is bodily very strong.",
+    "She is body-wise very strong.",
     "She is mentally very strong."
    ],
    [
-    "He was bodily sick after the trip.",
+    "He was body-wise sick after the trip.",
     "He was never sick after the trip."
    ],
    [
-    "It is bodily impossible to lift.",
+    "It is body-wise impossible to lift.",
     "It is mentally impossible to lift."
    ]
   ]
@@ -214,7 +214,7 @@
   "everyday": "in a good way",
   "everydays": [
    "well",
-   "happily",
+   "in a good way",
    "well"
   ],
   "hebrew": "בחיוב",
@@ -228,7 +228,7 @@
     "She responded badly to the news."
    ],
    [
-    "The test came back happily.",
+    "The test came back in a good way.",
     "The test came back badly."
    ],
    [
@@ -247,9 +247,9 @@
   "plainMeaning": "in the way that has been done for a long time",
   "everyday": "by old custom",
   "everydays": [
-   "by custom",
-   "by custom",
-   "by custom"
+   "customarily",
+   "customarily",
+   "customarily"
   ],
   "hebrew": "באופן מסורתי",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "Bread is by custom baked on Friday.",
+    "Bread is customarily baked on Friday.",
     "Bread is newly baked on Friday."
    ],
    [
-    "The dish is by custom served cold.",
+    "The dish is customarily served cold.",
     "The dish is newly served cold."
    ],
    [
-    "Women by custom wore white dresses.",
+    "Women customarily wore white dresses.",
     "Women newly wore white dresses."
    ]
   ]

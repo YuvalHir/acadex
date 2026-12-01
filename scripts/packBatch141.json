@@ -43,9 +43,9 @@
   "plainMeaning": "in a way that uses numbers collected from many cases",
   "everyday": "by the numbers",
   "everydays": [
-   "by the numbers",
-   "by the numbers",
-   "by the numbers"
+   "data-wise",
+   "data-wise",
+   "data-wise"
   ],
   "hebrew": "סטטיסטית",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "The change is by the numbers important.",
+    "The change is data-wise important.",
     "The change is randomly important."
    ],
    [
-    "She is by the numbers likely to win.",
+    "She is data-wise likely to win.",
     "She is randomly likely to win."
    ],
    [
-    "The two groups differ by the numbers.",
+    "The two groups differ data-wise.",
     "The two groups differ randomly."
    ]
   ]

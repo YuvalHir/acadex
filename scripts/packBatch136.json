@@ -139,14 +139,14 @@
   "word": "nowhere",
   "sentences": [
    "I have nowhere to go tonight.",
-   "The lost dog was nowhere to be seen.",
+   "The lost dog was nowhere to be found.",
    "There is nowhere to sit in this room."
   ],
   "plainMeaning": "not in or to any place",
   "everyday": "not any place",
   "everydays": [
    "no place",
-   "no place",
+   "not anywhere",
    "no place"
   ],
   "hebrew": "בשום מקום",
@@ -160,8 +160,8 @@
     "I have somewhere to go tonight."
    ],
    [
-    "The lost dog was no place to be seen.",
-    "The lost dog was everywhere to be seen."
+    "The lost dog was not anywhere to be found.",
+    "The lost dog was everywhere to be found."
    ],
    [
     "There is no place to sit in this room.",

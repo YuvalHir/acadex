@@ -139,15 +139,15 @@
   "word": "dissection",
   "sentences": [
    "The class watched the frog dissection.",
-   "A dissection showed how the heart works.",
+   "One dissection showed how the heart works.",
    "She was nervous before the dissection."
   ],
   "plainMeaning": "the careful cutting apart of a body or plant to study it",
   "everyday": "cutting apart to study",
   "everydays": [
-   "cutting",
-   "careful cutting",
-   "cutting"
+   "autopsy",
+   "autopsy",
+   "autopsy"
   ],
   "hebrew": "ניתוח",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "The class watched the frog cutting.",
+    "The class watched the frog autopsy.",
     "The class watched the frog repair."
    ],
    [
-    "A careful cutting showed how the heart works.",
-    "A repair showed how the heart works."
+    "One autopsy showed how the heart works.",
+    "One repair showed how the heart works."
    ],
    [
-    "She was nervous before the cutting.",
+    "She was nervous before the autopsy.",
     "She was nervous before the growth."
    ]
   ]
@@ -247,8 +247,8 @@
   "plainMeaning": "the passing of heat or electricity through a material",
   "everyday": "passing of heat",
   "everydays": [
-   "passing",
-   "passing",
+   "transfer",
+   "transfer",
    "direct contact"
   ],
   "hebrew": "הולכה",
@@ -258,11 +258,11 @@
   ],
   "pairs": [
    [
-    "Metal is good at heat passing.",
+    "Metal is good at heat transfer.",
     "Metal is good at heat storage."
    ],
    [
-    "The passing of electricity needs a wire.",
+    "The transfer of electricity needs a wire.",
     "The source of electricity needs a wire."
    ],
    [

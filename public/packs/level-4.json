@@ -4794,7 +4794,7 @@
     "sentences": [
       "She walked at a fast pace.",
       "The work moves at a slow pace.",
-      "He could not keep pace with the group."
+      "He could not match the pace of the group."
     ],
     "plainMeaning": "the speed at which you walk, run or do something",
     "everyday": "speed of moving",
@@ -4817,8 +4817,8 @@
         "flippedLogic": "The work moves at a slow stop."
       },
       {
-        "correct": "He could not keep speed with the group.",
-        "flippedLogic": "He could not keep rest with the group."
+        "correct": "He could not match the speed of the group.",
+        "flippedLogic": "He could not match the rest of the group."
       }
     ],
     "decoys": [
@@ -24693,14 +24693,14 @@
     "difficulty": 4,
     "sentences": [
       "I have nowhere to go tonight.",
-      "The lost dog was nowhere to be seen.",
+      "The lost dog was nowhere to be found.",
       "There is nowhere to sit in this room."
     ],
     "plainMeaning": "not in or to any place",
     "everyday": "not any place",
     "everydays": [
       "no place",
-      "no place",
+      "not anywhere",
       "no place"
     ],
     "trueMeaningPair": {
@@ -24713,8 +24713,8 @@
         "flippedLogic": "I have somewhere to go tonight."
       },
       {
-        "correct": "The lost dog was no place to be seen.",
-        "flippedLogic": "The lost dog was everywhere to be seen."
+        "correct": "The lost dog was not anywhere to be found.",
+        "flippedLogic": "The lost dog was everywhere to be found."
       },
       {
         "correct": "There is no place to sit in this room.",
@@ -28706,31 +28706,31 @@
     "sentences": [
       "Her pregnancy was easy.",
       "She felt tired during her pregnancy.",
-      "The doctor checks every pregnancy closely."
+      "Rest is key during pregnancy."
     ],
     "plainMeaning": "the time when a baby is growing inside a woman",
     "everyday": "time of expecting",
     "everydays": [
-      "time expecting",
-      "time expecting",
-      "time of carrying a baby"
+      "baby-carrying time",
+      "baby-carrying time",
+      "baby-carrying time"
     ],
     "trueMeaningPair": {
-      "correct": "Her time expecting was easy.",
+      "correct": "Her baby-carrying time was easy.",
       "flippedLogic": "Her illness was easy."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Her time expecting was easy.",
+        "correct": "Her baby-carrying time was easy.",
         "flippedLogic": "Her illness was easy."
       },
       {
-        "correct": "She felt tired during her time expecting.",
+        "correct": "She felt tired during her baby-carrying time.",
         "flippedLogic": "She felt tired during her birth."
       },
       {
-        "correct": "The doctor checks every time of carrying a baby closely.",
-        "flippedLogic": "The doctor checks every illness closely."
+        "correct": "Rest is key during baby-carrying time.",
+        "flippedLogic": "Rest is key during illness."
       }
     ],
     "decoys": [
@@ -29140,17 +29140,17 @@
     "plainMeaning": "to stop something for a short time, or to hang it from above",
     "everyday": "stop for a time",
     "everydays": [
-      "send home",
+      "dismiss",
       "pause",
       "hang"
     ],
     "trueMeaningPair": {
-      "correct": "The school will send home the student.",
+      "correct": "The school will dismiss the student.",
       "flippedLogic": "The school will start the student."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The school will send home the student.",
+        "correct": "The school will dismiss the student.",
         "flippedLogic": "The school will start the student."
       },
       {
