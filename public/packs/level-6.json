@@ -421,16 +421,43 @@
     "l1Hebrew": "מותנה"
   },
   {
-    "lemma": "conduction",
-    "level": 6,
-    "chillSentence": "Metal pans are great for heat conduction on the stove.",
-    "sharpSentence": "Thermal conduction through the outer spacecraft shield prevents dangerous interior temperature spikes.",
-    "l2Rephrase": "transfer of heat or electricity",
-    "synonymDistractors": [
-      "sound reflection",
-      "liquid evaporation"
+    "word": "conduction",
+    "difficulty": 6,
+    "sentences": [
+      "Metal is good at heat conduction.",
+      "The conduction of electricity needs a wire.",
+      "The pan warms by conduction."
     ],
-    "l1Hebrew": "הולכה"
+    "plainMeaning": "the passing of heat or electricity through a material",
+    "everyday": "passing of heat",
+    "everydays": [
+      "passing",
+      "passing",
+      "direct contact"
+    ],
+    "trueMeaningPair": {
+      "correct": "Metal is good at heat passing.",
+      "flippedLogic": "Metal is good at heat storage."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Metal is good at heat passing.",
+        "flippedLogic": "Metal is good at heat storage."
+      },
+      {
+        "correct": "The passing of electricity needs a wire.",
+        "flippedLogic": "The source of electricity needs a wire."
+      },
+      {
+        "correct": "The pan warms by direct contact.",
+        "flippedLogic": "The pan warms by storage."
+      }
+    ],
+    "decoys": [
+      "storage",
+      "source"
+    ],
+    "hebrew": "הולכה"
   },
   {
     "word": "cone",
@@ -2579,16 +2606,43 @@
     "hebrew": "ברור / מוגדר"
   },
   {
-    "lemma": "deflection",
-    "level": 6,
-    "chillSentence": "The sudden deflection of the ball surprised the goalie.",
-    "sharpSentence": "Magnetic fields cause a noticeable deflection of charged particle beams.",
-    "l2Rephrase": "Bending away from a straight path.",
-    "synonymDistractors": [
-      "straight motion",
-      "upward growth"
+    "word": "deflection",
+    "difficulty": 6,
+    "sentences": [
+      "The deflection of the ball surprised the goalkeeper.",
+      "Light shows a small deflection near a star.",
+      "The wall caused a sharp deflection."
     ],
-    "l1Hebrew": "היסט"
+    "plainMeaning": "a change in the direction of something that hits or passes something",
+    "everyday": "change of direction",
+    "everydays": [
+      "bounce",
+      "bending",
+      "turn"
+    ],
+    "trueMeaningPair": {
+      "correct": "The bounce of the ball surprised the goalkeeper.",
+      "flippedLogic": "The impact of the ball surprised the goalkeeper."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The bounce of the ball surprised the goalkeeper.",
+        "flippedLogic": "The impact of the ball surprised the goalkeeper."
+      },
+      {
+        "correct": "Light shows a small bending near a star.",
+        "flippedLogic": "Light shows a small speed near a star."
+      },
+      {
+        "correct": "The wall caused a sharp turn.",
+        "flippedLogic": "The wall caused a sharp impact."
+      }
+    ],
+    "decoys": [
+      "impact",
+      "speed"
+    ],
+    "hebrew": "סטייה"
   },
   {
     "word": "degrade",
@@ -3572,16 +3626,43 @@
     "l1Hebrew": "בידול"
   },
   {
-    "lemma": "diffusion",
-    "level": 6,
-    "chillSentence": "The fast diffusion of the pleasant aroma filled the entire kitchen.",
-    "sharpSentence": "Gas diffusion across the alveolar membrane ensures proper oxygen exchange in the lungs.",
-    "l2Rephrase": "The spreading of something widely",
-    "synonymDistractors": [
-      "sudden concentration",
-      "strict containment"
+    "word": "diffusion",
+    "difficulty": 6,
+    "sentences": [
+      "The diffusion of smell filled the house.",
+      "Oxygen moves by diffusion.",
+      "The diffusion of new ideas is quick."
     ],
-    "l1Hebrew": "דיפוזיה"
+    "plainMeaning": "the slow spread of something such as a gas or an idea",
+    "everyday": "spreading out",
+    "everydays": [
+      "spread",
+      "slow spreading",
+      "spread"
+    ],
+    "trueMeaningPair": {
+      "correct": "The spread of smell filled the house.",
+      "flippedLogic": "The collection of smell filled the house."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The spread of smell filled the house.",
+        "flippedLogic": "The collection of smell filled the house."
+      },
+      {
+        "correct": "Oxygen moves by slow spreading.",
+        "flippedLogic": "Oxygen moves by loss."
+      },
+      {
+        "correct": "The spread of new ideas is quick.",
+        "flippedLogic": "The loss of new ideas is quick."
+      }
+    ],
+    "decoys": [
+      "collection",
+      "loss"
+    ],
+    "hebrew": "דיפוזיה"
   },
   {
     "word": "dilemma",
@@ -3669,16 +3750,43 @@
     "l1Hebrew": "ממדי"
   },
   {
-    "lemma": "dioxide",
-    "level": 6,
-    "chillSentence": "Plants absorb carbon dioxide from the air to help them grow.",
-    "sharpSentence": "Rising carbon dioxide emissions significantly accelerate global climate change and oceanic warming.",
-    "l2Rephrase": "Oxide with two oxygen atoms",
-    "synonymDistractors": [
-      "pure oxygen gas",
-      "nitrogen compound"
+    "word": "dioxide",
+    "difficulty": 6,
+    "sentences": [
+      "Plants take in carbon dioxide.",
+      "Cars give off carbon dioxide.",
+      "The lab measured the carbon dioxide level."
     ],
-    "l1Hebrew": "דו-חמצני"
+    "plainMeaning": "a chemical made of one other atom and two oxygen atoms",
+    "everyday": "compound with two oxygens",
+    "everydays": [
+      "two-oxygen gas",
+      "two-oxygen gas",
+      "two-oxygen gas"
+    ],
+    "trueMeaningPair": {
+      "correct": "Plants take in carbon two-oxygen gas.",
+      "flippedLogic": "Plants take in carbon water."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Plants take in carbon two-oxygen gas.",
+        "flippedLogic": "Plants take in carbon water."
+      },
+      {
+        "correct": "Cars give off carbon two-oxygen gas.",
+        "flippedLogic": "Cars give off carbon metal."
+      },
+      {
+        "correct": "The lab measured the carbon two-oxygen gas level.",
+        "flippedLogic": "The lab measured the carbon metal level."
+      }
+    ],
+    "decoys": [
+      "water",
+      "metal"
+    ],
+    "hebrew": "דו חמצני"
   },
   {
     "lemma": "directive",
@@ -3940,17 +4048,43 @@
     "l1Hebrew": "עקירה, העתקה"
   },
   {
-    "lemma": "dissection",
-    "level": 6,
-    "levelInteger": 6,
-    "chillSentence": "The biology teacher brought a microscope for our detailed leaf dissection.",
-    "sharpSentence": "Careful dissection of the brain tissue revealed the damaged neural pathways.",
-    "l2Rephrase": "cutting apart for careful study",
-    "synonymDistractors": [
-      "building together",
-      "quick painting"
+    "word": "dissection",
+    "difficulty": 6,
+    "sentences": [
+      "The class watched the frog dissection.",
+      "A dissection showed how the heart works.",
+      "She was nervous before the dissection."
     ],
-    "l1Hebrew": "ניתוח (לשם בדיקה)"
+    "plainMeaning": "the careful cutting apart of a body or plant to study it",
+    "everyday": "cutting apart to study",
+    "everydays": [
+      "cutting",
+      "careful cutting",
+      "cutting"
+    ],
+    "trueMeaningPair": {
+      "correct": "The class watched the frog cutting.",
+      "flippedLogic": "The class watched the frog repair."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The class watched the frog cutting.",
+        "flippedLogic": "The class watched the frog repair."
+      },
+      {
+        "correct": "A careful cutting showed how the heart works.",
+        "flippedLogic": "A repair showed how the heart works."
+      },
+      {
+        "correct": "She was nervous before the cutting.",
+        "flippedLogic": "She was nervous before the growth."
+      }
+    ],
+    "decoys": [
+      "repair",
+      "growth"
+    ],
+    "hebrew": "ניתוח"
   },
   {
     "word": "dissertation",

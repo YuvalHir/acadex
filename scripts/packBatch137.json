@@ -1,0 +1,274 @@
+[
+ {
+  "word": "aerosol",
+  "sentences": [
+   "She used one aerosol to kill the flies.",
+   "Do not burn the empty aerosol.",
+   "The aerosol filled the room with perfume."
+  ],
+  "plainMeaning": "a can that sprays tiny drops into the air, or the spray itself",
+  "everyday": "spray in a can",
+  "everydays": [
+   "spray can",
+   "spray can",
+   "spray"
+  ],
+  "hebrew": "תרסיס",
+  "decoys": [
+   "liquid",
+   "powder"
+  ],
+  "pairs": [
+   [
+    "She used one spray can to kill the flies.",
+    "She used one liquid to kill the flies."
+   ],
+   [
+    "Do not burn the empty spray can.",
+    "Do not burn the empty powder."
+   ],
+   [
+    "The spray filled the room with perfume.",
+    "The powder filled the room with perfume."
+   ]
+  ]
+ },
+ {
+  "word": "antiquity",
+  "sentences": [
+   "The statue is from antiquity.",
+   "He studies the heroes of antiquity.",
+   "The city was famous in antiquity."
+  ],
+  "plainMeaning": "the distant past, especially the time of ancient Greece and Rome",
+  "everyday": "ancient times",
+  "everydays": [
+   "ancient times",
+   "ancient times",
+   "ancient times"
+  ],
+  "hebrew": "עת העתיקה",
+  "decoys": [
+   "future",
+   "present"
+  ],
+  "pairs": [
+   [
+    "The statue is from ancient times.",
+    "The statue is from the future."
+   ],
+   [
+    "He studies the heroes of ancient times.",
+    "He studies the heroes of the present."
+   ],
+   [
+    "The city was famous in ancient times.",
+    "The city was famous in the present."
+   ]
+  ]
+ },
+ {
+  "word": "binary",
+  "sentences": [
+   "Computers use a binary code.",
+   "The scientist studied a binary star.",
+   "This is a binary choice: yes or no."
+  ],
+  "plainMeaning": "using only two numbers, 0 and 1, or having two parts",
+  "everyday": "made of two parts",
+  "everydays": [
+   "two-number",
+   "two-part",
+   "two-way"
+  ],
+  "hebrew": "בינארי",
+  "decoys": [
+   "single",
+   "decimal"
+  ],
+  "pairs": [
+   [
+    "Computers use a two-number code.",
+    "Computers use a decimal code."
+   ],
+   [
+    "The scientist studied a two-part star.",
+    "The scientist studied a single star."
+   ],
+   [
+    "This is a two-way choice: yes or no.",
+    "This is a single choice: yes or no."
+   ]
+  ]
+ },
+ {
+  "word": "dioxide",
+  "sentences": [
+   "Plants take in carbon dioxide.",
+   "Cars give off carbon dioxide.",
+   "The lab measured the carbon dioxide level."
+  ],
+  "plainMeaning": "a chemical made of one other atom and two oxygen atoms",
+  "everyday": "compound with two oxygens",
+  "everydays": [
+   "two-oxygen gas",
+   "two-oxygen gas",
+   "two-oxygen gas"
+  ],
+  "hebrew": "דו חמצני",
+  "decoys": [
+   "water",
+   "metal"
+  ],
+  "pairs": [
+   [
+    "Plants take in carbon two-oxygen gas.",
+    "Plants take in carbon water."
+   ],
+   [
+    "Cars give off carbon two-oxygen gas.",
+    "Cars give off carbon metal."
+   ],
+   [
+    "The lab measured the carbon two-oxygen gas level.",
+    "The lab measured the carbon metal level."
+   ]
+  ]
+ },
+ {
+  "word": "dissection",
+  "sentences": [
+   "The class watched the frog dissection.",
+   "A dissection showed how the heart works.",
+   "She was nervous before the dissection."
+  ],
+  "plainMeaning": "the careful cutting apart of a body or plant to study it",
+  "everyday": "cutting apart to study",
+  "everydays": [
+   "cutting",
+   "careful cutting",
+   "cutting"
+  ],
+  "hebrew": "ניתוח",
+  "decoys": [
+   "repair",
+   "growth"
+  ],
+  "pairs": [
+   [
+    "The class watched the frog cutting.",
+    "The class watched the frog repair."
+   ],
+   [
+    "A careful cutting showed how the heart works.",
+    "A repair showed how the heart works."
+   ],
+   [
+    "She was nervous before the cutting.",
+    "She was nervous before the growth."
+   ]
+  ]
+ },
+ {
+  "word": "deflection",
+  "sentences": [
+   "The deflection of the ball surprised the goalkeeper.",
+   "Light shows a small deflection near a star.",
+   "The wall caused a sharp deflection."
+  ],
+  "plainMeaning": "a change in the direction of something that hits or passes something",
+  "everyday": "change of direction",
+  "everydays": [
+   "bounce",
+   "bending",
+   "turn"
+  ],
+  "hebrew": "סטייה",
+  "decoys": [
+   "impact",
+   "speed"
+  ],
+  "pairs": [
+   [
+    "The bounce of the ball surprised the goalkeeper.",
+    "The impact of the ball surprised the goalkeeper."
+   ],
+   [
+    "Light shows a small bending near a star.",
+    "Light shows a small speed near a star."
+   ],
+   [
+    "The wall caused a sharp turn.",
+    "The wall caused a sharp impact."
+   ]
+  ]
+ },
+ {
+  "word": "diffusion",
+  "sentences": [
+   "The diffusion of smell filled the house.",
+   "Oxygen moves by diffusion.",
+   "The diffusion of new ideas is quick."
+  ],
+  "plainMeaning": "the slow spread of something such as a gas or an idea",
+  "everyday": "spreading out",
+  "everydays": [
+   "spread",
+   "slow spreading",
+   "spread"
+  ],
+  "hebrew": "דיפוזיה",
+  "decoys": [
+   "collection",
+   "loss"
+  ],
+  "pairs": [
+   [
+    "The spread of smell filled the house.",
+    "The collection of smell filled the house."
+   ],
+   [
+    "Oxygen moves by slow spreading.",
+    "Oxygen moves by loss."
+   ],
+   [
+    "The spread of new ideas is quick.",
+    "The loss of new ideas is quick."
+   ]
+  ]
+ },
+ {
+  "word": "conduction",
+  "sentences": [
+   "Metal is good at heat conduction.",
+   "The conduction of electricity needs a wire.",
+   "The pan warms by conduction."
+  ],
+  "plainMeaning": "the passing of heat or electricity through a material",
+  "everyday": "passing of heat",
+  "everydays": [
+   "passing",
+   "passing",
+   "direct contact"
+  ],
+  "hebrew": "הולכה",
+  "decoys": [
+   "storage",
+   "source"
+  ],
+  "pairs": [
+   [
+    "Metal is good at heat passing.",
+    "Metal is good at heat storage."
+   ],
+   [
+    "The passing of electricity needs a wire.",
+    "The source of electricity needs a wire."
+   ],
+   [
+    "The pan warms by direct contact.",
+    "The pan warms by storage."
+   ]
+  ]
+ }
+]

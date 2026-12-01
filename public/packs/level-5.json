@@ -1059,16 +1059,43 @@
     "hebrew": "מתבגר"
   },
   {
-    "lemma": "aerosol",
-    "level": 5,
-    "chillSentence": "He sprayed the smelly room with a nice citrus aerosol.",
-    "sharpSentence": "Atmospheric aerosol particles play a critical role in cloud formation and global climate regulation.",
-    "l2Rephrase": "tiny drops in gas",
-    "synonymDistractors": [
-      "heavy solid block",
-      "pure liquid pool"
+    "word": "aerosol",
+    "difficulty": 5,
+    "sentences": [
+      "She used one aerosol to kill the flies.",
+      "Do not burn the empty aerosol.",
+      "The aerosol filled the room with perfume."
     ],
-    "l1Hebrew": "תרסס"
+    "plainMeaning": "a can that sprays tiny drops into the air, or the spray itself",
+    "everyday": "spray in a can",
+    "everydays": [
+      "spray can",
+      "spray can",
+      "spray"
+    ],
+    "trueMeaningPair": {
+      "correct": "She used one spray can to kill the flies.",
+      "flippedLogic": "She used one liquid to kill the flies."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She used one spray can to kill the flies.",
+        "flippedLogic": "She used one liquid to kill the flies."
+      },
+      {
+        "correct": "Do not burn the empty spray can.",
+        "flippedLogic": "Do not burn the empty powder."
+      },
+      {
+        "correct": "The spray filled the room with perfume.",
+        "flippedLogic": "The powder filled the room with perfume."
+      }
+    ],
+    "decoys": [
+      "liquid",
+      "powder"
+    ],
+    "hebrew": "תרסיס"
   },
   {
     "word": "aesthetic",
@@ -1809,16 +1836,43 @@
     "hebrew": "נוגדן"
   },
   {
-    "lemma": "antiquity",
-    "level": 5,
-    "chillSentence": "They found coins from deep antiquity buried in the yard.",
-    "sharpSentence": "Philosophical texts from classical antiquity continue to influence modern legal and political theory.",
-    "l2Rephrase": "the ancient past, especially before the Middle Ages",
-    "synonymDistractors": [
-      "modern era",
-      "future century"
+    "word": "antiquity",
+    "difficulty": 5,
+    "sentences": [
+      "The statue is from antiquity.",
+      "He studies the heroes of antiquity.",
+      "The city was famous in antiquity."
     ],
-    "l1Hebrew": "עת עתיקה"
+    "plainMeaning": "the distant past, especially the time of ancient Greece and Rome",
+    "everyday": "ancient times",
+    "everydays": [
+      "ancient times",
+      "ancient times",
+      "ancient times"
+    ],
+    "trueMeaningPair": {
+      "correct": "The statue is from ancient times.",
+      "flippedLogic": "The statue is from the future."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The statue is from ancient times.",
+        "flippedLogic": "The statue is from the future."
+      },
+      {
+        "correct": "He studies the heroes of ancient times.",
+        "flippedLogic": "He studies the heroes of the present."
+      },
+      {
+        "correct": "The city was famous in ancient times.",
+        "flippedLogic": "The city was famous in the present."
+      }
+    ],
+    "decoys": [
+      "future",
+      "present"
+    ],
+    "hebrew": "עת העתיקה"
   },
   {
     "word": "appendix",
@@ -3376,16 +3430,43 @@
     "hebrew": "דובר שתי שפות"
   },
   {
-    "lemma": "binary",
-    "level": 5,
-    "chillSentence": "Computers process all information using a simple binary code.",
-    "sharpSentence": "The binary star system consists of two stars orbiting a common center.",
-    "l2Rephrase": "Composed of two parts or values.",
-    "synonymDistractors": [
-      "having three sides",
-      "completely random"
+    "word": "binary",
+    "difficulty": 5,
+    "sentences": [
+      "Computers use a binary code.",
+      "The scientist studied a binary star.",
+      "This is a binary choice: yes or no."
     ],
-    "l1Hebrew": "בינארי, זוגי"
+    "plainMeaning": "using only two numbers, 0 and 1, or having two parts",
+    "everyday": "made of two parts",
+    "everydays": [
+      "two-number",
+      "two-part",
+      "two-way"
+    ],
+    "trueMeaningPair": {
+      "correct": "Computers use a two-number code.",
+      "flippedLogic": "Computers use a decimal code."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Computers use a two-number code.",
+        "flippedLogic": "Computers use a decimal code."
+      },
+      {
+        "correct": "The scientist studied a two-part star.",
+        "flippedLogic": "The scientist studied a single star."
+      },
+      {
+        "correct": "This is a two-way choice: yes or no.",
+        "flippedLogic": "This is a single choice: yes or no."
+      }
+    ],
+    "decoys": [
+      "single",
+      "decimal"
+    ],
+    "hebrew": "בינארי"
   },
   {
     "word": "biodiversity",
