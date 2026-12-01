@@ -1713,16 +1713,43 @@
     "hebrew": "חוט"
   },
   {
-    "lemma": "coronary",
-    "level": 6,
-    "chillSentence": "My grandfather takes daily medication to prevent a coronary event.",
-    "sharpSentence": "A blockage in the main coronary artery often leads to acute myocardial infarction.",
-    "l2Rephrase": "Relating to the heart's blood vessels.",
-    "synonymDistractors": [
-      "Pulmonary",
-      "Gastric"
+    "word": "coronary",
+    "difficulty": 6,
+    "sentences": [
+      "He had a coronary problem last year.",
+      "The nurse checked his coronary health.",
+      "Exercise lowers coronary risk."
     ],
-    "l1Hebrew": "כלילי"
+    "plainMeaning": "related to the heart or the blood vessels around it",
+    "everyday": "of the heart",
+    "everydays": [
+      "heart",
+      "heart",
+      "heart"
+    ],
+    "trueMeaningPair": {
+      "correct": "He had a heart problem last year.",
+      "flippedLogic": "He had a lung problem last year."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He had a heart problem last year.",
+        "flippedLogic": "He had a lung problem last year."
+      },
+      {
+        "correct": "The nurse checked his heart health.",
+        "flippedLogic": "The nurse checked his brain health."
+      },
+      {
+        "correct": "Exercise lowers heart risk.",
+        "flippedLogic": "Exercise lowers brain risk."
+      }
+    ],
+    "decoys": [
+      "lung",
+      "brain"
+    ],
+    "hebrew": "כלילי"
   },
   {
     "word": "corpus",
@@ -3749,16 +3776,43 @@
     "hebrew": "להבחין"
   },
   {
-    "lemma": "differentiation",
-    "level": 6,
-    "chillSentence": "Clear differentiation between the twin brothers helps people tell them apart.",
-    "sharpSentence": "Cellular differentiation is a crucial process for forming complex multicellular organisms.",
-    "l2Rephrase": "The act of making things distinct",
-    "synonymDistractors": [
-      "random mixing",
-      "complete uniformity"
+    "word": "differentiation",
+    "difficulty": 6,
+    "sentences": [
+      "The test allows differentiation between the two.",
+      "Clear differentiation helps the brand.",
+      "Cells go through differentiation as they grow."
     ],
-    "l1Hebrew": "בידול"
+    "plainMeaning": "the act of seeing or showing how things are different",
+    "everyday": "telling apart",
+    "everydays": [
+      "telling apart",
+      "contrast",
+      "growth"
+    ],
+    "trueMeaningPair": {
+      "correct": "The test allows telling apart between the two.",
+      "flippedLogic": "The test allows mixing between the two."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The test allows telling apart between the two.",
+        "flippedLogic": "The test allows mixing between the two."
+      },
+      {
+        "correct": "Clear contrast helps the brand.",
+        "flippedLogic": "Clear copy helps the brand."
+      },
+      {
+        "correct": "Cells go through growth as they grow.",
+        "flippedLogic": "Cells go through mixing as they grow."
+      }
+    ],
+    "decoys": [
+      "mixing",
+      "copy"
+    ],
+    "hebrew": "הבחנה"
   },
   {
     "word": "diffusion",
@@ -3873,16 +3927,43 @@
     "hebrew": "לדלל"
   },
   {
-    "lemma": "dimensional",
-    "level": 6,
-    "chillSentence": "Movies in the theater often give a cool dimensional effect.",
-    "sharpSentence": "Physicists analyze the multidimensional data to understand complex quantum mechanics phenomena.",
-    "l2Rephrase": "Relating to measurements or dimensions",
-    "synonymDistractors": [
-      "flat or surface-level",
-      "weightless object"
+    "word": "dimensional",
+    "difficulty": 6,
+    "sentences": [
+      "She drew a three-dimensional map.",
+      "The robot has one dimensional sensor.",
+      "This is a two-dimensional shape."
     ],
-    "l1Hebrew": "ממדי"
+    "plainMeaning": "related to the size or space of something",
+    "everyday": "of size or space",
+    "everydays": [
+      "space",
+      "size",
+      "space"
+    ],
+    "trueMeaningPair": {
+      "correct": "She drew a three-space map.",
+      "flippedLogic": "She drew a three-musical map."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She drew a three-space map.",
+        "flippedLogic": "She drew a three-musical map."
+      },
+      {
+        "correct": "The robot has one size sensor.",
+        "flippedLogic": "The robot has one musical sensor."
+      },
+      {
+        "correct": "This is a two-space shape.",
+        "flippedLogic": "This is a two-emotional shape."
+      }
+    ],
+    "decoys": [
+      "musical",
+      "emotional"
+    ],
+    "hebrew": "ממדי"
   },
   {
     "word": "dioxide",

@@ -1,15 +1,42 @@
 [
   {
-    "lemma": "epidemiology",
-    "level": 7,
-    "chillSentence": "She decided to study epidemiology to understand how illnesses spread.",
-    "sharpSentence": "Modern epidemiology combines statistical analysis and field research to track disease transmission.",
-    "l2Rephrase": "study of disease spread",
-    "synonymDistractors": [
-      "skin condition study",
-      "hospital management"
+    "word": "epidemiology",
+    "difficulty": 7,
+    "sentences": [
+      "She teaches epidemiology at the university.",
+      "He works in epidemiology and public health.",
+      "Good epidemiology helped stop the outbreak."
     ],
-    "l1Hebrew": "אפידמיולוגיה"
+    "plainMeaning": "the study of how a disease spreads in a population",
+    "everyday": "study of disease spread",
+    "everydays": [
+      "disease study",
+      "disease study",
+      "disease study"
+    ],
+    "trueMeaningPair": {
+      "correct": "She teaches disease study at the university.",
+      "flippedLogic": "She teaches surgery at the university."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She teaches disease study at the university.",
+        "flippedLogic": "She teaches surgery at the university."
+      },
+      {
+        "correct": "He works in disease study and public health.",
+        "flippedLogic": "He works in cooking and public health."
+      },
+      {
+        "correct": "Good disease study helped stop the outbreak.",
+        "flippedLogic": "Good surgery helped stop the outbreak."
+      }
+    ],
+    "decoys": [
+      "surgery",
+      "cooking"
+    ],
+    "hebrew": "אפידמיולוגיה"
   },
   {
     "word": "equality",
@@ -862,16 +889,43 @@
     "hebrew": "להקל"
   },
   {
-    "lemma": "factorial",
-    "level": 7,
-    "chillSentence": "The math teacher explained how to calculate the factorial number.",
-    "sharpSentence": "In combinatorics, the factorial of a positive integer grows at an extremely rapid rate.",
-    "l2Rephrase": "math product of integers down to one",
-    "synonymDistractors": [
-      "factory worker",
-      "fractional part"
+    "word": "factorial",
+    "difficulty": 7,
+    "sentences": [
+      "The factorial of four is twenty-four.",
+      "Students computed the factorial of five.",
+      "The factorial grows very fast."
     ],
-    "l1Hebrew": "עֲצֶרֶת"
+    "plainMeaning": "the number you get by multiplying a whole number by all smaller whole numbers down to one",
+    "everyday": "math product",
+    "everydays": [
+      "multiplied total",
+      "multiplied total",
+      "multiplied total"
+    ],
+    "trueMeaningPair": {
+      "correct": "The multiplied total of four is twenty-four.",
+      "flippedLogic": "The sum of four is twenty-four."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The multiplied total of four is twenty-four.",
+        "flippedLogic": "The sum of four is twenty-four."
+      },
+      {
+        "correct": "Students computed the multiplied total of five.",
+        "flippedLogic": "Students computed the root of five."
+      },
+      {
+        "correct": "The multiplied total grows very fast.",
+        "flippedLogic": "The sum grows very fast."
+      }
+    ],
+    "decoys": [
+      "sum",
+      "root"
+    ],
+    "hebrew": "פקטוריאלי"
   },
   {
     "word": "faculty",
@@ -2860,17 +2914,43 @@
     "hebrew": "נץ"
   },
   {
-    "lemma": "headquarter",
-    "level": 7,
-    "levelInt": 7,
-    "chillSentence": "The tech company decided to headquarter its main division in Berlin.",
-    "sharpSentence": "Multinational corporations frequently choose to headquarter their primary administrative operations in major financial capitals.",
-    "l2Rephrase": "station the main office",
-    "synonymDistractors": [
-      "lead a team",
-      "manage finances"
+    "word": "headquarter",
+    "difficulty": 7,
+    "sentences": [
+      "They plan to headquarter the firm in Haifa.",
+      "The group will headquarter its staff in Rome.",
+      "Many banks headquarter their offices downtown."
     ],
-    "l1Hebrew": "לקבוע מטה ראשי"
+    "plainMeaning": "to give a company or group its main office in a place",
+    "everyday": "base of a company",
+    "everydays": [
+      "base",
+      "base",
+      "base"
+    ],
+    "trueMeaningPair": {
+      "correct": "They plan to base the firm in Haifa.",
+      "flippedLogic": "They plan to close the firm in Haifa."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They plan to base the firm in Haifa.",
+        "flippedLogic": "They plan to close the firm in Haifa."
+      },
+      {
+        "correct": "The group will base its staff in Rome.",
+        "flippedLogic": "The group will sell its staff in Rome."
+      },
+      {
+        "correct": "Many banks base their offices downtown.",
+        "flippedLogic": "Many banks close their offices downtown."
+      }
+    ],
+    "decoys": [
+      "close",
+      "sell"
+    ],
+    "hebrew": "מטה"
   },
   {
     "word": "hedge",

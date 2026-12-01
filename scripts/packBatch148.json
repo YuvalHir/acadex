@@ -1,0 +1,274 @@
+[
+ {
+  "word": "diversity",
+  "sentences": [
+   "The school values diversity.",
+   "There is great diversity in the city.",
+   "Forests have a rich diversity of plants."
+  ],
+  "plainMeaning": "a wide range of different people or things",
+  "everyday": "wide variety",
+  "everydays": [
+   "variety",
+   "variety",
+   "variety"
+  ],
+  "hebrew": "גיוון",
+  "decoys": [
+   "sameness",
+   "shortage"
+  ],
+  "pairs": [
+   [
+    "The school values variety.",
+    "The school values sameness."
+   ],
+   [
+    "There is great variety in the city.",
+    "There is great shortage in the city."
+   ],
+   [
+    "Forests have a rich variety of plants.",
+    "Forests have a rich sameness of plants."
+   ]
+  ]
+ },
+ {
+  "word": "dimensional",
+  "sentences": [
+   "She drew a three-dimensional map.",
+   "The robot has one dimensional sensor.",
+   "This is a two-dimensional shape."
+  ],
+  "plainMeaning": "related to the size or space of something",
+  "everyday": "of size or space",
+  "everydays": [
+   "space",
+   "size",
+   "space"
+  ],
+  "hebrew": "ממדי",
+  "decoys": [
+   "musical",
+   "emotional"
+  ],
+  "pairs": [
+   [
+    "She drew a three-space map.",
+    "She drew a three-musical map."
+   ],
+   [
+    "The robot has one size sensor.",
+    "The robot has one musical sensor."
+   ],
+   [
+    "This is a two-space shape.",
+    "This is a two-emotional shape."
+   ]
+  ]
+ },
+ {
+  "word": "epidemiology",
+  "sentences": [
+   "She teaches epidemiology at the university.",
+   "He works in epidemiology and public health.",
+   "Good epidemiology helped stop the outbreak."
+  ],
+  "plainMeaning": "the study of how a disease spreads in a population",
+  "everyday": "study of disease spread",
+  "everydays": [
+   "disease study",
+   "disease study",
+   "disease study"
+  ],
+  "hebrew": "אפידמיולוגיה",
+  "decoys": [
+   "surgery",
+   "cooking"
+  ],
+  "pairs": [
+   [
+    "She teaches disease study at the university.",
+    "She teaches surgery at the university."
+   ],
+   [
+    "He works in disease study and public health.",
+    "He works in cooking and public health."
+   ],
+   [
+    "Good disease study helped stop the outbreak.",
+    "Good surgery helped stop the outbreak."
+   ]
+  ]
+ },
+ {
+  "word": "headquarter",
+  "sentences": [
+   "They plan to headquarter the firm in Haifa.",
+   "The group will headquarter its staff in Rome.",
+   "Many banks headquarter their offices downtown."
+  ],
+  "plainMeaning": "to give a company or group its main office in a place",
+  "everyday": "base of a company",
+  "everydays": [
+   "base",
+   "base",
+   "base"
+  ],
+  "hebrew": "מטה",
+  "decoys": [
+   "close",
+   "sell"
+  ],
+  "pairs": [
+   [
+    "They plan to base the firm in Haifa.",
+    "They plan to close the firm in Haifa."
+   ],
+   [
+    "The group will base its staff in Rome.",
+    "The group will sell its staff in Rome."
+   ],
+   [
+    "Many banks base their offices downtown.",
+    "Many banks close their offices downtown."
+   ]
+  ]
+ },
+ {
+  "word": "situate",
+  "sentences": [
+   "They will situate the school near the park.",
+   "We should situate the desk by the window.",
+   "Architects situate each house to catch the sun."
+  ],
+  "plainMeaning": "to put something in a particular place or position",
+  "everyday": "put in a place",
+  "everydays": [
+   "place",
+   "place",
+   "place"
+  ],
+  "hebrew": "למקם",
+  "decoys": [
+   "remove",
+   "hide"
+  ],
+  "pairs": [
+   [
+    "They will place the school near the park.",
+    "They will remove the school near the park."
+   ],
+   [
+    "We should place the desk by the window.",
+    "We should hide the desk by the window."
+   ],
+   [
+    "Architects place each house to catch the sun.",
+    "Architects remove each house to catch the sun."
+   ]
+  ]
+ },
+ {
+  "word": "coronary",
+  "sentences": [
+   "He had a coronary problem last year.",
+   "The nurse checked his coronary health.",
+   "Exercise lowers coronary risk."
+  ],
+  "plainMeaning": "related to the heart or the blood vessels around it",
+  "everyday": "of the heart",
+  "everydays": [
+   "heart",
+   "heart",
+   "heart"
+  ],
+  "hebrew": "כלילי",
+  "decoys": [
+   "lung",
+   "brain"
+  ],
+  "pairs": [
+   [
+    "He had a heart problem last year.",
+    "He had a lung problem last year."
+   ],
+   [
+    "The nurse checked his heart health.",
+    "The nurse checked his brain health."
+   ],
+   [
+    "Exercise lowers heart risk.",
+    "Exercise lowers brain risk."
+   ]
+  ]
+ },
+ {
+  "word": "differentiation",
+  "sentences": [
+   "The test allows differentiation between the two.",
+   "Clear differentiation helps the brand.",
+   "Cells go through differentiation as they grow."
+  ],
+  "plainMeaning": "the act of seeing or showing how things are different",
+  "everyday": "telling apart",
+  "everydays": [
+   "telling apart",
+   "contrast",
+   "growth"
+  ],
+  "hebrew": "הבחנה",
+  "decoys": [
+   "mixing",
+   "copy"
+  ],
+  "pairs": [
+   [
+    "The test allows telling apart between the two.",
+    "The test allows mixing between the two."
+   ],
+   [
+    "Clear contrast helps the brand.",
+    "Clear copy helps the brand."
+   ],
+   [
+    "Cells go through growth as they grow.",
+    "Cells go through mixing as they grow."
+   ]
+  ]
+ },
+ {
+  "word": "factorial",
+  "sentences": [
+   "The factorial of four is twenty-four.",
+   "Students computed the factorial of five.",
+   "The factorial grows very fast."
+  ],
+  "plainMeaning": "the number you get by multiplying a whole number by all smaller whole numbers down to one",
+  "everyday": "math product",
+  "everydays": [
+   "multiplied total",
+   "multiplied total",
+   "multiplied total"
+  ],
+  "hebrew": "פקטוריאלי",
+  "decoys": [
+   "sum",
+   "root"
+  ],
+  "pairs": [
+   [
+    "The multiplied total of four is twenty-four.",
+    "The sum of four is twenty-four."
+   ],
+   [
+    "Students computed the multiplied total of five.",
+    "Students computed the root of five."
+   ],
+   [
+    "The multiplied total grows very fast.",
+    "The sum grows very fast."
+   ]
+  ]
+ }
+]

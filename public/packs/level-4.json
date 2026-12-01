@@ -21260,16 +21260,43 @@
     "hebrew": "להעמיד פנים"
   },
   {
-    "lemma": "diversity",
-    "level": 4,
-    "chillSentence": "Our neighborhood enjoys a great diversity of cultural food restaurants.",
-    "sharpSentence": "Maintaining genetic diversity is crucial for the evolutionary resilience of endangered species.",
-    "l2Rephrase": "a variety of different things",
-    "synonymDistractors": [
-      "exact uniformity",
-      "isolated scarcity"
+    "word": "diversity",
+    "difficulty": 4,
+    "sentences": [
+      "The school values diversity.",
+      "There is great diversity in the city.",
+      "Forests have a rich diversity of plants."
     ],
-    "l1Hebrew": "גיוון, מגוון"
+    "plainMeaning": "a wide range of different people or things",
+    "everyday": "wide variety",
+    "everydays": [
+      "variety",
+      "variety",
+      "variety"
+    ],
+    "trueMeaningPair": {
+      "correct": "The school values variety.",
+      "flippedLogic": "The school values sameness."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The school values variety.",
+        "flippedLogic": "The school values sameness."
+      },
+      {
+        "correct": "There is great variety in the city.",
+        "flippedLogic": "There is great shortage in the city."
+      },
+      {
+        "correct": "Forests have a rich variety of plants.",
+        "flippedLogic": "Forests have a rich sameness of plants."
+      }
+    ],
+    "decoys": [
+      "sameness",
+      "shortage"
+    ],
+    "hebrew": "גיוון"
   },
   {
     "word": "allege",
@@ -27481,16 +27508,43 @@
     "hebrew": "גרגר"
   },
   {
-    "lemma": "situate",
-    "level": 4,
-    "chillSentence": "We need to situate the new couch near the window.",
-    "sharpSentence": "Researchers must situate the historical data within its proper socioeconomic context.",
-    "l2Rephrase": "to place or set in position",
-    "synonymDistractors": [
-      "to erase completely",
-      "to rush quickly"
+    "word": "situate",
+    "difficulty": 4,
+    "sentences": [
+      "They will situate the school near the park.",
+      "We should situate the desk by the window.",
+      "Architects situate each house to catch the sun."
     ],
-    "l1Hebrew": "לשבץ, למקם"
+    "plainMeaning": "to put something in a particular place or position",
+    "everyday": "put in a place",
+    "everydays": [
+      "place",
+      "place",
+      "place"
+    ],
+    "trueMeaningPair": {
+      "correct": "They will place the school near the park.",
+      "flippedLogic": "They will remove the school near the park."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They will place the school near the park.",
+        "flippedLogic": "They will remove the school near the park."
+      },
+      {
+        "correct": "We should place the desk by the window.",
+        "flippedLogic": "We should hide the desk by the window."
+      },
+      {
+        "correct": "Architects place each house to catch the sun.",
+        "flippedLogic": "Architects remove each house to catch the sun."
+      }
+    ],
+    "decoys": [
+      "remove",
+      "hide"
+    ],
+    "hebrew": "למקם"
   },
   {
     "word": "summarize",
