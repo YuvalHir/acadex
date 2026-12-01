@@ -1,0 +1,274 @@
+[
+ {
+  "word": "directive",
+  "sentences": [
+   "The boss sent one directive to all staff.",
+   "A new directive bans plastic bags.",
+   "The staff followed the directive."
+  ],
+  "plainMeaning": "an official order that tells people what to do",
+  "everyday": "official order",
+  "everydays": [
+   "order",
+   "order",
+   "order"
+  ],
+  "hebrew": "הנחיה רשמית",
+  "decoys": [
+   "request",
+   "gift"
+  ],
+  "pairs": [
+   [
+    "The boss sent one order to all staff.",
+    "The boss sent one gift to all staff."
+   ],
+   [
+    "A new order bans plastic bags.",
+    "A new gift bans plastic bags."
+   ],
+   [
+    "The staff followed the order.",
+    "The staff followed the request."
+   ]
+  ]
+ },
+ {
+  "word": "derivative",
+  "sentences": [
+   "The film felt derivative and dull.",
+   "His songs are derivative.",
+   "This is one derivative work."
+  ],
+  "plainMeaning": "made from something else and not new or original",
+  "everyday": "taken from another",
+  "everydays": [
+   "unoriginal",
+   "copied",
+   "unoriginal"
+  ],
+  "hebrew": "נגזרת",
+  "decoys": [
+   "original",
+   "new"
+  ],
+  "pairs": [
+   [
+    "The film felt unoriginal and dull.",
+    "The film felt original and dull."
+   ],
+   [
+    "His songs are copied.",
+    "His songs are new."
+   ],
+   [
+    "This is one unoriginal work.",
+    "This is one original work."
+   ]
+  ]
+ },
+ {
+  "word": "corpus",
+  "sentences": [
+   "The study used a large corpus of news.",
+   "She built one corpus of old poems.",
+   "The corpus has ten million words."
+  ],
+  "plainMeaning": "a large collection of written texts used for study",
+  "everyday": "body of texts",
+  "everydays": [
+   "collection",
+   "collection",
+   "collection"
+  ],
+  "hebrew": "קורפוס",
+  "decoys": [
+   "letter",
+   "word"
+  ],
+  "pairs": [
+   [
+    "The study used a large collection of news.",
+    "The study used a large letter of news."
+   ],
+   [
+    "She built one collection of old poems.",
+    "She built one word of old poems."
+   ],
+   [
+    "The collection has ten million words.",
+    "The letter has ten million words."
+   ]
+  ]
+ },
+ {
+  "word": "entrant",
+  "sentences": [
+   "Every entrant got a free shirt.",
+   "The youngest entrant was only nine.",
+   "One entrant dropped out of the race."
+  ],
+  "plainMeaning": "a person or team that enters a contest or a place",
+  "everyday": "one who enters",
+  "everydays": [
+   "competitor",
+   "competitor",
+   "competitor"
+  ],
+  "hebrew": "משתתף",
+  "decoys": [
+   "winner",
+   "judge"
+  ],
+  "pairs": [
+   [
+    "Every competitor got a free shirt.",
+    "Every judge got a free shirt."
+   ],
+   [
+    "The youngest competitor was only nine.",
+    "The youngest winner was only nine."
+   ],
+   [
+    "One competitor dropped out of the race.",
+    "One judge dropped out of the race."
+   ]
+  ]
+ },
+ {
+  "word": "goodness",
+  "sentences": [
+   "We believe in the goodness of people.",
+   "Her goodness touched everyone.",
+   "He shows great goodness to animals."
+  ],
+  "plainMeaning": "the quality of being kind and good",
+  "everyday": "being good",
+  "everydays": [
+   "kindness",
+   "kindness",
+   "kindness"
+  ],
+  "hebrew": "טוב לב",
+  "decoys": [
+   "evil",
+   "anger"
+  ],
+  "pairs": [
+   [
+    "We believe in the kindness of people.",
+    "We believe in the evil of people."
+   ],
+   [
+    "Her kindness touched everyone.",
+    "Her anger touched everyone."
+   ],
+   [
+    "He shows great kindness to animals.",
+    "He shows great anger to animals."
+   ]
+  ]
+ },
+ {
+  "word": "lexical",
+  "sentences": [
+   "The test measures lexical knowledge.",
+   "There is one lexical difference.",
+   "She studies lexical change."
+  ],
+  "plainMeaning": "related to the words of a language",
+  "everyday": "of words",
+  "everydays": [
+   "word",
+   "word",
+   "word"
+  ],
+  "hebrew": "לקסיקלי",
+  "decoys": [
+   "musical",
+   "visual"
+  ],
+  "pairs": [
+   [
+    "The test measures word knowledge.",
+    "The test measures musical knowledge."
+   ],
+   [
+    "There is one word difference.",
+    "There is one visual difference."
+   ],
+   [
+    "She studies word change.",
+    "She studies visual change."
+   ]
+  ]
+ },
+ {
+  "word": "orientation",
+  "sentences": [
+   "The orientation of the house is south.",
+   "New students attend one orientation day.",
+   "The chart has a wide orientation."
+  ],
+  "plainMeaning": "the direction that something faces, or a person’s basic leanings",
+  "everyday": "direction faced",
+  "everydays": [
+   "direction",
+   "intro",
+   "layout"
+  ],
+  "hebrew": "אוריינטציה",
+  "decoys": [
+   "confusion",
+   "departure"
+  ],
+  "pairs": [
+   [
+    "The direction of the house is south.",
+    "The confusion of the house is south."
+   ],
+   [
+    "New students attend one intro day.",
+    "New students attend one departure day."
+   ],
+   [
+    "The chart has a wide layout.",
+    "The chart has a wide confusion."
+   ]
+  ]
+ },
+ {
+  "word": "substrate",
+  "sentences": [
+   "The plant roots grow in the substrate.",
+   "The paint sticks to the substrate.",
+   "Sand is one common substrate for crabs."
+  ],
+  "plainMeaning": "the layer that lies under something else",
+  "everyday": "base layer",
+  "everydays": [
+   "soil",
+   "base",
+   "base"
+  ],
+  "hebrew": "מצע",
+  "decoys": [
+   "top",
+   "roof"
+  ],
+  "pairs": [
+   [
+    "The plant roots grow in the soil.",
+    "The plant roots grow in the top."
+   ],
+   [
+    "The paint sticks to the base.",
+    "The paint sticks to the roof."
+   ],
+   [
+    "Sand is one common base for crabs.",
+    "Sand is one common roof for crabs."
+   ]
+  ]
+ }
+]

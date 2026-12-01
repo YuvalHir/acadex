@@ -346,16 +346,43 @@
     "hebrew": "מנוף"
   },
   {
-    "lemma": "lexical",
-    "level": 8,
-    "chillSentence": "Learning new words helps expand your lexical range when speaking a language.",
-    "sharpSentence": "Linguists analyze the lexical structure of a language to understand semantic relationships.",
-    "l1Hebrew": "לקסיקלי",
-    "l2Rephrase": "Relating to words or vocabulary",
-    "synonymDistractors": [
-      "grammatical rule",
-      "sound system"
-    ]
+    "word": "lexical",
+    "difficulty": 8,
+    "sentences": [
+      "The test measures lexical knowledge.",
+      "There is one lexical difference.",
+      "She studies lexical change."
+    ],
+    "plainMeaning": "related to the words of a language",
+    "everyday": "of words",
+    "everydays": [
+      "word",
+      "word",
+      "word"
+    ],
+    "trueMeaningPair": {
+      "correct": "The test measures word knowledge.",
+      "flippedLogic": "The test measures musical knowledge."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The test measures word knowledge.",
+        "flippedLogic": "The test measures musical knowledge."
+      },
+      {
+        "correct": "There is one word difference.",
+        "flippedLogic": "There is one visual difference."
+      },
+      {
+        "correct": "She studies word change.",
+        "flippedLogic": "She studies visual change."
+      }
+    ],
+    "decoys": [
+      "musical",
+      "visual"
+    ],
+    "hebrew": "לקסיקלי"
   },
   {
     "word": "liable",
@@ -4757,16 +4784,43 @@
     "l1Hebrew": "לְהַכְוִין"
   },
   {
-    "lemma": "orientation",
-    "level": 8,
-    "chillSentence": "New students attended the campus orientation session on Monday morning.",
-    "sharpSentence": "The spatial orientation of molecules determines their biochemical reactivity and binding affinity.",
-    "l2Rephrase": "positioning or introductory training",
-    "synonymDistractors": [
-      "random motion",
-      "final conclusion"
+    "word": "orientation",
+    "difficulty": 8,
+    "sentences": [
+      "The orientation of the house is south.",
+      "New students attend one orientation day.",
+      "The chart has a wide orientation."
     ],
-    "l1Hebrew": "אוֹרִיֶנְטַצְיָה"
+    "plainMeaning": "the direction that something faces, or a person’s basic leanings",
+    "everyday": "direction faced",
+    "everydays": [
+      "direction",
+      "intro",
+      "layout"
+    ],
+    "trueMeaningPair": {
+      "correct": "The direction of the house is south.",
+      "flippedLogic": "The confusion of the house is south."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The direction of the house is south.",
+        "flippedLogic": "The confusion of the house is south."
+      },
+      {
+        "correct": "New students attend one intro day.",
+        "flippedLogic": "New students attend one departure day."
+      },
+      {
+        "correct": "The chart has a wide layout.",
+        "flippedLogic": "The chart has a wide confusion."
+      }
+    ],
+    "decoys": [
+      "confusion",
+      "departure"
+    ],
+    "hebrew": "אוריינטציה"
   },
   {
     "word": "oscillation",

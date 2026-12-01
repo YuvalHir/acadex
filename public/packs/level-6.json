@@ -1725,16 +1725,43 @@
     "l1Hebrew": "כלילי"
   },
   {
-    "lemma": "corpus",
-    "level": 6,
-    "chillSentence": "The library holds a vast corpus of ancient historical texts.",
-    "sharpSentence": "Computational linguists analyze a massive text corpus to study natural language usage patterns.",
-    "l2Rephrase": "A large collection of written works.",
-    "synonymDistractors": [
-      "Fragment",
-      "Summary"
+    "word": "corpus",
+    "difficulty": 6,
+    "sentences": [
+      "The study used a large corpus of news.",
+      "She built one corpus of old poems.",
+      "The corpus has ten million words."
     ],
-    "l1Hebrew": "קורפוס"
+    "plainMeaning": "a large collection of written texts used for study",
+    "everyday": "body of texts",
+    "everydays": [
+      "collection",
+      "collection",
+      "collection"
+    ],
+    "trueMeaningPair": {
+      "correct": "The study used a large collection of news.",
+      "flippedLogic": "The study used a large letter of news."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The study used a large collection of news.",
+        "flippedLogic": "The study used a large letter of news."
+      },
+      {
+        "correct": "She built one collection of old poems.",
+        "flippedLogic": "She built one word of old poems."
+      },
+      {
+        "correct": "The collection has ten million words.",
+        "flippedLogic": "The letter has ten million words."
+      }
+    ],
+    "decoys": [
+      "letter",
+      "word"
+    ],
+    "hebrew": "קורפוס"
   },
   {
     "word": "correction",
@@ -3057,16 +3084,43 @@
     "hebrew": "לתאר / לצייר"
   },
   {
-    "lemma": "derivative",
-    "level": 6,
-    "chillSentence": "Critics said the new pop song felt unoriginal and borrowed.",
-    "sharpSentence": "Calculus allows researchers to compute the derivative of a continuous function.",
-    "l2Rephrase": "something derived or copied from elsewhere",
-    "synonymDistractors": [
-      "original source",
-      "independent creation"
+    "word": "derivative",
+    "difficulty": 6,
+    "sentences": [
+      "The film felt derivative and dull.",
+      "His songs are derivative.",
+      "This is one derivative work."
     ],
-    "l1Hebrew": "נִגְזָר"
+    "plainMeaning": "made from something else and not new or original",
+    "everyday": "taken from another",
+    "everydays": [
+      "unoriginal",
+      "copied",
+      "unoriginal"
+    ],
+    "trueMeaningPair": {
+      "correct": "The film felt unoriginal and dull.",
+      "flippedLogic": "The film felt original and dull."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The film felt unoriginal and dull.",
+        "flippedLogic": "The film felt original and dull."
+      },
+      {
+        "correct": "His songs are copied.",
+        "flippedLogic": "His songs are new."
+      },
+      {
+        "correct": "This is one unoriginal work.",
+        "flippedLogic": "This is one original work."
+      }
+    ],
+    "decoys": [
+      "original",
+      "new"
+    ],
+    "hebrew": "נגזרת"
   },
   {
     "word": "descendent",
@@ -3870,16 +3924,43 @@
     "hebrew": "דו חמצני"
   },
   {
-    "lemma": "directive",
-    "level": 6,
-    "chillSentence": "The boss gave a clear directive about the new work hours.",
-    "sharpSentence": "The regulatory agency issued a strict directive regarding laboratory safety protocols.",
-    "l2Rephrase": "An official instruction or order",
-    "synonymDistractors": [
-      "a gentle suggestion",
-      "a random guess"
+    "word": "directive",
+    "difficulty": 6,
+    "sentences": [
+      "The boss sent one directive to all staff.",
+      "A new directive bans plastic bags.",
+      "The staff followed the directive."
     ],
-    "l1Hebrew": "הנחיה"
+    "plainMeaning": "an official order that tells people what to do",
+    "everyday": "official order",
+    "everydays": [
+      "order",
+      "order",
+      "order"
+    ],
+    "trueMeaningPair": {
+      "correct": "The boss sent one order to all staff.",
+      "flippedLogic": "The boss sent one gift to all staff."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The boss sent one order to all staff.",
+        "flippedLogic": "The boss sent one gift to all staff."
+      },
+      {
+        "correct": "A new order bans plastic bags.",
+        "flippedLogic": "A new gift bans plastic bags."
+      },
+      {
+        "correct": "The staff followed the order.",
+        "flippedLogic": "The staff followed the request."
+      }
+    ],
+    "decoys": [
+      "request",
+      "gift"
+    ],
+    "hebrew": "הנחיה רשמית"
   },
   {
     "word": "disability",
@@ -5724,16 +5805,43 @@
     "hebrew": "ישות"
   },
   {
-    "lemma": "entrant",
-    "level": 6,
-    "chillSentence": "Every competition entrant received a small thank-you gift bag.",
-    "sharpSentence": "Each new market entrant must navigate complex regulatory hurdles before launching products.",
-    "l2Rephrase": "person entering a place or contest",
-    "synonymDistractors": [
-      "retiree",
-      "spectator"
+    "word": "entrant",
+    "difficulty": 6,
+    "sentences": [
+      "Every entrant got a free shirt.",
+      "The youngest entrant was only nine.",
+      "One entrant dropped out of the race."
     ],
-    "l1Hebrew": "משתתף חדש"
+    "plainMeaning": "a person or team that enters a contest or a place",
+    "everyday": "one who enters",
+    "everydays": [
+      "competitor",
+      "competitor",
+      "competitor"
+    ],
+    "trueMeaningPair": {
+      "correct": "Every competitor got a free shirt.",
+      "flippedLogic": "Every judge got a free shirt."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Every competitor got a free shirt.",
+        "flippedLogic": "Every judge got a free shirt."
+      },
+      {
+        "correct": "The youngest competitor was only nine.",
+        "flippedLogic": "The youngest winner was only nine."
+      },
+      {
+        "correct": "One competitor dropped out of the race.",
+        "flippedLogic": "One judge dropped out of the race."
+      }
+    ],
+    "decoys": [
+      "winner",
+      "judge"
+    ],
+    "hebrew": "משתתף"
   },
   {
     "word": "enzyme",

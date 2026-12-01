@@ -1235,16 +1235,43 @@
     "hebrew": "החלפה"
   },
   {
-    "lemma": "substrate",
-    "level": 10,
-    "chillSentence": "The plant roots need a rich substrate to grow properly indoors.",
-    "sharpSentence": "Enzymes bind specifically to their target substrate to catalyze biochemical reactions efficiently.",
-    "l2Rephrase": "The underlying surface or material.",
-    "synonymDistractors": [
-      "floating canopy",
-      "isolated product"
+    "word": "substrate",
+    "difficulty": 10,
+    "sentences": [
+      "The plant roots grow in the substrate.",
+      "The paint sticks to the substrate.",
+      "Sand is one common substrate for crabs."
     ],
-    "l1Hebrew": "מצע / סובסטרט"
+    "plainMeaning": "the layer that lies under something else",
+    "everyday": "base layer",
+    "everydays": [
+      "soil",
+      "base",
+      "base"
+    ],
+    "trueMeaningPair": {
+      "correct": "The plant roots grow in the soil.",
+      "flippedLogic": "The plant roots grow in the top."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The plant roots grow in the soil.",
+        "flippedLogic": "The plant roots grow in the top."
+      },
+      {
+        "correct": "The paint sticks to the base.",
+        "flippedLogic": "The paint sticks to the roof."
+      },
+      {
+        "correct": "Sand is one common base for crabs.",
+        "flippedLogic": "Sand is one common roof for crabs."
+      }
+    ],
+    "decoys": [
+      "top",
+      "roof"
+    ],
+    "hebrew": "מצע"
   },
   {
     "word": "subtle",

@@ -2236,16 +2236,43 @@
     "hebrew": "עז"
   },
   {
-    "lemma": "goodness",
-    "level": 7,
-    "chillSentence": "We all appreciated the surprising goodness of her homemade pie.",
-    "sharpSentence": "Researchers measured the statistical goodness of fit for the regression model.",
-    "l2Rephrase": "quality of being morally good",
-    "synonymDistractors": [
-      "large quantity",
-      "fast speed"
+    "word": "goodness",
+    "difficulty": 7,
+    "sentences": [
+      "We believe in the goodness of people.",
+      "Her goodness touched everyone.",
+      "He shows great goodness to animals."
     ],
-    "l1Hebrew": "טוב לב / איכות"
+    "plainMeaning": "the quality of being kind and good",
+    "everyday": "being good",
+    "everydays": [
+      "kindness",
+      "kindness",
+      "kindness"
+    ],
+    "trueMeaningPair": {
+      "correct": "We believe in the kindness of people.",
+      "flippedLogic": "We believe in the evil of people."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We believe in the kindness of people.",
+        "flippedLogic": "We believe in the evil of people."
+      },
+      {
+        "correct": "Her kindness touched everyone.",
+        "flippedLogic": "Her anger touched everyone."
+      },
+      {
+        "correct": "He shows great kindness to animals.",
+        "flippedLogic": "He shows great anger to animals."
+      }
+    ],
+    "decoys": [
+      "evil",
+      "anger"
+    ],
+    "hebrew": "טוב לב"
   },
   {
     "word": "goods",
