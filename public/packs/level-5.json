@@ -1644,16 +1644,43 @@
     "l1Hebrew": "אמינו"
   },
   {
-    "lemma": "amongst",
-    "level": 5,
-    "chillSentence": "She stood quietly amongst her friends at the park.",
-    "sharpSentence": "Genetic variations were discovered amongst the isolated island population during the study.",
-    "l2Rephrase": "surrounded by or in the middle of",
-    "synonymDistractors": [
-      "separated from",
-      "directly above"
+    "word": "amongst",
+    "difficulty": 5,
+    "sentences": [
+      "She sat amongst the children.",
+      "The house is hidden amongst the trees.",
+      "He walked amongst the crowd."
     ],
-    "l1Hebrew": "בין"
+    "plainMeaning": "in the middle of or surrounded by",
+    "everyday": "in the middle of",
+    "everydays": [
+      "in the middle of",
+      "in the middle of",
+      "in the middle of"
+    ],
+    "trueMeaningPair": {
+      "correct": "She sat in the middle of the children.",
+      "flippedLogic": "She sat outside the children."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She sat in the middle of the children.",
+        "flippedLogic": "She sat outside the children."
+      },
+      {
+        "correct": "The house is hidden in the middle of the trees.",
+        "flippedLogic": "The house is hidden far from the trees."
+      },
+      {
+        "correct": "He walked in the middle of the crowd.",
+        "flippedLogic": "He walked outside the crowd."
+      }
+    ],
+    "decoys": [
+      "outside",
+      "far from"
+    ],
+    "hebrew": "בין"
   },
   {
     "word": "amplitude",
@@ -5019,16 +5046,43 @@
     "hebrew": "קולנוע"
   },
   {
-    "lemma": "circa",
-    "level": 5,
-    "chillSentence": "The old house was built circa nineteen hundred by builders.",
-    "sharpSentence": "Historians date the newly discovered manuscript to circa twelve hundred AD.",
-    "l2Rephrase": "approximately or around a certain time",
-    "synonymDistractors": [
-      "precisely after",
-      "strictly before"
+    "word": "circa",
+    "difficulty": 5,
+    "sentences": [
+      "The vase was made circa 1900.",
+      "The tower was built circa 1250.",
+      "The coin is from circa 300 BC."
     ],
-    "l1Hebrew": "בערך (בזמן)"
+    "plainMeaning": "about, used before a date or number",
+    "everyday": "around",
+    "everydays": [
+      "around",
+      "around",
+      "around"
+    ],
+    "trueMeaningPair": {
+      "correct": "The vase was made around 1900.",
+      "flippedLogic": "The vase was made exactly 1900."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The vase was made around 1900.",
+        "flippedLogic": "The vase was made exactly 1900."
+      },
+      {
+        "correct": "The tower was built around 1250.",
+        "flippedLogic": "The tower was built after 1250."
+      },
+      {
+        "correct": "The coin is from around 300 BC.",
+        "flippedLogic": "The coin is from exactly 300 BC."
+      }
+    ],
+    "decoys": [
+      "exactly",
+      "after"
+    ],
+    "hebrew": "בערך"
   },
   {
     "word": "circulate",

@@ -6216,16 +6216,43 @@
     "hebrew": "רע"
   },
   {
-    "lemma": "everyday",
-    "level": 4,
-    "chillSentence": "Walking the dog is just part of my normal everyday routine.",
-    "sharpSentence": "Researchers analyzed how everyday digital device usage impacts human cognitive attention spans.",
-    "l2Rephrase": "normal and used on regular days",
-    "synonymDistractors": [
-      "rare or unusual",
-      "future technology"
+    "word": "everyday",
+    "difficulty": 4,
+    "sentences": [
+      "She wore her everyday clothes.",
+      "Phones are part of everyday life.",
+      "He uses everyday words in his speech."
     ],
-    "l1Hebrew": "יומיומי"
+    "plainMeaning": "used or seen on most days, not special",
+    "everyday": "ordinary",
+    "everydays": [
+      "ordinary",
+      "ordinary",
+      "plain"
+    ],
+    "trueMeaningPair": {
+      "correct": "She wore her ordinary clothes.",
+      "flippedLogic": "She wore her special clothes."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She wore her ordinary clothes.",
+        "flippedLogic": "She wore her special clothes."
+      },
+      {
+        "correct": "Phones are part of ordinary life.",
+        "flippedLogic": "Phones are part of rare life."
+      },
+      {
+        "correct": "He uses plain words in his speech.",
+        "flippedLogic": "He uses rare words in his speech."
+      }
+    ],
+    "decoys": [
+      "special",
+      "rare"
+    ],
+    "hebrew": "יומיומי"
   },
   {
     "word": "boundary",
@@ -20598,16 +20625,43 @@
     "hebrew": "להתפתח"
   },
   {
-    "lemma": "sake",
-    "level": 4,
-    "chillSentence": "She changed her daily routine just for the sake of peace.",
-    "sharpSentence": "Researchers modified the experimental parameters purely for the sake of comparative accuracy.",
-    "l2Rephrase": "for the purpose or benefit of",
-    "synonymDistractors": [
-      "personal mistake",
-      "financial profit"
+    "word": "sake",
+    "difficulty": 4,
+    "sentences": [
+      "She stayed for the sake of the children.",
+      "He lied for the sake of peace.",
+      "Do it for my sake."
     ],
-    "l1Hebrew": "למען"
+    "plainMeaning": "the good or benefit of someone or something",
+    "everyday": "benefit",
+    "everydays": [
+      "good",
+      "good",
+      "good"
+    ],
+    "trueMeaningPair": {
+      "correct": "She stayed for the good of the children.",
+      "flippedLogic": "She stayed for the harm of the children."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She stayed for the good of the children.",
+        "flippedLogic": "She stayed for the harm of the children."
+      },
+      {
+        "correct": "He lied for the good of peace.",
+        "flippedLogic": "He lied for the loss of peace."
+      },
+      {
+        "correct": "Do it for my good.",
+        "flippedLogic": "Do it for my harm."
+      }
+    ],
+    "decoys": [
+      "harm",
+      "loss"
+    ],
+    "hebrew": "למען"
   },
   {
     "word": "shelf",
@@ -23593,16 +23647,43 @@
     "hebrew": "בתקווה"
   },
   {
-    "lemma": "sanction",
-    "level": 4,
-    "chillSentence": "The city council refused to sanction the noisy street festival.",
-    "sharpSentence": "Economic sanctions are often imposed to pressure nations into halting nuclear programs.",
-    "l2Rephrase": "Official approval or a penalty.",
-    "synonymDistractors": [
-      "Casual suggestion",
-      "Secret reward"
+    "word": "sanction",
+    "difficulty": 4,
+    "sentences": [
+      "The country faced a harsh sanction.",
+      "Each sanction hurt the economy.",
+      "The league announced one sanction for the club."
     ],
-    "l1Hebrew": "סנקציה"
+    "plainMeaning": "a penalty given to a country or person that breaks a rule",
+    "everyday": "penalty",
+    "everydays": [
+      "penalty",
+      "penalty",
+      "penalty"
+    ],
+    "trueMeaningPair": {
+      "correct": "The country faced a harsh penalty.",
+      "flippedLogic": "The country faced a harsh reward."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The country faced a harsh penalty.",
+        "flippedLogic": "The country faced a harsh reward."
+      },
+      {
+        "correct": "Each penalty hurt the economy.",
+        "flippedLogic": "Each gift hurt the economy."
+      },
+      {
+        "correct": "The league announced one penalty for the club.",
+        "flippedLogic": "The league announced one reward for the club."
+      }
+    ],
+    "decoys": [
+      "reward",
+      "gift"
+    ],
+    "hebrew": "סנקציה"
   },
   {
     "word": "trick",
@@ -30678,16 +30759,43 @@
     "hebrew": "מתבייש"
   },
   {
-    "lemma": "found",
-    "level": 4,
-    "chillSentence": "We found a great little café down the quiet street.",
-    "sharpSentence": "Pioneering entrepreneurs often found new tech startups to disrupt traditional manufacturing industries.",
-    "l2Rephrase": "To discover or establish something",
-    "synonymDistractors": [
-      "To lose permanently",
-      "To search thoroughly"
+    "word": "found",
+    "difficulty": 4,
+    "sentences": [
+      "They plan to found a school.",
+      "She wants to found a company.",
+      "Settlers will found a village here."
     ],
-    "l1Hebrew": "מצא / ייסד"
+    "plainMeaning": "to start an organization or a town",
+    "everyday": "set up",
+    "everydays": [
+      "set up",
+      "set up",
+      "set up"
+    ],
+    "trueMeaningPair": {
+      "correct": "They plan to set up a school.",
+      "flippedLogic": "They plan to close a school."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They plan to set up a school.",
+        "flippedLogic": "They plan to close a school."
+      },
+      {
+        "correct": "She wants to set up a company.",
+        "flippedLogic": "She wants to end a company."
+      },
+      {
+        "correct": "Settlers will set up a village here.",
+        "flippedLogic": "Settlers will close a village here."
+      }
+    ],
+    "decoys": [
+      "close",
+      "end"
+    ],
+    "hebrew": "להקים"
   },
   {
     "word": "thirst",

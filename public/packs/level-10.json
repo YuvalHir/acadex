@@ -324,16 +324,43 @@
     "hebrew": "ממס"
   },
   {
-    "lemma": "sometime",
-    "level": 10,
-    "chillSentence": "We should grab coffee and catch up sometime this week.",
-    "sharpSentence": "Researchers plan to investigate the anomalous stellar flare sometime during the next cycle.",
-    "l2Rephrase": "At an unspecified future time",
-    "synonymDistractors": [
-      "Always on time",
-      "During the night"
+    "word": "sometime",
+    "difficulty": 10,
+    "sentences": [
+      "Call me sometime next week.",
+      "We should meet sometime soon.",
+      "He left sometime in the night."
     ],
-    "l1Hebrew": "מתישהו"
+    "plainMeaning": "at a time that is not known or not fixed",
+    "everyday": "at some point",
+    "everydays": [
+      "at some point",
+      "at some point",
+      "at some point"
+    ],
+    "trueMeaningPair": {
+      "correct": "Call me at some point next week.",
+      "flippedLogic": "Call me never next week."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Call me at some point next week.",
+        "flippedLogic": "Call me never next week."
+      },
+      {
+        "correct": "We should meet at some point soon.",
+        "flippedLogic": "We should meet daily soon."
+      },
+      {
+        "correct": "He left at some point in the night.",
+        "flippedLogic": "He left never in the night."
+      }
+    ],
+    "decoys": [
+      "never",
+      "daily"
+    ],
+    "hebrew": "מתישהו"
   },
   {
     "word": "splice",
@@ -5325,16 +5352,43 @@
     "l1Hebrew": "יהא אשר יהא / איזה מהם ש..."
   },
   {
-    "lemma": "whoever",
-    "level": 10,
-    "chillSentence": "Whoever left their jacket on the couch should claim it.",
-    "sharpSentence": "Whoever manages the primary encryption keys must authorize all system administrative overrides.",
-    "l2Rephrase": "The person who does something.",
-    "synonymDistractors": [
-      "Whomsoever owns",
-      "Whichever person"
+    "word": "whoever",
+    "difficulty": 10,
+    "sentences": [
+      "Give the ticket to whoever wants it.",
+      "The prize goes to whoever finishes first.",
+      "She will help whoever needs her."
     ],
-    "l1Hebrew": "מי ש..."
+    "plainMeaning": "any person who, no matter who",
+    "everyday": "any person who",
+    "everydays": [
+      "anyone who",
+      "anyone who",
+      "anyone who"
+    ],
+    "trueMeaningPair": {
+      "correct": "Give the ticket to anyone who wants it.",
+      "flippedLogic": "Give the ticket to someone wants it."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Give the ticket to anyone who wants it.",
+        "flippedLogic": "Give the ticket to someone wants it."
+      },
+      {
+        "correct": "The prize goes to anyone who finishes first.",
+        "flippedLogic": "The prize goes to nobody finishes first."
+      },
+      {
+        "correct": "She will help anyone who needs her.",
+        "flippedLogic": "She will help someone needs her."
+      }
+    ],
+    "decoys": [
+      "nobody",
+      "someone"
+    ],
+    "hebrew": "מי ש"
   },
   {
     "word": "widespread",

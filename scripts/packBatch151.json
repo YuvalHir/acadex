@@ -1,0 +1,274 @@
+[
+ {
+  "word": "everyday",
+  "sentences": [
+   "She wore her everyday clothes.",
+   "Phones are part of everyday life.",
+   "He uses everyday words in his speech."
+  ],
+  "plainMeaning": "used or seen on most days, not special",
+  "everyday": "ordinary",
+  "everydays": [
+   "ordinary",
+   "ordinary",
+   "plain"
+  ],
+  "hebrew": "יומיומי",
+  "decoys": [
+   "special",
+   "rare"
+  ],
+  "pairs": [
+   [
+    "She wore her ordinary clothes.",
+    "She wore her special clothes."
+   ],
+   [
+    "Phones are part of ordinary life.",
+    "Phones are part of rare life."
+   ],
+   [
+    "He uses plain words in his speech.",
+    "He uses rare words in his speech."
+   ]
+  ]
+ },
+ {
+  "word": "sake",
+  "sentences": [
+   "She stayed for the sake of the children.",
+   "He lied for the sake of peace.",
+   "Do it for my sake."
+  ],
+  "plainMeaning": "the good or benefit of someone or something",
+  "everyday": "benefit",
+  "everydays": [
+   "good",
+   "good",
+   "good"
+  ],
+  "hebrew": "למען",
+  "decoys": [
+   "harm",
+   "loss"
+  ],
+  "pairs": [
+   [
+    "She stayed for the good of the children.",
+    "She stayed for the harm of the children."
+   ],
+   [
+    "He lied for the good of peace.",
+    "He lied for the loss of peace."
+   ],
+   [
+    "Do it for my good.",
+    "Do it for my harm."
+   ]
+  ]
+ },
+ {
+  "word": "sanction",
+  "sentences": [
+   "The country faced a harsh sanction.",
+   "Each sanction hurt the economy.",
+   "The league announced one sanction for the club."
+  ],
+  "plainMeaning": "a penalty given to a country or person that breaks a rule",
+  "everyday": "penalty",
+  "everydays": [
+   "penalty",
+   "penalty",
+   "penalty"
+  ],
+  "hebrew": "סנקציה",
+  "decoys": [
+   "reward",
+   "gift"
+  ],
+  "pairs": [
+   [
+    "The country faced a harsh penalty.",
+    "The country faced a harsh reward."
+   ],
+   [
+    "Each penalty hurt the economy.",
+    "Each gift hurt the economy."
+   ],
+   [
+    "The league announced one penalty for the club.",
+    "The league announced one reward for the club."
+   ]
+  ]
+ },
+ {
+  "word": "found",
+  "sentences": [
+   "They plan to found a school.",
+   "She wants to found a company.",
+   "Settlers will found a village here."
+  ],
+  "plainMeaning": "to start an organization or a town",
+  "everyday": "set up",
+  "everydays": [
+   "set up",
+   "set up",
+   "set up"
+  ],
+  "hebrew": "להקים",
+  "decoys": [
+   "close",
+   "end"
+  ],
+  "pairs": [
+   [
+    "They plan to set up a school.",
+    "They plan to close a school."
+   ],
+   [
+    "She wants to set up a company.",
+    "She wants to end a company."
+   ],
+   [
+    "Settlers will set up a village here.",
+    "Settlers will close a village here."
+   ]
+  ]
+ },
+ {
+  "word": "amongst",
+  "sentences": [
+   "She sat amongst the children.",
+   "The house is hidden amongst the trees.",
+   "He walked amongst the crowd."
+  ],
+  "plainMeaning": "in the middle of or surrounded by",
+  "everyday": "in the middle of",
+  "everydays": [
+   "in the middle of",
+   "in the middle of",
+   "in the middle of"
+  ],
+  "hebrew": "בין",
+  "decoys": [
+   "outside",
+   "far from"
+  ],
+  "pairs": [
+   [
+    "She sat in the middle of the children.",
+    "She sat outside the children."
+   ],
+   [
+    "The house is hidden in the middle of the trees.",
+    "The house is hidden far from the trees."
+   ],
+   [
+    "He walked in the middle of the crowd.",
+    "He walked outside the crowd."
+   ]
+  ]
+ },
+ {
+  "word": "circa",
+  "sentences": [
+   "The vase was made circa 1900.",
+   "The tower was built circa 1250.",
+   "The coin is from circa 300 BC."
+  ],
+  "plainMeaning": "about, used before a date or number",
+  "everyday": "around",
+  "everydays": [
+   "around",
+   "around",
+   "around"
+  ],
+  "hebrew": "בערך",
+  "decoys": [
+   "exactly",
+   "after"
+  ],
+  "pairs": [
+   [
+    "The vase was made around 1900.",
+    "The vase was made exactly 1900."
+   ],
+   [
+    "The tower was built around 1250.",
+    "The tower was built after 1250."
+   ],
+   [
+    "The coin is from around 300 BC.",
+    "The coin is from exactly 300 BC."
+   ]
+  ]
+ },
+ {
+  "word": "sometime",
+  "sentences": [
+   "Call me sometime next week.",
+   "We should meet sometime soon.",
+   "He left sometime in the night."
+  ],
+  "plainMeaning": "at a time that is not known or not fixed",
+  "everyday": "at some point",
+  "everydays": [
+   "at some point",
+   "at some point",
+   "at some point"
+  ],
+  "hebrew": "מתישהו",
+  "decoys": [
+   "never",
+   "daily"
+  ],
+  "pairs": [
+   [
+    "Call me at some point next week.",
+    "Call me never next week."
+   ],
+   [
+    "We should meet at some point soon.",
+    "We should meet daily soon."
+   ],
+   [
+    "He left at some point in the night.",
+    "He left never in the night."
+   ]
+  ]
+ },
+ {
+  "word": "whoever",
+  "sentences": [
+   "Give the ticket to whoever wants it.",
+   "The prize goes to whoever finishes first.",
+   "She will help whoever needs her."
+  ],
+  "plainMeaning": "any person who, no matter who",
+  "everyday": "any person who",
+  "everydays": [
+   "anyone who",
+   "anyone who",
+   "anyone who"
+  ],
+  "hebrew": "מי ש",
+  "decoys": [
+   "nobody",
+   "someone"
+  ],
+  "pairs": [
+   [
+    "Give the ticket to anyone who wants it.",
+    "Give the ticket to someone wants it."
+   ],
+   [
+    "The prize goes to anyone who finishes first.",
+    "The prize goes to nobody finishes first."
+   ],
+   [
+    "She will help anyone who needs her.",
+    "She will help someone needs her."
+   ]
+  ]
+ }
+]
