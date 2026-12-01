@@ -75,9 +75,9 @@
    "No one is immune from mistakes."
   ],
   "plainMeaning": "protected from a disease or not affected by something",
-  "everyday": "protected against a disease",
+  "everyday": "resistant",
   "everydays": [
-   "protected",
+   "resistant",
    "protected",
    "safe"
   ],
@@ -88,7 +88,7 @@
   ],
   "pairs": [
    [
-    "She is protected to the virus.",
+    "She is resistant to the virus.",
     "She is sick to the virus."
    ],
    [
@@ -109,11 +109,11 @@
    "The film made a lasting impact."
   ],
   "plainMeaning": "a strong effect that something has on a person or thing",
-  "everyday": "strong effect",
+  "everyday": "effect",
   "everydays": [
-   "strong effect",
-   "strong effect",
-   "strong effect"
+   "effect",
+   "effect",
+   "effect"
   ],
   "hebrew": "השפעה",
   "decoys": [
@@ -122,7 +122,7 @@
   ],
   "pairs": [
    [
-    "The new law had a big strong effect.",
+    "The new law had a big effect.",
     "The new law had a big delay."
    ],
    [
@@ -130,7 +130,7 @@
     "Climate change has a strong cause on farming."
    ],
    [
-    "The film made a lasting strong effect.",
+    "The film made a lasting effect.",
     "The film made a lasting delay."
    ]
   ]
@@ -143,11 +143,11 @@
    "Education can reduce inequality."
   ],
   "plainMeaning": "an unfair difference in wealth, rights or chances between groups",
-  "everyday": "unfair difference between groups",
+  "everyday": "imbalance",
   "everydays": [
-   "unfair difference",
-   "unfair difference",
-   "unfair difference"
+   "imbalance",
+   "imbalance",
+   "imbalance"
   ],
   "hebrew": "אי שוויון",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "Income unfair difference is growing.",
+    "Income imbalance is growing.",
     "Income equality is growing."
    ],
    [
-    "The report studied social unfair difference.",
+    "The report studied social imbalance.",
     "The report studied social fairness."
    ],
    [
-    "Education can reduce unfair difference.",
+    "Education can reduce imbalance.",
     "Education can reduce fairness."
    ]
   ]
@@ -211,11 +211,11 @@
    "The line runs on to infinity."
   ],
   "plainMeaning": "a limitless amount, space or time with no end",
-  "everyday": "endless space or number",
+  "everyday": "endlessness",
   "everydays": [
-   "endless distance",
-   "endless amount",
-   "endless distance"
+   "endlessness",
+   "endlessness",
+   "endlessness"
   ],
   "hebrew": "אינסוף",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "The universe seems to stretch to endless distance.",
+    "The universe seems to stretch to endlessness.",
     "The universe seems to stretch to zero."
    ],
    [
-    "Mathematicians study endless amount.",
+    "Mathematicians study endlessness.",
     "Mathematicians study zero."
    ],
    [
-    "The line runs on to endless distance.",
+    "The line runs on to endlessness.",
     "The line runs on to zero."
    ]
   ]
@@ -245,11 +245,11 @@
    "Economic instability caused panic."
   ],
   "plainMeaning": "the state of being likely to change suddenly or fall",
-  "everyday": "lack of steadiness",
+  "everyday": "unrest",
   "everydays": [
-   "lack of steadiness",
-   "lack of steadiness",
-   "lack of steadiness"
+   "unrest",
+   "shakiness",
+   "turmoil"
   ],
   "hebrew": "חוסר יציבות",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "Political lack of steadiness scared investors.",
+    "Political unrest scared investors.",
     "Political stability scared investors."
    ],
    [
-    "The lack of steadiness of the bridge worried engineers.",
+    "The shakiness of the bridge worried engineers.",
     "The stability of the bridge worried engineers."
    ],
    [
-    "Economic lack of steadiness caused panic.",
+    "Economic turmoil caused panic.",
     "Economic peace caused panic."
    ]
   ]
@@ -279,11 +279,11 @@
    "Social integration takes patience."
   ],
   "plainMeaning": "the act of combining parts so they work as one",
-  "everyday": "joining parts into a whole",
+  "everyday": "inclusion",
   "everydays": [
-   "joining in",
-   "joining together",
-   "joining in"
+   "inclusion",
+   "merging",
+   "inclusion"
   ],
   "hebrew": "שילוב",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "The joining in of new workers went well.",
+    "The inclusion of new workers went well.",
     "The separation of new workers went well."
    ],
    [
-    "The software supports easy joining together.",
+    "The software supports easy merging.",
     "The software supports easy separation."
    ],
    [
-    "Social joining in takes patience.",
+    "Social inclusion takes patience.",
     "Social division takes patience."
    ]
   ]
@@ -381,11 +381,11 @@
    "The justification was accepted by the court."
   ],
   "plainMeaning": "a good reason that shows something is right or fair",
-  "everyday": "reason that shows something is right",
+  "everyday": "reason",
   "everydays": [
-   "good reason",
-   "good reason",
-   "good reason"
+   "reason",
+   "reason",
+   "reason"
   ],
   "hebrew": "הצדקה",
   "decoys": [
@@ -394,15 +394,15 @@
   ],
   "pairs": [
    [
-    "There is no good reason for violence.",
+    "There is no reason for violence.",
     "There is no blame for violence."
    ],
    [
-    "She gave a clear good reason for the cost.",
+    "She gave a clear reason for the cost.",
     "She gave a clear blame for the cost."
    ],
    [
-    "The good reason was accepted by the court.",
+    "The reason was accepted by the court.",
     "The blame was accepted by the court."
    ]
   ]

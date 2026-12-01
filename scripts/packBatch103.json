@@ -109,11 +109,11 @@
    "This is a tempting proposition."
   ],
   "plainMeaning": "a plan or idea suggested for others to consider",
-  "everyday": "idea put forward for consideration",
+  "everyday": "offer",
   "everydays": [
-   "suggested plan",
-   "suggested plan",
-   "suggested plan"
+   "offer",
+   "offer",
+   "offer"
   ],
   "hebrew": "הצעה",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "She made a clear suggested plan to the board.",
+    "She made a clear offer to the board.",
     "She made a clear refusal to the board."
    ],
    [
-    "The suggested plan was voted down.",
+    "The offer was voted down.",
     "The refusal was voted down."
    ],
    [
-    "This is a tempting suggested plan.",
+    "This is a tempting offer.",
     "This is a tempting command."
    ]
   ]
@@ -177,11 +177,11 @@
    "Economists assume human rationality."
   ],
   "plainMeaning": "the quality of being based on clear reason",
-  "everyday": "ability to think with reason",
+  "everyday": "reason",
   "everydays": [
-   "clear reasoning",
-   "clear reasoning",
-   "clear reasoning"
+   "reason",
+   "reason",
+   "reason"
   ],
   "hebrew": "רציונליות",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "The debate lacked clear reasoning.",
+    "The debate lacked reason.",
     "The debate lacked emotion."
    ],
    [
-    "She values clear reasoning in decisions.",
+    "She values reason in decisions.",
     "She values madness in decisions."
    ],
    [
-    "Economists assume human clear reasoning.",
+    "Economists assume human reason.",
     "Economists assume human madness."
    ]
   ]

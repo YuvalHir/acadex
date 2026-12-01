@@ -248,10 +248,10 @@
       "The wedding planner booked the hall."
     ],
     "plainMeaning": "a person or tool that organizes what is to be done",
-    "everyday": "person or tool that organizes plans",
+    "everyday": "organizer",
     "everydays": [
       "organizer",
-      "organizing book",
+      "organizer",
       "organizer"
     ],
     "trueMeaningPair": {
@@ -264,7 +264,7 @@
         "flippedLogic": "The city critic designed new parks."
       },
       {
-        "correct": "She wrote it in her daily organizing book.",
+        "correct": "She wrote it in her daily organizer.",
         "flippedLogic": "She wrote it in her daily critic."
       },
       {
@@ -813,27 +813,27 @@
       "Each practitioner must have a license."
     ],
     "plainMeaning": "a person who works in a profession such as medicine or law",
-    "everyday": "person who works in a field",
+    "everyday": "professional",
     "everydays": [
-      "working professional",
-      "working professional",
-      "working professional"
+      "professional",
+      "professional",
+      "professional"
     ],
     "trueMeaningPair": {
-      "correct": "The medical working professional examined her.",
+      "correct": "The medical professional examined her.",
       "flippedLogic": "The medical patient examined her."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The medical working professional examined her.",
+        "correct": "The medical professional examined her.",
         "flippedLogic": "The medical patient examined her."
       },
       {
-        "correct": "He is a skilled working professional of law.",
+        "correct": "He is a skilled professional of law.",
         "flippedLogic": "He is a skilled student of law."
       },
       {
-        "correct": "Each working professional must have a license.",
+        "correct": "Each professional must have a license.",
         "flippedLogic": "Each student must have a license."
       }
     ],
@@ -1095,27 +1095,27 @@
       "The jury showed no prejudice."
     ],
     "plainMeaning": "an unfair opinion formed without enough knowledge",
-    "everyday": "unfair opinion without knowledge",
+    "everyday": "bias",
     "everydays": [
-      "unfair opinion",
-      "unfair opinion",
-      "unfair opinion"
+      "bias",
+      "bias",
+      "bias"
     ],
     "trueMeaningPair": {
-      "correct": "He faced unfair opinion because of his accent.",
+      "correct": "He faced bias because of his accent.",
       "flippedLogic": "He faced respect because of his accent."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He faced unfair opinion because of his accent.",
+        "correct": "He faced bias because of his accent.",
         "flippedLogic": "He faced respect because of his accent."
       },
       {
-        "correct": "Education can reduce unfair opinion.",
+        "correct": "Education can reduce bias.",
         "flippedLogic": "Education can reduce knowledge."
       },
       {
-        "correct": "The jury showed no unfair opinion.",
+        "correct": "The jury showed no bias.",
         "flippedLogic": "The jury showed no respect."
       }
     ],
@@ -1655,27 +1655,27 @@
       "Her projection was too hopeful."
     ],
     "plainMeaning": "an estimate of what will happen based on current facts",
-    "everyday": "estimate of future amounts",
+    "everyday": "forecast",
     "everydays": [
-      "estimate of the future",
-      "estimate of the future",
-      "estimate of the future"
+      "forecast",
+      "forecast",
+      "forecast"
     ],
     "trueMeaningPair": {
-      "correct": "The sales estimate of the future looks good.",
+      "correct": "The sales forecast looks good.",
       "flippedLogic": "The sales memory looks good."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The sales estimate of the future looks good.",
+        "correct": "The sales forecast looks good.",
         "flippedLogic": "The sales memory looks good."
       },
       {
-        "correct": "The government released a new estimate of the future.",
+        "correct": "The government released a new forecast.",
         "flippedLogic": "The government released a new memory."
       },
       {
-        "correct": "Her estimate of the future was too hopeful.",
+        "correct": "Her forecast was too hopeful.",
         "flippedLogic": "Her result was too hopeful."
       }
     ],
@@ -1767,27 +1767,27 @@
       "This is a tempting proposition."
     ],
     "plainMeaning": "a plan or idea suggested for others to consider",
-    "everyday": "idea put forward for consideration",
+    "everyday": "offer",
     "everydays": [
-      "suggested plan",
-      "suggested plan",
-      "suggested plan"
+      "offer",
+      "offer",
+      "offer"
     ],
     "trueMeaningPair": {
-      "correct": "She made a clear suggested plan to the board.",
+      "correct": "She made a clear offer to the board.",
       "flippedLogic": "She made a clear refusal to the board."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She made a clear suggested plan to the board.",
+        "correct": "She made a clear offer to the board.",
         "flippedLogic": "She made a clear refusal to the board."
       },
       {
-        "correct": "The suggested plan was voted down.",
+        "correct": "The offer was voted down.",
         "flippedLogic": "The refusal was voted down."
       },
       {
-        "correct": "This is a tempting suggested plan.",
+        "correct": "This is a tempting offer.",
         "flippedLogic": "This is a tempting command."
       }
     ],
@@ -2815,27 +2815,27 @@
       "Economists assume human rationality."
     ],
     "plainMeaning": "the quality of being based on clear reason",
-    "everyday": "ability to think with reason",
+    "everyday": "reason",
     "everydays": [
-      "clear reasoning",
-      "clear reasoning",
-      "clear reasoning"
+      "reason",
+      "reason",
+      "reason"
     ],
     "trueMeaningPair": {
-      "correct": "The debate lacked clear reasoning.",
+      "correct": "The debate lacked reason.",
       "flippedLogic": "The debate lacked emotion."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The debate lacked clear reasoning.",
+        "correct": "The debate lacked reason.",
         "flippedLogic": "The debate lacked emotion."
       },
       {
-        "correct": "She values clear reasoning in decisions.",
+        "correct": "She values reason in decisions.",
         "flippedLogic": "She values madness in decisions."
       },
       {
-        "correct": "Economists assume human clear reasoning.",
+        "correct": "Economists assume human reason.",
         "flippedLogic": "Economists assume human madness."
       }
     ],

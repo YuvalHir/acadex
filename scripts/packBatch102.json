@@ -41,11 +41,11 @@
    "The smallest particle cannot be seen."
   ],
   "plainMeaning": "a very small piece of matter",
-  "everyday": "tiny piece of matter",
+  "everyday": "speck",
   "everydays": [
-   "tiny piece",
-   "tiny piece",
-   "tiny piece"
+   "speck",
+   "speck",
+   "speck"
   ],
   "hebrew": "חלקיק",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "A dust tiny piece floated in the light.",
+    "A dust speck floated in the light.",
     "A dust planet floated in the light."
    ],
    [
-    "Scientists study each tiny piece closely.",
+    "Scientists study each speck closely.",
     "Scientists study each planet closely."
    ],
    [
-    "The smallest tiny piece cannot be seen.",
+    "The smallest speck cannot be seen.",
     "The smallest wave cannot be seen."
    ]
   ]
@@ -75,11 +75,11 @@
    "They built a partition in the room."
   ],
   "plainMeaning": "a wall or barrier that divides a space, or the act of dividing",
-  "everyday": "division into parts",
+  "everyday": "divider",
   "everydays": [
-   "dividing wall",
-   "splitting",
-   "dividing wall"
+   "divider",
+   "division",
+   "divider"
   ],
   "hebrew": "מחיצה",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "A glass dividing wall separates the offices.",
+    "A glass divider separates the offices.",
     "A glass union separates the offices."
    ],
    [
-    "The splitting of the country caused conflict.",
+    "The division of the country caused conflict.",
     "The union of the country caused conflict."
    ],
    [
-    "They built a dividing wall in the room.",
+    "They built a divider in the room.",
     "They built a union in the room."
    ]
   ]
@@ -143,10 +143,10 @@
    "The wedding planner booked the hall."
   ],
   "plainMeaning": "a person or tool that organizes what is to be done",
-  "everyday": "person or tool that organizes plans",
+  "everyday": "organizer",
   "everydays": [
    "organizer",
-   "organizing book",
+   "organizer",
    "organizer"
   ],
   "hebrew": "מתכנן",
@@ -160,7 +160,7 @@
     "The city critic designed new parks."
    ],
    [
-    "She wrote it in her daily organizing book.",
+    "She wrote it in her daily organizer.",
     "She wrote it in her daily critic."
    ],
    [
@@ -211,11 +211,11 @@
    "Each practitioner must have a license."
   ],
   "plainMeaning": "a person who works in a profession such as medicine or law",
-  "everyday": "person who works in a field",
+  "everyday": "professional",
   "everydays": [
-   "working professional",
-   "working professional",
-   "working professional"
+   "professional",
+   "professional",
+   "professional"
   ],
   "hebrew": "מתרגל",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "The medical working professional examined her.",
+    "The medical professional examined her.",
     "The medical patient examined her."
    ],
    [
-    "He is a skilled working professional of law.",
+    "He is a skilled professional of law.",
     "He is a skilled student of law."
    ],
    [
-    "Each working professional must have a license.",
+    "Each professional must have a license.",
     "Each student must have a license."
    ]
   ]
@@ -279,11 +279,11 @@
    "The jury showed no prejudice."
   ],
   "plainMeaning": "an unfair opinion formed without enough knowledge",
-  "everyday": "unfair opinion without knowledge",
+  "everyday": "bias",
   "everydays": [
-   "unfair opinion",
-   "unfair opinion",
-   "unfair opinion"
+   "bias",
+   "bias",
+   "bias"
   ],
   "hebrew": "דעה קדומה",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "He faced unfair opinion because of his accent.",
+    "He faced bias because of his accent.",
     "He faced respect because of his accent."
    ],
    [
-    "Education can reduce unfair opinion.",
+    "Education can reduce bias.",
     "Education can reduce knowledge."
    ],
    [
-    "The jury showed no unfair opinion.",
+    "The jury showed no bias.",
     "The jury showed no respect."
    ]
   ]
@@ -381,11 +381,11 @@
    "Her projection was too hopeful."
   ],
   "plainMeaning": "an estimate of what will happen based on current facts",
-  "everyday": "estimate of future amounts",
+  "everyday": "forecast",
   "everydays": [
-   "estimate of the future",
-   "estimate of the future",
-   "estimate of the future"
+   "forecast",
+   "forecast",
+   "forecast"
   ],
   "hebrew": "תחזית",
   "decoys": [
@@ -394,15 +394,15 @@
   ],
   "pairs": [
    [
-    "The sales estimate of the future looks good.",
+    "The sales forecast looks good.",
     "The sales memory looks good."
    ],
    [
-    "The government released a new estimate of the future.",
+    "The government released a new forecast.",
     "The government released a new memory."
    ],
    [
-    "Her estimate of the future was too hopeful.",
+    "Her forecast was too hopeful.",
     "Her result was too hopeful."
    ]
   ]

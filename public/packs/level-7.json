@@ -20,27 +20,27 @@
       "Real equality takes time to achieve."
     ],
     "plainMeaning": "the state of having the same rights and status as others",
-    "everyday": "being treated the same",
+    "everyday": "fairness",
     "everydays": [
-      "equal treatment",
-      "equal treatment",
-      "equal treatment"
+      "fairness",
+      "fairness",
+      "fairness"
     ],
     "trueMeaningPair": {
-      "correct": "The law promotes equal treatment for all citizens.",
+      "correct": "The law promotes fairness for all citizens.",
       "flippedLogic": "The law promotes inequality for all citizens."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The law promotes equal treatment for all citizens.",
+        "correct": "The law promotes fairness for all citizens.",
         "flippedLogic": "The law promotes inequality for all citizens."
       },
       {
-        "correct": "She fought for gender equal treatment.",
+        "correct": "She fought for gender fairness.",
         "flippedLogic": "She fought for gender privilege."
       },
       {
-        "correct": "Real equal treatment takes time to achieve.",
+        "correct": "Real fairness takes time to achieve.",
         "flippedLogic": "Real privilege takes time to achieve."
       }
     ],
@@ -273,27 +273,27 @@
       "The committee discussed ethics for hours."
     ],
     "plainMeaning": "moral rules about what is right and wrong",
-    "everyday": "rules about right and wrong",
+    "everyday": "morality",
     "everydays": [
-      "rules of right and wrong",
-      "rules of right and wrong",
-      "right and wrong"
+      "morality",
+      "morality",
+      "morality"
     ],
     "trueMeaningPair": {
-      "correct": "Medical rules of right and wrong protects patients.",
+      "correct": "Medical morality protects patients.",
       "flippedLogic": "Medical law protects patients."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Medical rules of right and wrong protects patients.",
+        "correct": "Medical morality protects patients.",
         "flippedLogic": "Medical law protects patients."
       },
       {
-        "correct": "She teaches business rules of right and wrong.",
+        "correct": "She teaches business morality.",
         "flippedLogic": "She teaches business manners."
       },
       {
-        "correct": "The committee discussed right and wrong for hours.",
+        "correct": "The committee discussed morality for hours.",
         "flippedLogic": "The committee discussed manners for hours."
       }
     ],
@@ -409,27 +409,27 @@
       "The execution of the project took months."
     ],
     "plainMeaning": "the act of carrying out a plan or task",
-    "everyday": "carrying out of a plan",
+    "everyday": "delivery",
     "everydays": [
-      "carrying out",
-      "carrying out",
-      "carrying out"
+      "delivery",
+      "delivery",
+      "delivery"
     ],
     "trueMeaningPair": {
-      "correct": "The carrying out of the idea was perfect.",
+      "correct": "The delivery of the idea was perfect.",
       "flippedLogic": "The planning of the idea was perfect."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The carrying out of the idea was perfect.",
+        "correct": "The delivery of the idea was perfect.",
         "flippedLogic": "The planning of the idea was perfect."
       },
       {
-        "correct": "Good ideas need careful carrying out.",
+        "correct": "Good ideas need careful delivery.",
         "flippedLogic": "Good ideas need careful failure."
       },
       {
-        "correct": "The carrying out of the project took months.",
+        "correct": "The delivery of the project took months.",
         "flippedLogic": "The failure of the project took months."
       }
     ],
@@ -487,27 +487,27 @@
       "His expertise in law is well known."
     ],
     "plainMeaning": "special skill or knowledge in a particular area",
-    "everyday": "special skill or knowledge",
+    "everyday": "know-how",
     "everydays": [
-      "special skill",
-      "special knowledge",
-      "special knowledge"
+      "know-how",
+      "know-how",
+      "know-how"
     ],
     "trueMeaningPair": {
-      "correct": "The job requires technical special skill.",
+      "correct": "The job requires technical know-how.",
       "flippedLogic": "The job requires technical ignorance."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The job requires technical special skill.",
+        "correct": "The job requires technical know-how.",
         "flippedLogic": "The job requires technical ignorance."
       },
       {
-        "correct": "She shared her special knowledge with the team.",
+        "correct": "She shared her know-how with the team.",
         "flippedLogic": "She shared her luck with the team."
       },
       {
-        "correct": "His special knowledge in law is well known.",
+        "correct": "His know-how in law is well known.",
         "flippedLogic": "His luck in law is well known."
       }
     ],
@@ -1132,27 +1132,27 @@
       "The plan needs more flexibility."
     ],
     "plainMeaning": "the ability to change easily or to bend without breaking",
-    "everyday": "ability to change or bend easily",
+    "everyday": "adaptability",
     "everydays": [
-      "freedom to adjust",
-      "ability to bend",
-      "freedom to adjust"
+      "adaptability",
+      "suppleness",
+      "adaptability"
     ],
     "trueMeaningPair": {
-      "correct": "The job offers great freedom to adjust.",
+      "correct": "The job offers great adaptability.",
       "flippedLogic": "The job offers great rigidity."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The job offers great freedom to adjust.",
+        "correct": "The job offers great adaptability.",
         "flippedLogic": "The job offers great rigidity."
       },
       {
-        "correct": "Yoga improves your ability to bend.",
+        "correct": "Yoga improves your suppleness.",
         "flippedLogic": "Yoga improves your rigidity."
       },
       {
-        "correct": "The plan needs more freedom to adjust.",
+        "correct": "The plan needs more adaptability.",
         "flippedLogic": "The plan needs more rigidity."
       }
     ],
@@ -1651,27 +1651,27 @@
       "The fringe of the forest was quiet."
     ],
     "plainMeaning": "the outer edge of an area or group",
-    "everyday": "outer edge",
+    "everyday": "outskirts",
     "everydays": [
-      "outer edge",
-      "outer edge",
-      "outer edge"
+      "outskirts",
+      "splinter",
+      "edge"
     ],
     "trueMeaningPair": {
-      "correct": "They live on the outer edge of the city.",
+      "correct": "They live on the outskirts of the city.",
       "flippedLogic": "They live on the center of the city."
     },
     "trueMeaningPairs": [
       {
-        "correct": "They live on the outer edge of the city.",
+        "correct": "They live on the outskirts of the city.",
         "flippedLogic": "They live on the center of the city."
       },
       {
-        "correct": "The party is a small outer edge group.",
+        "correct": "The party is a small splinter group.",
         "flippedLogic": "The party is a small core group."
       },
       {
-        "correct": "The outer edge of the forest was quiet.",
+        "correct": "The edge of the forest was quiet.",
         "flippedLogic": "The core of the forest was quiet."
       }
     ],
@@ -1763,19 +1763,19 @@
       "Nuclear fusion powers the sun."
     ],
     "plainMeaning": "the process of joining two or more things into one",
-    "everyday": "joining of things into one",
+    "everyday": "blend",
     "everydays": [
-      "joining",
+      "blend",
       "mixed",
-      "joining of atoms"
+      "merging"
     ],
     "trueMeaningPair": {
-      "correct": "The joining of two cultures created new music.",
+      "correct": "The blend of two cultures created new music.",
       "flippedLogic": "The division of two cultures created new music."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The joining of two cultures created new music.",
+        "correct": "The blend of two cultures created new music.",
         "flippedLogic": "The division of two cultures created new music."
       },
       {
@@ -1783,7 +1783,7 @@
         "flippedLogic": "The restaurant serves division food."
       },
       {
-        "correct": "Nuclear joining of atoms powers the sun.",
+        "correct": "Nuclear merging powers the sun.",
         "flippedLogic": "Nuclear removal powers the sun."
       }
     ],
@@ -1841,27 +1841,27 @@
       "The generalization ignores the exceptions."
     ],
     "plainMeaning": "a broad statement based on only a few examples",
-    "everyday": "broad statement from few cases",
+    "everyday": "blanket statement",
     "everydays": [
-      "broad claim",
-      "broad claim",
-      "broad claim"
+      "blanket statement",
+      "blanket statement",
+      "blanket statement"
     ],
     "trueMeaningPair": {
-      "correct": "He made a hasty broad claim.",
+      "correct": "He made a hasty blanket statement.",
       "flippedLogic": "He made a hasty detail."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He made a hasty broad claim.",
+        "correct": "He made a hasty blanket statement.",
         "flippedLogic": "He made a hasty detail."
       },
       {
-        "correct": "Avoid a careless broad claim.",
+        "correct": "Avoid a careless blanket statement.",
         "flippedLogic": "Avoid a careless detail."
       },
       {
-        "correct": "The broad claim ignores the exceptions.",
+        "correct": "The blanket statement ignores the exceptions.",
         "flippedLogic": "The detail ignores the exceptions."
       }
     ],
@@ -2094,27 +2094,27 @@
       "Tax on imported goods rose."
     ],
     "plainMeaning": "items that are made or grown to be sold",
-    "everyday": "things for sale",
+    "everyday": "merchandise",
     "everydays": [
-      "items for sale",
-      "items for sale",
-      "items for sale"
+      "merchandise",
+      "merchandise",
+      "merchandise"
     ],
     "trueMeaningPair": {
-      "correct": "The shop sells household items for sale.",
+      "correct": "The shop sells household merchandise.",
       "flippedLogic": "The shop sells household services."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The shop sells household items for sale.",
+        "correct": "The shop sells household merchandise.",
         "flippedLogic": "The shop sells household services."
       },
       {
-        "correct": "Trucks deliver the items for sale to stores.",
+        "correct": "Trucks deliver the merchandise to stores.",
         "flippedLogic": "Trucks deliver the debts to stores."
       },
       {
-        "correct": "Tax on imported items for sale rose.",
+        "correct": "Tax on imported merchandise rose.",
         "flippedLogic": "Tax on imported debts rose."
       }
     ],
@@ -3061,27 +3061,27 @@
       "The police helped with the identification of the body."
     ],
     "plainMeaning": "the act of showing or proving who someone or what something is",
-    "everyday": "proving who someone is",
+    "everyday": "ID",
     "everydays": [
-      "proof of who you are",
-      "recognizing",
-      "recognizing"
+      "ID",
+      "spotting",
+      "identifying"
     ],
     "trueMeaningPair": {
-      "correct": "The guard asked for proof of who you are.",
+      "correct": "The guard asked for ID.",
       "flippedLogic": "The guard asked for disguise."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The guard asked for proof of who you are.",
+        "correct": "The guard asked for ID.",
         "flippedLogic": "The guard asked for disguise."
       },
       {
-        "correct": "Early recognizing of the problem saved time.",
+        "correct": "Early spotting of the problem saved time.",
         "flippedLogic": "Early confusion of the problem saved time."
       },
       {
-        "correct": "The police helped with the recognizing of the body.",
+        "correct": "The police helped with the identifying of the body.",
         "flippedLogic": "The police helped with the disguise of the body."
       }
     ],
@@ -3178,19 +3178,19 @@
       "No one is immune from mistakes."
     ],
     "plainMeaning": "protected from a disease or not affected by something",
-    "everyday": "protected against a disease",
+    "everyday": "resistant",
     "everydays": [
-      "protected",
+      "resistant",
       "protected",
       "safe"
     ],
     "trueMeaningPair": {
-      "correct": "She is protected to the virus.",
+      "correct": "She is resistant to the virus.",
       "flippedLogic": "She is sick to the virus."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She is protected to the virus.",
+        "correct": "She is resistant to the virus.",
         "flippedLogic": "She is sick to the virus."
       },
       {
@@ -3217,19 +3217,19 @@
       "The film made a lasting impact."
     ],
     "plainMeaning": "a strong effect that something has on a person or thing",
-    "everyday": "strong effect",
+    "everyday": "effect",
     "everydays": [
-      "strong effect",
-      "strong effect",
-      "strong effect"
+      "effect",
+      "effect",
+      "effect"
     ],
     "trueMeaningPair": {
-      "correct": "The new law had a big strong effect.",
+      "correct": "The new law had a big effect.",
       "flippedLogic": "The new law had a big delay."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The new law had a big strong effect.",
+        "correct": "The new law had a big effect.",
         "flippedLogic": "The new law had a big delay."
       },
       {
@@ -3237,7 +3237,7 @@
         "flippedLogic": "Climate change has a strong cause on farming."
       },
       {
-        "correct": "The film made a lasting strong effect.",
+        "correct": "The film made a lasting effect.",
         "flippedLogic": "The film made a lasting delay."
       }
     ],
@@ -3303,27 +3303,27 @@
       "Her first impulse was to run."
     ],
     "plainMeaning": "a sudden strong wish to do something",
-    "everyday": "sudden urge to act",
+    "everyday": "whim",
     "everydays": [
-      "sudden urge",
-      "sudden urge",
-      "sudden urge"
+      "whim",
+      "urge",
+      "urge"
     ],
     "trueMeaningPair": {
-      "correct": "She bought the dress on sudden urge.",
+      "correct": "She bought the dress on whim.",
       "flippedLogic": "She bought the dress on plan."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She bought the dress on sudden urge.",
+        "correct": "She bought the dress on whim.",
         "flippedLogic": "She bought the dress on plan."
       },
       {
-        "correct": "He resisted the sudden urge to shout.",
+        "correct": "He resisted the urge to shout.",
         "flippedLogic": "He resisted the plan to shout."
       },
       {
-        "correct": "Her first sudden urge was to run.",
+        "correct": "Her first urge was to run.",
         "flippedLogic": "Her first habit was to run."
       }
     ],
@@ -3596,27 +3596,27 @@
       "Public indifference slowed the reform."
     ],
     "plainMeaning": "a lack of interest or concern",
-    "everyday": "lack of interest",
+    "everyday": "apathy",
     "everydays": [
-      "lack of interest",
-      "lack of interest",
-      "lack of interest"
+      "apathy",
+      "apathy",
+      "apathy"
     ],
     "trueMeaningPair": {
-      "correct": "He met the news with lack of interest.",
+      "correct": "He met the news with apathy.",
       "flippedLogic": "He met the news with concern."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He met the news with lack of interest.",
+        "correct": "He met the news with apathy.",
         "flippedLogic": "He met the news with concern."
       },
       {
-        "correct": "Their lack of interest hurt her feelings.",
+        "correct": "Their apathy hurt her feelings.",
         "flippedLogic": "Their enthusiasm hurt her feelings."
       },
       {
-        "correct": "Public lack of interest slowed the reform.",
+        "correct": "Public apathy slowed the reform.",
         "flippedLogic": "Public enthusiasm slowed the reform."
       }
     ],
@@ -3817,27 +3817,27 @@
       "Education can reduce inequality."
     ],
     "plainMeaning": "an unfair difference in wealth, rights or chances between groups",
-    "everyday": "unfair difference between groups",
+    "everyday": "imbalance",
     "everydays": [
-      "unfair difference",
-      "unfair difference",
-      "unfair difference"
+      "imbalance",
+      "imbalance",
+      "imbalance"
     ],
     "trueMeaningPair": {
-      "correct": "Income unfair difference is growing.",
+      "correct": "Income imbalance is growing.",
       "flippedLogic": "Income equality is growing."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Income unfair difference is growing.",
+        "correct": "Income imbalance is growing.",
         "flippedLogic": "Income equality is growing."
       },
       {
-        "correct": "The report studied social unfair difference.",
+        "correct": "The report studied social imbalance.",
         "flippedLogic": "The report studied social fairness."
       },
       {
-        "correct": "Education can reduce unfair difference.",
+        "correct": "Education can reduce imbalance.",
         "flippedLogic": "Education can reduce fairness."
       }
     ],
@@ -4031,27 +4031,27 @@
       "The line runs on to infinity."
     ],
     "plainMeaning": "a limitless amount, space or time with no end",
-    "everyday": "endless space or number",
+    "everyday": "endlessness",
     "everydays": [
-      "endless distance",
-      "endless amount",
-      "endless distance"
+      "endlessness",
+      "endlessness",
+      "endlessness"
     ],
     "trueMeaningPair": {
-      "correct": "The universe seems to stretch to endless distance.",
+      "correct": "The universe seems to stretch to endlessness.",
       "flippedLogic": "The universe seems to stretch to zero."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The universe seems to stretch to endless distance.",
+        "correct": "The universe seems to stretch to endlessness.",
         "flippedLogic": "The universe seems to stretch to zero."
       },
       {
-        "correct": "Mathematicians study endless amount.",
+        "correct": "Mathematicians study endlessness.",
         "flippedLogic": "Mathematicians study zero."
       },
       {
-        "correct": "The line runs on to endless distance.",
+        "correct": "The line runs on to endlessness.",
         "flippedLogic": "The line runs on to zero."
       }
     ],
@@ -4398,27 +4398,27 @@
       "Economic instability caused panic."
     ],
     "plainMeaning": "the state of being likely to change suddenly or fall",
-    "everyday": "lack of steadiness",
+    "everyday": "unrest",
     "everydays": [
-      "lack of steadiness",
-      "lack of steadiness",
-      "lack of steadiness"
+      "unrest",
+      "shakiness",
+      "turmoil"
     ],
     "trueMeaningPair": {
-      "correct": "Political lack of steadiness scared investors.",
+      "correct": "Political unrest scared investors.",
       "flippedLogic": "Political stability scared investors."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Political lack of steadiness scared investors.",
+        "correct": "Political unrest scared investors.",
         "flippedLogic": "Political stability scared investors."
       },
       {
-        "correct": "The lack of steadiness of the bridge worried engineers.",
+        "correct": "The shakiness of the bridge worried engineers.",
         "flippedLogic": "The stability of the bridge worried engineers."
       },
       {
-        "correct": "Economic lack of steadiness caused panic.",
+        "correct": "Economic turmoil caused panic.",
         "flippedLogic": "Economic peace caused panic."
       }
     ],
@@ -4488,27 +4488,27 @@
       "Social integration takes patience."
     ],
     "plainMeaning": "the act of combining parts so they work as one",
-    "everyday": "joining parts into a whole",
+    "everyday": "inclusion",
     "everydays": [
-      "joining in",
-      "joining together",
-      "joining in"
+      "inclusion",
+      "merging",
+      "inclusion"
     ],
     "trueMeaningPair": {
-      "correct": "The joining in of new workers went well.",
+      "correct": "The inclusion of new workers went well.",
       "flippedLogic": "The separation of new workers went well."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The joining in of new workers went well.",
+        "correct": "The inclusion of new workers went well.",
         "flippedLogic": "The separation of new workers went well."
       },
       {
-        "correct": "The software supports easy joining together.",
+        "correct": "The software supports easy merging.",
         "flippedLogic": "The software supports easy separation."
       },
       {
-        "correct": "Social joining in takes patience.",
+        "correct": "Social inclusion takes patience.",
         "flippedLogic": "Social division takes patience."
       }
     ],
@@ -5206,27 +5206,27 @@
       "The justification was accepted by the court."
     ],
     "plainMeaning": "a good reason that shows something is right or fair",
-    "everyday": "reason that shows something is right",
+    "everyday": "reason",
     "everydays": [
-      "good reason",
-      "good reason",
-      "good reason"
+      "reason",
+      "reason",
+      "reason"
     ],
     "trueMeaningPair": {
-      "correct": "There is no good reason for violence.",
+      "correct": "There is no reason for violence.",
       "flippedLogic": "There is no blame for violence."
     },
     "trueMeaningPairs": [
       {
-        "correct": "There is no good reason for violence.",
+        "correct": "There is no reason for violence.",
         "flippedLogic": "There is no blame for violence."
       },
       {
-        "correct": "She gave a clear good reason for the cost.",
+        "correct": "She gave a clear reason for the cost.",
         "flippedLogic": "She gave a clear blame for the cost."
       },
       {
-        "correct": "The good reason was accepted by the court.",
+        "correct": "The reason was accepted by the court.",
         "flippedLogic": "The blame was accepted by the court."
       }
     ],

@@ -7,11 +7,11 @@
    "Scientists found a rare mutation."
   ],
   "plainMeaning": "a change in the genes of a living thing",
-  "everyday": "change in genes",
+  "everyday": "genetic change",
   "everydays": [
-   "change in its genes",
-   "change in genes",
-   "change in genes"
+   "genetic change",
+   "genetic change",
+   "genetic change"
   ],
   "hebrew": "מוטציה",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The virus developed a new change in its genes.",
+    "The virus developed a new genetic change.",
     "The virus developed a new copy."
    ],
    [
-    "This change in genes makes the plant resist insects.",
+    "This genetic change makes the plant resist insects.",
     "This disease makes the plant resist insects."
    ],
    [
-    "Scientists found a rare change in genes.",
+    "Scientists found a rare genetic change.",
     "Scientists found a rare copy."
    ]
   ]
@@ -41,11 +41,11 @@
    "The speech was full of nationalism."
   ],
   "plainMeaning": "strong loyalty to one's own country",
-  "everyday": "strong pride in one's nation",
+  "everyday": "patriotism",
   "everydays": [
-   "pride in the nation",
-   "pride in the nation",
-   "pride in the nation"
+   "patriotism",
+   "patriotism",
+   "patriotism"
   ],
   "hebrew": "לאומיות",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "Strong pride in the nation grew after the war.",
+    "Strong patriotism grew after the war.",
     "Strong trade grew after the war."
    ],
    [
-    "Rising pride in the nation worried neighbors.",
+    "Rising patriotism worried neighbors.",
     "Rising trade worried neighbors."
    ],
    [
-    "The speech was full of pride in the nation.",
+    "The speech was full of patriotism.",
     "The speech was full of tolerance."
    ]
   ]
@@ -75,10 +75,10 @@
    "She bought food out of necessity."
   ],
   "plainMeaning": "something that is needed and cannot be avoided",
-  "everyday": "something you must have",
+  "everyday": "need",
   "everydays": [
-   "must-have",
-   "must-have",
+   "need",
+   "need",
    "need"
   ],
   "hebrew": "הכרח",
@@ -88,11 +88,11 @@
   ],
   "pairs": [
    [
-    "Water is a basic must-have.",
+    "Water is a basic need.",
     "Water is a basic luxury."
    ],
    [
-    "A car is a must-have in the countryside.",
+    "A car is a need in the countryside.",
     "A car is a luxury in the countryside."
    ],
    [
@@ -109,11 +109,11 @@
    "The animal fills a unique niche."
   ],
   "plainMeaning": "a small, special area of the market or of life",
-  "everyday": "small specialized area",
+  "everyday": "corner",
   "everydays": [
-   "small special area",
-   "small special",
-   "special role"
+   "corner",
+   "specialty",
+   "role"
   ],
   "hebrew": "נישה",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The company found a profitable small special area.",
+    "The company found a profitable corner.",
     "The company found a profitable crowd."
    ],
    [
-    "She works in a small special market.",
+    "She works in a specialty market.",
     "She works in a crowd market."
    ],
    [
-    "The animal fills a unique special role.",
+    "The animal fills a unique role.",
     "The animal fills a unique center."
    ]
   ]
@@ -143,11 +143,11 @@
    "Remote work has become the norm."
   ],
   "plainMeaning": "a standard that is usual or expected",
-  "everyday": "usual standard",
+  "everyday": "rule",
   "everydays": [
-   "usual standard",
-   "usual standard",
-   "usual standard"
+   "rule",
+   "convention",
+   "default"
   ],
   "hebrew": "נורמה",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "Long hours are the usual standard here.",
+    "Long hours are the rule here.",
     "Long hours are the exception here."
    ],
    [
-    "Social usual standard shapes how we behave.",
+    "Social convention shapes how we behave.",
     "Social rarity shapes how we behave."
    ],
    [
-    "Remote work has become the usual standard.",
+    "Remote work has become the default.",
     "Remote work has become the rarity."
    ]
   ]
@@ -177,11 +177,11 @@
    "His main objection was the cost."
   ],
   "plainMeaning": "a statement that you disagree with or dislike something",
-  "everyday": "reason for disagreeing",
+  "everyday": "protest",
   "everydays": [
-   "statement of disagreement",
-   "statement of disagreement",
-   "reason for disagreeing"
+   "protest",
+   "protest",
+   "complaint"
   ],
   "hebrew": "התנגדות",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "She raised one strong statement of disagreement.",
+    "She raised one strong protest.",
     "She raised one strong approval."
    ],
    [
-    "The judge accepted the statement of disagreement.",
+    "The judge accepted the protest.",
     "The judge accepted the approval."
    ],
    [
-    "His main reason for disagreeing was the cost.",
+    "His main complaint was the cost.",
     "His main praise was the cost."
    ]
   ]

@@ -41,11 +41,11 @@
    "The king sent a messenger to the border."
   ],
   "plainMeaning": "a person who carries messages or packages",
-  "everyday": "person who carries a message",
+  "everyday": "courier",
   "everydays": [
-   "carrier of messages",
-   "carrier of messages",
-   "carrier of messages"
+   "courier",
+   "courier",
+   "courier"
   ],
   "hebrew": "שליח",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "The carrier of messages delivered the letter.",
+    "The courier delivered the letter.",
     "The receiver delivered the letter."
    ],
    [
-    "A young carrier of messages ran to the castle.",
+    "A young courier ran to the castle.",
     "A young writer ran to the castle."
    ],
    [
-    "The king sent a carrier of messages to the border.",
+    "The king sent a courier to the border.",
     "The king sent a writer to the border."
    ]
   ]
@@ -75,11 +75,11 @@
    "Age affects metabolism."
   ],
   "plainMeaning": "the chemical processes that turn food into energy in the body",
-  "everyday": "body processes that turn food into energy",
+  "everyday": "calorie burn",
   "everydays": [
-   "body energy process",
-   "body energy process",
-   "body energy process"
+   "calorie burn",
+   "calorie burn",
+   "calorie burn"
   ],
   "hebrew": "חילוף חומרים",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "Exercise speeds up your body energy process.",
+    "Exercise speeds up your calorie burn.",
     "Exercise speeds up your appetite."
    ],
    [
-    "Her body energy process is slow.",
+    "Her calorie burn is slow.",
     "Her posture is slow."
    ],
    [
-    "Age affects body energy process.",
+    "Age affects calorie burn.",
     "Age affects posture."
    ]
   ]
@@ -177,11 +177,11 @@
    "Mass migration followed the war."
   ],
   "plainMeaning": "the movement of people or animals from one place to another",
-  "everyday": "movement from one place to another",
+  "everyday": "relocation",
   "everydays": [
-   "seasonal movement",
-   "movement",
-   "movement of people"
+   "relocation",
+   "relocation",
+   "relocation"
   ],
   "hebrew": "הגירה",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "Bird seasonal movement begins in autumn.",
+    "Bird relocation begins in autumn.",
     "Bird settlement begins in autumn."
    ],
    [
-    "The movement of workers changed the city.",
+    "The relocation of workers changed the city.",
     "The settlement of workers changed the city."
    ],
    [
-    "Mass movement of people followed the war.",
+    "Mass relocation followed the war.",
     "Mass rest followed the war."
    ]
   ]
@@ -211,11 +211,11 @@
    "Cities must improve urban mobility."
   ],
   "plainMeaning": "the ability to move or travel easily",
-  "everyday": "ability to move",
+  "everyday": "agility",
   "everydays": [
-   "the ability to move",
-   "ability to move",
-   "ease of travel"
+   "agility",
+   "agility",
+   "transit"
   ],
   "hebrew": "ניידות",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "Age reduces the ability to move.",
+    "Age reduces agility.",
     "Age reduces stillness."
    ],
    [
-    "The patient has limited ability to move.",
+    "The patient has limited agility.",
     "The patient has limited weakness."
    ],
    [
-    "Cities must improve urban ease of travel.",
+    "Cities must improve urban transit.",
     "Cities must improve urban stillness."
    ]
   ]
@@ -279,11 +279,11 @@
    "The campaign has strong momentum."
   ],
   "plainMeaning": "the force that keeps something moving or growing",
-  "everyday": "force of movement or progress",
+  "everyday": "speed",
   "everydays": [
-   "forward force",
-   "forward force",
-   "forward force"
+   "speed",
+   "speed",
+   "energy"
   ],
   "hebrew": "תנופה",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "The team gained forward force after the win.",
+    "The team gained speed after the win.",
     "The team gained delay after the win."
    ],
    [
-    "The ball lost its forward force.",
+    "The ball lost its speed.",
     "The ball lost its stillness."
    ],
    [
-    "The campaign has strong forward force.",
+    "The campaign has strong energy.",
     "The campaign has strong delay."
    ]
   ]
@@ -313,11 +313,11 @@
    "A monopoly lets one company set high prices."
   ],
   "plainMeaning": "complete control of a product or service by one company",
-  "everyday": "sole control of a market",
+  "everyday": "stranglehold",
   "everydays": [
-   "sole control",
-   "sole control",
-   "sole control"
+   "stranglehold",
+   "stranglehold",
+   "stranglehold"
   ],
   "hebrew": "מונופול",
   "decoys": [
@@ -326,15 +326,15 @@
   ],
   "pairs": [
    [
-    "The firm holds a sole control on the market.",
+    "The firm holds a stranglehold on the market.",
     "The firm holds a competition on the market."
    ],
    [
-    "The law ended the sole control.",
+    "The law ended the stranglehold.",
     "The law ended the competition."
    ],
    [
-    "A sole control lets one company set high prices.",
+    "A stranglehold lets one company set high prices.",
     "A competition lets one company set high prices."
    ]
   ]

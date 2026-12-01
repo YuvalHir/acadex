@@ -952,27 +952,27 @@
       "The machinery needs oil."
     ],
     "plainMeaning": "machines or the moving parts of a machine",
-    "everyday": "machines as a group",
+    "everyday": "equipment",
     "everydays": [
-      "machines",
-      "machines",
-      "machines"
+      "equipment",
+      "equipment",
+      "equipment"
     ],
     "trueMeaningPair": {
-      "correct": "The factory bought new machines.",
+      "correct": "The factory bought new equipment.",
       "flippedLogic": "The factory bought new furniture."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The factory bought new machines.",
+        "correct": "The factory bought new equipment.",
         "flippedLogic": "The factory bought new furniture."
       },
       {
-        "correct": "Heavy machines blocked the road.",
+        "correct": "Heavy equipment blocked the road.",
         "flippedLogic": "Heavy furniture blocked the road."
       },
       {
-        "correct": "The machines needs oil.",
+        "correct": "The equipment needs oil.",
         "flippedLogic": "The clothing needs oil."
       }
     ],
@@ -1142,27 +1142,27 @@
       "Data manipulation led to false results."
     ],
     "plainMeaning": "the act of controlling someone or something in a clever, unfair way",
-    "everyday": "controlling someone or something cleverly",
+    "everyday": "exploitation",
     "everydays": [
-      "unfair control",
-      "unfair control",
-      "unfair changing"
+      "exploitation",
+      "pressure",
+      "tampering"
     ],
     "trueMeaningPair": {
-      "correct": "The ad was a clear unfair control of the public.",
+      "correct": "The ad was a clear exploitation of the public.",
       "flippedLogic": "The ad was a clear honesty of the public."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The ad was a clear unfair control of the public.",
+        "correct": "The ad was a clear exploitation of the public.",
         "flippedLogic": "The ad was a clear honesty of the public."
       },
       {
-        "correct": "She hated his emotional unfair control.",
+        "correct": "She hated his emotional pressure.",
         "flippedLogic": "She hated his emotional respect."
       },
       {
-        "correct": "Data unfair changing led to false results.",
+        "correct": "Data tampering led to false results.",
         "flippedLogic": "Data honesty led to false results."
       }
     ],
@@ -1924,27 +1924,27 @@
       "The king sent a messenger to the border."
     ],
     "plainMeaning": "a person who carries messages or packages",
-    "everyday": "person who carries a message",
+    "everyday": "courier",
     "everydays": [
-      "carrier of messages",
-      "carrier of messages",
-      "carrier of messages"
+      "courier",
+      "courier",
+      "courier"
     ],
     "trueMeaningPair": {
-      "correct": "The carrier of messages delivered the letter.",
+      "correct": "The courier delivered the letter.",
       "flippedLogic": "The receiver delivered the letter."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The carrier of messages delivered the letter.",
+        "correct": "The courier delivered the letter.",
         "flippedLogic": "The receiver delivered the letter."
       },
       {
-        "correct": "A young carrier of messages ran to the castle.",
+        "correct": "A young courier ran to the castle.",
         "flippedLogic": "A young writer ran to the castle."
       },
       {
-        "correct": "The king sent a carrier of messages to the border.",
+        "correct": "The king sent a courier to the border.",
         "flippedLogic": "The king sent a writer to the border."
       }
     ],
@@ -1963,27 +1963,27 @@
       "Age affects metabolism."
     ],
     "plainMeaning": "the chemical processes that turn food into energy in the body",
-    "everyday": "body processes that turn food into energy",
+    "everyday": "calorie burn",
     "everydays": [
-      "body energy process",
-      "body energy process",
-      "body energy process"
+      "calorie burn",
+      "calorie burn",
+      "calorie burn"
     ],
     "trueMeaningPair": {
-      "correct": "Exercise speeds up your body energy process.",
+      "correct": "Exercise speeds up your calorie burn.",
       "flippedLogic": "Exercise speeds up your appetite."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Exercise speeds up your body energy process.",
+        "correct": "Exercise speeds up your calorie burn.",
         "flippedLogic": "Exercise speeds up your appetite."
       },
       {
-        "correct": "Her body energy process is slow.",
+        "correct": "Her calorie burn is slow.",
         "flippedLogic": "Her posture is slow."
       },
       {
-        "correct": "Age affects body energy process.",
+        "correct": "Age affects calorie burn.",
         "flippedLogic": "Age affects posture."
       }
     ],
@@ -2138,27 +2138,27 @@
       "Mass migration followed the war."
     ],
     "plainMeaning": "the movement of people or animals from one place to another",
-    "everyday": "movement from one place to another",
+    "everyday": "relocation",
     "everydays": [
-      "seasonal movement",
-      "movement",
-      "movement of people"
+      "relocation",
+      "relocation",
+      "relocation"
     ],
     "trueMeaningPair": {
-      "correct": "Bird seasonal movement begins in autumn.",
+      "correct": "Bird relocation begins in autumn.",
       "flippedLogic": "Bird settlement begins in autumn."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Bird seasonal movement begins in autumn.",
+        "correct": "Bird relocation begins in autumn.",
         "flippedLogic": "Bird settlement begins in autumn."
       },
       {
-        "correct": "The movement of workers changed the city.",
+        "correct": "The relocation of workers changed the city.",
         "flippedLogic": "The settlement of workers changed the city."
       },
       {
-        "correct": "Mass movement of people followed the war.",
+        "correct": "Mass relocation followed the war.",
         "flippedLogic": "Mass rest followed the war."
       }
     ],
@@ -2374,27 +2374,27 @@
       "Cities must improve urban mobility."
     ],
     "plainMeaning": "the ability to move or travel easily",
-    "everyday": "ability to move",
+    "everyday": "agility",
     "everydays": [
-      "the ability to move",
-      "ability to move",
-      "ease of travel"
+      "agility",
+      "agility",
+      "transit"
     ],
     "trueMeaningPair": {
-      "correct": "Age reduces the ability to move.",
+      "correct": "Age reduces agility.",
       "flippedLogic": "Age reduces stillness."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Age reduces the ability to move.",
+        "correct": "Age reduces agility.",
         "flippedLogic": "Age reduces stillness."
       },
       {
-        "correct": "The patient has limited ability to move.",
+        "correct": "The patient has limited agility.",
         "flippedLogic": "The patient has limited weakness."
       },
       {
-        "correct": "Cities must improve urban ease of travel.",
+        "correct": "Cities must improve urban transit.",
         "flippedLogic": "Cities must improve urban stillness."
       }
     ],
@@ -2516,27 +2516,27 @@
       "The campaign has strong momentum."
     ],
     "plainMeaning": "the force that keeps something moving or growing",
-    "everyday": "force of movement or progress",
+    "everyday": "speed",
     "everydays": [
-      "forward force",
-      "forward force",
-      "forward force"
+      "speed",
+      "speed",
+      "energy"
     ],
     "trueMeaningPair": {
-      "correct": "The team gained forward force after the win.",
+      "correct": "The team gained speed after the win.",
       "flippedLogic": "The team gained delay after the win."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The team gained forward force after the win.",
+        "correct": "The team gained speed after the win.",
         "flippedLogic": "The team gained delay after the win."
       },
       {
-        "correct": "The ball lost its forward force.",
+        "correct": "The ball lost its speed.",
         "flippedLogic": "The ball lost its stillness."
       },
       {
-        "correct": "The campaign has strong forward force.",
+        "correct": "The campaign has strong energy.",
         "flippedLogic": "The campaign has strong delay."
       }
     ],
@@ -2633,27 +2633,27 @@
       "A monopoly lets one company set high prices."
     ],
     "plainMeaning": "complete control of a product or service by one company",
-    "everyday": "sole control of a market",
+    "everyday": "stranglehold",
     "everydays": [
-      "sole control",
-      "sole control",
-      "sole control"
+      "stranglehold",
+      "stranglehold",
+      "stranglehold"
     ],
     "trueMeaningPair": {
-      "correct": "The firm holds a sole control on the market.",
+      "correct": "The firm holds a stranglehold on the market.",
       "flippedLogic": "The firm holds a competition on the market."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The firm holds a sole control on the market.",
+        "correct": "The firm holds a stranglehold on the market.",
         "flippedLogic": "The firm holds a competition on the market."
       },
       {
-        "correct": "The law ended the sole control.",
+        "correct": "The law ended the stranglehold.",
         "flippedLogic": "The law ended the competition."
       },
       {
-        "correct": "A sole control lets one company set high prices.",
+        "correct": "A stranglehold lets one company set high prices.",
         "flippedLogic": "A competition lets one company set high prices."
       }
     ],
@@ -2888,27 +2888,27 @@
       "Scientists found a rare mutation."
     ],
     "plainMeaning": "a change in the genes of a living thing",
-    "everyday": "change in genes",
+    "everyday": "genetic change",
     "everydays": [
-      "change in its genes",
-      "change in genes",
-      "change in genes"
+      "genetic change",
+      "genetic change",
+      "genetic change"
     ],
     "trueMeaningPair": {
-      "correct": "The virus developed a new change in its genes.",
+      "correct": "The virus developed a new genetic change.",
       "flippedLogic": "The virus developed a new copy."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The virus developed a new change in its genes.",
+        "correct": "The virus developed a new genetic change.",
         "flippedLogic": "The virus developed a new copy."
       },
       {
-        "correct": "This change in genes makes the plant resist insects.",
+        "correct": "This genetic change makes the plant resist insects.",
         "flippedLogic": "This disease makes the plant resist insects."
       },
       {
-        "correct": "Scientists found a rare change in genes.",
+        "correct": "Scientists found a rare genetic change.",
         "flippedLogic": "Scientists found a rare copy."
       }
     ],
@@ -3083,27 +3083,27 @@
       "The speech was full of nationalism."
     ],
     "plainMeaning": "strong loyalty to one's own country",
-    "everyday": "strong pride in one's nation",
+    "everyday": "patriotism",
     "everydays": [
-      "pride in the nation",
-      "pride in the nation",
-      "pride in the nation"
+      "patriotism",
+      "patriotism",
+      "patriotism"
     ],
     "trueMeaningPair": {
-      "correct": "Strong pride in the nation grew after the war.",
+      "correct": "Strong patriotism grew after the war.",
       "flippedLogic": "Strong trade grew after the war."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Strong pride in the nation grew after the war.",
+        "correct": "Strong patriotism grew after the war.",
         "flippedLogic": "Strong trade grew after the war."
       },
       {
-        "correct": "Rising pride in the nation worried neighbors.",
+        "correct": "Rising patriotism worried neighbors.",
         "flippedLogic": "Rising trade worried neighbors."
       },
       {
-        "correct": "The speech was full of pride in the nation.",
+        "correct": "The speech was full of patriotism.",
         "flippedLogic": "The speech was full of tolerance."
       }
     ],
@@ -3161,23 +3161,23 @@
       "She bought food out of necessity."
     ],
     "plainMeaning": "something that is needed and cannot be avoided",
-    "everyday": "something you must have",
+    "everyday": "need",
     "everydays": [
-      "must-have",
-      "must-have",
+      "need",
+      "need",
       "need"
     ],
     "trueMeaningPair": {
-      "correct": "Water is a basic must-have.",
+      "correct": "Water is a basic need.",
       "flippedLogic": "Water is a basic luxury."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Water is a basic must-have.",
+        "correct": "Water is a basic need.",
         "flippedLogic": "Water is a basic luxury."
       },
       {
-        "correct": "A car is a must-have in the countryside.",
+        "correct": "A car is a need in the countryside.",
         "flippedLogic": "A car is a luxury in the countryside."
       },
       {
@@ -3402,27 +3402,27 @@
       "The animal fills a unique niche."
     ],
     "plainMeaning": "a small, special area of the market or of life",
-    "everyday": "small specialized area",
+    "everyday": "corner",
     "everydays": [
-      "small special area",
-      "small special",
-      "special role"
+      "corner",
+      "specialty",
+      "role"
     ],
     "trueMeaningPair": {
-      "correct": "The company found a profitable small special area.",
+      "correct": "The company found a profitable corner.",
       "flippedLogic": "The company found a profitable crowd."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The company found a profitable small special area.",
+        "correct": "The company found a profitable corner.",
         "flippedLogic": "The company found a profitable crowd."
       },
       {
-        "correct": "She works in a small special market.",
+        "correct": "She works in a specialty market.",
         "flippedLogic": "She works in a crowd market."
       },
       {
-        "correct": "The animal fills a unique special role.",
+        "correct": "The animal fills a unique role.",
         "flippedLogic": "The animal fills a unique center."
       }
     ],
@@ -3699,27 +3699,27 @@
       "Remote work has become the norm."
     ],
     "plainMeaning": "a standard that is usual or expected",
-    "everyday": "usual standard",
+    "everyday": "rule",
     "everydays": [
-      "usual standard",
-      "usual standard",
-      "usual standard"
+      "rule",
+      "convention",
+      "default"
     ],
     "trueMeaningPair": {
-      "correct": "Long hours are the usual standard here.",
+      "correct": "Long hours are the rule here.",
       "flippedLogic": "Long hours are the exception here."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Long hours are the usual standard here.",
+        "correct": "Long hours are the rule here.",
         "flippedLogic": "Long hours are the exception here."
       },
       {
-        "correct": "Social usual standard shapes how we behave.",
+        "correct": "Social convention shapes how we behave.",
         "flippedLogic": "Social rarity shapes how we behave."
       },
       {
-        "correct": "Remote work has become the usual standard.",
+        "correct": "Remote work has become the default.",
         "flippedLogic": "Remote work has become the rarity."
       }
     ],
@@ -3972,27 +3972,27 @@
       "His main objection was the cost."
     ],
     "plainMeaning": "a statement that you disagree with or dislike something",
-    "everyday": "reason for disagreeing",
+    "everyday": "protest",
     "everydays": [
-      "statement of disagreement",
-      "statement of disagreement",
-      "reason for disagreeing"
+      "protest",
+      "protest",
+      "complaint"
     ],
     "trueMeaningPair": {
-      "correct": "She raised one strong statement of disagreement.",
+      "correct": "She raised one strong protest.",
       "flippedLogic": "She raised one strong approval."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She raised one strong statement of disagreement.",
+        "correct": "She raised one strong protest.",
         "flippedLogic": "She raised one strong approval."
       },
       {
-        "correct": "The judge accepted the statement of disagreement.",
+        "correct": "The judge accepted the protest.",
         "flippedLogic": "The judge accepted the approval."
       },
       {
-        "correct": "His main reason for disagreeing was the cost.",
+        "correct": "His main complaint was the cost.",
         "flippedLogic": "His main praise was the cost."
       }
     ],
@@ -5193,27 +5193,27 @@
       "The smallest particle cannot be seen."
     ],
     "plainMeaning": "a very small piece of matter",
-    "everyday": "tiny piece of matter",
+    "everyday": "speck",
     "everydays": [
-      "tiny piece",
-      "tiny piece",
-      "tiny piece"
+      "speck",
+      "speck",
+      "speck"
     ],
     "trueMeaningPair": {
-      "correct": "A dust tiny piece floated in the light.",
+      "correct": "A dust speck floated in the light.",
       "flippedLogic": "A dust planet floated in the light."
     },
     "trueMeaningPairs": [
       {
-        "correct": "A dust tiny piece floated in the light.",
+        "correct": "A dust speck floated in the light.",
         "flippedLogic": "A dust planet floated in the light."
       },
       {
-        "correct": "Scientists study each tiny piece closely.",
+        "correct": "Scientists study each speck closely.",
         "flippedLogic": "Scientists study each planet closely."
       },
       {
-        "correct": "The smallest tiny piece cannot be seen.",
+        "correct": "The smallest speck cannot be seen.",
         "flippedLogic": "The smallest wave cannot be seen."
       }
     ],
@@ -5232,27 +5232,27 @@
       "They built a partition in the room."
     ],
     "plainMeaning": "a wall or barrier that divides a space, or the act of dividing",
-    "everyday": "division into parts",
+    "everyday": "divider",
     "everydays": [
-      "dividing wall",
-      "splitting",
-      "dividing wall"
+      "divider",
+      "division",
+      "divider"
     ],
     "trueMeaningPair": {
-      "correct": "A glass dividing wall separates the offices.",
+      "correct": "A glass divider separates the offices.",
       "flippedLogic": "A glass union separates the offices."
     },
     "trueMeaningPairs": [
       {
-        "correct": "A glass dividing wall separates the offices.",
+        "correct": "A glass divider separates the offices.",
         "flippedLogic": "A glass union separates the offices."
       },
       {
-        "correct": "The splitting of the country caused conflict.",
+        "correct": "The division of the country caused conflict.",
         "flippedLogic": "The union of the country caused conflict."
       },
       {
-        "correct": "They built a dividing wall in the room.",
+        "correct": "They built a divider in the room.",
         "flippedLogic": "They built a union in the room."
       }
     ],

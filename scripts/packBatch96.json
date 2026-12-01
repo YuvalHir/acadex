@@ -7,11 +7,11 @@
    "Real equality takes time to achieve."
   ],
   "plainMeaning": "the state of having the same rights and status as others",
-  "everyday": "being treated the same",
+  "everyday": "fairness",
   "everydays": [
-   "equal treatment",
-   "equal treatment",
-   "equal treatment"
+   "fairness",
+   "fairness",
+   "fairness"
   ],
   "hebrew": "שוויון",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The law promotes equal treatment for all citizens.",
+    "The law promotes fairness for all citizens.",
     "The law promotes inequality for all citizens."
    ],
    [
-    "She fought for gender equal treatment.",
+    "She fought for gender fairness.",
     "She fought for gender privilege."
    ],
    [
-    "Real equal treatment takes time to achieve.",
+    "Real fairness takes time to achieve.",
     "Real privilege takes time to achieve."
    ]
   ]
@@ -143,11 +143,11 @@
    "The committee discussed ethics for hours."
   ],
   "plainMeaning": "moral rules about what is right and wrong",
-  "everyday": "rules about right and wrong",
+  "everyday": "morality",
   "everydays": [
-   "rules of right and wrong",
-   "rules of right and wrong",
-   "right and wrong"
+   "morality",
+   "morality",
+   "morality"
   ],
   "hebrew": "אתיקה",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "Medical rules of right and wrong protects patients.",
+    "Medical morality protects patients.",
     "Medical law protects patients."
    ],
    [
-    "She teaches business rules of right and wrong.",
+    "She teaches business morality.",
     "She teaches business manners."
    ],
    [
-    "The committee discussed right and wrong for hours.",
+    "The committee discussed morality for hours.",
     "The committee discussed manners for hours."
    ]
   ]
@@ -177,11 +177,11 @@
    "The execution of the project took months."
   ],
   "plainMeaning": "the act of carrying out a plan or task",
-  "everyday": "carrying out of a plan",
+  "everyday": "delivery",
   "everydays": [
-   "carrying out",
-   "carrying out",
-   "carrying out"
+   "delivery",
+   "delivery",
+   "delivery"
   ],
   "hebrew": "ביצוע",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "The carrying out of the idea was perfect.",
+    "The delivery of the idea was perfect.",
     "The planning of the idea was perfect."
    ],
    [
-    "Good ideas need careful carrying out.",
+    "Good ideas need careful delivery.",
     "Good ideas need careful failure."
    ],
    [
-    "The carrying out of the project took months.",
+    "The delivery of the project took months.",
     "The failure of the project took months."
    ]
   ]
@@ -211,11 +211,11 @@
    "His expertise in law is well known."
   ],
   "plainMeaning": "special skill or knowledge in a particular area",
-  "everyday": "special skill or knowledge",
+  "everyday": "know-how",
   "everydays": [
-   "special skill",
-   "special knowledge",
-   "special knowledge"
+   "know-how",
+   "know-how",
+   "know-how"
   ],
   "hebrew": "מומחיות",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "The job requires technical special skill.",
+    "The job requires technical know-how.",
     "The job requires technical ignorance."
    ],
    [
-    "She shared her special knowledge with the team.",
+    "She shared her know-how with the team.",
     "She shared her luck with the team."
    ],
    [
-    "His special knowledge in law is well known.",
+    "His know-how in law is well known.",
     "His luck in law is well known."
    ]
   ]
