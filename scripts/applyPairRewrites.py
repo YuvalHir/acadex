@@ -20,6 +20,8 @@ REWRITE={
 'cap':(29,'hat',['hat']*3),
 'sand':(29,'beach dust',['beach dust','dust','dust']),
 'tube':(29,'pipe',['pipe']*3),
+'undergraduate':(113,'college student',['college student']*3),
+'nominal':(112,'tiny',['tiny','in-name-only','rated']),
 'regression':(104,'relapse',['relapse', 'slump', 'relapse']),
 'rhetoric':(104,'speechmaking',['speechmaking', 'public speaking', 'spin']),
 'rotation':(104,'spinning',['spinning', 'cycling', 'turn']),

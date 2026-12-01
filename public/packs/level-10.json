@@ -3607,27 +3607,27 @@
       "The library is open to each undergraduate."
     ],
     "plainMeaning": "a university student who has not yet earned a degree",
-    "everyday": "student in a first degree",
+    "everyday": "college student",
     "everydays": [
-      "student",
-      "student",
-      "student"
+      "college student",
+      "college student",
+      "college student"
     ],
     "trueMeaningPair": {
-      "correct": "The student at the front asked a question.",
+      "correct": "The college student at the front asked a question.",
       "flippedLogic": "The professor at the front asked a question."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The student at the front asked a question.",
+        "correct": "The college student at the front asked a question.",
         "flippedLogic": "The professor at the front asked a question."
       },
       {
-        "correct": "Every student must take a writing class.",
+        "correct": "Every college student must take a writing class.",
         "flippedLogic": "Every teacher must take a writing class."
       },
       {
-        "correct": "The library is open to each student.",
+        "correct": "The library is open to each college student.",
         "flippedLogic": "The library is open to each professor."
       }
     ],

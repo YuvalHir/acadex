@@ -11,7 +11,7 @@ Separate from conversion. Conversion counts live in docs/PACK_MIGRATION.md. This
 ## Counts (updated each checkpoint)
 - Converted: see PACK_MIGRATION.md.
 - Heuristic-scanned: all authored batches (1 to current).
-- Read in full in the review pass: batches 1 to 60, with 16 to 60 re-read in corrected form (about 1450 words; fixes embed, characterize). Review continues in order: batches 61 to 85 phrase-rewritten, 86 to 111 read and fixed (single-word synonyms for abstract nouns; 112+ still to read) (sentences already adapted per phrase; spot defects like "permission to enter to the university" still to fix), 64+ next, then 61 to current.
+- Read in full in the review pass: batches 1 to 121, with 16 to 121 re-read in corrected form (about 1450 words; fixes embed, characterize). Review continues in order: batches 61 to 85 phrase-rewritten, 86 to 115 read and fixed (116 to 121 reviewed at authoring) (single-word synonyms for abstract nouns; full read of 1 to 121 done; final re-read after conversion completes) (sentences already adapted per phrase; spot defects like "permission to enter to the university" still to fix), 64+ next, then 61 to current.
 - Authored and checked under the stricter rules (not yet a separate review read): batches 84 to 105.
 
 ## Known mismatch patterns

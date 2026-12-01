@@ -3597,11 +3597,11 @@
       "The engine ran at nominal speed."
     ],
     "plainMeaning": "small, or existing only in name",
-    "everyday": "in name only",
+    "everyday": "tiny",
     "everydays": [
       "tiny",
       "in-name-only",
-      "normal"
+      "rated"
     ],
     "trueMeaningPair": {
       "correct": "The museum charges a tiny fee.",
@@ -3617,7 +3617,7 @@
         "flippedLogic": "He is the real leader, but others decide."
       },
       {
-        "correct": "The engine ran at normal speed.",
+        "correct": "The engine ran at rated speed.",
         "flippedLogic": "The engine ran at huge speed."
       }
     ],

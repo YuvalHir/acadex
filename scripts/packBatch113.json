@@ -279,11 +279,11 @@
    "The library is open to each undergraduate."
   ],
   "plainMeaning": "a university student who has not yet earned a degree",
-  "everyday": "student in a first degree",
+  "everyday": "college student",
   "everydays": [
-   "student",
-   "student",
-   "student"
+   "college student",
+   "college student",
+   "college student"
   ],
   "hebrew": "סטודנט לתואר ראשון",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "The student at the front asked a question.",
+    "The college student at the front asked a question.",
     "The professor at the front asked a question."
    ],
    [
-    "Every student must take a writing class.",
+    "Every college student must take a writing class.",
     "Every teacher must take a writing class."
    ],
    [
-    "The library is open to each student.",
+    "The library is open to each college student.",
     "The library is open to each professor."
    ]
   ]

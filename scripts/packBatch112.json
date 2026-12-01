@@ -75,11 +75,11 @@
    "The engine ran at nominal speed."
   ],
   "plainMeaning": "small, or existing only in name",
-  "everyday": "in name only",
+  "everyday": "tiny",
   "everydays": [
    "tiny",
    "in-name-only",
-   "normal"
+   "rated"
   ],
   "hebrew": "סמלי",
   "decoys": [
@@ -96,7 +96,7 @@
     "He is the real leader, but others decide."
    ],
    [
-    "The engine ran at normal speed.",
+    "The engine ran at rated speed.",
     "The engine ran at huge speed."
    ]
   ]
