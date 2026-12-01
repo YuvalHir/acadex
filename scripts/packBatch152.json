@@ -71,8 +71,8 @@
   "word": "whichever",
   "sentences": [
    "Take whichever book you like.",
-   "Choose whichever seat is free.",
-   "Use whichever door is open."
+   "Choose whichever seat that is free.",
+   "Use whichever door that is open."
   ],
   "plainMeaning": "any one of a group, no matter which",
   "everyday": "any one that",
@@ -92,11 +92,11 @@
     "Take neither book you like."
    ],
    [
-    "Choose any seat is free.",
+    "Choose any seat that is free.",
     "Choose nothing seat is free."
    ],
    [
-    "Use any door is open.",
+    "Use any door that is open.",
     "Use neither door is open."
    ]
   ]
@@ -104,9 +104,9 @@
  {
   "word": "thereby",
   "sentences": [
-   "He signed the form thereby accepting the rules.",
-   "She saved money thereby reducing her debt.",
-   "They cut costs thereby raising profit."
+   "He signed the form and thereby accepted the rules.",
+   "She saved money and thereby reduced her debt.",
+   "They cut costs and thereby raised profit."
   ],
   "plainMeaning": "as a result of what was just done",
   "everyday": "by doing that",
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "He signed the form by doing so accepting the rules.",
+    "He signed the form and by doing so accepted the rules.",
     "He signed the form never accepting the rules."
    ],
    [
-    "She saved money by doing so reducing her debt.",
+    "She saved money and by doing so reduced her debt.",
     "She saved money rarely reducing her debt."
    ],
    [
-    "They cut costs by doing so raising profit.",
+    "They cut costs and by doing so raised profit.",
     "They cut costs never raising profit."
    ]
   ]
@@ -180,7 +180,7 @@
   "everyday": "further ahead",
   "everydays": [
    "forward",
-   "and after",
+   "on",
    "forward"
   ],
   "hebrew": "הלאה",
@@ -194,7 +194,7 @@
     "She walked backwards into the night."
    ],
    [
-    "From Monday and after we start early.",
+    "From Monday on we start early.",
     "From Monday never we start early."
    ],
    [

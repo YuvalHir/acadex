@@ -22084,8 +22084,8 @@
     "word": "damn",
     "difficulty": 4,
     "sentences": [
-      "He did not give a damn about the rules.",
-      "She does not give a damn what they think.",
+      "He did not damn about the rules at all.",
+      "She does not damn what they think.",
       "This old coat is not worth a damn."
     ],
     "plainMeaning": "a small amount, used in the phrase \"not give a damn\"",
@@ -22096,16 +22096,16 @@
       "bit"
     ],
     "trueMeaningPair": {
-      "correct": "He did not give a care about the rules.",
+      "correct": "He did not care about the rules at all.",
       "flippedLogic": "He did not give a prize about the rules."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He did not give a care about the rules.",
+        "correct": "He did not care about the rules at all.",
         "flippedLogic": "He did not give a prize about the rules."
       },
       {
-        "correct": "She does not give a care what they think.",
+        "correct": "She does not care what they think.",
         "flippedLogic": "She does not give a gift what they think."
       },
       {

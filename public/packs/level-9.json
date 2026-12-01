@@ -393,24 +393,24 @@
     "word": "pi",
     "difficulty": 9,
     "sentences": [
-      "The number pi is about three point one four.",
+      "pi is about three point one four.",
       "She memorized a hundred digits of pi.",
       "We use pi to find the area of a circle."
     ],
     "plainMeaning": "the number 3.14, which is the ratio of a circle’s edge to its width",
     "everyday": "circle number",
     "everydays": [
-      "circle ratio",
+      "The circle ratio",
       "circle ratio",
       "circle ratio"
     ],
     "trueMeaningPair": {
-      "correct": "The number circle ratio is about three point one four.",
+      "correct": "The circle ratio is about three point one four.",
       "flippedLogic": "The number gravity is about three point one four."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The number circle ratio is about three point one four.",
+        "correct": "The circle ratio is about three point one four.",
         "flippedLogic": "The number gravity is about three point one four."
       },
       {
@@ -1126,7 +1126,7 @@
     "sentences": [
       "Read the pre-test notes first.",
       "He took a pre-war photo.",
-      "She teaches at one pre-school."
+      "She teaches at a pre-school."
     ],
     "plainMeaning": "before, used at the start of a word",
     "everyday": "before",
@@ -1149,8 +1149,8 @@
         "flippedLogic": "He took a during-war photo."
       },
       {
-        "correct": "She teaches at one before-school.",
-        "flippedLogic": "She teaches at one after-school."
+        "correct": "She teaches at a before-school.",
+        "flippedLogic": "She teaches at an after-school."
       }
     ],
     "decoys": [
@@ -5180,7 +5180,7 @@
     "sentences": [
       "They lost the semi-final.",
       "He drew a semi-circle on the board.",
-      "She is one semi-professional singer."
+      "She is a semi-professional singer."
     ],
     "plainMeaning": "half, or partly",
     "everyday": "half",
@@ -5203,8 +5203,8 @@
         "flippedLogic": "He drew a double-circle on the board."
       },
       {
-        "correct": "She is one half-professional singer.",
-        "flippedLogic": "She is one full-professional singer."
+        "correct": "She is a half-professional singer.",
+        "flippedLogic": "She is a full-professional singer."
       }
     ],
     "decoys": [

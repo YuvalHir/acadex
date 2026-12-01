@@ -18,8 +18,8 @@ W=[
  ('Doctors discussed {abortion} with her.','ending a pregnancy','Doctors discussed surgery with her.'),
  ('A debate about {abortion} began.','ending a pregnancy','A debate about adoption began.')]),
 ('damn','care','קללה','a small amount, used in the phrase "not give a damn"',['prize','gift'],[
- ('He did not give a {damn} about the rules.','care','He did not give a prize about the rules.'),
- ('She does not give a {damn} what they think.','care','She does not give a gift what they think.'),
+ ('He did not {damn} about the rules at all.', 'care', 'He did not give a prize about the rules.'),
+ ('She does not {damn} what they think.', 'care', 'She does not give a gift what they think.'),
  ('This old coat is not worth a {damn}.','bit','This old coat is not worth a gift.')]),
 ('pro','paid expert','מקצוען','a person who does something as a paid job, not as a hobby',['rookie','fan'],[
  ('He is a {pro} golfer.','paid','He is a rookie golfer.'),

@@ -111,9 +111,9 @@
   "plainMeaning": "the study of how words are formed",
   "everyday": "word-form study",
   "everydays": [
-   "word-form study",
-   "word-form study",
-   "word-form study"
+   "word structure",
+   "word structure",
+   "word structure"
   ],
   "hebrew": "מורפולוגיה",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "She studies word-form study at the university.",
+    "She studies word structure at the university.",
     "She studies cooking at the university."
    ],
    [
-    "The course covers word-form study and grammar.",
+    "The course covers word structure and grammar.",
     "The course covers music and grammar."
    ],
    [
-    "His book is about English word-form study.",
+    "His book is about English word structure.",
     "His book is about English music."
    ]
   ]

@@ -11,19 +11,19 @@ W=[
  ('Big {versus} small is the topic.','against','Big with small is the topic.')]),
 ('whichever','any one that','איזה שלא','any one of a group, no matter which',['neither','nothing'],[
  ('Take {whichever} book you like.','any','Take neither book you like.'),
- ('Choose {whichever} seat is free.','any','Choose nothing seat is free.'),
- ('Use {whichever} door is open.','any','Use neither door is open.')]),
+ ('Choose {whichever} seat that is free.', 'any', 'Choose nothing seat is free.'),
+ ('Use {whichever} door that is open.', 'any', 'Use neither door is open.')]),
 ('thereby','by doing that','בכך','as a result of what was just done',['rarely','never'],[
- ('He signed the form {thereby} accepting the rules.','by doing so','He signed the form never accepting the rules.'),
- ('She saved money {thereby} reducing her debt.','by doing so','She saved money rarely reducing her debt.'),
- ('They cut costs {thereby} raising profit.','by doing so','They cut costs never raising profit.')]),
+ ('He signed the form and {thereby} accepted the rules.', 'by doing so', 'He signed the form never accepting the rules.'),
+ ('She saved money and {thereby} reduced her debt.', 'by doing so', 'She saved money rarely reducing her debt.'),
+ ('They cut costs and {thereby} raised profit.', 'by doing so', 'They cut costs never raising profit.')]),
 ('whereby','by which','לפיו','by which, used to describe a system or rule',['beside','without'],[
  ('They made a deal {whereby} both sides gain.','by which','They made a deal beside both sides gain.'),
  ('There is a rule {whereby} children enter free.','by which','There is a rule without children enter free.'),
  ('This is a system {whereby} everyone votes.','by which','This is a system without everyone votes.')]),
 ('onwards','further ahead','הלאה','forward in space, or from a time and after',['backwards','never'],[
  ('She walked {onwards} into the night.','forward','She walked backwards into the night.'),
- ('From Monday {onwards} we start early.','and after','From Monday never we start early.'),
+ ('From Monday {onwards} we start early.', 'on', 'From Monday never we start early.'),
  ('The team pushed {onwards} despite the rain.','forward','The team pushed backwards despite the rain.')]),
 ('incline','tilt','להטות','to lean or bend something at a slant',['straighten','lift'],[
  ('Please {incline} the screen a little.','tilt','Please straighten the screen a little.'),

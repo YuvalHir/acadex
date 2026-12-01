@@ -3046,25 +3046,25 @@
     "plainMeaning": "the study of how words are formed",
     "everyday": "word-form study",
     "everydays": [
-      "word-form study",
-      "word-form study",
-      "word-form study"
+      "word structure",
+      "word structure",
+      "word structure"
     ],
     "trueMeaningPair": {
-      "correct": "She studies word-form study at the university.",
+      "correct": "She studies word structure at the university.",
       "flippedLogic": "She studies cooking at the university."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She studies word-form study at the university.",
+        "correct": "She studies word structure at the university.",
         "flippedLogic": "She studies cooking at the university."
       },
       {
-        "correct": "The course covers word-form study and grammar.",
+        "correct": "The course covers word structure and grammar.",
         "flippedLogic": "The course covers music and grammar."
       },
       {
-        "correct": "His book is about English word-form study.",
+        "correct": "His book is about English word structure.",
         "flippedLogic": "His book is about English music."
       }
     ],
@@ -4782,7 +4782,7 @@
     "everyday": "further ahead",
     "everydays": [
       "forward",
-      "and after",
+      "on",
       "forward"
     ],
     "trueMeaningPair": {
@@ -4795,7 +4795,7 @@
         "flippedLogic": "She walked backwards into the night."
       },
       {
-        "correct": "From Monday and after we start early.",
+        "correct": "From Monday on we start early.",
         "flippedLogic": "From Monday never we start early."
       },
       {

@@ -1163,29 +1163,29 @@
     "word": "sub",
     "difficulty": 10,
     "sentences": [
-      "It was sub-zero outside.",
-      "The work was sub-standard.",
+      "It was sub zero outside.",
+      "The work was sub standard.",
       "She joined one sub-committee."
     ],
     "plainMeaning": "under or below, used at the start of a word",
     "everyday": "under",
     "everydays": [
-      "under",
-      "under",
+      "below",
+      "below",
       "under"
     ],
     "trueMeaningPair": {
-      "correct": "It was under-zero outside.",
-      "flippedLogic": "It was over-zero outside."
+      "correct": "It was below zero outside.",
+      "flippedLogic": "It was over zero outside."
     },
     "trueMeaningPairs": [
       {
-        "correct": "It was under-zero outside.",
-        "flippedLogic": "It was over-zero outside."
+        "correct": "It was below zero outside.",
+        "flippedLogic": "It was over zero outside."
       },
       {
-        "correct": "The work was under-standard.",
-        "flippedLogic": "The work was above-standard."
+        "correct": "The work was below standard.",
+        "flippedLogic": "The work was above standard."
       },
       {
         "correct": "She joined one under-committee.",
@@ -1470,24 +1470,24 @@
     "word": "suicide",
     "difficulty": 10,
     "sentences": [
-      "The charity works on suicide prevention.",
+      "The charity works to prevent suicide.",
       "They study suicide rates among students.",
       "A suicide helpline is open all night."
     ],
     "plainMeaning": "the act of a person killing themselves",
     "everyday": "self-inflicted death",
     "everydays": [
-      "self-inflicted death",
+      "self-inflicted deaths",
       "self-inflicted death",
       "self-harm"
     ],
     "trueMeaningPair": {
-      "correct": "The charity works on self-inflicted death prevention.",
+      "correct": "The charity works to prevent self-inflicted deaths.",
       "flippedLogic": "The charity works on traffic prevention."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The charity works on self-inflicted death prevention.",
+        "correct": "The charity works to prevent self-inflicted deaths.",
         "flippedLogic": "The charity works on traffic prevention."
       },
       {
@@ -2664,9 +2664,9 @@
     "word": "thereby",
     "difficulty": 10,
     "sentences": [
-      "He signed the form thereby accepting the rules.",
-      "She saved money thereby reducing her debt.",
-      "They cut costs thereby raising profit."
+      "He signed the form and thereby accepted the rules.",
+      "She saved money and thereby reduced her debt.",
+      "They cut costs and thereby raised profit."
     ],
     "plainMeaning": "as a result of what was just done",
     "everyday": "by doing that",
@@ -2676,20 +2676,20 @@
       "by doing so"
     ],
     "trueMeaningPair": {
-      "correct": "He signed the form by doing so accepting the rules.",
+      "correct": "He signed the form and by doing so accepted the rules.",
       "flippedLogic": "He signed the form never accepting the rules."
     },
     "trueMeaningPairs": [
       {
-        "correct": "He signed the form by doing so accepting the rules.",
+        "correct": "He signed the form and by doing so accepted the rules.",
         "flippedLogic": "He signed the form never accepting the rules."
       },
       {
-        "correct": "She saved money by doing so reducing her debt.",
+        "correct": "She saved money and by doing so reduced her debt.",
         "flippedLogic": "She saved money rarely reducing her debt."
       },
       {
-        "correct": "They cut costs by doing so raising profit.",
+        "correct": "They cut costs and by doing so raised profit.",
         "flippedLogic": "They cut costs never raising profit."
       }
     ],
@@ -5560,8 +5560,8 @@
     "difficulty": 10,
     "sentences": [
       "Take whichever book you like.",
-      "Choose whichever seat is free.",
-      "Use whichever door is open."
+      "Choose whichever seat that is free.",
+      "Use whichever door that is open."
     ],
     "plainMeaning": "any one of a group, no matter which",
     "everyday": "any one that",
@@ -5580,11 +5580,11 @@
         "flippedLogic": "Take neither book you like."
       },
       {
-        "correct": "Choose any seat is free.",
+        "correct": "Choose any seat that is free.",
         "flippedLogic": "Choose nothing seat is free."
       },
       {
-        "correct": "Use any door is open.",
+        "correct": "Use any door that is open.",
         "flippedLogic": "Use neither door is open."
       }
     ],

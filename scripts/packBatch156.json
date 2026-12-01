@@ -2,14 +2,14 @@
  {
   "word": "pi",
   "sentences": [
-   "The number pi is about three point one four.",
+   "pi is about three point one four.",
    "She memorized a hundred digits of pi.",
    "We use pi to find the area of a circle."
   ],
   "plainMeaning": "the number 3.14, which is the ratio of a circle’s edge to its width",
   "everyday": "circle number",
   "everydays": [
-   "circle ratio",
+   "The circle ratio",
    "circle ratio",
    "circle ratio"
   ],
@@ -20,7 +20,7 @@
   ],
   "pairs": [
    [
-    "The number circle ratio is about three point one four.",
+    "The circle ratio is about three point one four.",
     "The number gravity is about three point one four."
    ],
    [
@@ -38,7 +38,7 @@
   "sentences": [
    "Read the pre-test notes first.",
    "He took a pre-war photo.",
-   "She teaches at one pre-school."
+   "She teaches at a pre-school."
   ],
   "plainMeaning": "before, used at the start of a word",
   "everyday": "before",
@@ -62,8 +62,8 @@
     "He took a during-war photo."
    ],
    [
-    "She teaches at one before-school.",
-    "She teaches at one after-school."
+    "She teaches at a before-school.",
+    "She teaches at an after-school."
    ]
   ]
  },
@@ -106,7 +106,7 @@
   "sentences": [
    "They lost the semi-final.",
    "He drew a semi-circle on the board.",
-   "She is one semi-professional singer."
+   "She is a semi-professional singer."
   ],
   "plainMeaning": "half, or partly",
   "everyday": "half",
@@ -130,23 +130,23 @@
     "He drew a double-circle on the board."
    ],
    [
-    "She is one half-professional singer.",
-    "She is one full-professional singer."
+    "She is a half-professional singer.",
+    "She is a full-professional singer."
    ]
   ]
  },
  {
   "word": "sub",
   "sentences": [
-   "It was sub-zero outside.",
-   "The work was sub-standard.",
+   "It was sub zero outside.",
+   "The work was sub standard.",
    "She joined one sub-committee."
   ],
   "plainMeaning": "under or below, used at the start of a word",
   "everyday": "under",
   "everydays": [
-   "under",
-   "under",
+   "below",
+   "below",
    "under"
   ],
   "hebrew": "תת",
@@ -156,12 +156,12 @@
   ],
   "pairs": [
    [
-    "It was under-zero outside.",
-    "It was over-zero outside."
+    "It was below zero outside.",
+    "It was over zero outside."
    ],
    [
-    "The work was under-standard.",
-    "The work was above-standard."
+    "The work was below standard.",
+    "The work was above standard."
    ],
    [
     "She joined one under-committee.",
@@ -172,14 +172,14 @@
  {
   "word": "suicide",
   "sentences": [
-   "The charity works on suicide prevention.",
+   "The charity works to prevent suicide.",
    "They study suicide rates among students.",
    "A suicide helpline is open all night."
   ],
   "plainMeaning": "the act of a person killing themselves",
   "everyday": "self-inflicted death",
   "everydays": [
-   "self-inflicted death",
+   "self-inflicted deaths",
    "self-inflicted death",
    "self-harm"
   ],
@@ -190,7 +190,7 @@
   ],
   "pairs": [
    [
-    "The charity works on self-inflicted death prevention.",
+    "The charity works to prevent self-inflicted deaths.",
     "The charity works on traffic prevention."
    ],
    [

@@ -7,16 +7,16 @@ W=[
  ('She spoke to the {media} after the game.','press','She spoke to the police after the game.')]),
 ('micro','very small','זעיר','very small',['giant','heavy'],[
  ('She got a {micro} loan to start a shop.','tiny','She got a giant loan to start a shop.'),
- ('Soil holds {micro}-organisms.','tiny','Soil holds giant-organisms.'),
+ ('Soil holds {micro}-organisms.', 'tiny', 'Soil holds giant-organisms.'),
  ('The {micro} chip fits on a fingertip.','tiny','The giant chip fits on a fingertip.')]),
 ('mid','center','אמצע','in the center of something',['front','back'],[
  ('She sat in the {mid} row.','center','She sat in the front row.'),
  ('The {mid} part of the book is slow.','center','The back part of the book is slow.'),
  ('Take the {mid} lane on the road.','center','Take the front lane on the road.')]),
 ('morphology','word-form study','מורפולוגיה','the study of how words are formed',['cooking','music'],[
- ('She studies {morphology} at the university.','word-form study','She studies cooking at the university.'),
- ('The course covers {morphology} and grammar.','word-form study','The course covers music and grammar.'),
- ('His book is about English {morphology}.','word-form study','His book is about English music.')]),
+ ('She studies {morphology} at the university.', 'word structure', 'She studies cooking at the university.'),
+ ('The course covers {morphology} and grammar.', 'word structure', 'The course covers music and grammar.'),
+ ('His book is about English {morphology}.', 'word structure', 'His book is about English music.')]),
 ('multi','many','רב','many, or more than one',['single','empty'],[
  ('This is a {multi}-purpose tool.','many','This is a single-purpose tool.'),
  ('She lives in a {multi}-story house.','many','She lives in a single-story house.'),

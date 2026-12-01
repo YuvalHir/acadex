@@ -39,4 +39,4 @@ eliminate (b9), consult (b9), pour (b11), trap (b12), activate (b13), translate 
 - Batches 122 to 133 re-read in their substituted form. Fixed in authoring files (scripts/authoring/bNNN.py, then regenerated): excess, confusion, transportation (b122 to b127), supplement, probability, random (b128), summarize (b129), biological, institutional, structural, theoretical (b130), offense, density (b131), registration, listener (b132), determination (b133).
 - Batches 134 to 141 re-read and fixed: pregnancy, suspend, pace (b134, b135), nowhere (b136), dissection, conduction (b137), gram, liter, genetically, ecological (b138), infectious, intensive (b139), physically, positively, traditionally (b140), statistically (b141).
 - Batches 142 to 149 re-read and fixed: absorption, displacement (b142), conceptual, conditional (b143), consequently (b146), dimensional, differentiation (b148).
-- Still to re-read: batches 150 to 156.
+- Batches 150 to 156 re-read and fixed: whichever, thereby, onwards (b152), damn (b153), morphology (b155), pi, pre, semi, sub, suicide (b156). The re-read of batches 122 to 156 is complete.
