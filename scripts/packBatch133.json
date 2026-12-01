@@ -1,0 +1,274 @@
+[
+ {
+  "word": "invent",
+  "sentences": [
+   "She wants to invent a new toy.",
+   "Who will invent the next phone?",
+   "Children often invent games."
+  ],
+  "plainMeaning": "to make or think of something that did not exist before",
+  "everyday": "make something new",
+  "everydays": [
+   "create",
+   "create",
+   "make up"
+  ],
+  "hebrew": "להמציא",
+  "decoys": [
+   "copy",
+   "break"
+  ],
+  "pairs": [
+   [
+    "She wants to create a new toy.",
+    "She wants to copy a new toy."
+   ],
+   [
+    "Who will create the next phone?",
+    "Who will break the next phone?"
+   ],
+   [
+    "Children often make up games.",
+    "Children often break games."
+   ]
+  ]
+ },
+ {
+  "word": "consume",
+  "sentences": [
+   "The car will consume less fuel.",
+   "We consume too much sugar.",
+   "Big cities consume a lot of power."
+  ],
+  "plainMeaning": "to eat, drink or use something",
+  "everyday": "use up",
+  "everydays": [
+   "use",
+   "eat",
+   "use up"
+  ],
+  "hebrew": "לצרוך",
+  "decoys": [
+   "save",
+   "make"
+  ],
+  "pairs": [
+   [
+    "The car will use less fuel.",
+    "The car will save less fuel."
+   ],
+   [
+    "We eat too much sugar.",
+    "We make too much sugar."
+   ],
+   [
+    "Big cities use up a lot of power.",
+    "Big cities save a lot of power."
+   ]
+  ]
+ },
+ {
+  "word": "possess",
+  "sentences": [
+   "He does not possess a car.",
+   "Few people possess such a talent.",
+   "She will possess the house after the wedding."
+  ],
+  "plainMeaning": "to own or have something",
+  "everyday": "own or have",
+  "everydays": [
+   "own",
+   "have",
+   "own"
+  ],
+  "hebrew": "להחזיק",
+  "decoys": [
+   "lack",
+   "sell"
+  ],
+  "pairs": [
+   [
+    "He does not own a car.",
+    "He does not lack a car."
+   ],
+   [
+    "Few people have such a talent.",
+    "Few people sell such a talent."
+   ],
+   [
+    "She will own the house after the wedding.",
+    "She will sell the house after the wedding."
+   ]
+  ]
+ },
+ {
+  "word": "compute",
+  "sentences": [
+   "Can you compute the total cost?",
+   "The machine can compute the speed.",
+   "I will compute the average now."
+  ],
+  "plainMeaning": "to find an answer by using numbers",
+  "everyday": "work out with numbers",
+  "everydays": [
+   "calculate",
+   "calculate",
+   "calculate"
+  ],
+  "hebrew": "לחשב",
+  "decoys": [
+   "guess",
+   "forget"
+  ],
+  "pairs": [
+   [
+    "Can you calculate the total cost?",
+    "Can you guess the total cost?"
+   ],
+   [
+    "The machine can calculate the speed.",
+    "The machine can forget the speed."
+   ],
+   [
+    "I will calculate the average now.",
+    "I will forget the average now."
+   ]
+  ]
+ },
+ {
+  "word": "unite",
+  "sentences": [
+   "The two clubs will unite next year.",
+   "A common goal can unite the team.",
+   "The country must unite against the danger."
+  ],
+  "plainMeaning": "to join together to form one group or whole",
+  "everyday": "join together",
+  "everydays": [
+   "join",
+   "join",
+   "join"
+  ],
+  "hebrew": "לאחד",
+  "decoys": [
+   "divide",
+   "leave"
+  ],
+  "pairs": [
+   [
+    "The two clubs will join next year.",
+    "The two clubs will divide next year."
+   ],
+   [
+    "A common goal can join the team.",
+    "A common goal can divide the team."
+   ],
+   [
+    "The country must join against the danger.",
+    "The country must leave against the danger."
+   ]
+  ]
+ },
+ {
+  "word": "hypothesis",
+  "sentences": [
+   "The scientist tested her hypothesis.",
+   "His hypothesis turned out to be wrong.",
+   "We need data to support the hypothesis."
+  ],
+  "plainMeaning": "an idea that is not yet proved but is used as a starting point",
+  "everyday": "idea to test",
+  "everydays": [
+   "guess",
+   "guess",
+   "guess"
+  ],
+  "hebrew": "השערה",
+  "decoys": [
+   "fact",
+   "proof"
+  ],
+  "pairs": [
+   [
+    "The scientist tested her guess.",
+    "The scientist tested her fact."
+   ],
+   [
+    "His guess turned out to be wrong.",
+    "His proof turned out to be wrong."
+   ],
+   [
+    "We need data to support the guess.",
+    "We need data to support the fact."
+   ]
+  ]
+ },
+ {
+  "word": "controversial",
+  "sentences": [
+   "It was a controversial decision.",
+   "The film is very controversial.",
+   "He gave a controversial speech."
+  ],
+  "plainMeaning": "causing many people to argue or disagree",
+  "everyday": "causing arguments",
+  "everydays": [
+   "disputed",
+   "disputed",
+   "disputed"
+  ],
+  "hebrew": "שנוי במחלוקת",
+  "decoys": [
+   "popular",
+   "calm"
+  ],
+  "pairs": [
+   [
+    "It was a disputed decision.",
+    "It was a calm decision."
+   ],
+   [
+    "The film is very disputed.",
+    "The film is very calm."
+   ],
+   [
+    "He gave a disputed speech.",
+    "He gave a calm speech."
+   ]
+  ]
+ },
+ {
+  "word": "determination",
+  "sentences": [
+   "She showed great determination.",
+   "His determination helped him win.",
+   "The team played with real determination."
+  ],
+  "plainMeaning": "a strong will to keep trying until you succeed",
+  "everyday": "firm will",
+  "everydays": [
+   "firm will",
+   "firm will",
+   "grit"
+  ],
+  "hebrew": "נחישות",
+  "decoys": [
+   "doubt",
+   "laziness"
+  ],
+  "pairs": [
+   [
+    "She showed great firm will.",
+    "She showed great doubt."
+   ],
+   [
+    "His firm will helped him win.",
+    "His laziness helped him win."
+   ],
+   [
+    "The team played with real grit.",
+    "The team played with real doubt."
+   ]
+  ]
+ }
+]

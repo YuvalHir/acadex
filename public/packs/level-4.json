@@ -15277,16 +15277,43 @@
     "l1Hebrew": "דלפק, לבלום"
   },
   {
-    "lemma": "possess",
-    "level": 4,
-    "chillSentence": "Does anyone possess a spare phone charger I can borrow?",
-    "sharpSentence": "Certain deep-sea organisms possess specialized biological adaptations for generating bioluminescence.",
-    "l2Rephrase": "to have or own something",
-    "synonymDistractors": [
-      "to lose quickly",
-      "to want badly"
+    "word": "possess",
+    "difficulty": 4,
+    "sentences": [
+      "He does not possess a car.",
+      "Few people possess such a talent.",
+      "She will possess the house after the wedding."
     ],
-    "l1Hebrew": "להחזיק, להיות בעלים של"
+    "plainMeaning": "to own or have something",
+    "everyday": "own or have",
+    "everydays": [
+      "own",
+      "have",
+      "own"
+    ],
+    "trueMeaningPair": {
+      "correct": "He does not own a car.",
+      "flippedLogic": "He does not lack a car."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He does not own a car.",
+        "flippedLogic": "He does not lack a car."
+      },
+      {
+        "correct": "Few people have such a talent.",
+        "flippedLogic": "Few people sell such a talent."
+      },
+      {
+        "correct": "She will own the house after the wedding.",
+        "flippedLogic": "She will sell the house after the wedding."
+      }
+    ],
+    "decoys": [
+      "lack",
+      "sell"
+    ],
+    "hebrew": "להחזיק"
   },
   {
     "word": "permission",
@@ -22858,16 +22885,43 @@
     "hebrew": "בקושי"
   },
   {
-    "lemma": "invent",
-    "level": 4,
-    "chillSentence": "She wants to invent a new game for the kids.",
-    "sharpSentence": "Engineers continue to invent advanced materials that transform modern electronics and aerospace manufacturing.",
-    "l2Rephrase": "create something totally new",
-    "synonymDistractors": [
-      "copy an existing design",
-      "repair a broken tool"
+    "word": "invent",
+    "difficulty": 4,
+    "sentences": [
+      "She wants to invent a new toy.",
+      "Who will invent the next phone?",
+      "Children often invent games."
     ],
-    "l1Hebrew": "להמציא"
+    "plainMeaning": "to make or think of something that did not exist before",
+    "everyday": "make something new",
+    "everydays": [
+      "create",
+      "create",
+      "make up"
+    ],
+    "trueMeaningPair": {
+      "correct": "She wants to create a new toy.",
+      "flippedLogic": "She wants to copy a new toy."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She wants to create a new toy.",
+        "flippedLogic": "She wants to copy a new toy."
+      },
+      {
+        "correct": "Who will create the next phone?",
+        "flippedLogic": "Who will break the next phone?"
+      },
+      {
+        "correct": "Children often make up games.",
+        "flippedLogic": "Children often break games."
+      }
+    ],
+    "decoys": [
+      "copy",
+      "break"
+    ],
+    "hebrew": "להמציא"
   },
   {
     "word": "tourism",
@@ -24025,16 +24079,43 @@
     "hebrew": "ביולוגי"
   },
   {
-    "lemma": "consume",
-    "level": 4,
-    "chillSentence": "We consume fresh fruit every morning for a healthy breakfast.",
-    "sharpSentence": "Electric vehicles consume significantly less energy during urban driving cycles.",
-    "l2Rephrase": "To eat, drink, or use up.",
-    "synonymDistractors": [
-      "To build slowly",
-      "To throw away"
+    "word": "consume",
+    "difficulty": 4,
+    "sentences": [
+      "The car will consume less fuel.",
+      "We consume too much sugar.",
+      "Big cities consume a lot of power."
     ],
-    "l1Hebrew": "לצרוך"
+    "plainMeaning": "to eat, drink or use something",
+    "everyday": "use up",
+    "everydays": [
+      "use",
+      "eat",
+      "use up"
+    ],
+    "trueMeaningPair": {
+      "correct": "The car will use less fuel.",
+      "flippedLogic": "The car will save less fuel."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The car will use less fuel.",
+        "flippedLogic": "The car will save less fuel."
+      },
+      {
+        "correct": "We eat too much sugar.",
+        "flippedLogic": "We make too much sugar."
+      },
+      {
+        "correct": "Big cities use up a lot of power.",
+        "flippedLogic": "Big cities save a lot of power."
+      }
+    ],
+    "decoys": [
+      "save",
+      "make"
+    ],
+    "hebrew": "לצרוך"
   },
   {
     "word": "luxury",
@@ -24619,16 +24700,43 @@
     "hebrew": "עצב"
   },
   {
-    "lemma": "determination",
-    "level": 4,
-    "chillSentence": "Her strong determination helped her finish the marathon easily.",
-    "sharpSentence": "The exact determination of protein structures requires advanced laboratory equipment and computational analysis.",
-    "l2Rephrase": "firm purpose or deciding something",
-    "synonymDistractors": [
-      "random guess",
-      "weak hesitation"
+    "word": "determination",
+    "difficulty": 4,
+    "sentences": [
+      "She showed great determination.",
+      "His determination helped him win.",
+      "The team played with real determination."
     ],
-    "l1Hebrew": "נחישות"
+    "plainMeaning": "a strong will to keep trying until you succeed",
+    "everyday": "firm will",
+    "everydays": [
+      "firm will",
+      "firm will",
+      "grit"
+    ],
+    "trueMeaningPair": {
+      "correct": "She showed great firm will.",
+      "flippedLogic": "She showed great doubt."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She showed great firm will.",
+        "flippedLogic": "She showed great doubt."
+      },
+      {
+        "correct": "His firm will helped him win.",
+        "flippedLogic": "His laziness helped him win."
+      },
+      {
+        "correct": "The team played with real grit.",
+        "flippedLogic": "The team played with real doubt."
+      }
+    ],
+    "decoys": [
+      "doubt",
+      "laziness"
+    ],
+    "hebrew": "נחישות"
   },
   {
     "lemma": "altogether",
@@ -24877,16 +24985,43 @@
     "hebrew": "היגיון"
   },
   {
-    "lemma": "controversial",
-    "level": 4,
-    "chillSentence": "They had a long argument about a controversial movie topic.",
-    "sharpSentence": "The new biotechnology protocol remains highly controversial among bioethicists and regulatory agencies.",
-    "l2Rephrase": "causing strong public disagreement",
-    "synonymDistractors": [
-      "widely accepted",
-      "universally proven"
+    "word": "controversial",
+    "difficulty": 4,
+    "sentences": [
+      "It was a controversial decision.",
+      "The film is very controversial.",
+      "He gave a controversial speech."
     ],
-    "l1Hebrew": "שנוי במחלוקת"
+    "plainMeaning": "causing many people to argue or disagree",
+    "everyday": "causing arguments",
+    "everydays": [
+      "disputed",
+      "disputed",
+      "disputed"
+    ],
+    "trueMeaningPair": {
+      "correct": "It was a disputed decision.",
+      "flippedLogic": "It was a calm decision."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It was a disputed decision.",
+        "flippedLogic": "It was a calm decision."
+      },
+      {
+        "correct": "The film is very disputed.",
+        "flippedLogic": "The film is very calm."
+      },
+      {
+        "correct": "He gave a disputed speech.",
+        "flippedLogic": "He gave a calm speech."
+      }
+    ],
+    "decoys": [
+      "popular",
+      "calm"
+    ],
+    "hebrew": "שנוי במחלוקת"
   },
   {
     "word": "raw",
@@ -27737,16 +27872,43 @@
     "l1Hebrew": "לצד"
   },
   {
-    "lemma": "unite",
-    "level": 4,
-    "chillSentence": "The community will unite to rebuild the park after the fire.",
-    "sharpSentence": "Catalysts help unite separate chemical precursors to form complex polymer chains during synthesis.",
-    "l2Rephrase": "To join together as one.",
-    "synonymDistractors": [
-      "To tear apart",
-      "To ignore completely"
+    "word": "unite",
+    "difficulty": 4,
+    "sentences": [
+      "The two clubs will unite next year.",
+      "A common goal can unite the team.",
+      "The country must unite against the danger."
     ],
-    "l1Hebrew": "לאחד"
+    "plainMeaning": "to join together to form one group or whole",
+    "everyday": "join together",
+    "everydays": [
+      "join",
+      "join",
+      "join"
+    ],
+    "trueMeaningPair": {
+      "correct": "The two clubs will join next year.",
+      "flippedLogic": "The two clubs will divide next year."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The two clubs will join next year.",
+        "flippedLogic": "The two clubs will divide next year."
+      },
+      {
+        "correct": "A common goal can join the team.",
+        "flippedLogic": "A common goal can divide the team."
+      },
+      {
+        "correct": "The country must join against the danger.",
+        "flippedLogic": "The country must leave against the danger."
+      }
+    ],
+    "decoys": [
+      "divide",
+      "leave"
+    ],
+    "hebrew": "לאחד"
   },
   {
     "word": "gently",
@@ -27788,16 +27950,43 @@
     "hebrew": "בעדינות"
   },
   {
-    "lemma": "compute",
-    "level": 4,
-    "chillSentence": "It takes a moment to compute the tip on my phone.",
-    "sharpSentence": "Supercomputers compute complex atmospheric models to predict severe weather patterns days in advance.",
-    "l2Rephrase": "To calculate a mathematical value.",
-    "synonymDistractors": [
-      "To guess randomly",
-      "To write down"
+    "word": "compute",
+    "difficulty": 4,
+    "sentences": [
+      "Can you compute the total cost?",
+      "The machine can compute the speed.",
+      "I will compute the average now."
     ],
-    "l1Hebrew": "לחשב"
+    "plainMeaning": "to find an answer by using numbers",
+    "everyday": "work out with numbers",
+    "everydays": [
+      "calculate",
+      "calculate",
+      "calculate"
+    ],
+    "trueMeaningPair": {
+      "correct": "Can you calculate the total cost?",
+      "flippedLogic": "Can you guess the total cost?"
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Can you calculate the total cost?",
+        "flippedLogic": "Can you guess the total cost?"
+      },
+      {
+        "correct": "The machine can calculate the speed.",
+        "flippedLogic": "The machine can forget the speed."
+      },
+      {
+        "correct": "I will calculate the average now.",
+        "flippedLogic": "I will forget the average now."
+      }
+    ],
+    "decoys": [
+      "guess",
+      "forget"
+    ],
+    "hebrew": "לחשב"
   },
   {
     "word": "wipe",
@@ -27995,16 +28184,43 @@
     "hebrew": "להשתעל"
   },
   {
-    "lemma": "hypothesis",
-    "level": 4,
-    "chillSentence": "Before starting the science project, we wrote down a simple hypothesis.",
-    "sharpSentence": "The principal investigator formulated a new hypothesis to account for the unexpected chemical reaction results.",
-    "l2Rephrase": "proposed explanation to test",
-    "synonymDistractors": [
-      "conclusion",
-      "fact"
+    "word": "hypothesis",
+    "difficulty": 4,
+    "sentences": [
+      "The scientist tested her hypothesis.",
+      "His hypothesis turned out to be wrong.",
+      "We need data to support the hypothesis."
     ],
-    "l1Hebrew": "השערה"
+    "plainMeaning": "an idea that is not yet proved but is used as a starting point",
+    "everyday": "idea to test",
+    "everydays": [
+      "guess",
+      "guess",
+      "guess"
+    ],
+    "trueMeaningPair": {
+      "correct": "The scientist tested her guess.",
+      "flippedLogic": "The scientist tested her fact."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The scientist tested her guess.",
+        "flippedLogic": "The scientist tested her fact."
+      },
+      {
+        "correct": "His guess turned out to be wrong.",
+        "flippedLogic": "His proof turned out to be wrong."
+      },
+      {
+        "correct": "We need data to support the guess.",
+        "flippedLogic": "We need data to support the fact."
+      }
+    ],
+    "decoys": [
+      "fact",
+      "proof"
+    ],
+    "hebrew": "השערה"
   },
   {
     "word": "royal",
