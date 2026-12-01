@@ -1,0 +1,274 @@
+[
+ {
+  "word": "respectively",
+  "sentences": [
+   "The boys are ten and twelve respectively.",
+   "Red and blue are my first and second choices respectively.",
+   "She won gold and silver respectively."
+  ],
+  "plainMeaning": "one for each thing named, in the same order",
+  "everyday": "each in order",
+  "everydays": [
+   "in that order",
+   "in that order",
+   "in that order"
+  ],
+  "hebrew": "בהתאמה",
+  "decoys": [
+   "rarely",
+   "together"
+  ],
+  "pairs": [
+   [
+    "The boys are ten and twelve in that order.",
+    "The boys are ten and twelve rarely."
+   ],
+   [
+    "Red and blue are my first and second choices in that order.",
+    "Red and blue are my first and second choices together."
+   ],
+   [
+    "She won gold and silver in that order.",
+    "She won gold and silver rarely."
+   ]
+  ]
+ },
+ {
+  "word": "versus",
+  "sentences": [
+   "It was Brazil versus Spain in the final.",
+   "The match is Haifa versus Tel Aviv.",
+   "Big versus small is the topic."
+  ],
+  "plainMeaning": "against, used for two sides in a game or fight",
+  "everyday": "against",
+  "everydays": [
+   "against",
+   "against",
+   "against"
+  ],
+  "hebrew": "נגד",
+  "decoys": [
+   "with",
+   "beside"
+  ],
+  "pairs": [
+   [
+    "It was Brazil against Spain in the final.",
+    "It was Brazil with Spain in the final."
+   ],
+   [
+    "The match is Haifa against Tel Aviv.",
+    "The match is Haifa beside Tel Aviv."
+   ],
+   [
+    "Big against small is the topic.",
+    "Big with small is the topic."
+   ]
+  ]
+ },
+ {
+  "word": "whichever",
+  "sentences": [
+   "Take whichever book you like.",
+   "Choose whichever seat is free.",
+   "Use whichever door is open."
+  ],
+  "plainMeaning": "any one of a group, no matter which",
+  "everyday": "any one that",
+  "everydays": [
+   "any",
+   "any",
+   "any"
+  ],
+  "hebrew": "איזה שלא",
+  "decoys": [
+   "neither",
+   "nothing"
+  ],
+  "pairs": [
+   [
+    "Take any book you like.",
+    "Take neither book you like."
+   ],
+   [
+    "Choose any seat is free.",
+    "Choose nothing seat is free."
+   ],
+   [
+    "Use any door is open.",
+    "Use neither door is open."
+   ]
+  ]
+ },
+ {
+  "word": "thereby",
+  "sentences": [
+   "He signed the form thereby accepting the rules.",
+   "She saved money thereby reducing her debt.",
+   "They cut costs thereby raising profit."
+  ],
+  "plainMeaning": "as a result of what was just done",
+  "everyday": "by doing that",
+  "everydays": [
+   "by doing so",
+   "by doing so",
+   "by doing so"
+  ],
+  "hebrew": "בכך",
+  "decoys": [
+   "rarely",
+   "never"
+  ],
+  "pairs": [
+   [
+    "He signed the form by doing so accepting the rules.",
+    "He signed the form never accepting the rules."
+   ],
+   [
+    "She saved money by doing so reducing her debt.",
+    "She saved money rarely reducing her debt."
+   ],
+   [
+    "They cut costs by doing so raising profit.",
+    "They cut costs never raising profit."
+   ]
+  ]
+ },
+ {
+  "word": "whereby",
+  "sentences": [
+   "They made a deal whereby both sides gain.",
+   "There is a rule whereby children enter free.",
+   "This is a system whereby everyone votes."
+  ],
+  "plainMeaning": "by which, used to describe a system or rule",
+  "everyday": "by which",
+  "everydays": [
+   "by which",
+   "by which",
+   "by which"
+  ],
+  "hebrew": "לפיו",
+  "decoys": [
+   "beside",
+   "without"
+  ],
+  "pairs": [
+   [
+    "They made a deal by which both sides gain.",
+    "They made a deal beside both sides gain."
+   ],
+   [
+    "There is a rule by which children enter free.",
+    "There is a rule without children enter free."
+   ],
+   [
+    "This is a system by which everyone votes.",
+    "This is a system without everyone votes."
+   ]
+  ]
+ },
+ {
+  "word": "onwards",
+  "sentences": [
+   "She walked onwards into the night.",
+   "From Monday onwards we start early.",
+   "The team pushed onwards despite the rain."
+  ],
+  "plainMeaning": "forward in space, or from a time and after",
+  "everyday": "further ahead",
+  "everydays": [
+   "forward",
+   "and after",
+   "forward"
+  ],
+  "hebrew": "הלאה",
+  "decoys": [
+   "backwards",
+   "never"
+  ],
+  "pairs": [
+   [
+    "She walked forward into the night.",
+    "She walked backwards into the night."
+   ],
+   [
+    "From Monday and after we start early.",
+    "From Monday never we start early."
+   ],
+   [
+    "The team pushed forward despite the rain.",
+    "The team pushed backwards despite the rain."
+   ]
+  ]
+ },
+ {
+  "word": "incline",
+  "sentences": [
+   "Please incline the screen a little.",
+   "He will incline his head to listen.",
+   "Workers incline the ramp toward the door."
+  ],
+  "plainMeaning": "to lean or bend something at a slant",
+  "everyday": "tilt",
+  "everydays": [
+   "tilt",
+   "tilt",
+   "tilt"
+  ],
+  "hebrew": "להטות",
+  "decoys": [
+   "straighten",
+   "lift"
+  ],
+  "pairs": [
+   [
+    "Please tilt the screen a little.",
+    "Please straighten the screen a little."
+   ],
+   [
+    "He will tilt his head to listen.",
+    "He will lift his head to listen."
+   ],
+   [
+    "Workers tilt the ramp toward the door.",
+    "Workers lift the ramp toward the door."
+   ]
+  ]
+ },
+ {
+  "word": "solute",
+  "sentences": [
+   "Salt is the solute in this mix.",
+   "The solute spreads through the water.",
+   "Sugar acts as one solute in tea."
+  ],
+  "plainMeaning": "a substance that is dissolved in a liquid",
+  "everyday": "dissolved substance",
+  "everydays": [
+   "dissolved matter",
+   "dissolved matter",
+   "dissolved matter"
+  ],
+  "hebrew": "מומס",
+  "decoys": [
+   "solvent",
+   "gas"
+  ],
+  "pairs": [
+   [
+    "Salt is the dissolved matter in this mix.",
+    "Salt is the gas in this mix."
+   ],
+   [
+    "The dissolved matter spreads through the water.",
+    "The gas spreads through the water."
+   ],
+   [
+    "Sugar acts as one dissolved matter in tea.",
+    "Sugar acts as one gas in tea."
+   ]
+  ]
+ }
+]

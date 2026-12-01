@@ -959,16 +959,43 @@
     "hebrew": "פרישה"
   },
   {
-    "lemma": "respectively",
-    "level": 4,
-    "chillSentence": "Tom and Anna are aged twelve and fourteen respectively.",
-    "sharpSentence": "The experimental groups A and B achieved success rates of eighty and ninety percent respectively.",
-    "l2Rephrase": "in the exact given order",
-    "synonymDistractors": [
-      "at the same time",
-      "without any exception"
+    "word": "respectively",
+    "difficulty": 4,
+    "sentences": [
+      "The boys are ten and twelve respectively.",
+      "Red and blue are my first and second choices respectively.",
+      "She won gold and silver respectively."
     ],
-    "l1Hebrew": "בהתאמה"
+    "plainMeaning": "one for each thing named, in the same order",
+    "everyday": "each in order",
+    "everydays": [
+      "in that order",
+      "in that order",
+      "in that order"
+    ],
+    "trueMeaningPair": {
+      "correct": "The boys are ten and twelve in that order.",
+      "flippedLogic": "The boys are ten and twelve rarely."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The boys are ten and twelve in that order.",
+        "flippedLogic": "The boys are ten and twelve rarely."
+      },
+      {
+        "correct": "Red and blue are my first and second choices in that order.",
+        "flippedLogic": "Red and blue are my first and second choices together."
+      },
+      {
+        "correct": "She won gold and silver in that order.",
+        "flippedLogic": "She won gold and silver rarely."
+      }
+    ],
+    "decoys": [
+      "rarely",
+      "together"
+    ],
+    "hebrew": "בהתאמה"
   },
   {
     "word": "variation",
@@ -18556,16 +18583,43 @@
     "hebrew": "לשקול"
   },
   {
-    "lemma": "versus",
-    "level": 4,
-    "chillSentence": "Tonight's big sports game is team cats versus dogs.",
-    "sharpSentence": "The study analyzes gene expression profiles in mutant versus wild-type organisms.",
-    "l2Rephrase": "against each other in contest",
-    "synonymDistractors": [
-      "working together jointly",
-      "following right behind"
+    "word": "versus",
+    "difficulty": 4,
+    "sentences": [
+      "It was Brazil versus Spain in the final.",
+      "The match is Haifa versus Tel Aviv.",
+      "Big versus small is the topic."
     ],
-    "l1Hebrew": "נגד"
+    "plainMeaning": "against, used for two sides in a game or fight",
+    "everyday": "against",
+    "everydays": [
+      "against",
+      "against",
+      "against"
+    ],
+    "trueMeaningPair": {
+      "correct": "It was Brazil against Spain in the final.",
+      "flippedLogic": "It was Brazil with Spain in the final."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It was Brazil against Spain in the final.",
+        "flippedLogic": "It was Brazil with Spain in the final."
+      },
+      {
+        "correct": "The match is Haifa against Tel Aviv.",
+        "flippedLogic": "The match is Haifa beside Tel Aviv."
+      },
+      {
+        "correct": "Big against small is the topic.",
+        "flippedLogic": "Big with small is the topic."
+      }
+    ],
+    "decoys": [
+      "with",
+      "beside"
+    ],
+    "hebrew": "נגד"
   },
   {
     "word": "deficit",

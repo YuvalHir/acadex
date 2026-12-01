@@ -4557,17 +4557,43 @@
     "hebrew": "התחלה"
   },
   {
-    "lemma": "onwards",
-    "level": 8,
-    "lemmaLanguage": "en",
-    "chillSentence": "From that sunny afternoon onwards, the two stray cats became best friends.",
-    "sharpSentence": "Data collection will proceed continuously from this fiscal quarter onwards.",
-    "l2Rephrase": "Moving forward in time or direction.",
-    "synonymDistractors": [
-      "looking backward",
-      "stopping completely"
+    "word": "onwards",
+    "difficulty": 8,
+    "sentences": [
+      "She walked onwards into the night.",
+      "From Monday onwards we start early.",
+      "The team pushed onwards despite the rain."
     ],
-    "l1Hebrew": "וְהָלְאָה"
+    "plainMeaning": "forward in space, or from a time and after",
+    "everyday": "further ahead",
+    "everydays": [
+      "forward",
+      "and after",
+      "forward"
+    ],
+    "trueMeaningPair": {
+      "correct": "She walked forward into the night.",
+      "flippedLogic": "She walked backwards into the night."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She walked forward into the night.",
+        "flippedLogic": "She walked backwards into the night."
+      },
+      {
+        "correct": "From Monday and after we start early.",
+        "flippedLogic": "From Monday never we start early."
+      },
+      {
+        "correct": "The team pushed forward despite the rain.",
+        "flippedLogic": "The team pushed backwards despite the rain."
+      }
+    ],
+    "decoys": [
+      "backwards",
+      "never"
+    ],
+    "hebrew": "הלאה"
   },
   {
     "word": "optical",

@@ -3801,17 +3801,43 @@
     "hebrew": "שכיחות"
   },
   {
-    "lemma": "incline",
-    "level": 7,
-    "span": "incline",
-    "chillSentence": "The hiking trail becomes a steep incline near the summit.",
-    "sharpSentence": "Gravity will cause the loose boulder to roll down the incline.",
-    "l2Rephrase": "a slope or slanted surface",
-    "synonymDistractors": [
-      "valley",
-      "plateau"
+    "word": "incline",
+    "difficulty": 7,
+    "sentences": [
+      "Please incline the screen a little.",
+      "He will incline his head to listen.",
+      "Workers incline the ramp toward the door."
     ],
-    "l1Hebrew": "מדרון"
+    "plainMeaning": "to lean or bend something at a slant",
+    "everyday": "tilt",
+    "everydays": [
+      "tilt",
+      "tilt",
+      "tilt"
+    ],
+    "trueMeaningPair": {
+      "correct": "Please tilt the screen a little.",
+      "flippedLogic": "Please straighten the screen a little."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Please tilt the screen a little.",
+        "flippedLogic": "Please straighten the screen a little."
+      },
+      {
+        "correct": "He will tilt his head to listen.",
+        "flippedLogic": "He will lift his head to listen."
+      },
+      {
+        "correct": "Workers tilt the ramp toward the door.",
+        "flippedLogic": "Workers lift the ramp toward the door."
+      }
+    ],
+    "decoys": [
+      "straighten",
+      "lift"
+    ],
+    "hebrew": "להטות"
   },
   {
     "word": "inclusion",

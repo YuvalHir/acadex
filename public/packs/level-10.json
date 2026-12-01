@@ -273,16 +273,43 @@
     "hebrew": "מסיס"
   },
   {
-    "lemma": "solute",
-    "level": 10,
-    "chillSentence": "Salt acts as the solute when you mix it into water.",
-    "sharpSentence": "The concentration of a solute determines the osmotic pressure across a semipermeable biological membrane.",
-    "l2Rephrase": "Substance dissolved in a liquid",
-    "synonymDistractors": [
-      "liquid solvent",
-      "solid mixture"
+    "word": "solute",
+    "difficulty": 10,
+    "sentences": [
+      "Salt is the solute in this mix.",
+      "The solute spreads through the water.",
+      "Sugar acts as one solute in tea."
     ],
-    "l1Hebrew": "מומס"
+    "plainMeaning": "a substance that is dissolved in a liquid",
+    "everyday": "dissolved substance",
+    "everydays": [
+      "dissolved matter",
+      "dissolved matter",
+      "dissolved matter"
+    ],
+    "trueMeaningPair": {
+      "correct": "Salt is the dissolved matter in this mix.",
+      "flippedLogic": "Salt is the gas in this mix."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Salt is the dissolved matter in this mix.",
+        "flippedLogic": "Salt is the gas in this mix."
+      },
+      {
+        "correct": "The dissolved matter spreads through the water.",
+        "flippedLogic": "The gas spreads through the water."
+      },
+      {
+        "correct": "Sugar acts as one dissolved matter in tea.",
+        "flippedLogic": "Sugar acts as one gas in tea."
+      }
+    ],
+    "decoys": [
+      "solvent",
+      "gas"
+    ],
+    "hebrew": "מומס"
   },
   {
     "word": "solvent",
@@ -2526,16 +2553,43 @@
     "hebrew": "תיאורטיקן"
   },
   {
-    "lemma": "thereby",
-    "level": 10,
-    "chillSentence": "She finished her work early, thereby gaining some extra free time.",
-    "sharpSentence": "The algorithm optimizes data routing, thereby reducing network latency across all distributed nodes.",
-    "l2Rephrase": "As a result of this action",
-    "synonymDistractors": [
-      "meanwhile",
-      "previously"
+    "word": "thereby",
+    "difficulty": 10,
+    "sentences": [
+      "He signed the form thereby accepting the rules.",
+      "She saved money thereby reducing her debt.",
+      "They cut costs thereby raising profit."
     ],
-    "l1Hebrew": "בכך"
+    "plainMeaning": "as a result of what was just done",
+    "everyday": "by doing that",
+    "everydays": [
+      "by doing so",
+      "by doing so",
+      "by doing so"
+    ],
+    "trueMeaningPair": {
+      "correct": "He signed the form by doing so accepting the rules.",
+      "flippedLogic": "He signed the form never accepting the rules."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He signed the form by doing so accepting the rules.",
+        "flippedLogic": "He signed the form never accepting the rules."
+      },
+      {
+        "correct": "She saved money by doing so reducing her debt.",
+        "flippedLogic": "She saved money rarely reducing her debt."
+      },
+      {
+        "correct": "They cut costs by doing so raising profit.",
+        "flippedLogic": "They cut costs never raising profit."
+      }
+    ],
+    "decoys": [
+      "rarely",
+      "never"
+    ],
+    "hebrew": "בכך"
   },
   {
     "word": "thermal",
@@ -5328,28 +5382,82 @@
     "hebrew": "חיטה"
   },
   {
-    "lemma": "whereby",
-    "level": 10,
-    "chillSentence": "They created a new rule whereby everyone shares the chores equally.",
-    "sharpSentence": "The university established a framework whereby external researchers can access secure databases.",
-    "l2Rephrase": "By which method or means.",
-    "synonymDistractors": [
-      "Even though",
-      "In case that"
+    "word": "whereby",
+    "difficulty": 10,
+    "sentences": [
+      "They made a deal whereby both sides gain.",
+      "There is a rule whereby children enter free.",
+      "This is a system whereby everyone votes."
     ],
-    "l1Hebrew": "באמצעותו"
+    "plainMeaning": "by which, used to describe a system or rule",
+    "everyday": "by which",
+    "everydays": [
+      "by which",
+      "by which",
+      "by which"
+    ],
+    "trueMeaningPair": {
+      "correct": "They made a deal by which both sides gain.",
+      "flippedLogic": "They made a deal beside both sides gain."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They made a deal by which both sides gain.",
+        "flippedLogic": "They made a deal beside both sides gain."
+      },
+      {
+        "correct": "There is a rule by which children enter free.",
+        "flippedLogic": "There is a rule without children enter free."
+      },
+      {
+        "correct": "This is a system by which everyone votes.",
+        "flippedLogic": "This is a system without everyone votes."
+      }
+    ],
+    "decoys": [
+      "beside",
+      "without"
+    ],
+    "hebrew": "לפיו"
   },
   {
-    "lemma": "whichever",
-    "level": 10,
-    "chillSentence": "Take whichever flavor of ice cream you prefer this afternoon.",
-    "sharpSentence": "The system automatically selects whichever protocol offers the lowest latency connection.",
-    "l2Rephrase": "Any one out of these options.",
-    "synonymDistractors": [
-      "Whatever thing",
-      "Whenever possible"
+    "word": "whichever",
+    "difficulty": 10,
+    "sentences": [
+      "Take whichever book you like.",
+      "Choose whichever seat is free.",
+      "Use whichever door is open."
     ],
-    "l1Hebrew": "יהא אשר יהא / איזה מהם ש..."
+    "plainMeaning": "any one of a group, no matter which",
+    "everyday": "any one that",
+    "everydays": [
+      "any",
+      "any",
+      "any"
+    ],
+    "trueMeaningPair": {
+      "correct": "Take any book you like.",
+      "flippedLogic": "Take neither book you like."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Take any book you like.",
+        "flippedLogic": "Take neither book you like."
+      },
+      {
+        "correct": "Choose any seat is free.",
+        "flippedLogic": "Choose nothing seat is free."
+      },
+      {
+        "correct": "Use any door is open.",
+        "flippedLogic": "Use neither door is open."
+      }
+    ],
+    "decoys": [
+      "neither",
+      "nothing"
+    ],
+    "hebrew": "איזה שלא"
   },
   {
     "word": "whoever",
