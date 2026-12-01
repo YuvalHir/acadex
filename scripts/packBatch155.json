@@ -1,0 +1,308 @@
+[
+ {
+  "word": "media",
+  "sentences": [
+   "The media reported the story at once.",
+   "The media loves a good scandal.",
+   "She spoke to the media after the game."
+  ],
+  "plainMeaning": "newspapers, television and websites that give news to the public",
+  "everyday": "news channels",
+  "everydays": [
+   "press",
+   "press",
+   "press"
+  ],
+  "hebrew": "תקשורת",
+  "decoys": [
+   "police",
+   "army"
+  ],
+  "pairs": [
+   [
+    "The press reported the story at once.",
+    "The police reported the story at once."
+   ],
+   [
+    "The press loves a good scandal.",
+    "The army loves a good scandal."
+   ],
+   [
+    "She spoke to the press after the game.",
+    "She spoke to the police after the game."
+   ]
+  ]
+ },
+ {
+  "word": "micro",
+  "sentences": [
+   "She got a micro loan to start a shop.",
+   "Soil holds micro-organisms.",
+   "The micro chip fits on a fingertip."
+  ],
+  "plainMeaning": "very small",
+  "everyday": "very small",
+  "everydays": [
+   "tiny",
+   "tiny",
+   "tiny"
+  ],
+  "hebrew": "זעיר",
+  "decoys": [
+   "giant",
+   "heavy"
+  ],
+  "pairs": [
+   [
+    "She got a tiny loan to start a shop.",
+    "She got a giant loan to start a shop."
+   ],
+   [
+    "Soil holds tiny-organisms.",
+    "Soil holds giant-organisms."
+   ],
+   [
+    "The tiny chip fits on a fingertip.",
+    "The giant chip fits on a fingertip."
+   ]
+  ]
+ },
+ {
+  "word": "mid",
+  "sentences": [
+   "She sat in the mid row.",
+   "The mid part of the book is slow.",
+   "Take the mid lane on the road."
+  ],
+  "plainMeaning": "in the center of something",
+  "everyday": "center",
+  "everydays": [
+   "center",
+   "center",
+   "center"
+  ],
+  "hebrew": "אמצע",
+  "decoys": [
+   "front",
+   "back"
+  ],
+  "pairs": [
+   [
+    "She sat in the center row.",
+    "She sat in the front row."
+   ],
+   [
+    "The center part of the book is slow.",
+    "The back part of the book is slow."
+   ],
+   [
+    "Take the center lane on the road.",
+    "Take the front lane on the road."
+   ]
+  ]
+ },
+ {
+  "word": "morphology",
+  "sentences": [
+   "She studies morphology at the university.",
+   "The course covers morphology and grammar.",
+   "His book is about English morphology."
+  ],
+  "plainMeaning": "the study of how words are formed",
+  "everyday": "word-form study",
+  "everydays": [
+   "word-form study",
+   "word-form study",
+   "word-form study"
+  ],
+  "hebrew": "מורפולוגיה",
+  "decoys": [
+   "cooking",
+   "music"
+  ],
+  "pairs": [
+   [
+    "She studies word-form study at the university.",
+    "She studies cooking at the university."
+   ],
+   [
+    "The course covers word-form study and grammar.",
+    "The course covers music and grammar."
+   ],
+   [
+    "His book is about English word-form study.",
+    "His book is about English music."
+   ]
+  ]
+ },
+ {
+  "word": "multi",
+  "sentences": [
+   "This is a multi-purpose tool.",
+   "She lives in a multi-story house.",
+   "The firm hired a multi-skilled worker."
+  ],
+  "plainMeaning": "many, or more than one",
+  "everyday": "many",
+  "everydays": [
+   "many",
+   "many",
+   "many"
+  ],
+  "hebrew": "רב",
+  "decoys": [
+   "single",
+   "empty"
+  ],
+  "pairs": [
+   [
+    "This is a many-purpose tool.",
+    "This is a single-purpose tool."
+   ],
+   [
+    "She lives in a many-story house.",
+    "She lives in a single-story house."
+   ],
+   [
+    "The firm hired a many-skilled worker.",
+    "The firm hired a single-skilled worker."
+   ]
+  ]
+ },
+ {
+  "word": "neo",
+  "sentences": [
+   "The building has a neo-classical front.",
+   "He joined a neo-folk band.",
+   "They love neo-soul music."
+  ],
+  "plainMeaning": "new, or a new form of something",
+  "everyday": "new",
+  "everydays": [
+   "new",
+   "new",
+   "new"
+  ],
+  "hebrew": "חדש",
+  "decoys": [
+   "old",
+   "dead"
+  ],
+  "pairs": [
+   [
+    "The building has a new-classical front.",
+    "The building has a dead-classical front."
+   ],
+   [
+    "He joined a new-folk band.",
+    "He joined a dead-folk band."
+   ],
+   [
+    "They love new-soul music.",
+    "They love dead-soul music."
+   ]
+  ]
+ },
+ {
+  "word": "non",
+  "sentences": [
+   "She works for a non-profit group.",
+   "This pan is non-stick.",
+   "The club is open to non-members too."
+  ],
+  "plainMeaning": "not, used before a word",
+  "everyday": "not",
+  "everydays": [
+   "not-for",
+   "not",
+   "not"
+  ],
+  "hebrew": "לא",
+  "decoys": [
+   "very",
+   "most"
+  ],
+  "pairs": [
+   [
+    "She works for a not-for-profit group.",
+    "She works for a very-profit group."
+   ],
+   [
+    "This pan is not-stick.",
+    "This pan is very-stick."
+   ],
+   [
+    "The club is open to not-members too.",
+    "The club is open to most-members too."
+   ]
+  ]
+ },
+ {
+  "word": "orient",
+  "sentences": [
+   "She will orient the new students.",
+   "They orient each new worker on day one.",
+   "A map helps orient visitors in the city."
+  ],
+  "plainMeaning": "to show someone how a place or job works",
+  "everyday": "guide",
+  "everydays": [
+   "guide",
+   "guide",
+   "guide"
+  ],
+  "hebrew": "להכווין",
+  "decoys": [
+   "confuse",
+   "ignore"
+  ],
+  "pairs": [
+   [
+    "She will guide the new students.",
+    "She will confuse the new students."
+   ],
+   [
+    "They guide each new worker on day one.",
+    "They ignore each new worker on day one."
+   ],
+   [
+    "A map helps guide visitors in the city.",
+    "A map helps confuse visitors in the city."
+   ]
+  ]
+ },
+ {
+  "word": "par",
+  "sentences": [
+   "She is on a par with the best.",
+   "His work was below par this week.",
+   "I feel a bit under par today."
+  ],
+  "plainMeaning": "the usual or average level",
+  "everyday": "normal level",
+  "everydays": [
+   "level",
+   "standard",
+   "standard"
+  ],
+  "hebrew": "שווה",
+  "decoys": [
+   "peak",
+   "top"
+  ],
+  "pairs": [
+   [
+    "She is on a level with the best.",
+    "She is on a peak with the best."
+   ],
+   [
+    "His work was below standard this week.",
+    "His work was below top this week."
+   ],
+   [
+    "I feel a bit under standard today.",
+    "I feel a bit under top today."
+   ]
+  ]
+ }
+]

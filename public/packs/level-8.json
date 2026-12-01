@@ -1808,16 +1808,43 @@
     "hebrew": "מכני"
   },
   {
-    "lemma": "media",
-    "level": 8,
-    "chillSentence": "Social media platforms change how people communicate every single day.",
-    "sharpSentence": "Bacterial growth media must contain essential nutrients to support rapid colony expansion.",
-    "l2Rephrase": "mass communication channels",
-    "synonymDistractors": [
-      "medals",
-      "methods"
+    "word": "media",
+    "difficulty": 8,
+    "sentences": [
+      "The media reported the story at once.",
+      "The media loves a good scandal.",
+      "She spoke to the media after the game."
     ],
-    "l1Hebrew": "מדיה"
+    "plainMeaning": "newspapers, television and websites that give news to the public",
+    "everyday": "news channels",
+    "everydays": [
+      "press",
+      "press",
+      "press"
+    ],
+    "trueMeaningPair": {
+      "correct": "The press reported the story at once.",
+      "flippedLogic": "The police reported the story at once."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The press reported the story at once.",
+        "flippedLogic": "The police reported the story at once."
+      },
+      {
+        "correct": "The press loves a good scandal.",
+        "flippedLogic": "The army loves a good scandal."
+      },
+      {
+        "correct": "She spoke to the press after the game.",
+        "flippedLogic": "She spoke to the police after the game."
+      }
+    ],
+    "decoys": [
+      "police",
+      "army"
+    ],
+    "hebrew": "תקשורת"
   },
   {
     "word": "mediate",
@@ -2205,28 +2232,82 @@
     "hebrew": "מתודולוגיה"
   },
   {
-    "lemma": "micro",
-    "level": 8,
-    "chillSentence": "She bought a micro bag that barely fits her keys.",
-    "sharpSentence": "Micro fractures in the aerospace alloy compromised the structural integrity of the wing.",
-    "l2Rephrase": "extremely small scale",
-    "synonymDistractors": [
-      "very massive",
-      "average medium"
+    "word": "micro",
+    "difficulty": 8,
+    "sentences": [
+      "She got a micro loan to start a shop.",
+      "Soil holds micro-organisms.",
+      "The micro chip fits on a fingertip."
     ],
-    "l1Hebrew": "מיקרו"
+    "plainMeaning": "very small",
+    "everyday": "very small",
+    "everydays": [
+      "tiny",
+      "tiny",
+      "tiny"
+    ],
+    "trueMeaningPair": {
+      "correct": "She got a tiny loan to start a shop.",
+      "flippedLogic": "She got a giant loan to start a shop."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She got a tiny loan to start a shop.",
+        "flippedLogic": "She got a giant loan to start a shop."
+      },
+      {
+        "correct": "Soil holds tiny-organisms.",
+        "flippedLogic": "Soil holds giant-organisms."
+      },
+      {
+        "correct": "The tiny chip fits on a fingertip.",
+        "flippedLogic": "The giant chip fits on a fingertip."
+      }
+    ],
+    "decoys": [
+      "giant",
+      "heavy"
+    ],
+    "hebrew": "זעיר"
   },
   {
-    "lemma": "mid",
-    "level": 8,
-    "chillSentence": "We met up for coffee in the mid afternoon hours.",
-    "sharpSentence": "The mid tier servers handled standard web traffic before the heavy load spike.",
-    "l2Rephrase": "middle position or period",
-    "synonymDistractors": [
-      "extreme end",
-      "starting point"
+    "word": "mid",
+    "difficulty": 8,
+    "sentences": [
+      "She sat in the mid row.",
+      "The mid part of the book is slow.",
+      "Take the mid lane on the road."
     ],
-    "l1Hebrew": "אמצע"
+    "plainMeaning": "in the center of something",
+    "everyday": "center",
+    "everydays": [
+      "center",
+      "center",
+      "center"
+    ],
+    "trueMeaningPair": {
+      "correct": "She sat in the center row.",
+      "flippedLogic": "She sat in the front row."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She sat in the center row.",
+        "flippedLogic": "She sat in the front row."
+      },
+      {
+        "correct": "The center part of the book is slow.",
+        "flippedLogic": "The back part of the book is slow."
+      },
+      {
+        "correct": "Take the center lane on the road.",
+        "flippedLogic": "Take the front lane on the road."
+      }
+    ],
+    "decoys": [
+      "front",
+      "back"
+    ],
+    "hebrew": "אמצע"
   },
   {
     "word": "migrate",
@@ -2955,17 +3036,43 @@
     "hebrew": "מורפולוגי"
   },
   {
-    "lemma": "morphology",
-    "level": 8,
-    "chill": null,
-    "chillSentence": "We studied word morphology in linguistics class to learn how prefixes work.",
-    "sharpSentence": "The study of insect morphology reveals how external physical structures evolve to match environmental niches.",
-    "l2Rephrase": "study of forms and structures",
-    "synonymDistractors": [
-      "syntax rules",
-      "phonetic sounds"
+    "word": "morphology",
+    "difficulty": 8,
+    "sentences": [
+      "She studies morphology at the university.",
+      "The course covers morphology and grammar.",
+      "His book is about English morphology."
     ],
-    "l1Hebrew": "מורפולוגיה / תצורת המילים"
+    "plainMeaning": "the study of how words are formed",
+    "everyday": "word-form study",
+    "everydays": [
+      "word-form study",
+      "word-form study",
+      "word-form study"
+    ],
+    "trueMeaningPair": {
+      "correct": "She studies word-form study at the university.",
+      "flippedLogic": "She studies cooking at the university."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She studies word-form study at the university.",
+        "flippedLogic": "She studies cooking at the university."
+      },
+      {
+        "correct": "The course covers word-form study and grammar.",
+        "flippedLogic": "The course covers music and grammar."
+      },
+      {
+        "correct": "His book is about English word-form study.",
+        "flippedLogic": "His book is about English music."
+      }
+    ],
+    "decoys": [
+      "cooking",
+      "music"
+    ],
+    "hebrew": "מורפולוגיה"
   },
   {
     "word": "mortality",
@@ -3085,17 +3192,43 @@
     "hebrew": "מניע"
   },
   {
-    "lemma": "multi",
-    "level": 8,
-    "qecStatus": "ready",
-    "chillSentence": "She bought a multi-pack of colorful notebooks for the school year.",
-    "sharpSentence": "The multi-tier architecture ensures high availability and load balancing across all servers.",
-    "l2Rephrase": "Consisting of many parts",
-    "synonymDistractors": [
-      "Single unit",
-      "Half empty"
+    "word": "multi",
+    "difficulty": 8,
+    "sentences": [
+      "This is a multi-purpose tool.",
+      "She lives in a multi-story house.",
+      "The firm hired a multi-skilled worker."
     ],
-    "l1Hebrew": "רב"
+    "plainMeaning": "many, or more than one",
+    "everyday": "many",
+    "everydays": [
+      "many",
+      "many",
+      "many"
+    ],
+    "trueMeaningPair": {
+      "correct": "This is a many-purpose tool.",
+      "flippedLogic": "This is a single-purpose tool."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "This is a many-purpose tool.",
+        "flippedLogic": "This is a single-purpose tool."
+      },
+      {
+        "correct": "She lives in a many-story house.",
+        "flippedLogic": "She lives in a single-story house."
+      },
+      {
+        "correct": "The firm hired a many-skilled worker.",
+        "flippedLogic": "The firm hired a single-skilled worker."
+      }
+    ],
+    "decoys": [
+      "single",
+      "empty"
+    ],
+    "hebrew": "רב"
   },
   {
     "word": "multinational",
@@ -3483,16 +3616,43 @@
     "hebrew": "הכרח"
   },
   {
-    "lemma": "neo",
-    "level": 8,
-    "chillSentence": "That cinema downtown specializes in screening classic neo noir films.",
-    "sharpSentence": "The neo conservative economic policies shifted taxation burdens toward middle-class households.",
-    "l2Rephrase": "New or revived form.",
-    "synonymDistractors": [
-      "ancient",
-      "foreign"
+    "word": "neo",
+    "difficulty": 8,
+    "sentences": [
+      "The building has a neo-classical front.",
+      "He joined a neo-folk band.",
+      "They love neo-soul music."
     ],
-    "l1Hebrew": "נאו"
+    "plainMeaning": "new, or a new form of something",
+    "everyday": "new",
+    "everydays": [
+      "new",
+      "new",
+      "new"
+    ],
+    "trueMeaningPair": {
+      "correct": "The building has a new-classical front.",
+      "flippedLogic": "The building has a dead-classical front."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The building has a new-classical front.",
+        "flippedLogic": "The building has a dead-classical front."
+      },
+      {
+        "correct": "He joined a new-folk band.",
+        "flippedLogic": "He joined a dead-folk band."
+      },
+      {
+        "correct": "They love new-soul music.",
+        "flippedLogic": "They love dead-soul music."
+      }
+    ],
+    "decoys": [
+      "old",
+      "dead"
+    ],
+    "hebrew": "חדש"
   },
   {
     "word": "nest",
@@ -3919,16 +4079,43 @@
     "hebrew": "סמלי"
   },
   {
-    "lemma": "non",
-    "level": 8,
-    "chillSentence": "He follows a strict non-dairy diet for his health.",
-    "sharpSentence": "Non-compliance with safety regulations results in immediate laboratory suspension.",
-    "l2Rephrase": "Prefix indicating negation or absence.",
-    "synonymDistractors": [
-      "fully active",
-      "completely positive"
+    "word": "non",
+    "difficulty": 8,
+    "sentences": [
+      "She works for a non-profit group.",
+      "This pan is non-stick.",
+      "The club is open to non-members too."
     ],
-    "l1Hebrew": "לא-"
+    "plainMeaning": "not, used before a word",
+    "everyday": "not",
+    "everydays": [
+      "not-for",
+      "not",
+      "not"
+    ],
+    "trueMeaningPair": {
+      "correct": "She works for a not-for-profit group.",
+      "flippedLogic": "She works for a very-profit group."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She works for a not-for-profit group.",
+        "flippedLogic": "She works for a very-profit group."
+      },
+      {
+        "correct": "This pan is not-stick.",
+        "flippedLogic": "This pan is very-stick."
+      },
+      {
+        "correct": "The club is open to not-members too.",
+        "flippedLogic": "The club is open to most-members too."
+      }
+    ],
+    "decoys": [
+      "very",
+      "most"
+    ],
+    "hebrew": "לא"
   },
   {
     "word": "nonetheless",
@@ -4852,16 +5039,43 @@
     "hebrew": "אורגניזם"
   },
   {
-    "lemma": "orient",
-    "level": 8,
-    "chillSentence": "Use the map to orient yourself before hiking the trail.",
-    "sharpSentence": "Researchers must orient the microscopic lens carefully to capture the cellular details.",
-    "l2Rephrase": "to find direction or position",
-    "synonymDistractors": [
-      "to confuse",
-      "to obscure"
+    "word": "orient",
+    "difficulty": 8,
+    "sentences": [
+      "She will orient the new students.",
+      "They orient each new worker on day one.",
+      "A map helps orient visitors in the city."
     ],
-    "l1Hebrew": "לְהַכְוִין"
+    "plainMeaning": "to show someone how a place or job works",
+    "everyday": "guide",
+    "everydays": [
+      "guide",
+      "guide",
+      "guide"
+    ],
+    "trueMeaningPair": {
+      "correct": "She will guide the new students.",
+      "flippedLogic": "She will confuse the new students."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She will guide the new students.",
+        "flippedLogic": "She will confuse the new students."
+      },
+      {
+        "correct": "They guide each new worker on day one.",
+        "flippedLogic": "They ignore each new worker on day one."
+      },
+      {
+        "correct": "A map helps guide visitors in the city.",
+        "flippedLogic": "A map helps confuse visitors in the city."
+      }
+    ],
+    "decoys": [
+      "confuse",
+      "ignore"
+    ],
+    "hebrew": "להכווין"
   },
   {
     "word": "orientation",
@@ -5249,17 +5463,43 @@
     "hebrew": "כואב"
   },
   {
-    "lemma": "par",
-    "level": 8,
-    "levelInteger": 8,
-    "chillSentence": "My golf score today was right on par with usual.",
-    "sharpSentence": "Employee salaries should remain on par with current market inflation rates.",
-    "l2Rephrase": "Equal to a standard level.",
-    "synonymDistractors": [
-      "Superior",
-      "Deficit"
+    "word": "par",
+    "difficulty": 8,
+    "sentences": [
+      "She is on a par with the best.",
+      "His work was below par this week.",
+      "I feel a bit under par today."
     ],
-    "l1Hebrew": "רמה ממוצעת"
+    "plainMeaning": "the usual or average level",
+    "everyday": "normal level",
+    "everydays": [
+      "level",
+      "standard",
+      "standard"
+    ],
+    "trueMeaningPair": {
+      "correct": "She is on a level with the best.",
+      "flippedLogic": "She is on a peak with the best."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is on a level with the best.",
+        "flippedLogic": "She is on a peak with the best."
+      },
+      {
+        "correct": "His work was below standard this week.",
+        "flippedLogic": "His work was below top this week."
+      },
+      {
+        "correct": "I feel a bit under standard today.",
+        "flippedLogic": "I feel a bit under top today."
+      }
+    ],
+    "decoys": [
+      "peak",
+      "top"
+    ],
+    "hebrew": "שווה"
   },
   {
     "word": "paradigm",
