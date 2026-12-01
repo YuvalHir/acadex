@@ -7,9 +7,9 @@
    "The camera takes thermal pictures."
   ],
   "plainMeaning": "relating to heat or temperature",
-  "everyday": "of heat",
+  "everyday": "warm",
   "everydays": [
-   "heat-keeping",
+   "warm",
    "hot",
    "heat"
   ],
@@ -20,7 +20,7 @@
   ],
   "pairs": [
    [
-    "She wore heat-keeping underwear in winter.",
+    "She wore warm underwear in winter.",
     "She wore sound underwear in winter."
    ],
    [
@@ -41,11 +41,11 @@
    "The tropical storm hit the coast."
   ],
   "plainMeaning": "relating to the hot and wet regions near the equator",
-  "everyday": "hot and wet, like near the equator",
+  "everyday": "sunny",
   "everydays": [
+   "sunny",
    "hot",
-   "hot",
-   "hot-weather"
+   "warm-weather"
   ],
   "hebrew": "טרופי",
   "decoys": [
@@ -54,7 +54,7 @@
   ],
   "pairs": [
    [
-    "They spent a week on a hot island.",
+    "They spent a week on a sunny island.",
     "They spent a week on an arctic island."
    ],
    [
@@ -62,7 +62,7 @@
     "Bananas grow in arctic places."
    ],
    [
-    "The hot-weather storm hit the coast.",
+    "The warm-weather storm hit the coast.",
     "The arctic storm hit the coast."
    ]
   ]
@@ -245,11 +245,11 @@
    "The polar night lasts for months."
   ],
   "plainMeaning": "relating to the North or South Pole",
-  "everyday": "of the far north or south",
+  "everyday": "arctic",
   "everydays": [
-   "icy",
-   "icy",
-   "icy"
+   "arctic",
+   "arctic",
+   "arctic"
   ],
   "hebrew": "קוטבי",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "The icy bear walked across the ice.",
+    "The arctic bear walked across the ice.",
     "The tropical bear walked across the ice."
    ],
    [
-    "Scientists study the icy ice.",
+    "Scientists study the arctic ice.",
     "Scientists study the local ice."
    ],
    [
-    "The icy night lasts for months.",
+    "The arctic night lasts for months.",
     "The tropical night lasts for months."
    ]
   ]
@@ -381,10 +381,10 @@
    "We need a plan, not a reactive response."
   ],
   "plainMeaning": "tending to react quickly to something",
-  "everyday": "quick to react",
+  "everyday": "unstable",
   "everydays": [
-   "quick-changing",
-   "quick to respond",
+   "unstable",
+   "jumpy",
    "knee-jerk"
   ],
   "hebrew": "תגובתי",
@@ -394,11 +394,11 @@
   ],
   "pairs": [
    [
-    "Sodium is a highly quick-changing metal.",
+    "Sodium is a highly unstable metal.",
     "Sodium is a highly inactive metal."
    ],
    [
-    "The dog is quick to respond around strangers.",
+    "The dog is jumpy around strangers.",
     "The dog is calm around strangers."
    ],
    [

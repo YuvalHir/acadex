@@ -443,27 +443,27 @@
       "The polar night lasts for months."
     ],
     "plainMeaning": "relating to the North or South Pole",
-    "everyday": "of the far north or south",
+    "everyday": "arctic",
     "everydays": [
-      "icy",
-      "icy",
-      "icy"
+      "arctic",
+      "arctic",
+      "arctic"
     ],
     "trueMeaningPair": {
-      "correct": "The icy bear walked across the ice.",
+      "correct": "The arctic bear walked across the ice.",
       "flippedLogic": "The tropical bear walked across the ice."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The icy bear walked across the ice.",
+        "correct": "The arctic bear walked across the ice.",
         "flippedLogic": "The tropical bear walked across the ice."
       },
       {
-        "correct": "Scientists study the icy ice.",
+        "correct": "Scientists study the arctic ice.",
         "flippedLogic": "Scientists study the local ice."
       },
       {
-        "correct": "The icy night lasts for months.",
+        "correct": "The arctic night lasts for months.",
         "flippedLogic": "The tropical night lasts for months."
       }
     ],
@@ -2893,23 +2893,23 @@
       "We need a plan, not a reactive response."
     ],
     "plainMeaning": "tending to react quickly to something",
-    "everyday": "quick to react",
+    "everyday": "unstable",
     "everydays": [
-      "quick-changing",
-      "quick to respond",
+      "unstable",
+      "jumpy",
       "knee-jerk"
     ],
     "trueMeaningPair": {
-      "correct": "Sodium is a highly quick-changing metal.",
+      "correct": "Sodium is a highly unstable metal.",
       "flippedLogic": "Sodium is a highly inactive metal."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Sodium is a highly quick-changing metal.",
+        "correct": "Sodium is a highly unstable metal.",
         "flippedLogic": "Sodium is a highly inactive metal."
       },
       {
-        "correct": "The dog is quick to respond around strangers.",
+        "correct": "The dog is jumpy around strangers.",
         "flippedLogic": "The dog is calm around strangers."
       },
       {
@@ -3283,27 +3283,27 @@
       "The patient suffered a sudden regression."
     ],
     "plainMeaning": "a return to an earlier, worse or less developed state",
-    "everyday": "return to an earlier worse state",
+    "everyday": "relapse",
     "everydays": [
-      "step backward",
-      "step backward",
-      "step backward"
+      "relapse",
+      "slump",
+      "relapse"
     ],
     "trueMeaningPair": {
-      "correct": "The child showed step backward after the move.",
+      "correct": "The child showed relapse after the move.",
       "flippedLogic": "The child showed progress after the move."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The child showed step backward after the move.",
+        "correct": "The child showed relapse after the move.",
         "flippedLogic": "The child showed progress after the move."
       },
       {
-        "correct": "Economists fear a step backward in growth.",
+        "correct": "Economists fear a slump in growth.",
         "flippedLogic": "Economists fear a progress in growth."
       },
       {
-        "correct": "The patient suffered a sudden step backward.",
+        "correct": "The patient suffered a sudden relapse.",
         "flippedLogic": "The patient suffered a sudden recovery."
       }
     ],
@@ -4121,27 +4121,27 @@
       "Political rhetoric can hide the truth."
     ],
     "plainMeaning": "the art of speaking or writing in a way that persuades",
-    "everyday": "skill of persuasive speaking",
+    "everyday": "speechmaking",
     "everydays": [
-      "persuasive speech",
-      "art of persuasive speech",
-      "persuasive speech"
+      "speechmaking",
+      "public speaking",
+      "spin"
     ],
     "trueMeaningPair": {
-      "correct": "The speech was full of angry persuasive speech.",
+      "correct": "The speech was full of angry speechmaking.",
       "flippedLogic": "The speech was full of angry silence."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The speech was full of angry persuasive speech.",
+        "correct": "The speech was full of angry speechmaking.",
         "flippedLogic": "The speech was full of angry silence."
       },
       {
-        "correct": "He studied art of persuasive speech at college.",
+        "correct": "He studied public speaking at college.",
         "flippedLogic": "He studied silence at college."
       },
       {
-        "correct": "Political persuasive speech can hide the truth.",
+        "correct": "Political spin can hide the truth.",
         "flippedLogic": "Political silence can hide the truth."
       }
     ],
@@ -4389,23 +4389,23 @@
       "The wheel completes one full rotation per minute."
     ],
     "plainMeaning": "the movement of turning around a central point",
-    "everyday": "turning around a center",
+    "everyday": "spinning",
     "everydays": [
-      "turning",
-      "changing in turn",
+      "spinning",
+      "cycling",
       "turn"
     ],
     "trueMeaningPair": {
-      "correct": "The turning of the Earth causes day and night.",
+      "correct": "The spinning of the Earth causes day and night.",
       "flippedLogic": "The pause of the Earth causes day and night."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The turning of the Earth causes day and night.",
+        "correct": "The spinning of the Earth causes day and night.",
         "flippedLogic": "The pause of the Earth causes day and night."
       },
       {
-        "correct": "Farmers use crop changing in turn to protect the soil.",
+        "correct": "Farmers use crop cycling to protect the soil.",
         "flippedLogic": "Farmers use crop pause to protect the soil."
       },
       {
@@ -4937,27 +4937,27 @@
       "The strange sensation faded quickly."
     ],
     "plainMeaning": "a physical feeling that you get through your body",
-    "everyday": "physical feeling",
+    "everyday": "feeling",
     "everydays": [
-      "physical feeling",
-      "physical feeling",
-      "physical feeling"
+      "feeling",
+      "feeling",
+      "feeling"
     ],
     "trueMeaningPair": {
-      "correct": "She felt a burning physical feeling in her hand.",
+      "correct": "She felt a burning feeling in her hand.",
       "flippedLogic": "She felt a burning numbness in her hand."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She felt a burning physical feeling in her hand.",
+        "correct": "She felt a burning feeling in her hand.",
         "flippedLogic": "She felt a burning numbness in her hand."
       },
       {
-        "correct": "The cold water gave a pleasant physical feeling.",
+        "correct": "The cold water gave a pleasant feeling.",
         "flippedLogic": "The cold water gave a pleasant thought."
       },
       {
-        "correct": "The strange physical feeling faded quickly.",
+        "correct": "The strange feeling faded quickly.",
         "flippedLogic": "The strange numbness faded quickly."
       }
     ],
@@ -5010,27 +5010,27 @@
       "The device has strong sensitivity."
     ],
     "plainMeaning": "the quality of reacting strongly or being easily affected",
-    "everyday": "ability to feel or react easily",
+    "everyday": "tact",
     "everydays": [
-      "care for feelings",
-      "easy reaction",
-      "easy reaction"
+      "tact",
+      "responsiveness",
+      "responsiveness"
     ],
     "trueMeaningPair": {
-      "correct": "She handled the matter with great care for feelings.",
+      "correct": "She handled the matter with great tact.",
       "flippedLogic": "She handled the matter with great toughness."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She handled the matter with great care for feelings.",
+        "correct": "She handled the matter with great tact.",
         "flippedLogic": "She handled the matter with great toughness."
       },
       {
-        "correct": "His skin shows high easy reaction to light.",
+        "correct": "His skin shows high responsiveness to light.",
         "flippedLogic": "His skin shows high toughness to light."
       },
       {
-        "correct": "The device has strong easy reaction.",
+        "correct": "The device has strong responsiveness.",
         "flippedLogic": "The device has strong ignorance."
       }
     ],
@@ -5720,27 +5720,27 @@
       "He wrote a book about slavery."
     ],
     "plainMeaning": "the system of owning people and forcing them to work",
-    "everyday": "owning people as property",
+    "everyday": "bondage",
     "everydays": [
-      "owning of people",
-      "owning of people",
-      "owning of people"
+      "bondage",
+      "bondage",
+      "bondage"
     ],
     "trueMeaningPair": {
-      "correct": "The country abolished owning of people.",
+      "correct": "The country abolished bondage.",
       "flippedLogic": "The country abolished freedom."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The country abolished owning of people.",
+        "correct": "The country abolished bondage.",
         "flippedLogic": "The country abolished freedom."
       },
       {
-        "correct": "Centuries of owning of people caused great suffering.",
+        "correct": "Centuries of bondage caused great suffering.",
         "flippedLogic": "Centuries of freedom caused great suffering."
       },
       {
-        "correct": "He wrote a book about owning of people.",
+        "correct": "He wrote a book about bondage.",
         "flippedLogic": "He wrote a book about freedom."
       }
     ],

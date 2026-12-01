@@ -86,19 +86,19 @@
       "Dogs must socialize with other dogs when young."
     ],
     "plainMeaning": "to spend time with other people in a friendly way",
-    "everyday": "mix with other people",
+    "everyday": "mingle",
     "everydays": [
-      "mix with others",
       "mingle",
-      "mix with others"
+      "mingle",
+      "mingle"
     ],
     "trueMeaningPair": {
-      "correct": "Children need time to mix with others after class.",
+      "correct": "Children need time to mingle after class.",
       "flippedLogic": "Children need time to hide after class."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Children need time to mix with others after class.",
+        "correct": "Children need time to mingle after class.",
         "flippedLogic": "Children need time to hide after class."
       },
       {
@@ -106,7 +106,7 @@
         "flippedLogic": "She likes to argue at parties."
       },
       {
-        "correct": "Dogs must mix with others with other dogs when young.",
+        "correct": "Dogs must mingle with other dogs when young.",
         "flippedLogic": "Dogs must argue with other dogs when young."
       }
     ],
@@ -356,27 +356,27 @@
       "The team lost its sponsorship."
     ],
     "plainMeaning": "financial support given by a company in return for publicity",
-    "everyday": "money support from a company",
+    "everyday": "funding",
     "everydays": [
-      "paid backing",
-      "paid backing",
-      "paid backing"
+      "funding",
+      "funding",
+      "funding"
     ],
     "trueMeaningPair": {
-      "correct": "The race received generous paid backing.",
+      "correct": "The race received generous funding.",
       "flippedLogic": "The race received generous theft."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The race received generous paid backing.",
+        "correct": "The race received generous funding.",
         "flippedLogic": "The race received generous theft."
       },
       {
-        "correct": "Her paid backing deal covers all travel costs.",
+        "correct": "Her funding deal covers all travel costs.",
         "flippedLogic": "Her tax deal covers all travel costs."
       },
       {
-        "correct": "The team lost its paid backing.",
+        "correct": "The team lost its funding.",
         "flippedLogic": "The team lost its tax."
       }
     ],
@@ -468,27 +468,27 @@
       "We need to stabilize the shelf first."
     ],
     "plainMeaning": "to make something steady and not likely to change or fall",
-    "everyday": "make steady",
+    "everyday": "steady",
     "everydays": [
-      "make steady",
-      "make steady",
-      "make steady"
+      "steady",
+      "steady",
+      "steady"
     ],
     "trueMeaningPair": {
-      "correct": "The doctors worked to make steady the patient.",
+      "correct": "The doctors worked to steady the patient.",
       "flippedLogic": "The doctors worked to shake the patient."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The doctors worked to make steady the patient.",
+        "correct": "The doctors worked to steady the patient.",
         "flippedLogic": "The doctors worked to shake the patient."
       },
       {
-        "correct": "A good plan will make steady the economy.",
+        "correct": "A good plan will steady the economy.",
         "flippedLogic": "A good plan will destroy the economy."
       },
       {
-        "correct": "We need to make steady the shelf first.",
+        "correct": "We need to steady the shelf first.",
         "flippedLogic": "We need to shake the shelf first."
       }
     ],
@@ -585,27 +585,27 @@
       "The party softened its stance."
     ],
     "plainMeaning": "a firm opinion or position on something",
-    "everyday": "position or attitude on an issue",
+    "everyday": "position",
     "everydays": [
-      "firm position",
-      "firm position",
-      "firm position"
+      "position",
+      "position",
+      "position"
     ],
     "trueMeaningPair": {
-      "correct": "The mayor took a strong firm position on crime.",
+      "correct": "The mayor took a strong position on crime.",
       "flippedLogic": "The mayor took a strong silence on crime."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The mayor took a strong firm position on crime.",
+        "correct": "The mayor took a strong position on crime.",
         "flippedLogic": "The mayor took a strong silence on crime."
       },
       {
-        "correct": "Her firm position on the issue surprised everyone.",
+        "correct": "Her position on the issue surprised everyone.",
         "flippedLogic": "Her mistake on the issue surprised everyone."
       },
       {
-        "correct": "The party softened its firm position.",
+        "correct": "The party softened its position.",
         "flippedLogic": "The party softened its silence."
       }
     ],
@@ -624,27 +624,27 @@
       "It is hard to standardize every process."
     ],
     "plainMeaning": "to make things the same so that they follow one set of rules",
-    "everyday": "make all the same",
+    "everyday": "unify",
     "everydays": [
-      "make all the same",
-      "make all the same",
-      "make all the same"
+      "unify",
+      "unify",
+      "unify"
     ],
     "trueMeaningPair": {
-      "correct": "The school wants to make all the same its tests.",
+      "correct": "The school wants to unify its tests.",
       "flippedLogic": "The school wants to divide its tests."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The school wants to make all the same its tests.",
+        "correct": "The school wants to unify its tests.",
         "flippedLogic": "The school wants to divide its tests."
       },
       {
-        "correct": "They plan to make all the same the size of the boxes.",
+        "correct": "They plan to unify the size of the boxes.",
         "flippedLogic": "They plan to decorate the size of the boxes."
       },
       {
-        "correct": "It is hard to make all the same every process.",
+        "correct": "It is hard to unify every process.",
         "flippedLogic": "It is hard to divide every process."
       }
     ],
@@ -793,27 +793,27 @@
       "Each stereotype ignores individual differences."
     ],
     "plainMeaning": "a fixed and oversimplified idea about a type of person",
-    "everyday": "fixed idea about a group",
+    "everyday": "cliche",
     "everydays": [
-      "fixed idea",
-      "fixed idea",
-      "fixed idea"
+      "cliche",
+      "cliche",
+      "cliche"
     ],
     "trueMeaningPair": {
-      "correct": "The film relies on a tired fixed idea.",
+      "correct": "The film relies on a tired cliche.",
       "flippedLogic": "The film relies on a tired fact."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The film relies on a tired fixed idea.",
+        "correct": "The film relies on a tired cliche.",
         "flippedLogic": "The film relies on a tired fact."
       },
       {
-        "correct": "He tried to break the fixed idea.",
+        "correct": "He tried to break the cliche.",
         "flippedLogic": "He tried to break the portrait."
       },
       {
-        "correct": "Each fixed idea ignores individual differences.",
+        "correct": "Each cliche ignores individual differences.",
         "flippedLogic": "Each portrait ignores individual differences."
       }
     ],
@@ -1047,27 +1047,27 @@
       "Beauty is often subjective."
     ],
     "plainMeaning": "based on personal feelings or opinions, not on facts",
-    "everyday": "based on feelings",
+    "everyday": "personal",
     "everydays": [
-      "based on feelings",
-      "based on feelings",
-      "based on feelings"
+      "personal",
+      "personal",
+      "personal"
     ],
     "trueMeaningPair": {
-      "correct": "Taste in music is based on feelings.",
+      "correct": "Taste in music is personal.",
       "flippedLogic": "Taste in music is factual."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Taste in music is based on feelings.",
+        "correct": "Taste in music is personal.",
         "flippedLogic": "Taste in music is factual."
       },
       {
-        "correct": "That was a based on feelings judgment.",
+        "correct": "That was a personal judgment.",
         "flippedLogic": "That was a measured judgment."
       },
       {
-        "correct": "Beauty is often based on feelings.",
+        "correct": "Beauty is often personal.",
         "flippedLogic": "Beauty is often factual."
       }
     ],
@@ -1086,27 +1086,27 @@
       "Cats are a subset of animals."
     ],
     "plainMeaning": "a smaller group of things taken from a larger group",
-    "everyday": "smaller group within a larger one",
+    "everyday": "portion",
     "everydays": [
-      "smaller part",
-      "smaller part",
-      "smaller group"
+      "portion",
+      "portion",
+      "subgroup"
     ],
     "trueMeaningPair": {
-      "correct": "The study looked at a small smaller part of patients.",
+      "correct": "The study looked at a small portion of patients.",
       "flippedLogic": "The study looked at a small whole of patients."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The study looked at a small smaller part of patients.",
+        "correct": "The study looked at a small portion of patients.",
         "flippedLogic": "The study looked at a small whole of patients."
       },
       {
-        "correct": "Only a smaller part of the data was used.",
+        "correct": "Only a portion of the data was used.",
         "flippedLogic": "Only a total of the data was used."
       },
       {
-        "correct": "Cats are a smaller group of animals.",
+        "correct": "Cats are a subgroup of animals.",
         "flippedLogic": "Cats are a total of animals."
       }
     ],
@@ -1285,19 +1285,19 @@
       "She felt superior to her classmates."
     ],
     "plainMeaning": "better or higher in quality or rank",
-    "everyday": "better",
+    "everyday": "preferable",
     "everydays": [
-      "better",
+      "preferable",
       "higher",
-      "better"
+      "preferred"
     ],
     "trueMeaningPair": {
-      "correct": "This phone is better to the old one.",
+      "correct": "This phone is preferable to the old one.",
       "flippedLogic": "This phone is inferior to the old one."
     },
     "trueMeaningPairs": [
       {
-        "correct": "This phone is better to the old one.",
+        "correct": "This phone is preferable to the old one.",
         "flippedLogic": "This phone is inferior to the old one."
       },
       {
@@ -1305,7 +1305,7 @@
         "flippedLogic": "He was promoted to an equal position."
       },
       {
-        "correct": "She felt better to her classmates.",
+        "correct": "She felt preferred to her classmates.",
         "flippedLogic": "She felt inferior to her classmates."
       }
     ],
@@ -1488,27 +1488,27 @@
       "They build sustainable homes from wood."
     ],
     "plainMeaning": "able to continue for a long time without harming the environment",
-    "everyday": "able to continue",
+    "everyday": "lasting",
     "everydays": [
-      "able to continue",
-      "able to continue",
-      "able to continue"
+      "lasting",
+      "maintainable",
+      "lasting"
     ],
     "trueMeaningPair": {
-      "correct": "The town wants able to continue farming.",
+      "correct": "The town wants lasting farming.",
       "flippedLogic": "The town wants harmful farming."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The town wants able to continue farming.",
+        "correct": "The town wants lasting farming.",
         "flippedLogic": "The town wants harmful farming."
       },
       {
-        "correct": "This pace is not able to continue.",
+        "correct": "This pace is not maintainable.",
         "flippedLogic": "This pace is not temporary."
       },
       {
-        "correct": "They build able to continue homes from wood.",
+        "correct": "They build lasting homes from wood.",
         "flippedLogic": "They build temporary homes from wood."
       }
     ],
@@ -1717,27 +1717,27 @@
       "Stress can lead to a burnout syndrome."
     ],
     "plainMeaning": "a set of signs that together show a medical condition",
-    "everyday": "group of signs of a condition",
+    "everyday": "disorder",
     "everydays": [
-      "medical pattern",
-      "medical pattern",
-      "medical pattern"
+      "disorder",
+      "disorder",
+      "disorder"
     ],
     "trueMeaningPair": {
-      "correct": "Doctors named the new medical pattern.",
+      "correct": "Doctors named the new disorder.",
       "flippedLogic": "Doctors named the new cure."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Doctors named the new medical pattern.",
+        "correct": "Doctors named the new disorder.",
         "flippedLogic": "Doctors named the new cure."
       },
       {
-        "correct": "The rare medical pattern affects the nerves.",
+        "correct": "The rare disorder affects the nerves.",
         "flippedLogic": "The rare cure affects the nerves."
       },
       {
-        "correct": "Stress can lead to a burnout medical pattern.",
+        "correct": "Stress can lead to a burnout disorder.",
         "flippedLogic": "Stress can lead to a burnout cure."
       }
     ],
@@ -2099,27 +2099,27 @@
       "She explained the terminology to the class."
     ],
     "plainMeaning": "the special words and phrases used in a particular subject",
-    "everyday": "special words used in a field",
+    "everyday": "jargon",
     "everydays": [
-      "special words",
-      "special words",
-      "special words"
+      "jargon",
+      "jargon",
+      "jargon"
     ],
     "trueMeaningPair": {
-      "correct": "Medical special words is hard to learn.",
+      "correct": "Medical jargon is hard to learn.",
       "flippedLogic": "Medical slang is hard to learn."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Medical special words is hard to learn.",
+        "correct": "Medical jargon is hard to learn.",
         "flippedLogic": "Medical slang is hard to learn."
       },
       {
-        "correct": "The report uses legal special words.",
+        "correct": "The report uses legal jargon.",
         "flippedLogic": "The report uses legal slang."
       },
       {
-        "correct": "She explained the special words to the class.",
+        "correct": "She explained the jargon to the class.",
         "flippedLogic": "She explained the slang to the class."
       }
     ],
@@ -2306,19 +2306,19 @@
       "The camera takes thermal pictures."
     ],
     "plainMeaning": "relating to heat or temperature",
-    "everyday": "of heat",
+    "everyday": "warm",
     "everydays": [
-      "heat-keeping",
+      "warm",
       "hot",
       "heat"
     ],
     "trueMeaningPair": {
-      "correct": "She wore heat-keeping underwear in winter.",
+      "correct": "She wore warm underwear in winter.",
       "flippedLogic": "She wore sound underwear in winter."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She wore heat-keeping underwear in winter.",
+        "correct": "She wore warm underwear in winter.",
         "flippedLogic": "She wore sound underwear in winter."
       },
       {
@@ -2915,27 +2915,27 @@
       "The transformation of the old factory into a museum took years."
     ],
     "plainMeaning": "a complete change in form or appearance",
-    "everyday": "complete change",
+    "everyday": "metamorphosis",
     "everydays": [
-      "complete change",
-      "complete change",
-      "complete change"
+      "metamorphosis",
+      "metamorphosis",
+      "metamorphosis"
     ],
     "trueMeaningPair": {
-      "correct": "The city went through a total complete change.",
+      "correct": "The city went through a total metamorphosis.",
       "flippedLogic": "The city went through a total repetition."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The city went through a total complete change.",
+        "correct": "The city went through a total metamorphosis.",
         "flippedLogic": "The city went through a total repetition."
       },
       {
-        "correct": "Her complete change from shy girl to leader amazed us.",
+        "correct": "Her metamorphosis from shy girl to leader amazed us.",
         "flippedLogic": "Her repetition from shy girl to leader amazed us."
       },
       {
-        "correct": "The complete change of the old factory into a museum took years.",
+        "correct": "The metamorphosis of the old factory into a museum took years.",
         "flippedLogic": "The decline of the old factory into a museum took years."
       }
     ],
@@ -2954,27 +2954,27 @@
       "Machine translation is improving fast."
     ],
     "plainMeaning": "a text or speech changed from one language into another",
-    "everyday": "text changed into another language",
+    "everyday": "rendering",
     "everydays": [
-      "version in another language",
-      "version in another language",
-      "changing into another language"
+      "rendering",
+      "rendering",
+      "translating"
     ],
     "trueMeaningPair": {
-      "correct": "I read the English version in another language of the novel.",
+      "correct": "I read the English rendering of the novel.",
       "flippedLogic": "I read the English original of the novel."
     },
     "trueMeaningPairs": [
       {
-        "correct": "I read the English version in another language of the novel.",
+        "correct": "I read the English rendering of the novel.",
         "flippedLogic": "I read the English original of the novel."
       },
       {
-        "correct": "Her version in another language of the poem was beautiful.",
+        "correct": "Her rendering of the poem was beautiful.",
         "flippedLogic": "Her summary of the poem was beautiful."
       },
       {
-        "correct": "Machine changing into another language is improving fast.",
+        "correct": "Machine translating is improving fast.",
         "flippedLogic": "Machine summary is improving fast."
       }
     ],
@@ -3412,19 +3412,19 @@
       "The tropical storm hit the coast."
     ],
     "plainMeaning": "relating to the hot and wet regions near the equator",
-    "everyday": "hot and wet, like near the equator",
+    "everyday": "sunny",
     "everydays": [
+      "sunny",
       "hot",
-      "hot",
-      "hot-weather"
+      "warm-weather"
     ],
     "trueMeaningPair": {
-      "correct": "They spent a week on a hot island.",
+      "correct": "They spent a week on a sunny island.",
       "flippedLogic": "They spent a week on an arctic island."
     },
     "trueMeaningPairs": [
       {
-        "correct": "They spent a week on a hot island.",
+        "correct": "They spent a week on a sunny island.",
         "flippedLogic": "They spent a week on an arctic island."
       },
       {
@@ -3432,7 +3432,7 @@
         "flippedLogic": "Bananas grow in arctic places."
       },
       {
-        "correct": "The hot-weather storm hit the coast.",
+        "correct": "The warm-weather storm hit the coast.",
         "flippedLogic": "The arctic storm hit the coast."
       }
     ],
@@ -3887,27 +3887,27 @@
       "The good news helped uplift the whole town."
     ],
     "plainMeaning": "to make someone feel happier and more hopeful",
-    "everyday": "lift up in spirit",
+    "everyday": "lift",
     "everydays": [
-      "cheer up",
-      "cheer up",
-      "cheer up"
+      "lift",
+      "lift",
+      "lift"
     ],
     "trueMeaningPair": {
-      "correct": "Music can cheer up a tired crowd.",
+      "correct": "Music can lift a tired crowd.",
       "flippedLogic": "Music can depress a tired crowd."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Music can cheer up a tired crowd.",
+        "correct": "Music can lift a tired crowd.",
         "flippedLogic": "Music can depress a tired crowd."
       },
       {
-        "correct": "Her kind words will cheer up him.",
+        "correct": "Her kind words will lift him.",
         "flippedLogic": "Her kind words will lower him."
       },
       {
-        "correct": "The good news helped cheer up the whole town.",
+        "correct": "The good news helped lift the whole town.",
         "flippedLogic": "The good news helped depress the whole town."
       }
     ],
@@ -4004,11 +4004,11 @@
       "The app tracks your daily usage."
     ],
     "plainMeaning": "the way or amount in which something is used",
-    "everyday": "way something is used",
+    "everyday": "use",
     "everydays": [
       "use",
-      "amount used",
-      "amount used"
+      "use",
+      "use"
     ],
     "trueMeaningPair": {
       "correct": "The dictionary explains word use.",
@@ -4020,11 +4020,11 @@
         "flippedLogic": "The dictionary explains word absence."
       },
       {
-        "correct": "Water amount used rose in summer.",
+        "correct": "Water use rose in summer.",
         "flippedLogic": "Water price rose in summer."
       },
       {
-        "correct": "The app tracks your daily amount used.",
+        "correct": "The app tracks your daily use.",
         "flippedLogic": "The app tracks your daily price."
       }
     ],
@@ -4301,27 +4301,27 @@
       "Scientists measured the variability of the signal."
     ],
     "plainMeaning": "the quality of changing often or having many differences",
-    "everyday": "tendency to change often",
+    "everyday": "fluctuation",
     "everydays": [
-      "changeability",
-      "changeability",
-      "changeability"
+      "fluctuation",
+      "fluctuation",
+      "fluctuation"
     ],
     "trueMeaningPair": {
-      "correct": "Weather changeability makes farming hard.",
+      "correct": "Weather fluctuation makes farming hard.",
       "flippedLogic": "Weather stability makes farming hard."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Weather changeability makes farming hard.",
+        "correct": "Weather fluctuation makes farming hard.",
         "flippedLogic": "Weather stability makes farming hard."
       },
       {
-        "correct": "The data show high changeability.",
+        "correct": "The data show high fluctuation.",
         "flippedLogic": "The data show high sameness."
       },
       {
-        "correct": "Scientists measured the changeability of the signal.",
+        "correct": "Scientists measured the fluctuation of the signal.",
         "flippedLogic": "Scientists measured the stability of the signal."
       }
     ],
@@ -4691,27 +4691,27 @@
       "Kindness is the greatest virtue."
     ],
     "plainMeaning": "a good quality in a person, such as honesty",
-    "everyday": "good quality of character",
+    "everyday": "merit",
     "everydays": [
-      "good quality",
-      "good quality",
-      "good quality"
+      "merit",
+      "merit",
+      "merit"
     ],
     "trueMeaningPair": {
-      "correct": "Patience is a great good quality.",
+      "correct": "Patience is a great merit.",
       "flippedLogic": "Patience is a great vice."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Patience is a great good quality.",
+        "correct": "Patience is a great merit.",
         "flippedLogic": "Patience is a great vice."
       },
       {
-        "correct": "She values honesty as a good quality.",
+        "correct": "She values honesty as a merit.",
         "flippedLogic": "She values honesty as a vice."
       },
       {
-        "correct": "Kindness is the greatest good quality.",
+        "correct": "Kindness is the greatest merit.",
         "flippedLogic": "Kindness is the greatest vice."
       }
     ],

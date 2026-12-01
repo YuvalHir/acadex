@@ -7,11 +7,11 @@
    "The team lost its sponsorship."
   ],
   "plainMeaning": "financial support given by a company in return for publicity",
-  "everyday": "money support from a company",
+  "everyday": "funding",
   "everydays": [
-   "paid backing",
-   "paid backing",
-   "paid backing"
+   "funding",
+   "funding",
+   "funding"
   ],
   "hebrew": "חסות",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The race received generous paid backing.",
+    "The race received generous funding.",
     "The race received generous theft."
    ],
    [
-    "Her paid backing deal covers all travel costs.",
+    "Her funding deal covers all travel costs.",
     "Her tax deal covers all travel costs."
    ],
    [
-    "The team lost its paid backing.",
+    "The team lost its funding.",
     "The team lost its tax."
    ]
   ]
@@ -41,11 +41,11 @@
    "The party softened its stance."
   ],
   "plainMeaning": "a firm opinion or position on something",
-  "everyday": "position or attitude on an issue",
+  "everyday": "position",
   "everydays": [
-   "firm position",
-   "firm position",
-   "firm position"
+   "position",
+   "position",
+   "position"
   ],
   "hebrew": "עמדה",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "The mayor took a strong firm position on crime.",
+    "The mayor took a strong position on crime.",
     "The mayor took a strong silence on crime."
    ],
    [
-    "Her firm position on the issue surprised everyone.",
+    "Her position on the issue surprised everyone.",
     "Her mistake on the issue surprised everyone."
    ],
    [
-    "The party softened its firm position.",
+    "The party softened its position.",
     "The party softened its silence."
    ]
   ]
@@ -75,11 +75,11 @@
    "Each stereotype ignores individual differences."
   ],
   "plainMeaning": "a fixed and oversimplified idea about a type of person",
-  "everyday": "fixed idea about a group",
+  "everyday": "cliche",
   "everydays": [
-   "fixed idea",
-   "fixed idea",
-   "fixed idea"
+   "cliche",
+   "cliche",
+   "cliche"
   ],
   "hebrew": "סטריאוטיפ",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "The film relies on a tired fixed idea.",
+    "The film relies on a tired cliche.",
     "The film relies on a tired fact."
    ],
    [
-    "He tried to break the fixed idea.",
+    "He tried to break the cliche.",
     "He tried to break the portrait."
    ],
    [
-    "Each fixed idea ignores individual differences.",
+    "Each cliche ignores individual differences.",
     "Each portrait ignores individual differences."
    ]
   ]
@@ -109,11 +109,11 @@
    "Cats are a subset of animals."
   ],
   "plainMeaning": "a smaller group of things taken from a larger group",
-  "everyday": "smaller group within a larger one",
+  "everyday": "portion",
   "everydays": [
-   "smaller part",
-   "smaller part",
-   "smaller group"
+   "portion",
+   "portion",
+   "subgroup"
   ],
   "hebrew": "תת קבוצה",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The study looked at a small smaller part of patients.",
+    "The study looked at a small portion of patients.",
     "The study looked at a small whole of patients."
    ],
    [
-    "Only a smaller part of the data was used.",
+    "Only a portion of the data was used.",
     "Only a total of the data was used."
    ],
    [
-    "Cats are a smaller group of animals.",
+    "Cats are a subgroup of animals.",
     "Cats are a total of animals."
    ]
   ]
@@ -177,11 +177,11 @@
    "Stress can lead to a burnout syndrome."
   ],
   "plainMeaning": "a set of signs that together show a medical condition",
-  "everyday": "group of signs of a condition",
+  "everyday": "disorder",
   "everydays": [
-   "medical pattern",
-   "medical pattern",
-   "medical pattern"
+   "disorder",
+   "disorder",
+   "disorder"
   ],
   "hebrew": "תסמונת",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "Doctors named the new medical pattern.",
+    "Doctors named the new disorder.",
     "Doctors named the new cure."
    ],
    [
-    "The rare medical pattern affects the nerves.",
+    "The rare disorder affects the nerves.",
     "The rare cure affects the nerves."
    ],
    [
-    "Stress can lead to a burnout medical pattern.",
+    "Stress can lead to a burnout disorder.",
     "Stress can lead to a burnout cure."
    ]
   ]
@@ -245,11 +245,11 @@
    "She explained the terminology to the class."
   ],
   "plainMeaning": "the special words and phrases used in a particular subject",
-  "everyday": "special words used in a field",
+  "everyday": "jargon",
   "everydays": [
-   "special words",
-   "special words",
-   "special words"
+   "jargon",
+   "jargon",
+   "jargon"
   ],
   "hebrew": "מינוח",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "Medical special words is hard to learn.",
+    "Medical jargon is hard to learn.",
     "Medical slang is hard to learn."
    ],
    [
-    "The report uses legal special words.",
+    "The report uses legal jargon.",
     "The report uses legal slang."
    ],
    [
-    "She explained the special words to the class.",
+    "She explained the jargon to the class.",
     "She explained the slang to the class."
    ]
   ]

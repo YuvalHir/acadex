@@ -143,11 +143,11 @@
    "Dogs must socialize with other dogs when young."
   ],
   "plainMeaning": "to spend time with other people in a friendly way",
-  "everyday": "mix with other people",
+  "everyday": "mingle",
   "everydays": [
-   "mix with others",
    "mingle",
-   "mix with others"
+   "mingle",
+   "mingle"
   ],
   "hebrew": "להתחבר חברתית",
   "decoys": [
@@ -156,7 +156,7 @@
   ],
   "pairs": [
    [
-    "Children need time to mix with others after class.",
+    "Children need time to mingle after class.",
     "Children need time to hide after class."
    ],
    [
@@ -164,7 +164,7 @@
     "She likes to argue at parties."
    ],
    [
-    "Dogs must mix with others with other dogs when young.",
+    "Dogs must mingle with other dogs when young.",
     "Dogs must argue with other dogs when young."
    ]
   ]
@@ -177,11 +177,11 @@
    "The good news helped uplift the whole town."
   ],
   "plainMeaning": "to make someone feel happier and more hopeful",
-  "everyday": "lift up in spirit",
+  "everyday": "lift",
   "everydays": [
-   "cheer up",
-   "cheer up",
-   "cheer up"
+   "lift",
+   "lift",
+   "lift"
   ],
   "hebrew": "להרים",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "Music can cheer up a tired crowd.",
+    "Music can lift a tired crowd.",
     "Music can depress a tired crowd."
    ],
    [
-    "Her kind words will cheer up him.",
+    "Her kind words will lift him.",
     "Her kind words will lower him."
    ],
    [
-    "The good news helped cheer up the whole town.",
+    "The good news helped lift the whole town.",
     "The good news helped depress the whole town."
    ]
   ]

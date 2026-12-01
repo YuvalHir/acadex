@@ -7,11 +7,11 @@
    "The transformation of the old factory into a museum took years."
   ],
   "plainMeaning": "a complete change in form or appearance",
-  "everyday": "complete change",
+  "everyday": "metamorphosis",
   "everydays": [
-   "complete change",
-   "complete change",
-   "complete change"
+   "metamorphosis",
+   "metamorphosis",
+   "metamorphosis"
   ],
   "hebrew": "שינוי מוחלט",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The city went through a total complete change.",
+    "The city went through a total metamorphosis.",
     "The city went through a total repetition."
    ],
    [
-    "Her complete change from shy girl to leader amazed us.",
+    "Her metamorphosis from shy girl to leader amazed us.",
     "Her repetition from shy girl to leader amazed us."
    ],
    [
-    "The complete change of the old factory into a museum took years.",
+    "The metamorphosis of the old factory into a museum took years.",
     "The decline of the old factory into a museum took years."
    ]
   ]
@@ -41,11 +41,11 @@
    "Machine translation is improving fast."
   ],
   "plainMeaning": "a text or speech changed from one language into another",
-  "everyday": "text changed into another language",
+  "everyday": "rendering",
   "everydays": [
-   "version in another language",
-   "version in another language",
-   "changing into another language"
+   "rendering",
+   "rendering",
+   "translating"
   ],
   "hebrew": "תרגום",
   "decoys": [
@@ -54,15 +54,15 @@
   ],
   "pairs": [
    [
-    "I read the English version in another language of the novel.",
+    "I read the English rendering of the novel.",
     "I read the English original of the novel."
    ],
    [
-    "Her version in another language of the poem was beautiful.",
+    "Her rendering of the poem was beautiful.",
     "Her summary of the poem was beautiful."
    ],
    [
-    "Machine changing into another language is improving fast.",
+    "Machine translating is improving fast.",
     "Machine summary is improving fast."
    ]
   ]
@@ -177,11 +177,11 @@
    "The app tracks your daily usage."
   ],
   "plainMeaning": "the way or amount in which something is used",
-  "everyday": "way something is used",
+  "everyday": "use",
   "everydays": [
    "use",
-   "amount used",
-   "amount used"
+   "use",
+   "use"
   ],
   "hebrew": "שימוש",
   "decoys": [
@@ -194,11 +194,11 @@
     "The dictionary explains word absence."
    ],
    [
-    "Water amount used rose in summer.",
+    "Water use rose in summer.",
     "Water price rose in summer."
    ],
    [
-    "The app tracks your daily amount used.",
+    "The app tracks your daily use.",
     "The app tracks your daily price."
    ]
   ]
@@ -279,11 +279,11 @@
    "Scientists measured the variability of the signal."
   ],
   "plainMeaning": "the quality of changing often or having many differences",
-  "everyday": "tendency to change often",
+  "everyday": "fluctuation",
   "everydays": [
-   "changeability",
-   "changeability",
-   "changeability"
+   "fluctuation",
+   "fluctuation",
+   "fluctuation"
   ],
   "hebrew": "שונות",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "Weather changeability makes farming hard.",
+    "Weather fluctuation makes farming hard.",
     "Weather stability makes farming hard."
    ],
    [
-    "The data show high changeability.",
+    "The data show high fluctuation.",
     "The data show high sameness."
    ],
    [
-    "Scientists measured the changeability of the signal.",
+    "Scientists measured the fluctuation of the signal.",
     "Scientists measured the stability of the signal."
    ]
   ]
@@ -381,11 +381,11 @@
    "Kindness is the greatest virtue."
   ],
   "plainMeaning": "a good quality in a person, such as honesty",
-  "everyday": "good quality of character",
+  "everyday": "merit",
   "everydays": [
-   "good quality",
-   "good quality",
-   "good quality"
+   "merit",
+   "merit",
+   "merit"
   ],
   "hebrew": "סגולה",
   "decoys": [
@@ -394,15 +394,15 @@
   ],
   "pairs": [
    [
-    "Patience is a great good quality.",
+    "Patience is a great merit.",
     "Patience is a great vice."
    ],
    [
-    "She values honesty as a good quality.",
+    "She values honesty as a merit.",
     "She values honesty as a vice."
    ],
    [
-    "Kindness is the greatest good quality.",
+    "Kindness is the greatest merit.",
     "Kindness is the greatest vice."
    ]
   ]

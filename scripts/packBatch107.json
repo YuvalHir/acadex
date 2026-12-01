@@ -75,11 +75,11 @@
    "We need to stabilize the shelf first."
   ],
   "plainMeaning": "to make something steady and not likely to change or fall",
-  "everyday": "make steady",
+  "everyday": "steady",
   "everydays": [
-   "make steady",
-   "make steady",
-   "make steady"
+   "steady",
+   "steady",
+   "steady"
   ],
   "hebrew": "לייצב",
   "decoys": [
@@ -88,15 +88,15 @@
   ],
   "pairs": [
    [
-    "The doctors worked to make steady the patient.",
+    "The doctors worked to steady the patient.",
     "The doctors worked to shake the patient."
    ],
    [
-    "A good plan will make steady the economy.",
+    "A good plan will steady the economy.",
     "A good plan will destroy the economy."
    ],
    [
-    "We need to make steady the shelf first.",
+    "We need to steady the shelf first.",
     "We need to shake the shelf first."
    ]
   ]
@@ -109,11 +109,11 @@
    "It is hard to standardize every process."
   ],
   "plainMeaning": "to make things the same so that they follow one set of rules",
-  "everyday": "make all the same",
+  "everyday": "unify",
   "everydays": [
-   "make all the same",
-   "make all the same",
-   "make all the same"
+   "unify",
+   "unify",
+   "unify"
   ],
   "hebrew": "לתקנן",
   "decoys": [
@@ -122,15 +122,15 @@
   ],
   "pairs": [
    [
-    "The school wants to make all the same its tests.",
+    "The school wants to unify its tests.",
     "The school wants to divide its tests."
    ],
    [
-    "They plan to make all the same the size of the boxes.",
+    "They plan to unify the size of the boxes.",
     "They plan to decorate the size of the boxes."
    ],
    [
-    "It is hard to make all the same every process.",
+    "It is hard to unify every process.",
     "It is hard to divide every process."
    ]
   ]
@@ -177,11 +177,11 @@
    "Beauty is often subjective."
   ],
   "plainMeaning": "based on personal feelings or opinions, not on facts",
-  "everyday": "based on feelings",
+  "everyday": "personal",
   "everydays": [
-   "based on feelings",
-   "based on feelings",
-   "based on feelings"
+   "personal",
+   "personal",
+   "personal"
   ],
   "hebrew": "סובייקטיבי",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "Taste in music is based on feelings.",
+    "Taste in music is personal.",
     "Taste in music is factual."
    ],
    [
-    "That was a based on feelings judgment.",
+    "That was a personal judgment.",
     "That was a measured judgment."
    ],
    [
-    "Beauty is often based on feelings.",
+    "Beauty is often personal.",
     "Beauty is often factual."
    ]
   ]
@@ -211,11 +211,11 @@
    "She felt superior to her classmates."
   ],
   "plainMeaning": "better or higher in quality or rank",
-  "everyday": "better",
+  "everyday": "preferable",
   "everydays": [
-   "better",
+   "preferable",
    "higher",
-   "better"
+   "preferred"
   ],
   "hebrew": "עליון",
   "decoys": [
@@ -224,7 +224,7 @@
   ],
   "pairs": [
    [
-    "This phone is better to the old one.",
+    "This phone is preferable to the old one.",
     "This phone is inferior to the old one."
    ],
    [
@@ -232,7 +232,7 @@
     "He was promoted to an equal position."
    ],
    [
-    "She felt better to her classmates.",
+    "She felt preferred to her classmates.",
     "She felt inferior to her classmates."
    ]
   ]
@@ -279,11 +279,11 @@
    "They build sustainable homes from wood."
   ],
   "plainMeaning": "able to continue for a long time without harming the environment",
-  "everyday": "able to continue",
+  "everyday": "lasting",
   "everydays": [
-   "able to continue",
-   "able to continue",
-   "able to continue"
+   "lasting",
+   "maintainable",
+   "lasting"
   ],
   "hebrew": "בר קיימא",
   "decoys": [
@@ -292,15 +292,15 @@
   ],
   "pairs": [
    [
-    "The town wants able to continue farming.",
+    "The town wants lasting farming.",
     "The town wants harmful farming."
    ],
    [
-    "This pace is not able to continue.",
+    "This pace is not maintainable.",
     "This pace is not temporary."
    ],
    [
-    "They build able to continue homes from wood.",
+    "They build lasting homes from wood.",
     "They build temporary homes from wood."
    ]
   ]

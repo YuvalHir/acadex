@@ -7,11 +7,11 @@
    "The patient suffered a sudden regression."
   ],
   "plainMeaning": "a return to an earlier, worse or less developed state",
-  "everyday": "return to an earlier worse state",
+  "everyday": "relapse",
   "everydays": [
-   "step backward",
-   "step backward",
-   "step backward"
+   "relapse",
+   "slump",
+   "relapse"
   ],
   "hebrew": "נסיגה",
   "decoys": [
@@ -20,15 +20,15 @@
   ],
   "pairs": [
    [
-    "The child showed step backward after the move.",
+    "The child showed relapse after the move.",
     "The child showed progress after the move."
    ],
    [
-    "Economists fear a step backward in growth.",
+    "Economists fear a slump in growth.",
     "Economists fear a progress in growth."
    ],
    [
-    "The patient suffered a sudden step backward.",
+    "The patient suffered a sudden relapse.",
     "The patient suffered a sudden recovery."
    ]
   ]
@@ -143,11 +143,11 @@
    "Political rhetoric can hide the truth."
   ],
   "plainMeaning": "the art of speaking or writing in a way that persuades",
-  "everyday": "skill of persuasive speaking",
+  "everyday": "speechmaking",
   "everydays": [
-   "persuasive speech",
-   "art of persuasive speech",
-   "persuasive speech"
+   "speechmaking",
+   "public speaking",
+   "spin"
   ],
   "hebrew": "רטוריקה",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "The speech was full of angry persuasive speech.",
+    "The speech was full of angry speechmaking.",
     "The speech was full of angry silence."
    ],
    [
-    "He studied art of persuasive speech at college.",
+    "He studied public speaking at college.",
     "He studied silence at college."
    ],
    [
-    "Political persuasive speech can hide the truth.",
+    "Political spin can hide the truth.",
     "Political silence can hide the truth."
    ]
   ]
@@ -177,10 +177,10 @@
    "The wheel completes one full rotation per minute."
   ],
   "plainMeaning": "the movement of turning around a central point",
-  "everyday": "turning around a center",
+  "everyday": "spinning",
   "everydays": [
-   "turning",
-   "changing in turn",
+   "spinning",
+   "cycling",
    "turn"
   ],
   "hebrew": "סיבוב",
@@ -190,11 +190,11 @@
   ],
   "pairs": [
    [
-    "The turning of the Earth causes day and night.",
+    "The spinning of the Earth causes day and night.",
     "The pause of the Earth causes day and night."
    ],
    [
-    "Farmers use crop changing in turn to protect the soil.",
+    "Farmers use crop cycling to protect the soil.",
     "Farmers use crop pause to protect the soil."
    ],
    [
@@ -211,11 +211,11 @@
    "The strange sensation faded quickly."
   ],
   "plainMeaning": "a physical feeling that you get through your body",
-  "everyday": "physical feeling",
+  "everyday": "feeling",
   "everydays": [
-   "physical feeling",
-   "physical feeling",
-   "physical feeling"
+   "feeling",
+   "feeling",
+   "feeling"
   ],
   "hebrew": "תחושה",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "She felt a burning physical feeling in her hand.",
+    "She felt a burning feeling in her hand.",
     "She felt a burning numbness in her hand."
    ],
    [
-    "The cold water gave a pleasant physical feeling.",
+    "The cold water gave a pleasant feeling.",
     "The cold water gave a pleasant thought."
    ],
    [
-    "The strange physical feeling faded quickly.",
+    "The strange feeling faded quickly.",
     "The strange numbness faded quickly."
    ]
   ]
@@ -245,11 +245,11 @@
    "The device has strong sensitivity."
   ],
   "plainMeaning": "the quality of reacting strongly or being easily affected",
-  "everyday": "ability to feel or react easily",
+  "everyday": "tact",
   "everydays": [
-   "care for feelings",
-   "easy reaction",
-   "easy reaction"
+   "tact",
+   "responsiveness",
+   "responsiveness"
   ],
   "hebrew": "רגישות",
   "decoys": [
@@ -258,15 +258,15 @@
   ],
   "pairs": [
    [
-    "She handled the matter with great care for feelings.",
+    "She handled the matter with great tact.",
     "She handled the matter with great toughness."
    ],
    [
-    "His skin shows high easy reaction to light.",
+    "His skin shows high responsiveness to light.",
     "His skin shows high toughness to light."
    ],
    [
-    "The device has strong easy reaction.",
+    "The device has strong responsiveness.",
     "The device has strong ignorance."
    ]
   ]
@@ -381,11 +381,11 @@
    "He wrote a book about slavery."
   ],
   "plainMeaning": "the system of owning people and forcing them to work",
-  "everyday": "owning people as property",
+  "everyday": "bondage",
   "everydays": [
-   "owning of people",
-   "owning of people",
-   "owning of people"
+   "bondage",
+   "bondage",
+   "bondage"
   ],
   "hebrew": "עבדות",
   "decoys": [
@@ -394,15 +394,15 @@
   ],
   "pairs": [
    [
-    "The country abolished owning of people.",
+    "The country abolished bondage.",
     "The country abolished freedom."
    ],
    [
-    "Centuries of owning of people caused great suffering.",
+    "Centuries of bondage caused great suffering.",
     "Centuries of freedom caused great suffering."
    ],
    [
-    "He wrote a book about owning of people.",
+    "He wrote a book about bondage.",
     "He wrote a book about freedom."
    ]
   ]
