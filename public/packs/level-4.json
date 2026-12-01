@@ -4564,16 +4564,43 @@
     "hebrew": "אף"
   },
   {
-    "lemma": "beside",
-    "level": 4,
-    "chillSentence": "He sat down beside his best friend on the bench.",
-    "sharpSentence": "The control group was placed directly beside the experimental apparatus during testing.",
-    "l2Rephrase": "located next to something else",
-    "synonymDistractors": [
-      "far away",
-      "behind it"
+    "word": "beside",
+    "difficulty": 4,
+    "sentences": [
+      "She sat beside her mother.",
+      "The shop is beside the bank.",
+      "He put the bag beside the door."
     ],
-    "l1Hebrew": "לְיַד"
+    "plainMeaning": "at the side of someone or something",
+    "everyday": "next to",
+    "everydays": [
+      "next to",
+      "next to",
+      "near"
+    ],
+    "trueMeaningPair": {
+      "correct": "She sat next to her mother.",
+      "flippedLogic": "She sat behind her mother."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She sat next to her mother.",
+        "flippedLogic": "She sat behind her mother."
+      },
+      {
+        "correct": "The shop is next to the bank.",
+        "flippedLogic": "The shop is above the bank."
+      },
+      {
+        "correct": "He put the bag near the door.",
+        "flippedLogic": "He put the bag behind the door."
+      }
+    ],
+    "decoys": [
+      "behind",
+      "above"
+    ],
+    "hebrew": "ליד"
   },
   {
     "word": "sail",
@@ -4985,16 +5012,43 @@
     "hebrew": "רזרבי"
   },
   {
-    "lemma": "whenever",
-    "level": 4,
-    "chillSentence": "Call me whenever you finish your work today.",
-    "sharpSentence": "The system automatically logs data whenever a user initiates a query.",
-    "l2Rephrase": "at whatever time",
-    "synonymDistractors": [
-      "only if",
-      "hardly ever"
+    "word": "whenever",
+    "difficulty": 4,
+    "sentences": [
+      "Call me whenever you want.",
+      "She smiles whenever he enters.",
+      "Come whenever you are free."
     ],
-    "l1Hebrew": "בכל פעם ש־"
+    "plainMeaning": "at any time or every time that something happens",
+    "everyday": "at any time that",
+    "everydays": [
+      "any time",
+      "every time",
+      "any time"
+    ],
+    "trueMeaningPair": {
+      "correct": "Call me any time you want.",
+      "flippedLogic": "Call me never you want."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Call me any time you want.",
+        "flippedLogic": "Call me never you want."
+      },
+      {
+        "correct": "She smiles every time he enters.",
+        "flippedLogic": "She smiles once he enters."
+      },
+      {
+        "correct": "Come any time you are free.",
+        "flippedLogic": "Come never you are free."
+      }
+    ],
+    "decoys": [
+      "never",
+      "once"
+    ],
+    "hebrew": "בכל פעם ש"
   },
   {
     "word": "depression",
@@ -15712,16 +15766,43 @@
     "hebrew": "נראה"
   },
   {
-    "lemma": "electric",
-    "level": 4,
-    "chillSentence": "We plugged the kitchen blender into the main electric outlet.",
-    "sharpSentence": "Electric current flows through copper wires to power household appliances.",
-    "l2Rephrase": "powered by electricity",
-    "synonymDistractors": [
-      "run by gas",
-      "made of wood"
+    "word": "electric",
+    "difficulty": 4,
+    "sentences": [
+      "She bought one electric car.",
+      "He plays the electric guitar.",
+      "This heater is electric."
     ],
-    "l1Hebrew": "חשמלי"
+    "plainMeaning": "using or worked by electricity",
+    "everyday": "powered by power lines",
+    "everydays": [
+      "plug-in",
+      "plug-in",
+      "plug-in"
+    ],
+    "trueMeaningPair": {
+      "correct": "She bought one plug-in car.",
+      "flippedLogic": "She bought one manual car."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She bought one plug-in car.",
+        "flippedLogic": "She bought one manual car."
+      },
+      {
+        "correct": "He plays the plug-in guitar.",
+        "flippedLogic": "He plays the manual guitar."
+      },
+      {
+        "correct": "This heater is plug-in.",
+        "flippedLogic": "This heater is manual."
+      }
+    ],
+    "decoys": [
+      "manual",
+      "solar"
+    ],
+    "hebrew": "חשמלי"
   },
   {
     "word": "impressive",
@@ -21647,16 +21728,43 @@
     "hebrew": "מקלט"
   },
   {
-    "lemma": "mere",
-    "level": 4,
-    "chillSentence": "It was a mere mistake, so please do not worry.",
-    "sharpSentence": "A mere trace of the chemical compound was detected in the sample.",
-    "l2Rephrase": "being nothing more than",
-    "synonymDistractors": [
-      "huge amount",
-      "complex design"
+    "word": "mere",
+    "difficulty": 4,
+    "sentences": [
+      "He won by a mere inch.",
+      "It cost a mere ten dollars.",
+      "The mere thought of it scares me."
     ],
-    "l1Hebrew": "רַק, בְּלִי יוֹתֵר מִ-"
+    "plainMeaning": "nothing more or better than what is stated",
+    "everyday": "nothing more than",
+    "everydays": [
+      "tiny",
+      "tiny",
+      "very"
+    ],
+    "trueMeaningPair": {
+      "correct": "He won by a tiny inch.",
+      "flippedLogic": "He won by a great inch."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He won by a tiny inch.",
+        "flippedLogic": "He won by a great inch."
+      },
+      {
+        "correct": "It cost a tiny ten dollars.",
+        "flippedLogic": "It cost a main ten dollars."
+      },
+      {
+        "correct": "The very thought of it scares me.",
+        "flippedLogic": "The main thought of it scares me."
+      }
+    ],
+    "decoys": [
+      "great",
+      "main"
+    ],
+    "hebrew": "בלבד"
   },
   {
     "word": "carbon",
@@ -22166,16 +22274,43 @@
     "hebrew": "ללחוש"
   },
   {
-    "lemma": "rear",
-    "level": 4,
-    "chillSentence": "The family dog sat comfortably in the rear of the car.",
-    "sharpSentence": "Vehicle safety sensors monitor the rear blind spots to prevent low-speed collision accidents.",
-    "l2Rephrase": "The back part of something.",
-    "synonymDistractors": [
-      "front side",
-      "top floor"
+    "word": "rear",
+    "difficulty": 4,
+    "sentences": [
+      "Sit in the rear seat of the car.",
+      "The rear door was open.",
+      "He parked at the rear of the building."
     ],
-    "l1Hebrew": "חלק אחורי"
+    "plainMeaning": "at or near the back of something",
+    "everyday": "at the back",
+    "everydays": [
+      "back",
+      "back",
+      "back"
+    ],
+    "trueMeaningPair": {
+      "correct": "Sit in the back seat of the car.",
+      "flippedLogic": "Sit in the front seat of the car."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Sit in the back seat of the car.",
+        "flippedLogic": "Sit in the front seat of the car."
+      },
+      {
+        "correct": "The back door was open.",
+        "flippedLogic": "The top door was open."
+      },
+      {
+        "correct": "He parked at the back of the building.",
+        "flippedLogic": "He parked at the front of the building."
+      }
+    ],
+    "decoys": [
+      "front",
+      "top"
+    ],
+    "hebrew": "אחורי"
   },
   {
     "word": "menu",
@@ -22775,16 +22910,43 @@
     "hebrew": "צרור"
   },
   {
-    "lemma": "racial",
-    "level": 4,
-    "chillSentence": "The community center hosted a festival celebrating racial diversity.",
-    "sharpSentence": "Sociologists study systemic racial disparities in modern urban housing markets.",
-    "l2Rephrase": "Relating to people's race.",
-    "synonymDistractors": [
-      "Financial status",
-      "Geographic region"
+    "word": "racial",
+    "difficulty": 4,
+    "sentences": [
+      "The school fights racial hate.",
+      "They talked about racial fairness.",
+      "There was racial tension in the town."
     ],
-    "l1Hebrew": "גזעי"
+    "plainMeaning": "related to the groups people are divided into by skin color or origin",
+    "everyday": "of human groups",
+    "everydays": [
+      "race-based",
+      "race-based",
+      "race-based"
+    ],
+    "trueMeaningPair": {
+      "correct": "The school fights race-based hate.",
+      "flippedLogic": "The school fights personal hate."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The school fights race-based hate.",
+        "flippedLogic": "The school fights personal hate."
+      },
+      {
+        "correct": "They talked about race-based fairness.",
+        "flippedLogic": "They talked about local fairness."
+      },
+      {
+        "correct": "There was race-based tension in the town.",
+        "flippedLogic": "There was local tension in the town."
+      }
+    ],
+    "decoys": [
+      "personal",
+      "local"
+    ],
+    "hebrew": "גזעי"
   },
   {
     "word": "greet",
@@ -23637,16 +23799,43 @@
     "hebrew": "קיבה"
   },
   {
-    "lemma": "nowhere",
-    "level": 4,
-    "chillSentence": "We drove down a dark road and ended up nowhere.",
-    "sharpSentence": "The abandoned probe drifted into deep space, transmitting signals to nowhere.",
-    "l2Rephrase": "Not in or to any place.",
-    "synonymDistractors": [
-      "everywhere else",
-      "somewhere nearby"
+    "word": "nowhere",
+    "difficulty": 4,
+    "sentences": [
+      "I have nowhere to go tonight.",
+      "The lost dog was nowhere to be seen.",
+      "There is nowhere to sit in this room."
     ],
-    "l1Hebrew": "שום מקום"
+    "plainMeaning": "not in or to any place",
+    "everyday": "not any place",
+    "everydays": [
+      "no place",
+      "no place",
+      "no place"
+    ],
+    "trueMeaningPair": {
+      "correct": "I have no place to go tonight.",
+      "flippedLogic": "I have somewhere to go tonight."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I have no place to go tonight.",
+        "flippedLogic": "I have somewhere to go tonight."
+      },
+      {
+        "correct": "The lost dog was no place to be seen.",
+        "flippedLogic": "The lost dog was everywhere to be seen."
+      },
+      {
+        "correct": "There is no place to sit in this room.",
+        "flippedLogic": "There is somewhere to sit in this room."
+      }
+    ],
+    "decoys": [
+      "somewhere",
+      "everywhere"
+    ],
+    "hebrew": "בשום מקום"
   },
   {
     "word": "pray",
@@ -28264,16 +28453,43 @@
     "hebrew": "שוטה"
   },
   {
-    "lemma": "alongside",
-    "level": 4,
-    "chillSentence": "My dog walked right alongside me during our evening stroll.",
-    "sharpSentence": "Researchers worked alongside international partners to sequence the newly discovered viral genome efficiently.",
-    "l2Rephrase": "Next to or together with.",
-    "synonymDistractors": [
-      "Far away",
-      "Directly behind"
+    "word": "alongside",
+    "difficulty": 4,
+    "sentences": [
+      "The boat sailed alongside the ship.",
+      "She worked alongside her father.",
+      "Please stay alongside me."
     ],
-    "l1Hebrew": "לצד"
+    "plainMeaning": "next to or together with someone or something",
+    "everyday": "together with",
+    "everydays": [
+      "next to",
+      "together with",
+      "next to"
+    ],
+    "trueMeaningPair": {
+      "correct": "The boat sailed next to the ship.",
+      "flippedLogic": "The boat sailed against the ship."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The boat sailed next to the ship.",
+        "flippedLogic": "The boat sailed against the ship."
+      },
+      {
+        "correct": "She worked together with her father.",
+        "flippedLogic": "She worked without her father."
+      },
+      {
+        "correct": "Please stay next to me.",
+        "flippedLogic": "Please stay against me."
+      }
+    ],
+    "decoys": [
+      "against",
+      "without"
+    ],
+    "hebrew": "לצד"
   },
   {
     "word": "unite",

@@ -1,0 +1,274 @@
+[
+ {
+  "word": "electric",
+  "sentences": [
+   "She bought one electric car.",
+   "He plays the electric guitar.",
+   "This heater is electric."
+  ],
+  "plainMeaning": "using or worked by electricity",
+  "everyday": "powered by power lines",
+  "everydays": [
+   "plug-in",
+   "plug-in",
+   "plug-in"
+  ],
+  "hebrew": "חשמלי",
+  "decoys": [
+   "manual",
+   "solar"
+  ],
+  "pairs": [
+   [
+    "She bought one plug-in car.",
+    "She bought one manual car."
+   ],
+   [
+    "He plays the plug-in guitar.",
+    "He plays the manual guitar."
+   ],
+   [
+    "This heater is plug-in.",
+    "This heater is manual."
+   ]
+  ]
+ },
+ {
+  "word": "racial",
+  "sentences": [
+   "The school fights racial hate.",
+   "They talked about racial fairness.",
+   "There was racial tension in the town."
+  ],
+  "plainMeaning": "related to the groups people are divided into by skin color or origin",
+  "everyday": "of human groups",
+  "everydays": [
+   "race-based",
+   "race-based",
+   "race-based"
+  ],
+  "hebrew": "גזעי",
+  "decoys": [
+   "personal",
+   "local"
+  ],
+  "pairs": [
+   [
+    "The school fights race-based hate.",
+    "The school fights personal hate."
+   ],
+   [
+    "They talked about race-based fairness.",
+    "They talked about local fairness."
+   ],
+   [
+    "There was race-based tension in the town.",
+    "There was local tension in the town."
+   ]
+  ]
+ },
+ {
+  "word": "mere",
+  "sentences": [
+   "He won by a mere inch.",
+   "It cost a mere ten dollars.",
+   "The mere thought of it scares me."
+  ],
+  "plainMeaning": "nothing more or better than what is stated",
+  "everyday": "nothing more than",
+  "everydays": [
+   "tiny",
+   "tiny",
+   "very"
+  ],
+  "hebrew": "בלבד",
+  "decoys": [
+   "great",
+   "main"
+  ],
+  "pairs": [
+   [
+    "He won by a tiny inch.",
+    "He won by a great inch."
+   ],
+   [
+    "It cost a tiny ten dollars.",
+    "It cost a main ten dollars."
+   ],
+   [
+    "The very thought of it scares me.",
+    "The main thought of it scares me."
+   ]
+  ]
+ },
+ {
+  "word": "rear",
+  "sentences": [
+   "Sit in the rear seat of the car.",
+   "The rear door was open.",
+   "He parked at the rear of the building."
+  ],
+  "plainMeaning": "at or near the back of something",
+  "everyday": "at the back",
+  "everydays": [
+   "back",
+   "back",
+   "back"
+  ],
+  "hebrew": "אחורי",
+  "decoys": [
+   "front",
+   "top"
+  ],
+  "pairs": [
+   [
+    "Sit in the back seat of the car.",
+    "Sit in the front seat of the car."
+   ],
+   [
+    "The back door was open.",
+    "The top door was open."
+   ],
+   [
+    "He parked at the back of the building.",
+    "He parked at the front of the building."
+   ]
+  ]
+ },
+ {
+  "word": "nowhere",
+  "sentences": [
+   "I have nowhere to go tonight.",
+   "The lost dog was nowhere to be seen.",
+   "There is nowhere to sit in this room."
+  ],
+  "plainMeaning": "not in or to any place",
+  "everyday": "not any place",
+  "everydays": [
+   "no place",
+   "no place",
+   "no place"
+  ],
+  "hebrew": "בשום מקום",
+  "decoys": [
+   "somewhere",
+   "everywhere"
+  ],
+  "pairs": [
+   [
+    "I have no place to go tonight.",
+    "I have somewhere to go tonight."
+   ],
+   [
+    "The lost dog was no place to be seen.",
+    "The lost dog was everywhere to be seen."
+   ],
+   [
+    "There is no place to sit in this room.",
+    "There is somewhere to sit in this room."
+   ]
+  ]
+ },
+ {
+  "word": "beside",
+  "sentences": [
+   "She sat beside her mother.",
+   "The shop is beside the bank.",
+   "He put the bag beside the door."
+  ],
+  "plainMeaning": "at the side of someone or something",
+  "everyday": "next to",
+  "everydays": [
+   "next to",
+   "next to",
+   "near"
+  ],
+  "hebrew": "ליד",
+  "decoys": [
+   "behind",
+   "above"
+  ],
+  "pairs": [
+   [
+    "She sat next to her mother.",
+    "She sat behind her mother."
+   ],
+   [
+    "The shop is next to the bank.",
+    "The shop is above the bank."
+   ],
+   [
+    "He put the bag near the door.",
+    "He put the bag behind the door."
+   ]
+  ]
+ },
+ {
+  "word": "alongside",
+  "sentences": [
+   "The boat sailed alongside the ship.",
+   "She worked alongside her father.",
+   "Please stay alongside me."
+  ],
+  "plainMeaning": "next to or together with someone or something",
+  "everyday": "together with",
+  "everydays": [
+   "next to",
+   "together with",
+   "next to"
+  ],
+  "hebrew": "לצד",
+  "decoys": [
+   "against",
+   "without"
+  ],
+  "pairs": [
+   [
+    "The boat sailed next to the ship.",
+    "The boat sailed against the ship."
+   ],
+   [
+    "She worked together with her father.",
+    "She worked without her father."
+   ],
+   [
+    "Please stay next to me.",
+    "Please stay against me."
+   ]
+  ]
+ },
+ {
+  "word": "whenever",
+  "sentences": [
+   "Call me whenever you want.",
+   "She smiles whenever he enters.",
+   "Come whenever you are free."
+  ],
+  "plainMeaning": "at any time or every time that something happens",
+  "everyday": "at any time that",
+  "everydays": [
+   "any time",
+   "every time",
+   "any time"
+  ],
+  "hebrew": "בכל פעם ש",
+  "decoys": [
+   "never",
+   "once"
+  ],
+  "pairs": [
+   [
+    "Call me any time you want.",
+    "Call me never you want."
+   ],
+   [
+    "She smiles every time he enters.",
+    "She smiles once he enters."
+   ],
+   [
+    "Come any time you are free.",
+    "Come never you are free."
+   ]
+  ]
+ }
+]
