@@ -22,9 +22,9 @@ W=[
  ('Witnesses must {swear} to tell the truth.','promise','Witnesses must doubt to tell the truth.'),
  ('She will {swear} by the flag.','promise','She will doubt by the flag.')]),
 ('summarize','give the main points','לסכם','to give only the main points of something',['expand','copy'],[
- ('Please {summarize} the story in two lines.','shorten','Please expand the story in two lines.'),
- ('Can you {summarize} the meeting for me?','shorten','Can you expand the meeting for me?'),
- ('We had to {summarize} the whole book.','shorten','We had to copy the whole book.')]),
+ ('Please {summarize} the story in two lines.','sum up','Please expand the story in two lines.'),
+ ('Can you {summarize} the meeting for me?','sum up','Can you expand the meeting for me?'),
+ ('We had to {summarize} the whole book.','sum up','We had to copy the whole book.')]),
 ('revise','check and improve','לתקן','to read something again and change it to make it better',['ignore','finish'],[
  ('I need to {revise} my essay tonight.','improve','I need to ignore my essay tonight.'),
  ('Students {revise} before every exam.','study again','Students ignore before every exam.'),

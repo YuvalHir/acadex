@@ -30,7 +30,7 @@ W=[
  ('She called her {uncle} on Sunday.','mother’s brother','She called her neighbor on Sunday.'),
  ('Our {uncle} gave me a gift.','dad’s brother','Our cousin gave me a gift.')]),
 ('transportation','moving people','תחבורה','a system or way of moving people or goods',['storage','repair'],[
- ('Public {transportation} is cheap here.','travel system','Public storage is cheap here.'),
+ ('Public {transportation} is cheap here.','transit','Public storage is cheap here.'),
  ('We need {transportation} to the airport.','a way to travel','We need repair to the airport.'),
  ('The city improved its {transportation}.','travel system','The city improved its repair.')]),
 ]

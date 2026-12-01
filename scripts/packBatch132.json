@@ -112,7 +112,7 @@
   "everyday": "signing up",
   "everydays": [
    "sign-up",
-   "record",
+   "license",
    "sign-up"
   ],
   "hebrew": "הרשמה",
@@ -126,7 +126,7 @@
     "Online removal closes on Friday."
    ],
    [
-    "The car record costs fifty dollars.",
+    "The car license costs fifty dollars.",
     "The car refusal costs fifty dollars."
    ],
    [
@@ -213,9 +213,9 @@
   "plainMeaning": "a person who listens to something",
   "everyday": "one who hears",
   "everydays": [
-   "hearer",
-   "hearer",
-   "hearer"
+   "audience member",
+   "audience member",
+   "audience member"
   ],
   "hebrew": "מאזין",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "She is a good hearer.",
+    "She is a good audience member.",
     "She is a good speaker."
    ],
    [
-    "Each radio hearer can call in.",
+    "Each radio audience member can call in.",
     "Each radio singer can call in."
    ],
    [
-    "The hearer waited for the music to start.",
+    "The audience member waited for the music to start.",
     "The singer waited for the music to start."
    ]
   ]

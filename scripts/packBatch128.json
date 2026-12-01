@@ -36,14 +36,14 @@
  {
   "word": "random",
   "sentences": [
-   "She picked a random number.",
+   "She picked random numbers.",
    "The test used random groups.",
    "It was a random meeting on the street."
   ],
   "plainMeaning": "done or chosen without any plan or pattern",
   "everyday": "without a pattern",
   "everydays": [
-   "mixed",
+   "any",
    "mixed",
    "chance"
   ],
@@ -54,8 +54,8 @@
   ],
   "pairs": [
    [
-    "She picked a mixed number.",
-    "She picked a fixed number."
+    "She picked any numbers.",
+    "She picked fixed numbers."
    ],
    [
     "The test used mixed groups.",
@@ -140,14 +140,14 @@
   "sentences": [
    "She takes a vitamin supplement.",
    "The paper has a Sunday supplement.",
-   "This is a supplement to the main text."
+   "This is one supplement to the main text."
   ],
   "plainMeaning": "something added to make a thing complete or better",
   "everyday": "extra addition",
   "everydays": [
-   "extra",
-   "extra part",
-   "bonus"
+   "booster",
+   "insert",
+   "add-on"
   ],
   "hebrew": "תוסף",
   "decoys": [
@@ -156,16 +156,16 @@
   ],
   "pairs": [
    [
-    "She takes a vitamin extra.",
+    "She takes a vitamin booster.",
     "She takes a vitamin loss."
    ],
    [
-    "The paper has a Sunday extra part.",
+    "The paper has a Sunday insert.",
     "The paper has a Sunday copy."
    ],
    [
-    "This is a bonus to the main text.",
-    "This is a loss to the main text."
+    "This is one add-on to the main text.",
+    "This is one loss to the main text."
    ]
   ]
  },
@@ -213,9 +213,9 @@
   "plainMeaning": "how likely it is that something will happen",
   "everyday": "chance",
   "everydays": [
-   "chance",
-   "chance",
-   "chance"
+   "likelihood",
+   "likelihood",
+   "odds"
   ],
   "hebrew": "הסתברות",
   "decoys": [
@@ -224,15 +224,15 @@
   ],
   "pairs": [
    [
-    "There is a high chance of rain.",
+    "There is a high likelihood of rain.",
     "There is a high proof of rain."
    ],
    [
-    "The chance of winning is low.",
+    "The likelihood of winning is low.",
     "The habit of winning is low."
    ],
    [
-    "We studied chance in math class.",
+    "We studied odds in math class.",
     "We studied proof in math class."
    ]
   ]

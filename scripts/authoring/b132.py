@@ -15,7 +15,7 @@ W=[
  ('His main {qualification} is ten years of work.','skill','His main mistake is ten years of work.')]),
 ('registration','signing up','הרשמה','the act of putting a name on an official list',['removal','refusal'],[
  ('Online {registration} closes on Friday.','sign-up','Online removal closes on Friday.'),
- ('The car {registration} costs fifty dollars.','record','The car refusal costs fifty dollars.'),
+ ('The car {registration} costs fifty dollars.','license','The car refusal costs fifty dollars.'),
  ('Early {registration} for the course is free.','sign-up','Early refusal for the course is free.')]),
 ('attachment','thing joined to','קובץ מצורף','a thing that is joined to something else, or a strong feeling of love',['gap','removal'],[
  ('I opened the {attachment} in your email.','added file','I opened the gap in your email.'),
@@ -26,9 +26,9 @@ W=[
  ('He put the pen in its {holder}.','stand','He put the pen in its seller.'),
  ('Every ticket {holder} may enter.','owner','Every ticket seller may enter.')]),
 ('listener','one who hears','מאזין','a person who listens to something',['speaker','singer'],[
- ('She is a good {listener}.','hearer','She is a good speaker.'),
- ('Each radio {listener} can call in.','hearer','Each radio singer can call in.'),
- ('The {listener} waited for the music to start.','hearer','The singer waited for the music to start.')]),
+ ('She is a good {listener}.','audience member','She is a good speaker.'),
+ ('Each radio {listener} can call in.','audience member','Each radio singer can call in.'),
+ ('The {listener} waited for the music to start.','audience member','The singer waited for the music to start.')]),
 ('module','separate unit','מודול','a separate part that forms one unit of a bigger system',['whole','copy'],[
  ('The first {module} of the course is easy.','unit','The first copy of the course is easy.'),
  ('The space {module} landed on the moon.','unit','The space whole landed on the moon.'),

@@ -30,8 +30,8 @@ W=[
  ('The film is very {controversial}.','disputed','The film is very calm.'),
  ('He gave a {controversial} speech.','disputed','He gave a calm speech.')]),
 ('determination','firm will','נחישות','a strong will to keep trying until you succeed',['doubt','laziness'],[
- ('She showed great {determination}.','firm will','She showed great doubt.'),
- ('His {determination} helped him win.','firm will','His laziness helped him win.'),
+ ('She showed great {determination}.','willpower','She showed great doubt.'),
+ ('His {determination} helped him win.','willpower','His laziness helped him win.'),
  ('The team played with real {determination}.','grit','The team played with real doubt.')]),
 ]
 build(W,'scripts/packBatch133.json')

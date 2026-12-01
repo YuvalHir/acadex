@@ -179,9 +179,9 @@
   "plainMeaning": "to give only the main points of something",
   "everyday": "give the main points",
   "everydays": [
-   "shorten",
-   "shorten",
-   "shorten"
+   "sum up",
+   "sum up",
+   "sum up"
   ],
   "hebrew": "לסכם",
   "decoys": [
@@ -190,15 +190,15 @@
   ],
   "pairs": [
    [
-    "Please shorten the story in two lines.",
+    "Please sum up the story in two lines.",
     "Please expand the story in two lines."
    ],
    [
-    "Can you shorten the meeting for me?",
+    "Can you sum up the meeting for me?",
     "Can you expand the meeting for me?"
    ],
    [
-    "We had to shorten the whole book.",
+    "We had to sum up the whole book.",
     "We had to copy the whole book."
    ]
   ]

@@ -38,14 +38,14 @@
   "sentences": [
    "She studies the biological processes of plants.",
    "He met his biological father last year.",
-   "The lab tests for biological danger."
+   "She loves biological sciences."
   ],
   "plainMeaning": "related to living things and how they live",
   "everyday": "of living things",
   "everydays": [
    "life",
    "birth",
-   "living"
+   "life"
   ],
   "hebrew": "ביולוגי",
   "decoys": [
@@ -62,8 +62,8 @@
     "He met his legal father last year."
    ],
    [
-    "The lab tests for living danger.",
-    "The lab tests for legal danger."
+    "She loves life sciences.",
+    "She loves legal sciences."
    ]
   ]
  },
@@ -145,9 +145,9 @@
   "plainMeaning": "of or about a big organization such as a school or bank",
   "everyday": "of big organizations",
   "everydays": [
-   "system",
-   "group",
-   "group"
+   "systemic",
+   "state",
+   "official"
   ],
   "hebrew": "מוסדי",
   "decoys": [
@@ -156,15 +156,15 @@
   ],
   "pairs": [
    [
-    "The city faces system problems.",
+    "The city faces systemic problems.",
     "The city faces private problems."
    ],
    [
-    "He lived in group care.",
+    "He lived in state care.",
     "He lived in personal care."
    ],
    [
-    "There is group support for artists.",
+    "There is official support for artists.",
     "There is personal support for artists."
    ]
   ]
@@ -213,8 +213,8 @@
   "plainMeaning": "related to the way something is built or put together",
   "everyday": "of how it is built",
   "everydays": [
-   "building",
-   "building",
+   "frame",
+   "frame",
    "basic"
   ],
   "hebrew": "מבני",
@@ -224,11 +224,11 @@
   ],
   "pairs": [
    [
-    "The bridge has building damage.",
+    "The bridge has frame damage.",
     "The bridge has cosmetic damage."
    ],
    [
-    "They found a building problem.",
+    "They found a frame problem.",
     "They found a cosmetic problem."
    ],
    [
@@ -248,7 +248,7 @@
   "everyday": "based on ideas",
   "everydays": [
    "idea",
-   "idea",
+   "pure",
    "possible"
   ],
   "hebrew": "תיאורטי",
@@ -262,7 +262,7 @@
     "This is only practical talk."
    ],
    [
-    "She works in idea physics.",
+    "She works in pure physics.",
     "She works in practical physics."
    ],
    [

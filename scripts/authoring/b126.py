@@ -26,7 +26,7 @@ W=[
  ('The {reflection} in the lake was perfect.','mirror image','The smell in the lake was perfect.'),
  ('Quiet {reflection} helped him decide.','thought','Quiet smell helped him decide.')]),
 ('confusion','mix-up','בלבול','a state of not understanding or not being clear',['clarity','order'],[
- ('There was {confusion} about the time.','mix-up','There was clarity about the time.'),
+ ('There was {confusion} about the time.','a mix-up','There was clarity about the time.'),
  ('The crowd ran in {confusion}.','panic','The crowd ran in order.'),
  ('The map only added to my {confusion}.','mix-up','The map only added to my clarity.')]),
 ('happiness','joy','אושר','the feeling of being happy',['sadness','anger'],[

@@ -20,7 +20,7 @@ W=[
 ('excess','more than needed','עודף','an amount that is more than is needed',['shortage','clean'],[
  ('The {excess} of sugar made him sick.','surplus','The shortage of sugar made him sick.'),
  ('Remove the {excess} water from the pan.','extra','Remove the clean water from the pan.'),
- ('The {excess} was thrown away.','leftovers','The shortage was thrown away.')]),
+ ('The {excess} was thrown away.','surplus','The shortage was thrown away.')]),
 ('contest','competition','תחרות','a game or event where people try to win',['lesson','meal'],[
  ('She won the singing {contest}.','competition','She won the singing lesson.'),
  ('The {contest} begins at noon.','competition','The meal begins at noon.'),

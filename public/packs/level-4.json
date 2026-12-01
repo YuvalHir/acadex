@@ -13340,14 +13340,14 @@
     "difficulty": 4,
     "sentences": [
       "Stealing is a serious offense.",
-      "He took offense at her joke.",
+      "Her joke caused offense among the guests.",
       "This offense may cost him his job."
     ],
     "plainMeaning": "an act that breaks a rule or law, or that hurts someone",
     "everyday": "crime or insult",
     "everydays": [
       "crime",
-      "hurt feelings",
+      "hurt",
       "crime"
     ],
     "trueMeaningPair": {
@@ -13360,8 +13360,8 @@
         "flippedLogic": "Stealing is a serious reward."
       },
       {
-        "correct": "He took hurt feelings at her joke.",
-        "flippedLogic": "He took praise at her joke."
+        "correct": "Her joke caused hurt among the guests.",
+        "flippedLogic": "Her joke caused praise among the guests."
       },
       {
         "correct": "This crime may cost him his job.",
@@ -16717,25 +16717,25 @@
     "word": "random",
     "difficulty": 4,
     "sentences": [
-      "She picked a random number.",
+      "She picked random numbers.",
       "The test used random groups.",
       "It was a random meeting on the street."
     ],
     "plainMeaning": "done or chosen without any plan or pattern",
     "everyday": "without a pattern",
     "everydays": [
-      "mixed",
+      "any",
       "mixed",
       "chance"
     ],
     "trueMeaningPair": {
-      "correct": "She picked a mixed number.",
-      "flippedLogic": "She picked a fixed number."
+      "correct": "She picked any numbers.",
+      "flippedLogic": "She picked fixed numbers."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She picked a mixed number.",
-        "flippedLogic": "She picked a fixed number."
+        "correct": "She picked any numbers.",
+        "flippedLogic": "She picked fixed numbers."
       },
       {
         "correct": "The test used mixed groups.",
@@ -24896,7 +24896,7 @@
     "everydays": [
       "surplus",
       "extra",
-      "leftovers"
+      "surplus"
     ],
     "trueMeaningPair": {
       "correct": "The surplus of sugar made him sick.",
@@ -24912,7 +24912,7 @@
         "flippedLogic": "Remove the clean water from the pan."
       },
       {
-        "correct": "The leftovers was thrown away.",
+        "correct": "The surplus was thrown away.",
         "flippedLogic": "The shortage was thrown away."
       }
     ],
@@ -25474,14 +25474,14 @@
     "sentences": [
       "She studies the biological processes of plants.",
       "He met his biological father last year.",
-      "The lab tests for biological danger."
+      "She loves biological sciences."
     ],
     "plainMeaning": "related to living things and how they live",
     "everyday": "of living things",
     "everydays": [
       "life",
       "birth",
-      "living"
+      "life"
     ],
     "trueMeaningPair": {
       "correct": "She studies the life processes of plants.",
@@ -25497,8 +25497,8 @@
         "flippedLogic": "He met his legal father last year."
       },
       {
-        "correct": "The lab tests for living danger.",
-        "flippedLogic": "The lab tests for legal danger."
+        "correct": "She loves life sciences.",
+        "flippedLogic": "She loves legal sciences."
       }
     ],
     "decoys": [
@@ -26220,21 +26220,21 @@
     "plainMeaning": "a strong will to keep trying until you succeed",
     "everyday": "firm will",
     "everydays": [
-      "firm will",
-      "firm will",
+      "willpower",
+      "willpower",
       "grit"
     ],
     "trueMeaningPair": {
-      "correct": "She showed great firm will.",
+      "correct": "She showed great willpower.",
       "flippedLogic": "She showed great doubt."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She showed great firm will.",
+        "correct": "She showed great willpower.",
         "flippedLogic": "She showed great doubt."
       },
       {
-        "correct": "His firm will helped him win.",
+        "correct": "His willpower helped him win.",
         "flippedLogic": "His laziness helped him win."
       },
       {
@@ -26415,17 +26415,17 @@
     "plainMeaning": "a state of not understanding or not being clear",
     "everyday": "mix-up",
     "everydays": [
-      "mix-up",
+      "a mix-up",
       "panic",
       "mix-up"
     ],
     "trueMeaningPair": {
-      "correct": "There was mix-up about the time.",
+      "correct": "There was a mix-up about the time.",
       "flippedLogic": "There was clarity about the time."
     },
     "trueMeaningPairs": [
       {
-        "correct": "There was mix-up about the time.",
+        "correct": "There was a mix-up about the time.",
         "flippedLogic": "There was clarity about the time."
       },
       {
@@ -27234,17 +27234,17 @@
     "plainMeaning": "a system or way of moving people or goods",
     "everyday": "moving people",
     "everydays": [
-      "travel system",
+      "transit",
       "a way to travel",
       "travel system"
     ],
     "trueMeaningPair": {
-      "correct": "Public travel system is cheap here.",
+      "correct": "Public transit is cheap here.",
       "flippedLogic": "Public storage is cheap here."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Public travel system is cheap here.",
+        "correct": "Public transit is cheap here.",
         "flippedLogic": "Public storage is cheap here."
       },
       {
@@ -27736,31 +27736,31 @@
     "sentences": [
       "She takes a vitamin supplement.",
       "The paper has a Sunday supplement.",
-      "This is a supplement to the main text."
+      "This is one supplement to the main text."
     ],
     "plainMeaning": "something added to make a thing complete or better",
     "everyday": "extra addition",
     "everydays": [
-      "extra",
-      "extra part",
-      "bonus"
+      "booster",
+      "insert",
+      "add-on"
     ],
     "trueMeaningPair": {
-      "correct": "She takes a vitamin extra.",
+      "correct": "She takes a vitamin booster.",
       "flippedLogic": "She takes a vitamin loss."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She takes a vitamin extra.",
+        "correct": "She takes a vitamin booster.",
         "flippedLogic": "She takes a vitamin loss."
       },
       {
-        "correct": "The paper has a Sunday extra part.",
+        "correct": "The paper has a Sunday insert.",
         "flippedLogic": "The paper has a Sunday copy."
       },
       {
-        "correct": "This is a bonus to the main text.",
-        "flippedLogic": "This is a loss to the main text."
+        "correct": "This is one add-on to the main text.",
+        "flippedLogic": "This is one loss to the main text."
       }
     ],
     "decoys": [
@@ -28204,25 +28204,25 @@
     "plainMeaning": "to give only the main points of something",
     "everyday": "give the main points",
     "everydays": [
-      "shorten",
-      "shorten",
-      "shorten"
+      "sum up",
+      "sum up",
+      "sum up"
     ],
     "trueMeaningPair": {
-      "correct": "Please shorten the story in two lines.",
+      "correct": "Please sum up the story in two lines.",
       "flippedLogic": "Please expand the story in two lines."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Please shorten the story in two lines.",
+        "correct": "Please sum up the story in two lines.",
         "flippedLogic": "Please expand the story in two lines."
       },
       {
-        "correct": "Can you shorten the meeting for me?",
+        "correct": "Can you sum up the meeting for me?",
         "flippedLogic": "Can you expand the meeting for me?"
       },
       {
-        "correct": "We had to shorten the whole book.",
+        "correct": "We had to sum up the whole book.",
         "flippedLogic": "We had to copy the whole book."
       }
     ],
@@ -28321,25 +28321,25 @@
     "plainMeaning": "how likely it is that something will happen",
     "everyday": "chance",
     "everydays": [
-      "chance",
-      "chance",
-      "chance"
+      "likelihood",
+      "likelihood",
+      "odds"
     ],
     "trueMeaningPair": {
-      "correct": "There is a high chance of rain.",
+      "correct": "There is a high likelihood of rain.",
       "flippedLogic": "There is a high proof of rain."
     },
     "trueMeaningPairs": [
       {
-        "correct": "There is a high chance of rain.",
+        "correct": "There is a high likelihood of rain.",
         "flippedLogic": "There is a high proof of rain."
       },
       {
-        "correct": "The chance of winning is low.",
+        "correct": "The likelihood of winning is low.",
         "flippedLogic": "The habit of winning is low."
       },
       {
-        "correct": "We studied chance in math class.",
+        "correct": "We studied odds in math class.",
         "flippedLogic": "We studied proof in math class."
       }
     ],
@@ -28789,25 +28789,25 @@
     "plainMeaning": "of or about a big organization such as a school or bank",
     "everyday": "of big organizations",
     "everydays": [
-      "system",
-      "group",
-      "group"
+      "systemic",
+      "state",
+      "official"
     ],
     "trueMeaningPair": {
-      "correct": "The city faces system problems.",
+      "correct": "The city faces systemic problems.",
       "flippedLogic": "The city faces private problems."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The city faces system problems.",
+        "correct": "The city faces systemic problems.",
         "flippedLogic": "The city faces private problems."
       },
       {
-        "correct": "He lived in group care.",
+        "correct": "He lived in state care.",
         "flippedLogic": "He lived in personal care."
       },
       {
-        "correct": "There is group support for artists.",
+        "correct": "There is official support for artists.",
         "flippedLogic": "There is personal support for artists."
       }
     ],
@@ -29491,21 +29491,21 @@
     "plainMeaning": "related to the way something is built or put together",
     "everyday": "of how it is built",
     "everydays": [
-      "building",
-      "building",
+      "frame",
+      "frame",
       "basic"
     ],
     "trueMeaningPair": {
-      "correct": "The bridge has building damage.",
+      "correct": "The bridge has frame damage.",
       "flippedLogic": "The bridge has cosmetic damage."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The bridge has building damage.",
+        "correct": "The bridge has frame damage.",
         "flippedLogic": "The bridge has cosmetic damage."
       },
       {
-        "correct": "They found a building problem.",
+        "correct": "They found a frame problem.",
         "flippedLogic": "They found a cosmetic problem."
       },
       {
@@ -29999,7 +29999,7 @@
     "everyday": "based on ideas",
     "everydays": [
       "idea",
-      "idea",
+      "pure",
       "possible"
     ],
     "trueMeaningPair": {
@@ -30012,7 +30012,7 @@
         "flippedLogic": "This is only practical talk."
       },
       {
-        "correct": "She works in idea physics.",
+        "correct": "She works in pure physics.",
         "flippedLogic": "She works in practical physics."
       },
       {
@@ -30194,7 +30194,7 @@
     "everyday": "signing up",
     "everydays": [
       "sign-up",
-      "record",
+      "license",
       "sign-up"
     ],
     "trueMeaningPair": {
@@ -30207,7 +30207,7 @@
         "flippedLogic": "Online removal closes on Friday."
       },
       {
-        "correct": "The car record costs fifty dollars.",
+        "correct": "The car license costs fifty dollars.",
         "flippedLogic": "The car refusal costs fifty dollars."
       },
       {
@@ -30271,25 +30271,25 @@
     "plainMeaning": "a person who listens to something",
     "everyday": "one who hears",
     "everydays": [
-      "hearer",
-      "hearer",
-      "hearer"
+      "audience member",
+      "audience member",
+      "audience member"
     ],
     "trueMeaningPair": {
-      "correct": "She is a good hearer.",
+      "correct": "She is a good audience member.",
       "flippedLogic": "She is a good speaker."
     },
     "trueMeaningPairs": [
       {
-        "correct": "She is a good hearer.",
+        "correct": "She is a good audience member.",
         "flippedLogic": "She is a good speaker."
       },
       {
-        "correct": "Each radio hearer can call in.",
+        "correct": "Each radio audience member can call in.",
         "flippedLogic": "Each radio singer can call in."
       },
       {
-        "correct": "The hearer waited for the music to start.",
+        "correct": "The audience member waited for the music to start.",
         "flippedLogic": "The singer waited for the music to start."
       }
     ],
@@ -30349,17 +30349,17 @@
     "plainMeaning": "how closely packed together the parts of something are",
     "everyday": "how packed",
     "everydays": [
-      "packing",
+      "crowding",
       "heaviness",
-      "packing"
+      "tightness"
     ],
     "trueMeaningPair": {
-      "correct": "The packing of the city is high.",
+      "correct": "The crowding of the city is high.",
       "flippedLogic": "The speed of the city is high."
     },
     "trueMeaningPairs": [
       {
-        "correct": "The packing of the city is high.",
+        "correct": "The crowding of the city is high.",
         "flippedLogic": "The speed of the city is high."
       },
       {
@@ -30367,7 +30367,7 @@
         "flippedLogic": "Lead has a high height."
       },
       {
-        "correct": "We measured the packing of the liquid.",
+        "correct": "We measured the tightness of the liquid.",
         "flippedLogic": "We measured the height of the liquid."
       }
     ],

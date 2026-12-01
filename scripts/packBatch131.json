@@ -105,14 +105,14 @@
   "word": "offense",
   "sentences": [
    "Stealing is a serious offense.",
-   "He took offense at her joke.",
+   "Her joke caused offense among the guests.",
    "This offense may cost him his job."
   ],
   "plainMeaning": "an act that breaks a rule or law, or that hurts someone",
   "everyday": "crime or insult",
   "everydays": [
    "crime",
-   "hurt feelings",
+   "hurt",
    "crime"
   ],
   "hebrew": "עבירה",
@@ -126,8 +126,8 @@
     "Stealing is a serious reward."
    ],
    [
-    "He took hurt feelings at her joke.",
-    "He took praise at her joke."
+    "Her joke caused hurt among the guests.",
+    "Her joke caused praise among the guests."
    ],
    [
     "This crime may cost him his job.",
@@ -247,9 +247,9 @@
   "plainMeaning": "how closely packed together the parts of something are",
   "everyday": "how packed",
   "everydays": [
-   "packing",
+   "crowding",
    "heaviness",
-   "packing"
+   "tightness"
   ],
   "hebrew": "צפיפות",
   "decoys": [
@@ -258,7 +258,7 @@
   ],
   "pairs": [
    [
-    "The packing of the city is high.",
+    "The crowding of the city is high.",
     "The speed of the city is high."
    ],
    [
@@ -266,7 +266,7 @@
     "Lead has a high height."
    ],
    [
-    "We measured the packing of the liquid.",
+    "We measured the tightness of the liquid.",
     "We measured the height of the liquid."
    ]
   ]
