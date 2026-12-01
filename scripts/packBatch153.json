@@ -1,0 +1,274 @@
+[
+ {
+  "word": "gay",
+  "sentences": [
+   "He told his family he is gay.",
+   "They support gay rights.",
+   "A gay couple moved in next door."
+  ],
+  "plainMeaning": "attracted to people of the same sex",
+  "everyday": "attracted to same sex",
+  "everydays": [
+   "attracted to men",
+   "same-sex",
+   "same-sex"
+  ],
+  "hebrew": "הומו",
+  "decoys": [
+   "straight",
+   "young"
+  ],
+  "pairs": [
+   [
+    "He told his family he is attracted to men.",
+    "He told his family he is straight."
+   ],
+   [
+    "They support same-sex rights.",
+    "They support young rights."
+   ],
+   [
+    "A same-sex couple moved in next door.",
+    "A young couple moved in next door."
+   ]
+  ]
+ },
+ {
+  "word": "god",
+  "sentences": [
+   "Many people pray to god.",
+   "They believe in one god.",
+   "The Greeks had a god of the sea."
+  ],
+  "plainMeaning": "a being that people worship and believe made the world",
+  "everyday": "divine being",
+  "everydays": [
+   "the creator",
+   "divine being",
+   "divine ruler"
+  ],
+  "hebrew": "אלוהים",
+  "decoys": [
+   "king",
+   "hero"
+  ],
+  "pairs": [
+   [
+    "Many people pray to the creator.",
+    "Many people pray to the king."
+   ],
+   [
+    "They believe in one divine being.",
+    "They believe in one hero."
+   ],
+   [
+    "The Greeks had a divine ruler of the sea.",
+    "The Greeks had a king of the sea."
+   ]
+  ]
+ },
+ {
+  "word": "vice",
+  "sentences": [
+   "Gambling was his greatest vice.",
+   "Greed is a vice.",
+   "Her only vice is chocolate."
+  ],
+  "plainMeaning": "a bad habit or a weakness in someone’s character",
+  "everyday": "bad habit",
+  "everydays": [
+   "bad habit",
+   "bad habit",
+   "bad habit"
+  ],
+  "hebrew": "מידה רעה",
+  "decoys": [
+   "skill",
+   "talent"
+  ],
+  "pairs": [
+   [
+    "Gambling was his greatest bad habit.",
+    "Gambling was his greatest skill."
+   ],
+   [
+    "Greed is a bad habit.",
+    "Greed is a talent."
+   ],
+   [
+    "Her only bad habit is chocolate.",
+    "Her only talent is chocolate."
+   ]
+  ]
+ },
+ {
+  "word": "abortion",
+  "sentences": [
+   "The law allows abortion in some cases.",
+   "Doctors discussed abortion with her.",
+   "A debate about abortion began."
+  ],
+  "plainMeaning": "a medical act that ends a pregnancy before the baby is born",
+  "everyday": "ending a pregnancy",
+  "everydays": [
+   "ending a pregnancy",
+   "ending a pregnancy",
+   "ending a pregnancy"
+  ],
+  "hebrew": "הפלה",
+  "decoys": [
+   "surgery",
+   "adoption"
+  ],
+  "pairs": [
+   [
+    "The law allows ending a pregnancy in some cases.",
+    "The law allows adoption in some cases."
+   ],
+   [
+    "Doctors discussed ending a pregnancy with her.",
+    "Doctors discussed surgery with her."
+   ],
+   [
+    "A debate about ending a pregnancy began.",
+    "A debate about adoption began."
+   ]
+  ]
+ },
+ {
+  "word": "damn",
+  "sentences": [
+   "He did not give a damn about the rules.",
+   "She does not give a damn what they think.",
+   "This old coat is not worth a damn."
+  ],
+  "plainMeaning": "a small amount, used in the phrase \"not give a damn\"",
+  "everyday": "care",
+  "everydays": [
+   "care",
+   "care",
+   "bit"
+  ],
+  "hebrew": "קללה",
+  "decoys": [
+   "prize",
+   "gift"
+  ],
+  "pairs": [
+   [
+    "He did not give a care about the rules.",
+    "He did not give a prize about the rules."
+   ],
+   [
+    "She does not give a care what they think.",
+    "She does not give a gift what they think."
+   ],
+   [
+    "This old coat is not worth a bit.",
+    "This old coat is not worth a gift."
+   ]
+  ]
+ },
+ {
+  "word": "pro",
+  "sentences": [
+   "He is a pro golfer.",
+   "The coach is a real pro.",
+   "She joined the pro tour last year."
+  ],
+  "plainMeaning": "a person who does something as a paid job, not as a hobby",
+  "everyday": "paid expert",
+  "everydays": [
+   "paid",
+   "expert",
+   "paid"
+  ],
+  "hebrew": "מקצוען",
+  "decoys": [
+   "rookie",
+   "fan"
+  ],
+  "pairs": [
+   [
+    "He is a paid golfer.",
+    "He is a rookie golfer."
+   ],
+   [
+    "The coach is a real expert.",
+    "The coach is a real fan."
+   ],
+   [
+    "She joined the paid tour last year.",
+    "She joined the rookie tour last year."
+   ]
+  ]
+ },
+ {
+  "word": "alright",
+  "sentences": [
+   "Is everything alright?",
+   "I feel alright today.",
+   "The food was alright."
+  ],
+  "plainMeaning": "okay or fine",
+  "everyday": "okay",
+  "everydays": [
+   "okay",
+   "okay",
+   "okay"
+  ],
+  "hebrew": "בסדר",
+  "decoys": [
+   "terrible",
+   "broken"
+  ],
+  "pairs": [
+   [
+    "Is everything okay?",
+    "Is everything terrible?"
+   ],
+   [
+    "I feel okay today.",
+    "I feel terrible today."
+   ],
+   [
+    "The food was okay.",
+    "The food was broken."
+   ]
+  ]
+ },
+ {
+  "word": "sexuality",
+  "sentences": [
+   "He is open about his sexuality.",
+   "The class discussed human sexuality.",
+   "Her sexuality is private."
+  ],
+  "plainMeaning": "the way a person feels attraction to others",
+  "everyday": "attraction type",
+  "everydays": [
+   "orientation",
+   "sexual nature",
+   "orientation"
+  ],
+  "hebrew": "נטייה מינית",
+  "decoys": [
+   "religion",
+   "age"
+  ],
+  "pairs": [
+   [
+    "He is open about his orientation.",
+    "He is open about his religion."
+   ],
+   [
+    "The class discussed human sexual nature.",
+    "The class discussed human religion."
+   ],
+   [
+    "Her orientation is private.",
+    "Her age is private."
+   ]
+  ]
+ }
+]

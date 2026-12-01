@@ -1812,16 +1812,43 @@
     "hebrew": "לא סביר"
   },
   {
-    "lemma": "gay",
-    "level": 4,
-    "chillSentence": "The community center hosted a wonderful festival for gay pride.",
-    "sharpSentence": "Sociological studies on gay rights movements highlight the evolution of modern civil legislation.",
-    "l2Rephrase": "attracted to people of same sex",
-    "synonymDistractors": [
-      "strictly isolated",
-      "deeply traditional"
+    "word": "gay",
+    "difficulty": 4,
+    "sentences": [
+      "He told his family he is gay.",
+      "They support gay rights.",
+      "A gay couple moved in next door."
     ],
-    "l1Hebrew": "הוֹמוֹסֶקְסוּאֵלִי"
+    "plainMeaning": "attracted to people of the same sex",
+    "everyday": "attracted to same sex",
+    "everydays": [
+      "attracted to men",
+      "same-sex",
+      "same-sex"
+    ],
+    "trueMeaningPair": {
+      "correct": "He told his family he is attracted to men.",
+      "flippedLogic": "He told his family he is straight."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He told his family he is attracted to men.",
+        "flippedLogic": "He told his family he is straight."
+      },
+      {
+        "correct": "They support same-sex rights.",
+        "flippedLogic": "They support young rights."
+      },
+      {
+        "correct": "A same-sex couple moved in next door.",
+        "flippedLogic": "A young couple moved in next door."
+      }
+    ],
+    "decoys": [
+      "straight",
+      "young"
+    ],
+    "hebrew": "הומו"
   },
   {
     "word": "publication",
@@ -8938,16 +8965,43 @@
     "hebrew": "ענק"
   },
   {
-    "lemma": "god",
-    "level": 4,
-    "chillSentence": "Ancient stories often describe many different gods of nature.",
-    "sharpSentence": "The historical evolution of monotheistic worship transformed ancient theological concepts.",
-    "l2Rephrase": "Supreme divine being.",
-    "synonymDistractors": [
-      "human leader",
-      "mythical beast"
+    "word": "god",
+    "difficulty": 4,
+    "sentences": [
+      "Many people pray to god.",
+      "They believe in one god.",
+      "The Greeks had a god of the sea."
     ],
-    "l1Hebrew": "אל"
+    "plainMeaning": "a being that people worship and believe made the world",
+    "everyday": "divine being",
+    "everydays": [
+      "the creator",
+      "divine being",
+      "divine ruler"
+    ],
+    "trueMeaningPair": {
+      "correct": "Many people pray to the creator.",
+      "flippedLogic": "Many people pray to the king."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Many people pray to the creator.",
+        "flippedLogic": "Many people pray to the king."
+      },
+      {
+        "correct": "They believe in one divine being.",
+        "flippedLogic": "They believe in one hero."
+      },
+      {
+        "correct": "The Greeks had a divine ruler of the sea.",
+        "flippedLogic": "The Greeks had a king of the sea."
+      }
+    ],
+    "decoys": [
+      "king",
+      "hero"
+    ],
+    "hebrew": "אלוהים"
   },
   {
     "word": "portion",
@@ -9564,16 +9618,43 @@
     "hebrew": "בחינה"
   },
   {
-    "lemma": "vice",
-    "level": 4,
-    "chillSentence": "His biggest vice is eating too much chocolate late at night.",
-    "sharpSentence": "Gambling addiction is often classified as a destructive personal vice affecting cognitive control.",
-    "l2Rephrase": "A bad habit or moral failing",
-    "synonymDistractors": [
-      "small technical error",
-      "helpful daily routine"
+    "word": "vice",
+    "difficulty": 4,
+    "sentences": [
+      "Gambling was his greatest vice.",
+      "Greed is a vice.",
+      "Her only vice is chocolate."
     ],
-    "l1Hebrew": "חולשה, מנהג רע"
+    "plainMeaning": "a bad habit or a weakness in someone’s character",
+    "everyday": "bad habit",
+    "everydays": [
+      "bad habit",
+      "bad habit",
+      "bad habit"
+    ],
+    "trueMeaningPair": {
+      "correct": "Gambling was his greatest bad habit.",
+      "flippedLogic": "Gambling was his greatest skill."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Gambling was his greatest bad habit.",
+        "flippedLogic": "Gambling was his greatest skill."
+      },
+      {
+        "correct": "Greed is a bad habit.",
+        "flippedLogic": "Greed is a talent."
+      },
+      {
+        "correct": "Her only bad habit is chocolate.",
+        "flippedLogic": "Her only talent is chocolate."
+      }
+    ],
+    "decoys": [
+      "skill",
+      "talent"
+    ],
+    "hebrew": "מידה רעה"
   },
   {
     "word": "radical",
@@ -20874,16 +20955,43 @@
     "hebrew": "רכוש"
   },
   {
-    "lemma": "abortion",
-    "level": 4,
-    "chillSentence": "The public debate surrounding abortion rights continues to divide communities deeply.",
-    "sharpSentence": "Epidemiological studies analyze the socioeconomic factors influencing legal access to abortion procedures.",
-    "l2Rephrase": "the termination of a pregnancy",
-    "synonymDistractors": [
-      "natural birth",
-      "fertility treatment"
+    "word": "abortion",
+    "difficulty": 4,
+    "sentences": [
+      "The law allows abortion in some cases.",
+      "Doctors discussed abortion with her.",
+      "A debate about abortion began."
     ],
-    "l1Hebrew": "הפלה"
+    "plainMeaning": "a medical act that ends a pregnancy before the baby is born",
+    "everyday": "ending a pregnancy",
+    "everydays": [
+      "ending a pregnancy",
+      "ending a pregnancy",
+      "ending a pregnancy"
+    ],
+    "trueMeaningPair": {
+      "correct": "The law allows ending a pregnancy in some cases.",
+      "flippedLogic": "The law allows adoption in some cases."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The law allows ending a pregnancy in some cases.",
+        "flippedLogic": "The law allows adoption in some cases."
+      },
+      {
+        "correct": "Doctors discussed ending a pregnancy with her.",
+        "flippedLogic": "Doctors discussed surgery with her."
+      },
+      {
+        "correct": "A debate about ending a pregnancy began.",
+        "flippedLogic": "A debate about adoption began."
+      }
+    ],
+    "decoys": [
+      "surgery",
+      "adoption"
+    ],
+    "hebrew": "הפלה"
   },
   {
     "word": "curious",
@@ -21973,16 +22081,43 @@
     "hebrew": "קונכייה"
   },
   {
-    "lemma": "damn",
-    "level": 4,
-    "chillSentence": "I cannot find my keys and it is damn annoying.",
-    "sharpSentence": "The unexpected software bug created a damn difficult obstacle for the development team.",
-    "l2Rephrase": "Very annoying or frustrating thing.",
-    "synonymDistractors": [
-      "Extremely joyful",
-      "Totally pure"
+    "word": "damn",
+    "difficulty": 4,
+    "sentences": [
+      "He did not give a damn about the rules.",
+      "She does not give a damn what they think.",
+      "This old coat is not worth a damn."
     ],
-    "l1Hebrew": "لعنة / ארור"
+    "plainMeaning": "a small amount, used in the phrase \"not give a damn\"",
+    "everyday": "care",
+    "everydays": [
+      "care",
+      "care",
+      "bit"
+    ],
+    "trueMeaningPair": {
+      "correct": "He did not give a care about the rules.",
+      "flippedLogic": "He did not give a prize about the rules."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He did not give a care about the rules.",
+        "flippedLogic": "He did not give a prize about the rules."
+      },
+      {
+        "correct": "She does not give a care what they think.",
+        "flippedLogic": "She does not give a gift what they think."
+      },
+      {
+        "correct": "This old coat is not worth a bit.",
+        "flippedLogic": "This old coat is not worth a gift."
+      }
+    ],
+    "decoys": [
+      "prize",
+      "gift"
+    ],
+    "hebrew": "קללה"
   },
   {
     "word": "distinct",
@@ -24203,16 +24338,43 @@
     "hebrew": "תיירות"
   },
   {
-    "lemma": "pro",
-    "level": 4,
-    "chillSentence": "He plays tennis like a pro every single weekend.",
-    "sharpSentence": "Each participant evaluated every pro and con before endorsing the strategic corporate merger.",
-    "l2Rephrase": "an advantage or professional person",
-    "synonymDistractors": [
-      "a negative obstacle",
-      "an amateur beginner"
+    "word": "pro",
+    "difficulty": 4,
+    "sentences": [
+      "He is a pro golfer.",
+      "The coach is a real pro.",
+      "She joined the pro tour last year."
     ],
-    "l1Hebrew": "מקצוען / בעד"
+    "plainMeaning": "a person who does something as a paid job, not as a hobby",
+    "everyday": "paid expert",
+    "everydays": [
+      "paid",
+      "expert",
+      "paid"
+    ],
+    "trueMeaningPair": {
+      "correct": "He is a paid golfer.",
+      "flippedLogic": "He is a rookie golfer."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He is a paid golfer.",
+        "flippedLogic": "He is a rookie golfer."
+      },
+      {
+        "correct": "The coach is a real expert.",
+        "flippedLogic": "The coach is a real fan."
+      },
+      {
+        "correct": "She joined the paid tour last year.",
+        "flippedLogic": "She joined the rookie tour last year."
+      }
+    ],
+    "decoys": [
+      "rookie",
+      "fan"
+    ],
+    "hebrew": "מקצוען"
   },
   {
     "word": "stair",
@@ -30606,16 +30768,43 @@
     "hebrew": "בר מזל"
   },
   {
-    "lemma": "alright",
-    "level": 4,
-    "chillSentence": "Is everything alright with your dinner order this evening?",
-    "sharpSentence": "Although performance metrics are alright, further optimization is required for real-time processing.",
-    "l2Rephrase": "acceptable or satisfactory in quality",
-    "synonymDistractors": [
-      "terrible",
-      "dangerous"
+    "word": "alright",
+    "difficulty": 4,
+    "sentences": [
+      "Is everything alright?",
+      "I feel alright today.",
+      "The food was alright."
     ],
-    "l1Hebrew": "בסדר"
+    "plainMeaning": "okay or fine",
+    "everyday": "okay",
+    "everydays": [
+      "okay",
+      "okay",
+      "okay"
+    ],
+    "trueMeaningPair": {
+      "correct": "Is everything okay?",
+      "flippedLogic": "Is everything terrible?"
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Is everything okay?",
+        "flippedLogic": "Is everything terrible?"
+      },
+      {
+        "correct": "I feel okay today.",
+        "flippedLogic": "I feel terrible today."
+      },
+      {
+        "correct": "The food was okay.",
+        "flippedLogic": "The food was broken."
+      }
+    ],
+    "decoys": [
+      "terrible",
+      "broken"
+    ],
+    "hebrew": "בסדר"
   },
   {
     "word": "lazy",

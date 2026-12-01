@@ -5374,17 +5374,43 @@
     "hebrew": "פרידה"
   },
   {
-    "lemma": "sexuality",
-    "level": 9,
-    "yomSentence": "Modern art often explores themes of identity and human sexuality.",
-    "chillSentence": "Modern art often explores themes of identity and human sexuality.",
-    "sharpSentence": "Sociological research examines how cultural norms shape individual expressions of gender and sexuality.",
-    "l2Rephrase": "capacity for sexual feelings",
-    "synonymDistractors": [
-      "social standing",
-      "gender biology"
+    "word": "sexuality",
+    "difficulty": 9,
+    "sentences": [
+      "He is open about his sexuality.",
+      "The class discussed human sexuality.",
+      "Her sexuality is private."
     ],
-    "l1Hebrew": "מיניות"
+    "plainMeaning": "the way a person feels attraction to others",
+    "everyday": "attraction type",
+    "everydays": [
+      "orientation",
+      "sexual nature",
+      "orientation"
+    ],
+    "trueMeaningPair": {
+      "correct": "He is open about his orientation.",
+      "flippedLogic": "He is open about his religion."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He is open about his orientation.",
+        "flippedLogic": "He is open about his religion."
+      },
+      {
+        "correct": "The class discussed human sexual nature.",
+        "flippedLogic": "The class discussed human religion."
+      },
+      {
+        "correct": "Her orientation is private.",
+        "flippedLogic": "Her age is private."
+      }
+    ],
+    "decoys": [
+      "religion",
+      "age"
+    ],
+    "hebrew": "נטייה מינית"
   },
   {
     "word": "shallow",
