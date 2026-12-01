@@ -1,0 +1,274 @@
+[
+ {
+  "word": "suspend",
+  "sentences": [
+   "The school will suspend the student.",
+   "They had to suspend the game because of rain.",
+   "We can suspend the lamp from the ceiling."
+  ],
+  "plainMeaning": "to stop something for a short time, or to hang it from above",
+  "everyday": "stop for a time",
+  "everydays": [
+   "send home",
+   "pause",
+   "hang"
+  ],
+  "hebrew": "להשעות",
+  "decoys": [
+   "start",
+   "allow"
+  ],
+  "pairs": [
+   [
+    "The school will send home the student.",
+    "The school will start the student."
+   ],
+   [
+    "They had to pause the game because of rain.",
+    "They had to start the game because of rain."
+   ],
+   [
+    "We can hang the lamp from the ceiling.",
+    "We can allow the lamp from the ceiling."
+   ]
+  ]
+ },
+ {
+  "word": "entitle",
+  "sentences": [
+   "Being ill can entitle you to rest.",
+   "A pass can entitle you to enter the park.",
+   "Age does not entitle anyone to be rude."
+  ],
+  "plainMeaning": "to give someone the right to have or do something",
+  "everyday": "give the right",
+  "everydays": [
+   "allow",
+   "allow",
+   "allow"
+  ],
+  "hebrew": "לזכות",
+  "decoys": [
+   "forbid",
+   "charge"
+  ],
+  "pairs": [
+   [
+    "Being ill can allow you to rest.",
+    "Being ill can forbid you to rest."
+   ],
+   [
+    "A pass can allow you to enter the park.",
+    "A pass can forbid you to enter the park."
+   ],
+   [
+    "Age does not allow anyone to be rude.",
+    "Age does not charge anyone to be rude."
+   ]
+  ]
+ },
+ {
+  "word": "maker",
+  "sentences": [
+   "The maker of the watch is Swiss.",
+   "She is a famous film maker.",
+   "The car maker sold more cars this year."
+  ],
+  "plainMeaning": "a person or company that makes something",
+  "everyday": "one who makes",
+  "everydays": [
+   "builder",
+   "creator",
+   "builder"
+  ],
+  "hebrew": "יצרן",
+  "decoys": [
+   "buyer",
+   "user"
+  ],
+  "pairs": [
+   [
+    "The builder of the watch is Swiss.",
+    "The buyer of the watch is Swiss."
+   ],
+   [
+    "She is a famous film creator.",
+    "She is a famous film user."
+   ],
+   [
+    "The car builder sold more cars this year.",
+    "The car buyer sold more cars this year."
+   ]
+  ]
+ },
+ {
+  "word": "inch",
+  "sentences": [
+   "The snow was one inch deep.",
+   "He is taller by one inch than me.",
+   "Move the picture one inch to the left."
+  ],
+  "plainMeaning": "a small unit of length, about two and a half centimeters",
+  "everyday": "small length",
+  "everydays": [
+   "tiny bit",
+   "tiny bit",
+   "bit"
+  ],
+  "hebrew": "אינץ׳",
+  "decoys": [
+   "mile",
+   "yard"
+  ],
+  "pairs": [
+   [
+    "The snow was one tiny bit deep.",
+    "The snow was one mile deep."
+   ],
+   [
+    "He is taller by one tiny bit than me.",
+    "He is taller by one mile than me."
+   ],
+   [
+    "Move the picture one bit to the left.",
+    "Move the picture one yard to the left."
+   ]
+  ]
+ },
+ {
+  "word": "pace",
+  "sentences": [
+   "She walked at a fast pace.",
+   "The work moves at a slow pace.",
+   "He could not keep pace with the group."
+  ],
+  "plainMeaning": "the speed at which you walk, run or do something",
+  "everyday": "speed of moving",
+  "everydays": [
+   "speed",
+   "speed",
+   "speed"
+  ],
+  "hebrew": "קצב",
+  "decoys": [
+   "stop",
+   "rest"
+  ],
+  "pairs": [
+   [
+    "She walked at a fast speed.",
+    "She walked at a fast rest."
+   ],
+   [
+    "The work moves at a slow speed.",
+    "The work moves at a slow stop."
+   ],
+   [
+    "He could not keep speed with the group.",
+    "He could not keep rest with the group."
+   ]
+  ]
+ },
+ {
+  "word": "western",
+  "sentences": [
+   "She lives in the western part of town.",
+   "The western wind brought rain.",
+   "They crossed the western border at night."
+  ],
+  "plainMeaning": "in or from the west part of a place",
+  "everyday": "of the west",
+  "everydays": [
+   "west",
+   "west",
+   "west"
+  ],
+  "hebrew": "מערבי",
+  "decoys": [
+   "eastern",
+   "northern"
+  ],
+  "pairs": [
+   [
+    "She lives in the west part of town.",
+    "She lives in the eastern part of town."
+   ],
+   [
+    "The west wind brought rain.",
+    "The northern wind brought rain."
+   ],
+   [
+    "They crossed the west border at night.",
+    "They crossed the eastern border at night."
+   ]
+  ]
+ },
+ {
+  "word": "eastern",
+  "sentences": [
+   "The sun rises in the eastern sky.",
+   "He visited the eastern coast last year.",
+   "The eastern side of the hill is warmer."
+  ],
+  "plainMeaning": "in or from the east part of a place",
+  "everyday": "of the east",
+  "everydays": [
+   "east",
+   "east",
+   "east"
+  ],
+  "hebrew": "מזרחי",
+  "decoys": [
+   "western",
+   "southern"
+  ],
+  "pairs": [
+   [
+    "The sun rises in the east sky.",
+    "The sun rises in the western sky."
+   ],
+   [
+    "He visited the east coast last year.",
+    "He visited the southern coast last year."
+   ],
+   [
+    "The east side of the hill is warmer.",
+    "The southern side of the hill is warmer."
+   ]
+  ]
+ },
+ {
+  "word": "overseas",
+  "sentences": [
+   "She studies overseas this year.",
+   "My brother works overseas.",
+   "They shipped the goods overseas."
+  ],
+  "plainMeaning": "in or to a country across the sea",
+  "everyday": "in another country",
+  "everydays": [
+   "abroad",
+   "abroad",
+   "abroad"
+  ],
+  "hebrew": "מעבר לים",
+  "decoys": [
+   "nearby",
+   "local"
+  ],
+  "pairs": [
+   [
+    "She studies abroad this year.",
+    "She studies nearby this year."
+   ],
+   [
+    "My brother works abroad.",
+    "My brother works nearby."
+   ],
+   [
+    "They shipped the goods abroad.",
+    "They shipped the goods nearby."
+   ]
+  ]
+ }
+]

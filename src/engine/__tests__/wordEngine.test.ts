@@ -537,7 +537,7 @@ describe('Phase 7: public packs migrated to the new schema', () => {
   );
   const migrated = entries.filter((e) => 'word' in e);
   it('reports migrated vs legacy counts (legacy remain playable as Recall and Snap)', () => {
-    expect(migrated.length).toBeGreaterThanOrEqual(1583);
+    expect(migrated.length).toBeGreaterThanOrEqual(1591);
     expect(entries.length).toBe(1761);
   });
   it('every migrated entry has 3 sentences with the target, 3 aligned pairs, 2 decoys, and a leak-free Upgrade', () => {
