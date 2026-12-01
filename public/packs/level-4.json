@@ -24515,16 +24515,43 @@
     "hebrew": "למהר"
   },
   {
-    "lemma": "logic",
-    "level": 4,
-    "chillSentence": "Her logic makes sense, so I agree with her.",
-    "sharpSentence": "The programmer optimized the Boolean logic within the algorithm to reduce execution time.",
-    "l2Rephrase": "sound reasoning and sensible thought",
-    "synonymDistractors": [
-      "wild guess",
-      "emotional reaction"
+    "word": "logic",
+    "difficulty": 4,
+    "sentences": [
+      "There is no logic in your plan.",
+      "Use logic to solve the puzzle.",
+      "His logic was easy to follow."
     ],
-    "l1Hebrew": "הגיון"
+    "plainMeaning": "a way of thinking that uses clear and sensible steps",
+    "everyday": "clear reasoning",
+    "everydays": [
+      "sense",
+      "reasoning",
+      "reasoning"
+    ],
+    "trueMeaningPair": {
+      "correct": "There is no sense in your plan.",
+      "flippedLogic": "There is no luck in your plan."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There is no sense in your plan.",
+        "flippedLogic": "There is no luck in your plan."
+      },
+      {
+        "correct": "Use reasoning to solve the puzzle.",
+        "flippedLogic": "Use luck to solve the puzzle."
+      },
+      {
+        "correct": "His reasoning was easy to follow.",
+        "flippedLogic": "His habit was easy to follow."
+      }
+    ],
+    "decoys": [
+      "luck",
+      "habit"
+    ],
+    "hebrew": "היגיון"
   },
   {
     "lemma": "controversial",
@@ -24578,16 +24605,43 @@
     "hebrew": "גולמי"
   },
   {
-    "lemma": "grammar",
-    "level": 4,
-    "chillSentence": "Good grammar makes your text messages much easier to read.",
-    "sharpSentence": "Computational linguistics analyzes syntax and grammar to improve natural language processing models.",
-    "l2Rephrase": "The rules of a language",
-    "synonymDistractors": [
-      "spelling style",
-      "vocabulary list"
+    "word": "grammar",
+    "difficulty": 4,
+    "sentences": [
+      "Her grammar is perfect.",
+      "We studied English grammar today.",
+      "Bad grammar can confuse readers."
     ],
-    "l1Hebrew": "דקדוק"
+    "plainMeaning": "the rules for putting words together in a language",
+    "everyday": "language rules",
+    "everydays": [
+      "use of words",
+      "language rules",
+      "sentence rules"
+    ],
+    "trueMeaningPair": {
+      "correct": "Her use of words is perfect.",
+      "flippedLogic": "Her accent is perfect."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Her use of words is perfect.",
+        "flippedLogic": "Her accent is perfect."
+      },
+      {
+        "correct": "We studied English language rules today.",
+        "flippedLogic": "We studied English accent today."
+      },
+      {
+        "correct": "Bad sentence rules can confuse readers.",
+        "flippedLogic": "Bad accent can confuse readers."
+      }
+    ],
+    "decoys": [
+      "spelling",
+      "accent"
+    ],
+    "hebrew": "דקדוק"
   },
   {
     "lemma": "revise",
@@ -24602,16 +24656,43 @@
     "l1Hebrew": "לתקן"
   },
   {
-    "lemma": "hint",
-    "level": 4,
-    "chillSentence": "Can you give me a small hint for this puzzle?",
-    "sharpSentence": "The archaeological excavation provided a crucial hint regarding ancient settlement patterns.",
-    "l2Rephrase": "A small clue or suggestion",
-    "synonymDistractors": [
-      "loud noise",
-      "direct order"
+    "word": "hint",
+    "difficulty": 4,
+    "sentences": [
+      "Give me a hint about the surprise.",
+      "She dropped a hint about her age.",
+      "There was a hint of sadness in his voice."
     ],
-    "l1Hebrew": "רמז"
+    "plainMeaning": "a small sign that helps you guess something",
+    "everyday": "small clue",
+    "everydays": [
+      "clue",
+      "clue",
+      "touch"
+    ],
+    "trueMeaningPair": {
+      "correct": "Give me a clue about the surprise.",
+      "flippedLogic": "Give me a lie about the surprise."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Give me a clue about the surprise.",
+        "flippedLogic": "Give me a lie about the surprise."
+      },
+      {
+        "correct": "She dropped a clue about her age.",
+        "flippedLogic": "She dropped an answer about her age."
+      },
+      {
+        "correct": "There was a touch of sadness in his voice.",
+        "flippedLogic": "There was a lie of sadness in his voice."
+      }
+    ],
+    "decoys": [
+      "answer",
+      "lie"
+    ],
+    "hebrew": "רמז"
   },
   {
     "word": "hook",
@@ -24770,16 +24851,43 @@
     "hebrew": "פאניקה"
   },
   {
-    "lemma": "uncle",
-    "level": 4,
-    "chillSentence": "My favorite uncle brought me a wonderful souvenir from his trip.",
-    "sharpSentence": "Kinship terminology systems classify relatives like an uncle differently across various cultures.",
-    "l2Rephrase": "Brother of your mother or father",
-    "synonymDistractors": [
-      "family friend",
-      "male cousin"
+    "word": "uncle",
+    "difficulty": 4,
+    "sentences": [
+      "My uncle lives in Canada.",
+      "She called her uncle on Sunday.",
+      "Our uncle gave me a gift."
     ],
-    "l1Hebrew": "דוד"
+    "plainMeaning": "the brother of your mother or father",
+    "everyday": "parent’s brother",
+    "everydays": [
+      "father’s brother",
+      "mother’s brother",
+      "dad’s brother"
+    ],
+    "trueMeaningPair": {
+      "correct": "My father’s brother lives in Canada.",
+      "flippedLogic": "My cousin lives in Canada."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "My father’s brother lives in Canada.",
+        "flippedLogic": "My cousin lives in Canada."
+      },
+      {
+        "correct": "She called her mother’s brother on Sunday.",
+        "flippedLogic": "She called her neighbor on Sunday."
+      },
+      {
+        "correct": "Our dad’s brother gave me a gift.",
+        "flippedLogic": "Our cousin gave me a gift."
+      }
+    ],
+    "decoys": [
+      "cousin",
+      "neighbor"
+    ],
+    "hebrew": "דוד"
   },
   {
     "word": "rice",
@@ -25067,16 +25175,43 @@
     "hebrew": "מטופש"
   },
   {
-    "lemma": "transportation",
-    "level": 4,
-    "chillSentence": "Public transportation helps reduce traffic congestion in the busy city.",
-    "sharpSentence": "Efficient transportation networks are vital for modern global supply chain logistics.",
-    "l2Rephrase": "Moving people or goods from place.",
-    "synonymDistractors": [
-      "factory production",
-      "housing development"
+    "word": "transportation",
+    "difficulty": 4,
+    "sentences": [
+      "Public transportation is cheap here.",
+      "We need transportation to the airport.",
+      "The city improved its transportation."
     ],
-    "l1Hebrew": "תחבורה"
+    "plainMeaning": "a system or way of moving people or goods",
+    "everyday": "moving people",
+    "everydays": [
+      "travel system",
+      "a way to travel",
+      "travel system"
+    ],
+    "trueMeaningPair": {
+      "correct": "Public travel system is cheap here.",
+      "flippedLogic": "Public storage is cheap here."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Public travel system is cheap here.",
+        "flippedLogic": "Public storage is cheap here."
+      },
+      {
+        "correct": "We need a way to travel to the airport.",
+        "flippedLogic": "We need repair to the airport."
+      },
+      {
+        "correct": "The city improved its travel system.",
+        "flippedLogic": "The city improved its repair."
+      }
+    ],
+    "decoys": [
+      "storage",
+      "repair"
+    ],
+    "hebrew": "תחבורה"
   },
   {
     "word": "harbor",
@@ -25196,16 +25331,43 @@
     "hebrew": "לרדוף"
   },
   {
-    "lemma": "storage",
-    "level": 4,
-    "chillSentence": "We need more storage space for our winter clothes.",
-    "sharpSentence": "Cloud storage solutions provide scalable data retention for modern enterprise software systems.",
-    "l2Rephrase": "a place to keep things safely",
-    "synonymDistractors": [
-      "rapid movement",
-      "heavy damage"
+    "word": "storage",
+    "difficulty": 4,
+    "sentences": [
+      "We rent storage for the old furniture.",
+      "The garage has extra storage.",
+      "Cloud storage keeps my photos safe."
     ],
-    "l1Hebrew": "אחסון"
+    "plainMeaning": "the act of keeping things in a place until you need them",
+    "everyday": "keeping place",
+    "everydays": [
+      "space",
+      "room",
+      "space"
+    ],
+    "trueMeaningPair": {
+      "correct": "We rent space for the old furniture.",
+      "flippedLogic": "We rent sale for the old furniture."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We rent space for the old furniture.",
+        "flippedLogic": "We rent sale for the old furniture."
+      },
+      {
+        "correct": "The garage has extra room.",
+        "flippedLogic": "The garage has extra waste."
+      },
+      {
+        "correct": "Cloud space keeps my photos safe.",
+        "flippedLogic": "Cloud waste keeps my photos safe."
+      }
+    ],
+    "decoys": [
+      "waste",
+      "sale"
+    ],
+    "hebrew": "אחסון"
   },
   {
     "word": "universe",
@@ -25325,16 +25487,43 @@
     "hebrew": "כבשה"
   },
   {
-    "lemma": "lover",
-    "level": 4,
-    "chillSentence": "My brother is a huge movie lover and watches films daily.",
-    "sharpSentence": "The naturalist and avid nature lover documented rare avian species for decades.",
-    "l2Rephrase": "someone who really likes something",
-    "synonymDistractors": [
-      "harsh critic",
-      "strict teacher"
+    "word": "lover",
+    "difficulty": 4,
+    "sentences": [
+      "She wrote a letter to her lover.",
+      "He is a great lover of music.",
+      "The lover sent her red roses."
     ],
-    "l1Hebrew": "חובב"
+    "plainMeaning": "a person who is in a romantic relationship with someone",
+    "everyday": "person you love",
+    "everydays": [
+      "sweetheart",
+      "fan",
+      "sweetheart"
+    ],
+    "trueMeaningPair": {
+      "correct": "She wrote a letter to her sweetheart.",
+      "flippedLogic": "She wrote a letter to her enemy."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She wrote a letter to her sweetheart.",
+        "flippedLogic": "She wrote a letter to her enemy."
+      },
+      {
+        "correct": "He is a great fan of music.",
+        "flippedLogic": "He is a great enemy of music."
+      },
+      {
+        "correct": "The sweetheart sent her red roses.",
+        "flippedLogic": "The boss sent her red roses."
+      }
+    ],
+    "decoys": [
+      "enemy",
+      "boss"
+    ],
+    "hebrew": "אוהב"
   },
   {
     "word": "rat",
@@ -25530,17 +25719,43 @@
     "hebrew": "סביר"
   },
   {
-    "lemma": "filter",
-    "level": 4,
-    "currentLevel": 4,
-    "chillSentence": "Please remember to change the water filter in the fridge.",
-    "sharpSentence": "The software uses a digital filter to remove background noise from audio.",
-    "l2Rephrase": "Device that removes unwanted parts or substances.",
-    "synonymDistractors": [
-      "storage box",
-      "power source"
+    "word": "filter",
+    "difficulty": 4,
+    "sentences": [
+      "Put a filter in the coffee machine.",
+      "The water filter needs changing.",
+      "This filter removes dust from the air."
     ],
-    "l1Hebrew": "מסנן"
+    "plainMeaning": "a device that removes unwanted things from a liquid or gas",
+    "everyday": "cleaning screen",
+    "everydays": [
+      "strainer",
+      "cleaner",
+      "screen"
+    ],
+    "trueMeaningPair": {
+      "correct": "Put a strainer in the coffee machine.",
+      "flippedLogic": "Put a pump in the coffee machine."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Put a strainer in the coffee machine.",
+        "flippedLogic": "Put a pump in the coffee machine."
+      },
+      {
+        "correct": "The water cleaner needs changing.",
+        "flippedLogic": "The water bottle needs changing."
+      },
+      {
+        "correct": "This screen removes dust from the air.",
+        "flippedLogic": "This pump removes dust from the air."
+      }
+    ],
+    "decoys": [
+      "pump",
+      "bottle"
+    ],
+    "hebrew": "מסנן"
   },
   {
     "lemma": "flexible",

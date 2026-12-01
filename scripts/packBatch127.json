@@ -1,0 +1,274 @@
+[
+ {
+  "word": "storage",
+  "sentences": [
+   "We rent storage for the old furniture.",
+   "The garage has extra storage.",
+   "Cloud storage keeps my photos safe."
+  ],
+  "plainMeaning": "the act of keeping things in a place until you need them",
+  "everyday": "keeping place",
+  "everydays": [
+   "space",
+   "room",
+   "space"
+  ],
+  "hebrew": "אחסון",
+  "decoys": [
+   "waste",
+   "sale"
+  ],
+  "pairs": [
+   [
+    "We rent space for the old furniture.",
+    "We rent sale for the old furniture."
+   ],
+   [
+    "The garage has extra room.",
+    "The garage has extra waste."
+   ],
+   [
+    "Cloud space keeps my photos safe.",
+    "Cloud waste keeps my photos safe."
+   ]
+  ]
+ },
+ {
+  "word": "lover",
+  "sentences": [
+   "She wrote a letter to her lover.",
+   "He is a great lover of music.",
+   "The lover sent her red roses."
+  ],
+  "plainMeaning": "a person who is in a romantic relationship with someone",
+  "everyday": "person you love",
+  "everydays": [
+   "sweetheart",
+   "fan",
+   "sweetheart"
+  ],
+  "hebrew": "אוהב",
+  "decoys": [
+   "enemy",
+   "boss"
+  ],
+  "pairs": [
+   [
+    "She wrote a letter to her sweetheart.",
+    "She wrote a letter to her enemy."
+   ],
+   [
+    "He is a great fan of music.",
+    "He is a great enemy of music."
+   ],
+   [
+    "The sweetheart sent her red roses.",
+    "The boss sent her red roses."
+   ]
+  ]
+ },
+ {
+  "word": "filter",
+  "sentences": [
+   "Put a filter in the coffee machine.",
+   "The water filter needs changing.",
+   "This filter removes dust from the air."
+  ],
+  "plainMeaning": "a device that removes unwanted things from a liquid or gas",
+  "everyday": "cleaning screen",
+  "everydays": [
+   "strainer",
+   "cleaner",
+   "screen"
+  ],
+  "hebrew": "מסנן",
+  "decoys": [
+   "pump",
+   "bottle"
+  ],
+  "pairs": [
+   [
+    "Put a strainer in the coffee machine.",
+    "Put a pump in the coffee machine."
+   ],
+   [
+    "The water cleaner needs changing.",
+    "The water bottle needs changing."
+   ],
+   [
+    "This screen removes dust from the air.",
+    "This pump removes dust from the air."
+   ]
+  ]
+ },
+ {
+  "word": "hint",
+  "sentences": [
+   "Give me a hint about the surprise.",
+   "She dropped a hint about her age.",
+   "There was a hint of sadness in his voice."
+  ],
+  "plainMeaning": "a small sign that helps you guess something",
+  "everyday": "small clue",
+  "everydays": [
+   "clue",
+   "clue",
+   "touch"
+  ],
+  "hebrew": "רמז",
+  "decoys": [
+   "answer",
+   "lie"
+  ],
+  "pairs": [
+   [
+    "Give me a clue about the surprise.",
+    "Give me a lie about the surprise."
+   ],
+   [
+    "She dropped a clue about her age.",
+    "She dropped an answer about her age."
+   ],
+   [
+    "There was a touch of sadness in his voice.",
+    "There was a lie of sadness in his voice."
+   ]
+  ]
+ },
+ {
+  "word": "grammar",
+  "sentences": [
+   "Her grammar is perfect.",
+   "We studied English grammar today.",
+   "Bad grammar can confuse readers."
+  ],
+  "plainMeaning": "the rules for putting words together in a language",
+  "everyday": "language rules",
+  "everydays": [
+   "use of words",
+   "language rules",
+   "sentence rules"
+  ],
+  "hebrew": "דקדוק",
+  "decoys": [
+   "spelling",
+   "accent"
+  ],
+  "pairs": [
+   [
+    "Her use of words is perfect.",
+    "Her accent is perfect."
+   ],
+   [
+    "We studied English language rules today.",
+    "We studied English accent today."
+   ],
+   [
+    "Bad sentence rules can confuse readers.",
+    "Bad accent can confuse readers."
+   ]
+  ]
+ },
+ {
+  "word": "logic",
+  "sentences": [
+   "There is no logic in your plan.",
+   "Use logic to solve the puzzle.",
+   "His logic was easy to follow."
+  ],
+  "plainMeaning": "a way of thinking that uses clear and sensible steps",
+  "everyday": "clear reasoning",
+  "everydays": [
+   "sense",
+   "reasoning",
+   "reasoning"
+  ],
+  "hebrew": "היגיון",
+  "decoys": [
+   "luck",
+   "habit"
+  ],
+  "pairs": [
+   [
+    "There is no sense in your plan.",
+    "There is no luck in your plan."
+   ],
+   [
+    "Use reasoning to solve the puzzle.",
+    "Use luck to solve the puzzle."
+   ],
+   [
+    "His reasoning was easy to follow.",
+    "His habit was easy to follow."
+   ]
+  ]
+ },
+ {
+  "word": "uncle",
+  "sentences": [
+   "My uncle lives in Canada.",
+   "She called her uncle on Sunday.",
+   "Our uncle gave me a gift."
+  ],
+  "plainMeaning": "the brother of your mother or father",
+  "everyday": "parent’s brother",
+  "everydays": [
+   "father’s brother",
+   "mother’s brother",
+   "dad’s brother"
+  ],
+  "hebrew": "דוד",
+  "decoys": [
+   "cousin",
+   "neighbor"
+  ],
+  "pairs": [
+   [
+    "My father’s brother lives in Canada.",
+    "My cousin lives in Canada."
+   ],
+   [
+    "She called her mother’s brother on Sunday.",
+    "She called her neighbor on Sunday."
+   ],
+   [
+    "Our dad’s brother gave me a gift.",
+    "Our cousin gave me a gift."
+   ]
+  ]
+ },
+ {
+  "word": "transportation",
+  "sentences": [
+   "Public transportation is cheap here.",
+   "We need transportation to the airport.",
+   "The city improved its transportation."
+  ],
+  "plainMeaning": "a system or way of moving people or goods",
+  "everyday": "moving people",
+  "everydays": [
+   "travel system",
+   "a way to travel",
+   "travel system"
+  ],
+  "hebrew": "תחבורה",
+  "decoys": [
+   "storage",
+   "repair"
+  ],
+  "pairs": [
+   [
+    "Public travel system is cheap here.",
+    "Public storage is cheap here."
+   ],
+   [
+    "We need a way to travel to the airport.",
+    "We need repair to the airport."
+   ],
+   [
+    "The city improved its travel system.",
+    "The city improved its repair."
+   ]
+  ]
+ }
+]
