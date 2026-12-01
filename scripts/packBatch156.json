@@ -1,0 +1,308 @@
+[
+ {
+  "word": "pi",
+  "sentences": [
+   "The number pi is about three point one four.",
+   "She memorized a hundred digits of pi.",
+   "We use pi to find the area of a circle."
+  ],
+  "plainMeaning": "the number 3.14, which is the ratio of a circle’s edge to its width",
+  "everyday": "circle number",
+  "everydays": [
+   "circle ratio",
+   "circle ratio",
+   "circle ratio"
+  ],
+  "hebrew": "פאי",
+  "decoys": [
+   "gravity",
+   "speed"
+  ],
+  "pairs": [
+   [
+    "The number circle ratio is about three point one four.",
+    "The number gravity is about three point one four."
+   ],
+   [
+    "She memorized a hundred digits of circle ratio.",
+    "She memorized a hundred digits of speed."
+   ],
+   [
+    "We use circle ratio to find the area of a circle.",
+    "We use speed to find the area of a circle."
+   ]
+  ]
+ },
+ {
+  "word": "pre",
+  "sentences": [
+   "Read the pre-test notes first.",
+   "He took a pre-war photo.",
+   "She teaches at one pre-school."
+  ],
+  "plainMeaning": "before, used at the start of a word",
+  "everyday": "before",
+  "everydays": [
+   "before",
+   "before",
+   "before"
+  ],
+  "hebrew": "לפני",
+  "decoys": [
+   "after",
+   "during"
+  ],
+  "pairs": [
+   [
+    "Read the before-test notes first.",
+    "Read the after-test notes first."
+   ],
+   [
+    "He took a before-war photo.",
+    "He took a during-war photo."
+   ],
+   [
+    "She teaches at one before-school.",
+    "She teaches at one after-school."
+   ]
+  ]
+ },
+ {
+  "word": "precipitate",
+  "sentences": [
+   "The news could precipitate a crisis.",
+   "A small error may precipitate a fall.",
+   "High prices can precipitate a protest."
+  ],
+  "plainMeaning": "to make something happen suddenly",
+  "everyday": "trigger",
+  "everydays": [
+   "trigger",
+   "cause",
+   "trigger"
+  ],
+  "hebrew": "לגרום",
+  "decoys": [
+   "prevent",
+   "delay"
+  ],
+  "pairs": [
+   [
+    "The news could trigger a crisis.",
+    "The news could prevent a crisis."
+   ],
+   [
+    "A small error may cause a fall.",
+    "A small error may delay a fall."
+   ],
+   [
+    "High prices can trigger a protest.",
+    "High prices can prevent a protest."
+   ]
+  ]
+ },
+ {
+  "word": "semi",
+  "sentences": [
+   "They lost the semi-final.",
+   "He drew a semi-circle on the board.",
+   "She is one semi-professional singer."
+  ],
+  "plainMeaning": "half, or partly",
+  "everyday": "half",
+  "everydays": [
+   "half",
+   "half",
+   "half"
+  ],
+  "hebrew": "חצי",
+  "decoys": [
+   "full",
+   "double"
+  ],
+  "pairs": [
+   [
+    "They lost the half-final.",
+    "They lost the full-final."
+   ],
+   [
+    "He drew a half-circle on the board.",
+    "He drew a double-circle on the board."
+   ],
+   [
+    "She is one half-professional singer.",
+    "She is one full-professional singer."
+   ]
+  ]
+ },
+ {
+  "word": "sub",
+  "sentences": [
+   "It was sub-zero outside.",
+   "The work was sub-standard.",
+   "She joined one sub-committee."
+  ],
+  "plainMeaning": "under or below, used at the start of a word",
+  "everyday": "under",
+  "everydays": [
+   "under",
+   "under",
+   "under"
+  ],
+  "hebrew": "תת",
+  "decoys": [
+   "over",
+   "above"
+  ],
+  "pairs": [
+   [
+    "It was under-zero outside.",
+    "It was over-zero outside."
+   ],
+   [
+    "The work was under-standard.",
+    "The work was above-standard."
+   ],
+   [
+    "She joined one under-committee.",
+    "She joined one over-committee."
+   ]
+  ]
+ },
+ {
+  "word": "suicide",
+  "sentences": [
+   "The charity works on suicide prevention.",
+   "They study suicide rates among students.",
+   "A suicide helpline is open all night."
+  ],
+  "plainMeaning": "the act of a person killing themselves",
+  "everyday": "self-inflicted death",
+  "everydays": [
+   "self-inflicted death",
+   "self-inflicted death",
+   "self-harm"
+  ],
+  "hebrew": "התאבדות",
+  "decoys": [
+   "traffic",
+   "crime"
+  ],
+  "pairs": [
+   [
+    "The charity works on self-inflicted death prevention.",
+    "The charity works on traffic prevention."
+   ],
+   [
+    "They study self-inflicted death rates among students.",
+    "They study crime rates among students."
+   ],
+   [
+    "A self-harm helpline is open all night.",
+    "A crime helpline is open all night."
+   ]
+  ]
+ },
+ {
+  "word": "super",
+  "sentences": [
+   "The train is super-fast.",
+   "The pizza was super-big.",
+   "She feels super-happy today."
+  ],
+  "plainMeaning": "very, or better than usual",
+  "everyday": "very",
+  "everydays": [
+   "very",
+   "very",
+   "very"
+  ],
+  "hebrew": "סופר",
+  "decoys": [
+   "barely",
+   "less"
+  ],
+  "pairs": [
+   [
+    "The train is very-fast.",
+    "The train is barely-fast."
+   ],
+   [
+    "The pizza was very-big.",
+    "The pizza was less-big."
+   ],
+   [
+    "She feels very-happy today.",
+    "She feels barely-happy today."
+   ]
+  ]
+ },
+ {
+  "word": "tech",
+  "sentences": [
+   "She works in tech.",
+   "The tech company hired ten people.",
+   "He loves new tech."
+  ],
+  "plainMeaning": "machines, computers and new tools",
+  "everyday": "technology",
+  "everydays": [
+   "computers",
+   "computer",
+   "gadgets"
+  ],
+  "hebrew": "טכנולוגיה",
+  "decoys": [
+   "farming",
+   "mining"
+  ],
+  "pairs": [
+   [
+    "She works in computers.",
+    "She works in farming."
+   ],
+   [
+    "The computer company hired ten people.",
+    "The farming company hired ten people."
+   ],
+   [
+    "He loves new gadgets.",
+    "He loves new farming."
+   ]
+  ]
+ },
+ {
+  "word": "trans",
+  "sentences": [
+   "It was one trans-Atlantic flight.",
+   "They took one trans-continental train.",
+   "The trans-Siberian railway is long."
+  ],
+  "plainMeaning": "across or through, used at the start of a word",
+  "everyday": "across",
+  "everydays": [
+   "across",
+   "across",
+   "across"
+  ],
+  "hebrew": "חוצה",
+  "decoys": [
+   "along",
+   "under"
+  ],
+  "pairs": [
+   [
+    "It was one across-Atlantic flight.",
+    "It was one along-Atlantic flight."
+   ],
+   [
+    "They took one across-continental train.",
+    "They took one under-continental train."
+   ],
+   [
+    "The across-Siberian railway is long.",
+    "The under-Siberian railway is long."
+   ]
+  ]
+ }
+]

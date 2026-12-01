@@ -390,16 +390,43 @@
     "hebrew": "פיזיולוגי"
   },
   {
-    "lemma": "pi",
-    "level": 9,
-    "chillSentence": "We learned that pi is about three point one four.",
-    "sharpSentence": "The mathematical constant pi is fundamental for calculating the circumference of circles in geometry.",
-    "l2Rephrase": "ratio of circle circumference to diameter",
-    "synonymDistractors": [
-      "small pastry dessert",
-      "greek letter variable"
+    "word": "pi",
+    "difficulty": 9,
+    "sentences": [
+      "The number pi is about three point one four.",
+      "She memorized a hundred digits of pi.",
+      "We use pi to find the area of a circle."
     ],
-    "l1Hebrew": "פאי"
+    "plainMeaning": "the number 3.14, which is the ratio of a circle’s edge to its width",
+    "everyday": "circle number",
+    "everydays": [
+      "circle ratio",
+      "circle ratio",
+      "circle ratio"
+    ],
+    "trueMeaningPair": {
+      "correct": "The number circle ratio is about three point one four.",
+      "flippedLogic": "The number gravity is about three point one four."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The number circle ratio is about three point one four.",
+        "flippedLogic": "The number gravity is about three point one four."
+      },
+      {
+        "correct": "She memorized a hundred digits of circle ratio.",
+        "flippedLogic": "She memorized a hundred digits of speed."
+      },
+      {
+        "correct": "We use circle ratio to find the area of a circle.",
+        "flippedLogic": "We use speed to find the area of a circle."
+      }
+    ],
+    "decoys": [
+      "gravity",
+      "speed"
+    ],
+    "hebrew": "פאי"
   },
   {
     "word": "planner",
@@ -1094,16 +1121,43 @@
     "hebrew": "פרגמטי / מעשי"
   },
   {
-    "lemma": "pre",
-    "level": 9,
-    "chillSentence": "You must complete the pre test before starting.",
-    "sharpSentence": "The pre incubation phase ensures stable thermal conditions for the enzymes.",
-    "l2Rephrase": "happening before a specific event",
-    "synonymDistractors": [
-      "coming after",
-      "during the middle"
+    "word": "pre",
+    "difficulty": 9,
+    "sentences": [
+      "Read the pre-test notes first.",
+      "He took a pre-war photo.",
+      "She teaches at one pre-school."
     ],
-    "l1Hebrew": "קדם-"
+    "plainMeaning": "before, used at the start of a word",
+    "everyday": "before",
+    "everydays": [
+      "before",
+      "before",
+      "before"
+    ],
+    "trueMeaningPair": {
+      "correct": "Read the before-test notes first.",
+      "flippedLogic": "Read the after-test notes first."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Read the before-test notes first.",
+        "flippedLogic": "Read the after-test notes first."
+      },
+      {
+        "correct": "He took a before-war photo.",
+        "flippedLogic": "He took a during-war photo."
+      },
+      {
+        "correct": "She teaches at one before-school.",
+        "flippedLogic": "She teaches at one after-school."
+      }
+    ],
+    "decoys": [
+      "after",
+      "during"
+    ],
+    "hebrew": "לפני"
   },
   {
     "word": "precede",
@@ -1140,16 +1194,43 @@
     "hebrew": "להקדים / לבוא לפני"
   },
   {
-    "lemma": "precipitate",
-    "level": 9,
-    "chillSentence": "Sudden freezing temperatures can precipitate a massive traffic accident.",
-    "sharpSentence": "Adding the silver nitrate solution will precipitate solid chloride immediately.",
-    "l2Rephrase": "cause an event to happen quickly",
-    "synonymDistractors": [
-      "delay progress",
-      "slow down gradually"
+    "word": "precipitate",
+    "difficulty": 9,
+    "sentences": [
+      "The news could precipitate a crisis.",
+      "A small error may precipitate a fall.",
+      "High prices can precipitate a protest."
     ],
-    "l1Hebrew": "להאיץ; המשקע"
+    "plainMeaning": "to make something happen suddenly",
+    "everyday": "trigger",
+    "everydays": [
+      "trigger",
+      "cause",
+      "trigger"
+    ],
+    "trueMeaningPair": {
+      "correct": "The news could trigger a crisis.",
+      "flippedLogic": "The news could prevent a crisis."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The news could trigger a crisis.",
+        "flippedLogic": "The news could prevent a crisis."
+      },
+      {
+        "correct": "A small error may cause a fall.",
+        "flippedLogic": "A small error may delay a fall."
+      },
+      {
+        "correct": "High prices can trigger a protest.",
+        "flippedLogic": "High prices can prevent a protest."
+      }
+    ],
+    "decoys": [
+      "prevent",
+      "delay"
+    ],
+    "hebrew": "לגרום"
   },
   {
     "word": "precipitation",
@@ -5094,16 +5175,43 @@
     "hebrew": "סמסטר"
   },
   {
-    "lemma": "semi",
-    "level": 9,
-    "chillSentence": "We stayed in a cozy semi detached house downtown.",
-    "sharpSentence": "The chemical reaction reached a semi permanent state under controlled laboratory conditions.",
-    "l2Rephrase": "half or partly",
-    "synonymDistractors": [
-      "completely full",
-      "totally absent"
+    "word": "semi",
+    "difficulty": 9,
+    "sentences": [
+      "They lost the semi-final.",
+      "He drew a semi-circle on the board.",
+      "She is one semi-professional singer."
     ],
-    "l1Hebrew": "חצי"
+    "plainMeaning": "half, or partly",
+    "everyday": "half",
+    "everydays": [
+      "half",
+      "half",
+      "half"
+    ],
+    "trueMeaningPair": {
+      "correct": "They lost the half-final.",
+      "flippedLogic": "They lost the full-final."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They lost the half-final.",
+        "flippedLogic": "They lost the full-final."
+      },
+      {
+        "correct": "He drew a half-circle on the board.",
+        "flippedLogic": "He drew a double-circle on the board."
+      },
+      {
+        "correct": "She is one half-professional singer.",
+        "flippedLogic": "She is one full-professional singer."
+      }
+    ],
+    "decoys": [
+      "full",
+      "double"
+    ],
+    "hebrew": "חצי"
   },
   {
     "word": "seminar",

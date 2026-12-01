@@ -1160,16 +1160,43 @@
     "hebrew": "פס"
   },
   {
-    "lemma": "sub",
-    "level": 10,
-    "chillSentence": "My teacher asked a great sub to cover her class today.",
-    "sharpSentence": "The marine biologist deployed a robotic sub to explore the deep ocean trench.",
-    "l2Rephrase": "A substitute person, thing, or submarine.",
-    "synonymDistractors": [
-      "main element",
-      "upper layer"
+    "word": "sub",
+    "difficulty": 10,
+    "sentences": [
+      "It was sub-zero outside.",
+      "The work was sub-standard.",
+      "She joined one sub-committee."
     ],
-    "l1Hebrew": "מחליף / צוללת"
+    "plainMeaning": "under or below, used at the start of a word",
+    "everyday": "under",
+    "everydays": [
+      "under",
+      "under",
+      "under"
+    ],
+    "trueMeaningPair": {
+      "correct": "It was under-zero outside.",
+      "flippedLogic": "It was over-zero outside."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It was under-zero outside.",
+        "flippedLogic": "It was over-zero outside."
+      },
+      {
+        "correct": "The work was under-standard.",
+        "flippedLogic": "The work was above-standard."
+      },
+      {
+        "correct": "She joined one under-committee.",
+        "flippedLogic": "She joined one over-committee."
+      }
+    ],
+    "decoys": [
+      "over",
+      "above"
+    ],
+    "hebrew": "תת"
   },
   {
     "word": "subjective",
@@ -1440,28 +1467,82 @@
     "hebrew": "במידה מספקת"
   },
   {
-    "lemma": "suicide",
-    "level": 10,
-    "chillSentence": "Community support programs play a vital role in suicide prevention nationwide.",
-    "sharpSentence": "Epidemiologists study the complex socioeconomic risk factors associated with rising suicide rates.",
-    "l2Rephrase": "The act of killing oneself.",
-    "synonymDistractors": [
-      "accidental trauma",
-      "natural aging"
+    "word": "suicide",
+    "difficulty": 10,
+    "sentences": [
+      "The charity works on suicide prevention.",
+      "They study suicide rates among students.",
+      "A suicide helpline is open all night."
     ],
-    "l1Hebrew": "התאבדויות"
+    "plainMeaning": "the act of a person killing themselves",
+    "everyday": "self-inflicted death",
+    "everydays": [
+      "self-inflicted death",
+      "self-inflicted death",
+      "self-harm"
+    ],
+    "trueMeaningPair": {
+      "correct": "The charity works on self-inflicted death prevention.",
+      "flippedLogic": "The charity works on traffic prevention."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The charity works on self-inflicted death prevention.",
+        "flippedLogic": "The charity works on traffic prevention."
+      },
+      {
+        "correct": "They study self-inflicted death rates among students.",
+        "flippedLogic": "They study crime rates among students."
+      },
+      {
+        "correct": "A self-harm helpline is open all night.",
+        "flippedLogic": "A crime helpline is open all night."
+      }
+    ],
+    "decoys": [
+      "traffic",
+      "crime"
+    ],
+    "hebrew": "התאבדות"
   },
   {
-    "lemma": "super",
-    "level": 10,
-    "chillSentence": "We had a super time exploring the city during our vacation.",
-    "sharpSentence": "A supernova releases super massive amounts of energy across the observable universe.",
-    "l2Rephrase": "Extremely good or of higher degree.",
-    "synonymDistractors": [
-      "barely adequate",
-      "deeply inferior"
+    "word": "super",
+    "difficulty": 10,
+    "sentences": [
+      "The train is super-fast.",
+      "The pizza was super-big.",
+      "She feels super-happy today."
     ],
-    "l1Hebrew": "סופר / מצוין"
+    "plainMeaning": "very, or better than usual",
+    "everyday": "very",
+    "everydays": [
+      "very",
+      "very",
+      "very"
+    ],
+    "trueMeaningPair": {
+      "correct": "The train is very-fast.",
+      "flippedLogic": "The train is barely-fast."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The train is very-fast.",
+        "flippedLogic": "The train is barely-fast."
+      },
+      {
+        "correct": "The pizza was very-big.",
+        "flippedLogic": "The pizza was less-big."
+      },
+      {
+        "correct": "She feels very-happy today.",
+        "flippedLogic": "She feels barely-happy today."
+      }
+    ],
+    "decoys": [
+      "barely",
+      "less"
+    ],
+    "hebrew": "סופר"
   },
   {
     "word": "superior",
@@ -2156,16 +2237,43 @@
     "hebrew": "שיטתי"
   },
   {
-    "lemma": "tech",
-    "level": 10,
-    "chillSentence": "My brother works in the local tech industry downtown.",
-    "sharpSentence": "Advancements in cloud tech have drastically transformed enterprise data storage capabilities.",
-    "l2Rephrase": "Technology or technological equipment",
-    "synonymDistractors": [
-      "Mechanical parts",
-      "Historical artifacts"
+    "word": "tech",
+    "difficulty": 10,
+    "sentences": [
+      "She works in tech.",
+      "The tech company hired ten people.",
+      "He loves new tech."
     ],
-    "l1Hebrew": "טק / טכנולוגיה"
+    "plainMeaning": "machines, computers and new tools",
+    "everyday": "technology",
+    "everydays": [
+      "computers",
+      "computer",
+      "gadgets"
+    ],
+    "trueMeaningPair": {
+      "correct": "She works in computers.",
+      "flippedLogic": "She works in farming."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She works in computers.",
+        "flippedLogic": "She works in farming."
+      },
+      {
+        "correct": "The computer company hired ten people.",
+        "flippedLogic": "The farming company hired ten people."
+      },
+      {
+        "correct": "He loves new gadgets.",
+        "flippedLogic": "He loves new farming."
+      }
+    ],
+    "decoys": [
+      "farming",
+      "mining"
+    ],
+    "hebrew": "טכנולוגיה"
   },
   {
     "word": "technically",
@@ -3099,16 +3207,43 @@
     "hebrew": "מסלול"
   },
   {
-    "lemma": "trans",
-    "level": 10,
-    "chillSentence": "The new highway project creates a direct trans mountain route.",
-    "sharpSentence": "Biochemists study how trans membrane proteins facilitate active cellular transport.",
-    "l2Rephrase": "across, through, or on opposite sides",
-    "synonymDistractors": [
-      "transient or brief",
-      "transparent or clear"
+    "word": "trans",
+    "difficulty": 10,
+    "sentences": [
+      "It was one trans-Atlantic flight.",
+      "They took one trans-continental train.",
+      "The trans-Siberian railway is long."
     ],
-    "l1Hebrew": "טרנס (מעבר ל... / דרך)"
+    "plainMeaning": "across or through, used at the start of a word",
+    "everyday": "across",
+    "everydays": [
+      "across",
+      "across",
+      "across"
+    ],
+    "trueMeaningPair": {
+      "correct": "It was one across-Atlantic flight.",
+      "flippedLogic": "It was one along-Atlantic flight."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It was one across-Atlantic flight.",
+        "flippedLogic": "It was one along-Atlantic flight."
+      },
+      {
+        "correct": "They took one across-continental train.",
+        "flippedLogic": "They took one under-continental train."
+      },
+      {
+        "correct": "The across-Siberian railway is long.",
+        "flippedLogic": "The under-Siberian railway is long."
+      }
+    ],
+    "decoys": [
+      "along",
+      "under"
+    ],
+    "hebrew": "חוצה"
   },
   {
     "word": "transaction",
