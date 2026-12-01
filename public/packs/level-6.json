@@ -589,28 +589,82 @@
     "hebrew": "להגביל"
   },
   {
-    "lemma": "confound",
-    "level": 6,
-    "chillSentence": "Those difficult math puzzles always confound me for hours.",
-    "sharpSentence": "Unexpected variables can confound the results of a poorly controlled scientific study.",
-    "l2Rephrase": "to confuse or surprise greatly",
-    "synonymDistractors": [
-      "to clarify clearly",
-      "to measure precisely"
+    "word": "confound",
+    "difficulty": 6,
+    "sentences": [
+      "The strange results confound scientists.",
+      "His sudden silence will confound everyone.",
+      "Do not let small details confound you."
     ],
-    "l1Hebrew": "לבלבל, תמוה"
+    "plainMeaning": "to confuse or surprise someone so they cannot think clearly",
+    "everyday": "confuse",
+    "everydays": [
+      "puzzle",
+      "puzzle",
+      "confuse"
+    ],
+    "trueMeaningPair": {
+      "correct": "The strange results puzzle scientists.",
+      "flippedLogic": "The strange results help scientists."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The strange results puzzle scientists.",
+        "flippedLogic": "The strange results help scientists."
+      },
+      {
+        "correct": "His sudden silence will puzzle everyone.",
+        "flippedLogic": "His sudden silence will guide everyone."
+      },
+      {
+        "correct": "Do not let small details confuse you.",
+        "flippedLogic": "Do not let small details help you."
+      }
+    ],
+    "decoys": [
+      "help",
+      "guide"
+    ],
+    "hebrew": "לבלבל"
   },
   {
-    "lemma": "congruent",
-    "level": 6,
-    "chillSentence": "Her actions and words were completely congruent throughout the meeting.",
-    "sharpSentence": "Two geometric figures are considered congruent if they have the exact same shape and size.",
-    "l2Rephrase": "matching or in agreement",
-    "synonymDistractors": [
-      "slightly different",
-      "completely opposite"
+    "word": "congruent",
+    "difficulty": 6,
+    "sentences": [
+      "The two triangles are congruent.",
+      "Draw two congruent circles.",
+      "The shapes are congruent, so they match exactly."
     ],
-    "l1Hebrew": "חופף, תואם"
+    "plainMeaning": "having exactly the same shape and size",
+    "everyday": "exactly the same in shape",
+    "everydays": [
+      "identical",
+      "identical",
+      "identical"
+    ],
+    "trueMeaningPair": {
+      "correct": "The two triangles are identical.",
+      "flippedLogic": "The two triangles are different."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The two triangles are identical.",
+        "flippedLogic": "The two triangles are different."
+      },
+      {
+        "correct": "Draw two identical circles.",
+        "flippedLogic": "Draw two different circles."
+      },
+      {
+        "correct": "The shapes are identical, so they match exactly.",
+        "flippedLogic": "The shapes are unequal, so they match exactly."
+      }
+    ],
+    "decoys": [
+      "different",
+      "unequal"
+    ],
+    "hebrew": "חופף"
   },
   {
     "word": "connector",
@@ -2189,16 +2243,43 @@
     "hebrew": "תכנית לימודים"
   },
   {
-    "lemma": "cyclic",
-    "level": 6,
-    "chillSentence": "Economic trends often follow a cyclic pattern of boom and bust.",
-    "sharpSentence": "The chemical process relies on a cyclic series of reactions to regenerate the catalyst.",
-    "l2Rephrase": "Occurring in repeating circles or periods.",
-    "synonymDistractors": [
-      "Random fluctuating movement",
-      "Linear progressive growth"
+    "word": "cyclic",
+    "difficulty": 6,
+    "sentences": [
+      "The seasons follow a cyclic pattern.",
+      "Business has a cyclic rhythm.",
+      "The tide is cyclic."
     ],
-    "l1Hebrew": "מחזורי"
+    "plainMeaning": "happening again and again in the same order",
+    "everyday": "repeating in a cycle",
+    "everydays": [
+      "repeating",
+      "repeating",
+      "repeating"
+    ],
+    "trueMeaningPair": {
+      "correct": "The seasons follow a repeating pattern.",
+      "flippedLogic": "The seasons follow a random pattern."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The seasons follow a repeating pattern.",
+        "flippedLogic": "The seasons follow a random pattern."
+      },
+      {
+        "correct": "Business has a repeating rhythm.",
+        "flippedLogic": "Business has a random rhythm."
+      },
+      {
+        "correct": "The tide is repeating.",
+        "flippedLogic": "The tide is random."
+      }
+    ],
+    "decoys": [
+      "random",
+      "single"
+    ],
+    "hebrew": "מחזורי"
   },
   {
     "word": "cylinder",
@@ -2622,28 +2703,82 @@
     "hebrew": "דלתא"
   },
   {
-    "lemma": "demonstrator",
-    "level": 6,
-    "chillSentence": "A friendly demonstrator showed us how the new blender worked.",
-    "sharpSentence": "The store featured a live demonstrator to explain the robotics kit.",
-    "l2Rephrase": "Someone who shows how things work.",
-    "synonymDistractors": [
-      "silent buyer",
-      "hidden designer"
+    "word": "demonstrator",
+    "difficulty": 6,
+    "sentences": [
+      "The demonstrator showed how the machine works.",
+      "The lab has a friendly demonstrator.",
+      "The demonstrator held up the new phone."
     ],
-    "l1Hebrew": "מדגים"
+    "plainMeaning": "a person who shows how something works",
+    "everyday": "person who shows how",
+    "everydays": [
+      "presenter",
+      "guide",
+      "presenter"
+    ],
+    "trueMeaningPair": {
+      "correct": "The presenter showed how the machine works.",
+      "flippedLogic": "The viewer showed how the machine works."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The presenter showed how the machine works.",
+        "flippedLogic": "The viewer showed how the machine works."
+      },
+      {
+        "correct": "The lab has a friendly guide.",
+        "flippedLogic": "The lab has a friendly buyer."
+      },
+      {
+        "correct": "The presenter held up the new phone.",
+        "flippedLogic": "The buyer held up the new phone."
+      }
+    ],
+    "decoys": [
+      "viewer",
+      "buyer"
+    ],
+    "hebrew": "מדגים"
   },
   {
-    "lemma": "denominator",
-    "level": 6,
-    "chillSentence": "Make sure both fractions share the same denominator.",
-    "sharpSentence": "Finding a common denominator is essential when comparing diverse statistical datasets.",
-    "l2Rephrase": "The bottom number in a fraction.",
-    "synonymDistractors": [
-      "numerator top",
-      "multiplication factor"
+    "word": "denominator",
+    "difficulty": 6,
+    "sentences": [
+      "In one half, two is the denominator.",
+      "Find the common denominator before you add.",
+      "The denominator cannot be zero."
     ],
-    "l1Hebrew": "מכנה"
+    "plainMeaning": "the number under the line in a fraction",
+    "everyday": "bottom number of a fraction",
+    "everydays": [
+      "bottom number",
+      "bottom number",
+      "bottom number"
+    ],
+    "trueMeaningPair": {
+      "correct": "In one half, two is the bottom number.",
+      "flippedLogic": "In one half, two is the sum."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "In one half, two is the bottom number.",
+        "flippedLogic": "In one half, two is the sum."
+      },
+      {
+        "correct": "Find the common bottom number before you add.",
+        "flippedLogic": "Find the common answer before you add."
+      },
+      {
+        "correct": "The bottom number cannot be zero.",
+        "flippedLogic": "The answer cannot be zero."
+      }
+    ],
+    "decoys": [
+      "sum",
+      "answer"
+    ],
+    "hebrew": "מכנה"
   },
   {
     "word": "denote",
@@ -2838,16 +2973,43 @@
     "hebrew": "צאצא"
   },
   {
-    "lemma": "descriptor",
-    "level": 6,
-    "chillSentence": "We added a helpful keyword tag to organize our files.",
-    "sharpSentence": "Each chemical compound requires a unique descriptor for accurate database indexing.",
-    "l2Rephrase": "a word that describes something",
-    "synonymDistractors": [
-      "hidden variable",
-      "random number"
+    "word": "descriptor",
+    "difficulty": 6,
+    "sentences": [
+      "Choose a descriptor for each photo.",
+      "Each descriptor should be short.",
+      "The file has a clear descriptor."
     ],
-    "l1Hebrew": "מְתָאֵר / תוֹאֵר"
+    "plainMeaning": "a word or label that describes something",
+    "everyday": "label that describes",
+    "everydays": [
+      "label",
+      "label",
+      "label"
+    ],
+    "trueMeaningPair": {
+      "correct": "Choose a label for each photo.",
+      "flippedLogic": "Choose a tool for each photo."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Choose a label for each photo.",
+        "flippedLogic": "Choose a tool for each photo."
+      },
+      {
+        "correct": "Each label should be short.",
+        "flippedLogic": "Each tool should be short."
+      },
+      {
+        "correct": "The file has a clear label.",
+        "flippedLogic": "The file has a clear rock."
+      }
+    ],
+    "decoys": [
+      "tool",
+      "rock"
+    ],
+    "hebrew": "מתאר"
   },
   {
     "word": "destination",
@@ -2928,16 +3090,43 @@
     "hebrew": "איתור"
   },
   {
-    "lemma": "developmental",
-    "level": 6,
-    "chillSentence": "Talking helps toddlers pass through important early growth stages successfully.",
-    "sharpSentence": "Researchers study developmental psychology to understand cognitive milestones in young children.",
-    "l2Rephrase": "related to growth and maturation",
-    "synonymDistractors": [
-      "static and unchanging",
-      "decaying rapidly"
+    "word": "developmental",
+    "difficulty": 6,
+    "sentences": [
+      "The child reached a new developmental stage.",
+      "She studies developmental biology.",
+      "The doctor checked the baby's developmental progress."
     ],
-    "l1Hebrew": "הִתְפַּתְּחוּתִי"
+    "plainMeaning": "relating to how someone or something grows and changes",
+    "everyday": "about growth",
+    "everydays": [
+      "growth",
+      "growth",
+      "growth"
+    ],
+    "trueMeaningPair": {
+      "correct": "The child reached a new growth stage.",
+      "flippedLogic": "The child reached a new final stage."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The child reached a new growth stage.",
+        "flippedLogic": "The child reached a new final stage."
+      },
+      {
+        "correct": "She studies growth biology.",
+        "flippedLogic": "She studies static biology."
+      },
+      {
+        "correct": "The doctor checked the baby's growth progress.",
+        "flippedLogic": "The doctor checked the baby's final progress."
+      }
+    ],
+    "decoys": [
+      "final",
+      "static"
+    ],
+    "hebrew": "התפתחותי"
   },
   {
     "word": "deviation",
@@ -3052,16 +3241,43 @@
     "hebrew": "אבחון"
   },
   {
-    "lemma": "diagnostic",
-    "level": 6,
-    "chillSentence": "We ran a diagnostic test on our home computer system.",
-    "sharpSentence": "Blood tests serve as a vital diagnostic tool in modern clinical practice.",
-    "l2Rephrase": "used for identifying a problem",
-    "synonymDistractors": [
-      "purely therapeutic",
-      "completely preventive"
+    "word": "diagnostic",
+    "difficulty": 6,
+    "sentences": [
+      "The doctor ordered a diagnostic test.",
+      "The mechanic used a diagnostic tool.",
+      "The diagnostic report showed no problems."
     ],
-    "l1Hebrew": "אבחוני"
+    "plainMeaning": "used to find out what is wrong",
+    "everyday": "used to find problems",
+    "everydays": [
+      "screening",
+      "screening",
+      "inspection"
+    ],
+    "trueMeaningPair": {
+      "correct": "The doctor ordered a screening test.",
+      "flippedLogic": "The doctor ordered a decorative test."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The doctor ordered a screening test.",
+        "flippedLogic": "The doctor ordered a decorative test."
+      },
+      {
+        "correct": "The mechanic used a screening tool.",
+        "flippedLogic": "The mechanic used a decorative tool."
+      },
+      {
+        "correct": "The inspection report showed no problems.",
+        "flippedLogic": "The tasty report showed no problems."
+      }
+    ],
+    "decoys": [
+      "decorative",
+      "tasty"
+    ],
+    "hebrew": "אבחוני"
   },
   {
     "word": "diagram",

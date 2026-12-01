@@ -1,0 +1,274 @@
+[
+ {
+  "word": "denominator",
+  "sentences": [
+   "In one half, two is the denominator.",
+   "Find the common denominator before you add.",
+   "The denominator cannot be zero."
+  ],
+  "plainMeaning": "the number under the line in a fraction",
+  "everyday": "bottom number of a fraction",
+  "everydays": [
+   "bottom number",
+   "bottom number",
+   "bottom number"
+  ],
+  "hebrew": "מכנה",
+  "decoys": [
+   "sum",
+   "answer"
+  ],
+  "pairs": [
+   [
+    "In one half, two is the bottom number.",
+    "In one half, two is the sum."
+   ],
+   [
+    "Find the common bottom number before you add.",
+    "Find the common answer before you add."
+   ],
+   [
+    "The bottom number cannot be zero.",
+    "The answer cannot be zero."
+   ]
+  ]
+ },
+ {
+  "word": "confound",
+  "sentences": [
+   "The strange results confound scientists.",
+   "His sudden silence will confound everyone.",
+   "Do not let small details confound you."
+  ],
+  "plainMeaning": "to confuse or surprise someone so they cannot think clearly",
+  "everyday": "confuse",
+  "everydays": [
+   "puzzle",
+   "puzzle",
+   "confuse"
+  ],
+  "hebrew": "לבלבל",
+  "decoys": [
+   "help",
+   "guide"
+  ],
+  "pairs": [
+   [
+    "The strange results puzzle scientists.",
+    "The strange results help scientists."
+   ],
+   [
+    "His sudden silence will puzzle everyone.",
+    "His sudden silence will guide everyone."
+   ],
+   [
+    "Do not let small details confuse you.",
+    "Do not let small details help you."
+   ]
+  ]
+ },
+ {
+  "word": "congruent",
+  "sentences": [
+   "The two triangles are congruent.",
+   "Draw two congruent circles.",
+   "The shapes are congruent, so they match exactly."
+  ],
+  "plainMeaning": "having exactly the same shape and size",
+  "everyday": "exactly the same in shape",
+  "everydays": [
+   "identical",
+   "identical",
+   "identical"
+  ],
+  "hebrew": "חופף",
+  "decoys": [
+   "different",
+   "unequal"
+  ],
+  "pairs": [
+   [
+    "The two triangles are identical.",
+    "The two triangles are different."
+   ],
+   [
+    "Draw two identical circles.",
+    "Draw two different circles."
+   ],
+   [
+    "The shapes are identical, so they match exactly.",
+    "The shapes are unequal, so they match exactly."
+   ]
+  ]
+ },
+ {
+  "word": "cyclic",
+  "sentences": [
+   "The seasons follow a cyclic pattern.",
+   "Business has a cyclic rhythm.",
+   "The tide is cyclic."
+  ],
+  "plainMeaning": "happening again and again in the same order",
+  "everyday": "repeating in a cycle",
+  "everydays": [
+   "repeating",
+   "repeating",
+   "repeating"
+  ],
+  "hebrew": "מחזורי",
+  "decoys": [
+   "random",
+   "single"
+  ],
+  "pairs": [
+   [
+    "The seasons follow a repeating pattern.",
+    "The seasons follow a random pattern."
+   ],
+   [
+    "Business has a repeating rhythm.",
+    "Business has a random rhythm."
+   ],
+   [
+    "The tide is repeating.",
+    "The tide is random."
+   ]
+  ]
+ },
+ {
+  "word": "diagnostic",
+  "sentences": [
+   "The doctor ordered a diagnostic test.",
+   "The mechanic used a diagnostic tool.",
+   "The diagnostic report showed no problems."
+  ],
+  "plainMeaning": "used to find out what is wrong",
+  "everyday": "used to find problems",
+  "everydays": [
+   "screening",
+   "screening",
+   "inspection"
+  ],
+  "hebrew": "אבחוני",
+  "decoys": [
+   "decorative",
+   "tasty"
+  ],
+  "pairs": [
+   [
+    "The doctor ordered a screening test.",
+    "The doctor ordered a decorative test."
+   ],
+   [
+    "The mechanic used a screening tool.",
+    "The mechanic used a decorative tool."
+   ],
+   [
+    "The inspection report showed no problems.",
+    "The tasty report showed no problems."
+   ]
+  ]
+ },
+ {
+  "word": "developmental",
+  "sentences": [
+   "The child reached a new developmental stage.",
+   "She studies developmental biology.",
+   "The doctor checked the baby's developmental progress."
+  ],
+  "plainMeaning": "relating to how someone or something grows and changes",
+  "everyday": "about growth",
+  "everydays": [
+   "growth",
+   "growth",
+   "growth"
+  ],
+  "hebrew": "התפתחותי",
+  "decoys": [
+   "final",
+   "static"
+  ],
+  "pairs": [
+   [
+    "The child reached a new growth stage.",
+    "The child reached a new final stage."
+   ],
+   [
+    "She studies growth biology.",
+    "She studies static biology."
+   ],
+   [
+    "The doctor checked the baby's growth progress.",
+    "The doctor checked the baby's final progress."
+   ]
+  ]
+ },
+ {
+  "word": "demonstrator",
+  "sentences": [
+   "The demonstrator showed how the machine works.",
+   "The lab has a friendly demonstrator.",
+   "The demonstrator held up the new phone."
+  ],
+  "plainMeaning": "a person who shows how something works",
+  "everyday": "person who shows how",
+  "everydays": [
+   "presenter",
+   "guide",
+   "presenter"
+  ],
+  "hebrew": "מדגים",
+  "decoys": [
+   "viewer",
+   "buyer"
+  ],
+  "pairs": [
+   [
+    "The presenter showed how the machine works.",
+    "The viewer showed how the machine works."
+   ],
+   [
+    "The lab has a friendly guide.",
+    "The lab has a friendly buyer."
+   ],
+   [
+    "The presenter held up the new phone.",
+    "The buyer held up the new phone."
+   ]
+  ]
+ },
+ {
+  "word": "descriptor",
+  "sentences": [
+   "Choose a descriptor for each photo.",
+   "Each descriptor should be short.",
+   "The file has a clear descriptor."
+  ],
+  "plainMeaning": "a word or label that describes something",
+  "everyday": "label that describes",
+  "everydays": [
+   "label",
+   "label",
+   "label"
+  ],
+  "hebrew": "מתאר",
+  "decoys": [
+   "tool",
+   "rock"
+  ],
+  "pairs": [
+   [
+    "Choose a label for each photo.",
+    "Choose a tool for each photo."
+   ],
+   [
+    "Each label should be short.",
+    "Each tool should be short."
+   ],
+   [
+    "The file has a clear label.",
+    "The file has a clear rock."
+   ]
+  ]
+ }
+]
