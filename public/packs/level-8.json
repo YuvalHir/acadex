@@ -2577,16 +2577,43 @@
     "hebrew": "שינוי"
   },
   {
-    "lemma": "mole",
-    "level": 8,
-    "chillSentence": "A tiny furry mole dug a long tunnel in the garden.",
-    "sharpSentence": "Scientists use the mole as a fundamental unit to measure chemical substance amounts.",
-    "l2Rephrase": "small burrowing mammal or chemical unit",
-    "synonymDistractors": [
-      "skin blemish",
-      "secret agent"
+    "word": "mole",
+    "difficulty": 8,
+    "sentences": [
+      "The mole dug a hole in the garden.",
+      "A mole lives under the lawn.",
+      "The farmer saw one mole near the field."
     ],
-    "l1Hebrew": "חפרפרת / מול"
+    "plainMeaning": "a small animal that digs tunnels under the ground",
+    "everyday": "small digging animal",
+    "everydays": [
+      "digger",
+      "digger",
+      "digger"
+    ],
+    "trueMeaningPair": {
+      "correct": "The digger dug a hole in the garden.",
+      "flippedLogic": "The bird dug a hole in the garden."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The digger dug a hole in the garden.",
+        "flippedLogic": "The bird dug a hole in the garden."
+      },
+      {
+        "correct": "A digger lives under the lawn.",
+        "flippedLogic": "A fish lives under the lawn."
+      },
+      {
+        "correct": "The farmer saw one digger near the field.",
+        "flippedLogic": "The farmer saw one fish near the field."
+      }
+    ],
+    "decoys": [
+      "bird",
+      "fish"
+    ],
+    "hebrew": "חפרפרת"
   },
   {
     "word": "molecular",

@@ -1,0 +1,274 @@
+[
+ {
+  "word": "strip",
+  "sentences": [
+   "He cut the paper into one strip.",
+   "She wore a red strip in her hair.",
+   "A strip of land runs along the sea."
+  ],
+  "plainMeaning": "a long narrow piece of something",
+  "everyday": "long thin piece",
+  "everydays": [
+   "thin piece",
+   "ribbon",
+   "narrow piece"
+  ],
+  "hebrew": "רצועה",
+  "decoys": [
+   "circle",
+   "block"
+  ],
+  "pairs": [
+   [
+    "He cut the paper into one thin piece.",
+    "He cut the paper into one circle."
+   ],
+   [
+    "She wore a red ribbon in her hair.",
+    "She wore a red circle in her hair."
+   ],
+   [
+    "A narrow piece of land runs along the sea.",
+    "A block of land runs along the sea."
+   ]
+  ]
+ },
+ {
+  "word": "mount",
+  "sentences": [
+   "The rider will mount the horse.",
+   "He tried to mount the bike.",
+   "She had to mount the stage quickly."
+  ],
+  "plainMeaning": "to get up onto something, such as a horse or a bike",
+  "everyday": "climb onto",
+  "everydays": [
+   "climb onto",
+   "climb onto",
+   "climb onto"
+  ],
+  "hebrew": "לעלות על",
+  "decoys": [
+   "leave",
+   "fall"
+  ],
+  "pairs": [
+   [
+    "The rider will climb onto the horse.",
+    "The rider will leave the horse."
+   ],
+   [
+    "He tried to climb onto the bike.",
+    "He tried to fall the bike."
+   ],
+   [
+    "She had to climb onto the stage quickly.",
+    "She had to leave the stage quickly."
+   ]
+  ]
+ },
+ {
+  "word": "counter",
+  "sentences": [
+   "She put the bag on the counter.",
+   "The cake is on the kitchen counter.",
+   "Pay at the counter near the door."
+  ],
+  "plainMeaning": "a long flat surface in a kitchen or shop where you work or pay",
+  "everyday": "kitchen surface",
+  "everydays": [
+   "table",
+   "worktop",
+   "till"
+  ],
+  "hebrew": "דלפק",
+  "decoys": [
+   "floor",
+   "ceiling"
+  ],
+  "pairs": [
+   [
+    "She put the bag on the table.",
+    "She put the bag on the floor."
+   ],
+   [
+    "The cake is on the kitchen worktop.",
+    "The cake is on the kitchen ceiling."
+   ],
+   [
+    "Pay at the till near the door.",
+    "Pay at the floor near the door."
+   ]
+  ]
+ },
+ {
+  "word": "bid",
+  "sentences": [
+   "She made a bid for the painting.",
+   "His bid was too low.",
+   "The highest bid won the house."
+  ],
+  "plainMeaning": "an offer of how much you will pay for something",
+  "everyday": "offer a price",
+  "everydays": [
+   "price offer",
+   "price offer",
+   "price offer"
+  ],
+  "hebrew": "הצעה",
+  "decoys": [
+   "refusal",
+   "gift"
+  ],
+  "pairs": [
+   [
+    "She made a price offer for the painting.",
+    "She made a gift for the painting."
+   ],
+   [
+    "His price offer was too low.",
+    "His gift was too low."
+   ],
+   [
+    "The highest price offer won the house.",
+    "The highest refusal won the house."
+   ]
+  ]
+ },
+ {
+  "word": "pose",
+  "sentences": [
+   "She held the pose for a minute.",
+   "The model took a new pose.",
+   "That yoga pose is hard."
+  ],
+  "plainMeaning": "a position that you hold your body in for a picture",
+  "everyday": "position for a picture",
+  "everydays": [
+   "stance",
+   "stance",
+   "stance"
+  ],
+  "hebrew": "תנוחה",
+  "decoys": [
+   "mistake",
+   "habit"
+  ],
+  "pairs": [
+   [
+    "She held the stance for a minute.",
+    "She held the mistake for a minute."
+   ],
+   [
+    "The model took a new stance.",
+    "The model took a new habit."
+   ],
+   [
+    "That yoga stance is hard.",
+    "That yoga habit is hard."
+   ]
+  ]
+ },
+ {
+  "word": "substitute",
+  "sentences": [
+   "The team sent in one substitute.",
+   "Honey is a good substitute for sugar.",
+   "Our substitute teacher was kind."
+  ],
+  "plainMeaning": "a person or thing that takes the place of another",
+  "everyday": "replacement",
+  "everydays": [
+   "replacement",
+   "replacement",
+   "stand-in"
+  ],
+  "hebrew": "מחליף",
+  "decoys": [
+   "owner",
+   "leader"
+  ],
+  "pairs": [
+   [
+    "The team sent in one replacement.",
+    "The team sent in one leader."
+   ],
+   [
+    "Honey is a good replacement for sugar.",
+    "Honey is a good owner for sugar."
+   ],
+   [
+    "Our stand-in teacher was kind.",
+    "Our owner teacher was kind."
+   ]
+  ]
+ },
+ {
+  "word": "mole",
+  "sentences": [
+   "The mole dug a hole in the garden.",
+   "A mole lives under the lawn.",
+   "The farmer saw one mole near the field."
+  ],
+  "plainMeaning": "a small animal that digs tunnels under the ground",
+  "everyday": "small digging animal",
+  "everydays": [
+   "digger",
+   "digger",
+   "digger"
+  ],
+  "hebrew": "חפרפרת",
+  "decoys": [
+   "bird",
+   "fish"
+  ],
+  "pairs": [
+   [
+    "The digger dug a hole in the garden.",
+    "The bird dug a hole in the garden."
+   ],
+   [
+    "A digger lives under the lawn.",
+    "A fish lives under the lawn."
+   ],
+   [
+    "The farmer saw one digger near the field.",
+    "The farmer saw one fish near the field."
+   ]
+  ]
+ },
+ {
+  "word": "whilst",
+  "sentences": [
+   "She read whilst he cooked.",
+   "Do not talk whilst I am working.",
+   "He sang whilst he walked home."
+  ],
+  "plainMeaning": "at the same time as something else is happening",
+  "everyday": "during the time that",
+  "everydays": [
+   "while",
+   "while",
+   "while"
+  ],
+  "hebrew": "בעוד",
+  "decoys": [
+   "after",
+   "unless"
+  ],
+  "pairs": [
+   [
+    "She read while he cooked.",
+    "She read after he cooked."
+   ],
+   [
+    "Do not talk while I am working.",
+    "Do not talk unless I am working."
+   ],
+   [
+    "He sang while he walked home.",
+    "He sang after he walked home."
+   ]
+  ]
+ }
+]

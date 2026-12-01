@@ -7646,16 +7646,43 @@
     "hebrew": "להפחיד"
   },
   {
-    "lemma": "bid",
-    "level": 4,
-    "chillSentence": "He made a high bid on the vintage painting at the auction.",
-    "sharpSentence": "Three major telecommunications corporations submitted a competitive bid for the national spectrum license.",
-    "l2Rephrase": "an offer to pay a price",
-    "synonymDistractors": [
-      "a strict rule",
-      "a public request"
+    "word": "bid",
+    "difficulty": 4,
+    "sentences": [
+      "She made a bid for the painting.",
+      "His bid was too low.",
+      "The highest bid won the house."
     ],
-    "l1Hebrew": "הצעה מחיר / מכרז"
+    "plainMeaning": "an offer of how much you will pay for something",
+    "everyday": "offer a price",
+    "everydays": [
+      "price offer",
+      "price offer",
+      "price offer"
+    ],
+    "trueMeaningPair": {
+      "correct": "She made a price offer for the painting.",
+      "flippedLogic": "She made a gift for the painting."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She made a price offer for the painting.",
+        "flippedLogic": "She made a gift for the painting."
+      },
+      {
+        "correct": "His price offer was too low.",
+        "flippedLogic": "His gift was too low."
+      },
+      {
+        "correct": "The highest price offer won the house.",
+        "flippedLogic": "The highest refusal won the house."
+      }
+    ],
+    "decoys": [
+      "refusal",
+      "gift"
+    ],
+    "hebrew": "הצעה"
   },
   {
     "word": "breed",
@@ -7994,16 +8021,43 @@
     "hebrew": "נורא"
   },
   {
-    "lemma": "pose",
-    "level": 4,
-    "chillSentence": "The tourists stopped to pose for a picture near the monument.",
-    "sharpSentence": "Rising sea levels pose a significant threat to coastal urban infrastructure.",
-    "l2Rephrase": "To present or constitute a problem.",
-    "synonymDistractors": [
-      "to solve",
-      "to relax"
+    "word": "pose",
+    "difficulty": 4,
+    "sentences": [
+      "She held the pose for a minute.",
+      "The model took a new pose.",
+      "That yoga pose is hard."
     ],
-    "l1Hebrew": "להציג / להוות"
+    "plainMeaning": "a position that you hold your body in for a picture",
+    "everyday": "position for a picture",
+    "everydays": [
+      "stance",
+      "stance",
+      "stance"
+    ],
+    "trueMeaningPair": {
+      "correct": "She held the stance for a minute.",
+      "flippedLogic": "She held the mistake for a minute."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She held the stance for a minute.",
+        "flippedLogic": "She held the mistake for a minute."
+      },
+      {
+        "correct": "The model took a new stance.",
+        "flippedLogic": "The model took a new habit."
+      },
+      {
+        "correct": "That yoga stance is hard.",
+        "flippedLogic": "That yoga habit is hard."
+      }
+    ],
+    "decoys": [
+      "mistake",
+      "habit"
+    ],
+    "hebrew": "תנוחה"
   },
   {
     "word": "adjust",
@@ -9207,17 +9261,43 @@
     "hebrew": "צל"
   },
   {
-    "lemma": "strip",
-    "level": 4,
-    "levelInteger": 4,
-    "chillSentence": "Cut the colorful paper into a thin strip with scissors.",
-    "sharpSentence": "Scientists use a paper strip to test the chemical acidity level.",
-    "l2Rephrase": "long narrow piece of material",
-    "synonymDistractors": [
-      "wide circle",
-      "solid sphere"
+    "word": "strip",
+    "difficulty": 4,
+    "sentences": [
+      "He cut the paper into one strip.",
+      "She wore a red strip in her hair.",
+      "A strip of land runs along the sea."
     ],
-    "l1Hebrew": "רצועה"
+    "plainMeaning": "a long narrow piece of something",
+    "everyday": "long thin piece",
+    "everydays": [
+      "thin piece",
+      "ribbon",
+      "narrow piece"
+    ],
+    "trueMeaningPair": {
+      "correct": "He cut the paper into one thin piece.",
+      "flippedLogic": "He cut the paper into one circle."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He cut the paper into one thin piece.",
+        "flippedLogic": "He cut the paper into one circle."
+      },
+      {
+        "correct": "She wore a red ribbon in her hair.",
+        "flippedLogic": "She wore a red circle in her hair."
+      },
+      {
+        "correct": "A narrow piece of land runs along the sea.",
+        "flippedLogic": "A block of land runs along the sea."
+      }
+    ],
+    "decoys": [
+      "circle",
+      "block"
+    ],
+    "hebrew": "רצועה"
   },
   {
     "word": "smooth",
@@ -12643,16 +12723,43 @@
     "hebrew": "לגרור"
   },
   {
-    "lemma": "mount",
-    "level": 4,
-    "chillSentence": "We need to mount this picture securely on the wall.",
-    "sharpSentence": "Sensors must mount securely onto the robotic arm to ensure precise feedback.",
-    "l2Rephrase": "attach or place something onto something",
-    "synonymDistractors": [
-      "detach loosely",
-      "throw away"
+    "word": "mount",
+    "difficulty": 4,
+    "sentences": [
+      "The rider will mount the horse.",
+      "He tried to mount the bike.",
+      "She had to mount the stage quickly."
     ],
-    "l1Hebrew": "הרכיב"
+    "plainMeaning": "to get up onto something, such as a horse or a bike",
+    "everyday": "climb onto",
+    "everydays": [
+      "climb onto",
+      "climb onto",
+      "climb onto"
+    ],
+    "trueMeaningPair": {
+      "correct": "The rider will climb onto the horse.",
+      "flippedLogic": "The rider will leave the horse."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The rider will climb onto the horse.",
+        "flippedLogic": "The rider will leave the horse."
+      },
+      {
+        "correct": "He tried to climb onto the bike.",
+        "flippedLogic": "He tried to fall the bike."
+      },
+      {
+        "correct": "She had to climb onto the stage quickly.",
+        "flippedLogic": "She had to leave the stage quickly."
+      }
+    ],
+    "decoys": [
+      "leave",
+      "fall"
+    ],
+    "hebrew": "לעלות על"
   },
   {
     "word": "wrap",
@@ -15643,16 +15750,43 @@
     "hebrew": "הישרדות"
   },
   {
-    "lemma": "counter",
-    "level": 4,
-    "chillSentence": "She left her keys on the kitchen counter this morning.",
-    "sharpSentence": "Scientists developed a new vaccine to counter the rapidly spreading viral infection.",
-    "l2Rephrase": "a long flat surface or to oppose something",
-    "synonymDistractors": [
-      "a tall chair",
-      "to count numbers"
+    "word": "counter",
+    "difficulty": 4,
+    "sentences": [
+      "She put the bag on the counter.",
+      "The cake is on the kitchen counter.",
+      "Pay at the counter near the door."
     ],
-    "l1Hebrew": "דלפק, לבלום"
+    "plainMeaning": "a long flat surface in a kitchen or shop where you work or pay",
+    "everyday": "kitchen surface",
+    "everydays": [
+      "table",
+      "worktop",
+      "till"
+    ],
+    "trueMeaningPair": {
+      "correct": "She put the bag on the table.",
+      "flippedLogic": "She put the bag on the floor."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She put the bag on the table.",
+        "flippedLogic": "She put the bag on the floor."
+      },
+      {
+        "correct": "The cake is on the kitchen worktop.",
+        "flippedLogic": "The cake is on the kitchen ceiling."
+      },
+      {
+        "correct": "Pay at the till near the door.",
+        "flippedLogic": "Pay at the floor near the door."
+      }
+    ],
+    "decoys": [
+      "floor",
+      "ceiling"
+    ],
+    "hebrew": "דלפק"
   },
   {
     "word": "possess",
@@ -20975,16 +21109,43 @@
     "hebrew": "לחזק"
   },
   {
-    "lemma": "whilst",
-    "level": 4,
-    "chillSentence": "He listened to music whilst cooking dinner in the kitchen.",
-    "sharpSentence": "Researchers observed high cellular activity whilst the tissue was exposed to ultraviolet radiation.",
-    "l2Rephrase": "during the time that",
-    "synonymDistractors": [
-      "afterward",
-      "therefore"
+    "word": "whilst",
+    "difficulty": 4,
+    "sentences": [
+      "She read whilst he cooked.",
+      "Do not talk whilst I am working.",
+      "He sang whilst he walked home."
     ],
-    "l1Hebrew": "בעוד ש"
+    "plainMeaning": "at the same time as something else is happening",
+    "everyday": "during the time that",
+    "everydays": [
+      "while",
+      "while",
+      "while"
+    ],
+    "trueMeaningPair": {
+      "correct": "She read while he cooked.",
+      "flippedLogic": "She read after he cooked."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She read while he cooked.",
+        "flippedLogic": "She read after he cooked."
+      },
+      {
+        "correct": "Do not talk while I am working.",
+        "flippedLogic": "Do not talk unless I am working."
+      },
+      {
+        "correct": "He sang while he walked home.",
+        "flippedLogic": "He sang after he walked home."
+      }
+    ],
+    "decoys": [
+      "after",
+      "unless"
+    ],
+    "hebrew": "בעוד"
   },
   {
     "word": "constraint",
@@ -27072,16 +27233,43 @@
     "hebrew": "חף מפשע"
   },
   {
-    "lemma": "substitute",
-    "level": 4,
-    "chillSentence": "We can substitute honey for sugar in this baking recipe.",
-    "sharpSentence": "Economists analyze how consumers substitute goods when prices of primary items rise.",
-    "l2Rephrase": "use in place of something else",
-    "synonymDistractors": [
-      "delete completely",
-      "combine together"
+    "word": "substitute",
+    "difficulty": 4,
+    "sentences": [
+      "The team sent in one substitute.",
+      "Honey is a good substitute for sugar.",
+      "Our substitute teacher was kind."
     ],
-    "l1Hebrew": "להחליף"
+    "plainMeaning": "a person or thing that takes the place of another",
+    "everyday": "replacement",
+    "everydays": [
+      "replacement",
+      "replacement",
+      "stand-in"
+    ],
+    "trueMeaningPair": {
+      "correct": "The team sent in one replacement.",
+      "flippedLogic": "The team sent in one leader."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The team sent in one replacement.",
+        "flippedLogic": "The team sent in one leader."
+      },
+      {
+        "correct": "Honey is a good replacement for sugar.",
+        "flippedLogic": "Honey is a good owner for sugar."
+      },
+      {
+        "correct": "Our stand-in teacher was kind.",
+        "flippedLogic": "Our owner teacher was kind."
+      }
+    ],
+    "decoys": [
+      "owner",
+      "leader"
+    ],
+    "hebrew": "מחליף"
   },
   {
     "word": "supplement",
