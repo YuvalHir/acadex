@@ -111,8 +111,8 @@
   "plainMeaning": "to find out how heavy something is",
   "everyday": "find how heavy",
   "everydays": [
-   "check the weight of",
-   "check the weight of",
+   "measure",
+   "measure",
    "compare"
   ],
   "hebrew": "לשקול",
@@ -122,11 +122,11 @@
   ],
   "pairs": [
    [
-    "Please check the weight of the box before posting it.",
+    "Please measure the box before posting it.",
     "Please paint the box before posting it."
    ],
    [
-    "I check the weight of myself every Monday.",
+    "I measure myself every Monday.",
     "I fold myself every Monday."
    ],
    [
@@ -147,7 +147,7 @@
   "everydays": [
    "extra",
    "extra part",
-   "extra part"
+   "bonus"
   ],
   "hebrew": "תוסף",
   "decoys": [
@@ -164,7 +164,7 @@
     "The paper has a Sunday copy."
    ],
    [
-    "This is a extra part to the main text.",
+    "This is a bonus to the main text.",
     "This is a loss to the main text."
    ]
   ]

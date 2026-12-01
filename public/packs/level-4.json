@@ -17800,21 +17800,21 @@
     "plainMeaning": "to find out how heavy something is",
     "everyday": "find how heavy",
     "everydays": [
-      "check the weight of",
-      "check the weight of",
+      "measure",
+      "measure",
       "compare"
     ],
     "trueMeaningPair": {
-      "correct": "Please check the weight of the box before posting it.",
+      "correct": "Please measure the box before posting it.",
       "flippedLogic": "Please paint the box before posting it."
     },
     "trueMeaningPairs": [
       {
-        "correct": "Please check the weight of the box before posting it.",
+        "correct": "Please measure the box before posting it.",
         "flippedLogic": "Please paint the box before posting it."
       },
       {
-        "correct": "I check the weight of myself every Monday.",
+        "correct": "I measure myself every Monday.",
         "flippedLogic": "I fold myself every Monday."
       },
       {
@@ -25775,7 +25775,7 @@
     "everydays": [
       "extra",
       "extra part",
-      "extra part"
+      "bonus"
     ],
     "trueMeaningPair": {
       "correct": "She takes a vitamin extra.",
@@ -25791,7 +25791,7 @@
         "flippedLogic": "The paper has a Sunday copy."
       },
       {
-        "correct": "This is a extra part to the main text.",
+        "correct": "This is a bonus to the main text.",
         "flippedLogic": "This is a loss to the main text."
       }
     ],

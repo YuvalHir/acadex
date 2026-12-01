@@ -14,13 +14,13 @@ W=[
  ('The sky turned {orange} at sunset.','fiery','The sky turned purple at sunset.'),
  ('She wore a bright {orange} shirt.','fiery','She wore a bright purple shirt.')]),
 ('weigh','find how heavy','לשקול','to find out how heavy something is',['paint','fold'],[
- ('Please {weigh} the box before posting it.','check the weight of','Please paint the box before posting it.'),
- ('I {weigh} myself every Monday.','check the weight of','I fold myself every Monday.'),
+ ('Please {weigh} the box before posting it.','measure','Please paint the box before posting it.'),
+ ('I {weigh} myself every Monday.','measure','I fold myself every Monday.'),
  ('We must {weigh} the good and the bad.','compare','We must paint the good and the bad.')]),
 ('supplement','extra addition','תוסף','something added to make a thing complete or better',['loss','copy'],[
  ('She takes a vitamin {supplement}.','extra','She takes a vitamin loss.'),
  ('The paper has a Sunday {supplement}.','extra part','The paper has a Sunday copy.'),
- ('This is a {supplement} to the main text.','extra part','This is a loss to the main text.')]),
+ ('This is a {supplement} to the main text.','bonus','This is a loss to the main text.')]),
 ('adjustment','small change','התאמה','a small change made to improve something',['mistake','repair'],[
  ('The seat needs a small {adjustment}.','change','The seat needs a small mistake.'),
  ('He made some {adjustment} to the plan.','change','He made some mistake to the plan.'),
