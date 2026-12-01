@@ -1,0 +1,274 @@
+[
+ {
+  "word": "wipe",
+  "sentences": [
+   "Please wipe the table after dinner.",
+   "She will wipe the board with a cloth.",
+   "I always wipe my glasses before reading."
+  ],
+  "plainMeaning": "to clean something by rubbing it with a cloth",
+  "everyday": "clean by rubbing",
+  "everydays": [
+   "clean",
+   "clean",
+   "clean"
+  ],
+  "hebrew": "לנגב",
+  "decoys": [
+   "paint",
+   "break"
+  ],
+  "pairs": [
+   [
+    "Please clean the table after dinner.",
+    "Please paint the table after dinner."
+   ],
+   [
+    "She will clean the board with a cloth.",
+    "She will break the board with a cloth."
+   ],
+   [
+    "I always clean my glasses before reading.",
+    "I always break my glasses before reading."
+   ]
+  ]
+ },
+ {
+  "word": "gaze",
+  "sentences": [
+   "They gaze at the stars every night.",
+   "She likes to gaze out of the window.",
+   "The children gaze at the cake."
+  ],
+  "plainMeaning": "to look at something steadily for a long time",
+  "everyday": "look for a long time",
+  "everydays": [
+   "stare",
+   "stare",
+   "stare"
+  ],
+  "hebrew": "לבהות",
+  "decoys": [
+   "hurry",
+   "shout"
+  ],
+  "pairs": [
+   [
+    "They stare at the stars every night.",
+    "They shout at the stars every night."
+   ],
+   [
+    "She likes to stare out of the window.",
+    "She likes to hurry out of the window."
+   ],
+   [
+    "The children stare at the cake.",
+    "The children shout at the cake."
+   ]
+  ]
+ },
+ {
+  "word": "fade",
+  "sentences": [
+   "The colors will fade in the sun.",
+   "The sound began to fade slowly.",
+   "Old photos fade over the years."
+  ],
+  "plainMeaning": "to slowly become weaker, paler or less clear",
+  "everyday": "lose color or strength",
+  "everydays": [
+   "lose color",
+   "get weaker",
+   "lose color"
+  ],
+  "hebrew": "לדהות",
+  "decoys": [
+   "grow",
+   "shine"
+  ],
+  "pairs": [
+   [
+    "The colors will lose color in the sun.",
+    "The colors will grow in the sun."
+   ],
+   [
+    "The sound began to get weaker slowly.",
+    "The sound began to grow slowly."
+   ],
+   [
+    "Old photos lose color over the years.",
+    "Old photos shine over the years."
+   ]
+  ]
+ },
+ {
+  "word": "stir",
+  "sentences": [
+   "Please stir the soup now.",
+   "He will stir the tea slowly.",
+   "You should stir the paint first."
+  ],
+  "plainMeaning": "to move a liquid around with a spoon",
+  "everyday": "mix with a spoon",
+  "everydays": [
+   "mix",
+   "mix",
+   "mix"
+  ],
+  "hebrew": "לערבב",
+  "decoys": [
+   "pour",
+   "taste"
+  ],
+  "pairs": [
+   [
+    "Please mix the soup now.",
+    "Please pour the soup now."
+   ],
+   [
+    "He will mix the tea slowly.",
+    "He will taste the tea slowly."
+   ],
+   [
+    "You should mix the paint first.",
+    "You should pour the paint first."
+   ]
+  ]
+ },
+ {
+  "word": "swear",
+  "sentences": [
+   "I swear that I did not take it.",
+   "Witnesses must swear to tell the truth.",
+   "She will swear by the flag."
+  ],
+  "plainMeaning": "to make a serious promise that you are telling the truth",
+  "everyday": "promise with an oath",
+  "everydays": [
+   "promise",
+   "promise",
+   "promise"
+  ],
+  "hebrew": "להישבע",
+  "decoys": [
+   "guess",
+   "doubt"
+  ],
+  "pairs": [
+   [
+    "I promise that I did not take it.",
+    "I guess that I did not take it."
+   ],
+   [
+    "Witnesses must promise to tell the truth.",
+    "Witnesses must doubt to tell the truth."
+   ],
+   [
+    "She will promise by the flag.",
+    "She will doubt by the flag."
+   ]
+  ]
+ },
+ {
+  "word": "summarize",
+  "sentences": [
+   "Please summarize the story in two lines.",
+   "Can you summarize the meeting for me?",
+   "We had to summarize the whole book."
+  ],
+  "plainMeaning": "to give only the main points of something",
+  "everyday": "give the main points",
+  "everydays": [
+   "shorten",
+   "shorten",
+   "shorten"
+  ],
+  "hebrew": "לסכם",
+  "decoys": [
+   "expand",
+   "copy"
+  ],
+  "pairs": [
+   [
+    "Please shorten the story in two lines.",
+    "Please expand the story in two lines."
+   ],
+   [
+    "Can you shorten the meeting for me?",
+    "Can you expand the meeting for me?"
+   ],
+   [
+    "We had to shorten the whole book.",
+    "We had to copy the whole book."
+   ]
+  ]
+ },
+ {
+  "word": "revise",
+  "sentences": [
+   "I need to revise my essay tonight.",
+   "Students revise before every exam.",
+   "She will revise the plan next week."
+  ],
+  "plainMeaning": "to read something again and change it to make it better",
+  "everyday": "check and improve",
+  "everydays": [
+   "improve",
+   "study again",
+   "improve"
+  ],
+  "hebrew": "לתקן",
+  "decoys": [
+   "ignore",
+   "finish"
+  ],
+  "pairs": [
+   [
+    "I need to improve my essay tonight.",
+    "I need to ignore my essay tonight."
+   ],
+   [
+    "Students study again before every exam.",
+    "Students ignore before every exam."
+   ],
+   [
+    "She will improve the plan next week.",
+    "She will ignore the plan next week."
+   ]
+  ]
+ },
+ {
+  "word": "snap",
+  "sentences": [
+   "The branch will snap under his weight.",
+   "Do not snap the pencil in half.",
+   "The rope may snap if you pull hard."
+  ],
+  "plainMeaning": "to break suddenly with a sharp sound",
+  "everyday": "break with a sharp sound",
+  "everydays": [
+   "break",
+   "break",
+   "break"
+  ],
+  "hebrew": "להישבר",
+  "decoys": [
+   "bend",
+   "melt"
+  ],
+  "pairs": [
+   [
+    "The branch will break under his weight.",
+    "The branch will melt under his weight."
+   ],
+   [
+    "Do not break the pencil in half.",
+    "Do not bend the pencil in half."
+   ],
+   [
+    "The rope may break if you pull hard.",
+    "The rope may melt if you pull hard."
+   ]
+  ]
+ }
+]

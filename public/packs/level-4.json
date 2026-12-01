@@ -24752,16 +24752,43 @@
     "hebrew": "דקדוק"
   },
   {
-    "lemma": "revise",
-    "level": 4,
-    "chillSentence": "Please revise your essay before submitting it to the teacher.",
-    "sharpSentence": "Researchers must continuously revise their hypotheses when empirical data contradicts initial assumptions.",
-    "l2Rephrase": "To update or change something",
-    "synonymDistractors": [
-      "delete completely",
-      "print again"
+    "word": "revise",
+    "difficulty": 4,
+    "sentences": [
+      "I need to revise my essay tonight.",
+      "Students revise before every exam.",
+      "She will revise the plan next week."
     ],
-    "l1Hebrew": "לתקן"
+    "plainMeaning": "to read something again and change it to make it better",
+    "everyday": "check and improve",
+    "everydays": [
+      "improve",
+      "study again",
+      "improve"
+    ],
+    "trueMeaningPair": {
+      "correct": "I need to improve my essay tonight.",
+      "flippedLogic": "I need to ignore my essay tonight."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I need to improve my essay tonight.",
+        "flippedLogic": "I need to ignore my essay tonight."
+      },
+      {
+        "correct": "Students study again before every exam.",
+        "flippedLogic": "Students ignore before every exam."
+      },
+      {
+        "correct": "She will improve the plan next week.",
+        "flippedLogic": "She will ignore the plan next week."
+      }
+    ],
+    "decoys": [
+      "ignore",
+      "finish"
+    ],
+    "hebrew": "לתקן"
   },
   {
     "word": "hint",
@@ -26173,16 +26200,43 @@
     "l1Hebrew": "לשבץ, למקם"
   },
   {
-    "lemma": "summarize",
-    "level": 4,
-    "chillSentence": "Can you summarize the main points of this long movie?",
-    "sharpSentence": "The abstract must summarize the primary findings of the empirical research study.",
-    "l2Rephrase": "to give a brief overview",
-    "synonymDistractors": [
-      "to expand greatly",
-      "to criticize harshly"
+    "word": "summarize",
+    "difficulty": 4,
+    "sentences": [
+      "Please summarize the story in two lines.",
+      "Can you summarize the meeting for me?",
+      "We had to summarize the whole book."
     ],
-    "l1Hebrew": "לסכם"
+    "plainMeaning": "to give only the main points of something",
+    "everyday": "give the main points",
+    "everydays": [
+      "shorten",
+      "shorten",
+      "shorten"
+    ],
+    "trueMeaningPair": {
+      "correct": "Please shorten the story in two lines.",
+      "flippedLogic": "Please expand the story in two lines."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Please shorten the story in two lines.",
+        "flippedLogic": "Please expand the story in two lines."
+      },
+      {
+        "correct": "Can you shorten the meeting for me?",
+        "flippedLogic": "Can you expand the meeting for me?"
+      },
+      {
+        "correct": "We had to shorten the whole book.",
+        "flippedLogic": "We had to copy the whole book."
+      }
+    ],
+    "decoys": [
+      "expand",
+      "copy"
+    ],
+    "hebrew": "לסכם"
   },
   {
     "word": "leap",
@@ -26224,16 +26278,43 @@
     "hebrew": "לקפוץ"
   },
   {
-    "lemma": "snap",
-    "level": 4,
-    "chillSentence": "Be careful not to snap the brittle plastic ruler in half.",
-    "sharpSentence": "Fault lines can suddenly snap and release immense seismic energy during an earthquake.",
-    "l2Rephrase": "to break sharply with sound",
-    "synonymDistractors": [
-      "to stretch gently",
-      "to melt slowly"
+    "word": "snap",
+    "difficulty": 4,
+    "sentences": [
+      "The branch will snap under his weight.",
+      "Do not snap the pencil in half.",
+      "The rope may snap if you pull hard."
     ],
-    "l1Hebrew": "להישבר בפתאומיות, לתקתק"
+    "plainMeaning": "to break suddenly with a sharp sound",
+    "everyday": "break with a sharp sound",
+    "everydays": [
+      "break",
+      "break",
+      "break"
+    ],
+    "trueMeaningPair": {
+      "correct": "The branch will break under his weight.",
+      "flippedLogic": "The branch will melt under his weight."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The branch will break under his weight.",
+        "flippedLogic": "The branch will melt under his weight."
+      },
+      {
+        "correct": "Do not break the pencil in half.",
+        "flippedLogic": "Do not bend the pencil in half."
+      },
+      {
+        "correct": "The rope may break if you pull hard.",
+        "flippedLogic": "The rope may melt if you pull hard."
+      }
+    ],
+    "decoys": [
+      "bend",
+      "melt"
+    ],
+    "hebrew": "להישבר"
   },
   {
     "word": "probability",
@@ -26353,16 +26434,43 @@
     "hebrew": "אי ודאות"
   },
   {
-    "lemma": "swear",
-    "level": 4,
-    "chillSentence": "I swear I left my house keys on the kitchen counter.",
-    "sharpSentence": "Witnesses must swear an oath to provide truthful testimony before the court.",
-    "l2Rephrase": "to promise solemnly",
-    "synonymDistractors": [
-      "to whisper softly",
-      "to write casually"
+    "word": "swear",
+    "difficulty": 4,
+    "sentences": [
+      "I swear that I did not take it.",
+      "Witnesses must swear to tell the truth.",
+      "She will swear by the flag."
     ],
-    "l1Hebrew": "להישבע"
+    "plainMeaning": "to make a serious promise that you are telling the truth",
+    "everyday": "promise with an oath",
+    "everydays": [
+      "promise",
+      "promise",
+      "promise"
+    ],
+    "trueMeaningPair": {
+      "correct": "I promise that I did not take it.",
+      "flippedLogic": "I guess that I did not take it."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I promise that I did not take it.",
+        "flippedLogic": "I guess that I did not take it."
+      },
+      {
+        "correct": "Witnesses must promise to tell the truth.",
+        "flippedLogic": "Witnesses must doubt to tell the truth."
+      },
+      {
+        "correct": "She will promise by the flag.",
+        "flippedLogic": "She will doubt by the flag."
+      }
+    ],
+    "decoys": [
+      "guess",
+      "doubt"
+    ],
+    "hebrew": "להישבע"
   },
   {
     "word": "refugee",
@@ -26482,16 +26590,43 @@
     "hebrew": "חודשי"
   },
   {
-    "lemma": "stir",
-    "level": 4,
-    "chillSentence": "Please stir the hot soup slowly before you serve it.",
-    "sharpSentence": "Scientists use specialized equipment to stir the chemical solution during the experiment.",
-    "l2Rephrase": "to mix a liquid with motion",
-    "synonymDistractors": [
-      "freeze solid",
-      "heat rapidly"
+    "word": "stir",
+    "difficulty": 4,
+    "sentences": [
+      "Please stir the soup now.",
+      "He will stir the tea slowly.",
+      "You should stir the paint first."
     ],
-    "l1Hebrew": "לערבב"
+    "plainMeaning": "to move a liquid around with a spoon",
+    "everyday": "mix with a spoon",
+    "everydays": [
+      "mix",
+      "mix",
+      "mix"
+    ],
+    "trueMeaningPair": {
+      "correct": "Please mix the soup now.",
+      "flippedLogic": "Please pour the soup now."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Please mix the soup now.",
+        "flippedLogic": "Please pour the soup now."
+      },
+      {
+        "correct": "He will mix the tea slowly.",
+        "flippedLogic": "He will taste the tea slowly."
+      },
+      {
+        "correct": "You should mix the paint first.",
+        "flippedLogic": "You should pour the paint first."
+      }
+    ],
+    "decoys": [
+      "pour",
+      "taste"
+    ],
+    "hebrew": "לערבב"
   },
   {
     "word": "excitement",
@@ -27235,16 +27370,43 @@
     "l1Hebrew": "לחשב"
   },
   {
-    "lemma": "wipe",
-    "level": 4,
-    "chillSentence": "Please use a clean cloth to wipe the kitchen table.",
-    "sharpSentence": "Run the diagnostic tool to completely wipe the corrupted drive before reinstalling the operating system.",
-    "l2Rephrase": "clean or remove by rubbing",
-    "synonymDistractors": [
-      "inflate",
-      "scratch"
+    "word": "wipe",
+    "difficulty": 4,
+    "sentences": [
+      "Please wipe the table after dinner.",
+      "She will wipe the board with a cloth.",
+      "I always wipe my glasses before reading."
     ],
-    "l1Hebrew": "לנגב"
+    "plainMeaning": "to clean something by rubbing it with a cloth",
+    "everyday": "clean by rubbing",
+    "everydays": [
+      "clean",
+      "clean",
+      "clean"
+    ],
+    "trueMeaningPair": {
+      "correct": "Please clean the table after dinner.",
+      "flippedLogic": "Please paint the table after dinner."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Please clean the table after dinner.",
+        "flippedLogic": "Please paint the table after dinner."
+      },
+      {
+        "correct": "She will clean the board with a cloth.",
+        "flippedLogic": "She will break the board with a cloth."
+      },
+      {
+        "correct": "I always clean my glasses before reading.",
+        "flippedLogic": "I always break my glasses before reading."
+      }
+    ],
+    "decoys": [
+      "paint",
+      "break"
+    ],
+    "hebrew": "לנגב"
   },
   {
     "word": "weird",
@@ -27286,28 +27448,82 @@
     "hebrew": "מוזר"
   },
   {
-    "lemma": "gaze",
-    "level": 4,
-    "chillSentence": "She sat by the window and watched the sunset with a steady gaze.",
-    "sharpSentence": "Eye-tracking software measures the user's gaze to determine which interface elements capture immediate visual attention.",
-    "l2Rephrase": "look steadily for a long time",
-    "synonymDistractors": [
-      "blink",
-      "glance"
+    "word": "gaze",
+    "difficulty": 4,
+    "sentences": [
+      "They gaze at the stars every night.",
+      "She likes to gaze out of the window.",
+      "The children gaze at the cake."
     ],
-    "l1Hebrew": "מבט ממושך"
+    "plainMeaning": "to look at something steadily for a long time",
+    "everyday": "look for a long time",
+    "everydays": [
+      "stare",
+      "stare",
+      "stare"
+    ],
+    "trueMeaningPair": {
+      "correct": "They stare at the stars every night.",
+      "flippedLogic": "They shout at the stars every night."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They stare at the stars every night.",
+        "flippedLogic": "They shout at the stars every night."
+      },
+      {
+        "correct": "She likes to stare out of the window.",
+        "flippedLogic": "She likes to hurry out of the window."
+      },
+      {
+        "correct": "The children stare at the cake.",
+        "flippedLogic": "The children shout at the cake."
+      }
+    ],
+    "decoys": [
+      "hurry",
+      "shout"
+    ],
+    "hebrew": "לבהות"
   },
   {
-    "lemma": "fade",
-    "level": 4,
-    "chillSentence": "The bright yellow paint on the wooden fence will slowly fade.",
-    "sharpSentence": "Signal strength tends to fade rapidly when electromagnetic waves encounter dense urban obstacles.",
-    "l2Rephrase": "gradually grow dim or disappear",
-    "synonymDistractors": [
-      "brighten",
-      "expand"
+    "word": "fade",
+    "difficulty": 4,
+    "sentences": [
+      "The colors will fade in the sun.",
+      "The sound began to fade slowly.",
+      "Old photos fade over the years."
     ],
-    "l1Hebrew": "לדעוך"
+    "plainMeaning": "to slowly become weaker, paler or less clear",
+    "everyday": "lose color or strength",
+    "everydays": [
+      "lose color",
+      "get weaker",
+      "lose color"
+    ],
+    "trueMeaningPair": {
+      "correct": "The colors will lose color in the sun.",
+      "flippedLogic": "The colors will grow in the sun."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The colors will lose color in the sun.",
+        "flippedLogic": "The colors will grow in the sun."
+      },
+      {
+        "correct": "The sound began to get weaker slowly.",
+        "flippedLogic": "The sound began to grow slowly."
+      },
+      {
+        "correct": "Old photos lose color over the years.",
+        "flippedLogic": "Old photos shine over the years."
+      }
+    ],
+    "decoys": [
+      "grow",
+      "shine"
+    ],
+    "hebrew": "לדהות"
   },
   {
     "word": "cough",
