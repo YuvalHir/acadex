@@ -4114,16 +4114,43 @@
     "hebrew": "להדביק"
   },
   {
-    "lemma": "infectious",
-    "level": 7,
-    "chillSentence": "Her joyful laughter was so infectious that everyone started smiling.",
-    "sharpSentence": "The patient was placed in isolation due to the highly infectious nature of the pathogen.",
-    "l2Rephrase": "easily spread to others",
-    "synonymDistractors": [
-      "totally harmless",
-      "preventing sickness"
+    "word": "infectious",
+    "difficulty": 7,
+    "sentences": [
+      "The flu is very infectious.",
+      "Stay home if you are infectious.",
+      "He has one infectious laugh."
     ],
-    "l1Hebrew": "מדבק"
+    "plainMeaning": "able to spread from one person to another",
+    "everyday": "easy to catch",
+    "everydays": [
+      "catching",
+      "catching",
+      "spreading"
+    ],
+    "trueMeaningPair": {
+      "correct": "The flu is very catching.",
+      "flippedLogic": "The flu is very harmless."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The flu is very catching.",
+        "flippedLogic": "The flu is very harmless."
+      },
+      {
+        "correct": "Stay home if you are catching.",
+        "flippedLogic": "Stay home if you are harmless."
+      },
+      {
+        "correct": "He has one spreading laugh.",
+        "flippedLogic": "He has one harmless laugh."
+      }
+    ],
+    "decoys": [
+      "harmless",
+      "rare"
+    ],
+    "hebrew": "מדבק"
   },
   {
     "word": "inference",
@@ -4199,16 +4226,43 @@
     "hebrew": "נחות"
   },
   {
-    "lemma": "infinite",
-    "level": 7,
-    "chillSentence": "The night sky felt like it had an infinite number of glowing stars.",
-    "sharpSentence": "Mathematicians study sets that contain an infinite number of elements without any final boundary.",
-    "l2Rephrase": "limitless or endless in extent",
-    "synonymDistractors": [
-      "extremely massive",
-      "rapidly changing"
+    "word": "infinite",
+    "difficulty": 7,
+    "sentences": [
+      "The night sky seems infinite.",
+      "She has infinite patience.",
+      "Numbers go on in an infinite line."
     ],
-    "l1Hebrew": "אינסופי"
+    "plainMeaning": "having no end or limit",
+    "everyday": "without end",
+    "everydays": [
+      "endless",
+      "endless",
+      "endless"
+    ],
+    "trueMeaningPair": {
+      "correct": "The night sky seems endless.",
+      "flippedLogic": "The night sky seems small."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The night sky seems endless.",
+        "flippedLogic": "The night sky seems small."
+      },
+      {
+        "correct": "She has endless patience.",
+        "flippedLogic": "She has brief patience."
+      },
+      {
+        "correct": "Numbers go on in an endless line.",
+        "flippedLogic": "Numbers go on in a brief line."
+      }
+    ],
+    "decoys": [
+      "small",
+      "brief"
+    ],
+    "hebrew": "אינסופי"
   },
   {
     "word": "infinity",
@@ -4250,16 +4304,43 @@
     "hebrew": "אינסוף"
   },
   {
-    "lemma": "influential",
-    "level": 7,
-    "chillSentence": "She is a very influential teacher who inspires all her local students.",
-    "sharpSentence": "That influential research paper completely changed modern approaches to artificial intelligence.",
-    "l2Rephrase": "having great power to affect things",
-    "synonymDistractors": [
-      "widely debated",
-      "heavily funded"
+    "word": "influential",
+    "difficulty": 7,
+    "sentences": [
+      "She is a very influential writer.",
+      "He gave one influential speech.",
+      "The book was highly influential."
     ],
-    "l1Hebrew": "משפיע"
+    "plainMeaning": "having a strong effect on how people think or act",
+    "everyday": "having great effect",
+    "everydays": [
+      "powerful",
+      "powerful",
+      "powerful"
+    ],
+    "trueMeaningPair": {
+      "correct": "She is a very powerful writer.",
+      "flippedLogic": "She is a very useless writer."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is a very powerful writer.",
+        "flippedLogic": "She is a very useless writer."
+      },
+      {
+        "correct": "He gave one powerful speech.",
+        "flippedLogic": "He gave one quiet speech."
+      },
+      {
+        "correct": "The book was highly powerful.",
+        "flippedLogic": "The book was highly useless."
+      }
+    ],
+    "decoys": [
+      "useless",
+      "quiet"
+    ],
+    "hebrew": "משפיע"
   },
   {
     "word": "informal",
@@ -4746,16 +4827,43 @@
     "hebrew": "עוצמה"
   },
   {
-    "lemma": "intensive",
-    "level": 7,
-    "chillSentence": "She took an intensive cooking class to learn fast skills.",
-    "sharpSentence": "Agricultural researchers promote sustainable practices to reduce chemical use in intensive farming.",
-    "l2Rephrase": "concentrated effort in a short time",
-    "synonymDistractors": [
-      "casual hobby",
-      "lazy routine"
+    "word": "intensive",
+    "difficulty": 7,
+    "sentences": [
+      "He took one intensive course in French.",
+      "The patient is in intensive care.",
+      "They did intensive training for weeks."
     ],
-    "l1Hebrew": "אינטנסיבי"
+    "plainMeaning": "involving a lot of effort or work in a short time",
+    "everyday": "very strong and focused",
+    "everydays": [
+      "tough",
+      "strict",
+      "tough"
+    ],
+    "trueMeaningPair": {
+      "correct": "He took one tough course in French.",
+      "flippedLogic": "He took one relaxed course in French."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He took one tough course in French.",
+        "flippedLogic": "He took one relaxed course in French."
+      },
+      {
+        "correct": "The patient is in strict care.",
+        "flippedLogic": "The patient is in weak care."
+      },
+      {
+        "correct": "They did tough training for weeks.",
+        "flippedLogic": "They did relaxed training for weeks."
+      }
+    ],
+    "decoys": [
+      "relaxed",
+      "weak"
+    ],
+    "hebrew": "אינטנסיבי"
   },
   {
     "word": "interact",
@@ -4904,16 +5012,43 @@
     "hebrew": "להפריע / להתערב"
   },
   {
-    "lemma": "intermediate",
-    "level": 7,
-    "chillSentence": "He is taking an intermediate Spanish class to improve fluency.",
-    "sharpSentence": "The algorithm produces an intermediate file before generating the final output.",
-    "l2Rephrase": "Coming between two points.",
-    "synonymDistractors": [
-      "Beginner",
-      "Advanced"
+    "word": "intermediate",
+    "difficulty": 7,
+    "sentences": [
+      "She joined the intermediate class.",
+      "His English is at the intermediate level.",
+      "This book is for intermediate students."
     ],
-    "l1Hebrew": "בינוני"
+    "plainMeaning": "at a level between beginner and advanced",
+    "everyday": "in the middle",
+    "everydays": [
+      "middle",
+      "middle",
+      "middle"
+    ],
+    "trueMeaningPair": {
+      "correct": "She joined the middle class.",
+      "flippedLogic": "She joined the final class."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She joined the middle class.",
+        "flippedLogic": "She joined the final class."
+      },
+      {
+        "correct": "His English is at the middle level.",
+        "flippedLogic": "His English is at the final level."
+      },
+      {
+        "correct": "This book is for middle students.",
+        "flippedLogic": "This book is for final students."
+      }
+    ],
+    "decoys": [
+      "beginner",
+      "final"
+    ],
+    "hebrew": "ביניים"
   },
   {
     "word": "interrupt",

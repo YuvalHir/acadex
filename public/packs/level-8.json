@@ -2887,17 +2887,43 @@
     "hebrew": "מוטיב"
   },
   {
-    "lemma": "motive",
-    "level": 8,
-    "qecStatus": "ready",
-    "chillSentence": "Detectives struggled to find a clear motive for the strange burglary.",
-    "sharpSentence": "Researchers investigated the underlying psychological motive driving consumer brand loyalty in social media.",
-    "l2Rephrase": "Reason for doing something",
-    "synonymDistractors": [
-      "Moving part",
-      "Emotional state"
+    "word": "motive",
+    "difficulty": 8,
+    "sentences": [
+      "The police could not find a motive.",
+      "Money was his only motive.",
+      "What was her motive for lying?"
     ],
-    "l1Hebrew": "מניע"
+    "plainMeaning": "the reason why someone does something",
+    "everyday": "reason for acting",
+    "everydays": [
+      "reason",
+      "reason",
+      "reason"
+    ],
+    "trueMeaningPair": {
+      "correct": "The police could not find a reason.",
+      "flippedLogic": "The police could not find a result."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The police could not find a reason.",
+        "flippedLogic": "The police could not find a result."
+      },
+      {
+        "correct": "Money was his only reason.",
+        "flippedLogic": "Money was his only crime."
+      },
+      {
+        "correct": "What was her reason for lying?",
+        "flippedLogic": "What was her result for lying?"
+      }
+    ],
+    "decoys": [
+      "result",
+      "crime"
+    ],
+    "hebrew": "מניע"
   },
   {
     "lemma": "multi",
@@ -4471,17 +4497,43 @@
     "hebrew": "אופטימלי"
   },
   {
-    "lemma": "oral",
-    "level": 8,
-    "lemmaLanguage": "en",
-    "chillSentence": "My dentist told me that good oral hygiene prevents painful cavities.",
-    "sharpSentence": "The scientific committee requested an oral presentation summarizing the preliminary research findings.",
-    "l2Rephrase": "Relating to the mouth or spoken.",
-    "synonymDistractors": [
-      "written text",
-      "visual art"
+    "word": "oral",
+    "difficulty": 8,
+    "sentences": [
+      "The exam has one oral part.",
+      "Brush your teeth for good oral health.",
+      "The tale is one oral tradition."
     ],
-    "l1Hebrew": "אוֹרָלִי"
+    "plainMeaning": "spoken and not written, or related to the mouth",
+    "everyday": "spoken",
+    "everydays": [
+      "spoken",
+      "mouth",
+      "spoken"
+    ],
+    "trueMeaningPair": {
+      "correct": "The exam has one spoken part.",
+      "flippedLogic": "The exam has one written part."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The exam has one spoken part.",
+        "flippedLogic": "The exam has one written part."
+      },
+      {
+        "correct": "Brush your teeth for good mouth health.",
+        "flippedLogic": "Brush your teeth for good silent health."
+      },
+      {
+        "correct": "The tale is one spoken tradition.",
+        "flippedLogic": "The tale is one silent tradition."
+      }
+    ],
+    "decoys": [
+      "written",
+      "silent"
+    ],
+    "hebrew": "בעל פה"
   },
   {
     "word": "organ",
@@ -5179,17 +5231,43 @@
     "hebrew": "הורי"
   },
   {
-    "lemma": "parenthesis",
-    "level": 8,
-    "levelInteger": 8,
-    "chillSentence": "She added a quick joke inside a parenthesis.",
-    "sharpSentence": "Authors use a parenthesis to insert supplementary explanatory text within a sentence.",
-    "l2Rephrase": "A curved mark used in writing.",
-    "synonymDistractors": [
-      "Paragraph",
-      "Perimeter"
+    "word": "parenthesis",
+    "difficulty": 8,
+    "sentences": [
+      "Close the parenthesis at the end.",
+      "She put the date in a parenthesis.",
+      "He forgot the second parenthesis."
     ],
-    "l1Hebrew": "סוגריים"
+    "plainMeaning": "a curved mark ( ) used to add extra information in writing",
+    "everyday": "curved bracket",
+    "everydays": [
+      "bracket",
+      "bracket",
+      "bracket"
+    ],
+    "trueMeaningPair": {
+      "correct": "Close the bracket at the end.",
+      "flippedLogic": "Close the comma at the end."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Close the bracket at the end.",
+        "flippedLogic": "Close the comma at the end."
+      },
+      {
+        "correct": "She put the date in a bracket.",
+        "flippedLogic": "She put the date in a quote."
+      },
+      {
+        "correct": "He forgot the second bracket.",
+        "flippedLogic": "He forgot the second comma."
+      }
+    ],
+    "decoys": [
+      "comma",
+      "quote"
+    ],
+    "hebrew": "סוגריים"
   },
   {
     "word": "partial",
