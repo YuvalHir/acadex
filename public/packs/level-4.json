@@ -16437,16 +16437,43 @@
     "hebrew": "אלוף"
   },
   {
-    "lemma": "fulfill",
-    "level": 4,
-    "chillSentence": "I need to fulfill my promise to help you move.",
-    "sharpSentence": "The algorithm must fulfill all predefined parameters before generating the final output data.",
-    "l2Rephrase": "to successfully achieve a requirement",
-    "synonymDistractors": [
-      "to delay a process",
-      "to ignore a task"
+    "word": "fulfill",
+    "difficulty": 4,
+    "sentences": [
+      "She worked hard to fulfill her dream.",
+      "He will fulfill his promise to the children.",
+      "The shop could not fulfill the order on time."
     ],
-    "l1Hebrew": "למלא, להגשים"
+    "plainMeaning": "to do or complete what is needed or promised",
+    "everyday": "carry out",
+    "everydays": [
+      "achieve",
+      "keep",
+      "complete"
+    ],
+    "trueMeaningPair": {
+      "correct": "She worked hard to achieve her dream.",
+      "flippedLogic": "She worked hard to abandon her dream."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She worked hard to achieve her dream.",
+        "flippedLogic": "She worked hard to abandon her dream."
+      },
+      {
+        "correct": "He will keep his promise to the children.",
+        "flippedLogic": "He will ignore his promise to the children."
+      },
+      {
+        "correct": "The shop could not complete the order on time.",
+        "flippedLogic": "The shop could not ignore the order on time."
+      }
+    ],
+    "decoys": [
+      "abandon",
+      "ignore"
+    ],
+    "hebrew": "למלא"
   },
   {
     "word": "dust",
@@ -16488,16 +16515,43 @@
     "hebrew": "אבק"
   },
   {
-    "lemma": "dedicate",
-    "level": 4,
-    "chillSentence": "They want to dedicate every Sunday to family hiking trips.",
-    "sharpSentence": "Scholars often dedicate decades of research to understanding complex historical socioeconomic structures.",
-    "l2Rephrase": "to devote time or effort",
-    "synonymDistractors": [
-      "to waste resources",
-      "to distribute evenly"
+    "word": "dedicate",
+    "difficulty": 4,
+    "sentences": [
+      "She will dedicate her life to science.",
+      "The author chose to dedicate the book to his wife.",
+      "Please dedicate an hour to practice."
     ],
-    "l1Hebrew": "להקדיש"
+    "plainMeaning": "to give your time and effort to something important",
+    "everyday": "give your time to",
+    "everydays": [
+      "devote",
+      "devote",
+      "devote"
+    ],
+    "trueMeaningPair": {
+      "correct": "She will devote her life to science.",
+      "flippedLogic": "She will waste her life to science."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She will devote her life to science.",
+        "flippedLogic": "She will waste her life to science."
+      },
+      {
+        "correct": "The author chose to devote the book to his wife.",
+        "flippedLogic": "The author chose to sell the book to his wife."
+      },
+      {
+        "correct": "Please devote an hour to practice.",
+        "flippedLogic": "Please waste an hour to practice."
+      }
+    ],
+    "decoys": [
+      "waste",
+      "sell"
+    ],
+    "hebrew": "להקדיש"
   },
   {
     "word": "roughly",
@@ -16968,16 +17022,43 @@
     "hebrew": "אופרה"
   },
   {
-    "lemma": "contest",
-    "level": 4,
-    "chillSentence": "My little brother won a local art drawing contest.",
-    "sharpSentence": "The scientific community entered a fierce contest to sequence the new genome.",
-    "l2Rephrase": "A competition to win prizes",
-    "synonymDistractors": [
-      "cooperative project",
-      "peaceful lecture"
+    "word": "contest",
+    "difficulty": 4,
+    "sentences": [
+      "She won the singing contest.",
+      "The contest begins at noon.",
+      "Twenty children entered the contest."
     ],
-    "l1Hebrew": "תחרות"
+    "plainMeaning": "a game or event where people try to win",
+    "everyday": "competition",
+    "everydays": [
+      "competition",
+      "competition",
+      "race"
+    ],
+    "trueMeaningPair": {
+      "correct": "She won the singing competition.",
+      "flippedLogic": "She won the singing lesson."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She won the singing competition.",
+        "flippedLogic": "She won the singing lesson."
+      },
+      {
+        "correct": "The competition begins at noon.",
+        "flippedLogic": "The meal begins at noon."
+      },
+      {
+        "correct": "Twenty children entered the race.",
+        "flippedLogic": "Twenty children entered the lesson."
+      }
+    ],
+    "decoys": [
+      "lesson",
+      "meal"
+    ],
+    "hebrew": "תחרות"
   },
   {
     "word": "brush",
@@ -17214,16 +17295,43 @@
     "hebrew": "חזה"
   },
   {
-    "lemma": "format",
-    "level": 4,
-    "chillSentence": "Please save the document in a standard PDF format.",
-    "sharpSentence": "The database requires a specific date format to process the incoming queries correctly.",
-    "l2Rephrase": "the way something is arranged",
-    "synonymDistractors": [
-      "random arrangement",
-      "internal content"
+    "word": "format",
+    "difficulty": 4,
+    "sentences": [
+      "Choose the file format before you save.",
+      "The magazine changed its format.",
+      "The quiz has a new format this year."
     ],
-    "l1Hebrew": "פורמט"
+    "plainMeaning": "the way something is arranged or set up",
+    "everyday": "shape or layout",
+    "everydays": [
+      "type",
+      "layout",
+      "layout"
+    ],
+    "trueMeaningPair": {
+      "correct": "Choose the file type before you save.",
+      "flippedLogic": "Choose the file title before you save."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Choose the file type before you save.",
+        "flippedLogic": "Choose the file title before you save."
+      },
+      {
+        "correct": "The magazine changed its layout.",
+        "flippedLogic": "The magazine changed its title."
+      },
+      {
+        "correct": "The quiz has a new layout this year.",
+        "flippedLogic": "The quiz has a new title this year."
+      }
+    ],
+    "decoys": [
+      "content",
+      "title"
+    ],
+    "hebrew": "פורמט"
   },
   {
     "word": "literary",
@@ -17265,16 +17373,43 @@
     "hebrew": "ספרותי"
   },
   {
-    "lemma": "govern",
-    "level": 4,
-    "chillSentence": "Laws are created to govern the behavior of citizens.",
-    "sharpSentence": "Simple physical rules govern the motion of planets around the sun.",
-    "l2Rephrase": "to control or rule a place",
-    "synonymDistractors": [
-      "to follow blindly",
-      "to completely destroy"
+    "word": "govern",
+    "difficulty": 4,
+    "sentences": [
+      "The king will govern the country wisely.",
+      "Laws govern how we drive.",
+      "She hopes to govern the city one day."
     ],
-    "l1Hebrew": "לשלוט"
+    "plainMeaning": "to rule a country, city, or group",
+    "everyday": "rule",
+    "everydays": [
+      "rule",
+      "control",
+      "lead"
+    ],
+    "trueMeaningPair": {
+      "correct": "The king will rule the country wisely.",
+      "flippedLogic": "The king will follow the country wisely."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The king will rule the country wisely.",
+        "flippedLogic": "The king will follow the country wisely."
+      },
+      {
+        "correct": "Laws control how we drive.",
+        "flippedLogic": "Laws obey how we drive."
+      },
+      {
+        "correct": "She hopes to lead the city one day.",
+        "flippedLogic": "She hopes to obey the city one day."
+      }
+    ],
+    "decoys": [
+      "obey",
+      "follow"
+    ],
+    "hebrew": "לשלוט"
   },
   {
     "lemma": "embrace",
@@ -17910,16 +18045,43 @@
     "hebrew": "מחווה"
   },
   {
-    "lemma": "entertain",
-    "level": 4,
-    "chillSentence": "They hired a magician to entertain the kids at the party.",
-    "sharpSentence": "Researchers must carefully entertain alternative hypotheses before publishing their final conclusions.",
-    "l2Rephrase": "To provide amusement or consider an idea.",
-    "synonymDistractors": [
-      "to bore someone",
-      "to reject completely"
+    "word": "entertain",
+    "difficulty": 4,
+    "sentences": [
+      "The clown will entertain the children.",
+      "Magicians entertain large crowds.",
+      "We tried to entertain our guests with music."
     ],
-    "l1Hebrew": "לְהַשְׁעֵשׁ / לְהִתְחַשֵּׁב בְּ-"
+    "plainMeaning": "to keep people interested and happy with fun things",
+    "everyday": "amuse",
+    "everydays": [
+      "amuse",
+      "amuse",
+      "amuse"
+    ],
+    "trueMeaningPair": {
+      "correct": "The clown will amuse the children.",
+      "flippedLogic": "The clown will bore the children."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The clown will amuse the children.",
+        "flippedLogic": "The clown will bore the children."
+      },
+      {
+        "correct": "Magicians amuse large crowds.",
+        "flippedLogic": "Magicians bore large crowds."
+      },
+      {
+        "correct": "We tried to amuse our guests with music.",
+        "flippedLogic": "We tried to scare our guests with music."
+      }
+    ],
+    "decoys": [
+      "bore",
+      "scare"
+    ],
+    "hebrew": "לבדר"
   },
   {
     "word": "fantastic",
@@ -20385,16 +20547,43 @@
     "hebrew": "קפדן"
   },
   {
-    "lemma": "concrete",
-    "level": 4,
-    "chillSentence": "We need concrete proof before we accuse anyone of stealing.",
-    "sharpSentence": "Engineers reinforced the foundation using high-strength concrete to withstand major seismic activity.",
-    "l2Rephrase": "Solid, real, or specific evidence.",
-    "synonymDistractors": [
-      "Abstract idea",
-      "Soft material"
+    "word": "concrete",
+    "difficulty": 4,
+    "sentences": [
+      "The road is made of concrete.",
+      "Workers poured the concrete for the new floor.",
+      "The wall is thick concrete."
     ],
-    "l1Hebrew": "בטון / מוחשי"
+    "plainMeaning": "a hard building material made from cement, sand, and water",
+    "everyday": "hard building mix",
+    "everydays": [
+      "cement",
+      "cement",
+      "cement"
+    ],
+    "trueMeaningPair": {
+      "correct": "The road is made of cement.",
+      "flippedLogic": "The road is made of paper."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The road is made of cement.",
+        "flippedLogic": "The road is made of paper."
+      },
+      {
+        "correct": "Workers poured the cement for the new floor.",
+        "flippedLogic": "Workers poured the water for the new floor."
+      },
+      {
+        "correct": "The wall is thick cement.",
+        "flippedLogic": "The wall is thick paper."
+      }
+    ],
+    "decoys": [
+      "paper",
+      "water"
+    ],
+    "hebrew": "בטון"
   },
   {
     "word": "shell",
@@ -22835,16 +23024,43 @@
     "hebrew": "מהגר"
   },
   {
-    "lemma": "excess",
-    "level": 4,
-    "chillSentence": "You should avoid eating an excess of sugar every day.",
-    "sharpSentence": "An excess of carbon dioxide in the atmosphere accelerates global climate change.",
-    "l2Rephrase": "More than what is needed.",
-    "synonymDistractors": [
-      "tiny amount",
-      "exact balance"
+    "word": "excess",
+    "difficulty": 4,
+    "sentences": [
+      "The excess of sugar made him sick.",
+      "Remove the excess water from the pan.",
+      "The excess was thrown away."
     ],
-    "l1Hebrew": "עודף"
+    "plainMeaning": "an amount that is more than is needed",
+    "everyday": "more than needed",
+    "everydays": [
+      "surplus",
+      "extra",
+      "leftovers"
+    ],
+    "trueMeaningPair": {
+      "correct": "The surplus of sugar made him sick.",
+      "flippedLogic": "The shortage of sugar made him sick."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The surplus of sugar made him sick.",
+        "flippedLogic": "The shortage of sugar made him sick."
+      },
+      {
+        "correct": "Remove the extra water from the pan.",
+        "flippedLogic": "Remove the clean water from the pan."
+      },
+      {
+        "correct": "The leftovers was thrown away.",
+        "flippedLogic": "The shortage was thrown away."
+      }
+    ],
+    "decoys": [
+      "shortage",
+      "clean"
+    ],
+    "hebrew": "עודף"
   },
   {
     "word": "complexity",

@@ -1,0 +1,274 @@
+[
+ {
+  "word": "fulfill",
+  "sentences": [
+   "She worked hard to fulfill her dream.",
+   "He will fulfill his promise to the children.",
+   "The shop could not fulfill the order on time."
+  ],
+  "plainMeaning": "to do or complete what is needed or promised",
+  "everyday": "carry out",
+  "everydays": [
+   "achieve",
+   "keep",
+   "complete"
+  ],
+  "hebrew": "למלא",
+  "decoys": [
+   "abandon",
+   "ignore"
+  ],
+  "pairs": [
+   [
+    "She worked hard to achieve her dream.",
+    "She worked hard to abandon her dream."
+   ],
+   [
+    "He will keep his promise to the children.",
+    "He will ignore his promise to the children."
+   ],
+   [
+    "The shop could not complete the order on time.",
+    "The shop could not ignore the order on time."
+   ]
+  ]
+ },
+ {
+  "word": "dedicate",
+  "sentences": [
+   "She will dedicate her life to science.",
+   "The author chose to dedicate the book to his wife.",
+   "Please dedicate an hour to practice."
+  ],
+  "plainMeaning": "to give your time and effort to something important",
+  "everyday": "give your time to",
+  "everydays": [
+   "devote",
+   "devote",
+   "devote"
+  ],
+  "hebrew": "להקדיש",
+  "decoys": [
+   "waste",
+   "sell"
+  ],
+  "pairs": [
+   [
+    "She will devote her life to science.",
+    "She will waste her life to science."
+   ],
+   [
+    "The author chose to devote the book to his wife.",
+    "The author chose to sell the book to his wife."
+   ],
+   [
+    "Please devote an hour to practice.",
+    "Please waste an hour to practice."
+   ]
+  ]
+ },
+ {
+  "word": "entertain",
+  "sentences": [
+   "The clown will entertain the children.",
+   "Magicians entertain large crowds.",
+   "We tried to entertain our guests with music."
+  ],
+  "plainMeaning": "to keep people interested and happy with fun things",
+  "everyday": "amuse",
+  "everydays": [
+   "amuse",
+   "amuse",
+   "amuse"
+  ],
+  "hebrew": "לבדר",
+  "decoys": [
+   "bore",
+   "scare"
+  ],
+  "pairs": [
+   [
+    "The clown will amuse the children.",
+    "The clown will bore the children."
+   ],
+   [
+    "Magicians amuse large crowds.",
+    "Magicians bore large crowds."
+   ],
+   [
+    "We tried to amuse our guests with music.",
+    "We tried to scare our guests with music."
+   ]
+  ]
+ },
+ {
+  "word": "govern",
+  "sentences": [
+   "The king will govern the country wisely.",
+   "Laws govern how we drive.",
+   "She hopes to govern the city one day."
+  ],
+  "plainMeaning": "to rule a country, city, or group",
+  "everyday": "rule",
+  "everydays": [
+   "rule",
+   "control",
+   "lead"
+  ],
+  "hebrew": "לשלוט",
+  "decoys": [
+   "obey",
+   "follow"
+  ],
+  "pairs": [
+   [
+    "The king will rule the country wisely.",
+    "The king will follow the country wisely."
+   ],
+   [
+    "Laws control how we drive.",
+    "Laws obey how we drive."
+   ],
+   [
+    "She hopes to lead the city one day.",
+    "She hopes to obey the city one day."
+   ]
+  ]
+ },
+ {
+  "word": "excess",
+  "sentences": [
+   "The excess of sugar made him sick.",
+   "Remove the excess water from the pan.",
+   "The excess was thrown away."
+  ],
+  "plainMeaning": "an amount that is more than is needed",
+  "everyday": "more than needed",
+  "everydays": [
+   "surplus",
+   "extra",
+   "leftovers"
+  ],
+  "hebrew": "עודף",
+  "decoys": [
+   "shortage",
+   "clean"
+  ],
+  "pairs": [
+   [
+    "The surplus of sugar made him sick.",
+    "The shortage of sugar made him sick."
+   ],
+   [
+    "Remove the extra water from the pan.",
+    "Remove the clean water from the pan."
+   ],
+   [
+    "The leftovers was thrown away.",
+    "The shortage was thrown away."
+   ]
+  ]
+ },
+ {
+  "word": "contest",
+  "sentences": [
+   "She won the singing contest.",
+   "The contest begins at noon.",
+   "Twenty children entered the contest."
+  ],
+  "plainMeaning": "a game or event where people try to win",
+  "everyday": "competition",
+  "everydays": [
+   "competition",
+   "competition",
+   "race"
+  ],
+  "hebrew": "תחרות",
+  "decoys": [
+   "lesson",
+   "meal"
+  ],
+  "pairs": [
+   [
+    "She won the singing competition.",
+    "She won the singing lesson."
+   ],
+   [
+    "The competition begins at noon.",
+    "The meal begins at noon."
+   ],
+   [
+    "Twenty children entered the race.",
+    "Twenty children entered the lesson."
+   ]
+  ]
+ },
+ {
+  "word": "concrete",
+  "sentences": [
+   "The road is made of concrete.",
+   "Workers poured the concrete for the new floor.",
+   "The wall is thick concrete."
+  ],
+  "plainMeaning": "a hard building material made from cement, sand, and water",
+  "everyday": "hard building mix",
+  "everydays": [
+   "cement",
+   "cement",
+   "cement"
+  ],
+  "hebrew": "בטון",
+  "decoys": [
+   "paper",
+   "water"
+  ],
+  "pairs": [
+   [
+    "The road is made of cement.",
+    "The road is made of paper."
+   ],
+   [
+    "Workers poured the cement for the new floor.",
+    "Workers poured the water for the new floor."
+   ],
+   [
+    "The wall is thick cement.",
+    "The wall is thick paper."
+   ]
+  ]
+ },
+ {
+  "word": "format",
+  "sentences": [
+   "Choose the file format before you save.",
+   "The magazine changed its format.",
+   "The quiz has a new format this year."
+  ],
+  "plainMeaning": "the way something is arranged or set up",
+  "everyday": "shape or layout",
+  "everydays": [
+   "type",
+   "layout",
+   "layout"
+  ],
+  "hebrew": "פורמט",
+  "decoys": [
+   "content",
+   "title"
+  ],
+  "pairs": [
+   [
+    "Choose the file type before you save.",
+    "Choose the file title before you save."
+   ],
+   [
+    "The magazine changed its layout.",
+    "The magazine changed its title."
+   ],
+   [
+    "The quiz has a new layout this year.",
+    "The quiz has a new title this year."
+   ]
+  ]
+ }
+]
