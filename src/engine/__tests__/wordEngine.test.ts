@@ -555,7 +555,10 @@ describe('Phase 7: public packs migrated to the new schema', () => {
         const u = buildUpgradePayload(w, s, [], seeded(2));
         expect(u, `${w.targetChunk} upgrade ${i}`).not.toBeNull();
         expect((u!.before + u!.phrase + u!.after).toLowerCase()).not.toContain(w.targetChunk.toLowerCase());
-        expect(buildRecallPayload(w, s, seeded(3)), `${w.targetChunk} recall ${i}`).not.toBeNull();
+        // Recall needs at least 3 letters (engine rule), so 2-letter words are served by the other games.
+        if (w.targetChunk.replace(/[^a-z]/gi, '').length >= 3) {
+          expect(buildRecallPayload(w, s, seeded(3)), `${w.targetChunk} recall ${i}`).not.toBeNull();
+        }
       }
     }
   });
