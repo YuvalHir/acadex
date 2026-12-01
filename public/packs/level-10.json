@@ -2688,16 +2688,43 @@
     "hebrew": "שטח"
   },
   {
-    "lemma": "traditionally",
-    "level": 10,
-    "chillSentence": "My family traditionally gathers together for dinner every single Sunday.",
-    "sharpSentence": "These historical manuscripts were traditionally preserved using organic oils and specialized linen bindings.",
-    "l2Rephrase": "according to long-standing custom",
-    "synonymDistractors": [
-      "accidentally occurring",
-      "temporarily shifting"
+    "word": "traditionally",
+    "difficulty": 10,
+    "sentences": [
+      "Bread is traditionally baked on Friday.",
+      "The dish is traditionally served cold.",
+      "Women traditionally wore white dresses."
     ],
-    "l1Hebrew": "באופן מסורתי"
+    "plainMeaning": "in the way that has been done for a long time",
+    "everyday": "by old custom",
+    "everydays": [
+      "by custom",
+      "by custom",
+      "by custom"
+    ],
+    "trueMeaningPair": {
+      "correct": "Bread is by custom baked on Friday.",
+      "flippedLogic": "Bread is newly baked on Friday."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Bread is by custom baked on Friday.",
+        "flippedLogic": "Bread is newly baked on Friday."
+      },
+      {
+        "correct": "The dish is by custom served cold.",
+        "flippedLogic": "The dish is newly served cold."
+      },
+      {
+        "correct": "Women by custom wore white dresses.",
+        "flippedLogic": "Women newly wore white dresses."
+      }
+    ],
+    "decoys": [
+      "newly",
+      "rarely"
+    ],
+    "hebrew": "באופן מסורתי"
   },
   {
     "word": "trait",

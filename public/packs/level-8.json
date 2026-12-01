@@ -621,17 +621,43 @@
     "hebrew": "ליניארי"
   },
   {
-    "lemma": "linguistic",
-    "level": 8,
-    "currentLevel": 8,
-    "chillSentence": "Learning another language helps us understand different linguistic traditions better.",
-    "sharpSentence": "Cognitive scientists analyze linguistic structures to understand how the human brain processes grammar.",
-    "l2Rephrase": "relating to language study",
-    "synonymDistractors": [
-      "logical thinking",
-      "linear motion"
+    "word": "linguistic",
+    "difficulty": 8,
+    "sentences": [
+      "She has great linguistic skill.",
+      "The class covers linguistic theory.",
+      "There are many linguistic groups in the city."
     ],
-    "l1Hebrew": "בלשני"
+    "plainMeaning": "related to language or the study of languages",
+    "everyday": "of language",
+    "everydays": [
+      "language",
+      "language",
+      "language"
+    ],
+    "trueMeaningPair": {
+      "correct": "She has great language skill.",
+      "flippedLogic": "She has great musical skill."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She has great language skill.",
+        "flippedLogic": "She has great musical skill."
+      },
+      {
+        "correct": "The class covers language theory.",
+        "flippedLogic": "The class covers visual theory."
+      },
+      {
+        "correct": "There are many language groups in the city.",
+        "flippedLogic": "There are many visual groups in the city."
+      }
+    ],
+    "decoys": [
+      "musical",
+      "visual"
+    ],
+    "hebrew": "לשוני"
   },
   {
     "word": "linguistics",

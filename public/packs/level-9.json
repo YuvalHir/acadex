@@ -51,16 +51,43 @@
     "hebrew": "פילוסוף"
   },
   {
-    "lemma": "philosophical",
-    "level": 9,
-    "chillSentence": "He remained remarkably philosophical after losing his favorite bicycle downtown.",
-    "sharpSentence": "The paper explores the philosophical implications of artificial intelligence consciousness.",
-    "l2Rephrase": "Relating to deep fundamental questions.",
-    "synonymDistractors": [
-      "Strictly mathematical",
-      "Purely emotional"
+    "word": "philosophical",
+    "difficulty": 9,
+    "sentences": [
+      "They had a philosophical talk about time.",
+      "He is quite philosophical about losing.",
+      "It is a philosophical question."
     ],
-    "l1Hebrew": "פילוסופי"
+    "plainMeaning": "related to the study of big questions about life and knowledge",
+    "everyday": "of deep thought",
+    "everydays": [
+      "deep",
+      "calm",
+      "deep"
+    ],
+    "trueMeaningPair": {
+      "correct": "They had a deep talk about time.",
+      "flippedLogic": "They had a funny talk about time."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "They had a deep talk about time.",
+        "flippedLogic": "They had a funny talk about time."
+      },
+      {
+        "correct": "He is quite calm about losing.",
+        "flippedLogic": "He is quite practical about losing."
+      },
+      {
+        "correct": "It is a deep question.",
+        "flippedLogic": "It is a funny question."
+      }
+    ],
+    "decoys": [
+      "practical",
+      "funny"
+    ],
+    "hebrew": "פילוסופי"
   },
   {
     "lemma": "phonological",
@@ -114,28 +141,82 @@
     "hebrew": "פוספט"
   },
   {
-    "lemma": "photographic",
-    "level": 9,
-    "chillSentence": "He has a photographic memory for remembering every single face.",
-    "sharpSentence": "The laboratory uses specialized photographic equipment to capture rapid chemical reactions.",
-    "l2Rephrase": "Relating to taking pictures.",
-    "synonymDistractors": [
-      "Acoustic recording",
-      "Drawn painting"
+    "word": "photographic",
+    "difficulty": 9,
+    "sentences": [
+      "He has one photographic memory.",
+      "She bought some photographic paper.",
+      "The shop sells photographic equipment."
     ],
-    "l1Hebrew": "צילומי"
+    "plainMeaning": "related to taking or looking at photos",
+    "everyday": "of photos",
+    "everydays": [
+      "picture-perfect",
+      "photo",
+      "photo"
+    ],
+    "trueMeaningPair": {
+      "correct": "He has one picture-perfect memory.",
+      "flippedLogic": "He has one written memory."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He has one picture-perfect memory.",
+        "flippedLogic": "He has one written memory."
+      },
+      {
+        "correct": "She bought some photo paper.",
+        "flippedLogic": "She bought some written paper."
+      },
+      {
+        "correct": "The shop sells photo equipment.",
+        "flippedLogic": "The shop sells musical equipment."
+      }
+    ],
+    "decoys": [
+      "musical",
+      "written"
+    ],
+    "hebrew": "צילומי"
   },
   {
-    "lemma": "physically",
-    "level": 9,
-    "chillSentence": "She felt physically exhausted after hiking up the steep mountain.",
-    "sharpSentence": "The heavy metal beam was physically bolted to the concrete foundation.",
-    "l2Rephrase": "In a bodily or material way.",
-    "synonymDistractors": [
-      "Mentally only",
-      "Virtually online"
+    "word": "physically",
+    "difficulty": 9,
+    "sentences": [
+      "She is physically very strong.",
+      "He was physically sick after the trip.",
+      "It is physically impossible to lift."
     ],
-    "l1Hebrew": "פיזית"
+    "plainMeaning": "in a way that relates to the body",
+    "everyday": "in body",
+    "everydays": [
+      "bodily",
+      "bodily",
+      "bodily"
+    ],
+    "trueMeaningPair": {
+      "correct": "She is bodily very strong.",
+      "flippedLogic": "She is mentally very strong."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is bodily very strong.",
+        "flippedLogic": "She is mentally very strong."
+      },
+      {
+        "correct": "He was bodily sick after the trip.",
+        "flippedLogic": "He was never sick after the trip."
+      },
+      {
+        "correct": "It is bodily impossible to lift.",
+        "flippedLogic": "It is mentally impossible to lift."
+      }
+    ],
+    "decoys": [
+      "mentally",
+      "never"
+    ],
+    "hebrew": "פיזית"
   },
   {
     "word": "physician",
@@ -216,16 +297,43 @@
     "hebrew": "פיזיקה"
   },
   {
-    "lemma": "physiological",
-    "level": 9,
-    "chillSentence": "Stress can cause various physiological changes in the human body.",
-    "sharpSentence": "The experiment measured physiological responses like heart rate during exercise.",
-    "l2Rephrase": "Relating to body functions.",
-    "synonymDistractors": [
-      "Psychological mood",
-      "Social behavior"
+    "word": "physiological",
+    "difficulty": 9,
+    "sentences": [
+      "Sleep is a basic physiological need.",
+      "The test shows physiological changes.",
+      "They study the physiological effects of cold."
     ],
-    "l1Hebrew": "פיזיולוגי"
+    "plainMeaning": "related to how living bodies work",
+    "everyday": "of body functions",
+    "everydays": [
+      "body",
+      "body",
+      "body"
+    ],
+    "trueMeaningPair": {
+      "correct": "Sleep is a basic body need.",
+      "flippedLogic": "Sleep is a basic emotional need."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Sleep is a basic body need.",
+        "flippedLogic": "Sleep is a basic emotional need."
+      },
+      {
+        "correct": "The test shows body changes.",
+        "flippedLogic": "The test shows social changes."
+      },
+      {
+        "correct": "They study the body effects of cold.",
+        "flippedLogic": "They study the emotional effects of cold."
+      }
+    ],
+    "decoys": [
+      "emotional",
+      "social"
+    ],
+    "hebrew": "פיזיולוגי"
   },
   {
     "lemma": "pi",
@@ -513,16 +621,43 @@
     "hebrew": "עמוד"
   },
   {
-    "lemma": "politically",
-    "level": 9,
-    "chillSentence": "She spoke politically during the meeting to avoid offending her coworkers.",
-    "sharpSentence": "The region became politically unstable following the sudden resignation of the prime minister.",
-    "l2Rephrase": "in a way relating to politics",
-    "synonymDistractors": [
-      "socially acceptable",
-      "economically stable"
+    "word": "politically",
+    "difficulty": 9,
+    "sentences": [
+      "The country is politically stable.",
+      "She is politically active.",
+      "He is politically careful."
     ],
-    "l1Hebrew": "מבחינה פוליטית"
+    "plainMeaning": "in a way that relates to government and power",
+    "everyday": "in government terms",
+    "everydays": [
+      "government-wise",
+      "government-wise",
+      "government-wise"
+    ],
+    "trueMeaningPair": {
+      "correct": "The country is government-wise stable.",
+      "flippedLogic": "The country is socially stable."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The country is government-wise stable.",
+        "flippedLogic": "The country is socially stable."
+      },
+      {
+        "correct": "She is government-wise active.",
+        "flippedLogic": "She is rarely active."
+      },
+      {
+        "correct": "He is government-wise careful.",
+        "flippedLogic": "He is socially careful."
+      }
+    ],
+    "decoys": [
+      "socially",
+      "rarely"
+    ],
+    "hebrew": "פוליטית"
   },
   {
     "word": "portfolio",
@@ -637,16 +772,43 @@
     "hebrew": "תיאור"
   },
   {
-    "lemma": "positively",
-    "level": 9,
-    "chillSentence": "She reacted positively to the surprising news today.",
-    "sharpSentence": "The experimental results correlated positively with the proposed theoretical framework.",
-    "l2Rephrase": "in a helpful or good way",
-    "synonymDistractors": [
-      "barely noticed",
-      "quite negatively"
+    "word": "positively",
+    "difficulty": 9,
+    "sentences": [
+      "She responded positively to the news.",
+      "The test came back positively.",
+      "Think positively about the future."
     ],
-    "l1Hebrew": "באופן חיובי"
+    "plainMeaning": "in a good, helpful or hopeful way",
+    "everyday": "in a good way",
+    "everydays": [
+      "well",
+      "happily",
+      "well"
+    ],
+    "trueMeaningPair": {
+      "correct": "She responded well to the news.",
+      "flippedLogic": "She responded badly to the news."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She responded well to the news.",
+        "flippedLogic": "She responded badly to the news."
+      },
+      {
+        "correct": "The test came back happily.",
+        "flippedLogic": "The test came back badly."
+      },
+      {
+        "correct": "Think well about the future.",
+        "flippedLogic": "Think badly about the future."
+      }
+    ],
+    "decoys": [
+      "badly",
+      "rarely"
+    ],
+    "hebrew": "בחיוב"
   },
   {
     "word": "poster",

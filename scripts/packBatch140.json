@@ -1,0 +1,274 @@
+[
+ {
+  "word": "linguistic",
+  "sentences": [
+   "She has great linguistic skill.",
+   "The class covers linguistic theory.",
+   "There are many linguistic groups in the city."
+  ],
+  "plainMeaning": "related to language or the study of languages",
+  "everyday": "of language",
+  "everydays": [
+   "language",
+   "language",
+   "language"
+  ],
+  "hebrew": "לשוני",
+  "decoys": [
+   "musical",
+   "visual"
+  ],
+  "pairs": [
+   [
+    "She has great language skill.",
+    "She has great musical skill."
+   ],
+   [
+    "The class covers language theory.",
+    "The class covers visual theory."
+   ],
+   [
+    "There are many language groups in the city.",
+    "There are many visual groups in the city."
+   ]
+  ]
+ },
+ {
+  "word": "philosophical",
+  "sentences": [
+   "They had a philosophical talk about time.",
+   "He is quite philosophical about losing.",
+   "It is a philosophical question."
+  ],
+  "plainMeaning": "related to the study of big questions about life and knowledge",
+  "everyday": "of deep thought",
+  "everydays": [
+   "deep",
+   "calm",
+   "deep"
+  ],
+  "hebrew": "פילוסופי",
+  "decoys": [
+   "practical",
+   "funny"
+  ],
+  "pairs": [
+   [
+    "They had a deep talk about time.",
+    "They had a funny talk about time."
+   ],
+   [
+    "He is quite calm about losing.",
+    "He is quite practical about losing."
+   ],
+   [
+    "It is a deep question.",
+    "It is a funny question."
+   ]
+  ]
+ },
+ {
+  "word": "photographic",
+  "sentences": [
+   "He has one photographic memory.",
+   "She bought some photographic paper.",
+   "The shop sells photographic equipment."
+  ],
+  "plainMeaning": "related to taking or looking at photos",
+  "everyday": "of photos",
+  "everydays": [
+   "picture-perfect",
+   "photo",
+   "photo"
+  ],
+  "hebrew": "צילומי",
+  "decoys": [
+   "musical",
+   "written"
+  ],
+  "pairs": [
+   [
+    "He has one picture-perfect memory.",
+    "He has one written memory."
+   ],
+   [
+    "She bought some photo paper.",
+    "She bought some written paper."
+   ],
+   [
+    "The shop sells photo equipment.",
+    "The shop sells musical equipment."
+   ]
+  ]
+ },
+ {
+  "word": "physically",
+  "sentences": [
+   "She is physically very strong.",
+   "He was physically sick after the trip.",
+   "It is physically impossible to lift."
+  ],
+  "plainMeaning": "in a way that relates to the body",
+  "everyday": "in body",
+  "everydays": [
+   "bodily",
+   "bodily",
+   "bodily"
+  ],
+  "hebrew": "פיזית",
+  "decoys": [
+   "mentally",
+   "never"
+  ],
+  "pairs": [
+   [
+    "She is bodily very strong.",
+    "She is mentally very strong."
+   ],
+   [
+    "He was bodily sick after the trip.",
+    "He was never sick after the trip."
+   ],
+   [
+    "It is bodily impossible to lift.",
+    "It is mentally impossible to lift."
+   ]
+  ]
+ },
+ {
+  "word": "physiological",
+  "sentences": [
+   "Sleep is a basic physiological need.",
+   "The test shows physiological changes.",
+   "They study the physiological effects of cold."
+  ],
+  "plainMeaning": "related to how living bodies work",
+  "everyday": "of body functions",
+  "everydays": [
+   "body",
+   "body",
+   "body"
+  ],
+  "hebrew": "פיזיולוגי",
+  "decoys": [
+   "emotional",
+   "social"
+  ],
+  "pairs": [
+   [
+    "Sleep is a basic body need.",
+    "Sleep is a basic emotional need."
+   ],
+   [
+    "The test shows body changes.",
+    "The test shows social changes."
+   ],
+   [
+    "They study the body effects of cold.",
+    "They study the emotional effects of cold."
+   ]
+  ]
+ },
+ {
+  "word": "politically",
+  "sentences": [
+   "The country is politically stable.",
+   "She is politically active.",
+   "He is politically careful."
+  ],
+  "plainMeaning": "in a way that relates to government and power",
+  "everyday": "in government terms",
+  "everydays": [
+   "government-wise",
+   "government-wise",
+   "government-wise"
+  ],
+  "hebrew": "פוליטית",
+  "decoys": [
+   "socially",
+   "rarely"
+  ],
+  "pairs": [
+   [
+    "The country is government-wise stable.",
+    "The country is socially stable."
+   ],
+   [
+    "She is government-wise active.",
+    "She is rarely active."
+   ],
+   [
+    "He is government-wise careful.",
+    "He is socially careful."
+   ]
+  ]
+ },
+ {
+  "word": "positively",
+  "sentences": [
+   "She responded positively to the news.",
+   "The test came back positively.",
+   "Think positively about the future."
+  ],
+  "plainMeaning": "in a good, helpful or hopeful way",
+  "everyday": "in a good way",
+  "everydays": [
+   "well",
+   "happily",
+   "well"
+  ],
+  "hebrew": "בחיוב",
+  "decoys": [
+   "badly",
+   "rarely"
+  ],
+  "pairs": [
+   [
+    "She responded well to the news.",
+    "She responded badly to the news."
+   ],
+   [
+    "The test came back happily.",
+    "The test came back badly."
+   ],
+   [
+    "Think well about the future.",
+    "Think badly about the future."
+   ]
+  ]
+ },
+ {
+  "word": "traditionally",
+  "sentences": [
+   "Bread is traditionally baked on Friday.",
+   "The dish is traditionally served cold.",
+   "Women traditionally wore white dresses."
+  ],
+  "plainMeaning": "in the way that has been done for a long time",
+  "everyday": "by old custom",
+  "everydays": [
+   "by custom",
+   "by custom",
+   "by custom"
+  ],
+  "hebrew": "באופן מסורתי",
+  "decoys": [
+   "newly",
+   "rarely"
+  ],
+  "pairs": [
+   [
+    "Bread is by custom baked on Friday.",
+    "Bread is newly baked on Friday."
+   ],
+   [
+    "The dish is by custom served cold.",
+    "The dish is newly served cold."
+   ],
+   [
+    "Women by custom wore white dresses.",
+    "Women newly wore white dresses."
+   ]
+  ]
+ }
+]
