@@ -15906,16 +15906,43 @@
     "hebrew": "מדידה"
   },
   {
-    "lemma": "random",
-    "level": 4,
-    "chillSentence": "He asked me a really random question about penguins.",
-    "sharpSentence": "The software uses a pseudo-random number generator to encrypt sensitive user data.",
-    "l2Rephrase": "chosen without any specific pattern",
-    "synonymDistractors": [
-      "carefully planned",
-      "chronological order"
+    "word": "random",
+    "difficulty": 4,
+    "sentences": [
+      "She picked a random number.",
+      "The test used random groups.",
+      "It was a random meeting on the street."
     ],
-    "l1Hebrew": "אקראי"
+    "plainMeaning": "done or chosen without any plan or pattern",
+    "everyday": "without a pattern",
+    "everydays": [
+      "mixed",
+      "mixed",
+      "chance"
+    ],
+    "trueMeaningPair": {
+      "correct": "She picked a mixed number.",
+      "flippedLogic": "She picked a fixed number."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She picked a mixed number.",
+        "flippedLogic": "She picked a fixed number."
+      },
+      {
+        "correct": "The test used mixed groups.",
+        "flippedLogic": "The test used fixed groups."
+      },
+      {
+        "correct": "It was a chance meeting on the street.",
+        "flippedLogic": "It was a careful meeting on the street."
+      }
+    ],
+    "decoys": [
+      "careful",
+      "fixed"
+    ],
+    "hebrew": "אקראי"
   },
   {
     "word": "successfully",
@@ -17763,16 +17790,43 @@
     "hebrew": "קלאסי"
   },
   {
-    "lemma": "weigh",
-    "level": 4,
-    "chillSentence": "Please weigh the apples on the scale before buying.",
-    "sharpSentence": "Researchers must carefully weigh multiple environmental variables before concluding their empirical analysis.",
-    "l2Rephrase": "find out how heavy something is",
-    "synonymDistractors": [
-      "measure length size",
-      "count items fast"
+    "word": "weigh",
+    "difficulty": 4,
+    "sentences": [
+      "Please weigh the box before posting it.",
+      "I weigh myself every Monday.",
+      "We must weigh the good and the bad."
     ],
-    "l1Hebrew": "לשקול"
+    "plainMeaning": "to find out how heavy something is",
+    "everyday": "find how heavy",
+    "everydays": [
+      "check the weight of",
+      "check the weight of",
+      "compare"
+    ],
+    "trueMeaningPair": {
+      "correct": "Please check the weight of the box before posting it.",
+      "flippedLogic": "Please paint the box before posting it."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Please check the weight of the box before posting it.",
+        "flippedLogic": "Please paint the box before posting it."
+      },
+      {
+        "correct": "I check the weight of myself every Monday.",
+        "flippedLogic": "I fold myself every Monday."
+      },
+      {
+        "correct": "We must compare the good and the bad.",
+        "flippedLogic": "We must paint the good and the bad."
+      }
+    ],
+    "decoys": [
+      "paint",
+      "fold"
+    ],
+    "hebrew": "לשקול"
   },
   {
     "lemma": "versus",
@@ -18384,16 +18438,43 @@
     "hebrew": "טיפול"
   },
   {
-    "lemma": "orange",
-    "level": 4,
-    "chillSentence": "I like to drink fresh orange juice every single morning.",
-    "sharpSentence": "The vibrant orange pigment in carrots stems from high concentrations of beneficial carotenoids.",
-    "l2Rephrase": "a citrus fruit or bright color",
-    "synonymDistractors": [
-      "a sour berry",
-      "a leafy vegetable"
+    "word": "orange",
+    "difficulty": 4,
+    "sentences": [
+      "He ate one orange for lunch.",
+      "The sky turned orange at sunset.",
+      "She wore a bright orange shirt."
     ],
-    "l1Hebrew": "תפוז / כתום"
+    "plainMeaning": "a round fruit, or the color between red and yellow",
+    "everyday": "fruit and color",
+    "everydays": [
+      "citrus fruit",
+      "fiery",
+      "fiery"
+    ],
+    "trueMeaningPair": {
+      "correct": "He ate one citrus fruit for lunch.",
+      "flippedLogic": "He ate one lemon for lunch."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He ate one citrus fruit for lunch.",
+        "flippedLogic": "He ate one lemon for lunch."
+      },
+      {
+        "correct": "The sky turned fiery at sunset.",
+        "flippedLogic": "The sky turned purple at sunset."
+      },
+      {
+        "correct": "She wore a bright fiery shirt.",
+        "flippedLogic": "She wore a bright purple shirt."
+      }
+    ],
+    "decoys": [
+      "lemon",
+      "purple"
+    ],
+    "hebrew": "כתום"
   },
   {
     "lemma": "twist",
@@ -20346,16 +20427,43 @@
     "l1Hebrew": "באופן פוטנציאלי, במידה רבה"
   },
   {
-    "lemma": "scope",
-    "level": 4,
-    "chillSentence": "We need to limit the scope of our weekend road trip.",
-    "sharpSentence": "The scope of this algorithmic study is restricted to neural network classifiers.",
-    "l2Rephrase": "the range or extent of something",
-    "synonymDistractors": [
-      "microscopic detail",
-      "fixed deadline"
+    "word": "scope",
+    "difficulty": 4,
+    "sentences": [
+      "The scope of the project is wide.",
+      "That question is outside the scope of this class.",
+      "They want to widen the scope of the study."
     ],
-    "l1Hebrew": "היקף, טווח"
+    "plainMeaning": "the range of things that a plan or subject covers",
+    "everyday": "range",
+    "everydays": [
+      "range",
+      "range",
+      "range"
+    ],
+    "trueMeaningPair": {
+      "correct": "The range of the project is wide.",
+      "flippedLogic": "The cost of the project is wide."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The range of the project is wide.",
+        "flippedLogic": "The cost of the project is wide."
+      },
+      {
+        "correct": "That question is outside the range of this class.",
+        "flippedLogic": "That question is outside the end of this class."
+      },
+      {
+        "correct": "They want to widen the range of the study.",
+        "flippedLogic": "They want to widen the cost of the study."
+      }
+    ],
+    "decoys": [
+      "cost",
+      "end"
+    ],
+    "hebrew": "היקף"
   },
   {
     "word": "pretend",
@@ -25655,29 +25763,82 @@
     "l1Hebrew": "להחליף"
   },
   {
-    "lemma": "supplement",
-    "level": 4,
-    "chillSentence": "He takes a vitamin supplement every day to stay healthy.",
-    "sharpSentence": "Athletes often use dietary protein supplement products to enhance muscle recovery rates.",
-    "l2Rephrase": "something that adds to another",
-    "synonymDistractors": [
-      "main course",
-      "sudden reduction"
+    "word": "supplement",
+    "difficulty": 4,
+    "sentences": [
+      "She takes a vitamin supplement.",
+      "The paper has a Sunday supplement.",
+      "This is a supplement to the main text."
     ],
-    "l1Hebrew": "תוסף"
+    "plainMeaning": "something added to make a thing complete or better",
+    "everyday": "extra addition",
+    "everydays": [
+      "extra",
+      "extra part",
+      "extra part"
+    ],
+    "trueMeaningPair": {
+      "correct": "She takes a vitamin extra.",
+      "flippedLogic": "She takes a vitamin loss."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She takes a vitamin extra.",
+        "flippedLogic": "She takes a vitamin loss."
+      },
+      {
+        "correct": "The paper has a Sunday extra part.",
+        "flippedLogic": "The paper has a Sunday copy."
+      },
+      {
+        "correct": "This is a extra part to the main text.",
+        "flippedLogic": "This is a loss to the main text."
+      }
+    ],
+    "decoys": [
+      "loss",
+      "copy"
+    ],
+    "hebrew": "תוסף"
   },
   {
-    "lemma": "adjustment",
-    "level": 4,
-    "currentLevel": 4,
-    "chillSentence": "We need to make a small adjustment to this shelf.",
-    "sharpSentence": "The algorithm requires manual adjustment to minimize error rates during high traffic.",
-    "l2Rephrase": "A small change to improve something.",
-    "synonymDistractors": [
-      "sudden drop",
-      "complete destruction"
+    "word": "adjustment",
+    "difficulty": 4,
+    "sentences": [
+      "The seat needs a small adjustment.",
+      "He made some adjustment to the plan.",
+      "A quick adjustment fixed the sound."
     ],
-    "l1Hebrew": "התאמה"
+    "plainMeaning": "a small change made to improve something",
+    "everyday": "small change",
+    "everydays": [
+      "change",
+      "change",
+      "change"
+    ],
+    "trueMeaningPair": {
+      "correct": "The seat needs a small change.",
+      "flippedLogic": "The seat needs a small mistake."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The seat needs a small change.",
+        "flippedLogic": "The seat needs a small mistake."
+      },
+      {
+        "correct": "He made some change to the plan.",
+        "flippedLogic": "He made some mistake to the plan."
+      },
+      {
+        "correct": "A quick change fixed the sound.",
+        "flippedLogic": "A quick mistake fixed the sound."
+      }
+    ],
+    "decoys": [
+      "mistake",
+      "repair"
+    ],
+    "hebrew": "התאמה"
   },
   {
     "word": "reasonably",
@@ -26075,16 +26236,43 @@
     "l1Hebrew": "להישבר בפתאומיות, לתקתק"
   },
   {
-    "lemma": "probability",
-    "level": 4,
-    "chillSentence": "There is a high probability of rain this sunny afternoon.",
-    "sharpSentence": "Meteorologists use complex algorithms to calculate the exact probability of severe precipitation events.",
-    "l2Rephrase": "the chance of happening",
-    "synonymDistractors": [
-      "the total cost",
-      "the physical weight"
+    "word": "probability",
+    "difficulty": 4,
+    "sentences": [
+      "There is a high probability of rain.",
+      "The probability of winning is low.",
+      "We studied probability in math class."
     ],
-    "l1Hebrew": "הסתברות"
+    "plainMeaning": "how likely it is that something will happen",
+    "everyday": "chance",
+    "everydays": [
+      "chance",
+      "chance",
+      "chance"
+    ],
+    "trueMeaningPair": {
+      "correct": "There is a high chance of rain.",
+      "flippedLogic": "There is a high proof of rain."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There is a high chance of rain.",
+        "flippedLogic": "There is a high proof of rain."
+      },
+      {
+        "correct": "The chance of winning is low.",
+        "flippedLogic": "The habit of winning is low."
+      },
+      {
+        "correct": "We studied chance in math class.",
+        "flippedLogic": "We studied proof in math class."
+      }
+    ],
+    "decoys": [
+      "proof",
+      "habit"
+    ],
+    "hebrew": "הסתברות"
   },
   {
     "word": "leather",
@@ -26126,16 +26314,43 @@
     "hebrew": "עור"
   },
   {
-    "lemma": "uncertainty",
-    "level": 4,
-    "chillSentence": "Economic uncertainty makes people very careful about spending their money.",
-    "sharpSentence": "Quantum mechanics introduces fundamental uncertainty into the measurement of subatomic particle positions.",
-    "l2Rephrase": "lack of sure knowledge",
-    "synonymDistractors": [
-      "absolute certainty",
-      "clear direction"
+    "word": "uncertainty",
+    "difficulty": 4,
+    "sentences": [
+      "There is great uncertainty about the future.",
+      "She waited in uncertainty for the results.",
+      "His uncertainty was easy to see."
     ],
-    "l1Hebrew": "אי-ודאות"
+    "plainMeaning": "a state of not being sure about something",
+    "everyday": "not knowing",
+    "everydays": [
+      "doubt",
+      "doubt",
+      "doubt"
+    ],
+    "trueMeaningPair": {
+      "correct": "There is great doubt about the future.",
+      "flippedLogic": "There is great proof about the future."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There is great doubt about the future.",
+        "flippedLogic": "There is great proof about the future."
+      },
+      {
+        "correct": "She waited in doubt for the results.",
+        "flippedLogic": "She waited in trust for the results."
+      },
+      {
+        "correct": "His doubt was easy to see.",
+        "flippedLogic": "His proof was easy to see."
+      }
+    ],
+    "decoys": [
+      "trust",
+      "proof"
+    ],
+    "hebrew": "אי ודאות"
   },
   {
     "lemma": "swear",
