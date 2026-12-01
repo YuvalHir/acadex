@@ -1,0 +1,274 @@
+[
+ {
+  "word": "ethical",
+  "sentences": [
+   "It is not ethical to cheat on a test.",
+   "The doctor made the ethical choice.",
+   "The company has ethical rules."
+  ],
+  "plainMeaning": "following ideas of what is morally right and fair",
+  "everyday": "morally right",
+  "everydays": [
+   "fair",
+   "honest",
+   "fair"
+  ],
+  "hebrew": "אתי",
+  "decoys": [
+   "cruel",
+   "illegal"
+  ],
+  "pairs": [
+   [
+    "It is not fair to cheat on a test.",
+    "It is not illegal to cheat on a test."
+   ],
+   [
+    "The doctor made the honest choice.",
+    "The doctor made the cruel choice."
+   ],
+   [
+    "The company has fair rules.",
+    "The company has cruel rules."
+   ]
+  ]
+ },
+ {
+  "word": "elastic",
+  "sentences": [
+   "The belt is made of elastic cloth.",
+   "A rubber band is very elastic.",
+   "Her skin was elastic and young."
+  ],
+  "plainMeaning": "able to stretch and then go back to its shape",
+  "everyday": "stretchy",
+  "everydays": [
+   "stretchy",
+   "stretchy",
+   "stretchy"
+  ],
+  "hebrew": "אלסטי",
+  "decoys": [
+   "stiff",
+   "hard"
+  ],
+  "pairs": [
+   [
+    "The belt is made of stretchy cloth.",
+    "The belt is made of stiff cloth."
+   ],
+   [
+    "A rubber band is very stretchy.",
+    "A rubber band is very stiff."
+   ],
+   [
+    "Her skin was stretchy and young.",
+    "Her skin was hard and young."
+   ]
+  ]
+ },
+ {
+  "word": "grammatical",
+  "sentences": [
+   "Is this sentence grammatical?",
+   "He made a grammatical mistake in the essay.",
+   "The teacher checked the grammatical structure."
+  ],
+  "plainMeaning": "following the rules of grammar",
+  "everyday": "correct in grammar",
+  "everydays": [
+   "correct",
+   "language",
+   "language"
+  ],
+  "hebrew": "דקדוקי",
+  "decoys": [
+   "wrong",
+   "random"
+  ],
+  "pairs": [
+   [
+    "Is this sentence correct?",
+    "Is this sentence wrong?"
+   ],
+   [
+    "He made a language mistake in the essay.",
+    "He made a random mistake in the essay."
+   ],
+   [
+    "The teacher checked the language structure.",
+    "The teacher checked the random structure."
+   ]
+  ]
+ },
+ {
+  "word": "halfway",
+  "sentences": [
+   "We stopped halfway up the hill.",
+   "The game was halfway over.",
+   "She is halfway through the book."
+  ],
+  "plainMeaning": "at the middle point between two places or times",
+  "everyday": "in the middle",
+  "everydays": [
+   "midway",
+   "midway",
+   "midway"
+  ],
+  "hebrew": "באמצע הדרך",
+  "decoys": [
+   "completely",
+   "never"
+  ],
+  "pairs": [
+   [
+    "We stopped midway up the hill.",
+    "We stopped completely up the hill."
+   ],
+   [
+    "The game was midway over.",
+    "The game was completely over."
+   ],
+   [
+    "She is midway through the book.",
+    "She is completely through the book."
+   ]
+  ]
+ },
+ {
+  "word": "herbicide",
+  "sentences": [
+   "The farmer sprayed herbicide on the field.",
+   "This herbicide kills weeds in a day.",
+   "Some herbicide can harm bees."
+  ],
+  "plainMeaning": "a chemical used to kill unwanted plants",
+  "everyday": "weed killer",
+  "everydays": [
+   "weed killer",
+   "spray",
+   "spray"
+  ],
+  "hebrew": "קוטל עשבים",
+  "decoys": [
+   "fertilizer",
+   "seed"
+  ],
+  "pairs": [
+   [
+    "The farmer sprayed weed killer on the field.",
+    "The farmer sprayed fertilizer on the field."
+   ],
+   [
+    "This spray kills weeds in a day.",
+    "This fertilizer kills weeds in a day."
+   ],
+   [
+    "Some spray can harm bees.",
+    "Some seed can harm bees."
+   ]
+  ]
+ },
+ {
+  "word": "indigenous",
+  "sentences": [
+   "Kangaroos are indigenous to Australia.",
+   "The indigenous people kept their language.",
+   "Many indigenous plants grow here."
+  ],
+  "plainMeaning": "belonging to the place where it is found from the earliest times",
+  "everyday": "native to a place",
+  "everydays": [
+   "native",
+   "native",
+   "native"
+  ],
+  "hebrew": "ילידי",
+  "decoys": [
+   "foreign",
+   "new"
+  ],
+  "pairs": [
+   [
+    "Kangaroos are native to Australia.",
+    "Kangaroos are foreign to Australia."
+   ],
+   [
+    "The native people kept their language.",
+    "The foreign people kept their language."
+   ],
+   [
+    "Many native plants grow here.",
+    "Many foreign plants grow here."
+   ]
+  ]
+ },
+ {
+  "word": "domination",
+  "sentences": [
+   "The empire fought for domination of the sea.",
+   "His domination of the meeting annoyed everyone.",
+   "World domination was his secret dream."
+  ],
+  "plainMeaning": "power or control over other people or places",
+  "everyday": "control over others",
+  "everydays": [
+   "control",
+   "control",
+   "control"
+  ],
+  "hebrew": "שליטה",
+  "decoys": [
+   "freedom",
+   "help"
+  ],
+  "pairs": [
+   [
+    "The empire fought for control of the sea.",
+    "The empire fought for freedom of the sea."
+   ],
+   [
+    "His control of the meeting annoyed everyone.",
+    "His help of the meeting annoyed everyone."
+   ],
+   [
+    "World control was his secret dream.",
+    "World help was his secret dream."
+   ]
+  ]
+ },
+ {
+  "word": "empirical",
+  "sentences": [
+   "The study gave empirical evidence.",
+   "They need empirical proof, not opinions.",
+   "Science is built on empirical data."
+  ],
+  "plainMeaning": "based on what is seen or tested, not on theory",
+  "everyday": "based on tests",
+  "everydays": [
+   "tested",
+   "tested",
+   "tested"
+  ],
+  "hebrew": "אמפירי",
+  "decoys": [
+   "imaginary",
+   "guessed"
+  ],
+  "pairs": [
+   [
+    "The study gave tested evidence.",
+    "The study gave imaginary evidence."
+   ],
+   [
+    "They need tested proof, not opinions.",
+    "They need imaginary proof, not opinions."
+   ],
+   [
+    "Science is built on tested data.",
+    "Science is built on imaginary data."
+   ]
+  ]
+ }
+]

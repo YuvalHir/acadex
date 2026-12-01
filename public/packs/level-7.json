@@ -253,16 +253,43 @@
     "hebrew": "אומדן"
   },
   {
-    "lemma": "ethical",
-    "level": 7,
-    "chillSentence": "Doctors must follow strict ethical rules to protect patient privacy always.",
-    "sharpSentence": "Conducting ethical research on human subjects requires informed consent and institutional review board approval.",
-    "l2Rephrase": "Morally correct and good.",
-    "synonymDistractors": [
-      "legally binding",
-      "financially smart"
+    "word": "ethical",
+    "difficulty": 7,
+    "sentences": [
+      "It is not ethical to cheat on a test.",
+      "The doctor made the ethical choice.",
+      "The company has ethical rules."
     ],
-    "l1Hebrew": "אֶתִי"
+    "plainMeaning": "following ideas of what is morally right and fair",
+    "everyday": "morally right",
+    "everydays": [
+      "fair",
+      "honest",
+      "fair"
+    ],
+    "trueMeaningPair": {
+      "correct": "It is not fair to cheat on a test.",
+      "flippedLogic": "It is not illegal to cheat on a test."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "It is not fair to cheat on a test.",
+        "flippedLogic": "It is not illegal to cheat on a test."
+      },
+      {
+        "correct": "The doctor made the honest choice.",
+        "flippedLogic": "The doctor made the cruel choice."
+      },
+      {
+        "correct": "The company has fair rules.",
+        "flippedLogic": "The company has cruel rules."
+      }
+    ],
+    "decoys": [
+      "cruel",
+      "illegal"
+    ],
+    "hebrew": "אתי"
   },
   {
     "word": "ethics",
@@ -2176,16 +2203,43 @@
     "l1Hebrew": "גרם"
   },
   {
-    "lemma": "grammatical",
-    "level": 7,
-    "chillSentence": "She quickly corrected a minor grammatical error in my email text.",
-    "sharpSentence": "Language acquisition models analyze how children master complex grammatical structures.",
-    "l2Rephrase": "following rules of language",
-    "synonymDistractors": [
-      "visually appealing",
-      "historically accurate"
+    "word": "grammatical",
+    "difficulty": 7,
+    "sentences": [
+      "Is this sentence grammatical?",
+      "He made a grammatical mistake in the essay.",
+      "The teacher checked the grammatical structure."
     ],
-    "l1Hebrew": "דקדוקי"
+    "plainMeaning": "following the rules of grammar",
+    "everyday": "correct in grammar",
+    "everydays": [
+      "correct",
+      "language",
+      "language"
+    ],
+    "trueMeaningPair": {
+      "correct": "Is this sentence correct?",
+      "flippedLogic": "Is this sentence wrong?"
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Is this sentence correct?",
+        "flippedLogic": "Is this sentence wrong?"
+      },
+      {
+        "correct": "He made a language mistake in the essay.",
+        "flippedLogic": "He made a random mistake in the essay."
+      },
+      {
+        "correct": "The teacher checked the language structure.",
+        "flippedLogic": "The teacher checked the random structure."
+      }
+    ],
+    "decoys": [
+      "wrong",
+      "random"
+    ],
+    "hebrew": "דקדוקי"
   },
   {
     "word": "graph",
@@ -2461,17 +2515,43 @@
     "hebrew": "בית גידול"
   },
   {
-    "lemma": "halfway",
-    "level": 7,
-    "levelInt": 7,
-    "chillSentence": "We stopped for lunch when we were halfway to the lake.",
-    "sharpSentence": "The rover paused to transmit data after completing halfway of its planned traverse.",
-    "l2Rephrase": "at the middle point",
-    "synonymDistractors": [
-      "almost finished",
-      "partially blind"
+    "word": "halfway",
+    "difficulty": 7,
+    "sentences": [
+      "We stopped halfway up the hill.",
+      "The game was halfway over.",
+      "She is halfway through the book."
     ],
-    "l1Hebrew": "בחצי הדרך"
+    "plainMeaning": "at the middle point between two places or times",
+    "everyday": "in the middle",
+    "everydays": [
+      "midway",
+      "midway",
+      "midway"
+    ],
+    "trueMeaningPair": {
+      "correct": "We stopped midway up the hill.",
+      "flippedLogic": "We stopped completely up the hill."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "We stopped midway up the hill.",
+        "flippedLogic": "We stopped completely up the hill."
+      },
+      {
+        "correct": "The game was midway over.",
+        "flippedLogic": "The game was completely over."
+      },
+      {
+        "correct": "She is midway through the book.",
+        "flippedLogic": "She is completely through the book."
+      }
+    ],
+    "decoys": [
+      "completely",
+      "never"
+    ],
+    "hebrew": "באמצע הדרך"
   },
   {
     "word": "handout",
@@ -2695,16 +2775,43 @@
     "l1Hebrew": "צהבת (דלקת כבד)"
   },
   {
-    "lemma": "herbicide",
-    "level": 7,
-    "chillSentence": "The farmer sprayed a strong herbicide to kill the unwanted weeds.",
-    "sharpSentence": "Agricultural researchers study how selective herbicide application affects crop yield and soil microbiome diversity.",
-    "l2Rephrase": "Chemical used to kill unwanted plants",
-    "synonymDistractors": [
-      "Plant fertilizer",
-      "Insect repellent"
+    "word": "herbicide",
+    "difficulty": 7,
+    "sentences": [
+      "The farmer sprayed herbicide on the field.",
+      "This herbicide kills weeds in a day.",
+      "Some herbicide can harm bees."
     ],
-    "l1Hebrew": "קוטל עשבים"
+    "plainMeaning": "a chemical used to kill unwanted plants",
+    "everyday": "weed killer",
+    "everydays": [
+      "weed killer",
+      "spray",
+      "spray"
+    ],
+    "trueMeaningPair": {
+      "correct": "The farmer sprayed weed killer on the field.",
+      "flippedLogic": "The farmer sprayed fertilizer on the field."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The farmer sprayed weed killer on the field.",
+        "flippedLogic": "The farmer sprayed fertilizer on the field."
+      },
+      {
+        "correct": "This spray kills weeds in a day.",
+        "flippedLogic": "This fertilizer kills weeds in a day."
+      },
+      {
+        "correct": "Some spray can harm bees.",
+        "flippedLogic": "Some seed can harm bees."
+      }
+    ],
+    "decoys": [
+      "fertilizer",
+      "seed"
+    ],
+    "hebrew": "קוטל עשבים"
   },
   {
     "word": "hierarchy",
@@ -3627,16 +3734,43 @@
     "hebrew": "אדישות"
   },
   {
-    "lemma": "indigenous",
-    "level": 7,
-    "chillSentence": "They learned about the indigenous plants growing in the local forest.",
-    "sharpSentence": "Indigenous populations possess vital ecological knowledge regarding sustainable land management practices.",
-    "l2Rephrase": "native to a specific region",
-    "synonymDistractors": [
-      "recently imported",
-      "artificially bred"
+    "word": "indigenous",
+    "difficulty": 7,
+    "sentences": [
+      "Kangaroos are indigenous to Australia.",
+      "The indigenous people kept their language.",
+      "Many indigenous plants grow here."
     ],
-    "l1Hebrew": "ילידי"
+    "plainMeaning": "belonging to the place where it is found from the earliest times",
+    "everyday": "native to a place",
+    "everydays": [
+      "native",
+      "native",
+      "native"
+    ],
+    "trueMeaningPair": {
+      "correct": "Kangaroos are native to Australia.",
+      "flippedLogic": "Kangaroos are foreign to Australia."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Kangaroos are native to Australia.",
+        "flippedLogic": "Kangaroos are foreign to Australia."
+      },
+      {
+        "correct": "The native people kept their language.",
+        "flippedLogic": "The foreign people kept their language."
+      },
+      {
+        "correct": "Many native plants grow here.",
+        "flippedLogic": "Many foreign plants grow here."
+      }
+    ],
+    "decoys": [
+      "foreign",
+      "new"
+    ],
+    "hebrew": "ילידי"
   },
   {
     "word": "indirect",

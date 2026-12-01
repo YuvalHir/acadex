@@ -4255,16 +4255,43 @@
     "hebrew": "דומיננטי"
   },
   {
-    "lemma": "domination",
-    "level": 6,
-    "chillSentence": "Their team achieved total domination during the championship basketball game.",
-    "sharpSentence": "Historical analysis reveals cycles of political domination and resistance across empires.",
-    "l2Rephrase": "complete control over a group or place",
-    "synonymDistractors": [
-      "peaceful mutual agreement",
-      "sudden financial collapse"
+    "word": "domination",
+    "difficulty": 6,
+    "sentences": [
+      "The empire fought for domination of the sea.",
+      "His domination of the meeting annoyed everyone.",
+      "World domination was his secret dream."
     ],
-    "l1Hebrew": "שליטה"
+    "plainMeaning": "power or control over other people or places",
+    "everyday": "control over others",
+    "everydays": [
+      "control",
+      "control",
+      "control"
+    ],
+    "trueMeaningPair": {
+      "correct": "The empire fought for control of the sea.",
+      "flippedLogic": "The empire fought for freedom of the sea."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The empire fought for control of the sea.",
+        "flippedLogic": "The empire fought for freedom of the sea."
+      },
+      {
+        "correct": "His control of the meeting annoyed everyone.",
+        "flippedLogic": "His help of the meeting annoyed everyone."
+      },
+      {
+        "correct": "World control was his secret dream.",
+        "flippedLogic": "World help was his secret dream."
+      }
+    ],
+    "decoys": [
+      "freedom",
+      "help"
+    ],
+    "hebrew": "שליטה"
   },
   {
     "word": "donor",
@@ -4710,16 +4737,43 @@
     "hebrew": "להרחיב"
   },
   {
-    "lemma": "elastic",
-    "level": 6,
-    "chillSentence": "This elastic band is useful for holding papers together securely.",
-    "sharpSentence": "The polymer exhibits high elastic deformation before reaching its breaking point.",
-    "l2Rephrase": "Stretchy and able to spring back.",
-    "synonymDistractors": [
-      "rigid metal",
-      "fragile glass"
+    "word": "elastic",
+    "difficulty": 6,
+    "sentences": [
+      "The belt is made of elastic cloth.",
+      "A rubber band is very elastic.",
+      "Her skin was elastic and young."
     ],
-    "l1Hebrew": "אלסטי"
+    "plainMeaning": "able to stretch and then go back to its shape",
+    "everyday": "stretchy",
+    "everydays": [
+      "stretchy",
+      "stretchy",
+      "stretchy"
+    ],
+    "trueMeaningPair": {
+      "correct": "The belt is made of stretchy cloth.",
+      "flippedLogic": "The belt is made of stiff cloth."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The belt is made of stretchy cloth.",
+        "flippedLogic": "The belt is made of stiff cloth."
+      },
+      {
+        "correct": "A rubber band is very stretchy.",
+        "flippedLogic": "A rubber band is very stiff."
+      },
+      {
+        "correct": "Her skin was stretchy and young.",
+        "flippedLogic": "Her skin was hard and young."
+      }
+    ],
+    "decoys": [
+      "stiff",
+      "hard"
+    ],
+    "hebrew": "אלסטי"
   },
   {
     "word": "elasticity",
@@ -5185,16 +5239,43 @@
     "hebrew": "קיסר"
   },
   {
-    "lemma": "empirical",
-    "level": 6,
-    "chillSentence": "We need empirical proof before buying this new cleaning product.",
-    "sharpSentence": "The researchers gathered empirical data through rigorous laboratory experiments and field observations.",
-    "l2Rephrase": "based on observation or experience",
-    "synonymDistractors": [
-      "purely theoretical",
-      "morally correct"
+    "word": "empirical",
+    "difficulty": 6,
+    "sentences": [
+      "The study gave empirical evidence.",
+      "They need empirical proof, not opinions.",
+      "Science is built on empirical data."
     ],
-    "l1Hebrew": "אמפירי"
+    "plainMeaning": "based on what is seen or tested, not on theory",
+    "everyday": "based on tests",
+    "everydays": [
+      "tested",
+      "tested",
+      "tested"
+    ],
+    "trueMeaningPair": {
+      "correct": "The study gave tested evidence.",
+      "flippedLogic": "The study gave imaginary evidence."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The study gave tested evidence.",
+        "flippedLogic": "The study gave imaginary evidence."
+      },
+      {
+        "correct": "They need tested proof, not opinions.",
+        "flippedLogic": "They need imaginary proof, not opinions."
+      },
+      {
+        "correct": "Science is built on tested data.",
+        "flippedLogic": "Science is built on imaginary data."
+      }
+    ],
+    "decoys": [
+      "imaginary",
+      "guessed"
+    ],
+    "hebrew": "אמפירי"
   },
   {
     "word": "encode",
