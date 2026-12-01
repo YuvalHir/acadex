@@ -27206,40 +27206,121 @@
     "hebrew": "עדין"
   },
   {
-    "lemma": "attendance",
-    "level": 4,
-    "chillSentence": "Daily attendance is required for all students in this class.",
-    "sharpSentence": "High conference attendance rates indicate a growing academic interest in renewable energy technologies.",
-    "l2Rephrase": "being present at a specific place",
-    "synonymDistractors": [
-      "planned absence",
-      "digital attention"
+    "word": "attendance",
+    "difficulty": 4,
+    "sentences": [
+      "Her attendance at school is perfect.",
+      "The teacher takes attendance every morning.",
+      "Church attendance has dropped this year."
     ],
-    "l1Hebrew": "נוכחות"
+    "plainMeaning": "the fact of being present at a place or event",
+    "everyday": "being present",
+    "everydays": [
+      "presence",
+      "roll call",
+      "crowd size"
+    ],
+    "trueMeaningPair": {
+      "correct": "Her presence at school is perfect.",
+      "flippedLogic": "Her absence at school is perfect."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Her presence at school is perfect.",
+        "flippedLogic": "Her absence at school is perfect."
+      },
+      {
+        "correct": "The teacher takes roll call every morning.",
+        "flippedLogic": "The teacher takes delay every morning."
+      },
+      {
+        "correct": "Church crowd size has dropped this year.",
+        "flippedLogic": "Church absence has dropped this year."
+      }
+    ],
+    "decoys": [
+      "absence",
+      "delay"
+    ],
+    "hebrew": "נוכחות"
   },
   {
-    "lemma": "ownership",
-    "level": 4,
-    "chillSentence": "They received the official deed of ownership for their new house.",
-    "sharpSentence": "Intellectual property ownership laws protect developers from unauthorized code reproduction and distribution.",
-    "l2Rephrase": "the legal right to own something",
-    "synonymDistractors": [
-      "temporary leasing",
-      "shared responsibility"
+    "word": "ownership",
+    "difficulty": 4,
+    "sentences": [
+      "The ownership of the land is unclear.",
+      "Home ownership is rising in the city.",
+      "She took ownership of the shop last year."
     ],
-    "l1Hebrew": "בעלות"
+    "plainMeaning": "the fact of owning something",
+    "everyday": "state of owning",
+    "everydays": [
+      "possession",
+      "possession",
+      "possession"
+    ],
+    "trueMeaningPair": {
+      "correct": "The possession of the land is unclear.",
+      "flippedLogic": "The loss of the land is unclear."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The possession of the land is unclear.",
+        "flippedLogic": "The loss of the land is unclear."
+      },
+      {
+        "correct": "Home possession is rising in the city.",
+        "flippedLogic": "Home rental is rising in the city."
+      },
+      {
+        "correct": "She took possession of the shop last year.",
+        "flippedLogic": "She took loss of the shop last year."
+      }
+    ],
+    "decoys": [
+      "rental",
+      "loss"
+    ],
+    "hebrew": "בעלות"
   },
   {
-    "lemma": "qualification",
-    "level": 4,
-    "chillSentence": "A university degree is the main qualification for this job.",
-    "sharpSentence": "Meeting the strict ethical qualification criteria is mandatory for all participating clinical researchers.",
-    "l2Rephrase": "an official skill or credential",
-    "synonymDistractors": [
-      "casual hobby",
-      "personal ambition"
+    "word": "qualification",
+    "difficulty": 4,
+    "sentences": [
+      "She has a teaching qualification.",
+      "You need a qualification to apply.",
+      "His main qualification is ten years of work."
     ],
-    "l1Hebrew": "הסמכה"
+    "plainMeaning": "a degree or exam result that shows you can do a job",
+    "everyday": "proof of skill",
+    "everydays": [
+      "diploma",
+      "diploma",
+      "skill"
+    ],
+    "trueMeaningPair": {
+      "correct": "She has a teaching diploma.",
+      "flippedLogic": "She has a teaching hobby."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She has a teaching diploma.",
+        "flippedLogic": "She has a teaching hobby."
+      },
+      {
+        "correct": "You need a diploma to apply.",
+        "flippedLogic": "You need a mistake to apply."
+      },
+      {
+        "correct": "His main skill is ten years of work.",
+        "flippedLogic": "His main mistake is ten years of work."
+      }
+    ],
+    "decoys": [
+      "mistake",
+      "hobby"
+    ],
+    "hebrew": "הסמכה"
   },
   {
     "lemma": "suspend",
@@ -28160,16 +28241,43 @@
     "hebrew": "טורניר"
   },
   {
-    "lemma": "registration",
-    "level": 4,
-    "chillSentence": "Online registration for the summer camp opens on Monday morning.",
-    "sharpSentence": "Vehicle registration must be renewed annually to maintain legal compliance.",
-    "l2Rephrase": "process of signing up officially",
-    "synonymDistractors": [
-      "cancellation notice",
-      "receipt copy"
+    "word": "registration",
+    "difficulty": 4,
+    "sentences": [
+      "Online registration closes on Friday.",
+      "The car registration costs fifty dollars.",
+      "Early registration for the course is free."
     ],
-    "l1Hebrew": "רישום"
+    "plainMeaning": "the act of putting a name on an official list",
+    "everyday": "signing up",
+    "everydays": [
+      "sign-up",
+      "record",
+      "sign-up"
+    ],
+    "trueMeaningPair": {
+      "correct": "Online sign-up closes on Friday.",
+      "flippedLogic": "Online removal closes on Friday."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "Online sign-up closes on Friday.",
+        "flippedLogic": "Online removal closes on Friday."
+      },
+      {
+        "correct": "The car record costs fifty dollars.",
+        "flippedLogic": "The car refusal costs fifty dollars."
+      },
+      {
+        "correct": "Early sign-up for the course is free.",
+        "flippedLogic": "Early refusal for the course is free."
+      }
+    ],
+    "decoys": [
+      "removal",
+      "refusal"
+    ],
+    "hebrew": "הרשמה"
   },
   {
     "word": "fragment",
@@ -28211,16 +28319,43 @@
     "hebrew": "שבר"
   },
   {
-    "lemma": "listener",
-    "level": 4,
-    "chillSentence": "Every attentive listener enjoyed the soft acoustic guitar performance.",
-    "sharpSentence": "An active listener processes auditory information before formulating an appropriate response.",
-    "l2Rephrase": "person who hears or pays attention",
-    "synonymDistractors": [
-      "active speaker",
-      "silent observer"
+    "word": "listener",
+    "difficulty": 4,
+    "sentences": [
+      "She is a good listener.",
+      "Each radio listener can call in.",
+      "The listener waited for the music to start."
     ],
-    "l1Hebrew": "מאזין"
+    "plainMeaning": "a person who listens to something",
+    "everyday": "one who hears",
+    "everydays": [
+      "hearer",
+      "hearer",
+      "hearer"
+    ],
+    "trueMeaningPair": {
+      "correct": "She is a good hearer.",
+      "flippedLogic": "She is a good speaker."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is a good hearer.",
+        "flippedLogic": "She is a good speaker."
+      },
+      {
+        "correct": "Each radio hearer can call in.",
+        "flippedLogic": "Each radio singer can call in."
+      },
+      {
+        "correct": "The hearer waited for the music to start.",
+        "flippedLogic": "The singer waited for the music to start."
+      }
+    ],
+    "decoys": [
+      "speaker",
+      "singer"
+    ],
+    "hebrew": "מאזין"
   },
   {
     "word": "tender",
@@ -28340,16 +28475,43 @@
     "hebrew": "מכוער"
   },
   {
-    "lemma": "module",
-    "level": 4,
-    "chillSentence": "We completed the first online learning module before taking a break.",
-    "sharpSentence": "The spacecraft service module contains propulsion systems and vital life support.",
-    "l2Rephrase": "self-contained section of a system",
-    "synonymDistractors": [
-      "entire machine",
-      "loose wire"
+    "word": "module",
+    "difficulty": 4,
+    "sentences": [
+      "The first module of the course is easy.",
+      "The space module landed on the moon.",
+      "Each module has its own test."
     ],
-    "l1Hebrew": "מודול"
+    "plainMeaning": "a separate part that forms one unit of a bigger system",
+    "everyday": "separate unit",
+    "everydays": [
+      "unit",
+      "unit",
+      "unit"
+    ],
+    "trueMeaningPair": {
+      "correct": "The first unit of the course is easy.",
+      "flippedLogic": "The first copy of the course is easy."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The first unit of the course is easy.",
+        "flippedLogic": "The first copy of the course is easy."
+      },
+      {
+        "correct": "The space unit landed on the moon.",
+        "flippedLogic": "The space whole landed on the moon."
+      },
+      {
+        "correct": "Each unit has its own test.",
+        "flippedLogic": "Each whole has its own test."
+      }
+    ],
+    "decoys": [
+      "whole",
+      "copy"
+    ],
+    "hebrew": "מודול"
   },
   {
     "lemma": "faithfully",
@@ -28442,28 +28604,82 @@
     "hebrew": "לחי"
   },
   {
-    "lemma": "attachment",
-    "level": 4,
-    "chillSentence": "Please remember to open the document attached as a PDF attachment.",
-    "sharpSentence": "Bacterial pathogens rely on cellular attachment mechanisms to successfully colonize host mucosal tissues.",
-    "l2Rephrase": "a connected document or emotional bond",
-    "synonymDistractors": [
-      "detachment",
-      "rejection"
+    "word": "attachment",
+    "difficulty": 4,
+    "sentences": [
+      "I opened the attachment in your email.",
+      "The vacuum has a long attachment.",
+      "She felt a strong attachment to her home."
     ],
-    "l1Hebrew": "קובץ מצורף / היקשרות"
+    "plainMeaning": "a thing that is joined to something else, or a strong feeling of love",
+    "everyday": "thing joined to",
+    "everydays": [
+      "added file",
+      "add-on",
+      "bond"
+    ],
+    "trueMeaningPair": {
+      "correct": "I opened the added file in your email.",
+      "flippedLogic": "I opened the gap in your email."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "I opened the added file in your email.",
+        "flippedLogic": "I opened the gap in your email."
+      },
+      {
+        "correct": "The vacuum has a long add-on.",
+        "flippedLogic": "The vacuum has a long gap."
+      },
+      {
+        "correct": "She felt a strong bond to her home.",
+        "flippedLogic": "She felt a strong removal to her home."
+      }
+    ],
+    "decoys": [
+      "gap",
+      "removal"
+    ],
+    "hebrew": "קובץ מצורף"
   },
   {
-    "lemma": "holder",
-    "level": 4,
-    "chillSentence": "She placed her coffee cup inside the dashboard cup holder.",
-    "sharpSentence": "The patent holder granted exclusive licensing rights for the novel semiconductor manufacturing process.",
-    "l2Rephrase": "a device that supports something",
-    "synonymDistractors": [
-      "remover",
-      "breaker"
+    "word": "holder",
+    "difficulty": 4,
+    "sentences": [
+      "She is the holder of the world record.",
+      "He put the pen in its holder.",
+      "Every ticket holder may enter."
     ],
-    "l1Hebrew": "מחזיק / בעל"
+    "plainMeaning": "a person or thing that has or holds something",
+    "everyday": "one who has",
+    "everydays": [
+      "owner",
+      "stand",
+      "owner"
+    ],
+    "trueMeaningPair": {
+      "correct": "She is the owner of the world record.",
+      "flippedLogic": "She is the maker of the world record."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She is the owner of the world record.",
+        "flippedLogic": "She is the maker of the world record."
+      },
+      {
+        "correct": "He put the pen in its stand.",
+        "flippedLogic": "He put the pen in its seller."
+      },
+      {
+        "correct": "Every ticket owner may enter.",
+        "flippedLogic": "Every ticket seller may enter."
+      }
+    ],
+    "decoys": [
+      "maker",
+      "seller"
+    ],
+    "hebrew": "מחזיק"
   },
   {
     "word": "grin",

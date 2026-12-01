@@ -1,0 +1,274 @@
+[
+ {
+  "word": "ownership",
+  "sentences": [
+   "The ownership of the land is unclear.",
+   "Home ownership is rising in the city.",
+   "She took ownership of the shop last year."
+  ],
+  "plainMeaning": "the fact of owning something",
+  "everyday": "state of owning",
+  "everydays": [
+   "possession",
+   "possession",
+   "possession"
+  ],
+  "hebrew": "בעלות",
+  "decoys": [
+   "rental",
+   "loss"
+  ],
+  "pairs": [
+   [
+    "The possession of the land is unclear.",
+    "The loss of the land is unclear."
+   ],
+   [
+    "Home possession is rising in the city.",
+    "Home rental is rising in the city."
+   ],
+   [
+    "She took possession of the shop last year.",
+    "She took loss of the shop last year."
+   ]
+  ]
+ },
+ {
+  "word": "attendance",
+  "sentences": [
+   "Her attendance at school is perfect.",
+   "The teacher takes attendance every morning.",
+   "Church attendance has dropped this year."
+  ],
+  "plainMeaning": "the fact of being present at a place or event",
+  "everyday": "being present",
+  "everydays": [
+   "presence",
+   "roll call",
+   "crowd size"
+  ],
+  "hebrew": "נוכחות",
+  "decoys": [
+   "absence",
+   "delay"
+  ],
+  "pairs": [
+   [
+    "Her presence at school is perfect.",
+    "Her absence at school is perfect."
+   ],
+   [
+    "The teacher takes roll call every morning.",
+    "The teacher takes delay every morning."
+   ],
+   [
+    "Church crowd size has dropped this year.",
+    "Church absence has dropped this year."
+   ]
+  ]
+ },
+ {
+  "word": "qualification",
+  "sentences": [
+   "She has a teaching qualification.",
+   "You need a qualification to apply.",
+   "His main qualification is ten years of work."
+  ],
+  "plainMeaning": "a degree or exam result that shows you can do a job",
+  "everyday": "proof of skill",
+  "everydays": [
+   "diploma",
+   "diploma",
+   "skill"
+  ],
+  "hebrew": "הסמכה",
+  "decoys": [
+   "mistake",
+   "hobby"
+  ],
+  "pairs": [
+   [
+    "She has a teaching diploma.",
+    "She has a teaching hobby."
+   ],
+   [
+    "You need a diploma to apply.",
+    "You need a mistake to apply."
+   ],
+   [
+    "His main skill is ten years of work.",
+    "His main mistake is ten years of work."
+   ]
+  ]
+ },
+ {
+  "word": "registration",
+  "sentences": [
+   "Online registration closes on Friday.",
+   "The car registration costs fifty dollars.",
+   "Early registration for the course is free."
+  ],
+  "plainMeaning": "the act of putting a name on an official list",
+  "everyday": "signing up",
+  "everydays": [
+   "sign-up",
+   "record",
+   "sign-up"
+  ],
+  "hebrew": "הרשמה",
+  "decoys": [
+   "removal",
+   "refusal"
+  ],
+  "pairs": [
+   [
+    "Online sign-up closes on Friday.",
+    "Online removal closes on Friday."
+   ],
+   [
+    "The car record costs fifty dollars.",
+    "The car refusal costs fifty dollars."
+   ],
+   [
+    "Early sign-up for the course is free.",
+    "Early refusal for the course is free."
+   ]
+  ]
+ },
+ {
+  "word": "attachment",
+  "sentences": [
+   "I opened the attachment in your email.",
+   "The vacuum has a long attachment.",
+   "She felt a strong attachment to her home."
+  ],
+  "plainMeaning": "a thing that is joined to something else, or a strong feeling of love",
+  "everyday": "thing joined to",
+  "everydays": [
+   "added file",
+   "add-on",
+   "bond"
+  ],
+  "hebrew": "קובץ מצורף",
+  "decoys": [
+   "gap",
+   "removal"
+  ],
+  "pairs": [
+   [
+    "I opened the added file in your email.",
+    "I opened the gap in your email."
+   ],
+   [
+    "The vacuum has a long add-on.",
+    "The vacuum has a long gap."
+   ],
+   [
+    "She felt a strong bond to her home.",
+    "She felt a strong removal to her home."
+   ]
+  ]
+ },
+ {
+  "word": "holder",
+  "sentences": [
+   "She is the holder of the world record.",
+   "He put the pen in its holder.",
+   "Every ticket holder may enter."
+  ],
+  "plainMeaning": "a person or thing that has or holds something",
+  "everyday": "one who has",
+  "everydays": [
+   "owner",
+   "stand",
+   "owner"
+  ],
+  "hebrew": "מחזיק",
+  "decoys": [
+   "maker",
+   "seller"
+  ],
+  "pairs": [
+   [
+    "She is the owner of the world record.",
+    "She is the maker of the world record."
+   ],
+   [
+    "He put the pen in its stand.",
+    "He put the pen in its seller."
+   ],
+   [
+    "Every ticket owner may enter.",
+    "Every ticket seller may enter."
+   ]
+  ]
+ },
+ {
+  "word": "listener",
+  "sentences": [
+   "She is a good listener.",
+   "Each radio listener can call in.",
+   "The listener waited for the music to start."
+  ],
+  "plainMeaning": "a person who listens to something",
+  "everyday": "one who hears",
+  "everydays": [
+   "hearer",
+   "hearer",
+   "hearer"
+  ],
+  "hebrew": "מאזין",
+  "decoys": [
+   "speaker",
+   "singer"
+  ],
+  "pairs": [
+   [
+    "She is a good hearer.",
+    "She is a good speaker."
+   ],
+   [
+    "Each radio hearer can call in.",
+    "Each radio singer can call in."
+   ],
+   [
+    "The hearer waited for the music to start.",
+    "The singer waited for the music to start."
+   ]
+  ]
+ },
+ {
+  "word": "module",
+  "sentences": [
+   "The first module of the course is easy.",
+   "The space module landed on the moon.",
+   "Each module has its own test."
+  ],
+  "plainMeaning": "a separate part that forms one unit of a bigger system",
+  "everyday": "separate unit",
+  "everydays": [
+   "unit",
+   "unit",
+   "unit"
+  ],
+  "hebrew": "מודול",
+  "decoys": [
+   "whole",
+   "copy"
+  ],
+  "pairs": [
+   [
+    "The first unit of the course is easy.",
+    "The first copy of the course is easy."
+   ],
+   [
+    "The space unit landed on the moon.",
+    "The space whole landed on the moon."
+   ],
+   [
+    "Each unit has its own test.",
+    "Each whole has its own test."
+   ]
+  ]
+ }
+]
