@@ -467,16 +467,43 @@
     "hebrew": "לספוג"
   },
   {
-    "lemma": "absorption",
-    "level": 5,
-    "chillSentence": "The paper towel had fast absorption of the spilled milk.",
-    "sharpSentence": "Nutrient absorption occurs primarily within the small intestine during normal human digestion.",
-    "l2Rephrase": "The process of taking in something",
-    "synonymDistractors": [
-      "The act of repelling",
-      "Rapid surface evaporation"
+    "word": "absorption",
+    "difficulty": 5,
+    "sentences": [
+      "The towel is good at water absorption.",
+      "Plants need the absorption of light.",
+      "Fast absorption makes the medicine work."
     ],
-    "l1Hebrew": "ספיגה"
+    "plainMeaning": "the process of taking in a liquid, gas or energy",
+    "everyday": "soaking up",
+    "everydays": [
+      "soaking",
+      "soaking up",
+      "soaking"
+    ],
+    "trueMeaningPair": {
+      "correct": "The towel is good at water soaking.",
+      "flippedLogic": "The towel is good at water release."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The towel is good at water soaking.",
+        "flippedLogic": "The towel is good at water release."
+      },
+      {
+        "correct": "Plants need the soaking up of light.",
+        "flippedLogic": "Plants need the loss of light."
+      },
+      {
+        "correct": "Fast soaking makes the medicine work.",
+        "flippedLogic": "Fast loss makes the medicine work."
+      }
+    ],
+    "decoys": [
+      "release",
+      "loss"
+    ],
+    "hebrew": "ספיגה"
   },
   {
     "word": "acceleration",

@@ -4035,17 +4035,43 @@
     "hebrew": "אפליה"
   },
   {
-    "lemma": "displacement",
-    "level": 6,
-    "levelInteger": 6,
-    "chillSentence": "The heavy stone caused a sudden displacement of water in the pool.",
-    "sharpSentence": "Wave displacement is measured from the equilibrium position to the crest.",
-    "l2Rephrase": "moving something from its place",
-    "synonymDistractors": [
-      "fixed position",
-      "rapid growth"
+    "word": "displacement",
+    "difficulty": 6,
+    "sentences": [
+      "War caused the displacement of many families.",
+      "The displacement of the bone caused pain.",
+      "Rising seas may cause displacement of villages."
     ],
-    "l1Hebrew": "עקירה, העתקה"
+    "plainMeaning": "the act of moving something or someone from the usual place",
+    "everyday": "moving from place",
+    "everydays": [
+      "forced move",
+      "shift",
+      "forced move"
+    ],
+    "trueMeaningPair": {
+      "correct": "War caused the forced move of many families.",
+      "flippedLogic": "War caused the return of many families."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "War caused the forced move of many families.",
+        "flippedLogic": "War caused the return of many families."
+      },
+      {
+        "correct": "The shift of the bone caused pain.",
+        "flippedLogic": "The arrival of the bone caused pain."
+      },
+      {
+        "correct": "Rising seas may cause forced move of villages.",
+        "flippedLogic": "Rising seas may cause return of villages."
+      }
+    ],
+    "decoys": [
+      "return",
+      "arrival"
+    ],
+    "hebrew": "עקירה"
   },
   {
     "word": "dissection",

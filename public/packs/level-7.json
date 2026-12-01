@@ -90,16 +90,43 @@
     "hebrew": "שיווי משקל"
   },
   {
-    "lemma": "equivalence",
-    "level": 7,
-    "chillSentence": "She checked the equivalence of both translation options before choosing.",
-    "sharpSentence": "Logical equivalence ensures that two statements share identical truth values in every context.",
-    "l2Rephrase": "The quality of being equal.",
-    "synonymDistractors": [
-      "total difference",
-      "minor change"
+    "word": "equivalence",
+    "difficulty": 7,
+    "sentences": [
+      "There is no equivalence between the two words.",
+      "They proved the equivalence of the two ideas.",
+      "Her degree has equivalence abroad."
     ],
-    "l1Hebrew": "שְׁקִילוּת"
+    "plainMeaning": "the state of being equal in value or meaning",
+    "everyday": "being equal",
+    "everydays": [
+      "match",
+      "sameness",
+      "equal value"
+    ],
+    "trueMeaningPair": {
+      "correct": "There is no match between the two words.",
+      "flippedLogic": "There is no difference between the two words."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "There is no match between the two words.",
+        "flippedLogic": "There is no difference between the two words."
+      },
+      {
+        "correct": "They proved the sameness of the two ideas.",
+        "flippedLogic": "They proved the gap of the two ideas."
+      },
+      {
+        "correct": "Her degree has equal value abroad.",
+        "flippedLogic": "Her degree has gap abroad."
+      }
+    ],
+    "decoys": [
+      "difference",
+      "gap"
+    ],
+    "hebrew": "שקילות"
   },
   {
     "word": "erase",
@@ -2816,17 +2843,43 @@
     "hebrew": "סליל"
   },
   {
-    "lemma": "hepatitis",
-    "level": 7,
-    "levelInt": 7,
-    "chillSentence": "Getting vaccinated is a great way to prevent dangerous hepatitis infections.",
-    "sharpSentence": "Clinical trials evaluated novel antiviral treatments designed to suppress chronic hepatitis virus replication.",
-    "l2Rephrase": "inflammation of the liver",
-    "synonymDistractors": [
-      "kidney disease",
-      "lung infection"
+    "word": "hepatitis",
+    "difficulty": 7,
+    "sentences": [
+      "He caught hepatitis on the trip.",
+      "There is a vaccine against hepatitis.",
+      "The doctor tested her for hepatitis."
     ],
-    "l1Hebrew": "צהבת (דלקת כבד)"
+    "plainMeaning": "a serious illness of the liver",
+    "everyday": "liver disease",
+    "everydays": [
+      "liver illness",
+      "liver illness",
+      "liver illness"
+    ],
+    "trueMeaningPair": {
+      "correct": "He caught liver illness on the trip.",
+      "flippedLogic": "He caught flu on the trip."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "He caught liver illness on the trip.",
+        "flippedLogic": "He caught flu on the trip."
+      },
+      {
+        "correct": "There is a vaccine against liver illness.",
+        "flippedLogic": "There is a vaccine against flu."
+      },
+      {
+        "correct": "The doctor tested her for liver illness.",
+        "flippedLogic": "The doctor tested her for a cold."
+      }
+    ],
+    "decoys": [
+      "flu",
+      "cold"
+    ],
+    "hebrew": "דלקת כבד"
   },
   {
     "word": "herbicide",
@@ -3973,16 +4026,43 @@
     "hebrew": "הכשרה"
   },
   {
-    "lemma": "industrialization",
-    "level": 7,
-    "chillSentence": "Rapid industrialization changed the quiet rural valley forever.",
-    "sharpSentence": "The rapid industrialization of the region drastically increased urban carbon emissions.",
-    "l2Rephrase": "growth of factories and manufacturing",
-    "synonymDistractors": [
-      "agricultural decline",
-      "rural preservation"
+    "word": "industrialization",
+    "difficulty": 7,
+    "sentences": [
+      "The industrialization of the country was fast.",
+      "Rapid industrialization polluted the river.",
+      "The industrialization brought workers to the cities."
     ],
-    "l1Hebrew": "תיעוש"
+    "plainMeaning": "the process of building many factories in a country",
+    "everyday": "growth of factories",
+    "everydays": [
+      "factory growth",
+      "factory growth",
+      "factory growth"
+    ],
+    "trueMeaningPair": {
+      "correct": "The factory growth of the country was fast.",
+      "flippedLogic": "The farming of the country was fast."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The factory growth of the country was fast.",
+        "flippedLogic": "The farming of the country was fast."
+      },
+      {
+        "correct": "Rapid factory growth polluted the river.",
+        "flippedLogic": "Rapid decline polluted the river."
+      },
+      {
+        "correct": "The factory growth brought workers to the cities.",
+        "flippedLogic": "The farming brought workers to the cities."
+      }
+    ],
+    "decoys": [
+      "farming",
+      "decline"
+    ],
+    "hebrew": "תיעוש"
   },
   {
     "lemma": "industrialize",
@@ -4411,16 +4491,43 @@
     "hebrew": "לעכב / לדכא"
   },
   {
-    "lemma": "inhibition",
-    "level": 7,
-    "chillSentence": "Dancing without any inhibition made her feel completely free and happy.",
-    "sharpSentence": "Neurological testing measured the loss of cognitive inhibition in patients with brain trauma.",
-    "l2Rephrase": "a feeling that makes one self-conscious",
-    "synonymDistractors": [
-      "mental fatigue",
-      "sudden blockage"
+    "word": "inhibition",
+    "difficulty": 7,
+    "sentences": [
+      "She lost her inhibition after a drink.",
+      "He sang without inhibition.",
+      "Fear can cause inhibition in children."
     ],
-    "l1Hebrew": "עכבה"
+    "plainMeaning": "a feeling that stops you from doing what you want",
+    "everyday": "holding back",
+    "everydays": [
+      "shyness",
+      "shyness",
+      "holding back"
+    ],
+    "trueMeaningPair": {
+      "correct": "She lost her shyness after a drink.",
+      "flippedLogic": "She lost her courage after a drink."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "She lost her shyness after a drink.",
+        "flippedLogic": "She lost her courage after a drink."
+      },
+      {
+        "correct": "He sang without shyness.",
+        "flippedLogic": "He sang without freedom."
+      },
+      {
+        "correct": "Fear can cause holding back in children.",
+        "flippedLogic": "Fear can cause freedom in children."
+      }
+    ],
+    "decoys": [
+      "courage",
+      "freedom"
+    ],
+    "hebrew": "עיכוב"
   },
   {
     "word": "initiate",
@@ -4457,16 +4564,43 @@
     "hebrew": "ליזום"
   },
   {
-    "lemma": "initiation",
-    "level": 7,
-    "chillSentence": "The club members planned a fun initiation ceremony for all new applicants.",
-    "sharpSentence": "Successful initiation of the software update requires a stable internet connection throughout.",
-    "l2Rephrase": "the action of beginning something",
-    "synonymDistractors": [
-      "formal approval",
-      "final testing"
+    "word": "initiation",
+    "difficulty": 7,
+    "sentences": [
+      "The initiation ceremony was fun.",
+      "The initiation of the plan took a month.",
+      "A short initiation was held for new members."
     ],
-    "l1Hebrew": "התחלה"
+    "plainMeaning": "the act of beginning something, or joining a group with a ceremony",
+    "everyday": "starting",
+    "everydays": [
+      "welcome",
+      "start",
+      "welcome"
+    ],
+    "trueMeaningPair": {
+      "correct": "The welcome ceremony was fun.",
+      "flippedLogic": "The ending ceremony was fun."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The welcome ceremony was fun.",
+        "flippedLogic": "The ending ceremony was fun."
+      },
+      {
+        "correct": "The start of the plan took a month.",
+        "flippedLogic": "The exit of the plan took a month."
+      },
+      {
+        "correct": "A short welcome was held for new members.",
+        "flippedLogic": "A short exit was held for new members."
+      }
+    ],
+    "decoys": [
+      "ending",
+      "exit"
+    ],
+    "hebrew": "חניכה"
   },
   {
     "word": "inject",
@@ -5280,16 +5414,43 @@
     "hebrew": "פלישה"
   },
   {
-    "lemma": "inversion",
-    "level": 7,
-    "chillSentence": "The sudden inversion of the canoe startled the swimming ducks.",
-    "sharpSentence": "Meteorologists studied the thermal inversion trapping smog over the industrial city.",
-    "l2Rephrase": "A complete reversal of normal position.",
-    "synonymDistractors": [
-      "Gradual expansion",
-      "Linear progression"
+    "word": "inversion",
+    "difficulty": 7,
+    "sentences": [
+      "The photo shows one inversion of the colors.",
+      "There is one inversion of the roles.",
+      "The inversion of the cup spilled the milk."
     ],
-    "l1Hebrew": "היפוך"
+    "plainMeaning": "a change that turns something upside down or reverses it",
+    "everyday": "turning upside down",
+    "everydays": [
+      "reversal",
+      "reversal",
+      "flip"
+    ],
+    "trueMeaningPair": {
+      "correct": "The photo shows one reversal of the colors.",
+      "flippedLogic": "The photo shows one repeat of the colors."
+    },
+    "trueMeaningPairs": [
+      {
+        "correct": "The photo shows one reversal of the colors.",
+        "flippedLogic": "The photo shows one repeat of the colors."
+      },
+      {
+        "correct": "There is one reversal of the roles.",
+        "flippedLogic": "There is one growth of the roles."
+      },
+      {
+        "correct": "The flip of the cup spilled the milk.",
+        "flippedLogic": "The growth of the cup spilled the milk."
+      }
+    ],
+    "decoys": [
+      "repeat",
+      "growth"
+    ],
+    "hebrew": "היפוך"
   },
   {
     "word": "invert",

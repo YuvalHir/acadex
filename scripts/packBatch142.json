@@ -1,0 +1,274 @@
+[
+ {
+  "word": "absorption",
+  "sentences": [
+   "The towel is good at water absorption.",
+   "Plants need the absorption of light.",
+   "Fast absorption makes the medicine work."
+  ],
+  "plainMeaning": "the process of taking in a liquid, gas or energy",
+  "everyday": "soaking up",
+  "everydays": [
+   "soaking",
+   "soaking up",
+   "soaking"
+  ],
+  "hebrew": "ספיגה",
+  "decoys": [
+   "release",
+   "loss"
+  ],
+  "pairs": [
+   [
+    "The towel is good at water soaking.",
+    "The towel is good at water release."
+   ],
+   [
+    "Plants need the soaking up of light.",
+    "Plants need the loss of light."
+   ],
+   [
+    "Fast soaking makes the medicine work.",
+    "Fast loss makes the medicine work."
+   ]
+  ]
+ },
+ {
+  "word": "hepatitis",
+  "sentences": [
+   "He caught hepatitis on the trip.",
+   "There is a vaccine against hepatitis.",
+   "The doctor tested her for hepatitis."
+  ],
+  "plainMeaning": "a serious illness of the liver",
+  "everyday": "liver disease",
+  "everydays": [
+   "liver illness",
+   "liver illness",
+   "liver illness"
+  ],
+  "hebrew": "דלקת כבד",
+  "decoys": [
+   "flu",
+   "cold"
+  ],
+  "pairs": [
+   [
+    "He caught liver illness on the trip.",
+    "He caught flu on the trip."
+   ],
+   [
+    "There is a vaccine against liver illness.",
+    "There is a vaccine against flu."
+   ],
+   [
+    "The doctor tested her for liver illness.",
+    "The doctor tested her for a cold."
+   ]
+  ]
+ },
+ {
+  "word": "industrialization",
+  "sentences": [
+   "The industrialization of the country was fast.",
+   "Rapid industrialization polluted the river.",
+   "The industrialization brought workers to the cities."
+  ],
+  "plainMeaning": "the process of building many factories in a country",
+  "everyday": "growth of factories",
+  "everydays": [
+   "factory growth",
+   "factory growth",
+   "factory growth"
+  ],
+  "hebrew": "תיעוש",
+  "decoys": [
+   "farming",
+   "decline"
+  ],
+  "pairs": [
+   [
+    "The factory growth of the country was fast.",
+    "The farming of the country was fast."
+   ],
+   [
+    "Rapid factory growth polluted the river.",
+    "Rapid decline polluted the river."
+   ],
+   [
+    "The factory growth brought workers to the cities.",
+    "The farming brought workers to the cities."
+   ]
+  ]
+ },
+ {
+  "word": "inhibition",
+  "sentences": [
+   "She lost her inhibition after a drink.",
+   "He sang without inhibition.",
+   "Fear can cause inhibition in children."
+  ],
+  "plainMeaning": "a feeling that stops you from doing what you want",
+  "everyday": "holding back",
+  "everydays": [
+   "shyness",
+   "shyness",
+   "holding back"
+  ],
+  "hebrew": "עיכוב",
+  "decoys": [
+   "courage",
+   "freedom"
+  ],
+  "pairs": [
+   [
+    "She lost her shyness after a drink.",
+    "She lost her courage after a drink."
+   ],
+   [
+    "He sang without shyness.",
+    "He sang without freedom."
+   ],
+   [
+    "Fear can cause holding back in children.",
+    "Fear can cause freedom in children."
+   ]
+  ]
+ },
+ {
+  "word": "initiation",
+  "sentences": [
+   "The initiation ceremony was fun.",
+   "The initiation of the plan took a month.",
+   "A short initiation was held for new members."
+  ],
+  "plainMeaning": "the act of beginning something, or joining a group with a ceremony",
+  "everyday": "starting",
+  "everydays": [
+   "welcome",
+   "start",
+   "welcome"
+  ],
+  "hebrew": "חניכה",
+  "decoys": [
+   "ending",
+   "exit"
+  ],
+  "pairs": [
+   [
+    "The welcome ceremony was fun.",
+    "The ending ceremony was fun."
+   ],
+   [
+    "The start of the plan took a month.",
+    "The exit of the plan took a month."
+   ],
+   [
+    "A short welcome was held for new members.",
+    "A short exit was held for new members."
+   ]
+  ]
+ },
+ {
+  "word": "inversion",
+  "sentences": [
+   "The photo shows one inversion of the colors.",
+   "There is one inversion of the roles.",
+   "The inversion of the cup spilled the milk."
+  ],
+  "plainMeaning": "a change that turns something upside down or reverses it",
+  "everyday": "turning upside down",
+  "everydays": [
+   "reversal",
+   "reversal",
+   "flip"
+  ],
+  "hebrew": "היפוך",
+  "decoys": [
+   "repeat",
+   "growth"
+  ],
+  "pairs": [
+   [
+    "The photo shows one reversal of the colors.",
+    "The photo shows one repeat of the colors."
+   ],
+   [
+    "There is one reversal of the roles.",
+    "There is one growth of the roles."
+   ],
+   [
+    "The flip of the cup spilled the milk.",
+    "The growth of the cup spilled the milk."
+   ]
+  ]
+ },
+ {
+  "word": "displacement",
+  "sentences": [
+   "War caused the displacement of many families.",
+   "The displacement of the bone caused pain.",
+   "Rising seas may cause displacement of villages."
+  ],
+  "plainMeaning": "the act of moving something or someone from the usual place",
+  "everyday": "moving from place",
+  "everydays": [
+   "forced move",
+   "shift",
+   "forced move"
+  ],
+  "hebrew": "עקירה",
+  "decoys": [
+   "return",
+   "arrival"
+  ],
+  "pairs": [
+   [
+    "War caused the forced move of many families.",
+    "War caused the return of many families."
+   ],
+   [
+    "The shift of the bone caused pain.",
+    "The arrival of the bone caused pain."
+   ],
+   [
+    "Rising seas may cause forced move of villages.",
+    "Rising seas may cause return of villages."
+   ]
+  ]
+ },
+ {
+  "word": "equivalence",
+  "sentences": [
+   "There is no equivalence between the two words.",
+   "They proved the equivalence of the two ideas.",
+   "Her degree has equivalence abroad."
+  ],
+  "plainMeaning": "the state of being equal in value or meaning",
+  "everyday": "being equal",
+  "everydays": [
+   "match",
+   "sameness",
+   "equal value"
+  ],
+  "hebrew": "שקילות",
+  "decoys": [
+   "difference",
+   "gap"
+  ],
+  "pairs": [
+   [
+    "There is no match between the two words.",
+    "There is no difference between the two words."
+   ],
+   [
+    "They proved the sameness of the two ideas.",
+    "They proved the gap of the two ideas."
+   ],
+   [
+    "Her degree has equal value abroad.",
+    "Her degree has gap abroad."
+   ]
+  ]
+ }
+]
